@@ -5,7 +5,7 @@
 </head>
 <body class="start">
 <a class="sprung" href="#fuenf">{{t.sprung}}</a>
-<div class="himmel" aria-hidden="true"></div><div id="sterne" class="sterne" aria-hidden="true"></div>
+<div class="himmel" aria-hidden="true"><i class="gold"></i><i class="glut"></i><i class="nacht"></i><i class="lila"></i><i class="all"></i><i class="sterne"><b></b><b></b><s></s></i><i class="sonne"></i><i class="mond"></i></div>
 <canvas id="welt" class="welt3d" aria-hidden="true"></canvas>
 <header class="kopf"><a class="marke" href="{{adr('')}}">{% nimm moewe.html %}<b>{{t.marke}}</b></a><a class="sprache" hreflang="{{andere}}" lang="{{andere}}" href="{{adr('', andere)}}" title="{{t.andere_sprache}}">{{t.andere_kurz}}</a></header>
 <button id="ton" class="ton" type="button" aria-pressed="false" aria-label="{{t.ton_an}}" title="{{t.ton_an}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12.500 19V5L7.500 9.500z" fill="currentColor"/><path class="an" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="aus" d="M16 9.500l5 5M21 9.500l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
@@ -14,6 +14,7 @@
 <h1><span>{{b.h[0]}}</span> <span>{{b.h[1]}} <i class="luecke"></i>{{b.h[2]}}</span></h1>
 {!szene(0, t.teilen_alt)!}
 <div class="unten"><p class="satz">{{b.p}}</p><p class="tat"><a class="knopf" href="{{spielen}}">{{t.spielen}}</a>{% if laden %}<a class="leise nurgross" href="{{laden}}">{{t.windows}}</a>{% end %}</p></div>
+<a class="runter" href="#fuenf" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M4 5l16 14L36 5"/></svg></a>
 </section>
 <section class="szene s1" id="fuenf">
 <h2 aria-live="polite">{{t.fuenf.h}}</h2>
@@ -37,6 +38,6 @@
 <footer class="fuss">{% nimm fuss.html %}</footer>
 </section>
 </main>
-<script type="application/json" id="onno-daten">{"wurzel":{!json.dumps(wurzel)!},"T":{!json.dumps({'ton_an': t.ton_an, 'ton_aus': t.ton_aus, 'geschafft': t.fuenf.geschafft}, ensure_ascii=False)!}}</script>
+<script type="application/json" id="onno-daten">{"wurzel":{!json.dumps(wurzel)!},"buehne":{!json.dumps(wurzel + "skript/buehne.js?" + marke["skript/buehne.js"])!},"T":{!json.dumps({'ton_an': t.ton_an, 'ton_aus': t.ton_aus, 'geschafft': t.fuenf.geschafft}, ensure_ascii=False)!}}</script>
 <script src="{{wurzel}}skript/start.js?{{marke['skript/start.js']}}" defer></script>
 </body></html>

@@ -34,8 +34,8 @@ def baue(vorlage, name, umgebung):
     except Exception as e: raise SystemExit('%s: %s: %s' % (name, type(e).__name__, e))
     return re.sub(r'\n\s*\n+', '\n', ''.join(aus)).strip() + '\n'
 SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html'}
-QUELLEN = ('vogel', 'zeichner', 'planet', 'klang', 'start')  # werden in dieser Reihenfolge zu skript/start.js
-PFAD = "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"
+QUELLEN = {'start': ('klang', 'start'), 'buehne': ('vogel', 'zeichner', 'planet', 'buehne')}  # werden in dieser Reihenfolge zu skript/start.js und skript/buehne.js
+PFAD = {'start': "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');\n", 'buehne': "self.ONNO=self.ONNO||{};ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"}
 def main():
     a = argparse.ArgumentParser(); a.add_argument('--ziel', default=HIER); a.add_argument('--probe', help='werte.json mit dieser JSON-Datei ergänzen'); arg = a.parse_args(); ziel = os.path.abspath(arg.ziel)
     w = daten('werte.json')
@@ -50,9 +50,10 @@ def main():
     if ziel != HIER:
         for o in ('stil', 'klang', 'bild', 'schrift'): shutil.rmtree(os.path.join(ziel, o), ignore_errors=True); shutil.copytree(os.path.join(HIER, o), os.path.join(ziel, o))
     # ---- Skript aus quelle/ zusammensetzen, ganze Kommentarzeilen fallen weg ----
-    skript = PFAD + '\n'.join('\n'.join(z for z in lies('quelle', q + '.js').split('\n') if z.strip() and not z.strip().startswith('//')) for q in QUELLEN) + '\n'; schreibe('skript/start.js', skript)
+    skript = {n: PFAD[n] + '\n'.join('\n'.join(z for z in lies('quelle', q + '.js').split('\n') if z.strip() and not z.strip().startswith('//')) for q in l) + '\n' for n, l in QUELLEN.items()}
+    for n in skript: schreibe('skript/%s.js' % n, skript[n])
     welt = lies('quelle', 'welt.js').split('\n', 1)[1]; schreibe('skript/welt.js', welt)
-    marke = {'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript.encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
+    marke = {'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript['start'].encode('utf8')).hexdigest()[:8], 'skript/buehne.js': hashlib.md5(skript['buehne'].encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
     texte = {s: daten('texte', s + '.json') for s in ('de', 'en')}; nur = {s: daten('texte', 'seiten-%s.json' % s) for s in ('de', 'en')}
     adresse = {'de': {k: k for k in SEITEN}, 'en': {k: 'en/' + v for k, v in SEITEN.items()}}
     def umgebung(s, seite):

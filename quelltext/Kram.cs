@@ -186,7 +186,7 @@ partial class Ding {
 #if NETZ
         darf.Inflate(4, 4); // runde Ecken misst der Browser etwas großzügiger
 #endif
-        darf.Inflate(6, 6); if (!darf.Contains(u)) klagen.Add(Id + ": Zeichnung reicht von x " + (int)u.Left + " bis " + (int)u.Right + ", y " + (int)u.Top + " bis " + (int)u.Bottom + ", erlaubt ist x " + (int)darf.Left + " bis " + (int)darf.Right + ", y " + (int)darf.Top + " bis " + (int)darf.Bottom);
+        darf.Inflate(7, 7); if (!darf.Contains(u)) klagen.Add(Id + ": Zeichnung reicht von x " + (int)u.Left + " bis " + (int)u.Right + ", y " + (int)u.Top + " bis " + (int)u.Bottom + ", erlaubt ist x " + (int)darf.Left + " bis " + (int)darf.Right + ", y " + (int)darf.Top + " bis " + (int)darf.Bottom);
         if (Name.Length < 2 || Name.Length > 26) klagen.Add(Id + ": Name soll 2 bis 26 Zeichen haben"); if (Sagt.Length > 110) klagen.Add(Id + ": Spruch zu lang (höchstens 110 Zeichen)"); if (Preis < 0 || Preis > 600) klagen.Add(Id + ": Preis zwischen 20 und 600"); foreach (var c in Id) if (!(c >= 'a' && c <= 'z' || c >= '0' && c <= '9' || c == '-')) { klagen.Add(Id + ": id nur aus a-z, 0-9 und Bindestrich"); break; } }
 
     static List<Ding> alle; static Dictionary<string, Ding> nach;

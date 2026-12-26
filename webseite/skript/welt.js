@@ -1,1 +1,1 @@
-try{var d=document,q=d.createElement('canvas').getContext('webgl2');if(q&&!/[?&]ohne3d/.test(location.search))d.documentElement.className='welt'}catch(e){}
+try{if(window.WebGL2RenderingContext&&!/[?&]ohne3d/.test(location.search))document.documentElement.className='welt'}catch(e){}
