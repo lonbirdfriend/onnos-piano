@@ -1,0 +1,71 @@
+# Neue Fassung: Tag v1.2 anlegen und hochladen. Heraus kommt ein Release mit Onnos-Klavier-Setup.exe und dem unterschriebenen Aktualisierungspaket.
+# Nötig ist das Secret UPDATE_SCHLUESSEL in der Umgebung „release“, siehe EINRICHTEN.md. Heruntergeladen wird nichts: Compiler und Inno Setup sind auf dem Rechner von GitHub schon da.
+name: Veröffentlichen
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+*']
+permissions:
+  contents: read
+jobs:
+  veroeffentlichen:
+    runs-on: windows-2022
+    environment: release
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Ist alles da?
+        shell: powershell
+        env:
+          UPDATE_SCHLUESSEL: ${{ secrets.UPDATE_SCHLUESSEL }}
+        run: |
+          if (-not $env:UPDATE_SCHLUESSEL) { throw 'Das Secret UPDATE_SCHLUESSEL fehlt in der Umgebung release, siehe EINRICHTEN.md.' }
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { throw 'Inno Setup 6 ist auf diesem Rechner nicht dabei. Bitte von Hand bauen, siehe EINRICHTEN.md.' }
+      - name: Übersetzen und packen
+        shell: powershell
+        run: |
+          $f = $env:TAG.TrimStart('v'); ./werkzeug/bauen.ps1 -Fassung $f; ./werkzeug/bauen.ps1 -Entwicklung; ./werkzeug/packen.ps1 -Fassung $f -Quelle $env:GITHUB_REPOSITORY -Veroeffentlichen
+      - name: Kram und Wege prüfen
+        shell: bash
+        run: |
+          cp -r inhalt ausgabe/pruefung && cp ausgabe/entwicklung/Klavier.exe ausgabe/pruefung/ && cd ausgabe/pruefung; fehler=0
+          for f in daten/kram/*.txt daten/weg/*.txt; do
+            ./Klavier.exe --kram "$(cygpath -w "$f")" "$(cygpath -w "$RUNNER_TEMP/bogen.png")" 4 || fehler=1
+            head -5 "$RUNNER_TEMP/bogen.png.txt"; echo " ($f)"
+          done; exit $fehler
+      - name: Startet das Programm?
+        shell: powershell
+        run: |
+          $p = Start-Process -FilePath ausgabe\programm\Klavier.exe -ArgumentList '--startprobe' -PassThru -RedirectStandardError startprobe-fehler.txt
+          $null = $p.Handle
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); throw 'Startprobe hängt' }
+          Get-Content startprobe-fehler.txt
+          if ($p.ExitCode -ne 0) { throw "Startprobe fehlgeschlagen: $($p.ExitCode)" }
+      - name: Selbsttest, Texte, Lektionen und Pakete
+        shell: bash
+        timeout-minutes: 40
+        run: mkdir -p ausgabe/pruefung/klaenge && cp klaenge-klein/{GeneralUser-GS,fluegel}.sf3 ausgabe/pruefung/klaenge/ && bash werkzeug/pruefen.sh ausgabe/pruefung "$RUNNER_TEMP/selbsttest"
+      - name: Ergebnisse und Bilder aufheben
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selbsttest
+          path: ${{ runner.temp }}/selbsttest
+          if-no-files-found: ignore
+      - name: Unterschreiben
+        shell: powershell
+        env:
+          UPDATE_SCHLUESSEL: ${{ secrets.UPDATE_SCHLUESSEL }}
+        run: ./werkzeug/unterschreiben.ps1
+      - name: Installer bauen
+        shell: powershell
+        run: ./werkzeug/installer.ps1 -Kompression lzma2/max
+      - name: Release anlegen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --latest --title "Onnos Klavier · Onno’s Piano ${TAG#v}" --generate-notes ausgabe/Onnos-Klavier-Setup.exe ausgabe/aktualisierung.zip ausgabe/aktualisierung.zip.sig

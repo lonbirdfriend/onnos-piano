@@ -1,0 +1,237 @@
+paket|Eurodance|ph-hand-waving-fill|#F7D731|140|Nachdenklich|Vier Akkorde, ein Hey, und die Halle hüpft.
+
+# Familie Turnhalle: gerade Eins-zwei-drei-vier, von leise bis Refrain
+beat|Turnhalle leise|Disco-Maschine
+  36:X...X...X...X...
+  39:....x.......x...
+  42:..x...x...x...x.
+beat|Turnhalle|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....X.......X.......X.......X...
+  46:..X...X...X...X...X...X...X...X.
+beat|Turnhalle voll|Disco-Maschine
+  36:X...X...X...X...X...X...X...X..X
+  39:....X.......X.......X.......X..o
+  38:....o.......o.......o.......o.xx
+  46:..X...X...X...X...X...X...X...X.
+  42:xo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.o
+  54:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+beat|Turnhalle Refrain|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X.X.X...X...X...X...X...X...X...X.XX
+  39:....X.......X.......X.......X.......X.......X.......X.......X.X.
+  38:....X..x....X..x....X..x....X.x.....X..x....X..x....X..x....XxXX
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  42:xo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.oxo.o
+  70:xoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXo
+# Familie Autoscooter: Maschinenbeat mit Stolperkick
+beat|Autoscooter leise|Roboter-Schlagzeug
+  36:X......X..X.....X......X..X.....
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Autoscooter|Roboter-Schlagzeug
+  36:X......X..X.....X......X..X...X.
+  38:....X.......X.......X.......X...
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x.
+  46:..............................o.
+beat|Autoscooter voll|Roboter-Schlagzeug
+  36:X..X...X..X..X..X..X...X..X..XX.X..X...X..X..X..X..X..X...X.X.XX
+  38:....X.......X.......X.......X..X....X.......X.......X.......X.xX
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  42:xoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxx
+  56:x..x..x...x..x..x..x..x...x.x...x..x..x...x..x..x..x..x...x.....
+# Einzelgänger
+beat|Sportschuh-Quietscher|Hip-Hop-Maschine
+  36:X..X..X...X.....X..X..X...X.X...X..X..X...X.....X.X...X...X..X..
+  38:....X..x.x..X.......X..x.x..X..x....X..x.x..X.......X..x.x.xX.oX
+  42:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.
+  46:......o...............o...............o...............o.........
+beat|Strophe zum Reinrufen|Hip-Hop-Maschine
+  36:X.....X...X.....X.....XX..X.....X.....X...X.....X..X..X...X.....
+  39:....X.......X.......X.......X.x.....X.......X.......X.......X..X
+  42:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxxxxxoxxxoxxxoxxxoxxxoxxxoxxxoxoooo
+  46:..........................................................o.....
+beat|Pferdchen auf Kufen|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....X.......X.......X.......X...
+  42:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xx
+  75:................X..X..X.........
+beat|Erst mal nur klatschen|Disco-Maschine
+  39:....X.......X.......X.......X.XX
+  54:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Kassette spult vor|Roboter-Schlagzeug
+  36:X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.
+  38:..X...X...X...X...X...X...X...XX
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Letzte Runde, alle|Rock-Schlagzeug
+  49:X...............................X...............................
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.X.
+  38:....X.......X.......X.......X.......X.......X.......X.X.X.X.XXXX
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X.........
+  54:xxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXx
+beat|Bass wartet draußen|Disco-Maschine
+  42:xxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXX
+  38:............o...............o..x
+  56:x..x..x.........x..x..x.........
+
+perk|Tamburin-Express|Pop-Schlagzeug
+  54:XxoxxxoXXxoxxxoXXxoxxxoXXxoXxXoX
+perk|Klatschchor|Disco-Maschine
+  39:....X.......X..o..X.X.......X.......X.......X..o..X.X.....X.X.XX
+perk|Kuhglocke vom Kiosk|Roboter-Schlagzeug
+  56:X..x..X.x.X..x..X..x..X.x.X.x.x.
+perk|Rasseltasche|Pop-Schlagzeug
+  70:x.Xxx.Xxx.XxxXxX
+  69:..o...o...o...o.
+perk|Bongo im Aufzug|Pop-Schlagzeug
+  60:X.xx..X.x..x....X.xx..X.x.x.x.x.X.xx..X.x..x....X..x..x.xoxoX...
+  61:....X.....x.X.x.....X......x.X.X....X.....x.X.x..oX.oX.......XoX
+perk|Trillerpfeife|Pop-Schlagzeug
+  78:X.x.X...........X.x.X.x.X.......
+perk|Hut zischt dazwischen|Disco-Maschine
+  46:..X...X...X...XX..X...X...X..xXx
+  44:x...x...x...x...x...x...x...x...
+perk|Plastikeimer|Roboter-Schlagzeug
+  41:X......x..X.....X......x..X..x..
+  45:...x.X.............x.X..........
+  48:............X.x............xX.xX
+perk|Holzkiste mit Takt|Pop-Schlagzeug
+  77:X..X..X.........X..X..X.....x.x.
+  76:..........x.X.............x...x.
+
+fill|Snare rennt vor|Roboter-Schlagzeug
+  36:X...X...X...X...
+  38:X..xX..xX.X.XXXX
+fill|Klatschen bis es kippt|Disco-Maschine
+  36:X...X...X...X...X...X...X.X.XXXX
+  39:o...o...o...o...o.o.o.o.ooooXXXX
+fill|Vier Takte Vorfreude|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...X...X...X...X...................
+  38:x...x...x...x...x.x.x.x.x.x.x.x.o.o.o.ooo.o.o.ooooooooooXXXXXXXX
+  42:..x...x...x...x...x...x...x...x...x...x...x...x.................
+fill|Eimer auf der Treppe|Roboter-Schlagzeug
+  36:X.......X.......
+  48:X.X.............
+  47:....X.X.........
+  45:........X.X.....
+  41:............X.XX
+fill|Stopp! Weiter!|Disco-Maschine
+  36:X..X..X.........
+  39:X..X..X.....X.X.
+  38:............o.oX
+fill|Stottermaschine|Roboter-Schlagzeug
+  36:XXX...XXX...X...
+  38:...XXX...XXX..XX
+fill|Nur noch die Hände|Pop-Schlagzeug
+  39:X...X...X.X.X.XX
+  54:x...x...x.x.x.x.
+fill|Feierabendschlag|Rock-Schlagzeug
+  49:X.....X.........
+  36:X..X..X.........
+  38:X..X..X.........
+
+# Familie Hüpfburg: Bass springt in Oktaven zwischen den Schlägen
+bass|Hüpfburg ruhig|Synth-Bass
+  .-2 C2-2! .-2 C2-2 .-2 C2-2! .-2 G2-2
+bass|Hüpfburg|Synth-Bass
+  C2-1 .-1 C3-2! C2-1 .-1 C3-2! C2-1 .-1 C3-2! C2-1 .-1 G2-2!
+bass|Hüpfburg treibend|Synth-Bass
+  C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! E2-1? E3-1! E2-1? G2-1! G2-1? G2-1! B2-1 C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? C2-1! C2-1? C3-1! C2-1? G2-1! G2-1? G3-1! G2-1? E2-1! E2-1? D2-1! D2-1?
+bass|Hüpfburg Refrain|Synth-Bass
+  C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? G2-1 .-1 B2-1! G2-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 C3-1! C3-1? C2-1 .-1 G2-1! G2-1? E2-2! G2-2! A2-2! B2-2!
+bass|Springseil|Synth-Bass
+  C2-2! .-1 C2-2! .-1 C3-1! .-1 C2-2! G2-2 C3-2! G2-2?
+bass|Gummistiefeltreter|E-Bass
+  C2-3! C2-1? .-2 C2-2! E2-3! E2-1? G2-2! E2-2?
+bass|Knopfdruck|Videospiel
+  C3-1! .-1 C3-1? C3-1! .-1 C3-1? G2-1! .-1 C3-1! .-1 C3-1? C3-1! .-1 E3-1! D3-1 G2-1
+bass|Langer Atem unten|Synth-Bass
+  C2-12! G2-4 C2-12! E2-4
+bass|Nach der Pause|Synth-Bass
+  .-4 C2-2! C2-1? .-3 C2-2! .-1 G2-1 C3-2! .-4 C2-2! C2-1? .-3 G2-2! .-1 E2-1 D2-2! .-4 C2-2! C2-1? .-3 C2-2! .-1 E2-1 G2-2! C2-1! .-1 C2-1! .-1 C2-2! .-2 G2-2! .-1 G2-1 B2-2! .-2
+bass|Rechenmaschine|Synth-Bass
+  C2-1! G2-1? C3-1! G2-1? C2-1! G2-1? C3-1! E3-1? D3-1! C3-1? G2-1! E2-1? C2-1! E2-1? G2-1! B2-1? C2-1! G2-1? C3-1! G2-1? C2-1! G2-1? E3-1! C3-1? G2-1! C3-1? E3-1! C3-1? G2-1! E2-1? D2-1! E2-1? C2-1! G2-1? C3-1! G2-1? C2-1! G2-1? C3-1! E3-1? D3-1! C3-1? G2-1! E2-1? C2-1! E2-1? G2-1! C3-1? C3-1! B2-1? G2-1! E2-1? C3-1! B2-1? G2-1! E2-1? C2-2! E2-2 G2-2! .-2
+bass|Drei Stufen runter|Synth-Bass
+  C3-2! .-2 C3-1! .-1 B2-2! .-2 G2-2! G2-1? .-1 E2-2!
+bass|Stecker gezogen|Synth-Bass
+  C2-2! C3-2! C2-2! .-2 C2-6! .-2
+
+# Klavierstiche und Orchestertreffer
+akkorde|Klavier hüpft|Klavier
+  C4+E4+G4-2! .-1 C4+E4+G4-2! .-1 C4+E4+G4-1! .-1 .-1 C4+E4+G4-2! .-1 C4+E4+G4-2! .-1 C4+E4+G4-1?
+akkorde|Klavier hüpft höher|Klavier
+  G4+C5+E5-2! .-1 G4+C5+E5-2 .-1 G4+C5+E5-2 .-1 G4+C5+E5-1 .-1 G4+C5+E5-1? G4+B4+D5-2 G4+B4-2 G4+C5+E5-2! .-1 G4+C5+E5-2 .-1 G4+C5+E5-2 .-1 G4+C5+G5-1 .-1 G4+C5+E5-1? G4+C5+E5-2 G4+C5-2 G4+C5+E5-2! .-1 G4+C5+E5-2 .-1 G4+C5+E5-2 .-1 G4+C5+G5-1 .-1 G4+C5+E5-1? G4+B4+D5-2 G4+B4-2 G4+C5+E5-1! .-1 G4+C5+E5-1 .-1 G4+C5+E5-2 .-2 G4+C5+G5-2 .-2 G4+C5+E5-2 G4+C5-2
+akkorde|Klavier zählt vor|Flügel
+  C3+C4-2! E4+G4-2? C3+C4-2! E4+G4-2? C3+C4-2! E4+G4-2? G3-2 E4+G4-2!
+akkorde|Riesentreffer|Orchester-Knall
+  C4-3! .-13 .-10 C4-2! .-1 C4-3! C4-3! .-13 C4-2! .-1 C4-2! .-1 C4-2! .-4 C4-4!
+akkorde|Treffer im Vorbeigehen|Orchester-Knall
+  C4-1! .-2 C4-1! .-2 C4-2! .-2 E4-2 .-2 C4-2! .-16
+akkorde|Sägewerk|Synth-Bläser
+  .-2 C4+E4+G4-2 .-2 C4+E4+G4-2 .-2 C4+E4+G4-2 .-1 C4+E4+G4-1? C4+E4+G4-2
+akkorde|Sägewerk Refrain|Synth-Bläser
+  G4+C5+E5-3 G4+C5+E5-3? G4+C5+E5-2 .-2 G4+C5+E5-2 G4+B4+D5-4? G4+C5+E5-3 G4+C5+E5-3? G4+C5+E5-2 .-2 G4+C5+E5-2 G4+C5-4? G4+C5+E5-3 G4+C5+E5-3? G4+C5+E5-2 .-2 G4+C5+E5-2 G4+B4+D5-4? G4+C5+E5-1 .-1 G4+C5+E5-1 .-1 G4+C5+E5-2 .-2 C5+E5+G5-6? .-2
+akkorde|Heimorgel|Jazzorgel
+  .-2 E4+G4+C5-1! .-1 .-1 E4+G4+C5-1? E4+G4+C5-1! .-1 .-2 E4+G4+C5-1! .-1 E4+G4+C5-2! .-2
+# Flächen
+akkorde|Nebelmaschine|Streichorchester
+  C4+G4+C5-16? C4+G4+C5-8? C4+G4+D5-8? C4+G4+E5-16? C4+G4+D5-8? C4+G4+B4-8?
+akkorde|Chor vom Oberrang|Himmelschor
+  E4+G4+C5-12? E4+G4+D5-4? E4+G4+E5-12? E4+G4+C5-4?
+# Zupfmuster
+akkorde|Springbrunnen|Videospiel
+  C4-1! C5-1 G4-1? C5-1 E4-1! C5-1 G4-1? C5-1 C4-1! E5-1 G4-1? E5-1 E4-1! D5-1 G4-1? C5-1
+akkorde|Knallbonbons|Gezupfte Geigen
+  C5-1! .-1 C5-1 G4-1? .-1 E4-1! G4-1 .-1 C5-1! .-1 E5-1 C5-1? .-1 G4-1! E4-1 .-1
+akkorde|Laufband|80er E-Piano
+  C4-2! G4-1? C5-2! G4-1? E4-2! C5-2! G4-1? E5-2! C5-1? G4-2 C4-2! G4-1? C5-2! G4-1? E4-2! D5-2! B4-1? G4-2! E4-1? D4-2 C4-2! G4-1? C5-2! G4-1? E4-2! E5-2! C5-1? G5-2! E5-1? C5-2 C4-2! E4-1? G4-2! E4-1? G4-2! C5-4! B4-2? G4-2
+akkorde|Konfetti-Akkord|Klavier
+  C3+G3+C4+E4+G4+C5-10! .-6
+
+# Stimmung Am F C G. Frage auf Takt 1-2, Antwort auf Takt 3-4
+melodie|Kaugummi Frage|Synth-Bläser
+  E5-2! .-1 E5-1 D5-2 C5-2! .-2 A4-2 C5-2 D5-2 C5-2! .-1 C5-1 D5-2 E5-4! .-6
+melodie|Kaugummi Antwort|Synth-Bläser
+  E5-2! .-1 E5-1 G5-2 E5-2! .-2 D5-2 C5-2 D5-2 D5-2! .-1 D5-1 E5-2 G4-4! .-6
+melodie|Kaugummi Refrain|Synth-Bläser
+  A5-3! G5-1 E5-2 .-2 E5-2! G5-2 A5-2 .-2 A5-3! G5-1 E5-2 .-2 C5-2! D5-2 E5-2 .-2 G5-3! E5-1 C5-2 .-2 C5-2! D5-2 E5-2 .-2 D5-2! D5-2 E5-2 G5-2! E5-2 D5-2 .-4
+melodie|Pausengong Frage|Videospiel
+  A5-1! .-1 A5-1 E5-1 .-1 G5-1! .-2 E5-1! .-1 D5-1 E5-1 .-4 A5-1! .-1 A5-1 E5-1 .-1 G5-1! .-2 C6-2! A5-2 .-4
+melodie|Pausengong Antwort|Videospiel
+  G5-1! .-1 G5-1 E5-1 .-1 D5-1! .-2 C5-1! .-1 D5-1 E5-1 .-4 G5-1! .-1 G5-1 A5-1 .-1 G5-1! .-2 D5-2! E5-1 D5-1 .-4
+melodie|Alle singen mit|Chor
+  A4-2! A4-2 C5-4! A4-2 G4-2 A4-3 .-1 C5-2! C5-2 D5-4! C5-2 A4-2 C5-3 .-1 E5-2! E5-2 G5-4! E5-2 D5-2 E5-3 .-1 D5-2! E5-2 D5-2 C5-2 D5-5! .-3
+melodie|Klavier drängelt|Klavier
+  .-1 A4-1! C5-1 E5-2! .-1 D5-1 C5-1! .-1 A4-1 C5-2! .-1 D5-1! .-2 .-1 A4-1! C5-1 E5-2! .-1 G5-1 E5-1! .-1 D5-1 C5-2! A4-2! .-2 .-1 G4-1! C5-1 E5-2! .-1 D5-1 C5-1! .-1 G4-1 C5-2! .-1 E5-1! .-2 .-1 G4-1! D5-1 G5-2! .-1 E5-1 D5-1! .-1 E5-1 D5-4! .-2
+melodie|Flöte im Neonanzug|Panflöte
+  E5-6! D5-1? E5-1 G5-4! E5-2 .-2 D5-2 C5-2 A4-6! .-6 E5-6! D5-1? E5-1 G5-4! A5-2 .-2 G5-2 E5-2 D5-6! .-6
+melodie|Raketeneis|Weltraum
+  A4-1! .-1 C5-1! .-1 E5-1! .-1 A5-2! .-2 G5-1 E5-1 .-1 G5-1! .-2 A4-1! .-1 C5-1! .-1 E5-1! .-1 G5-2! .-2 E5-1 D5-1 .-1 C5-1! .-2 G4-1! .-1 C5-1! .-1 E5-1! .-1 G5-2! .-2 E5-1 G5-1 .-1 E5-1! .-2 G4-1! .-1 D5-1! .-1 E5-1! .-1 D5-2! .-8
+melodie|Geigen ganz oben|Streichorchester
+  A5-8! G5-4 E5-4 A5-12! .-4 G5-8! E5-4 C5-4 D5-6! E5-6 .-4
+melodie|Zwei Finger genügen|Synth-Bläser
+  E5-1! E5-1? .-1 E5-1! .-1 D5-1! .-2 E5-1! E5-1? .-1 G5-1! .-1 D5-1! .-2 C5-1! C5-1? .-1 C5-1! .-1 D5-1! .-2 C5-1! C5-1? .-1 A4-1! .-1 C5-1! .-2
+melodie|Seifenblasen|Glockenspiel
+  .-2 E5-2! G5-2 .-2 A5-2! .-2 G5-2 .-2 .-2 C5-2! E5-2 .-2 G5-4! .-4
+melodie|Tanzkurs Fortgeschr.|Saxophon
+  A4-1! C5-1 D5-1 E5-3! .-2 D5-1! E5-1 D5-1 C5-3 .-2 A4-1! C5-1 D5-1 E5-3! .-2 G5-2! E5-4 .-2 G5-1! E5-1 D5-1 C5-3! .-2 E5-1! D5-1 C5-1 G4-3 .-2 D5-1! E5-1 G5-1 D5-3! .-10
+melodie|Tschüss, bis Montag|Synth-Bläser
+  E5-2! D5-2 C5-2! .-2 A4-6! .-2
+
+effekt|Hey aus allen Ecken|hey-alle.wav
+effekt|Einer ruft noch mal|hey-solo.wav
+effekt|Hey im Takt|hey-takt.wav|4
+effekt|O-o-oh|oh-oh.wav|4
+effekt|Jäh, genau|jea.wav
+effekt|Silbensalat|silben.wav|4
+effekt|Ganzes Orchester, zack|orchester-gross.wav
+effekt|Fünfmal Orchester|orchester-doppelt.wav|4
+effekt|Klavier fällt hin|klavierstich.wav
+effekt|Klavier rennt hoch|klavierlauf.wav|4
+effekt|Säge mit Schwung|saegestich.wav
+effekt|Kirmes hupt zurück|kirmeshupe.wav|4
+effekt|Plattenwisch|scratch.wav
+effekt|Hey unterm Daumen|scratch-hey.wav|4
+effekt|Klatschen im Anmarsch|anlauf.wav|8
+effekt|Sirene hat Feierabend|sirenenfall.wav
+
+# aufbau: 1|Klavier hüpft|8; 1|Nebelmaschine|8; 1|Turnhalle leise|4; 3|Tamburin-Express|2; 4|Einer ruft noch mal|1; 5|Turnhalle|3; 5|Hüpfburg|4; 5|Kaugummi Frage|2; 5|Ganzes Orchester, zack|1; 7|Kaugummi Antwort|2; 8|Stopp! Weiter!|1; 9|Turnhalle Refrain|7; 9|Hey aus allen Ecken|1; 9|Hüpfburg Refrain|8; 9|Klavier hüpft höher|8; 9|Sägewerk Refrain|8; 9|Kaugummi Refrain|8; 13|Hey im Takt|4; 16|Snare rennt vor|1; 17|Strophe zum Reinrufen|8; 17|Springseil|8; 17|Heimorgel|8; 17|Silbensalat|1; 19|Silbensalat|1; 21|Pausengong Frage|2; 23|Pausengong Antwort|2; 24|Plattenwisch|1; 25|Bass wartet draußen|4; 25|Nebelmaschine|8; 25|Klavier zählt vor|8; 25|Alle singen mit|8; 29|Vier Takte Vorfreude|4; 31|Klatschen im Anmarsch|2; 33|Turnhalle Refrain|4; 33|Ganzes Orchester, zack|1; 33|Hüpfburg Refrain|8; 33|Klavier hüpft höher|8; 33|Sägewerk Refrain|8; 33|Kaugummi Refrain|8; 33|Springbrunnen|8; 37|Hey im Takt|4; 37|Letzte Runde, alle|4; 41|Feierabendschlag|1; 41|Stecker gezogen|1; 41|Konfetti-Akkord|1; 41|Tschüss, bis Montag|1; 41|Hey aus allen Ecken|1

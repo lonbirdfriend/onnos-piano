@@ -1,0 +1,9 @@
+# Meldungen, wenn sich der Spielstand nicht sichern lässt
+An deinen Spielstand komme ich nicht heran, ein anderes Programm hält ihn fest. Mach {0} zu und gleich wieder auf, sonst wird nichts gesichert.	I can’t get to your progress because another program is holding on to it. Close {0} and open it again, or nothing will be saved.
+Dein Spielstand lässt sich gerade nicht sichern. Ist die Festplatte voll? Ich versuche es weiter.	Your progress can’t be saved right now. Is the disk full? I’ll keep trying.
+Dein Spielstand ließ sich nicht sichern. Ist die Festplatte voll? Sonst fehlt beim nächsten Mal, was du zuletzt geschafft hast.\n\nNoch einmal versuchen?	Your progress could not be saved. Is the disk full? If it isn’t saved, your latest progress will be missing next time.\n\nTry again?
+Dein Loop lässt sich gerade nicht sichern. Ist die Festplatte voll? Speicher ihn lieber selbst.	Your loop can’t be saved right now. Is the disk full? Better save it yourself.
+Dein Loop ließ sich nicht sichern. Ist die Festplatte voll? Sonst ist er beim nächsten Mal weg.\n\nNoch einmal versuchen?	Your loop could not be saved. Is the disk full? If it isn’t saved, it will be gone next time.\n\nTry again?
+Deine letzte Aufnahme war noch nicht behalten. Sie liegt jetzt als „{0}“ bei deinen Klängen.	You hadn’t kept your last recording yet. It’s now with your sounds as “{0}”.
+Aufnahme	Recording
+Da ist etwas schiefgegangen, und {0} muss schließen. Öffne es einfach noch einmal.	Something went wrong, and {0} has to close. Just open it again.

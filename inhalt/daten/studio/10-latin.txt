@@ -1,0 +1,279 @@
+paket|Latin|ph-sun-fill|#FF7A45|100|Heimweh|Hüfte locker, Clave im Kopf, Limo in der Hand.
+
+# Alles richtet sich nach der Clave 3-2 (Schläge 0, 3, 6, 10, 12). Familie: Hüfte warm (karg), Salsa im Flur (normal), Ganz große Fiesta (voll)
+beat|Hüfte warm|Pop-Schlagzeug
+  36:X.....x.X.....x.
+  37:X..X..X...X.X...
+  42:x.x.x.x.x.x.x.x.
+beat|Salsa im Flur|Pop-Schlagzeug
+  36:...x..X....x..X....x..X....x..X.
+  65:X.xX.xX.x.XxX.x.X.xX.xX.x.XxX.xx
+  56:X...o...X...o...X...o...X...o...
+beat|Bossa auf dem Balkon|Besen-Schlagzeug
+  36:o..xo..xo..xo..xo..xo..xo..xo..x
+  37:X..X..X...X..X..X..X..X...X..X..
+  42:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxo
+beat|Samba im Bus|Pop-Schlagzeug
+  36:o..xX..xo..xX..xo..xX..xo..xX..x
+  38:x.xXx.X.xXx.X.xxx.xXx.X.xX.xX.Xx
+  70:oxxoxxoxoxxoxxoxoxxoxxoxoxxoxxox
+beat|Dicke Hose tanzt|Hip-Hop-Maschine
+  36:X...X...X...X...X...X...X...X...
+  38:...X..X....X..X....X..X....X..Xx
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.xxxx
+beat|Cha und noch mal Cha|Pop-Schlagzeug
+  36:X.......X.......
+  56:X...X...X...X...
+  37:....x.......x...
+  73:o.......o.......
+  42:....o.xx....o.xx
+  48:............x.x.
+beat|Cumbia ums Eck|Pop-Schlagzeug
+  36:X.......X......xX.......X...x...
+  37:....X.......X.......X.......X.x.
+  70:o.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xx
+  63:......x.......oo......x....o..oo
+beat|Ganz große Fiesta|Pop-Schlagzeug
+  49:X...............................................................
+  36:X..x..X.X..x..X.X..x..X.X..x..X.X..x..X.X..x..X.X..x..X.X..xX.X.
+  65:X.xX.xX.x.XxX.x.X.xX.xX.x.XxX.x.X.xX.xX.x.XxX.x.X.xX.xX.x.XxXxXX
+  38:....X.......X.......X.......X..x....X.......X.......X..x....X.X.
+  70:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxx
+  56:X...o...X...o...X...o...X...o...X...o...X...o...X...o...X...o...
+
+perk|Clave, bitte|Pop-Schlagzeug
+  75:X..X..X...X.X...
+perk|Conga mit Bauch|Pop-Schlagzeug
+  62:x.X..x..x.X..x..
+  63:......oo......oX
+  64:....x.......x...
+perk|Bongo plappert|Pop-Schlagzeug
+  60:X.xxX.x.X.xxX.x.X.xxX.x.X.xxX...
+  61:.......o.......o.......o......Xo
+perk|Kratzgurke|Pop-Schlagzeug
+  74:o.......o.......
+  73:....x.x.....x.x.
+perk|Agogo macht Agogo|Pop-Schlagzeug
+  67:X.x.....X..x....
+  68:....X.X......X.x
+
+fill|Timbales drehen durch|Pop-Schlagzeug
+  65:X.xXxxX.xX......
+  66:..........X.XxXX
+  36:X.......X.......
+fill|Einmal auf den Tisch|Pop-Schlagzeug
+  36:X..X..X...X.X...
+  38:X..X..X...X.X...
+  49:............X...
+fill|Conga-Wasserfall|Pop-Schlagzeug
+  62:XxXx............
+  63:....XxXx....X.X.
+  64:........XxXx.X.X
+  36:X.......X.......
+fill|Pfeffer in die Suppe|Pop-Schlagzeug
+  36:X.....X.X.......
+  38:x.xXx.Xx.xXxXXXX
+  56:X...X...X.......
+fill|Hut in die Luft|Pop-Schlagzeug
+  65:XxX.............
+  36:....X.......X...
+  38:....X.......X...
+  49:....X.......X...
+
+# Bass. Ruhig: Bossa-Bauch. Treibend: Kommt zu früh, Tanzt auf Achteln
+bass|Bossa-Bauch|E-Bass
+  C2-3! C2-1? G1-3 G1-1? C2-3! C2-1? G1-3 B1-1?
+bass|Kommt zu früh|E-Bass
+  C2-3! G1-3 .-2 C2-3! G1-3 .-2
+bass|Drei Schritte vor|E-Bass
+  C2-3! E2-3 G1-2 C2-3! E2-3 D2-2?
+bass|Dicker Mond|Synth-Bass
+  C2-3! C2-3 G1-2 C2-3! C2-3 E2-2
+bass|Cumbia-Schaukel|E-Bass
+  C2-4! .-2 E2-2 G1-4! .-2 B1-2?
+bass|Tanzt auf Achteln|Synth-Bass
+  C2-2! .-1 C2-1? E2-2 G2-2! .-2 G2-2 E2-2 D2-2
+bass|Kleiner Umweg|E-Bass
+  C2-3! E2-1 .-2 G1-2 C2-2! .-2 B1-2 G1-2 C2-3! E2-1 .-2 G1-2 A1-2 B1-2 C2-3! .-1
+
+# Akkorde. Rhythmus: Klavier hat Hummeln, Bossa-Finger. Fläche: Warme Abendluft
+akkorde|Klavier hat Hummeln|Klavier
+  C4+C5-1! E4-1? G4-1 C4+C5-1! .-1 G4-1? E4+E5-1! .-1 G4-1? C4+C5-1 E4+E5-1! .-1 C4+C5-1! G4-1? E4-1 G4-1?
+akkorde|Montuno für Mutige|Flügel
+  E4+E5-1! G4-1? C5-1 E4+E5-1! .-1 C5-1? G4+G5-1! C5-1? .-1 E4+E5-1 C5-1? E4+E5-1! .-1 C4+C5-1! G4-1? C5-1 E4+E5-1! G4-1? C5-1 E4+E5-1! .-1 C5-1? G4+G5-1! C5-1? .-1 E4+E5-1 C4+C5-2! .-1 G4-1 C4+C5-1! .-1
+akkorde|Bossa-Finger|Gitarre
+  E4+G4+B4-2! .-1 E4+G4+B4-1? .-2 G3+E4+B4-2! .-2 E4+G4+B4-1! .-1 .-1 E4+G4+B4-2? .-1
+akkorde|Schrammel mit Sonne|Lagerfeuer-Gitarre
+  C3+G3+C4+E4-2 .-1 G3+C4+E4-1? G3+C4+E4-1! G3+C4+E4-1? .-1 G3+C4+E4-1? C3+G3+C4+E4-2 G3+C4+E4-1? G3+C4+E4-1! .-1 G3+C4+E4-1? G3+C4+E4-1 G3+C4+E4-1?
+akkorde|Warme Abendluft|Streichorchester
+  E4+G4+C5-16? G4+C5+E5-16?
+akkorde|Blech auf Zuruf|Trompete
+  .-3 E4+G4+C5-1 .-2 E4+G4+C5-2! .-8 .-3 E4+G4+C5-1? .-2 G4+C5+E5-1! .-1 .-2 G4+C5+E5-4 .-2
+akkorde|Ziehharmonika flirtet|Akkordeon
+  .-2 E4+G4+C5-1! E4+G4+C5-1? .-2 E4+G4+C5-2! .-2 E4+G4+C5-1! E4+G4+C5-1? .-2 E4+G4+C5-2!
+akkorde|Holz tanzt Cumbia|Xylophon
+  C5-2! .-2 G4-1 C5-1 E5-2! .-2 G4-2 E5-1 C5-1 G4-2
+akkorde|Fertig mit Tanzen|Flügel
+  C3+G3+C4+E4+G4-12! .-4
+
+# Melodien über F G Em Am. Paar: Kommst du tanzen? / Na gut, ein Lied. Refrain: Trompete vom Balkon plus Zweiter Balkon (tiefere Stimme)
+melodie|Kommst du tanzen?|Klarinette
+  A4-2 C5-2 F5-3! E5-1 C5-3 .-5 B4-2 D5-2 G5-3! F5-1 D5-3 .-5 G4-2 B4-2 E5-3! D5-1 B4-3 .-5 A4-2 C5-2 E5-7! .-5
+melodie|Na gut, ein Lied|Klarinette
+  F5-2 E5-2 C5-3! A4-1 C5-3 .-5 G5-2 F5-2 D5-3! B4-1 D5-3 .-5 G5-2 E5-2 B4-3! G4-1 B4-3 .-5 C5-2 B4-2 A4-7! .-5
+melodie|Trompete vom Balkon|Trompete
+  C5-3! C5-3 A4-2 F5-6! .-2 D5-3! D5-3 B4-2 G5-6! .-2 E5-3! E5-3 G5-2 B5-4! G5-2 E5-2 A5-3! G5-3 E5-2 A4-6! .-2
+melodie|Zweiter Balkon|Trompete
+  A4-3! A4-3 F4-2 C5-6! .-2 B4-3! B4-3 G4-2 D5-6! .-2 B4-3! B4-3 E5-2 G5-4! E5-2 B4-2 C5-3! B4-3 A4-2 E4-6! .-2
+melodie|Flöte hat Fieber|Querflöte
+  F5-1! A5-1 F5-1 C5-1 .-1 F5-1 A5-2! G5-1 F5-1 C5-2 .-4 G5-1! B5-1 G5-1 D5-1 .-1 G5-1 B5-2! A5-1 G5-1 D5-2 .-4 G5-1! B5-1 G5-1 E5-1 .-1 G5-1 B5-2! A5-1 G5-1 E5-2 .-4 A5-2! E5-2 C5-2 E5-2 A5-4! .-4
+melodie|Heimlich im Hof|Gitarre
+  A4-1! C5-1 F5-2 E5-1 C5-1 A4-2 C5-6 .-2 B4-1! D5-1 G5-2 F5-1 D5-1 B4-2 D5-6 .-2 B4-1! E5-1 G5-2 E5-1 D5-1 B4-2 G4-6 .-2 A4-1! C5-1 E5-2 D5-1 C5-1 B4-2 A4-6 .-2
+melodie|Saxophon bleibt noch|Saxophon
+  F4-2 A4-2 C5-6! A4-2 .-4 G4-2 B4-2 D5-6! B4-2 .-4 E5-6! D5-2 B4-4 G4-4 A4-3! B4-1 C5-2 B4-2 A4-6 .-2
+melodie|Holzkopf mit Rhythmus|Xylophon
+  F5-1! .-1 C5-1 F5-1 .-2 A5-2! .-2 F5-1 A5-1 C6-2! .-2 G5-1! .-1 D5-1 G5-1 .-2 B5-2! .-2 G5-1 B5-1 D6-2! .-2 G5-1! .-1 E5-1 G5-1 .-2 B5-2! .-2 G5-1 E5-1 B4-2! .-2 A5-1! .-1 E5-1 A5-1 .-2 C6-2! .-2 B5-1 G5-1 A5-2! .-2
+melodie|Alle rufen Hey|Chor
+  A4-1! .-2 A4-1! .-2 C5-4! .-6 B4-1! .-2 B4-1! .-2 D5-4! .-6 B4-1! .-2 B4-1! .-2 E5-4! .-6 C5-1! .-2 C5-1! .-2 A4-3! .-1 A4-4! .-2
+
+effekt|Trillerpfeife|trillerpfeife.wav
+effekt|Hey auf dem Platz|hey.wav
+effekt|Ei-ei-ei|ei-ei-ei.wav
+effekt|Schellenlauf|schellenanlauf.wav|4
+effekt|Regenmacher|regenmacher.wav
+effekt|Klimperkette|glitzerkette.wav
+effekt|Trommelanlauf|trommelanlauf.wav|4
+effekt|Ratschgurke|ratschgurke.wav
+effekt|Bläserruf|blaeserruf.wav
+effekt|Papagei|papagei.wav
+effekt|Quietschtrommel|quietschtrommel.wav
+
+# Nachschlag, weiter auf der Clave 3-2. Familie: Barfuß auf Fliesen (leise), Drei plus drei plus zwei (normal), Straße gesperrt (voll)
+beat|Barfuß auf Fliesen|Besen-Schlagzeug
+  36:X.....x.X.......
+  38:x..xx..x.xx.x.xx
+  51:X..xX.x.X..xX.x.
+beat|Drei plus drei zwei|Pop-Schlagzeug
+  36:X..X..X.X..X..X.X..X..X.X..X..X.
+  39:...X..X....X..X....X..X....X.XX.
+  82:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Songo, so ungefähr|Pop-Schlagzeug
+  36:...X..X....X..X....X..X....X..X.
+  38:..x....xX..x.x....x....xX.x..xX.
+  42:x...x...x...x...x...x...x...x...
+  56:X.X.X.XX.X.X.XX.X.X.X.XX.X.X.XX.
+beat|Merengue im Flur|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X.X.
+  64:..xX..xX..xX.XXX..xX..xX..xXXXXX
+  73:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xx
+beat|Sambareihe im Hof|Pop-Schlagzeug
+  36:x...X...x...X..xx...X...x...X..xx...X...x...X..xx...X...X.X.X...
+  67:X.X..X.X.X.X..X.X.X..X.X.X.X..X.X.X..X.X.X.X..X.X.X..X.X.X......
+  38:X..Xx.X.Xx.X.xX.X..Xx.X.Xx.X.xXxX..Xx.X.Xx.X.xX.X..Xx.X.XxXxXXXX
+  54:x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.
+beat|Limettenhaus|Disco-Maschine
+  36:X...X...X...X...X...X...X...X..x
+  39:....X.......X.......X.......X...
+  46:..X...X...X...X...X...X...X...X.
+  76:X..X..X...X.X...X..X..X...X.X.X.
+beat|Rumba nach dem Essen|Pop-Schlagzeug
+  36:X.....X.....X...X.....X.....X...
+  37:x..x..X...x.X...x..x..X...x.X.x.
+  62:....x...X.....xx....x...X...x.X.
+  70:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Straße gesperrt|Pop-Schlagzeug
+  49:X...............................X...............................
+  36:X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X.X.X...
+  38:..xX..X..xxX..X...xX..X..xxX.XX...xX..X..xxX..X...xX..XxXxXxXXXX
+  56:X...X.x.X...X.x.X...X.x.X...X.x.X...X.x.X...X.x.X...X.x.X...X.x.
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  70:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+perk|Kürbis aus der Küche|Pop-Schlagzeug
+  69:X..xX.x.X..xX.xx
+  75:..X.....X..X....
+perk|Tumbao mit Tuba-Bauch|Pop-Schlagzeug
+  62:x.xxX.x.x.xx....
+  63:............XX..
+  64:..............XX
+perk|Glocke und Gegenrede|Pop-Schlagzeug
+  56:X...X.X.X..X.X..X...X.X.X..X.XX.
+  67:..x......x....x...x......x......
+perk|Rasselchor|Pop-Schlagzeug
+  70:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xx
+  82:..X...X...X...X...X...X...X.X.X.
+  85:X..X..X.................X.X.X...
+
+fill|Bongos auf Kaffee|Pop-Schlagzeug
+  60:XxXxXxXx........
+  61:........XxXxX...
+  36:X...X...X...X...
+  65:............XxXX
+fill|Schulterwurf|Pop-Schlagzeug
+  65:X..X..X.........
+  66:.........X..X...
+  38:..............XX
+  36:X..X..X..X..X...
+fill|Kiste, Kiste, Glocke|Pop-Schlagzeug
+  36:X.X.....X.X.....
+  38:....X.xX....X...
+  56:..............XX
+fill|Samba-Vollbremsung|Pop-Schlagzeug
+  38:XxXxXxXxX.X.X...
+  36:X...X...X.X.X...
+  78:............X...
+
+bass|Tumbao mit Pause|Synth-Bass
+  .-3 G2-3! C3-6 .-2 C3-2 .-3 G2-3! C3-4 .-2 B2-2 C3-2
+bass|Bass im Leinenhemd|E-Bass
+  C2-3! G1-1? .-2 G1-2 C2-4! E2-2 D2-2?
+bass|Zwei Füße, ein Bass|E-Bass
+  C2-2! .-2 G1-2! .-2 C2-2! .-2 G1-2! B1-2?
+bass|Rollt übers Pflaster|Synth-Bass
+  C2-1! C2-1? .-1 C2-2! .-1 G2-2! C2-1! C2-1? .-1 E2-2! .-1 D2-2
+bass|Fährt Schlangenlinien|Synth-Bass
+  C2-3! E2-3 G2-2 A2-3! G2-3 E2-2 C2-3! E2-3 G2-2 C3-3! A2-3 G2-2 C2-3! D2-3 E2-2 G2-3! E2-3 D2-2 C2-3! C2-3 G2-2 E2-2! D2-2 C2-2 .-2
+bass|Siesta|E-Bass
+  C2-8! .-6 G1-2? C2-6! .-2 E2-4 D2-4?
+
+akkorde|Klavier im Kreisel|Klavier
+  G4+C5-1! E4-1? G4+C5-1 .-1 E4+G4-1! C4-1? E4+G4-1 .-1 G4+C5-1! E4-1? .-1 G4+C5-1! E5-2! C5-1 G4-1
+akkorde|Nylon und Mückenspray|Gitarre
+  C3-2! E4+G4-1 C4-1? G3-1 E4+G4-2! C4-1? C3-2! E4+G4-1 C4-1? G3-1 E4+G4-1! C4-1 G3-1?
+akkorde|Bläser haben Hunger|Synth-Bläser
+  E4+G4+C5-1! .-2 E4+G4+C5-1! .-2 G4+C5+E5-2! .-8 .-10 E4+G4+C5-1! .-1 G4+C5+E5-3! .-1
+akkorde|Geigen in Hängematten|Streichorchester
+  E4+G4-6 G4+C5-6 E4+G4-4? G4+C5-6 C5+E5-6 G4+C5-4?
+akkorde|Ukulele klaut Limetten|Ukulele
+  G4+C5+E5-1! .-1 G4+C5+E5-1? G4+C5+E5-1! .-1 G4+C5+E5-1? G4+C5+E5-1! .-1 G4+C5+E5-1! .-1 G4+C5+E5-1? G4+C5+E5-1! .-1 G4+C5+E5-1! G4+C5+E5-1? .-1
+akkorde|Tonne am Hafen|Karibische Steel Drums
+  C5+E5-1! .-2 C5+E5-1 .-2 G4+C5-2! .-2 C5+E5-1! .-1 G4+C5-2 .-2
+akkorde|E-Piano um Mitternacht|80er E-Piano
+  C3+E4+G4+B4-3! E4+G4+B4-3 .-10 C3+E4+G4+B4-3! E4+G4+B4-3 .-4 D5+G4-4? .-2
+
+# Paar: Schuhe aus, los! / Schuhe an, nein. Refrain: Der ganze Block singt
+melodie|Schuhe aus, los!|Trompete
+  F5-1! F5-1 .-1 C5-2 .-1 A4-2! C5-2 .-6 G5-1! G5-1 .-1 D5-2 .-1 B4-2! D5-2 .-6 G5-1! G5-1 .-1 E5-2 .-1 B4-2! E5-2 .-6 A5-1! A5-1 .-1 E5-2 .-1 C5-2! A4-2 .-6
+melodie|Schuhe an, nein|Klarinette
+  .-8 A4-1 C5-1 F5-2! E5-1 C5-1 A4-2 .-8 B4-1 D5-1 G5-2! D5-1 C5-1 B4-2 .-8 B4-1 D5-1 E5-2! D5-1 B4-1 G4-2 .-8 C5-1 D5-1 E5-2! C5-1 A4-3
+melodie|Der ganze Block singt|Chor
+  C5-3! C5-3 D5-2 C5-6! .-2 D5-3! D5-3 E5-2 D5-6! .-2 E5-3! E5-3 G5-2 E5-6! .-2 E5-3! D5-3 C5-2 A4-6! .-2
+melodie|Akkordeon ohne Eile|Akkordeon
+  A4-6! C5-2 F5-6 .-2 G5-4! F5-2 D5-2 B4-6 .-2 B4-6! D5-2 E5-6 .-2 C5-4! E5-2 C5-2 A4-6 .-2
+melodie|Mango auf der Mauer|Kalimba
+  F5-1! C5-1 .-1 A5-1! .-1 F5-1 C5-2 F5-2! A5-2 .-4 G5-1! D5-1 .-1 B5-1! .-1 G5-1 D5-2 G5-2! B5-2 .-4 G5-1! E5-1 .-1 B5-1! .-1 G5-1 E5-2 B4-2! E5-2 .-4 A5-1! E5-1 .-1 C6-1! .-1 A5-1 E5-2 C5-2! A4-2 .-4
+melodie|Flirt mit zwei Saiten|Gitarre
+  A4+C5-3! A4+C5-1 C5+F5-4! .-8 B4+D5-3! B4+D5-1 D5+G5-4! .-8 G4+B4-3! B4+D5-1 D5+G5-4! .-4 B4+D5-2 G4+B4-2 A4+C5-3! C5+E5-3 A4+C5-6! .-4
+
+effekt|Ay von nebenan|ay-ruf.wav
+effekt|Bläserdach fällt|blaeser-dach.wav
+effekt|Timbales-Salve|timbales-salve.wav
+effekt|Klavier rutscht aus|klavier-rutscher.wav
+effekt|Kiste mit Muscheln|muschelkiste.wav
+effekt|Laa auf der Treppe|laa-chor.wav
+effekt|Gitarre wirbelt|gitarrenwirbel.wav
+effekt|Congas rückwärts|conga-rueckwaerts.wav
+effekt|Limo zischt|limo.wav
+effekt|Bass rutscht rein|bassrutscher.wav
+
+# aufbau: 1|Hüfte warm|4;1|Bossa-Finger|4;3|Bossa-Bauch|2;5|Salsa im Flur|7;12|Conga-Wasserfall|1;5|Kommt zu früh|8;5|Klavier hat Hummeln|8;5|Kommst du tanzen?|4;9|Na gut, ein Lied|4;13|Ganz große Fiesta|8;13|Drei Schritte vor|8;13|Klavier hat Hummeln|8;13|Trompete vom Balkon|8;17|Zweiter Balkon|4;17|Conga mit Bauch|4;21|Bossa auf dem Balkon|3;24|Timbales drehen durch|1;21|Bossa-Bauch|4;21|Warme Abendluft|4;21|Heimlich im Hof|4;25|Ganz große Fiesta|7;25|Tanzt auf Achteln|7;25|Montuno für Mutige|7;25|Trompete vom Balkon|4;25|Zweiter Balkon|4;29|Alle rufen Hey|3;29|Flöte hat Fieber|3;25|Agogo macht Agogo|7;32|Hut in die Luft|1;32|Fertig mit Tanzen|1

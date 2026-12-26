@@ -1,0 +1,513 @@
+# Liedtitel und Ordnernamen: Deutsch<TAB>Englisch. Schlüssel ist der Dateiname ohne .mid.
+# Ordner
+Zum Anfangen	Getting Started
+Von der Küste	From the Coast
+Extra	Extra
+Mittel	Intermediate
+Schwerer	Harder
+Erste Klavierstücke	First Piano Pieces
+Große Komponisten	Great Composers
+Erste Schritte	First Steps
+Aus aller Welt	Around the World
+Weihnachten und Winter	Christmas and Winter
+Blues, Boogie und Pop	Blues, Boogie and Pop
+Arbeiterlieder	Workers’ Songs
+# 8 Erste Schritte, ohne Nummer, so wie das Programm die Titel anzeigt
+Das mittlere C	Middle C
+Zwei Nachbarn	Two Neighbours
+Drei Stufen zum Deich	Three Steps up the Sea Wall
+Fünf Finger gehen spazieren	Five Fingers Go for a Walk
+Guten Morgen, linke Hand	Good Morning, Left Hand
+Frage und Antwort	Call and Response
+Der erste Dreiklang	The First Triad
+Drei Akkorde reichen	Three Chords Will Do
+Beide Hände, ganz langsam	Both Hands, Very Slowly
+Ein Walzer zu zweit	A Waltz for Two
+Die erste schwarze Taste	The First Black Key
+Das kleine Konzert	The Little Concert
+# 1 Zum Anfangen
+Alle Vögel sind schon da	Alle Vögel sind schon da (All the Birds Are Back)
+Alle meine Entchen	Alle meine Entchen (All My Ducklings)
+Backe, backe Kuchen	Backe, backe Kuchen (Bake, Bake a Cake)
+Bruder Jakob	Frère Jacques
+Der Kuckuck und der Esel	The Cuckoo and the Donkey
+Der Mai ist gekommen	Der Mai ist gekommen (May Has Come)
+Dornröschen war ein schönes Kind	Dornröschen (Sleeping Beauty)
+Ein Männlein steht im Walde	There Stands a Little Man
+Ein Vogel wollte Hochzeit machen	The Birds’ Wedding
+Es klappert die Mühle am rauschenden Bach	Es klappert die Mühle (The Clattering Mill)
+Freude, schöner Götterfunken	Ode to Joy
+Go Tell Aunt Rhody	Go Tell Aunt Rhody
+Grün, grün, grün sind alle meine Kleider	Grün, grün, grün (Green Are All My Clothes)
+Hopp, hopp, hopp	Hopp, hopp, hopp (Trot, Little Horse)
+Hänschen klein	Hänschen klein (Little Hans)
+Häschen in der Grube	Häschen in der Grube (Little Hare)
+Kuckuck, Kuckuck, ruft’s aus dem Wald	Kuckuck, Kuckuck (Cuckoo in the Wood)
+Lasst uns froh und munter sein	Lasst uns froh und munter sein (Let’s Be Merry)
+Laurentia, liebe Laurentia mein	Laurentia, liebe Laurentia mein
+Mary Had a Little Lamb	Mary Had a Little Lamb
+Morgen kommt der Weihnachtsmann	Father Christmas Comes Tomorrow
+Old MacDonald	Old MacDonald
+Ringel, Ringel, Reihe	Ringel, Ringel, Reihe (Ring Dance)
+Schlaf, Kindlein, schlaf	Sleep, Baby, Sleep
+Schneeflöckchen, Weißröckchen	Schneeflöckchen (Little Snowflake)
+Summ, summ, summ	Summ, summ, summ (Buzz, Buzz, Buzz)
+Taler, Taler, du musst wandern	Taler, Taler (The Wandering Coin)
+This Old Man	This Old Man
+Zum Tanze, da geht ein Mädel	Zum Tanze, da geht ein Mädel (To the Dance)
+# 2 Von der Küste
+Blow the Man Down	Blow the Man Down
+Dat du min Leevsten büst	Dat du min Leevsten büst
+Drunken Sailor	Drunken Sailor
+Hamborger Veermaster	Hamborger Veermaster
+Haul Away, Joe	Haul Away, Joe
+Ich geh mit meiner Laterne	Ich geh mit meiner Laterne (My Lantern and I)
+Jan Hinnerk	Jan Hinnerk
+Laterne, Laterne	Laterne, Laterne (Lantern, Lantern)
+Leave Her, Johnny	Leave Her, Johnny
+Lütt Matten de Has	Lütt Matten de Has (Little Martin Hare)
+Rio Grande	Rio Grande
+Rolling Home	Rolling Home
+Santy Anna	Santy Anna
+Skye Boat Song	Skye Boat Song
+Sloop John B	Sloop John B
+Spanish Ladies	Spanish Ladies
+Tom’s Gone to Hilo	Tom’s Gone to Hilo
+# 3 Extra
+Abspann, alle bleiben sitzen	End Credits, Everyone Stay Seated
+Auflaufend Wasser	Incoming Tide
+Das alte Karussell	The Old Merry-Go-Round
+Der letzte Zug von Gleis 3	Last Train from Platform 3
+Der müde Wattwurm	The Tired Lugworm
+Die erste Flocke	The First Snowflake
+Ebbe	Ebb Tide
+Eine Kerze mehr	One More Candle
+Erste Liebe, letzte Reihe	First Love, Back Row
+Für dich	For You
+Geisterhaus mit Meerblick	Haunted House with Sea View
+Hexenflug	Witch’s Flight
+Im Keller war nichts	Nothing in the Cellar
+Kleiner Sturm	Little Storm
+Kluntjewalzer	Kluntje Waltz
+Mondlandung, bitte leise	Moon Landing, Quiet Please
+Nachts am Leuchtturm	Night at the Lighthouse
+Nur noch eine Seite	Just One More Page
+Onnos Morgenflug	Onno’s Morning Flight
+Papierdrachen	Paper Kite
+Pusteblume	Dandelion Clock
+Regen am Fenster	Rain on the Window
+Roadtrip mit Dackel	Road Trip with Dachshund
+Schaf im Galopp	Galloping Sheep
+Schnee auf dem Watt	Snow on the Mudflats
+Sommernacht	Summer Night
+Sonntag, kurz nach zehn	Sunday, Just After Ten
+Tauchgang bei den Quallen	Diving with Jellyfish
+Teestunde	Teatime
+Verfolgungsjagd überm Deich	Chase across the Sea Wall
+Wendeltreppe	Spiral Staircase
+Zauberschule, erster Tag	Magic School, First Day
+# 4 Mittel
+Alla Hornpipe (Wassermusik)	Alla Hornpipe (Water Music)
+Allegretto (7. Sinfonie, Beethoven)	Allegretto (Symphony No. 7, Beethoven)
+Amazing Grace	Amazing Grace
+An der schönen blauen Donau	The Blue Danube
+Barcarole (Offenbach)	Barcarolle (Offenbach)
+Bunt sind schon die Wälder	Bunt sind schon die Wälder (Autumn Colours)
+Burgmüller - Etüde 16 - Zärtliche Klage	Burgmüller - Study 16 - Gentle Complaint
+Burgmüller - Etüde 17 - Plappermäulchen	Burgmüller - Study 17 - The Chatterbox
+Burgmüller - Etüde 18 - Unruhe	Burgmüller - Study 18 - Restlessness
+Cellolied (Etüde für die linke Hand)	Cello Song (Study for the Left Hand)
+Das Uhrwerk im Turm (Etüde für zwei Launen)	Clockwork in the Tower (Study in Two Moods)
+Der Frühling (Vivaldi)	Spring (Vivaldi)
+Der Mond ist aufgegangen	The Moon Has Risen
+Der Vogelfänger bin ich ja	The Birdcatcher’s Song (Mozart)
+Der Wecker meint es ernst	The Alarm Clock Means It
+Der Winter ist vergangen	Der Winter ist vergangen (Winter Is Over)
+Der Winter, Largo (Vivaldi)	Winter, Largo (Vivaldi)
+Die Forelle (Schubert)	The Trout (Schubert)
+Die Gedanken sind frei	Die Gedanken sind frei (Thoughts Are Free)
+Die Katze auf den Tasten (Etüde in Halbtönen)	The Cat on the Keys (Study in Semitones)
+Eine Minute vor zwölf	One Minute to Midnight
+Eine kleine Nachtmusik (Allegro)	Eine kleine Nachtmusik (Allegro)
+Feuer unter den Absätzen	Fire under the Heels
+Guten Abend, gut’ Nacht	Brahms’s Lullaby
+Habanera (Carmen)	Habanera (Carmen)
+Happy Birthday	Happy Birthday
+Hejo, spann den Wagen an	Hey Ho, Nobody Home
+In der Halle des Bergkönigs (Grieg)	In the Hall of the Mountain King (Grieg)
+Jingle Bells	Jingle Bells
+Kein schöner Land in dieser Zeit	Kein schöner Land (No Fairer Land)
+Komm, lieber Mai, und mache (Mozart)	Longing for Spring (Mozart)
+La donna è mobile (Rigoletto)	La donna è mobile (Rigoletto)
+Largo (Aus der Neuen Welt)	Largo (From the New World)
+Lascia ch’io pianga (Händel)	Lascia ch’io pianga (Handel)
+Leise rieselt der Schnee	Softly Falls the Snow
+Letzte Stunde vor den Ferien	Last Lesson before the Holidays
+Letzter Tango im Hafencafé	Last Tango at the Harbour Café
+Marsch des Prinzen von Dänemark (Clarke)	Prince of Denmark’s March (Clarke)
+Morgenstimmung (Peer Gynt)	Morning Mood (Peer Gynt)
+Musette D-Dur (Bachs Notenbüchlein)	Musette in D major (Bach’s Notebook)
+Nebel überm Moor (Etüde im Weiterreichen)	Mist over the Moor (Study in Passing the Tune)
+Nun will der Lenz uns grüßen	Nun will der Lenz uns grüßen (Spring’s Greeting)
+O Tannenbaum	O Christmas Tree
+Sarabande (Händel)	Sarabande (Handel)
+Schwanensee (Thema)	Swan Lake (Theme)
+Solvejgs Lied (Peer Gynt)	Solveig’s Song (Peer Gynt)
+Stille Nacht	Silent Night
+Te Deum, Prélude (Charpentier)	Te Deum, Prelude (Charpentier)
+Weißt du, wie viel Sternlein stehen	Do You Know How Many Stars
+When the Saints Go Marching In	When the Saints Go Marching In
+Zugvögel (Etüde für den Daumen)	Migrating Birds (Study for the Thumb)
+Zwei Schwalben (Etüde in Terzen)	Two Swallows (Study in Thirds)
+Zählen bis zum Donner	Counting to the Thunder
+# 5 Schwerer
+Air (Bach)	Air (Bach)
+Anitras Tanz (Peer Gynt)	Anitra’s Dance (Peer Gynt)
+Blumenwalzer (Der Nussknacker)	Waltz of the Flowers (The Nutcracker)
+Cancan (Offenbach)	Cancan (Offenbach)
+Csárdás um Mitternacht	Csárdás at Midnight
+Das Mädchen mit den flachsblonden Haaren (Debussy)	The Girl with the Flaxen Hair (Debussy)
+Die Moldau (Smetana)	The Moldau (Smetana)
+Fantasie d-Moll (Mozart)	Fantasia in D minor (Mozart)
+Für Elise (Thema)	Für Elise (Theme)
+Greensleeves	Greensleeves
+Halleluja (Der Messias)	Hallelujah (Messiah)
+Humoreske (Dvořák)	Humoresque (Dvořák)
+Jesu bleibet meine Freude (Bach)	Jesu, Joy of Man’s Desiring (Bach)
+Kanon (Pachelbel)	Canon (Pachelbel)
+Liebestraum Nr. 3 (Liszt)	Liebestraum No. 3 (Liszt)
+Menuett (Boccherini)	Minuet (Boccherini)
+Polarlicht über dem Deich	Northern Lights over the Sea Wall
+Prélude cis-Moll (Rachmaninow)	Prelude in C♯ minor (Rachmaninoff)
+Radetzky-Marsch	Radetzky March
+Rondeau (Purcell)	Rondeau (Purcell)
+Ständchen (Schubert)	Serenade (Schubert)
+Ungarischer Tanz Nr. 5 (Brahms)	Hungarian Dance No. 5 (Brahms)
+Viel zu viel E	E, Over and Over
+Walzer a-Moll (Chopin)	Waltz in A minor (Chopin)
+Zehntausend Stare	Ten Thousand Starlings
+# 6 Erste Klavierstücke
+Bach (Notenbüchlein) - Menuett B-Dur (BWV Anh. 118)	Bach (Notebook) - Minuet in B♭ major (BWV Anh. 118)
+Bach (Notenbüchlein) - Menuett G-Dur (BWV Anh. 116)	Bach (Notebook) - Minuet in G major (BWV Anh. 116)
+Bach (Notenbüchlein) - Menuett a-Moll (BWV Anh. 120)	Bach (Notebook) - Minuet in A minor (BWV Anh. 120)
+Behr - Im Mai	Behr - In May
+Beyer - Übung Nr. 10	Beyer - Exercise No. 10
+Beyer - Übung Nr. 38	Beyer - Exercise No. 38
+Gurlitt - Allegretto a-Moll op. 82	Gurlitt - Allegretto in A minor, Op. 82
+Petzold - Menuett G-Dur (BWV Anh. 114)	Petzold - Minuet in G major (BWV Anh. 114)
+Petzold - Menuett g-Moll (BWV Anh. 115)	Petzold - Minuet in G minor (BWV Anh. 115)
+Schumann - Jugendalbum 01, Melodie	Schumann - Album for the Young 01, Melody
+Schumann - Jugendalbum 02, Soldatenmarsch	Schumann - Album for the Young 02, Soldiers’ March
+Schumann - Jugendalbum 03, Trällerliedchen	Schumann - Album for the Young 03, Humming Song
+Schumann - Jugendalbum 05, Stückchen	Schumann - Album for the Young 05, Little Piece
+Schumann - Jugendalbum 08, Wilder Reiter	Schumann - Album for the Young 08, The Wild Horseman
+Schweden - Volkstanz Nr. 1	Sweden - Folk Dance No. 1
+Schweden - Volkstanz Nr. 3	Sweden - Folk Dance No. 3
+Smallwood - Die Glockenblume	Smallwood - The Harebell
+Streabbog - Karussell-Walzer	Streabbog - Merry-Go-Round Waltz
+Tschaikowski - Begräbnis der Puppe	Tchaikovsky - The Doll’s Funeral
+Tschaikowski - Der Leierkastenmann singt	Tchaikovsky - The Organ Grinder Sings
+Tschaikowski - Deutsches Liedchen	Tchaikovsky - German Song
+Tschaikowski - Die kranke Puppe	Tchaikovsky - The Sick Doll
+Tschaikowski - Italienisches Liedchen	Tchaikovsky - Italian Song
+# 7 Große Komponisten
+Bach - Invention 13 a-Moll	Bach - Invention No. 13 in A minor
+Bach - Invention 4 d-Moll	Bach - Invention No. 4 in D minor
+Bach - Invention 8 F-Dur	Bach - Invention No. 8 in F major
+Bach - Kleines Präludium d-Moll (BWV 926)	Bach - Little Prelude in D minor (BWV 926)
+Bach - Präludium C-Dur (BWV 846)	Bach - Prelude in C major (BWV 846)
+Beethoven - Für Elise	Beethoven - Für Elise
+Beethoven - Menuett Es-Dur (WoO 82)	Beethoven - Minuet in E♭ major (WoO 82)
+Beethoven - Mondscheinsonate, 1. Satz	Beethoven - Moonlight Sonata, 1st Movement
+Beethoven - Pathétique, 2. Satz	Beethoven - Pathétique, 2nd Movement
+Beethoven - Sonate G-Dur op. 49 Nr. 2, 1. Satz	Beethoven - Sonata in G major, Op. 49 No. 2, 1st Movement
+Beethoven - Sonate G-Dur op. 49 Nr. 2, Menuett	Beethoven - Sonata in G major, Op. 49 No. 2, Minuet
+Brahms - Walzer op. 39 Nr. 15	Brahms - Waltz, Op. 39 No. 15
+Burgmüller - Etüde 01 - Aufrichtigkeit	Burgmüller - Study 01 - Candour
+Burgmüller - Etüde 02 - Arabeske	Burgmüller - Study 02 - Arabesque
+Burgmüller - Etüde 03 - Pastorale	Burgmüller - Study 03 - Pastorale
+Burgmüller - Etüde 04 - Kleine Gesellschaft	Burgmüller - Study 04 - A Little Gathering
+Burgmüller - Etüde 05 - Unschuld	Burgmüller - Study 05 - Innocence
+Burgmüller - Etüde 06 - Fortschritt	Burgmüller - Study 06 - Progress
+Burgmüller - Etüde 07 - Der klare Bach	Burgmüller - Study 07 - The Clear Stream
+Burgmüller - Etüde 08 - Die Anmutige	Burgmüller - Study 08 - The Graceful One
+Burgmüller - Etüde 09 - Die Jagd	Burgmüller - Study 09 - The Hunt
+Burgmüller - Etüde 10 - Zarte Blume	Burgmüller - Study 10 - Tender Flower
+Burgmüller - Etüde 11 - Die Bachstelze	Burgmüller - Study 11 - The Wagtail
+Burgmüller - Etüde 12 - Der Abschied	Burgmüller - Study 12 - The Farewell
+Burgmüller - Etüde 13 - Trost	Burgmüller - Study 13 - Consolation
+Burgmüller - Etüde 14 - Steirischer Tanz	Burgmüller - Study 14 - Styrian Dance
+Burgmüller - Etüde 15 - Ballade	Burgmüller - Study 15 - Ballade
+Chopin - Nocturne Es-Dur op. 9 Nr. 2	Chopin - Nocturne in E♭ major, Op. 9 No. 2
+Chopin - Prélude 20 c-Moll	Chopin - Prelude No. 20 in C minor
+Chopin - Prélude 4 e-Moll	Chopin - Prelude No. 4 in E minor
+Chopin - Prélude 6 h-Moll	Chopin - Prelude No. 6 in B minor
+Chopin - Prélude 7 A-Dur	Chopin - Prelude No. 7 in A major
+Chopin - Regentropfen-Prélude	Chopin - Raindrop Prelude
+Chopin - Walzer h-Moll op. 69 Nr. 2	Chopin - Waltz in B minor, Op. 69 No. 2
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 1. Satz	Clementi - Sonatina in C major, Op. 36 No. 1, 1st Movement
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 2. Satz	Clementi - Sonatina in C major, Op. 36 No. 1, 2nd Movement
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 3. Satz	Clementi - Sonatina in C major, Op. 36 No. 1, 3rd Movement
+Debussy - Arabesque 1	Debussy - Arabesque No. 1
+Debussy - Clair de Lune	Debussy - Clair de lune
+Grieg - Arietta op. 12 Nr. 1	Grieg - Arietta, Op. 12 No. 1
+Grieg - Volksweise op. 12 Nr. 5	Grieg - Folk Tune, Op. 12 No. 5
+Joplin - Maple Leaf Rag	Joplin - Maple Leaf Rag
+Joplin - Solace	Joplin - Solace
+Joplin - The Easy Winners	Joplin - The Easy Winners
+Joplin - The Entertainer	Joplin - The Entertainer
+Mozart - Sonata facile KV 545, 2. Satz	Mozart - Sonata facile, K. 545, 2nd Movement
+Mozart - Sonate A-Dur, Thema	Mozart - Sonata in A major, Theme
+Mozart - Türkischer Marsch	Mozart - Turkish March
+Rameau - Tambourin	Rameau - Tambourin
+Satie - Gnossienne 1	Satie - Gnossienne No. 1
+Satie - Gnossienne 3	Satie - Gnossienne No. 3
+Satie - Gymnopédie 1	Satie - Gymnopédie No. 1
+Satie - Gymnopédie 2	Satie - Gymnopédie No. 2
+Satie - Gymnopédie 3	Satie - Gymnopédie No. 3
+Schumann - Jugendalbum 06, Armes Waisenkind	Schumann - Album for the Young 06, The Poor Orphan
+Schumann - Jugendalbum 10, Fröhlicher Landmann	Schumann - Album for the Young 10, The Happy Farmer
+Schumann - Jugendalbum 11, Sizilianisch	Schumann - Album for the Young 11, Siciliano
+Schumann - Jugendalbum 12, Knecht Ruprecht	Schumann - Album for the Young 12, Knecht Ruprecht
+Schumann - Jugendalbum 16, Erster Verlust	Schumann - Album for the Young 16, First Loss
+Schumann - Träumerei	Schumann - Träumerei
+Schumann - Von fremden Ländern und Menschen	Schumann - Of Foreign Lands and Peoples
+Tschaikowski - Altfranzösisches Lied	Tchaikovsky - Old French Song
+Tschaikowski - Der Bauer spielt Harmonika	Tchaikovsky - The Peasant Plays the Accordion
+Tschaikowski - Die Hexe	Tchaikovsky - The Witch
+Tschaikowski - Die neue Puppe	Tchaikovsky - The New Doll
+Tschaikowski - In der Kirche	Tchaikovsky - In Church
+Tschaikowski - Kamarinskaja	Tchaikovsky - Kamarinskaya
+Tschaikowski - Lied der Lerche	Tchaikovsky - Song of the Lark
+Tschaikowski - Mama	Tchaikovsky - Mama
+Tschaikowski - Marsch der Holzsoldaten	Tchaikovsky - March of the Wooden Soldiers
+Tschaikowski - Mazurka	Tchaikovsky - Mazurka
+Tschaikowski - Morgengebet	Tchaikovsky - Morning Prayer
+Tschaikowski - Märchen der Kinderfrau	Tchaikovsky - The Nanny’s Story
+Tschaikowski - Neapolitanisches Liedchen	Tchaikovsky - Neapolitan Song
+Tschaikowski - Polka	Tchaikovsky - Polka
+Tschaikowski - Russisches Lied	Tchaikovsky - Russian Song
+Tschaikowski - Steckenpferdreiten	Tchaikovsky - Playing Hobby Horses
+Tschaikowski - Süße Träumerei	Tchaikovsky - Sweet Dreams
+Tschaikowski - Walzer	Tchaikovsky - Waltz
+Tschaikowski - Wintermorgen	Tchaikovsky - Winter Morning
+# 9 Aus aller Welt
+C-a-f-f-e-e	C-a-f-f-e-e
+Der Hahn ist tot	Der Hahn ist tot (The Cockerel Is Dead)
+Drowsy Maggie (Reel)	Drowsy Maggie (Reel)
+Es tönen die Lieder	Es tönen die Lieder (The Songs Ring Out)
+Freylekhs fun der Khupe	Freylekhs fun der Khupe
+Horch, was kommt von draußen rein	Horch, was kommt (Hark, Who’s There?)
+House of the Rising Sun	House of the Rising Sun
+Jenny-Lind-Polka	Jenny Lind Polka
+Korobeiniki	Korobeiniki
+Kumbaya	Kumbaya
+La Cucaracha	La Cucaracha
+London Bridge	London Bridge
+Londonderry Air (Danny Boy)	Londonderry Air (Danny Boy)
+My Bonnie Lies over the Ocean	My Bonnie Lies over the Ocean
+O wie wohl ist mir am Abend	Oh, How Lovely Is the Evening
+Näher, mein Gott, zu dir	Näher, mein Gott, zu dir (Nearer, My God, to Thee)
+Oh Shenandoah	Oh Shenandoah
+Oh! Susanna	Oh! Susanna
+Row, Row, Row Your Boat	Row, Row, Row Your Boat
+Sakura (Kirschblüten)	Sakura (Cherry Blossoms)
+Scarborough Fair (alte Fassung)	Scarborough Fair (Old Version)
+Siebensprung	Siebensprung (Seven Jumps)
+Swing Low, Sweet Chariot	Swing Low, Sweet Chariot
+Tarantella Napoletana	Tarantella Napoletana
+The Irish Washerwoman (Jig)	The Irish Washerwoman (Jig)
+Vem kan segla förutan vind	Vem kan segla förutan vind
+Yankee Doodle	Yankee Doodle
+# 10 Weihnachten und Winter
+Alle Jahre wieder	Every Year Again
+Auld Lang Syne	Auld Lang Syne
+Deck the Halls	Deck the Halls
+Es ist ein Ros entsprungen	Lo, How a Rose E’er Blooming
+Ihr Kinderlein, kommet	O Come, Little Children
+Kling, Glöckchen, klingelingeling	Kling, Glöckchen (Ring, Little Bell)
+O du fröhliche	O How Joyfully
+Süßer die Glocken nie klingen	Süßer die Glocken (Sweeter Sound the Bells)
+We Wish You a Merry Christmas	We Wish You a Merry Christmas
+Winter ade	Winter ade (Winter, Goodbye)
+# 11 Blues, Boogie und Pop
+Barfuß über Stoppeln	Barefoot over the Stubble
+Bleib noch fünf Minuten	Stay Five More Minutes
+Blues vom kalten Tee	Cold Tea Blues
+Danke fürs Spielen	Thanks for Playing
+Deichschaf-Boogie	Sheep on Duty Boogie
+Die Fähre legt ab	The Ferry Casts Off
+Dorf hinterm Deich	Village behind the Sea Wall
+Down by the Riverside	Down by the Riverside
+Eishöhle	Ice Cave
+Endgegner im Wattenmeer	Final Boss of the Mudflats
+Feierabend an der Mole	After Work on the Harbour Wall
+Ferien im Strandkorb	Holiday in a Beach Basket
+Freitag, kurz nach sechs	Friday, Just After Six
+Halb elf in der Küche	Half Past Ten in the Kitchen
+Joshua Fit the Battle of Jericho	Joshua Fit the Battle of Jericho
+Kein Netz, kein Problem	No Signal, No Problem
+Kopfhörer teilen	Sharing Headphones
+Krabbenpuler-Rag	Shrimp Peelers’ Rag
+Laden ohne Preisschilder	Shop without Price Tags
+Lauter als gestern	Louder than Yesterday
+Letzter Bus nach Norden	Last Bus North
+Licht hinterm Deich	Light behind the Sea Wall
+Maple Leaf Rag (leichter gesetzt)	Maple Leaf Rag (Easier Version)
+Möwe auf Zehenspitzen	Gull on Tiptoe
+Nach dem Endgegner	After the Final Boss
+Nebelhorn-Blues	Foghorn Blues
+Onno hat es eilig	Onno Is in a Hurry
+Regen auf Kassette	Rain on Cassette
+Sandalen im Dezember	Sandals in December
+Startmenü	Start Menu
+The Entertainer (leichter gesetzt)	The Entertainer (Easier Version)
+Umweg mit Absicht	A Detour, on Purpose
+Wald der schiefen Bäume	Forest of Crooked Trees
+Wenn der Wind dreht	When the Wind Turns
+Wettrennen gegen Onno	Racing Onno
+Windstärke Zehn	Force Ten
+# 12 Arbeiterlieder
+Arbeitermarseillaise	The Workers’ Marseillaise
+Bandiera rossa	Bandiera rossa
+Bella ciao	Bella ciao
+Brüder, zur Sonne, zur Freiheit	Brothers, to the Sun, to Freedom
+Die Internationale	The Internationale
+Die Internationale (leicht)	The Internationale (Easy)
+Glück auf, der Steiger kommt	Glück auf, der Steiger kommt
+John Brown’s Body	John Brown’s Body
+The Red Flag	The Red Flag
+There Is Power in a Union	There Is Power in a Union
+Warschawjanka	Varshavianka
+# Komponist und Stück einzeln, so wie die Liedkarte sie zeigt
+Burgmüller	Burgmüller
+Etüde 16 - Zärtliche Klage	Study 16 - Gentle Complaint
+Etüde 17 - Plappermäulchen	Study 17 - The Chatterbox
+Etüde 18 - Unruhe	Study 18 - Restlessness
+Bach (Notenbüchlein)	Bach (Notebook)
+Menuett B-Dur (BWV Anh. 118)	Minuet in B♭ major (BWV Anh. 118)
+Menuett G-Dur (BWV Anh. 116)	Minuet in G major (BWV Anh. 116)
+Menuett a-Moll (BWV Anh. 120)	Minuet in A minor (BWV Anh. 120)
+Behr	Behr
+Im Mai	In May
+Petzold	Petzold
+Menuett G-Dur (BWV Anh. 114)	Minuet in G major (BWV Anh. 114)
+Menuett g-Moll (BWV Anh. 115)	Minuet in G minor (BWV Anh. 115)
+Schumann	Schumann
+Jugendalbum 01, Melodie	Album for the Young 01, Melody
+Jugendalbum 02, Soldatenmarsch	Album for the Young 02, Soldiers’ March
+Jugendalbum 05, Stückchen	Album for the Young 05, Little Piece
+Jugendalbum 08, Wilder Reiter	Album for the Young 08, The Wild Horseman
+Schweden	Sweden
+Volkstanz Nr. 1	Folk Dance No. 1
+Volkstanz Nr. 3	Folk Dance No. 3
+Smallwood	Smallwood
+Die Glockenblume	The Harebell
+Streabbog	Streabbog
+Bach	Bach
+Invention 13 a-Moll	Invention No. 13 in A minor
+Invention 4 d-Moll	Invention No. 4 in D minor
+Invention 8 F-Dur	Invention No. 8 in F major
+Kleines Präludium d-Moll (BWV 926)	Little Prelude in D minor (BWV 926)
+Präludium C-Dur (BWV 846)	Prelude in C major (BWV 846)
+Beethoven	Beethoven
+Für Elise	Für Elise
+Menuett Es-Dur (WoO 82)	Minuet in E♭ major (WoO 82)
+Mondscheinsonate, 1. Satz	Moonlight Sonata, 1st Movement
+Pathétique, 2. Satz	Pathétique, 2nd Movement
+Sonate G-Dur op. 49 Nr. 2, 1. Satz	Sonata in G major, Op. 49 No. 2, 1st Movement
+Sonate G-Dur op. 49 Nr. 2, Menuett	Sonata in G major, Op. 49 No. 2, Minuet
+Brahms	Brahms
+Walzer op. 39 Nr. 15	Waltz, Op. 39 No. 15
+Etüde 01 - Aufrichtigkeit	Study 01 - Candour
+Etüde 02 - Arabeske	Study 02 - Arabesque
+Etüde 03 - Pastorale	Study 03 - Pastorale
+Etüde 04 - Kleine Gesellschaft	Study 04 - A Little Gathering
+Etüde 05 - Unschuld	Study 05 - Innocence
+Etüde 06 - Fortschritt	Study 06 - Progress
+Etüde 07 - Der klare Bach	Study 07 - The Clear Stream
+Etüde 08 - Die Anmutige	Study 08 - The Graceful One
+Etüde 09 - Die Jagd	Study 09 - The Hunt
+Etüde 10 - Zarte Blume	Study 10 - Tender Flower
+Etüde 11 - Die Bachstelze	Study 11 - The Wagtail
+Etüde 12 - Der Abschied	Study 12 - The Farewell
+Etüde 13 - Trost	Study 13 - Consolation
+Etüde 14 - Steirischer Tanz	Study 14 - Styrian Dance
+Etüde 15 - Ballade	Study 15 - Ballade
+Chopin	Chopin
+Nocturne Es-Dur op. 9 Nr. 2	Nocturne in E♭ major, Op. 9 No. 2
+Prélude 20 c-Moll	Prelude No. 20 in C minor
+Prélude 4 e-Moll	Prelude No. 4 in E minor
+Prélude 6 h-Moll	Prelude No. 6 in B minor
+Prélude 7 A-Dur	Prelude No. 7 in A major
+Regentropfen-Prélude	Raindrop Prelude
+Walzer h-Moll op. 69 Nr. 2	Waltz in B minor, Op. 69 No. 2
+Clementi	Clementi
+Sonatine C-Dur op. 36 Nr. 1, 1. Satz	Sonatina in C major, Op. 36 No. 1, 1st Movement
+Sonatine C-Dur op. 36 Nr. 1, 2. Satz	Sonatina in C major, Op. 36 No. 1, 2nd Movement
+Sonatine C-Dur op. 36 Nr. 1, 3. Satz	Sonatina in C major, Op. 36 No. 1, 3rd Movement
+Debussy	Debussy
+Arabesque 1	Arabesque No. 1
+Clair de Lune	Clair de lune
+Grieg	Grieg
+Joplin	Joplin
+Maple Leaf Rag	Maple Leaf Rag
+Solace	Solace
+The Easy Winners	The Easy Winners
+The Entertainer	The Entertainer
+Mozart	Mozart
+Sonata facile KV 545, 2. Satz	Sonata facile, K. 545, 2nd Movement
+Sonate A-Dur, Thema	Sonata in A major, Theme
+Türkischer Marsch	Turkish March
+Rameau	Rameau
+Tambourin	Tambourin
+Satie	Satie
+Gnossienne 1	Gnossienne No. 1
+Gnossienne 3	Gnossienne No. 3
+Gymnopédie 1	Gymnopédie No. 1
+Gymnopédie 2	Gymnopédie No. 2
+Gymnopédie 3	Gymnopédie No. 3
+Jugendalbum 06, Armes Waisenkind	Album for the Young 06, The Poor Orphan
+Jugendalbum 10, Fröhlicher Landmann	Album for the Young 10, The Happy Farmer
+Jugendalbum 11, Sizilianisch	Album for the Young 11, Siciliano
+Jugendalbum 12, Knecht Ruprecht	Album for the Young 12, Knecht Ruprecht
+Jugendalbum 16, Erster Verlust	Album for the Young 16, First Loss
+Träumerei	Träumerei
+Von fremden Ländern und Menschen	Of Foreign Lands and Peoples
+Tschaikowski	Tchaikovsky
+Altfranzösisches Lied	Old French Song
+Marsch der Holzsoldaten	March of the Wooden Soldiers
+Morgengebet	Morning Prayer
+Beyer	Beyer
+Übung Nr. 10	Exercise No. 10
+Übung Nr. 38	Exercise No. 38
+Übung Nr. 8	Exercise No. 8
+Übung Nr. 9	Exercise No. 9
+Arietta op. 12 Nr. 1	Arietta, Op. 12 No. 1
+Volksweise op. 12 Nr. 5	Folk Tune, Op. 12 No. 5
+Gurlitt	Gurlitt
+Allegretto a-Moll op. 82	Allegretto in A minor, Op. 82
+Andante F-Dur op. 82	Andante in F major, Op. 82
+Jugendalbum 03, Trällerliedchen	Album for the Young 03, Humming Song
+Karussell-Walzer	Merry-Go-Round Waltz
+Begräbnis der Puppe	The Doll’s Funeral
+Der Bauer spielt Harmonika	The Peasant Plays the Accordion
+Der Leierkastenmann singt	The Organ Grinder Sings
+Deutsches Liedchen	German Song
+Die Hexe	The Witch
+Die kranke Puppe	The Sick Doll
+Die neue Puppe	The New Doll
+In der Kirche	In Church
+Italienisches Liedchen	Italian Song
+Kamarinskaja	Kamarinskaya
+Lied der Lerche	Song of the Lark
+Mama	Mama
+Mazurka	Mazurka
+Märchen der Kinderfrau	The Nanny’s Story
+Neapolitanisches Liedchen	Neapolitan Song
+Polka	Polka
+Russisches Lied	Russian Song
+Steckenpferdreiten	Playing Hobby Horses
+Süße Träumerei	Sweet Dreams
+Walzer	Waltz
+Wintermorgen	Winter Morning

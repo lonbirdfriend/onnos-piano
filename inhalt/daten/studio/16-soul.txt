@@ -1,0 +1,244 @@
+paket|Soul und R&B|sing|#B0487A|74|Feierlich|Weich wie Omas Sofa, nur mit mehr Bass.
+
+# Familie Samtpfote: langsamer Beat mit Randschlag von leise bis Refrain
+beat|Samtpfote leise|Besen-Schlagzeug
+  36:X.........x.....
+  37:....X.......X...
+  42:x.x.x.x.x.x.x.x.
+beat|Samtpfote|Pop-Schlagzeug
+  36:X.....x...X.....X..x......X..x..
+  37:....X.......X.......X.......X...
+  42:o.xxo.x.o.xxo.x.o.xxo.x.o.x.o.xx
+beat|Samtpfote voll|Pop-Schlagzeug
+  36:X..x..x...X.....X..x......X..x..X..x..x...X.....X..x..X...X.X...
+  38:....X..x.x..X.......X..x....X..x....X..x.x..X.......X..x.x..X.xx
+  42:o.xxo.xxo.xxo.xxo.xxo.xxo.xxo...o.xxo.xxo.xxo.xxo.xxo.xxo.xxo...
+  46:..............................o...............................o.
+beat|Samtpfote Refrain|Pop-Schlagzeug
+  49:o...............................................................
+  36:X..x..X...X..x..X..x..X...XX....X..x..X...X..x..X..x..X.X.X...x.
+  38:....X..x.x..X..x....X..x....X.xx....X..x.x..X..x....X..x.x..X.oX
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+  51:....x.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.o...
+  54:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.
+# Familie Zimtschnecke: tiefer Elektro-Beat mit flatternder Hi-Hat
+beat|Zimtschnecke leise|Hip-Hop-Maschine
+  36:X.........X.....X......x........
+  37:....X.......X.......X.......X...
+  42:x...x...x...x.xxx...x...x...x.xx
+beat|Zimtschnecke|Hip-Hop-Maschine
+  36:X......X..X.....X..X.......X....
+  39:....X.......X.......X.......X...
+  42:x.x.xxx.x.x.x.xxx.x.xxx.xxxxx.x.
+beat|Zimtschnecke voll|Hip-Hop-Maschine
+  36:X......X..X...X.X..X......XX....X......X..X...X.X..X..X...X..X..
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  38:.......x.................x.....x.......x...............x.x....xx
+  42:o.xxx.xxoxx.x.xxo.xxx.xxoxxxxx..o.xxx.xxoxx.x.xxo.xxx.xxoxxxxxxx
+  46:..............................o.................................
+# Einzelstücke
+beat|Schulterzucken|Pop-Schlagzeug
+  36:X..X......X.....X..X....X.X.....
+  38:....X.......X..x....X..x....X...
+  42:x..xx..xx..xx..xx..xx..xx..xx...
+  46:..............................x.
+beat|Kniestrümpfe|Besen-Schlagzeug
+  36:X.......X.x.....X......xX.......
+  38:..x.X..x..x.X..o..x.X..x..x.X.xx
+  51:X.x.X.xxX.x.X.xxX.x.X.xxX.x.X.xx
+beat|Barhocker dreht sich|Besen-Schlagzeug
+  36:o.....o...o.....o.....o...o.....
+  38:x.xxo.xxx.xxo.xxx.xxo.xxx.xxo.xo
+  44:....x.......x.......x.......x...
+beat|Halb eins, Regen|Hip-Hop-Maschine
+  36:X.....X...........X...X...X.....
+  38:........X...............X......x
+  42:x.xxx.x.x.x.xxx.x.xxx.x.x.xxx.x.
+  70:....x.......x.......x.......x...
+beat|Limousine aus Pappe|Pop-Schlagzeug
+  36:X.X...X..X......X.X...X..X..X...
+  38:....X..x....X.......X..x.x..X..x
+  42:o.x.o.x.o.x.o...o.x.o.x.o.x.o...
+  46:..............o...............o.
+beat|Schuhe aus, tanzen|Disco-Maschine
+  36:X...x...X...x...X...x...X..xx...
+  39:....X.......X.......X.......X...
+  46:..x...x...x...x...x...x...x...x.
+  42:x..xx..xx..xx..xx..xx..xx..xx..x
+beat|Das ganze Viertel|Rock-Schlagzeug
+  49:X...............................X...............................
+  36:X..X..X...X..X..X..X..X.X.X.....X..X..X...X..X..X..X..X.X.X.X.X.
+  38:....X..x.x..X..x....X..x.x..X.xx....X..x.x..X..x....X..x.xx.X.XX
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  42:..x.o.xxo.x.o.xxo.x.o.xxo.x.o.....x.o.xxo.x.o.xxo.x.o.xxo.x.o...
+  54:x.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xx
+
+perk|Knöchel auf Holz|Hip-Hop-Maschine
+  37:....X..x....X.......X....x..X.x.
+perk|Shaker im Halbschlaf|Pop-Schlagzeug
+  70:X.xxo.xxX.xxo.xx
+perk|Congas mit Manieren|Pop-Schlagzeug
+  62:......x.......x.......x..x......
+  63:X...........o...X...........o.o.
+  64:...o....X..........o....X......x
+perk|Dreieck sagt Ping|Pop-Schlagzeug
+  81:....X..........x....X.....x.....
+  80:x.......x.......x.......x...x...
+perk|Tamburin am Sonntag|Pop-Schlagzeug
+  54:..x.X..x..x.X.xx
+perk|Bongo unter der Decke|Pop-Schlagzeug
+  60:..xx..o...xx..o...xx..o..x.xx...
+  61:X...o...X...o...X...o...X.....oX
+perk|Klanghölzer flüstern|Hip-Hop-Maschine
+  75:X..x..x...x.x...X..x..x.....x..x
+perk|Kabasa auf Zehen|Pop-Schlagzeug
+  69:..X...X...X..xX...X...X...X.xxXx
+perk|Klatschen für Müde|Hip-Hop-Maschine
+  39:............X...............X.x.............X.......x..x....X..x
+
+fill|Einmal ausatmen|Pop-Schlagzeug
+  36:X......x........
+  38:....X.......x.xo
+  42:x.x.x.x.........
+fill|Treppe auf Socken|Pop-Schlagzeug
+  36:X.....X.........
+  48:....x.X.........
+  45:.......xX.x.....
+  41:...........xX.XX
+fill|Hi-Hat flattert|Hip-Hop-Maschine
+  36:X.........X.....
+  39:....X.......X...
+  42:x.x.xxxxx.x.xxxx
+  46:..............X.
+fill|Kurz Luft holen|Pop-Schlagzeug
+  36:X..X............
+  38:....X...........
+  51:X...............
+fill|Besen fegt durch|Besen-Schlagzeug
+  36:X.......X.......
+  38:x.xxX.xxxoxoXoXX
+fill|Letztes Wort: Snare|Pop-Schlagzeug
+  36:X..x......X.....
+  38:....X..x.xX.x.XX
+  46:..............o.
+fill|Großer Bogen|Pop-Schlagzeug
+  36:X..x..x...X.....X.....X...X.....
+  38:....X.......X..x....X..x........
+  42:o.x.o.xxo.x.o.x.o.x.o...........
+  48:........................XxX.....
+  43:...........................xXxXX
+fill|Kerze aus|Besen-Schlagzeug
+  49:o...............
+  36:X...............
+  37:X...............
+
+# Bass: tief und rund. Familie Wärmflasche
+bass|Wärmflasche ruhig|E-Bass
+  C2-10! .-2 C2-2? D2-2
+bass|Wärmflasche|E-Bass
+  C2-5! .-1 C2-1? .-1 E2-3 .-1 D2-2 B1-2 C2-5! .-1 C2-1? .-1 G2-3! .-1 E2-2 D2-2
+bass|Wärmflasche Refrain|E-Bass
+  C2-3! C2-1? .-2 E2-2 G2-3! E2-1 D2-2 B1-2 C2-3! C2-1? .-2 E2-2 G2-2! A2-2 G2-2 E2-2 C2-3! C2-1? .-2 E2-2 G2-3! E2-1 D2-2 B1-2 C2-3! C2-1? E2-2 G2-2 A2-2! G2-2 E2-2 D2-2
+bass|Bauchgefühl|Synth-Bass
+  C2-12! .-2 G1-2 C2-10! .-2 C2-2? G1-2
+bass|Sofa mit Subwoofer|Synth-Bass
+  C2-4! .-3 C2-3! .-4 E2-2
+bass|Schlendern|Gezupfte Geigen
+  C2-4! G2-4? A2-4! G2-2 E2-2 C2-4! G2-4? E2-4! D2-2 B1-2
+bass|Späte Antwort|E-Bass
+  C2-2! .-8 E2-2 D2-2 B1-2 C2-2! .-6 G2-1? A2-1 G2-2! E2-2 .-2
+bass|Knie im Takt|E-Bass
+  C2-2! .-1 C2-1? .-2 C2-2 E2-1? .-1 E2-2! D2-2 .-2 C2-2! .-1 C2-1? .-2 C2-2 G2-2! E2-1 D2-1 B1-2 .-2
+bass|Gummistiefel aus Samt|Synth-Bass
+  C2-3! .-3 G2-2 .-2 C3-2! B2-1 G2-1 E2-2
+bass|Lässt sich bitten|E-Bass
+  .-4 C2-4! .-2 C2-2? E2-4! .-4 C2-4! .-2 D2-2? E2-2 D2-2
+bass|Kleiner Spaziergang|E-Bass
+  C2-4! D2-2 E2-6! .-4 C2-4! B1-2 C2-6! .-4 C2-4! D2-2 E2-6! .-4 C2-2! E2-2 G2-2! E2-2 D2-2 C2-2 B1-4
+bass|Ton für die Ewigkeit|Synth-Bass
+  C2-15! .-1
+
+# Familie Honigbrot: E-Piano mit Nonen
+akkorde|Honigbrot Fläche|80er E-Piano
+  C4+E4+G4+D5-15 .-1 E4+G4+B4+D5-10 .-2 B3+D4+E4+G4-4?
+akkorde|Honigbrot Rhythmus|80er E-Piano
+  C4+E4+G4+B4-5 .-1 E4+G4+D5-1? .-3 E4+G4+B4+D5-4? .-2 C4+E4+G4+B4-5 .-1 E4+G4+D5-1? .-1 G4+B4+D5+G5-6? .-2
+akkorde|Honigbrot Refrain|80er E-Piano
+  E4+G4+B4+D5-4 .-2 G4+B4+D5-3? .-1 E4+G4+B4+D5-4? .-2 E4+G4+B4+D5-4 .-2 G4+B4+D5-2? .-2 G4+D5+G5-6 E4+G4+B4+D5-4 .-2 G4+B4+D5-3? .-1 E4+G4+B4+D5-4? .-2 C4+E4+G4+B4-3 E4+G4+D5-3? .-2 G4+B4+D5-3 E4+G4+B4+D5-3? .-2
+akkorde|Nonen zum Frühstück|Klavier
+  C3+G3-4! E4+G4+B4+D5-6 .-2 E4+G4+B4+D5-2? .-2 C3+G3-4! E4+G4+B4+D5-4 .-2 D5-1? E5-1 B4+D5+G5-4
+akkorde|Chor auf dem Dachboden|Chor
+  C4+E4+G4-16? E4+G4+B4-12? .-4
+akkorde|Himmel über der Garage|Himmelschor
+  C4+G4+D5-16? E4+B4+D5-16? C4+G4+D5-16? E4+G4+B4-14? .-2
+akkorde|Geigen in Watte|Streichorchester
+  E4+B4+G5-8? D4+B4+G5-8? E4+B4+G5-14 .-2
+akkorde|Perlenkette|80er E-Piano
+  C4-2! G4-2? B4-2 D5-2 E5-4! D5-2? B4-2? C4-2! G4-2? B4-2 D5-2 G5-4! E5-2? D5-2?
+akkorde|Gitarre flüstert mit|Gitarre
+  C3-2! G3-2? E4-1 B4-3 .-2 G4-2? E4-2 D4-2?
+akkorde|Kurz angeschlagen|E-Gitarre
+  .-4 E4+G4+B4+D5-1! .-7 E4+G4+B4+D5-1! .-3 .-4 E4+G4+B4+D5-1! .-5 E4+G4+B4-1? .-1 E4+G4+B4+D5-1! .-3
+akkorde|Sonntagsorgel|Jazzorgel
+  C4+E4+G4-7 .-1 C4+F4+A4-4 C4+E4+G4-4? C4+E4+G4-6 .-2 D4+G4+B4-8
+akkorde|Hörner unter Decken|Blasorchester
+  .-8 C4+E4+G4-6! .-2 .-8 E4+G4+B4-3! .-1 E4+G4+C5-3! .-1
+akkorde|Harfe zählt Schäfchen|Harfe
+  C3-1! G3-1? E4-1 G4-1? B4-1 D5-3! .-2 B4-2? G4-2? D4-2?
+akkorde|Fahrstuhl nach oben|80er E-Piano
+  C4+E4+B4-4 D4+F4+C5-4? E4+G4+D5-4 D4+G4+B4-4?
+akkorde|Alles gesagt|80er E-Piano
+  C3-1! G3-1 C4-1 E4-1 G4-1 B4-1 D5-1 G5-9!
+
+# Melodien über C Am F G, Fünftonreihe, langsam und mit Pausen
+melodie|Fensterplatz Frage|Saxophon
+  .-4 E5-2! D5-2 E5-1 G5-3! E5-4 C5-6! A4-2 .-8
+melodie|Fensterplatz Antwort|Saxophon
+  .-4 C5-2! D5-2 C5-1 A4-3! F4-4? B4-2 D5-6! .-8
+melodie|Fensterplatz Refrain|Saxophon
+  G5-6! E5-2 D5-2 E5-4 .-2 E5-6! C5-2 A4-2 C5-4 .-2 A5-6! G5-2 E5-2 C5-4 .-2 D5-3! E5-1 D5-2 B4-2 G4-6 .-2
+melodie|Handynummer vergessen|80er E-Piano
+  E5-2! G5-1 E5-1 .-4 D5-2 E5-2 .-4 E5-2! G5-1 E5-1 .-4 C5-2 A4-2 .-4 C5-2! D5-1 C5-1 .-4 E5-2 F5-2 .-4 D5-2! E5-1 D5-1 .-2 B4-2 G4-6 .-2
+melodie|Klarinette seufzt|Klarinette
+  G4-3 A4-1 C5-8! .-4 E5-3! D5-1 C5-4 A4-4 .-4 A4-3 C5-1 F5-6! E5-2 .-4 D5-6! B4-2 G4-4 .-4
+melodie|Chor singt den Kern|Chor
+  E5-8! D5-4 C5-4 C5-12! .-4 A4-4 C5-4 F5-8! D5-12! .-4
+melodie|Flöte am Balkon|Querflöte
+  .-2 G5-1? A5-1 G5-4! E5-2 .-6 .-2 E5-1? G5-1 E5-4! C5-2 .-6 .-2 A5-1? C6-1 A5-4! G5-2 F5-2 C5-2 .-2 .-2 D5-1? E5-1 G5-4! D5-6 .-2
+melodie|Trompete denkt nach|Trompete
+  G4-2! C5-4 D5-2 E5-6! .-2 .-6 D5-2 C5-2 A4-4 .-2 A4-2! C5-4 D5-2 F5-6! .-2 .-4 E5-2 D5-2 B4-2 D5-4 .-2
+melodie|Glasperlen Frage|Glockenspiel
+  G5-2! E5-2? D5-2 E5-6 .-4 A5-2! E5-2? C5-2 E5-6 .-4
+melodie|Glasperlen Antwort|Glockenspiel
+  A5-2! F5-2? C5-2 A5-6 .-4 G5-2! D5-2? B4-2 G4-6 .-4
+melodie|Geige bleibt höflich|Geige
+  E5-10! G5-2 E5-4 C5-10! D5-2 E5-4 F5-10! E5-2 C5-4 D5-12! .-4
+melodie|Gitarre macht Kringel|E-Gitarre
+  E5-1! G5-1 E5-1 D5-1 C5-2 .-2 G4-1? A4-1 C5-4 .-2 .-8 A4-1! C5-1 D5-1 E5-3 .-2 F5-1! E5-1 C5-1 A4-1 C5-4 .-2 A4-1? C5-1 F5-2 .-2 D5-4! B4-1 D5-1 G5-4! .-6
+melodie|Zahnpastalächeln|Synth-Bläser
+  C5-1! .-1 E5-1 .-1 G5-2! E5-2 .-8 C5-1! .-1 E5-1 .-1 A5-2! G5-2 E5-2 .-6 C5-1! .-1 F5-1 .-1 A5-2! F5-2 .-8 D5-1! .-1 G5-1 .-1 B5-2! A5-2 G5-4 .-4
+melodie|Summen im Bademantel|Himmelschor
+  C5-4 D5-2 E5-6! .-4 A4-4 C5-2 E5-6! .-4 A4-4 C5-2 D5-2 C5-4! .-4 B4-4 D5-2 G4-6! .-4
+melodie|Zugabe im Schlafanzug|Saxophon
+  E5-1 G5-1 A5-2! G5-2 E5-4 .-2 G5-2 E5-2 C5-1 D5-1 E5-2! D5-2 C5-4 .-2 A4-2 C5-2 F5-1 G5-1 A5-2! G5-2 F5-4 .-2 C5-2 F5-2 G5-4! D5-2 B4-2 D5-6 .-2
+
+# Alle Effekte selbst errechnet mit klaenge-15-16.py
+effekt|Einmal geschnipst|schnips.wav
+effekt|Vier Leute schnipsen|schnips-gruppe.wav
+effekt|Schnipsen im Takt|schnips-takt.wav|4
+effekt|Klatscher im Flur|klatscher-weich.wav
+effekt|Chor macht Aah|chor-aah.wav
+effekt|Chor macht Ooh|chor-ooh.wav
+effekt|Chor holt Schwung|chor-anlauf.wav
+effekt|Uh-uh aus der Reihe|chor-uh.wav
+effekt|Ooh mit Schlenker|stimme-schlenker.wav
+effekt|Kurzes Yeah|stimme-yeah.wav
+effekt|E-Piano streut Perlen|epiano-perlen.wav
+effekt|Akkord auf Samt|epiano-samt.wav
+effekt|Windspiel im Flur|windspiel.wav
+effekt|Geigen holen aus|streicherschwung.wav
+effekt|Hörner, aber höflich|hoerner-weich.wav
+effekt|Tiefer Seufzer|seufzer.wav
+effekt|Harfe geht spazieren|harfenlauf.wav
+
+# aufbau: 1|Honigbrot Fläche|8; 1|Einmal geschnipst|1; 3|Schnipsen im Takt|1; 4|Schnipsen im Takt|1; 5|Samtpfote leise|4; 5|Wärmflasche ruhig|4; 5|Shaker im Halbschlaf|4; 5|Chor macht Ooh|1; 8|Geigen holen aus|1; 9|Samtpfote|7; 9|Wärmflasche|8; 9|Honigbrot Rhythmus|8; 9|Fensterplatz Frage|2; 11|Fensterplatz Antwort|2; 13|Fensterplatz Frage|2; 15|Fensterplatz Antwort|2; 13|Tamburin am Sonntag|4; 16|Einmal ausatmen|1; 16|Chor holt Schwung|1; 17|Samtpfote Refrain|7; 17|Wärmflasche Refrain|8; 17|Honigbrot Refrain|8; 17|Chor auf dem Dachboden|8; 17|Fensterplatz Refrain|8; 17|Congas mit Manieren|8; 24|Großer Bogen|1; 25|Zimtschnecke|4; 25|Bauchgefühl|4; 25|Perlenkette|4; 25|Handynummer vergessen|4; 25|Knöchel auf Holz|4; 29|Zimtschnecke voll|3; 29|Sofa mit Subwoofer|4; 29|Himmel über der Garage|4; 29|Trompete denkt nach|4; 32|Hi-Hat flattert|1; 32|Ooh mit Schlenker|1; 32|Chor holt Schwung|1; 33|Das ganze Viertel|7; 33|Tiefer Seufzer|1; 33|Wärmflasche Refrain|8; 33|Honigbrot Refrain|8; 33|Geigen in Watte|8; 33|Fensterplatz Refrain|4; 37|Zugabe im Schlafanzug|4; 33|Hörner unter Decken|8; 40|Letztes Wort: Snare|1; 41|Kerze aus|1; 41|Alles gesagt|1; 41|Ton für die Ewigkeit|1; 41|Harfe geht spazieren|1

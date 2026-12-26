@@ -1,0 +1,190 @@
+paket|Onno|ph-wave-sine-bold|#5FD3E0|112|Sonnig|Alles, was am Deich quietscht, tutet und nach Matsch klingt.
+
+beat|Wattläufer|Besen-Schlagzeug
+  36:X.....x.X.......
+  37:....X.......X..x
+  70:x.x.x.x.x.x.x.x.
+beat|Schunkelbrise|Pop-Schlagzeug
+  36:X...X...X...X...
+  38:....X.......X.x.
+  42:..x...x...x...x.
+beat|Fischbrötchen-Stampf|Pop-Schlagzeug
+  36:X...X...X..XX...X...X...X..XX.x.
+  39:....X.......X.......X.......X..x
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Sturm im Eimer|Rock-Schlagzeug
+  49:o...............................
+  36:X..X..X.X..X..X.X..X..X.X..X..X.
+  38:....X.......X.......X.......X.xx
+  41:..x...x...x...x...x...x...x...x.
+perk|Holzbein|Pop-Schlagzeug
+  76:X..x..X...x.X...
+  77:..x.....x.....x.
+perk|Muschelkiste|Pop-Schlagzeug
+  70:xxoxxxoxxxoxxxox
+  54:....x.......x...
+fill|Über die Reling|Pop-Schlagzeug
+  36:X...X...X...X...
+  38:X.x.............
+  48:....XxXx........
+  45:........XxXx....
+  41:............XxXX
+
+bass|Barfuß im Schlick|E-Bass
+  C2-2! .-2 C2-1 .-1 G2-2 .-2 E2-2 G2-2 .-2
+bass|Seebeine|Blasorchester
+  C2-3! .-1 G1-3 .-1 C2-2! .-2 E2-2 G2-2
+akkorde|Quetsche auf zwei|Akkordeon
+  .-4 C4+E4+G4-2! .-6 C4+E4+G4-2! C4+E4+G4-1? .-1
+akkorde|Strandkorb-Ukulele|Ukulele
+  G4+C5+E5-2! .-2 G4+C5+E5-1 .-1 G4+C5+E5-2! .-2 G4+C5+E5-2? G4+C5+E5-1! .-1 G4+C5+E5-2
+
+# Stimmung C G Am F, je Takt ein Akkord
+melodie|Möwe auf Pfahl|Okarina
+  G5-2! E5-2 C5-4 E5-2 G5-2 C6-4! B5-2! G5-2 D5-4 G5-2 A5-2 B5-4 A5-2! E5-2 C5-4 E5-2 A5-2 C6-4! A5-2! F5-2 G5-2 F5-2 E5-2 D5-2 C5-4
+melodie|Krabbengang|Xylophon
+  C5-1! .-1 E5-1 .-1 G5-1! .-1 E5-1 .-1 C5-1! .-1 D5-1 E5-1 G5-2 .-2 B4-1! .-1 D5-1 .-1 G5-1! .-1 D5-1 .-1 B4-1! .-1 C5-1 D5-1 G5-2 .-2 A4-1! .-1 C5-1 .-1 E5-1! .-1 C5-1 .-1 A4-1! .-1 B4-1 C5-1 E5-2 .-2 A4-1! .-1 C5-1 .-1 F5-1! .-1 E5-1 .-1 D5-1! .-1 C5-1 D5-1 C5-2! .-2
+melodie|Tuten und Blasen|Trompete
+  C5-3! C5-1 E5-2 G5-6! .-4 G5-3! G5-1 F5-2 D5-6! .-4 E5-3! E5-1 C5-2 A4-6! .-4 F5-3! A5-1 G5-2 C5-6! .-4
+melodie|Feierabend am Kai|Akkordeon
+  E5-6! D5-2 C5-8 D5-6! C5-2 B4-8 C5-6! B4-2 A4-4 E5-4 F5-4! E5-4 D5-4 C5-4
+
+effekt|Möwe ruft|moewe-ruf.wav
+effekt|Möwe lacht|moewe-lachen.wav
+effekt|Möwen am Kutter|moewenschar.wav
+effekt|Nebelhorn|nebelhorn.wav
+effekt|Schiffsglocke|schiffsglocke.wav
+effekt|Wellen am Strand|wellen.wav
+effekt|Steife Brise|wind.wav
+effekt|Teetasse|teetasse.wav
+effekt|Tee auf Kluntje|tee-eingiessen.wav
+effekt|Knarzende Planke|knarzende-planke.wav
+effekt|Gummistiefel im Matsch|gummistiefel.wav
+effekt|Onno trötet|onno-troetet.wav
+effekt|Onno trötet Tusch|onno-troetet-laut.wav|4
+
+# Nachschlag. Familie: Onno schleicht an (leise), Watschelgang (normal), Deichfest um acht (voll)
+beat|Onno schleicht an|Besen-Schlagzeug
+  36:X.......x.x.....
+  38:x.x.X.x.x.x.X.x.
+  42:....x.......x..x
+beat|Watschelgang|Pop-Schlagzeug
+  36:X..X....X..X....X..X....X..X..x.
+  37:....X..x....X.......X..x....X.x.
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Pommes auf der Flucht|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X.X.
+  38:..X...X...X...X...X...X...X..XxX
+  42:xxxxxxxxxxxxxxxxxxxxxxxxxxxx....
+beat|Schietwetter-Stampf|Rock-Schlagzeug
+  36:X.X...X.X.X.....X.X...X.X...X...
+  38:....X.......X.......X.......X.xx
+  46:X...X...X...X...X...X...X...X...
+beat|Kutter tuckert|Disco-Maschine
+  36:X...X...X...X...X...X...X...X..x
+  42:.xx..xx..xx..xx..xx..xx..xx..x..
+  56:....x.......x.......x.......x.x.
+beat|Ebbe, also Pause|Hip-Hop-Maschine
+  36:X......X..X.....X......X..X...x.X......X..X.....X......X........
+  38:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  42:X.x.X.x.X.x.X.xxX.x.X.x.X.x.X...X.x.X.x.X.x.X.xxX.x.X.x.X...X...
+  46:..............................X.................................
+beat|Dreimal um die Boje|Pop-Schlagzeug
+  36:X.....X.....X...X.....X.....X...
+  43:...X.....X....X....X.....X....XX
+  70:x.xx.xx.xx.xx.xxx.xx.xx.xx.xx.xx
+beat|Deichfest um acht|Pop-Schlagzeug
+  49:X...............................X...............................
+  36:X...X..XX...X...X...X..XX...X.X.X...X..XX...X...X...X..XX.X.X...
+  38:....X..x....X..x....X..x....X.xx....X..x....X..x....X..x.xXxXXXX
+  39:....X.......X.......X.......X.......X.......X.......X.......X.X.
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  54:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xx
+
+perk|Schnabel auf Blech|Pop-Schlagzeug
+  56:X..X..x...X.X...
+  53:......X.......x.
+perk|Krabben klappern|Pop-Schlagzeug
+  85:X.xX..xxX.xX.x..
+  75:....X.......X...
+perk|Flossen klatschen|Pop-Schlagzeug
+  39:....X..X....X.......X..X..X.X...
+  64:X.........x.....X.........x.....
+perk|Bimmel am Fahrrad|Pop-Schlagzeug
+  81:....X.x.....................X.X.
+  82:x.x.X.x.x.x.X.x.x.x.X.x.x.x.X.x.
+
+fill|Einmal ausgerutscht|Pop-Schlagzeug
+  36:X.......X.....X.
+  38:X..X.X.xxxX.....
+  43:...........XX...
+  49:..............X.
+fill|Schnabel verhakt|Pop-Schlagzeug
+  37:X..X..X.XX.XX.X.
+  36:X.....X.....X...
+fill|Eimer, Eimer, Onno|Pop-Schlagzeug
+  45:X.xX............
+  41:....X.xX........
+  36:X...X...X.......
+  38:........X.XXXXXX
+fill|Landung mit Anlauf|Pop-Schlagzeug
+  42:xxxxxxxx........
+  38:....xxxxXXXX....
+  36:X...X...X...X...
+  49:............X...
+
+bass|Bass mit Schwimmhäuten|E-Bass
+  C2-2! .-1 C2-1? E2-2 .-2 G2-2! .-1 E2-1? D2-2 .-2
+bass|Pfeift auf die Eins|E-Bass
+  .-2 C2-2! .-2 C2-2 .-2 E2-2! .-2 G2-2? .-2 C2-2! .-2 C2-2 E2-2! D2-2 C2-2 .-2
+bass|Kuttermotor|Synth-Bass
+  C2-1! C2-1? C2-1? .-1 C2-1! C2-1? C2-1? .-1 C2-1! C2-1? C2-1? .-1 G2-1! G2-1? E2-1? .-1
+bass|Alter Seebär|Blasorchester
+  C2-4! .-4 C2-2! .-2 E2-2 D2-2? C2-4! .-4 G2-3! E2-1? D2-2 B1-2
+bass|Schlick bis zum Knie|Synth-Bass
+  C2-7! .-1 G2-3? .-1 E2-4! C2-7! .-1 D2-3? .-1 B1-4!
+bass|Rennt vor der Flut|E-Bass
+  C2-2! E2-2? G2-2 E2-2? A2-2! G2-2? E2-2 G2-2?
+
+akkorde|Quetsche mit Gegenwind|Akkordeon
+  .-2 E4+G4+C5-2! .-1 E4+G4+C5-1? .-2 E4+G4+C5-2! .-1 E4+G4+C5-1? E4+G4+C5-2 .-2
+akkorde|Klampfe am Deich|Lagerfeuer-Gitarre
+  C3+G3+C4+E4-3! G3+C4+E4-1? .-2 G3+C4+E4-2 C3+G3+C4+E4-3! G3+C4+E4-1? G3+C4+E4-2! G3+C4+E4-2?
+akkorde|Nebel mit Ansage|Himmelschor
+  C4+E4+G4-16? C4+G4+C5-10? E4+G4+C5-6?
+akkorde|Kaffeeklavier|Klavier
+  C3+C4-1! .-1 E4+G4+C5-1? .-1 G3-1 .-1 E4+G4+C5-2! C3+C4-1! .-1 E4+G4+C5-1? E4+G4+C5-1? G3-1 .-1 E4+G4+C5-2!
+akkorde|Kleckerburg|Kalimba
+  C5-1! .-1 G4-1 E4-1 C5-1! .-1 G4-2 E5-1! .-1 C5-1 G4-1 C5-2! G4-2?
+akkorde|Blech im Gegenlicht|Synth-Bläser
+  E4+G4+C5-2! .-2 E4+G4+C5-1 .-1 G4+C5+E5-4! .-6 .-4 E4+G4+C5-1 .-1 E4+G4+C5-2! G4+C5+E5-4! .-4
+akkorde|Banjo sucht Anschluss|Banjo
+  C4-1! G4-1 C5-1 E4-1! G4-1 C5-1 C4-1! G4-1 E5-1! C5-1 G4-1 E4-1! C5-1 G4-1 E4-1! G4-1
+
+# Paar: Krieg ich was ab? / Is' schon weg. Refrain: Onno für alle, zweite Stimme: Onno von unten
+melodie|Krieg ich was ab?|Okarina
+  E5-1! E5-1 .-2 G5-2! E5-2 .-8 D5-1! D5-1 .-2 G5-2! B5-2 .-8 E5-1! E5-1 .-2 A5-2! E5-2 .-8 F5-1! F5-1 .-2 A5-2! C6-3! .-7
+melodie|Is' schon weg|Klarinette
+  .-8 C5-2! G4-1 G4-1 C5-3! .-1 .-8 B4-2! G4-1 G4-1 D5-3! .-1 .-8 C5-2! A4-1 A4-1 E5-3! .-1 .-8 C5-2! A4-1 G4-1 F4-3! .-1
+melodie|Onno für alle|Trompete
+  G4-2! C5-2 E5-4! D5-2 C5-2 G4-3 .-1 G4-2! B4-2 D5-4! E5-2 D5-2 B4-3 .-1 A4-2! C5-2 E5-4! G5-2 E5-2 C5-3 .-1 A5-4! G5-2 F5-2 C5-6! .-2
+melodie|Onno von unten|Saxophon
+  E4-2! G4-2 C5-4! G4-4 E4-3 .-1 D4-2! G4-2 B4-4! G4-4 G4-3 .-1 E4-2! A4-2 C5-4! C5-4 A4-3 .-1 C5-4! A4-4 A4-6! .-2
+melodie|Pfützen auf Moll|Xylophon
+  E5-1! .-1 E5-1 D5-1 C5-2! .-4 G4-1 A4-1 C5-2! .-2 D5-1! .-1 D5-1 E5-1 D5-2! .-4 G4-1 A4-1 B4-2! .-2 E5-1! .-1 E5-1 G5-1 E5-2! .-4 A4-1 C5-1 E5-2! .-2 F5-1! .-1 F5-1 G5-1 A5-2! .-4 F5-1 D5-1 C5-2! .-2
+melodie|Funkel, Matsch, Funkel|Glockenspiel
+  C6-2! G5-2 E5-2 G5-2 .-8 B5-2! G5-2 D5-2 G5-2 .-8 C6-2! A5-2 E5-2 A5-2 .-4 E5-2 A5-2 C6-2! A5-2 F5-4 .-8
+melodie|Heimflug, endlich|Panflöte
+  C5-3! D5-1 E5-4 G5-6! .-2 D5-3! E5-1 G5-4 B5-6! .-2 A5-4! G5-2 E5-2 C5-6 .-2 F5-4! E5-2 D5-2 C5-6 .-2
+
+effekt|Onno sagt Nö|onno-noe.wav
+effekt|Onno gähnt|onno-gaehnt.wav
+effekt|Onno schimpft|onno-schimpft.wav
+effekt|Onno singt vor|onno-singt.wav|4
+effekt|Onno schnarcht|onno-schnarcht.wav
+effekt|Schnabel klopft an|schnabel-klopft.wav
+effekt|Onno klaut Pommes|pommes-klau.wav
+effekt|Bruchlandung|bruchlandung.wav
+effekt|Onno rückwärts|onno-rueckwaerts.wav
+
+# aufbau: 1|Wellen am Strand|2; 1|Möwe ruft|1; 2|Möwe lacht|1; 3|Wattläufer|2; 3|Strandkorb-Ukulele|6; 5|Schunkelbrise|3; 5|Barfuß im Schlick|4; 5|Möwe auf Pfahl|4; 8|Über die Reling|1; 9|Fischbrötchen-Stampf|4; 9|Muschelkiste|8; 9|Seebeine|8; 9|Quetsche auf zwei|8; 9|Krabbengang|4; 12|Onno trötet Tusch|1; 13|Sturm im Eimer|4; 13|Tuten und Blasen|4; 17|Nebelhorn|2; 17|Schiffsglocke|2

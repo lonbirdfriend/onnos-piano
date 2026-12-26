@@ -1,0 +1,260 @@
+paket|Reggaeton|ph-equalizer-fill|#9B2FAE|94|Nachdenklich|Ein Rhythmus, zwölf Ausreden, kein Stillstand.
+
+# Dembow: gerade Bassdrum, Snare auf Schlag 3, 6, 11 und 14. Familie 1: Hausflur leise, Hausflur, Hausflur voll, Hausflur Refrain
+beat|Hausflur leise|Hip-Hop-Maschine
+  36:X...o...X...o...
+  37:...X..X....X..X.
+beat|Hausflur|Hip-Hop-Maschine
+  36:X...X...X...X...X...X...X...X...
+  38:...X..X....X..X....X..X....X..X.
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.xxx.
+beat|Hausflur voll|Hip-Hop-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  38:...X..X....X..X....X..X....X..Xx
+  39:......X.......X.......X.......X.
+  42:xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.
+  46:...............o................
+  82:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Hausflur Refrain|Hip-Hop-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X.x.X...X...X...X...X...X...X...XX..
+  38:...X..X....X..X....X..X....X..X....X..X....X..X....X..X....X.xXx
+  39:...X..X....X..X....X..X....X..X....X..X....X..X....X..X....X..X.
+  42:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  54:x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...
+# Familie 2: trocken mit Holz und Timbales
+beat|Kiste und Karton|Roboter-Schlagzeug
+  36:X...X...X...X...
+  37:...X..X....X..X.
+  76:X..X..X...X.X...
+  42:..x...x...x...x.
+beat|Karton mit Deckel|Roboter-Schlagzeug
+  36:X..xX...X..xX...X..xX...X...X..x
+  38:...o..X....o..X....o..X....o..Xx
+  65:...X..X....X..X....X..X.x..X.xX.
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Dach vom Karton fliegt|Roboter-Schlagzeug
+  36:X..xX...X..xX...X..xX...X..xX.x.X..xX...X..xX...X..xX...X.X.X...
+  38:...X..X....X..X....X..X....X..X....X..X....X..X....X..X.x.xX.xXX
+  39:......X.......X.......X.......X.......X.......X.......X.......X.
+  65:..x..x..x.x..x....x..x..x.x..xx...x..x..x.x..x....x..x..x.x..xx.
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  82:o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...
+# Familie 3: halb so eilig, tief und dunkel
+beat|Tiefgarage nachts|Hip-Hop-Maschine
+  36:X.......X...o...X......xX.......
+  37:...X..X.......X....X..X....x..X.
+  42:x...x...x...x.x.x...x...x...x.x.
+beat|Tiefgarage mit Echo|Hip-Hop-Maschine
+  36:X......xX...X...X...X...X..x....
+  38:......X.......X.......X.......X.
+  37:...X...x...X...x...X...x...X.x..
+  42:x.xxx.x.xxx.x.x.x.xxx.x.x.xxxxxx
+# Familie 4: nach vorn, für die Tanzfläche
+beat|Kurz vor Mitternacht|Disco-Maschine
+  36:X...X...X...X...
+  38:...X..X....X..X.
+  46:..o...o...o...o.
+  42:x.x.x.x.x.x.x.x.
+  70:oxxxoxxxoxxxoxxx
+beat|Kurz nach Mitternacht|Disco-Maschine
+  36:X..XX...X..XX...X..XX...X..XX.X.
+  38:...X..X....X..X....X..X....X..X.
+  39:....X.......X.......X.......X...
+  46:..o...o...o...o...o...o...o...o.
+  54:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+# Einzelgänger
+beat|Snare kommt zu spät|Hip-Hop-Maschine
+  36:X...X...X...X...X...X...X...X...
+  38:...X...X...X..X....X...X...X...X
+  42:xxx.xx.xxxx.xx.xxxx.xx.xxxx.xx.x
+beat|Eins fehlt heute|Roboter-Schlagzeug
+  36:....X...X..xX.......X...X...X.x.
+  38:......X....X..X.......X....X..Xx
+  56:x.....x...x.....x.....x...x...x.
+  42:..xx..xx..xx..xx..xx..xx..xx..xx
+  63:...o...............o.o..........
+beat|Nur Snare und Mut|Hip-Hop-Maschine
+  38:...o..X....o..X....o..X....o..Xx
+  39:..............X.......X.......X.
+  82:x.xox.xox.xox.xox.xox.xox.xox.xo
+beat|Handgemacht|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X..xX...
+  37:...X..X....X..X....X..X....X..X.
+  64:x...x...x...x...x...x...x...x.x.
+  62:..x..x..x.x..x....x..x..x.x..x..
+  63:.......o......oo.......o......X.
+
+perk|Rassel rollt|Pop-Schlagzeug
+  82:xxXxxxXxxxXxxxXx
+perk|Dembow auf Holz|Pop-Schlagzeug
+  76:...X..X....X..X.
+  77:X...X...X...X...
+perk|Conga hält dagegen|Pop-Schlagzeug
+  62:x.x..x..x.x..x..x.x..x..x.x..x.x
+  63:...X..X............X..X....X....
+  64:..........X.X.................X.
+perk|Timbales melden sich|Pop-Schlagzeug
+  65:X.xX.xX.X.xX.xX.X.xX.xX.X.x.....
+  66:............................X.XX
+perk|Glocke unterm Tisch|Hip-Hop-Maschine
+  56:..x...x...x..x.x..x...x...x.x...
+perk|Klatschen am Rand|Disco-Maschine
+  39:......o.......o.......o....o..o.
+  75:x.......x.......x.......x.....x.
+perk|Ratsche mit Manieren|Pop-Schlagzeug
+  73:x.x.....x.x.....
+  74:....o.......o...
+  69:..x...x...x...x.
+perk|Kleinkram im Regal|Pop-Schlagzeug
+  80:..x...x.....x.....x...x...x.....
+  81:..........o...................o.
+  75:X..X......X.....X..X........X...
+  77:......x...............x..x......
+perk|Bongo erzählt lang|Pop-Schlagzeug
+  60:X.xX.xX.x.xX.x..X.xX.xX.........X.xX.xX.x.xX.x..X.X.X..X.XX.....
+  61:.......o......oo.......oX.oX..o........o......oo...........X.X.X
+  54:......x.......x.......x.......x.......x.......x.......x.......x.
+
+fill|Dembow stolpert|Hip-Hop-Maschine
+  36:X...X...X.......
+  38:...X..X.x.xXxXXX
+fill|Loch im Boden|Hip-Hop-Maschine
+  36:X...............
+  38:...X..X.........
+  42:..............xx
+fill|Timbales kippen|Pop-Schlagzeug
+  65:X.XxX.Xx........
+  66:........X.XxXXXX
+  36:X...X...X...X...
+fill|Vier Schläge Ernst|Roboter-Schlagzeug
+  36:X...X...X...X...
+  38:X...X...X...X.XX
+  49:X...............
+fill|Rolle rückwärts|Roboter-Schlagzeug
+  38:XXxXXxX.X.x.X...
+  36:X.....X.....X...
+fill|Toms im Fahrstuhl|Roboter-Schlagzeug
+  50:X..x............
+  48:...X..x.........
+  47:......X..x......
+  45:.........X..x...
+  41:............X.XX
+  36:X.......X.......
+fill|Zwei Takte Treppe|Hip-Hop-Maschine
+  38:X...X...X...X...X.X.X.X.XXXXXXXX
+  36:X...X...X...X...X...X...X.......
+  39:............X.......X...........
+  82:o.o.o.o.o.o.o.o.oooooooo........
+fill|Punkt im Hausflur|Hip-Hop-Maschine
+  49:X...............
+  36:X...............
+  39:X...............
+
+# Bass, tief. Ruhig: Liegt im Keller. Mit dem Dembow: Bass nickt mit. Refrain: Kellerlicht an
+bass|Liegt im Keller|Synth-Bass
+  C2-14! .-2
+bass|Bass nickt mit|Synth-Bass
+  C2-3! C2-3 .-2 C2-3! C2-3 .-2
+bass|Kellerlicht an|Synth-Bass
+  C2-3! C2-1 .-2 C2-2! G2-2 .-1 G2-1! E2-2 D2-2? C2-3! C2-1 .-2 C2-2! C3-2! .-1 B2-1 G2-2 E2-2?
+bass|Tritt auf die Eins|Synth-Bass
+  C2-4! .-4 G1-2 .-2 C2-2! .-2
+bass|Drei gegen vier|Synth-Bass
+  C2-3! E2-3 G2-2! C2-3! G2-3 E2-2
+bass|Bass wartet ab|Synth-Bass
+  .-4 C2-2! .-2 .-4 C2-2! G2-1 .-1 .-4 C2-2! .-2 C2-3! E2-1 .-2 G2-2? .-4 C2-2! .-2 .-4 G2-2! E2-1 .-1 C2-2! .-2 C2-2! .-2 G2-1! E2-1 D2-1 .-1 C2-3! .-1
+bass|Oktave links, rechts|Synth-Bass
+  C2-2! .-1 C3-1! .-2 C3-1 .-1 C2-2! .-1 C3-1! .-2 C3-1? .-1
+bass|Schwerer Vorhang|Synth-Bass
+  C2-6! .-2 C2-3! G1-3 .-2 C2-6! .-2 E2-3! D2-3 .-2
+bass|Holzfuß im Takt|E-Bass
+  C2-2! .-2 G2-2? .-2 C2-2! .-2 G2-2? E2-2
+bass|Nimmt die Treppe|E-Bass
+  C2-3! C2-1? .-2 E2-2 G2-3! E2-3 D2-2 C2-3! C2-1? .-2 G2-2 A2-3! G2-3 E2-2
+bass|Vier Etagen tief|Synth-Bass
+  C2-3! C2-3 .-2 C2-3! E2-3 .-2 C2-3! C2-3 .-2 G2-3! E2-3 .-2 C2-3! C2-3 .-2 C2-3! G2-3 .-2 C2-3! C2-1 .-2 G2-2! E2-2 .-1 D2-1 C2-2! .-2
+bass|Bass macht Sprüche|Synth-Bass
+  C2-2! .-1 C2-1? E2-1 .-1 G2-2! .-2 C2-1! C2-1? .-2 D2-2 C2-2! .-1 C2-1? G2-1 .-1 C3-2! .-1 B2-1 G2-1! .-1 E2-2 .-2 C2-2! .-1 C2-1? E2-1 .-1 G2-2! .-2 C2-1! C2-1? .-2 D2-2 .-2 C2-1! C2-1 .-2 E2-1! G2-1 .-1 G2-1! E2-1 D2-1 C2-3! .-1
+
+# Akkorde. Flächen: Nebel im Hof, Samtvorhang. Zupfer: dunkel und trocken. Refrain: Große Fenster
+akkorde|Nebel im Hof|Traumwelt
+  C4+E4+G4-15? .-1 C4+E4+G4-15? .-1 C4+E4+G4-15? .-1 C4+E4+G4-7? .-1 E4+G4+C5-7? .-1
+akkorde|Samtvorhang|Streichorchester
+  C4+E4+G4-16? G3+C4+E4-16? C4+E4+G4-8? C4+G4-8? G3+C4+E4-12? .-4
+akkorde|Dunkler Zupfer|Gezupfte Geigen
+  C4-1! .-2 G4-1 .-2 E4-1! .-1 C4-1 .-2 G4-1! .-2 E4-1 .-1
+akkorde|Zupfer im Dreierpack|Gitarre
+  C4-1! E4-1 G4-1 C5-1! G4-1? E4-1 G4-1! E4-1? C4-1! E4-1 G4-1 C5-1! G4-1? E4-1 G4-1! .-1
+akkorde|Dembow in Akkorden|80er E-Piano
+  C4+E4+G4-3! C4+E4+G4-3 .-2 C4+E4+G4-3! C4+E4+G4-3 .-2
+akkorde|Zwei Finger genügen|Klavier
+  C4+G4-1! .-2 C4+E4-1 .-2 C4+G4-2! .-3 C4+E4-1! .-2 C4+G4-2 C4+G4-1! .-2 C4+E4-1 .-2 C4+G4-2! .-1 E4+C5-1! .-1 E4+C5-1? .-2 G3+E4-2
+akkorde|Glocken im Treppenhaus|Glockenspiel
+  C5-1! .-2 G5-1 .-2 E5-1? .-1 .-3 C5-1! .-2 E5-1? .-1 C5-1! .-2 G5-1 .-2 E5-1? .-1 .-3 G5-1! .-2 C6-1? .-1
+akkorde|Orgel im Untergeschoss|Rockorgel
+  C4+E4-2? .-1 C4+E4-1? .-2 C4+G4-2? .-8 C4+E4-2? .-1 C4+E4-1? .-2 E4+G4-2? .-3 E4+G4-1? .-2 C4+E4-2?
+akkorde|Große Fenster|Synth-Bläser
+  C4+G4-6 .-2 C4+E4-3 C4+E4-3? .-2 C4+G4-6 .-2 E4+G4-3 E4+C5-3? .-2
+akkorde|Blech in kurzen Hosen|Blasorchester
+  .-3 E4+G4+C5-1! .-2 E4+G4+C5-1! .-1 .-8 .-3 E4+G4+C5-1! .-2 E4+G4+C5-1! .-1 .-3 G4+C5+E5-1! .-2 E4+G4+C5-2 .-3 E4+G4+C5-1! .-2 E4+G4+C5-1! .-1 .-8 E4+G4+C5-1! .-2 E4+G4+C5-1! .-2 G4+C5+E5-2! .-2 E4+G4+C5-4 .-2
+akkorde|Nylon nach Feierabend|Gitarre
+  C3-2! G3-1 E4-2 .-1 C4+E4-2! .-2 G3-1 C4+E4-2 .-1 G3-2? C3-2! G3-1 E4-2 .-1 C4+G4-2! .-2 E4-1 C4+E4-2 .-1 G3-2? C3-2! G3-1 E4-2 .-1 C4+E4-2! .-2 G3-1 C4+E4-2 .-1 G3-2? C3-1! E3-1 G3-1 C4-1 E4-2! .-2 G4-2! E4-1 C4-3 .-2
+akkorde|Glas auf dem Sims|Kristallhöhle
+  .-2 E4+G4-1! .-3 E4+C5-2 .-2 E4+G4-1! .-3 C4+G4-2?
+akkorde|Harfe hat Schatten|Harfe
+  C3-1! G3-1 C4-1 E4-1 G4-2! .-2 E4-1 C4-1 G3-2? .-4 C3-1! G3-1 C4-1 E4-1 C5-2! .-2 G4-1 E4-1 C4-2? .-4 C3-1! G3-1 C4-1 E4-1 G4-2! .-2 C5-1 G4-1 E4-2? .-4 C3-1! E3-1 G3-1 C4-1 E4-1! G4-1 C5-1 E5-1 .-2 C5-1? G4-1? E4-3? .-1
+akkorde|Tür zu, Licht aus|Klavier
+  C3+C4+E4+G4-12 .-4
+
+# Melodien über Am F C G, Fünftonreihe. Paare: Nachbar klingelt / Keiner macht auf, Leise Glocke / Glocke zurück. Refrain: Alle auf den Hof, dazu Hof, zweite Stimme
+melodie|Nachbar klingelt|Kristallhöhle
+  A4-1! .-2 C5-1 .-2 E5-2! D5-1 C5-1 A4-1 .-5 A4-1! .-2 C5-1 .-2 D5-2! C5-1 A4-1 G4-1 .-5 G4-1! .-2 C5-1 .-2 E5-2! D5-1 C5-1 G4-1 .-5 G4-1! .-2 A4-1 .-2 D5-2! .-2 E5-1 .-1 D5-3 .-1
+melodie|Keiner macht auf|Kristallhöhle
+  .-6 E5-1! D5-1 C5-1 .-1 A4-1 C5-1 A4-3 .-1 .-6 D5-1! C5-1 A4-1 .-1 G4-1 A4-1 C5-3 .-1 .-6 E5-1! D5-1 C5-1 .-1 G4-1 C5-1 E5-3! .-1 D5-2! .-1 C5-1 .-2 A4-1 .-1 G4-2 A4-4 .-2
+melodie|Alle auf den Hof|Synth-Bläser
+  E5-3! E5-3 D5-2 C5-3! A4-3 .-2 C5-3! C5-3 D5-2 A4-6 .-2 E5-3! E5-3 G5-2 E5-3! C5-3 .-2 D5-3! D5-3 E5-2 D5-3! C5-1 A4-2 .-2
+melodie|Hof, zweite Stimme|Synth-Bläser
+  C5-3! C5-3 A4-2 A4-3! E4-3 .-2 A4-3! A4-3 A4-2 E4-6 .-2 C5-3! C5-3 E5-2 C5-3! G4-3 .-2 G4-3! G4-3 C5-2 A4-3! G4-1 E4-2 .-2
+melodie|Leise Glocke|Glockenspiel
+  A5-2! .-4 E5-2 .-3 C5-1 .-2 D5-2? E5-3! .-13 G5-2! .-4 E5-2 .-3 C5-1 .-2 E5-2? D5-3! .-13
+melodie|Glocke zurück|Glockenspiel
+  .-8 C5-1! D5-1 .-1 E5-1 .-2 A5-2! .-8 C5-1! D5-1 .-1 E5-1 .-2 C5-2! .-8 E5-1! G5-1 .-1 E5-1 .-2 C5-2! .-8 D5-1! E5-1 .-1 D5-1 .-2 A4-2!
+melodie|Dembow mit Ohrwurm|Gezupfte Geigen
+  A4-1! A4-1 .-1 C5-1! .-2 A4-1 .-1 E5-1! D5-1 .-1 C5-1! .-2 A4-1 .-1 A4-1! A4-1 .-1 C5-1! .-2 A4-1 .-1 G4-1! A4-1 .-1 C5-1! .-4 G4-1! G4-1 .-1 C5-1! .-2 G4-1 .-1 E5-1! D5-1 .-1 C5-1! .-2 G4-1 .-1 G4-1! A4-1 .-1 D5-1! .-2 E5-1 .-1 D5-1! C5-1 .-1 A4-1! .-4
+melodie|Schlangenlinie|Klarinette
+  A4-2 C5-1 D5-3! C5-2 E5-6! .-2 D5-1 C5-1 A4-4! .-2 C5-1 D5-1 C5-4 .-2 G4-2 C5-1 D5-3! E5-2 G5-6! .-2 E5-1 D5-1 C5-2 D5-4! .-2 A4-4 .-2
+melodie|Trompete auf dem Dach|Trompete
+  .-8 A4-1! C5-1 D5-1 E5-3! .-2 D5-1! C5-1 A4-4 .-10 .-8 G4-1! C5-1 D5-1 G5-3! .-2 E5-1! D5-1 D5-6 .-8
+melodie|Chor im Parkhaus|Himmelschor
+  A4-6! G4-2 A4-6 .-2 C5-6! A4-2 G4-6 .-2 E5-6! D5-2 C5-6 .-2 D5-6! C5-2 A4-6 .-2
+melodie|Gitarre hat Ausgang|Gitarre
+  E5-1! D5-1 C5-1 A4-1 .-2 C5-1 D5-1 E5-2! .-2 A4-2 .-2 C5-1! A4-1 G4-1 A4-1 .-2 C5-1 D5-1 C5-2! .-6 E5-1! D5-1 C5-1 G4-1 .-2 C5-1 D5-1 E5-2! .-2 G5-2 .-2 D5-1! E5-1 D5-1 C5-1 .-1 A4-1 C5-1 .-1 A4-3! .-5
+melodie|Zerhackter Neonfisch|Weltraum
+  A4-1! .-1 A4-1 E5-1! .-1 E5-1 D5-1 .-1 C5-1! .-1 C5-1 D5-1! .-1 A4-1 .-2 A4-1! .-1 A4-1 E5-1! .-1 G5-1 E5-1 .-1 D5-1! .-1 C5-1 A4-1! .-4 G4-1! .-1 G4-1 E5-1! .-1 E5-1 D5-1 .-1 C5-1! .-1 C5-1 E5-1! .-1 G4-1 .-2 .-2 D5-1! D5-1 .-1 E5-1! D5-1 .-1 C5-1! .-1 A4-1 A4-1! .-4
+melodie|Ruf und Schulterzucken|80er E-Piano
+  E5-2! D5-1 E5-3! .-2 .-4 C5-1? A4-1? .-2 E5-2! D5-1 C5-3! .-2 .-4 A4-1? G4-1? .-2 E5-2! D5-1 E5-3! .-2 .-4 G5-1? E5-1? .-2 D5-2! C5-1 D5-3! .-2 C5-1? A4-1? .-1 A4-3 .-2
+melodie|Refrain mit Kapuze|Kalimba
+  .-2 E5-1! .-1 E5-1 .-1 D5-1 C5-1 .-2 A4-1! C5-1 A4-2 .-2 .-2 C5-1! .-1 C5-1 .-1 D5-1 C5-1 A4-3 .-5 .-2 E5-1! .-1 E5-1 .-1 G5-1 E5-1 .-2 D5-1! E5-1 C5-2 .-2 .-2 D5-1! .-1 D5-1 .-1 E5-1 D5-1 C5-1 A4-3! .-4
+melodie|Und tschüss, Hausflur|Synth-Bläser
+  A5-1! .-2 E5-1! .-2 D5-1 C5-1 A4-4! .-4
+
+effekt|Dunkles Blech|horn-stich.wav
+effekt|Blech mal drei|horn-dreier.wav
+effekt|Blech kippt weg|horn-kippt.wav
+effekt|Snare hat es eilig|dembow-wirbel.wav|4
+effekt|Bass taucht ab|basssturz.wav
+effekt|Kellertür fällt zu|tiefschlag.wav
+effekt|Glocke im Tunnel|glocke-dunkel.wav
+effekt|Glöckchen stolpern|glocken-lauf.wav|4
+effekt|Glocke saugt ein|glocke-rueckwaerts.wav
+effekt|Oh aus der Ferne|stimme-oh.wav
+effekt|Aah im Reißwolf|stimme-schnipsel.wav|4
+effekt|Hey im Treppenhaus|ruf-alle.wav
+effekt|Tunnel wird heller|anlauf-dunkel.wav
+effekt|Platte macht Pause|plattenbremse.wav
+effekt|Zupfer im Hinterhof|zupfer-tief.wav
+effekt|Kratzer rückt an|kratzer.wav
+
+# aufbau: 1|Hausflur leise|4; 1|Dunkler Zupfer|8; 1|Leise Glocke|4; 3|Glocke im Tunnel|1; 4|Glocke saugt ein|1; 5|Hausflur|7; 5|Bass nickt mit|8; 5|Nachbar klingelt|4; 9|Keiner macht auf|4; 9|Rassel rollt|4; 12|Dembow stolpert|1; 12|Snare hat es eilig|1; 13|Hausflur Refrain|7; 13|Kellerlicht an|8; 13|Große Fenster|8; 13|Alle auf den Hof|8; 13|Kellertür fällt zu|1; 17|Hof, zweite Stimme|4; 17|Dembow in Akkorden|4; 20|Timbales kippen|1; 17|Blech mal drei|1; 21|Karton mit Deckel|7; 21|Drei gegen vier|4; 25|Vier Etagen tief|4; 21|Zupfer im Dreierpack|8; 21|Dembow mit Ohrwurm|4; 25|Trompete auf dem Dach|4; 25|Conga hält dagegen|4; 28|Vier Schläge Ernst|1; 28|Kratzer rückt an|1; 29|Tiefgarage nachts|2; 29|Liegt im Keller|4; 29|Nebel im Hof|4; 29|Refrain mit Kapuze|4; 30|Oh aus der Ferne|1; 31|Zwei Takte Treppe|2; 32|Tunnel wird heller|1; 33|Hausflur Refrain|8; 33|Kellerlicht an|8; 33|Große Fenster|8; 33|Alle auf den Hof|8; 33|Hof, zweite Stimme|8; 33|Glocken im Treppenhaus|8; 33|Timbales melden sich|8; 33|Kellertür fällt zu|1; 37|Hey im Treppenhaus|1; 41|Punkt im Hausflur|1; 41|Bass taucht ab|1; 41|Tür zu, Licht aus|1; 41|Und tschüss, Hausflur|1

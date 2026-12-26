@@ -1,0 +1,272 @@
+paket|Reggae|palm-tree|#2FB67C|76|Fröhlich|Hier wird nicht gehetzt. Außer beim Ska.
+
+# Familie: Ein Tropfen (karg), Halb so eilig (normal), Große Sonne (voll). Ska läuft im selben Tempo, zählt nur doppelt so schnell
+beat|Ein Tropfen|Pop-Schlagzeug
+  36:....X.......X...
+  37:....X.......X...
+  42:o.x.o.x.o.x.o.x.
+beat|Halb so eilig|Pop-Schlagzeug
+  36:....X.......X.......X.......X...
+  37:....X..x....X.......X..x..x.X..x
+  42:o.xxo.xxo.xxo.xxo.xxo.xxo.xxo...
+  46:..............................o.
+beat|Sonnendeck|Pop-Schlagzeug
+  36:X......xX.......X......xX.x.....
+  38:....X.......X.......X.......X..x
+  42:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Treppensteiger|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  37:....X..x....X.......X..x..x.X.x.
+  42:o.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xx
+beat|Dub im Keller|Hip-Hop-Maschine
+  36:....X.......X..x....X......xX...
+  37:......x..x........x......x....x.
+  46:..o.......................o.....
+  42:o...x...o...x...o...x...o...x...
+beat|Große Sonne|Pop-Schlagzeug
+  49:....X...........................................................
+  36:x...X..xx...X...x...X..xx...X..xx...X..xx...X...x...X..xx.x.X...
+  38:....X.......X.......X.......X..x....X.......X.......X..x....X.xx
+  42:o.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xxo.xx
+  54:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+beat|Skafuß|Pop-Schlagzeug
+  36:X...X...X...X...
+  37:..X...X...X...X.
+  42:.o.o.o.o.o.o.o.o
+beat|Ska mit Rückenwind|Rock-Schlagzeug
+  36:X...X..xX...X...X...X..xX...X.x.X...X..xX...X...X...X..xX..xX...
+  38:..X...X...X...X...X...X...X...Xx..X...X...X...X...X...X...X..xXX
+  51:xoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxo
+  49:X...............................................................
+
+perk|Herzklopftrommel|Pop-Schlagzeug
+  64:X..x....X..x....X..x....X..x..x.
+  63:......o.......o.......o...o...o.
+perk|Rassel im Halbschlaf|Pop-Schlagzeug
+  70:x.oxx.oxx.oxx.ox
+perk|Zwei Glocken, ein Weg|Pop-Schlagzeug
+  67:X.....x...X.........x...X.....x.
+  68:...o..........o.X......o....o...
+perk|Bongos am Strand|Pop-Schlagzeug
+  60:..x.X.x...x.X..x..x.X.x...x.X.xx
+  61:o.......o.......o......oo..o....
+perk|Ska-Tamburin|Pop-Schlagzeug
+  54:.x.X.x.X.x.X.x.X
+
+fill|Timbales mit Rabatz|Pop-Schlagzeug
+  65:X.xxX.xX.xX.....
+  66:............X.X.
+  36:............X...
+fill|Kurz gestolpert|Pop-Schlagzeug
+  36:....X.........X.
+  37:....X..x........
+  38:..........XxX.X.
+  42:o.xxo.xx........
+fill|Tomate rollt weg|Pop-Schlagzeug
+  36:X.......X.......
+  48:x.xXx.X.........
+  45:.......xX.X.....
+  41:...........xX.XX
+fill|Ska-Schluckauf|Rock-Schlagzeug
+  36:X...X...X.X.X...
+  38:..X...X..X.X..XX
+  42:.o.o.o..........
+fill|Füße in den Sand|Pop-Schlagzeug
+  65:x.xX............
+  36:....X...........
+  38:....X...........
+  49:....X...........
+
+# Bass. Ruhig: Tiefenentspannt, Untergeschoss. Treibend: Ska-Spaziergang
+bass|Tiefenentspannt|E-Bass
+  C2-3! C2-1? .-4 E2-2 G2-2! E2-2 .-2
+bass|Lässt die Eins weg|E-Bass
+  .-4 C2-2! C2-2 .-2 G1-2 A1-2 B1-2 .-4 C2-2! C2-2 .-2 E2-2 D2-2? .-2
+bass|Untergeschoss|Synth-Bass
+  C2-6! .-2 G1-2 .-2 C2-2? .-2 C2-3! C2-3 .-10
+bass|Füße hoch|E-Bass
+  C2-2! .-2 G2-2 E2-2 C2-2! .-2 G1-2 .-2
+bass|Barfuß treppab|E-Bass
+  G2-2! E2-2 C2-4! .-2 C2-2? E2-2 D2-2
+bass|Ska-Spaziergang|E-Bass
+  C2-2! C2-2? E2-2 E2-2? G2-2! G2-2? A2-2 G2-2? C2-2! E2-2 G2-2 A2-2! G2-2 E2-2 D2-2 B1-2
+bass|Springt übers Handtuch|E-Bass
+  C2-1! .-1 C2-1 .-1 G1-2! .-2 C2-1! .-1 E2-1 .-1 G2-2! .-2
+
+# Akkorde. Rhythmus: Schrammel auf und, Klavier auf und, Blubberorgel. Fläche: Orgel in der Sonne
+akkorde|Schrammel auf und|E-Gitarre
+  .-2 G4+C5+E5-1! .-3 G4+C5+E5-1 .-3 G4+C5+E5-1! .-3 G4+C5+E5-1 .-1
+akkorde|Klavier auf und|Klavier
+  .-2 E4+G4+C5-1! .-3 E4+G4+C5-1! E4+G4+C5-1? .-2 E4+G4+C5-1! .-3 E4+G4+C5-1! .-1
+akkorde|Blubberorgel|Jazzorgel
+  .-1 C3+G3-1? E4+G4+C5-1! C3+G3-1? .-1 C3+G3-1? E4+G4+C5-1! C3+G3-1? .-1 C3+G3-1? E4+G4+C5-1! C3+G3-1? .-1 C3+G3-1? E4+G4+C5-1! C3+G3-1?
+akkorde|Orgel in der Sonne|Rockorgel
+  C4+E4+G4-16? E4+G4+C5-16?
+akkorde|Ska-Schrammel|E-Gitarre
+  .-1 G4+C5+E5-1! .-1 G4+C5+E5-1 .-1 G4+C5+E5-1! .-1 G4+C5+E5-1 .-1 G4+C5+E5-1! .-1 G4+C5+E5-1 .-1 G4+C5+E5-1! .-1 G4+C5+E5-1
+akkorde|Bläser im Chor|Synth-Bläser
+  .-2 E4+G4+C5-1! .-1 E4+G4+C5-1 .-1 G4+C5+E5-4! .-6 .-10 G4+C5+E5-1! .-1 E4+G4+C5-3! .-1
+akkorde|Ukulele im Liegestuhl|Ukulele
+  .-2 G4+C5+E5-1! .-1 .-1 G4+C5+E5-1? G4+C5+E5-1! .-1 .-2 G4+C5+E5-1! .-1 .-1 G4+C5+E5-1? G4+C5+E5-1! G4+C5+E5-1?
+akkorde|Blech aus der Tonne|Karibische Steel Drums
+  C4-1! G4-1 E4-1 C5-1! .-1 G4-1 E4-2 C4-1! G4-1 E4-1 C5-1! .-1 G4-1 E5-2
+akkorde|Sonne weg, Licht aus|80er E-Piano
+  C3+G3+C4+E4+G4-14 .-2
+
+# Melodien über C F G C. Paar: Post vom Strand / Rückantwort. Refrain: Bläser mit Hut plus Sax geht nebenher (zweite Stimme)
+melodie|Post vom Strand|Akkordeon
+  .-2 E5-2! E5-2 D5-2 C5-4 G4-3 .-1 .-2 F5-2! F5-2 E5-2 C5-4 A4-3 .-1 .-2 D5-2! D5-2 E5-2 D5-4 B4-3 .-1 C5-2 D5-2 E5-6! .-6
+melodie|Rückantwort|Akkordeon
+  .-2 G5-2! G5-2 E5-2 C5-4 E5-3 .-1 .-2 A5-2! G5-2 F5-2 C5-4 A4-3 .-1 .-2 G5-2! F5-2 D5-2 B4-4 D5-3 .-1 E5-2 D5-2 C5-6! .-6
+melodie|Bläser mit Hut|Trompete
+  G4-2 C5-2 E5-4! E5-2 D5-2 C5-3 .-1 A4-2 C5-2 F5-4! F5-2 E5-2 C5-3 .-1 G4-2 B4-2 D5-4! G5-4 D5-3 .-1 E5-3! D5-1 C5-8 .-4
+melodie|Sax geht nebenher|Saxophon
+  E4-2 G4-2 C5-4! C5-2 B4-2 G4-3 .-1 F4-2 A4-2 A4-4! A4-2 C5-2 A4-3 .-1 D4-2 G4-2 B4-4! B4-4 G4-3 .-1 C5-3! B4-1 G4-8 .-4
+melodie|Ska-Fanfare|Trompete
+  C5-1! .-1 C5-1 D5-1 E5-2! C5-2 G4-2 C5-2 E5-3! .-1 C5-1! .-1 C5-1 D5-1 F5-2! C5-2 A4-2 C5-2 F5-3! .-1 B4-1! .-1 B4-1 C5-1 D5-2! B4-2 G4-2 B4-2 D5-3! .-1 E5-1! .-1 D5-1 .-1 C5-2! G4-2 C5-4! .-4
+melodie|Tropfsteinhöhle|Klarinette
+  .-4 G4-1 .-1 C5-2! .-2 E5-3 .-3 .-4 A4-1 .-1 C5-2! .-2 F5-3 .-3 .-4 G4-1 .-1 B4-2! .-2 D5-3 .-3 E5-2! D5-1 C5-1 G4-4 .-8
+melodie|Hängematte|Karibische Steel Drums
+  E5-1! .-1 G5-2 E5-1 D5-1 C5-2 .-2 E5-2! G4-4 F5-1! .-1 A5-2 F5-1 E5-1 C5-2 .-2 F5-2! A4-4 D5-1! .-1 G5-2 D5-1 C5-1 B4-2 .-2 D5-2! G4-4 C5-2 E5-2 G5-2! E5-2 C5-6! .-2
+melodie|Krabbe hat Feierabend|Xylophon
+  C5-1! E5-1 G5-1 .-1 E5-1! G5-1 C6-1 .-1 G5-2! E5-2 C5-2 .-2 C5-1! F5-1 A5-1 .-1 F5-1! A5-1 C6-1 .-1 A5-2! F5-2 C5-2 .-2 B4-1! D5-1 G5-1 .-1 D5-1! G5-1 B5-1 .-1 G5-2! D5-2 B4-2 .-2 C6-2! G5-2 E5-2 D5-2 C5-4! .-4
+melodie|Alle im Wasser|Chor
+  G4-4! E4-2 G4-2 C5-6! .-2 A4-4! F4-2 A4-2 C5-6! .-2 B4-4! G4-2 B4-2 D5-6! .-2 E5-4! D5-2 D5-2 C5-6! .-2
+
+effekt|Dub-Sirene|dub-sirene.wav
+effekt|Sirene tiefergelegt|dub-sirene-tief.wav
+effekt|Akkord mit Echo|echohieb.wav|4
+effekt|Federhall-Tritt|federhall.wav
+effekt|Boxenwand|tiefschlag.wav
+effekt|Hey über den Hof|hey-echo.wav
+effekt|Gischt mit Echo|rauschecho.wav
+effekt|Laser am Strand|laser-echo.wav
+effekt|Lufthorn|lufthorn.wav
+effekt|Nochmal von vorn|zurueckspulen.wav
+effekt|Flut kommt|anlauf.wav
+
+# Nachschlag. Familie: Auf Zehenspitzen (leise), Läuft doch (normal), Hochsaison (voll). Skaschuhe zählen doppelt so schnell
+beat|Auf Zehenspitzen|Besen-Schlagzeug
+  36:....X.......X.......X.......X.x.
+  38:x.x.X.x.x.xxX.x.x.x.X.xxx.x.X.xx
+  51:o..xo..xo..xo..xo..xo..xo..xo..x
+beat|Läuft doch|Pop-Schlagzeug
+  36:X...X..xX...X...X...X..xX..xX...
+  38:....X.......X..x....X.......X.x.
+  44:x...x...x...x...x...x...x...x...
+  42:..X..xX...X..xX...X..xX...X.....
+  46:............................x...
+beat|Drei, drei, zwei|Roboter-Schlagzeug
+  36:X.....x.X.....x.X.....x.X...x...
+  38:...X..X....X..X....X..X....X..XX
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.xxxx
+beat|Trommeln am Feuer|Pop-Schlagzeug
+  36:X.......X.......X.......X.......
+  41:X..x....X..x....X..x....X..x..x.
+  45:......o.......oo......o....oo...
+  70:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Dub mit Löchern|Hip-Hop-Maschine
+  36:....X.......X.......X.........X.....X.......X..x................
+  37:............x..x......x.x.x.................x..x....X..x..x..x..
+  42:o...o...o...o...o...o...........o...o...o...o.............o.o...
+  46:..............................o...............................o.
+beat|Moped am Strandweg|Disco-Maschine
+  36:X..xX..xX..xX..xX..xX..xX..xX...
+  39:....X.......X.......X.......X.x.
+  42:.xX..xX..xX..xX..xX..xX..xX..x..
+beat|Skaschuhe|Pop-Schlagzeug
+  36:X.....X.X.....X.X.....X.X...X...
+  38:..X...X...X...X...X...X...X..XxX
+  46:.x.x.x.x.x.x.x.x.x.x.x.x.x.x....
+beat|Hochsaison|Pop-Schlagzeug
+  49:X...............................X...............................
+  36:X..xX..xX..xX..xX..xX..xX..xX.x.X..xX..xX..xX..xX..xX..xX.X.X...
+  38:....X..x....X..x....X..x....X.xx....X..x....X..x....X..x..xXxXXX
+  51:..X.X.X...X.X.X...X.X.X...X.X.X...X.X.X...X.X.X...X.X.X...X.X.X.
+  54:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+
+perk|Bambus im Wind|Pop-Schlagzeug
+  76:X..x..X...x..X..X..x..X...x.X.x.
+  77:....o.......o.......o.......o...
+perk|Reibe an der Düne|Pop-Schlagzeug
+  73:x.xxx.xxx.xxx.xx
+  74:....X.......X...
+perk|Kuhglocke im Echo|Pop-Schlagzeug
+  56:....X..o..x.........X..o..x...x.
+perk|Timbales nebenbei|Pop-Schlagzeug
+  65:..X..x....X..xx...X..x....X.x.xx
+  66:.......x...............x.......o
+
+fill|Eimer kippt um|Pop-Schlagzeug
+  38:X..x..X.........
+  45:.......X.X......
+  41:..........X.XxX.
+  36:X.......X.......
+fill|Leise raus|Hip-Hop-Maschine
+  37:X..x..x...x.....
+  42:x.x.x.x.x...x...
+  36:X...............
+fill|Schnarre sagt Moin|Pop-Schlagzeug
+  38:xxXxxxXxxxXxX...
+  36:....X.......X...
+  46:..............X.
+fill|Pauke ohne Eile|Pop-Schlagzeug
+  43:X.....X.........
+  41:........X...X.XX
+  37:....X.......X...
+  51:x...x...x...x...
+
+bass|Geht nur im Kreis|E-Bass
+  C2-2! E2-2 G2-3! .-1 G2-2! E2-2 C2-3 .-1
+bass|Eins, zwei, weg|E-Bass
+  C2-2! C2-2 .-12 C2-2! C2-2 .-4 E2-2! G2-2 E2-2 .-2
+bass|Schwerer als Sand|Synth-Bass
+  C2-4! .-2 C2-1 C2-1? E2-4! D2-2 .-2 C2-4! .-2 C2-1 C2-1? G2-2! E2-2 C2-2 .-2
+bass|Bass hat Rückenwind|E-Bass
+  C2-2! E2-2 G2-2! E2-2 A2-2! G2-2 E2-2 D2-2? C2-2! G2-2 E2-2! G2-2 C2-2! D2-2 E2-2 D2-2?
+bass|Drei Takte Geduld|E-Bass
+  C2-3! .-5 C2-2? .-6 C2-3! .-5 G2-2? .-6 C2-3! .-5 C2-2? .-6 C2-2! D2-2 E2-2 G2-2! A2-2 G2-2 E2-2 .-2
+bass|Morgens am Steg|E-Bass
+  C2-1! C2-1? .-2 G2-2! .-2 A2-1! G2-1 .-2 E2-2! .-2
+
+akkorde|Zweimal schrammeln|E-Gitarre
+  .-2 G4+C5+E5-1! G4+C5+E5-1? .-4 .-2 G4+C5+E5-1! G4+C5+E5-1? .-4 .-2 G4+C5+E5-1! G4+C5+E5-1? .-4 .-2 G4+C5+E5-1! .-1 G4+C5+E5-1! G4+C5+E5-1? .-2
+akkorde|Orgel mit Echo|Jazzorgel
+  .-2 E4+G4+C5-1! .-2 E4+G4+C5-1 .-2 E4+G4+C5-1? .-7 .-2 G4+C5+E5-1! .-2 G4+C5+E5-1 .-2 G4+C5+E5-1? .-7
+akkorde|Zupfen im Sand|E-Gitarre
+  C3-1! .-1 G3-1 C4-1 E4-2! C4-1 G3-1? C3-1! .-1 G3-1 E4-1 G4-2! E4-1 C4-1?
+akkorde|Himmel über Juist|Himmelschor
+  C4+G4+E5-16? C4+G4+D5-8? C4+G4+E5-8?
+akkorde|Marimba macht Pause|Kalimba
+  C5-1! .-1 E5-1 G4-1 .-2 C5-1! E5-1 .-1 G4-1 C5-1! .-1 E5-2 G4-2?
+akkorde|Klavier am Nachmittag|80er E-Piano
+  C4+E4+G4-3! E4+G4+C5-3 G4+C5+E5-6 .-4 C4+E4+G4-3! E4+G4+C5-3 E4+G4+B4-2 E4+G4+C5-5 .-3
+akkorde|Banjo auf Abwegen|Banjo
+  .-2 G4+C5-1! E5-1 .-2 G4+C5-1! E5-1? .-2 G4+C5-1! E5-1 .-1 G4-1 C5-1! E5-1
+
+# Paar: Wo ist mein Handtuch? / Da, wo du sitzt. Refrain: Sonne bis zehn
+melodie|Wo ist mein Handtuch?|Klarinette
+  E5-3! D5-1 C5-2 G4-2 .-8 F5-3! E5-1 C5-2 A4-2 .-8 G5-3! D5-1 B4-2 G4-2 .-8 C5-2 D5-2 E5-3! .-9
+melodie|Da, wo du sitzt|Saxophon
+  .-8 C5-1 D5-1 E5-2! C5-2 G4-2 .-8 C5-1 D5-1 F5-2! C5-2 A4-2 .-8 B4-1 D5-1 G5-2! D5-2 B4-2 .-8 E5-2! D5-1 C5-1 C5-3 .-1
+melodie|Sonne bis zehn|Trompete
+  E5-2! .-1 E5-1 G5-4! E5-2 C5-2 .-4 F5-2! .-1 F5-1 A5-4! F5-2 C5-2 .-4 D5-2! .-1 D5-1 G5-4! B5-2 G5-2 .-4 E5-2! G5-2 E5-2 D5-2 C5-6! .-2
+melodie|Mundstück und Meer|Panflöte
+  G5-6! E5-2 D5-2 C5-2 .-4 A5-6! G5-2 E5-2 C5-2 .-4 G5-4! A5-2 G5-2 D5-6 .-2 E5-3 D5-3 C5-6! .-4
+melodie|Gitarre blinzelt|E-Gitarre
+  G4-1! .-2 C5-1 .-2 E5-2! .-8 A4-1! .-2 C5-1 .-2 F5-2! .-4 E5-1 D5-1 C5-2 G4-1! .-2 B4-1 .-2 D5-2! .-8 E5-1! D5-1 C5-1 G4-1 C5-4 .-8
+melodie|Skatepark-Bläser|Synth-Bläser
+  G4-1! .-1 C5-1! .-1 E5-1! .-1 C5-1 E5-1 G5-3! .-1 E5-1! .-3 A4-1! .-1 C5-1! .-1 F5-1! .-1 C5-1 F5-1 A5-3! .-1 F5-1! .-3 G4-1! .-1 B4-1! .-1 D5-1! .-1 B4-1 D5-1 G5-3! .-1 D5-1! .-3 G5-1! .-1 E5-1! .-1 D5-1! .-1 C5-1 D5-1 C5-2! .-6
+
+effekt|Zoooom im Keller|zoom-tief.wav
+effekt|Rimshot verläuft sich|rim-echo.wav
+effekt|Bläser mit Fernweh|blaeser-echo.wav
+effekt|Band spult vor|band-vor.wav
+effekt|Blubb und weg|blubb.wav
+effekt|Joo aus der Box|joo.wav
+effekt|Orgel fällt tief|orgel-fall.wav
+effekt|Schuss im Nebel|snare-nebel.wav
+effekt|Echo rückwärts|echo-rueckwaerts.wav
+effekt|Melodika-Seufzer|melodika.wav
+
+# aufbau: 1|Ein Tropfen|4;1|Orgel in der Sonne|4;1|Schrammel auf und|12;1|Herzklopftrommel|4;5|Halb so eilig|3;8|Kurz gestolpert|1;5|Lässt die Eins weg|4;5|Blubberorgel|8;5|Post vom Strand|4;9|Große Sonne|4;9|Tiefenentspannt|4;9|Bläser mit Hut|4;9|Sax geht nebenher|4;13|Dub im Keller|3;16|Timbales mit Rabatz|1;13|Untergeschoss|4;13|Klavier auf und|4;13|Rückantwort|4;17|Ska mit Rückenwind|7;24|Ska-Schluckauf|1;17|Ska-Spaziergang|8;17|Ska-Schrammel|8;17|Ska-Tamburin|8;17|Ska-Fanfare|4;21|Alle im Wasser|4;21|Bläser im Chor|4;25|Füße in den Sand|1;25|Sonne weg, Licht aus|1

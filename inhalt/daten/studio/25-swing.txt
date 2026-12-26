@@ -1,0 +1,241 @@
+paket|Swing|clarinet|#E6D3A0|126|Geheimnisvoll|Der Kontrabass geht spazieren, alle laufen mit.
+
+# Schnell gezählter Swing: Der Bass geht in Achteln, der Nachschlag sitzt auf dem „und“, die Vorschläge auf dem letzten Sechzehntel.
+# Familie Tanztee: Besen und gerade Kick
+beat|Tanztee leise|Besen-Schlagzeug
+  36:X...X...X...X...
+  40:x.......x.......
+  44:..x...x...x...x.
+beat|Tanztee|Besen-Schlagzeug
+  36:X...X...X...X...X...X...X...X..xX...X...X...X...X...X...X.X.X..x
+  38:....X..x....X.......X..x....X.xx....X..x....X.......X..x.xx.X.xx
+  42:x.oxx.oxx.oxx.oxx.oxx.oxx.oxx.o.x.oxx.oxx.oxx.oxx.oxx.oxx.......
+beat|Tanztee voll|Besen-Schlagzeug
+  36:X...X...X...X...X...X...X..xX...
+  39:....X.......X.......X.......X...
+  38:..xx..xx..xx..xx..xx..xx..xx.xxx
+  51:X.oxX.oxX.oxX.oxX.oxX.oxX.oxX.ox
+  44:..o...o...o...o...o...o...o...o.
+beat|Tanztee Refrain|Besen-Schlagzeug
+  49:X.......................................X.......................
+  36:X...X...X...X...X...X...X..xX...X...X...X...X...X...X...X.X.X..X
+  39:....X.......X.......X.......X..x....X.......X.......X.......X.X.
+  38:...x.xx....x.xx....x.xx.x..x.x.....x.xx....x.xx....x.xx.x.xx.x.x
+  51:..oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.ox..oxX.oxX.oxX.oxX.oxX.ox
+  54:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+# Familie Lackschuh: dieselbe Idee mit Strom
+beat|Lackschuh leise|Disco-Maschine
+  36:X...X...X...X...
+  42:..ox..ox..ox..ox
+beat|Lackschuh|Disco-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  39:....X.......X.......X.......X..x
+  46:..o...o...o...o...o...o...o...o.
+  42:x..xx..xx..xx..xx..xx..xx..xx..x
+beat|Lackschuh voll|Disco-Maschine
+  36:X...X...X...X...X...X...X..XX...X...X...X...X...X...X...X..X..X.
+  39:....X.......X.......X.......X..x....X.......X.......X.......X.xX
+  38:.......x..x............x..x....x.......x..x............x..x.x.xx
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  70:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+# Einzelgänger
+beat|Nur die Besen|Besen-Schlagzeug
+  40:X.......X.......X.......X.......
+  38:x.oxX.oxx.oxX.xxx.oxX.oxx.xoX..x
+  39:....X.......X.......X.......X...
+  44:..X...X...X...X...X...X...X...X.
+beat|Federboa|Besen-Schlagzeug
+  36:X.....x.X.......X.....x...X.....
+  37:....X.......X.......X.......X..x
+  53:x...x..xx...x..xx...x..xx...x.x.
+  44:..x...x...x...x...x...x...x...x.
+beat|Trommel im Frack|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...
+  41:X.xxX.xxX..xX.xxX.xxX.xxX.......X.xxX.xxX..xX.xxX..x............
+  45:..........X..............xX.X.............X.........X..xX.......
+  48:...........................x..X...........................xxX..X
+  44:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+beat|Hosenträger|Hip-Hop-Maschine
+  36:X..X......X.....X..X...X..X....xX..X......X.....X..X...X.X....X.
+  38:....X.......X.......X.......X.......X.......X.......X.......X.xX
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xx..x.x.xxx.xxx.xxx.xxx.xxx.xx..xxxxxx
+  46:............................o...........................o.......
+beat|Zu spät zum Ball|Pop-Schlagzeug
+  36:X..X..X...X..X..X..X..X..X....X.X..X..X...X..X..X..X....X.X..X..
+  38:....X..x.x..X..x....X..x.x..X.xX....X..x.x..X..x....X..X.xx.X.XX
+  51:X.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.oxX.ox........
+beat|Taktlose Schritte|Besen-Schlagzeug
+  36:X.....X.........X.....X...X.....
+  39:......X...............X...X.....
+  51:X...X.xxX...X.xxX...X.xxX...X...
+beat|Straßenparade|Orchester-Schlagzeug
+  36:X.......X.......X.......X...X...X.......X.......X..X..X.X.......
+  38:x.xXx.xXx.xXxxXxx.xXx.xXxxXx.X..x.xXx.xXx.xXxxXxX.xX.xX.XxxxXXXX
+  29:....o.......o.......o.......o.......o.......o.......o...........
+  57:............................x...................X...............
+
+perk|Stepptanz|Pop-Schlagzeug
+  76:X..xX.x...xxX...X..xX.x.xxx.X...X..xX.x...xxX...X.xxX.xxX.X.X...
+  77:..x....x.x....x...x....x....x.xx..x....x.x....x..x...x...x.x..X.
+perk|Löffel am Sektglas|Besen-Schlagzeug
+  81:....x......x........x......x..x.
+  80:x.....x.x.......x.....x.x.......
+perk|Onkel am Waschbrett|Pop-Schlagzeug
+  73:X.xxX.xxX.xxX.xx
+  74:..............o.
+perk|Klatscht auf zwei|Disco-Maschine
+  39:....X.......X.......X.......X.xX
+perk|Kastagnette in Eile|Pop-Schlagzeug
+  85:..xxX.....xxX.....xxX..xX.xxXxx.
+perk|Glocke am Revers|Pop-Schlagzeug
+  56:X...x..xX.x...x.
+perk|Tamburin im Frack|Pop-Schlagzeug
+  54:..Xx..Xx..Xx..Xx
+perk|Schuhputzer|Besen-Schlagzeug
+  82:XxxxXxxxXxoxXxox
+perk|Bongos mit Fliege|Pop-Schlagzeug
+  60:X..xX.x...xxX.x.X..xX.x.X.xxX...X..xX.x...xxX.x.X.xX.xX.X.......
+  61:..o....oX......o..o....o.o....Xo..o....oX......o.o..o..o..XoXoX.
+
+fill|Besen raus|Besen-Schlagzeug
+  36:X...X...X...X...
+  38:x.xxX.xxX.xxXXXX
+fill|Trommler stolpert|Besen-Schlagzeug
+  36:X...............
+  38:X..Xx.X.........
+  48:.........Xx.....
+  45:...........X.x..
+  41:..............XX
+fill|Alles anhalten|Besen-Schlagzeug
+  36:X...............
+  55:X...............
+  39:X.............XX
+fill|Marsch, marsch|Orchester-Schlagzeug
+  36:X.......X.......X...X...X.X.X...
+  38:X.xxX.xxX.xxX.xxxxXxxxXxxxXxXXXX
+fill|Schuhe machen Lärm|Pop-Schlagzeug
+  76:X.xxX.xxXxXxX...
+  77:.x...x.......xX.
+  36:X...............
+fill|Kick macht Pause|Disco-Maschine
+  42:x.oxx.oxx.oxx...
+  39:............X.XX
+fill|Tante am Schlagzeug|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X.......
+  38:X..X..X...X.X...XxxXxxX.........
+  50:.......................XxX......
+  47:..........................XxX...
+  43:............................xXXX
+fill|Verbeugung|Besen-Schlagzeug
+  57:X...............
+  36:X..X............
+  38:X..X............
+
+# Bässe. Der Kontrabass ist gezupft. Ruhig: Bass schlendert. Normal: Bass geht spazieren. Refrain: Bass nimmt zwei Stufen
+bass|Bass schlendert|Gezupfte Geigen
+  C2-4! .-4 G2-4 .-4 C2-4! .-2 E2-2? G2-4 A2-2 B2-2
+bass|Bass geht spazieren|Gezupfte Geigen
+  C2-2! E2-2 G2-2! A2-2 B2-2! A2-2 G2-2! E2-2 C2-2! D2-2 E2-2! G2-2 C3-2! B2-2 G2-2! D2-2
+bass|Bass nimmt zwei Stufen|Gezupfte Geigen
+  C2-2! C3-1 C3-1? G2-2! E2-2 C2-2! C3-2 B2-2! G2-2 C2-2! E2-1 E2-1? G2-2! C3-2 E3-2! D3-1 C3-1? B2-2! G2-2 C2-2! C3-1 C3-1? G2-2! A2-2 B2-2! C3-2 D3-2! B2-2 C3-2! B2-1 A2-1? G2-2! E2-2 D2-2! E2-1 E2-1? G2-2! B2-2
+bass|Ausgedehnter Bummel|Gezupfte Geigen
+  C2-2! G2-2 E2-2! G2-2 C3-2! G2-2 E2-2! D2-2 C2-2! D2-2 E2-2! F2-2 G2-2! A2-2 B2-2! G2-2 C3-2! B2-2 A2-2! G2-2 E2-2! G2-2 C2-2! E2-2 C2-2! C2-1? E2-1 G2-2! E2-2 C2-4! G2-2 B2-2
+bass|Fahrstuhl mit Musik|Gitarre
+  C3-2! .-1 B2-1 .-2 A2-2! G2-2 .-1 E2-1 .-2 G2-2
+bass|Zwei Beine, ein Bass|E-Bass
+  C2-3! .-1 G1-3 .-1 C2-3! .-1 G1-2 B1-2
+bass|Bass bleibt stehen|E-Bass
+  C2-2! .-14 C2-2! .-6 C2-1 .-1 E2-2 G2-2! .-2
+bass|Gummisohle|Synth-Bass
+  .-2 C2-2! .-2 C2-1 C2-1? .-2 C2-2! .-2 G2-2
+bass|Bartresen|Synth-Bass
+  C2-2! .-1 C2-1 E2-2 G2-1! .-2 C2-1 C2-2! G2-1 .-1 A2-1 B2-1 C2-2! .-1 C2-1 E2-2 G2-1! .-2 C3-1 B2-2! G2-2 E2-2 C2-2! .-1 C2-1 E2-2 G2-1! .-2 C2-1 C2-2! G2-1 .-1 A2-1 B2-1 C3-2! .-1 B2-1 G2-1 .-1 E2-2! C2-1 C2-1? E2-1! .-1 G2-2 B2-2
+bass|Unterm Tanzboden|Synth-Bass
+  C2-7! .-1 C2-3 .-1 G1-4
+bass|Tuba trägt Anzug|Blasorchester
+  C2-2! .-2 G2-1 .-3 C2-2! .-1 C2-1? G2-1 .-3
+bass|Bass packt ein|Gezupfte Geigen
+  C3-2! G2-2 E2-2 D2-2 C2-2! .-6
+
+# Akkorde. Nachschlag-Gitarre in drei Stärken, dazu Klavier, Bläser, Orgel
+akkorde|Nachschlag leise|Gitarre
+  .-2 E4+G4+B4-1? .-1 .-2 E4+G4+B4-1? .-1 .-2 E4+G4+B4-1? .-1 .-2 E4+G4+B4-1? .-1
+akkorde|Nachschlag|Gitarre
+  C3+G3-1? .-1 E4+G4+B4-1! .-1 C3+G3-1? .-1 E4+G4+B4-1! E4+G4+B4-1? C3+G3-1? .-1 E4+G4+B4-1! .-1 C3+G3-1? .-1 E4+G4+B4-1! .-1
+akkorde|Nachschlag Refrain|Lagerfeuer-Gitarre
+  C3+G3-1 .-1 E4+G4+B4+E5-1! E4+G4+B4-1? C3+G3-1 .-1 E4+G4+B4+E5-1! E4+G4+B4-1? C3+G3-1 .-1 E4+G4+B4+E5-1! E4+G4+B4-1? C3+G3-1 .-1 E4+G4+B4+E5-1! .-1 C3+G3-1 .-1 E4+G4+B4+E5-1! E4+G4+B4-1? C3+G3-1 .-1 E4+G4+B4+E5-1! E4+G4+B4-1? C3+G3-1 E4+G4+B4-1? E4+G4+B4+E5-1! .-1 E4+G4+B4-1! E4+G4+B4-1? E4+G4+B4+E5-1! .-1
+akkorde|Klavier im Zylinder|Western-Saloon
+  C3-1! .-1 E4+G4+C5-1 .-1 G3-1 .-1 E4+G4+C5-1! .-1 C3-1! .-1 E4+G4+B4-1 .-1 G3-1 .-1 E4+G4+B4-1! .-1
+akkorde|Hundert Finger|Altes Klavier
+  C4-1! E4-1 G4-1? B4-1 C5-1! E5-1 G5-1? E5-1 D5-1! B4-1 G4-1? E4-1 G4-1! E4-1 D4-1? E4-1
+akkorde|Klavier nickt kurz|Klavier
+  E4+G4+B4-3! .-3 E4+G4+B4-2 .-8 .-2 E4+G4+B4-1? .-3 E4+G4+B4-2! .-3 E4+G4+B4-1 .-1 E4+G4+B4-2? .-1 E4+G4+B4-3! .-3 E4+G4+B4-2 .-4 G4+B4+D5-1? .-3 .-2 E4+G4+C5-1! .-1 E4+G4+B4-1? .-1 E4+G4+C5-2! .-2 E4+G4+B4-4! .-2
+akkorde|Blech grüßt knapp|Blasorchester
+  E4+G4+C5-1! .-2 E4+G4+C5-1! .-4 .-2 E4+G4+C5-2! .-4 E4+G4+C5-1! .-2 E4+G4+C5-1! .-4 G4+C5+E5-1! .-1 E4+G4+C5-1 .-1 G4+C5+E5-3! .-1 E4+G4+C5-1! .-2 E4+G4+C5-1! .-4 .-2 E4+G4+C5-2! .-4 G4+C5+E5-1! .-1 G4+C5+E5-1! .-1 E4+G4+C5-1 .-1 G4+C5+E5-4! .-6
+akkorde|Geigen im Halbdunkel|Streichorchester
+  E4+G4+B4-16? E4+G4+C5-8 E4+G4+B4-8? E4+G4+B4-12? G4+B4-4? G4+C5+E5-8 G4+B4+D5-6 .-2
+akkorde|Orgel im Ballsaal|Jazzorgel
+  C4+E4+G4-14 .-2 C4+E4+G4+B4-10 .-2 C4+E4+G4-2! .-2 C4+E4+G4-14 .-2 E4+G4+B4-6! .-2 E4+G4+C5-6! .-2
+akkorde|Banjo rollt ab|Banjo
+  C4-1! G4-1? E4-1 C5-1! G4-1? E4-1 C5-1! G4-1? C4-1! E4-1? G4-1 C5-1! E4-1? G4-1 E5-1! G4-1?
+akkorde|Quetsche am Eingang|Akkordeon
+  .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1! .-1 .-2 C4+E4+B4-2!
+akkorde|Klarinetten zu dritt|Klarinette
+  C4+E4+G4-3? .-1 E4+G4+B4-3? .-1 E4+G4+C5-6 .-2 E4+G4+B4-2 .-1 E4+G4+B4-1? .-4 E4+G4+C5-2 .-1 E4+G4+B4-2? .-3
+akkorde|Geigen tupfen|Gezupfte Geigen
+  C4-1! .-1 E4+G4-1 .-1 C4-1 .-1 E4+G4-1 G4-1? C4-1! .-1 E4+B4-1 .-1 G4-1 .-1 E4+B4-1 .-1
+akkorde|Licht im Ballsaal|Flügel
+  C3+E4+G4-4 .-4 E4+B4-2? .-1 E4+G4+B4-3 .-2 C3+E4+G4-3 .-3 G4+B4+D5-4 .-2 E4+C5-3? .-1 C3+E4+G4-4 .-4 E4+B4-2? .-1 E4+G4+B4-3 .-2 C3+E4-2 .-1 E4+G4+B4-2 .-1 E4+G4+C5-2 .-1 G4+B4+E5-3! .-4
+akkorde|Hut fällt vom Haken|Blasorchester
+  C3+G3+C4+E4+G4+B4-2! .-14
+
+# Melodien über Am Dm F Em, fast nur Fünftonreihe. Frage auf Takt 1 und 2, Antwort auf Takt 3 und 4
+melodie|Klarinette fragt|Klarinette
+  .-2 E5-1! G5-1 A5-2! G5-1 E5-1 .-2 C5-1 D5-1 E5-2! .-2 .-2 D5-1! E5-1 A5-3! .-1 G5-2 E5-2 D5-2 .-2
+melodie|Klarinette weiß es|Klarinette
+  .-2 E5-1! G5-1 A5-2! C6-1 A5-1 .-2 G5-1 A5-1 C6-2! .-2 A5-1! G5-1 E5-2 .-1 D5-1 E5-2 G5-1! E5-1 D5-1 B4-1 A4-2 .-2
+melodie|Klarinette Refrain|Klarinette
+  A5-3! G5-1 E5-2 .-2 E5-1 G5-1 A5-2! C6-2 A5-2 D6-3! C6-1 A5-2 .-2 A5-1 G5-1 A5-4! .-2 C6-3! A5-1 G5-2 .-2 G5-1 A5-1 G5-2! E5-2 C5-2 D5-2 E5-2! G5-2 E5-2 E5-6! .-2
+melodie|Dämpfer auf Frage|Trompete
+  A4-1! .-1 A4-1 C5-1! .-2 A4-1 .-1 E5-3! D5-1 C5-1 .-3 A4-1! .-1 A4-1 C5-1! .-2 D5-1 .-1 E5-2! D5-1 C5-1 A4-1 .-3
+melodie|Dämpfer auf Antwort|Trompete
+  C5-1! .-1 C5-1 D5-1! .-2 E5-1 .-1 G5-3! E5-1 D5-1 .-3 E5-1! .-1 D5-1 E5-1! .-2 G4-1 .-1 A4-1 C5-1 D5-2 E5-2! .-2
+melodie|Trompete am Balkon|Trompete
+  .-2 A4-2 C5-2! E5-2 A5-6! .-2 G5-1! A5-1 G5-1 E5-1 D5-4! .-2 E5-1 D5-1 C5-2 .-2 .-2 A4-2 C5-2! E5-2 G5-4! A5-4 G5-2! E5-2 D5-2 E5-6! .-4
+melodie|Sax bestellt Limo|Saxophon
+  E5-2! D5-1 C5-1 A4-3 .-1 .-3 A4-1 C5-1 D5-1 E5-2! G5-2! E5-1 D5-1 E5-3 .-1 .-8 A5-2! G5-1 E5-1 D5-3 .-1 .-3 C5-1 D5-1 E5-1 D5-2! C5-1 A4-1 G4-2! A4-4 .-8
+melodie|Klavier hat Verspätung|Flügel
+  A5-1! G5-1 E5-1 D5-1 C5-1! A4-1 C5-1 D5-1 E5-2! .-2 E5-1 G5-1 A5-2! C6-1! A5-1 G5-1 E5-1 D5-1! E5-1 G5-1 E5-1 D5-2! .-6 A5-1! C6-1 A5-1 G5-1 A5-1! G5-1 E5-1 D5-1 C5-2! .-2 A4-1 C5-1 D5-2! E5-1! D5-1 E5-1 G5-1 A5-1! B5-1 D6-1 B5-1 E6-2! .-6
+melodie|Fingerübung|Altes Klavier
+  E5-1! C6-1 A5-1 E5-1! C6-1 A5-1 E5-1! C6-1 A5-1 G5-1! E5-1 D5-1! E5-2 .-2 D5-1! A5-1 E5-1 D5-1! A5-1 E5-1 D5-1! A5-1 G5-1 E5-1! D5-1 C5-1! A4-2 .-2 C5-1! A5-1 E5-1 C5-1! A5-1 E5-1 C5-1! A5-1 E5-1 G5-1! E5-1 D5-1! C5-2 .-2 D5-1! B5-1 G5-1 D5-1! B5-1 G5-1 E5-1! G5-1 B5-1 D6-1! B5-1 G5-1 E5-2! .-2
+melodie|Geige tanzt allein|Geige
+  A4-1 C5-1 E5-2! E5-1 D5-1 E5-2! G5-1 E5-1 D5-2 C5-2! A4-2 D5-1 E5-1 A5-2! A5-1 G5-1 A5-2! G5-1 E5-1 D5-1 E5-1 D5-4! C5-1 D5-1 E5-2! G5-1 E5-1 G5-2! A5-1 G5-1 E5-2 C5-2! D5-2 E5-1 G5-1 E5-1 D5-1 E5-2! B4-2 E5-6! .-2
+melodie|Tablett voller Gläser|Xylophon
+  A5-1! .-2 A5-1 .-2 G5-1! .-1 A5-1 .-1 C6-1! .-1 A5-1 G5-1 E5-1 .-1 D5-1! .-2 E5-1 .-2 G5-1! .-1 A5-1 G5-1 E5-1 .-1 D5-1! .-1 A5-1 .-1 A5-1! .-2 A5-1 .-2 C6-1! .-1 D6-1 .-1 C6-1! .-1 A5-1 G5-1 A5-1 .-1 G5-1! .-2 E5-1 .-2 D5-1! .-1 E5-1 G5-1 E5-1! .-5
+melodie|Drei Töne reichen|Trompete
+  E5-1! .-1 E5-1 .-1 .-2 G5-1! .-1 E5-1 .-1 A5-2! .-4
+melodie|Vorbei am Hausmeister|Querflöte
+  E5-1! .-3 G5-1 .-3 A5-1! .-1 G5-1 .-1 E5-1 .-3 D5-1! .-3 E5-1 .-3 A5-1 G5-1 A5-1 G5-1 E5-2! .-2 C5-1! .-3 E5-1 .-3 G5-1! .-1 A5-1 .-1 C6-1 .-3 B5-1! .-1 A5-1 .-1 G5-1 .-1 E5-1 .-1 A5-4! .-4
+melodie|Nachts vorm Café|Akkordeon
+  E5-6! D5-1 C5-1 A4-6 .-2 .-2 A4-2 D5-2 E5-2 A5-6! .-2 G5-4! E5-2 D5-2 C5-4 D5-2 E5-2 D5-3! C5-1 A4-2 G4-2 E4-6! .-2
+melodie|Tusch mit Hut|Trompete
+  A4-1! C5-1 E5-1 G5-1! A5-4! .-8
+
+effekt|Trompete sagt Nöh|daempfer-noeh.wav
+effekt|Trompete lacht aus|daempfer-lacht.wav|4
+effekt|Klarinette hebt ab|klarinette-hoch.wav
+effekt|Kapelle, kurz|kapelle-stich.wav
+effekt|Kapelle, doppelt|kapelle-doppelt.wav
+effekt|Kapelle rutscht aus|kapelle-rutscht.wav
+effekt|Kapelle holt Luft|kapelle-anlauf.wav
+effekt|Besen wischt durch|besenwischer.wav
+effekt|Platte läuft an|platte-an.wav
+effekt|Platte hat keine Lust|platte-aus.wav
+effekt|Klavier fällt Treppe|klavier-treppe.wav
+effekt|Dabadu-dap|scat.wav|4
+effekt|Limo geht auf|limo-auf.wav
+effekt|Tusch rückwärts|rueckwaerts-tusch.wav
+effekt|Kratzer im Schellack|schellack.wav
+effekt|Becken erschrickt|becken-erschrickt.wav
+
+# aufbau: 1|Nur die Besen|4; 1|Platte läuft an|1; 1|Bass schlendert|8; 3|Löffel am Sektglas|2; 5|Tanztee leise|3; 8|Besen raus|1; 5|Nachschlag leise|8; 5|Klarinette fragt|2; 7|Klarinette weiß es|2; 9|Tanztee|4; 9|Schuhputzer|4; 9|Bass geht spazieren|4; 9|Klarinette fragt|2; 11|Klarinette weiß es|2; 12|Kapelle holt Luft|1; 13|Tanztee Refrain|6; 13|Kapelle, doppelt|1; 13|Bass nimmt zwei Stufen|8; 13|Nachschlag Refrain|8; 13|Blech grüßt knapp|8; 13|Klarinette Refrain|8; 19|Tante am Schlagzeug|2; 21|Lackschuh|4; 21|Bartresen|8; 21|Klavier im Zylinder|8; 21|Dämpfer auf Frage|2; 23|Dämpfer auf Antwort|2; 25|Lackschuh voll|3; 25|Tamburin im Frack|4; 25|Sax bestellt Limo|4; 28|Kick macht Pause|1; 28|Klarinette hebt ab|1; 29|Federboa|3; 29|Bass bleibt stehen|4; 29|Geigen im Halbdunkel|4; 29|Vorbei am Hausmeister|4; 32|Alles anhalten|1; 32|Kapelle holt Luft|1; 33|Tanztee Refrain|7; 33|Klatscht auf zwei|7; 33|Bass nimmt zwei Stufen|8; 33|Nachschlag Refrain|8; 33|Banjo rollt ab|8; 33|Blech grüßt knapp|8; 33|Klarinette Refrain|4; 37|Trompete am Balkon|4; 40|Trommler stolpert|1; 41|Verbeugung|1; 41|Bass packt ein|1; 41|Hut fällt vom Haken|1; 41|Tusch mit Hut|1

@@ -1,0 +1,9 @@
+# Musikdatei als MP3 (SeiteStudio.cs) und Noten drucken (Notendruck.cs)
+Abgebrochen. Dein Song ist noch da, nur keine Musikdatei.	Cancelled. Your song is still here, there is just no audio file.
+{0} ist fertig, als WAV. MP3 kann dieses Windows nicht.	{0} is ready, as a WAV. This Windows can’t make MP3s.
+MP3 ist klein und spielt überall. WAV ist etwa achtmal so groß, gut zum Weiterbearbeiten.	MP3 is small and plays anywhere. WAV is about eight times the size, good for further editing.
+Noten drucken	Print sheet music
+Seite {0} von {1}	Page {0} of {1}
+{0} Seite geht an den Drucker.	{0} page is on its way to the printer.
+{0} Seiten gehen an den Drucker.	{0} pages are on their way to the printer.
+Das Drucken ging nicht. {0}	Printing didn’t work. {0}

@@ -1,0 +1,135 @@
+{
+ "marke": "Onnos Klavier",
+ "titel": "Klavier lernen im Browser, kostenlos: Onnos Klavier",
+ "beschreibung": "Klavier lernen mit einer Möwe: {lektionen} Lektionen, über {lieder} Lieder, {instrumente} Instrumente und ein ganzes Studio. Kostenlos im Browser oder für Windows, ohne Abo und ohne Werbung.",
+ "sprung": "Zum Inhalt",
+ "andere_sprache": "This page in English",
+ "andere_kurz": "English",
+ "andere_mini": "EN",
+ "ton_an": "Ton an",
+ "ton_aus": "Ton aus",
+ "teilen_alt": "Onno, eine Möwe mit Mütze und Ringelshirt, spaziert über einen kleinen Planeten mit einer Klaviatur um den Bauch.",
+ "spielen": "Im Browser spielen",
+ "windows": "Für Windows laden",
+ "titelbild": {
+  "h": [
+   "Dieses Klavier",
+   "hat einen",
+   "Vogel."
+  ],
+  "p": "Klavier lernen mit einer Möwe, die alles besser weiß. Kostenlos."
+ },
+ "fuenf": {
+  "h": "Spiel die leuchtende Taste.",
+  "geschafft": "Siehste. Das war ein Lied.",
+  "weiter": "Mehr davon",
+  "tasten": "Fünf Klaviertasten"
+ },
+ "kino": {
+  "h": "Es wartet, bis der richtige Ton kommt.",
+  "wahl": "Bilder aus dem Programm",
+  "bilder": [
+   [
+    "lied",
+    "Über {lieder} Lieder zum Mitspielen",
+    "Ein Lied mit fallenden Balken, darunter die Klaviatur"
+   ],
+   [
+    "lernweg",
+    "{lektionen} kurze Lektionen. Die erste heißt „Gut sitzen“",
+    "Der Lernweg mit seinen Lektionen"
+   ],
+   [
+    "klaenge",
+    "{instrumente} Instrumente, manche davon vernünftig",
+    "Die Auswahl der Instrumente"
+   ],
+   [
+    "stube",
+    "Fürs Üben gibt es Kluntjes. Onno gibt sie sofort aus",
+    "Onno mit Teetasse in seiner Stube"
+   ]
+  ]
+ },
+ "studio": {
+  "h": [
+   "Ein ganzes Studio.",
+   "Mach mal laut."
+  ],
+  "knopf": "Studio öffnen",
+  "spuren": "Spuren an- und ausschalten",
+  "liste": [
+   [
+    "beat",
+    "Beat"
+   ],
+   [
+    "bass",
+    "Bass"
+   ],
+   [
+    "ukulele",
+    "Ukulele"
+   ],
+   [
+    "okarina",
+    "Okarina"
+   ],
+   [
+    "xylophon",
+    "Xylophon"
+   ],
+   [
+    "moewen",
+    "Möwen"
+   ]
+  ]
+ },
+ "abflug": {
+  "h": [
+   "Kostet nichts.",
+   "Auch später nicht."
+  ],
+  "handy": "Für Windows gibt es das auch zum Installieren.",
+  "kaffee": "Onno einen Tee ausgeben",
+  "repo": "Quelltext"
+ },
+ "fuss": {
+  "wo": "Weitere Seiten",
+  "fragen": "Fragen",
+  "keyboard": "Kabelhilfe",
+  "impressum": "Impressum",
+  "datenschutz": "Datenschutz",
+  "lizenzen": "Lizenzen und Quellen",
+  "satz": "Programm und Webseite sind mit KI gebaut. Diese Seite setzt keine Cookies und lädt nichts von fremden Servern.",
+  "board": "Songs der anderen",
+  "melden": "Problem melden",
+  "regeln": "Regeln fürs Board"
+ },
+ "buchsen": [
+  {
+   "id": "usbb",
+   "n": "Fast quadratisch",
+   "h": "USB-B, wie am Drucker.",
+   "p": "Nimm ein USB-Kabel mit einem flachen und einem fast quadratischen Stecker. Im Laden heißt es oft Druckerkabel. Keyboard einschalten, einstecken, fertig."
+  },
+  {
+   "id": "usbc",
+   "n": "Klein und flach",
+   "h": "USB-C, Mini- oder Micro-USB.",
+   "p": "Das Kabel muss Daten können. Manche Ladekabel können nur Strom, dann bleibt das Keyboard stumm. Im Zweifel ein anderes Kabel probieren."
+  },
+  {
+   "id": "din",
+   "n": "Rund, fünf Löcher",
+   "h": "MIDI, der alte Standard.",
+   "p": "Du brauchst ein USB-MIDI-Interface, das ist ein Kabel mit kleinem Kasten. Sein Stecker „IN“ gehört an die Buchse „MIDI OUT“ am Keyboard. Klingt verkehrt, ist richtig."
+  },
+  {
+   "id": "klinke",
+   "n": "Nur Kopfhörer",
+   "h": "Dann redet das Keyboard nicht mit dem Rechner.",
+   "p": "Über die Kopfhörerbuchse kommt nur Ton. Zum Ausprobieren reicht die Computertastatur. Wenn es mehr werden soll: Ein einfaches Keyboard mit USB-MIDI genügt."
+  }
+ ]
+}

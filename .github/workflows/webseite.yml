@@ -1,0 +1,51 @@
+# Baut Webseite und Browserfassung genau so, wie Vercel es tut (netz/vercel.sh), und startet das Ergebnis in einem echten Browser.
+# Bereitgestellt wird hier nichts, das macht Vercel selbst bei jedem Push auf main.
+name: Webseite
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: webseite-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  konto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Konto, Board, Melden und Datenbank prüfen
+        run: node netz/konto/pruefung/pruefe.mjs
+      - name: Texte und Verweise der Webseite prüfen
+        run: python3 webseite/bauen.py && python3 webseite/werkzeug/pruefe.py
+  spiel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bauen wie bei Vercel
+        run: bash netz/vercel.sh && du -sh fertig fertig/spielen/_framework
+      - name: Im echten Browser starten
+        run: |
+          node netz/probe/vorschau.mjs fertig 8795 & sleep 2
+          KNIPS_AUS="$RUNNER_TEMP/bilder" node webseite/werkzeug/knips.mjs netz/probe/rauch.mjs
+      - name: Bilder aufheben
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bilder
+          path: ${{ runner.temp }}/bilder/*.jpg
+          if-no-files-found: ignore

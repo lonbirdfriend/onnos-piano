@@ -1,0 +1,273 @@
+paket|Winter|ph-snowflake-fill|#7CC4F2|92|Sonnig|Kakao, Glöckchen und kalte Nasen.
+
+# Familie: Erster Schnee (karg), Dicke Socken (normal), Lichterfest (voll)
+beat|Erster Schnee|Besen-Schlagzeug
+  36:X.........x.....
+  38:....x.......x...
+  51:o...x...o...x.x.
+beat|Dicke Socken|Pop-Schlagzeug
+  36:X......xX.......X......xX.x.....
+  37:....X.......X.......X.......X..x
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.xxx.x.
+beat|Kutschfahrt|Pop-Schlagzeug
+  36:X.......X.......X.......X.......
+  76:X..xX..xX..xX..xX..xX..xX..xX..x
+  77:..o...o...o...o...o...o...o...o.
+  83:X...X...X...X...X...X...X...X.x.
+beat|Schneeflockenfunk|Pop-Schlagzeug
+  36:X..x......X.....X..x......X..x..
+  38:....X..x.x..X.......X..x.x..X..x
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Zinnsoldaten|Orchester-Schlagzeug
+  36:X.......X.......X.......X.......
+  38:X.xxX.x.X.xxX.x.X.xxX.x.X.xxXxxx
+beat|Eisdisco|Disco-Maschine
+  36:X...X...X...X...X...X...X...X..x
+  39:....X.......X.......X.......X...
+  46:..o...o...o...o...o...o...o...o.
+  83:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Kaminfeuer|Hip-Hop-Maschine
+  36:X.........X.....X.....x...X.....
+  37:....X.......X.......X.......X.x.
+  42:x..xx..xx..xx.xxx..xx..xx..xx...
+beat|Lichterfest|Pop-Schlagzeug
+  49:X...............................................................
+  36:X.....x.X.x.....X..x....X.x...x.X.....x.X.x.....X..x....X.x.X...
+  38:....X.......X.......X.......X..x....X.......X.......X.......X.XX
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+  83:X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.
+
+perk|Schellen am Schal|Pop-Schlagzeug
+  83:X.x.o.x.X.x.o.xx
+perk|Eiszapfen tropft|Pop-Schlagzeug
+  81:X.....x.....x.......X.......x...
+  80:..........o.......o......o......
+perk|Pferd auf Eis|Pop-Schlagzeug
+  76:X..xo..xX..xo.xx
+  77:..o...o...o.....
+perk|Schnee knirscht|Pop-Schlagzeug
+  82:X.x.o.x.X.x.o.xx
+  69:..x...x...x...x.
+perk|Fäustlinge klatschen|Pop-Schlagzeug
+  39:....o.......o.......o.....x.o.x.
+
+fill|Schnee vom Dach|Pop-Schlagzeug
+  36:X.......X.......
+  50:XxX.............
+  47:...XxX..........
+  45:......XxXx......
+  41:..........XxXxXX
+fill|Pauken im Schnee|Orchester-Schlagzeug
+  41:X...X...xxxxooXX
+  48:..x...x.........
+  36:X...............
+fill|Schellen rennen los|Pop-Schlagzeug
+  83:x.x.x.x.xxxxooXX
+  36:X...X...X...X...
+  38:............x.oX
+fill|Ausgerutscht|Pop-Schlagzeug
+  36:X.....X........X
+  38:....X..xX.xX....
+  48:...........xX...
+  43:.............XX.
+  83:X...X...........
+fill|Licht aus, gute Nacht|Orchester-Schlagzeug
+  41:X...............
+  36:X...............
+  49:X...............
+
+# Bass. Ruhig: Bär im Winterschlaf. Treibend: Schlitten bergab
+bass|Bär im Winterschlaf|Cello
+  C3-8 G2-7? .-1
+bass|Fellstiefel|E-Bass
+  C2-3! .-3 C2-2 G1-4 .-2 B1-2?
+bass|Kontrabass im Schal|Gezupfte Geigen
+  C3-2! .-2 G2-2 .-2 C3-2! .-2 G2-2 B2-2?
+bass|Schlitten bergab|E-Bass
+  C2-2! C2-2? E2-2 E2-2? G2-2! G2-2? E2-2 D2-2?
+bass|Tuba friert|Blasorchester
+  C2-3! .-1 G1-3 .-1 C2-3! .-1 G1-1 A1-1 B1-2
+bass|Eisscholle|Synth-Bass
+  C2-6! .-2 C2-2? G1-5 .-1 C2-6! .-2 E2-2 D2-3 B1-3?
+bass|Eisdisco-Bass|Synth-Bass
+  C2-2! C3-2! C2-1 .-1 C3-2! C2-2! C3-2! G2-2 C3-2!
+
+# Akkorde. Fläche: Schneedecke, Kerzenschein. Rhythmus: Kakao mit Sahne, Zupfen mit Handschuh
+akkorde|Schneedecke|Streichorchester
+  E4+G4+C5-16? G4+C5+E5-8? E4+G4+C5-8?
+akkorde|Kakao mit Sahne|80er E-Piano
+  C4+E4+G4+B4-6 .-2 E4+G4+B4-2? .-2 E4+G4+B4-3? .-1
+akkorde|Eiskristalle|Glockenspiel
+  C5-1! G5-1? E5-1 G5-1? C6-1! G5-1? E5-1 G5-1? C5-1! G5-1? E5-1 G5-1? C6-1! G5-1? E5-1 D5-1?
+akkorde|Zupfen mit Handschuh|Gezupfte Geigen
+  C4-2! E4+G4+C5-2 G3-2 E4+G4+C5-2 C4-2! E4+G4+C5-2 G3-2 E4+G4+C5-1! E4+G4+C5-1?
+akkorde|Kerzenschein|Chor
+  C4+E4+G4-16? E4+G4+C5-16?
+akkorde|Harfe taut auf|Harfe
+  C3-1! G3-1 C4-1 E4-1 G4-2! C5-2 E5-2! C5-2 G4-2 E4-2?
+akkorde|Klavier am Fenster|Klavier
+  C3+C4-2! E4+G4+C5-2? G3-2 E4+G4+C5-2? C4-2! E4+G4+C5-2? G3-2 E4+G4+C5-2?
+akkorde|Aufziehschlitten|Spieluhr
+  E5-1! .-1 C5-1 G5-1 .-1 C5-1 E5-2! C5-1 G5-1 .-1 C5-1 E5-2! G5-2
+akkorde|Letzter Glockenschlag|Kirchenorgel
+  C3+G3+E4+C5-14? .-2
+
+# Melodien über C G Am F. Paar: Wer hat Kekse? / Keiner gibt es zu. Refrain: Sterne zählen, zweite Stimme: Sterne von nebenan
+melodie|Wer hat Kekse?|Glockenspiel
+  G5-2! C6-2 G5-2 E5-2 G5-4! .-4 G5-2! B5-2 G5-2 D5-2 G5-4! .-4 A5-2! C6-2 A5-2 E5-2 A5-4! .-4 A5-2 G5-2 F5-2 A5-2 C6-5! .-3
+melodie|Keiner gibt es zu|Glockenspiel
+  E5-2! G5-2 C6-2 G5-2 E5-4! .-4 D5-2! G5-2 B5-2 G5-2 D5-4! .-4 C5-2! E5-2 A5-2 E5-2 C5-4! .-4 F5-2 E5-2 D5-2 E5-2 C5-5! .-3
+melodie|Sterne zählen|Geige
+  E5-6! G5-2 C6-6! G5-2 D5-6! G5-2 B5-6! G5-2 C5-4 E5-4 A5-4! G5-2 E5-2 F5-4 A5-2 G5-2 F5-4 C5-3 .-1
+melodie|Sterne von nebenan|Cello
+  C4-6! E4-2 G4-6! E4-2 B3-6! D4-2 G4-6! D4-2 A3-4 C4-4 E4-4! E4-2 C4-2 A3-4 F4-2 C4-2 A3-4 A3-3 .-1
+melodie|Spieluhr friert ein|Spieluhr
+  C6-3! G5-1 E5-4 .-2 G5-2 C6-4! B5-3! G5-1 D5-4 .-2 G5-2 B5-4! A5-3! E5-1 C5-4 .-2 E5-2 A5-4! C6-3! A5-1 F5-4 .-2 G5-2? A5-3 .-1
+melodie|Flöte mit Mütze|Blockflöte
+  E5-2 G5-2 G5-2! E5-2 A5-4! G5-3 .-1 D5-2 G5-2 G5-2! D5-2 B5-4! G5-3 .-1 E5-2 A5-2 A5-2! E5-2 C6-4! A5-3 .-1 A5-2 G5-2 F5-2! E5-2 F5-5 .-3
+melodie|Schneeballschlacht|Xylophon
+  C5-1! C5-1 E5-1 G5-1 .-2 C6-2! G5-1 E5-1 G5-2 .-4 B4-1! B4-1 D5-1 G5-1 .-2 B5-2! G5-1 D5-1 G5-2 .-4 C5-1! C5-1 E5-1 A5-1 .-2 C6-2! A5-1 E5-1 A5-2 .-4 C5-1! C5-1 F5-1 A5-1 .-2 C6-2! A5-1 G5-1 F5-2 .-4
+melodie|Turmbläser|Trompete
+  C5-4! G4-2 C5-2 E5-6! .-2 D5-4! B4-2 D5-2 G5-6! .-2 E5-4! C5-2 E5-2 A5-6! .-2 F5-4! E5-2 D5-2 C5-6! .-2
+melodie|Fingerabdruck auf Eis|Klingende Gläser
+  C6-8! G5-8 B5-8! G5-8 A5-8! E5-8 F5-6! A5-6 C6-3 .-1
+melodie|Mond mit Schal|Klavier
+  .-2 G4-2 C5-2 E5-2 D5-3! C5-5 .-2 G4-2 B4-2 D5-2 G5-3! D5-5 .-2 A4-2 C5-2 E5-2 D5-3! C5-5 .-2 A4-2 C5-2 F5-2 E5-3! C5-4 .-1
+
+effekt|Schlittenglocken|schlittenglocken.wav|4
+effekt|Schneegestöber|schneesturm.wav
+effekt|Glitzerschweif|glitzerschweif.wav
+effekt|Eiszapfen klirren|eiszapfen.wav
+effekt|Glocke im Tal|glockenschweif.wav
+effekt|Aah im Schnee|aah-chor.wav
+effekt|Stiefel im Schnee|schneeschritte.wav|4
+effekt|Der See singt|eisknacken.wav
+effekt|Frost zieht auf|anlauf.wav|4
+effekt|Dachlawine|abfahrt.wav
+effekt|Kaminknistern|kamin.wav
+
+# Nachschlag. Familie: Schnee auf Zehen (leise), Zuckerstange (normal), Rodelbahn offen (voll)
+beat|Schnee auf Zehen|Besen-Schlagzeug
+  36:X.......o.......
+  38:o.xoX.o.o.xoX.xo
+  51:X...o...X...X...
+  44:....x.......x...
+beat|Zuckerstange|Pop-Schlagzeug
+  36:X..x..X.x.......X..x..X.x..x....
+  39:....X.......X.......X.......X..x
+  83:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  42:X...X...X...X...X...X...X...X...
+beat|Eislaufbahn um acht|Pop-Schlagzeug
+  36:X.....X...X.....X.....X...X...X.
+  38:....X.......X..x....X..x....X...
+  51:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.x.
+  46:..............x...............x.
+beat|Winterjacke mit Bass|Hip-Hop-Maschine
+  36:X.....X....x....X.....X...X..x..
+  38:........X...............X......x
+  42:x.x.x.xxx.x.xxxxx.xxx.x.x.x.x...
+  46:..............................x.
+beat|Nussknacker-Motor|Orchester-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  38:x.xxX.xxx.xxX.xxx.xxX.xxXxxxXxXx
+  81:..x...x...x...x...x...x...x...x.
+beat|Tanz ums Fass|Pop-Schlagzeug
+  36:X.......X..x....X.......X..x..X.
+  41:X..x..X.X..x..X.X..x..X.X..xX.xx
+  54:....X.......X.......X.......X.x.
+  76:..x...x...x...x...x...x...x...x.
+beat|Halbschlaf mit Mütze|Pop-Schlagzeug
+  36:X.........X.....X.......x.X.....X.........X.....X.....X...X.....
+  37:........X...............X......x........X...............X...x..x
+  42:X..xx..xX..xx..xX..xx..xX..xx...X..xx..xX..xx..xX..xx..xX.x.....
+beat|Rodelbahn offen|Pop-Schlagzeug
+  49:X...............................X...............................
+  36:X..X..X.X...X...X..X..X.X..XX.x.X..X..X.X...X...X..X..X.X.X.X...
+  38:....X.......X..x....X..x....X.x.....X.......X..x....X..x.xXxXXXX
+  83:X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.
+  46:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.
+
+perk|Kleine Triangel|Pop-Schlagzeug
+  81:X...........x.......X.......x.x.
+perk|Trommler im Schal|Orchester-Schlagzeug
+  38:X..xX.x.X.xxX...X..xX.x.XxxxX.x.
+perk|Holz vor der Hütte|Pop-Schlagzeug
+  76:X.....X..X......X.....X..X..X...
+  77:...X........X.X....X............
+perk|Schellen im Offbeat|Pop-Schlagzeug
+  83:..X...X...X...X...X...X...X..xX.
+  82:x...x...x...x...x...x...x...x...
+
+fill|Rodel gegen Baum|Pop-Schlagzeug
+  38:xxxxxxxxXX......
+  36:X...X...XX..X...
+  49:............X...
+fill|Schneekugel wackelt|Pop-Schlagzeug
+  81:x.x.x.x.x.x.....
+  83:X..X..X..X..XxXx
+  36:X.....X.....X...
+  43:.............XXX
+fill|Drei Stufen, ein Bein|Pop-Schlagzeug
+  48:X.xX............
+  45:....X.xX........
+  41:........X.xX.XXX
+  36:X...X...X.......
+fill|Pferd biegt ab|Pop-Schlagzeug
+  76:X.xxX.xxX.......
+  38:..........X.XxXX
+  36:X...X...X...X...
+
+bass|Pfoten im Pulverschnee|Gezupfte Geigen
+  C3-1! .-3 E3-1 .-1 G3-1! .-3 E3-1 .-1 D3-1! .-1 B2-1 .-1
+bass|Bass trägt Fäustlinge|E-Bass
+  C2-4! .-2 C2-2? E2-3! .-1 D2-2 B1-2?
+bass|Glühend heißer Tee|Synth-Bass
+  C2-3! C2-3 G2-2 C2-2! .-2 E2-2 D2-2?
+bass|Stapft durch den Wald|Blasorchester
+  C2-2! .-2 E2-2 .-2 G2-2! .-2 E2-2 .-2 C2-2! .-2 E2-2 .-2 G2-2! A2-2 G2-2 E2-2
+bass|Kufen ziehen Linien|E-Bass
+  C2-6! E2-2 G2-6 E2-2? C2-6! B1-2 A1-4! B1-4
+bass|Unter dem Eis|Synth-Bass
+  C2-15? .-1 C2-10? E2-3? D2-3?
+
+akkorde|Glocken über Dächern|Große Glocken
+  C5-4! G4-4? E5-4 G4-4? C5-4! E5-4? G5-6 .-2
+akkorde|Gitarre am Ofen|Gitarre
+  C3-2! G3-2 C4-2 E4-2! G4-2 E4-2 C4-2 G3-2?
+akkorde|Kinderklavier im Flur|Altes Klavier
+  C4-2! E4+G4-2? E4+G4-2? C4-2! E4+G4-2? E4+G4-2? G3-2! E4+G4-2?
+akkorde|Nordlicht|Himmelschor
+  C4+G4+D5-8? C4+G4+E5-8? C4+E4+G4-16?
+akkorde|Streicher trippeln|Streichorchester
+  E4+G4-1! .-1 E4+G4-1? .-1 G4+C5-1! .-1 E4+G4-1? .-1 E4+G4-1! .-1 G4+C5-1? G4+C5-1? C5+E5-2! G4+C5-1? .-1
+akkorde|Hüttenorgel|Akkordeon
+  C4-2! E4+G4+C5-1 .-1 E4+G4+C5-1? .-3 G3-2! E4+G4+C5-1 .-1 E4+G4+C5-1? E4+G4+C5-1? .-2
+akkorde|E-Piano mit Zimt|80er E-Piano
+  C3+E4+G4+B4-5! .-1 E4+G4+B4-2? G4+C5+E5-6 .-2 C3+E4+G4+B4-5! .-1 E4+G4+B4-2? E4+G4+C5-3 D4+G4+B4-3 .-2
+
+# Paar: Ist der See schon zu? / Fast, sagt der Bagger. Refrain: Alle auf den Hügel
+melodie|Ist der See schon zu?|Querflöte
+  G4-2 C5-2 E5-3! D5-1 C5-2 E5-2! .-4 G4-2 B4-2 D5-3! C5-1 B4-2 D5-2! .-4 A4-2 C5-2 E5-3! D5-1 C5-2 A5-2! .-4 F5-2 E5-2 C5-2 A4-2 C5-4! .-4
+melodie|Fast, sagt der Bagger|Klarinette
+  .-4 E5-1 G5-1 E5-2! D5-2 C5-4 .-2 .-4 D5-1 G5-1 D5-2! B4-2 G4-4 .-2 .-4 C5-1 E5-1 C5-2! B4-2 A4-4 .-2 .-4 A4-1 C5-1 F5-2! D5-2 C5-4 .-2
+melodie|Alle auf den Hügel|Chor
+  E5-4! E5-2 G5-2 E5-4! C5-3 .-1 D5-4! D5-2 G5-2 D5-4! B4-3 .-1 C5-4! C5-2 E5-2 A5-4! E5-3 .-1 F5-4! E5-2 D5-2 C5-6! .-2
+melodie|Harfe zählt Flocken|Harfe
+  G5-1! .-1 E5-1 .-2 C5-1 .-2 E5-2! .-2 G5-2? .-2 G5-1! .-1 D5-1 .-2 B4-1 .-2 D5-2! .-2 G5-2? .-2 A5-1! .-1 E5-1 .-2 C5-1 .-2 E5-2! .-2 A5-2? .-2 A5-1! .-1 F5-1 .-2 C5-1 .-2 F5-2! .-2 C6-2? .-2
+melodie|Saxophon im Schneefall|Saxophon
+  G4-3 E4-1 G4-8! .-4 B4-3 G4-1 D5-6! B4-2 .-4 C5-3 A4-1 E5-8! .-4 D5-2 C5-2 A4-2 F4-2 A4-5 .-3
+melodie|Frostige Finger|Gezupfte Geigen
+  C5-1! E5-1 G5-1 E5-1 C5-1! .-1 G5-2! .-2 E5-1 D5-1 C5-2 .-2 B4-1! D5-1 G5-1 D5-1 B4-1! .-1 G5-2! .-2 D5-1 C5-1 B4-2 .-2 A4-1! C5-1 E5-1 C5-1 A4-1! .-1 A5-2! .-2 E5-1 D5-1 C5-2 .-2 A4-1! C5-1 F5-1 C5-1 A4-1! .-1 A5-2! .-2 G5-1 F5-1 C5-2 .-2
+
+effekt|Schneeball trifft|schneeball.wav
+effekt|Spieldose läuft aus|spieldose-aus.wav
+effekt|Uuh um die Ecke|uuh-wind.wav
+effekt|Glitzer rückwärts|glitzer-rueckwaerts.wav
+effekt|Schlittschuh bremst|schlittschuh.wav
+effekt|Pauke rollt an|paukenwirbel.wav
+effekt|Turmuhr hat Zeit|turmuhr.wav
+effekt|Teelöffel im Kakao|kakao-loeffel.wav
+effekt|Streicher zittern|streicher-zittern.wav|4
+effekt|Eis bricht, keiner da|eisbruch.wav
+
+# aufbau: 1|Aufziehschlitten|4;1|Schneedecke|8;3|Eiszapfen tropft|2;5|Erster Schnee|4;5|Bär im Winterschlaf|4;5|Klavier am Fenster|4;5|Wer hat Kekse?|4;9|Dicke Socken|3;12|Schellen rennen los|1;9|Fellstiefel|4;9|Schneedecke|4;9|Zupfen mit Handschuh|4;9|Keiner gibt es zu|4;13|Lichterfest|7;20|Schnee vom Dach|1;13|Schlitten bergab|8;13|Sterne zählen|8;13|Sterne von nebenan|8;13|Klavier am Fenster|8;13|Eiskristalle|8;21|Kaminfeuer|3;24|Pauken im Schnee|1;21|Eisscholle|4;21|Kerzenschein|4;21|Mond mit Schal|4;25|Lichterfest|4;25|Schlitten bergab|4;25|Schneedecke|4;25|Turmbläser|4;25|Sterne zählen|4;25|Eiskristalle|4;29|Licht aus, gute Nacht|1;29|Letzter Glockenschlag|1

@@ -1,0 +1,415 @@
+# Fenster, Instrumente, Führung, Spielautomat, Spaziergang, Ruhebild und was sonst dazugehört
+# ---------- Fenster ----------
+Instrumente	Instruments
+Looper	Looper
+Studio	Studio
+Songs	Songs
+Lernen	Learn
+Notennamen	Note names
+Fassung {0} ist da. Sie wird beim Schließen eingespielt.	Version {0} is here. It installs itself when you close the program.
+Zeigt, was die Knöpfe am Keyboard können	Shows what the buttons on your keyboard do
+Dein Loop macht Pause. Du findest ihn hier unter {0}.	Your loop is having a rest. You’ll find it here under {0}.
+Dein Loop macht Pause. Mit {0} geht er weiter.	Your loop is having a rest. {0} gets it going again.
+Los geht’s	Let’s go
+Symbol auf den Desktop legen	Put an icon on the desktop
+Führ mich herum	Show me round
+Moin!	Moin!
+Das Symbol liegt jetzt auf dem Desktop.	The icon is on your desktop now.
+Das Symbol ließ sich nicht anlegen.	The icon couldn’t be created.
+Dein Keyboard spielt in einer anderen Oktave. Drück OCTAVE − und + gleichzeitig.	Your keyboard is playing in a different octave. Press OCTAVE − and + together.
+Oktave	Octave
+Oktave {0}	Octave {0}
+Keyboard ist belegt	Keyboard is in use
+Keyboard anschließen	Connect a keyboard
+{0} ist verbunden.	{0} is connected.
+Dein Keyboard	Your keyboard
+{0} ist verbunden. Probier die Knöpfe aus: Kommt etwas an, leuchtet der Punkt auf.	{0} is connected. Try the buttons: when something arrives, the dot lights up.
+Es ist gerade kein Keyboard verbunden.	No keyboard is connected at the moment.
+Keyboard ausschalten.	Switch the keyboard off.
+Den kleinen Schalter ADVANCED DRIVER am Gerät auf OFF stellen.	Set the little ADVANCED DRIVER switch on the keyboard to OFF.
+USB-Kabel direkt an den Computer stecken und das Keyboard einschalten.	Plug the USB cable straight into the computer and switch the keyboard on.
+Andere Musikprogramme schließen. Nach ein paar Sekunden steht oben rechts der Name des Keyboards.	Close other music programs. After a few seconds, the keyboard’s name appears at the top right.
+Instrument wechseln	Change instrument
+Durch alle Instrumente blättern	Browse all the instruments
+Einmal PGM CHANGE drücken, dann am VALUE-Regler drehen. Jeder Schritt ist ein Instrument weiter.	Press PGM CHANGE once, then turn the VALUE dial. One step, one instrument.
+16 Lieblingsinstrumente	16 favourite instruments
+Einmal MIDI CH drücken, drehen und eine Taste spielen. Erst beim Spielen wechselt das Instrument.	Press MIDI CH once, turn the dial and play a key. It only changes once you play.
+Höher oder tiefer spielen	Play higher or lower
+Von −4 bis +5. Das Keyboard verrät die Taste nicht, darum wandert der Bildschirm erst mit, wenn du danach spielst. Beide zusammen: zurück zur Mitte.	From −4 to +5. The keyboard keeps this one to itself, so the screen only follows once you play. Both together: back to the middle.
+Hebel links	Left-hand lever
+Ton biegen und zittern lassen	Bend and wobble a note
+Zur Seite drücken biegt den Ton, nach vorn drücken lässt ihn vibrieren.	Push it sideways to bend the note, push it forwards to make it tremble.
+Pedal	Pedal
+Töne halten	Hold notes
+Falls du eins hinten ansteckst.	If you plug one in at the back.
+Looper fernsteuern	Control the looper
+MIDI CH und PGM CHANGE gleichzeitig drücken, bis beide leuchten. Dann werden sie zu START und STOP. Noch einmal beide drücken schaltet zurück.	Press MIDI CH and PGM CHANGE together until both light up. They now act as START and STOP. Both again switches back.
+Aufnehmen, fertig, nächste Spur	Record, done, next track
+Bei einem Song: Song starten.	In a song: starts the song.
+Loop anhalten und wieder starten	Stop the loop and start it again
+Beim Aufnehmen: Aufnahme beenden.	While recording: ends the recording.
+Lautstärke	Volume
+Ohne Keyboard	Without a keyboard
+Tasten A bis L	Keys A to L
+Auf der Computertastatur spielen	Play on the computer’s keyboard
+Die Leertaste startet Aufnahme oder Song.	The space bar starts a recording or the song.
+# ---------- Instrumente ----------
+Alle	All
+Klaviere	Pianos
+Orgeln und Akkordeon	Organs and accordion
+Orgeln	Organs
+Zum Träumen	For dreaming
+Gitarren und Bass	Guitars and bass
+Gitarren	Guitars
+Geigen und Chor	Strings and choir
+Geigen	Strings
+Trommeln	Drums
+Flügel	Grand piano
+Altes Klavier	Old piano
+Western-Saloon	Western saloon
+Cembalo	Harpsichord
+Kirchenorgel	Church organ
+Jazzorgel	Jazz organ
+Rockorgel	Rock organ
+Akkordeon	Accordion
+Harfe	Harp
+Kalimba	Kalimba
+Spieluhr	Music box
+Klingende Gläser	Singing glasses
+Handpan	Handpan
+Xylophon	Xylophone
+Glockenspiel	Glockenspiel
+Große Glocken	Big bells
+Karibische Steel Drums	Caribbean steel drums
+Gitarre	Guitar
+Lagerfeuer-Gitarre	Campfire guitar
+Ukulele	Ukulele
+E-Gitarre	Electric guitar
+Rockgitarre	Rock guitar
+Banjo	Banjo
+Sitar	Sitar
+Geige	Violin
+Cello	Cello
+Streichorchester	String orchestra
+Chor	Choir
+Blockflöte	Recorder
+Okarina	Ocarina
+Querflöte	Flute
+Klarinette	Clarinet
+Saxophon	Saxophone
+Trompete	Trumpet
+Blasorchester	Brass band
+Dudelsack	Bagpipes
+Schlagzeug	Drum kit
+Trommeln der Welt	World drums
+Pauken	Timpani
+Videospiel	Video game
+Weltraum	Outer space
+Kobolde	Goblins
+Kristallhöhle	Crystal cave
+Traumwelt	Dream world
+Maultrommel	Jaw harp
+Synth-Bass	Synth bass
+Synth-Bläser	Synth brass
+Orchester-Knall	Orchestra hit
+Überrasch mich	Surprise me
+Am Keyboard: PGM CHANGE drücken, dann am VALUE-Regler drehen.	On your keyboard: press PGM CHANGE, then turn the VALUE dial.
+Mach erst die Aufnahme fertig, dann kannst du das Instrument wechseln.	Finish the recording first, then you can change the instrument.
+# ---------- Führung ----------
+Weiter	Next
+Später	Later
+Zurück dahin	Take me back
+Mach du mal	You do it
+Wir waren gerade im Studio. Soll es da weitergehen?	We were just in the Studio. Shall we carry on there?
+Wir waren gerade bei „{0}“. Soll es da weitergehen?	We were just in “{0}”. Shall we carry on there?
+Dafür gibt’s {0} Kluntjes.	That’s {0} Kluntjes.
+Wir bauen deinen ersten Song. Das hier ist ein Paket: Darin passt alles zusammen. Klick drauf und such dir eins aus.	We’re building your first song. This is a pack: everything in it goes together. Click it and choose one.
+Wir bauen deinen ersten Song. Das hier sind Pakete: In jedem passen alle Klänge zusammen. Klick eins an.	We’re building your first song. These are packs: the sounds in each one all go together. Click one.
+Such dir ein Paket aus. Alles darin passt zusammen.	Choose a pack. Everything in it goes together.
+Das hier ist gut	This one will do
+Das ist ein Beat. Den spielt das Schlagzeug, und alle anderen richten sich danach. Klick drauf und hör rein.	This is a beat. The drums play it, and everybody else falls in line. Click it and have a listen.
+Gut? Dann zieh ihn mit der Maus nach rechts auf die erste Spur. Eine Spur ist eine Zeile für ein Instrument.	Good? Then drag it to the right, onto the first track. A track is one row for one instrument.
+Jetzt der Bass, das sind die tiefen Töne. Zieh ihn eine Spur tiefer. Das kleine Plus am Baustein geht auch.	Now the bass: that’s the low notes. Drag it one track down. The little plus on the block works too.
+Zwei Bausteine, und schon ist es Musik. Drück auf {0}! Mit der Leertaste geht es auch.	Two blocks, and already it’s music. Press {0}! The space bar works as well.
+Läuft! Nun Akkorde: mehrere Töne zugleich, wie ein Teppich unter allem. Leg sie einfach dazu.	It’s running! Now chords: several notes at once, like a carpet under everything. Just add them.
+Fehlt was zum Mitsummen, also eine Melodie. Ab damit auf die nächste Spur.	Something to hum is missing: a melody. Onto the next track with it.
+Jedes Kästchen ist ein Takt, also viermal klatschen. Zieh den Baustein am rechten Rand länger.	Each little box is one bar, so four claps. Pull the block’s right edge to make it longer.
+Für die Feinheiten: Klick den Baustein mit der rechten Maustaste an. Dann kannst du ihn höher, tiefer oder doppelt machen.	For the finer points, right-click the block. Then you can make it higher, lower or double.
+Ohne Speichern	Skip saving
+Das klingt nach dir. Heb ihn auf: Klick auf die Diskette.	That sounds like you. Do keep it: click the floppy disk.
+Gib ihm einen Namen und drück auf {0}.	Give it a name and press {0}.
+Dein erster Song! Beat, Bass, Akkorde, Melodie: Mehr nehmen die Großen auch nicht. {0}	Your first song! Beat, bass, chords, melody: the professionals use nothing else. {0}
+Und jetzt bau dran weiter.	Now carry on building.
+Eigene Klänge	Your sounds
+Dein Song von vorhin ist noch da:	Your earlier song is still here:
+Zurückholen	Bring it back
+Ohne Aufnahme	Skip recording
+Ohne Effekt	No effect
+Rückwärts	Backwards
+Das Studio kann auch deine Geräusche: Klatschen, Singen, Türenknallen. Klick auf „{0}“.	The Studio takes your own noises, too: clapping, singing, slamming doors. Click “{0}”.
+Drück auf {0}. Du hast schon eine Klangdatei? Zieh sie einfach ins Fenster.	Press {0}. Already have a sound file? Just drag it into the window.
+Drück auf {0}. Du hast schon eine Klangdatei? Die holst du mit dem Knopf darunter.	Press {0}. Already have a sound file? The button below fetches it.
+Drück auf {0} und klatsch oder sag Moin. Dann auf {1}.	Press {0} and clap, or say Moin. Then press {1}.
+Klingt gut? Dann gib ihm einen Namen und drück auf {0}.	Sounds good? Then give it a name and press {0}.
+Doch nicht	Actually, no
+Da liegt dein Klang. Zieh ihn in den Song, dahin, wo noch Platz ist.	There’s your sound. Drag it into the song, wherever there’s room.
+Und jetzt {0}: Das bist du, mitten im Song.	And now {0}: that’s you, right in the middle of the song.
+Auch gut. Das Mikrofon läuft nicht weg, und das Fragezeichen auch nicht.	Also fine. The microphone isn’t going anywhere, and neither is the question mark.
+Aus einer Tür wird ein Schlagzeug. Deine Klänge bleiben auf diesem Computer. {0}	A door turns into a drum kit. Your sounds stay on this computer. {0}
+Nu man to!	Off you go!
+Und jetzt Quatsch: Schalt „{0}“ ein und hör ihn dir an.	And now some nonsense: switch on “{0}” and have a listen.
+Und jetzt Quatsch: Klick auf einen Effekt. Du hörst ihn sofort.	And now some nonsense: click an effect and listen.
+Moin, ich bin Onno. Das ist deine Klaviatur. Drück eine Taste, am Keyboard oder hier mit der Maus.	Moin. That’s hello. I’m Onno, and these are your keys. Press one, for real or with the mouse.
+Das kann auch ganz anders klingen. Klick auf ein anderes Instrument und probier es aus.	It can sound quite different, too. Click another instrument and try it.
+Hier oben wechselst du die Seite. Klick auf Songs, da liegen die Lieder.	Up here is where you change pages. Click Songs. That’s where the songs are. We’re practical people.
+Such dir später eins aus. Das Lied wartet, bis du die richtige Taste triffst. Noch nie gespielt? Klick auf Lernen.	Pick one later. The song waits until you find the right key. Never played before? Click Learn.
+Hier geht es bei null los, jeden Tag ein Häppchen. Und wer lieber selbst Musik baut, klickt auf Studio.	This one starts from scratch, a small bite a day. And if you’d rather build music yourself, click Studio.
+Hier baust du aus Bausteinen ganze Songs. Zum Schluss zu mir: Die Flamme führt in meine Teestube.	Here you build whole songs out of blocks. Finally, me: the little flame leads to my Tea Room.
+Moin im Studio! Hier baust du eigene Songs. Zeig ich dir das kurz? Dauert keine drei Minuten.	Welcome to the Studio! Here you build your own songs. Shall I show you? Three minutes, if that.
+Ja, zeig mal	Yes, please
+Nicht mehr fragen	Don’t ask again
+Alles klar	Right you are
+Alles klar, ich frag nicht mehr. Wenn du mich doch brauchst: Hier oben ist das Fragezeichen.	Quite all right, I shan’t ask again. Should you need me after all: the question mark is up here.
+Onno zeigt dir, wie alles geht	Onno shows you how it all works
+Was soll ich dir zeigen?	What shall I show you?
+Du klickst selbst, Onno sagt wo. Aufhören geht jederzeit.	You do the clicking, Onno says where. Stop whenever you like.
+Das ganze Programm	The whole program
+Instrumente, Songs, Lernen, Studio und die Teestube	Instruments, Songs, Learn, Studio and the Tea Room
+Dein erster Song	Your first song
+Im Studio, in drei Minuten. Dein alter Song bleibt dir.	In the Studio, in three minutes. Your old song is safe.
+Aufnehmen, verzaubern, in den Song legen	Record it, enchant it, put it in the song
+# ---------- Spielautomat ----------
+Brötchenregen	Raining Fish Rolls
+Fang Fischbrötchen und Kluntjes. Finger weg von Quallen.	Catch fish rolls and Kluntjes. Kindly leave the jellyfish.
+Onno läuft zu der Taste, die du drückst. Der Hebel geht auch.	Onno runs to whichever key you press. The lever works, too.
+Spring über alles, was blökt. Und über Zäune.	Jump over anything that says baa. And over fences.
+Jede Taste springt. Je fester du drückst, desto höher. In der Luft geht ein zweiter Sprung.	Any key jumps. The harder you press, the higher you go. There’s a second jump in mid-air.
+Höhenflug	High Flyer
+Zwischen Leuchttürmen und Wolken hindurch.	Between the lighthouses and the clouds. Mind your head.
+Hohe Töne fliegen hoch, tiefe tief. Spiel auch mal eine Tonleiter.	High notes fly high, low notes fly low. Do try a scale.
+Krabbenchor	Crab Choir
+Die Krabben singen vor, du spielst nach. Es wird immer länger.	The crabs sing, you play it back. It keeps getting longer.
+Spiel C, D, E, F und G nach, egal in welcher Oktave. Oder klick die Krabben an.	Play back C, D, E, F and G, in any octave you like. Or click the crabs.
+Zuhören	Listen
+Noch mal	Again
+Richtig!	Correct!
+Du bist dran	Your turn
+Neuer Rekord!	New record!
+Vorbei!	Game over!
+{0} Punkt	{0} point
+{0} Punkte	{0} points
++{0} Kluntje	+{0} Kluntje
++{0} Kluntjes	+{0} Kluntjes
+Taste drücken	Press a key
+ONNOS SPIELEKISTE	ONNO’S ARCADE
+Spiele	Games
+Rekord {0}	Record {0}
+Noch kein Rekord	No record yet
+Dafür fehlen noch {0} Kluntje. Ein Lied üben hilft.	You’re {0} Kluntje short. Practising a song helps.
+Dafür fehlen noch {0} Kluntjes. Ein Lied üben hilft.	You’re {0} Kluntjes short. Practising a song helps.
+Die ersten Runden am Tag bringen ein paar Kluntjes. Üben bringt mehr.	The first few rounds each day earn some Kluntjes. Practising earns more.
+Onnos Teestube. Klick, und du bist drin.	Onno’s Tea Room. One click and you’re in.
+Deichhuhn	Sea Wall Hens
+Zwei Minuten, viele Hühner. Aber triff nicht Onno!	Two minutes, plenty of hens. Just don’t hit Onno!
+Je fester du die Taste anschlägst, desto höher fliegt der Schuss. Nachladen: Hebel zur Seite, egal welche.	The harder you strike the key, the higher the shot goes. To reload, push the lever sideways, either way.
+Genau!	Spot on!
+Doppelt!	Double!
+Dreifach!	Triple!
+Serie! Punkte mal {0}	On a roll! Points times {0}
+Ganzer Schwarm!	The whole lot!
+Windstille!	Not a breeze!
+Licht an! 5 Sekunden mehr	Light on! 5 more seconds
+Besetzt!	Occupied!
+Alle Mann raus!	Everybody out!
+Endspurt! Alles zählt doppelt	Final stretch! Everything counts double
+Peng!	Pop!
+Fester!	Harder!
+HÜHNER	HENS
+AUTSCH!	OUCH!
+LASS DAS!	STOP IT!
+ICH PETZE!	I’LL TELL!
+NA GUT.	OH, FINE.
+He! Ich bin kein Huhn!	Excuse me! I am not a hen!
+Punkte mal {0}	Points times {0}
+Hebel zur Seite: Nachladen!	Lever sideways: reload!
+Strandkorb-Rallye	Beach Basket Rally
+Bremsen hat der Strandkorb nicht. Eine Hupe schon.	A beach basket chair has no brakes. It does have a horn.
+Hebel zur Seite lenkt, nach vorn gibt Extragas mit doppelten Punkten. Jede Taste hupt, dann springen die Schafe weg.	Lever sideways steers, forwards means extra speed and double points. Any key honks, and the sheep jump aside.
+TRÖÖT!	PARP!
+MÖÖP!	HONK!
+TUUT!	TOOT!
+# ---------- Spaziergang ----------
+Achtern Diek	Little Leeside
+Moin.	Moin.
+Moin, Onno!	Moin, Onno!
+Na?	All right?
+Jo.	Mm-hm.
+Moin, moin!	Moin, moin!
+Endstation. Alle aussteigen.	Last stop. All change, please.
+Sanft geht anders.	I’ve had softer landings.
+Fünf Sterne. Nicht weich, aber ehrlich.	Five stars. Not soft, but honest.
+Na endlich. Ich hatte Hunger.	At last. I was getting peckish.
+Und wer bezahlt die Kiste?	And who’s paying for the crate?
+# ---------- Ruhebild und Bildschirmschoner ----------
+Onno geht spazieren	Onno Goes for a Walk
+Onno geht spazieren, sobald sich eine Weile nichts rührt. Er trägt dabei, was er im Programm gerade anhat.\n\nWie lange gewartet wird, stellst du im Fenster dahinter ein.	Onno goes for a walk as soon as nothing has stirred for a while. He wears whatever he has on in the program.\n\nHow long he waits is set in the window behind this one.
+Onno geht spazieren, als Bildschirmschoner	Onno goes for a walk, as a screensaver
+Jetzt losgehen	Set off now
+Als Windows-Bildschirmschoner	As the Windows screensaver
+Gleich kommt ein Fenster von Windows. Mit OK übernimmt Onno.	Windows is about to open a window, as it does. Click OK and Onno takes over.
+Windows macht das Fenster gerade nicht auf.	Windows won’t open that window just now.
+Nach 5 Minuten	After 5 minutes
+Nie von allein	Never by himself
+Onno geht allein spazieren	Onno goes for a walk on his own
+Rührt sich nichts mehr, füllt er den ganzen Bildschirm. Eine Bewegung holt alles zurück.	When nothing stirs any more, he fills the whole screen. One movement brings everything back.
+# ---------- Start ----------
+Im Ordner fehlt der Unterordner „motor“ mit der Klang-Engine. Wurde vielleicht nur ein Teil kopiert? Bitte den ganzen Ordner kopieren.	The “motor” folder with the sound engine is missing. Perhaps only part of it was copied? Please copy the whole folder.
+{0} ist schon offen.	{0} is already open.
+Da ist etwas schiefgegangen:	Something went wrong:
+{0} konnte nicht starten.	{0} could not start.
+# ---------- Sonstiges ----------
+Alle {0} Geheimnisse gefunden! Onno ist sprachlos. Fast.	All {0} secrets found! Onno is speechless. Almost.
+„{0}“: Geheimnis {1} von {2} entdeckt! Finderlohn: {3} Kluntjes.	“{0}”: secret {1} of {2} found! Finder’s fee: {3} Kluntjes.
+Geheimnisse: {0} von {1} gefunden	Secrets: {0} of {1} found
+Respekt. Mehr gibt es wirklich nicht. Glaub ich.	Respect. There really aren’t any more. I think.
+Tipp auf ein Fragezeichen, dann murmelt Onno was.	Tap a question mark and Onno will mutter something.
+Tipp	Hint
+Dazu ein Fundstück: {0}.	Plus a curio: {0}.
+wort:feed	hops|F, E, E, D. Feed! At last, something with nutritional value.
+wort:cabbage	lach|C, A, B, B, A, G, E. Cabbage! Three sheep outside have just looked up.
+wort:face	zeig|F, A, C, E. Face! My better side is the left one, since you ask.
+Rückwärtsgang	Reverse Gear
+Tonleiter abwärts. Rauf kann ja jeder. Runter heißt bei uns: Feierabend.	A scale, downwards. Anyone can go up. Down is what we call knocking-off time.
+Jede Treppe hat zwei Richtungen. Die meisten üben nur eine.	Every staircase goes two ways. Most people only practise one.
+Keller und Dachboden	Cellar and Attic
+Ganz unten, ganz oben. Dazwischen hätten noch 47 Tasten Zeit gehabt.	The very bottom, the very top. There were 47 keys in between, all of them free.
+Zwei wohnen an den Enden derselben Straße. Die haben sich ewig nicht gesehen.	Two neighbours live at opposite ends of one street. They haven’t met in ages.
+Kuschelwarnung	Cuddle Warning
+Dreimal! Das bleibt unter uns. Ich hab einen Ruf als grimmige Küstenmöwe.	Three times! This stays between us. I have a reputation as a grim coastal gull.
+Einmal ist nett. Zweimal ist Glück. Und danach ist es Zuneigung.	Once is nice. Twice is luck. After that, it’s affection.
+Nachtsicht	Night Vision
+Sonnenbrille bei Nacht. Ich seh nix. Aber ich seh gut aus dabei.	Sunglasses at night. I can’t see a thing. But I look very good not seeing it.
+Wer im Dunkeln cool ist, findet den Türrahmen erst später.	Those who stay cool in the dark find the door frame later.
+Gutes Gespräch	A Good Chat
+Drei Minuten nix gesagt. Das war das beste Gespräch seit Wochen.	Three minutes without a word. Best conversation I’ve had in weeks.
+Eine Stube, zwei Leute, kein Wort und keine Bewegung. Ostfriesische Unterhaltung.	One room, two of us, not a word, not a twitch. That’s what I call good company.
+Moin zurück	Moin Yourself
+Du grüßt ja Wildfremde! In der Stadt gucken die da komisch. Hier kriegst du Tee.	You greet complete strangers! In town they’d cross the road. Here you get tea.
+Wer unterwegs ist, freut sich über einen Fingerzeig.	People out walking like to be noticed. Pointing is fine, just this once.
+Zugvogel zu Fuß	Migrating on Foot
+Fünf Dörfer. Zu Fuß! Ich hab Flügel. Das sagt mir ja auch keiner.	Five villages. On foot! I have wings. Nobody thought to mention it.
+Hinter dem Deich kommt ein Dorf. Und dahinter? Nicht umdrehen, mitgehen.	Behind the sea wall there’s a village. And behind that? Don’t turn back, come along.
+Grüner Daumen	Green Fingers
+Du hast den Deich bepflanzt. Die Schafe sagen danke. Und Mahlzeit.	You’ve planted up the sea wall. The sheep say thank you. And then they say lunch.
+Eine Wiese, auf der nur Gras wächst, hat noch keiner angefasst.	A meadow with nothing but grass is a meadow nobody has touched.
+Nur mal gucken	Just Looking
+Acht Sachen angeguckt, nix gekauft. So macht meine Oma auch Urlaub.	Eight things inspected, nothing bought. That’s how my gran does holidays.
+Gucken kostet nix. Viel gucken kostet auch nix.	Looking is free. Looking a lot is also free.
+Qual der Wahl	Spoilt for Choice
+Fünf Lieder angeguckt, keins gespielt. So steh ich auch immer vorm Kühlschrank.	Five songs opened, none of them played. That’s me at the fridge, every evening.
+Fünf Türen auf, und durch keine durchgegangen.	Five doors opened, and not one of them walked through.
+Doppelt hält besser	Belt and Braces
+Die Lektion konntest du schon. Und machst sie noch mal? Freiwillig? Hut ab.	You already knew that lesson. And you did it again? Voluntarily? Hats off.
+Was man kann, kann man auch noch mal können.	What you can do once, you can do once more.
+Nullnummer	Nil Points
+Null Punkte. Fehlerfrei nichts gemacht. Das muss man erst mal schaffen.	Zero points. Nothing done, and done flawlessly. That takes some managing.
+Auch wer gar nichts gewinnt, hat was erreicht. Genau genommen: nichts.	Winning nothing at all is still an achievement. Strictly speaking: nothing.
+Sitzfleisch	Staying Power
+Du hast den ganzen Vorspann geguckt! Nächstes Mal gibt es Popcorn. Also Krabben.	You watched the entire opening! Next time there’ll be popcorn. By which I mean shrimps.
+Wer ganz am Anfang nicht drängelt, sieht mehr.	Those who don’t push at the very beginning get to see more.
+Jaulst du oder jaul ich? Der Ton ist jetzt seekrank.	Is that you wailing, or me? That note is now seasick.
+Hin und her und hin und her. Ein Ton ist auch nur ein Gummiband.	Back and forth and back and forth. A note is only a rubber band, after all.
+Drehwurm	Dizzy Spell
+Zehn Instrumente im Vorbeirennen. Mir dreht sich der Schnabel.	Ten instruments at a gallop. My beak is spinning.
+Wer zu schnell durchs Orchester rennt, hört nur Wind.	Run through an orchestra too fast and all you hear is wind.
+Morgenglocke	Morning Bells
+Ich schlaf noch! Und ich heiß Onno, nicht Jakob.	I’m still asleep! And the name is Onno, not John.
+Ein Bruder hat verschlafen. Wo bleiben denn die Glocken?	A certain brother has overslept. What’s keeping the bells?
+Auflaufend Wasser	Incoming Tide
+Erst Geplätscher, dann Flut. Das nennt man auflaufend Wasser. Oder Crescendo.	First a trickle, then the flood. We call that the tide coming in. Or a crescendo.
+Erst ein Flüstern, dann immer ein bisschen mehr. Und dann steht die Flut im Zimmer.	First a whisper, then a little more, and a little more. And then the sea is in the room.
+Mäh-Dur, Mäh-Moll	Baa Major, Baa Minor
+Mäh-Dur und Mäh-Moll! Der ganze Deich singt mit. Zweistimmig. Und schief.	Baa major and baa minor! The whole coast is singing along. In two parts. Both of them wrong.
+Drei stehen zusammen und lachen. Dann macht sich der mittlere ein Stück kleiner.	Three stand together, laughing. Then the middle one makes himself a little smaller.
+Elführtje	Elevenses
+Elf Uhr, Elführtje! Die wichtigste Tasse zwischen der davor und der danach.	Eleven o’clock. Elevenses! The most important cup between the last one and the next one.
+Vormittags gibt es eine Stunde, die hat bei uns einen eigenen Namen und eine Kanne.	There is one hour in the morning that has its own name and its own teapot.
+Elführtje = Teepause um elf	Elevenses = the tea break at eleven
+Einmal durchgecheckt	MOT Passed
+Kopf, Schnabel, Bauch, Fuß. Alles dran. Die Plakette hält jetzt ein Jahr.	Head, beak, belly, foot. All present. That’s my MOT done for another year.
+Von oben nach unten, sagt die Frau Doktor. Und keine Station auslassen.	From top to bottom, says the doctor. And no skipping any stops.
+Käpt’n an Bord	Captain on Deck
+Käpt’n Onno meldet sich an Bord. Wo ist das Schiff? Ach. Das ist ein Klavier.	Captain Onno, reporting aboard. Where’s the ship? Ah. It’s a piano.
+Ein Bart allein fährt nicht zur See. Da fehlt noch Wind im Rücken.	A beard alone doesn’t go to sea. It still wants the wind behind it.
+Anbaden	First Dip
+Anbaden im Winter! Das Wasser ist herrlich. Sagt man, wenn man nix mehr spürt.	A dip in midwinter! The water’s lovely. One says that once one can’t feel anything.
+Im Sommer kann das jeder. Zieh mir mal was Luftiges an, wenn der Teich zu ist.	Anyone can do it in summer. Put me in something light when the pond has frozen over.
+Kuchenalarm	Cake Alert
+Kuchen?! Wo? Du kannst doch nicht Kuchen schreiben, und dann ist da keiner!	Cake?! Where? You can’t just write cake and then not have any!
+Manche Wörter wirken auf Möwen sofort. Eins davon krümelt. Hinschreiben reicht.	Some words work on gulls at once. One of them leaves crumbs. Typing it will do.
+Eine Stunde futsch	One Hour Adrift
+Heute ist die Uhr umgestellt. Mein Magen hat den Brief dazu nicht gekriegt.	The clocks changed today. My stomach never got the letter.
+Zweimal im Jahr ist die Zeit nicht ganz dicht. Dann komm mal rein.	Twice a year, time springs a small leak. Do drop in.
+Überstunden	Overtime
+Längster Tag im Jahr! Die Sonne macht Überstunden. Ich nicht.	Longest day of the year! The sun is doing overtime. I am not.
+An einem Tag im Jahr will die Sonne einfach nicht ins Bett.	One day a year, the sun simply refuses to go to bed.
+Hausmusik	Chamber Music
+Drei Instrumente in einer Stube. Die Nachbarn sind begeistert. Sie ziehen um.	Three instruments in one room. The neighbours are thrilled. They’re moving out.
+Eins ist ein Solo, zwei sind ein Streit. Und wenn in der Stube noch eins steht?	One is a solo, two is an argument. And if there were one more in the room?
+Viel Platz	Plenty of Room
+Alles leer. Hallo? … Hallo? … Das Echo redet mehr als ich.	All empty. Hello? … Hello? … The echo has more to say than I do.
+Wo nichts mehr steht, hört man sich selber.	Where nothing is left standing, you can hear yourself.
+Dreimal gefunkelt	Three Twinkles
+Eine Sternschnuppe! Ich hab mir was gewünscht. Riecht schon nach Fischbrötchen.	A shooting star! I made a wish. I can smell the fish roll already.
+Nachts ist da oben nicht alles festgeschraubt.	At night, not everything up there is screwed down.
+Volle Kapelle	Full Band
+Sechs Spuren! Und das bist alles du? Dann brauch ich ja sechs Autogramme.	Six tracks! And every one of them is you? Then I’ll need six autographs.
+Eine Runde, in der kein Stuhl mehr frei ist.	A circle with every chair taken.
+Hm, geheimnisvoll	Hm, Mysterious
+Geheimnisvoll, soso. Wer so eine Stimmung aussucht, hat was gefunden. Nämlich das hier.	Mysterious, is it. Choose a mood like that and you’re bound to find something. This, for instance.
+Im Studio heißt eine Stimmung genau so, wie du gerade guckst.	One of the moods in the Studio is named after the face you’re making now.
+Ist offen	It’s Open
+Wer klopft? Ach, das Klavier. Komm rein, ist offen.	Who’s knocking? Oh, it’s the piano. Come in, it’s open.
+Fünf Töne fragen, zwei antworten. So klopft man bei Freunden an.	Five notes ask, two notes answer. That’s how friends knock.
+Großes Gepäck	Heavy Baggage
+B, A, G, A, G, E. Bagage! Das heißt Gepäck. Oder meine Verwandtschaft.	B, A, G, G, A, G, E. Baggage! Or, as I call it, family.
+Sechs Buchstaben vom Klavier, und der Koffer ist gepackt.	Seven letters from the piano, and you’re all packed.
+Norddeutsche Oper	North Sea Opera
+Ein Ton. Ganz lange nix. Derselbe Ton. Das war das Norddeutscheste, was ich je gehört hab.	One note. A very long nothing. The same note. The finest opera this coast has ever produced.
+Ein Wort sagen. Eine halbe Minute aufs Meer gucken. Dasselbe Wort noch mal.	Say one word. Look out to sea for half a minute. Say the same word again.
+Ganze Kurve	The Whole Stand
+Bam, bam, badabam! Jetzt klatscht die ganze Kurve. Also Swantje und ich.	Bam, bam, badabam! Now the whole stand is clapping. That’s Swantje and me.
+Auf einem einzigen Ton kann man klatschen. Zwei lange Schritte, dann haben es die Füße eilig.	You can clap on a single note. Two long steps, then the feet are in a hurry.
+Kreisverkehr	Roundabout
+Immer eine Quinte weiter, und irgendwann ist man wieder da. Wie mit dem Bus durch Emden.	Always a fifth further on, and sooner or later you’re back. Like the bus, only on time.
+Eine Handbreit weiter, und noch eine, und noch eine. Wer so geht, kommt im Kreis an.	A hand’s width further, and another, and another. Walk like that and you come full circle.
+Der Maestro	The Maestro
+Frack, Stab, Frisur. Ruhe im Watt! Wir fangen mit der Pause an. Die kann ich auswendig.	Tails, baton, hair. Silence on the mudflats! We begin with a rest. I know that one by heart.
+Er spielt kein Instrument und ist trotzdem der Wichtigste. Sagt er. Auch die Haare müssen sitzen.	He plays no instrument and is still the most important one. So he says. The hair has to be right, too.
+Stiefel raus	Boots Out
+Was an den Füßen, und das heute? Dann guck mal rein. Da hat einer was reingetan.	Something on my feet, on St Nicholas’ Day? Then do look inside. Somebody’s left something.
+Einmal im Dezember lohnt sich gutes Schuhwerk. Auch für Möwen.	One night in early December, St Nicholas fills shoes. Sturdy footwear pays off. For gulls, too.
+Vier Gleiche	Four of a Kind
+Guck auf die Uhr. Vier Gleiche! Das schaff ich beim Würfeln nie.	Look at the clock. Four of a kind! I never manage that with dice.
+Zweimal am Tag sind sich alle vier Ziffern einig. Wer dann in der Stube sitzt …	Twice a day, all four digits agree. If you happen to be sitting here just then …
+Glockenschlag	On the Stroke
+Genau so viele Schläge, wie es geschlagen hat! Jetzt geht sie richtig. Das ging sie noch nie.	Exactly as many strokes as the hour! Now it’s right. It has never been right before.
+Eine Uhr will nicht bloß angestupst werden. Sie will, dass du richtig zählst.	A clock doesn’t just want a nudge. It wants you to count properly.
+Widmung	Dedication
+Ein Lied, das Onno heißt? Ich hab da was im Auge. Sand. Bestimmt Sand.	A song called Onno? I’ve got something in my eye. Sand. Definitely sand.
+Im Studio kann ein Lied heißen, wie es will. Nach mir hat noch nie einer eins benannt.	In the Studio, a song can have any name it likes. Nobody’s ever named one after me.
+Deichdisco	Seaside Disco
+Bis sieben	Up to Seven
+Da oben ist wer	Somebody Up There
+Heringsschauer	Herring Shower
+Flaschenpost	Message in a Bottle
+Sehrohr	Periscope
+Besuch am Fenster	Visitor at the Window
+Hüpfende Möbel	Hopping Furniture
+Nachgezählt	Counted Twice
+Windstärke zehn	Force Ten
+Tasten mit Buchstaben	Keys with Letters
+Nur die schwarzen	Black Keys Only
+Post für Onno	Post for Onno
+Alte Schule	Old School
+Watt in den Ohren	Mud in the Ears

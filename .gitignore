@@ -1,0 +1,32 @@
+# Gebautes und Erzeugtes
+/ausgabe/
+/medien/
+/extras/
+/fertig/
+/netz/klang/daten/
+bin/
+obj/
+node_modules/
+__pycache__/
+*.pyc
+.vercel/
+.vs/
+
+# Große Klänge in voller Größe. Im Projekt liegen die kleinen (klaenge-klein, sf3)
+/klaenge/
+*.sf2
+
+# Nur auf dem eigenen Rechner
+/arbeit/
+/inhalt/daten/name.txt
+/inhalt/Lieder/Eigene Songs/
+einstellungen.json
+.env*
+
+# Schlüssel gehören nie hierher
+.geheim/
+*.pfx
+*.key
+*.pem
+*.snk
+*-update.xml

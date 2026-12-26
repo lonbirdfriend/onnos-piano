@@ -1,0 +1,35 @@
+// Bilder: Was auf ein eigenes Bild gemalt wird, liegt auf einer eigenen Leinwand der Seite. Gelesen wird es nur, wenn das Programm die Punkte selbst braucht
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.IO.Compression;
+using System.Windows.Media.Animation;
+
+namespace System.Windows.Media {
+public abstract class ImageSource : Animatable { public abstract double Width { get; } public abstract double Height { get; } internal abstract int LeinwandNr(); }
+public struct PixelFormat { internal int Bits; internal bool Alpha, Vor; public int BitsPerPixel { get { return Bits; } } } public static class PixelFormats { public static readonly PixelFormat Pbgra32 = new PixelFormat { Bits = 32, Alpha = true, Vor = true }, Bgra32 = new PixelFormat { Bits = 32, Alpha = true }, Bgr32 = new PixelFormat { Bits = 32 }; }
+}
+namespace System.Windows.Media.Imaging {
+public class BitmapPalette { }
+public abstract class BitmapSource : ImageSource {
+    internal int B, H; internal double DX = 96, DY = 96; public int PixelWidth { get { return B; } } public int PixelHeight { get { return H; } } public double DpiX { get { return DX; } } public double DpiY { get { return DY; } } public override double Width { get { return B * 96.0 / DX; } } public override double Height { get { return H * 96.0 / DY; } } internal Griff G; internal abstract byte[] Punkte(int x, int y, int b, int h); // vormultipliziert, Blau zuerst
+    public void CopyPixels(Array z, int zeile, int ab) { CopyPixels(new Int32Rect(0, 0, B, H), z, zeile, ab); } public void CopyPixels(Int32Rect r, Array z, int zeile, int ab) { if (r.Width == 0) r = new Int32Rect(0, 0, B, H); var p = Punkte(r.X, r.Y, r.Width, r.Height); int g = System.Runtime.InteropServices.Marshal.SizeOf(z.GetType().GetElementType()); for (int y = 0; y < r.Height; y++) Buffer.BlockCopy(p, y * r.Width * 4, z, ab * g + y * zeile, r.Width * 4); }
+    public static BitmapSource Create(int b, int h, double dx, double dy, PixelFormat f, BitmapPalette p, Array a, int zeile) { var w = new Punktbild { B = b, H = h, DX = dx, DY = dy, P = new byte[b * h * 4] }; for (int y = 0; y < h; y++) Buffer.BlockCopy(a, y * zeile, w.P, y * b * 4, b * 4); if (!f.Alpha) for (int i = 3; i < w.P.Length; i += 4) w.P[i] = 255; else if (!f.Vor) for (int i = 0; i < w.P.Length; i += 4) { int q = w.P[i + 3]; for (int k = 0; k < 3; k++) w.P[i + k] = (byte)(w.P[i + k] * q / 255); } return w; }
+}
+class Punktbild : BitmapSource { public byte[] P; internal override byte[] Punkte(int x, int y, int b, int h) { var a = new byte[b * h * 4]; for (int i = 0; i < h; i++) Buffer.BlockCopy(P, ((y + i) * B + x) * 4, a, i * b * 4, b * 4); return a; } internal override int LeinwandNr() { if (G == null) { G = new Griff(NeueNr()); Leinwand.B.BildDaten(G.Nr, B, H, P); } return G.Nr; } internal override void Vergiss() { G = null; } }
+public class WriteableBitmap : BitmapSource { readonly byte[] p; readonly Punktbild w; public WriteableBitmap(BitmapSource s) { B = s.B; H = s.H; DX = s.DX; DY = s.DY; p = s.Punkte(0, 0, B, H); w = new Punktbild { B = B, H = H, DX = DX, DY = DY, P = p }; } public void WritePixels(Int32Rect r, Array a, int zeile, int ab) { for (int y = 0; y < r.Height; y++) Buffer.BlockCopy(a, ab + y * zeile, p, ((r.Y + y) * B + r.X) * 4, r.Width * 4); w.G = null; Neu(); } internal override byte[] Punkte(int x, int y, int b, int h) { return w.Punkte(x, y, b, h); } internal override int LeinwandNr() { return w.LeinwandNr(); } }
+public class RenderTargetBitmap : BitmapSource { public RenderTargetBitmap(int b, int h, double dx, double dy, PixelFormat f) { if (b <= 0 || h <= 0) throw new ArgumentOutOfRangeException("b"); B = b; H = h; DX = dx; DY = dy; }
+    public void Render(Visual v) { var u = v as UIElement; if (u != null && u.neuLegen) u.UpdateLayout(); if (G == null) G = new Griff(NeueNr()); Leinwand.MalAuf(G.Nr, B, H, DX / 96, v); } public void Clear() { G = null; } internal override byte[] Punkte(int x, int y, int b, int h) { return G == null ? new byte[b * h * 4] : Leinwand.B.Lies(G.Nr, x, y, b, h); } internal override int LeinwandNr() { if (G == null) { G = new Griff(NeueNr()); Leinwand.B.BildDaten(G.Nr, B, H, new byte[B * H * 4]); } return G.Nr; } }
+public class BitmapFrame : BitmapSource { BitmapSource s; public static BitmapFrame Create(BitmapSource x) { return new BitmapFrame { s = x, B = x.B, H = x.H, DX = x.DX, DY = x.DY }; } internal override byte[] Punkte(int x, int y, int b, int h) { return s.Punkte(x, y, b, h); } internal override int LeinwandNr() { return s.LeinwandNr(); } }
+public abstract class BitmapEncoder { public IList<BitmapFrame> Frames { get; private set; } protected BitmapEncoder() { Frames = new List<BitmapFrame>(); } public abstract void Save(Stream s); }
+public class PngBitmapEncoder : BitmapEncoder {
+    static readonly uint[] tafel = Tafel(); static uint[] Tafel() { var t = new uint[256]; for (uint n = 0; n < 256; n++) { uint c = n; for (int k = 0; k < 8; k++) c = (c & 1) != 0 ? 0xEDB88320 ^ (c >> 1) : c >> 1; t[n] = c; } return t; }
+    static void Stueck(Stream s, string art, byte[] d) { var a = new byte[4 + d.Length]; for (int i = 0; i < 4; i++) a[i] = (byte)art[i]; d.CopyTo(a, 4); uint c = 0xFFFFFFFF; foreach (var b in a) c = tafel[(c ^ b) & 255] ^ (c >> 8); Zahl(s, (uint)d.Length); s.Write(a, 0, a.Length); Zahl(s, c ^ 0xFFFFFFFF); } static void Zahl(Stream s, uint v) { s.WriteByte((byte)(v >> 24)); s.WriteByte((byte)(v >> 16)); s.WriteByte((byte)(v >> 8)); s.WriteByte((byte)v); }
+    public override void Save(Stream s) { var f = Frames[0]; int b = f.B, h = f.H; var p = f.Punkte(0, 0, b, h); var roh = new byte[h * (b * 4 + 1)]; for (int y = 0; y < h; y++) for (int x = 0; x < b; x++) { int i = (y * b + x) * 4, o = y * (b * 4 + 1) + 1 + x * 4, a = p[i + 3]; for (int k = 0; k < 3; k++) roh[o + k] = a == 0 ? (byte)0 : (byte)Math.Min(255, p[i + 2 - k] * 255 / a); roh[o + 3] = (byte)a; } var z = new MemoryStream(); using (var d = new ZLibStream(z, CompressionLevel.Fastest, true)) d.Write(roh, 0, roh.Length);
+        s.Write(new byte[] { 137, 80, 78, 71, 13, 10, 26, 10 }, 0, 8); var k0 = new MemoryStream(); Zahl(k0, (uint)b); Zahl(k0, (uint)h); k0.Write(new byte[] { 8, 6, 0, 0, 0 }, 0, 5); Stueck(s, "IHDR", k0.ToArray()); Stueck(s, "IDAT", z.ToArray()); Stueck(s, "IEND", new byte[0]); }
+}
+}
+namespace System.Windows.Documents {
+// Drucken: jede Seite als Bild an die Seite des Browsers, die öffnet den Druckdialog
+static class Drucken { public static void Los(DocumentPaginator p, string name) { int n = p.PageCount; Media.Leinwand.B.Sag("druckauf", name); for (int i = 0; i < n; i++) { var s = p.GetPage(i); if (s == null || s.Visual == null) continue; int b = (int)Math.Round(s.Size.Width * 2), h = (int)Math.Round(s.Size.Height * 2); var r = new Media.Imaging.RenderTargetBitmap(b, h, 192, 192, Media.PixelFormats.Pbgra32); r.Render(s.Visual); Media.Leinwand.B.Sag("druckseite", r.LeinwandNr() + ""); GC.KeepAlive(r); } Media.Leinwand.B.Sag("drucklos", name); } }
+}

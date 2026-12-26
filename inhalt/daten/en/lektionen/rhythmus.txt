@@ -1,0 +1,201 @@
+# Rhythm, spread over levels 2 to 8. Each rhythm comes on one key first (with a click), then in a tune (the piece waits, the player keeps the pulse).
+# Tunes: Frère Jacques (traditional, 18th century), Ode to Joy (Beethoven, 1824), When the Saints Go Marching In (traditional spiritual). All public domain. Everything else was written for this program.
+
+lektion|r-puls|2|Click on, click off|The pulse lives in you, not the box
+schritt|rhythmus|That clicking is the metronome. It’s stubborn and, sadly, always right. Tap your foot and press a key on every click. If you’re spot on, the click almost vanishes beneath your note.
+bpm|72
+werte|1 1 1 1 1 1 1 1 1 1 1 1 4
+schritt|rhythmus|Now you fall silent every so often while the click carries on. Your foot just keeps tapping. That way you’re back on time, with no nasty surprises.
+bpm|72
+werte|1 1 1 1 1 1 -2 1 1 1 1 1 1 -2 1 1 -2 4
+schritt|stueck|And now without the click. The piece waits for you, so it won’t grumble if you dawdle. That makes you the metronome: count one, two, three, four out loud, always at the same speed.
+bpm|84
+r|c4(1) e(3) d(2) e(3) | f(4) e(3) d(2):2 | e(3) g(5) f(4) e(3) | d(2):4
+r|c4(1) e(3) d(2) e(3) | f(4) e(3) d(2):2 | e(3) d(2) c(1) d(2) | c(1):4
+schritt|stueck|The same tune in the left hand. In songs, there’s a “Metronome” button at the top to switch it on and off. Play with the click, then without. If you barely notice a difference, you’ve got the pulse.
+bpm|84
+l|c3(5) e(3) d(4) e(3) | f(2) e(3) d(4):2 | e(3) g(1) f(2) e(3) | d(4):4
+l|c3(5) e(3) d(4) e(3) | f(2) e(3) d(4):2 | e(3) d(4) c(5) d(4) | c(5):4
+
+lektion|r-halten|2|Long means long|Every note has an end, too
+schritt|rhythmus|Pressing is only the start. Hold the key and count: a whole note (semibreve) to four, a half note (minim) to two, a quarter note (crotchet) just one. Lift your finger only when the next note is due.
+bpm|72
+werte|4 2 2 4 1 1 2 4
+schritt|stueck|If you let go too early, the tune runs out of breath. So hold on until the next note comes. On the long first C you have time to listen to it fading.
+bpm|80
+r|c4(1):4 | e(3):2 g(5):2 | f(4):4 | e(3):2 d(2):2
+r|c4(1) d(2) e(3):2 | g(5):2 f(4):2 | e(3):2 d(2):2 | c(1):4
+schritt|stueck|Now letting go counts as much as pressing. The half note ends on beat three, the dotted half note on beat four. That’s when your finger lifts and it goes quiet. It sounds tidier at once.
+bpm|80
+r|e4(3):2 -:2 | g(5):2 -:2 | f(4) e(3) d(2):2 | c(1):2 -:2
+r|e4(3):3 - | g(5):3 - | f(4) e(3) d(2):2 | c(1):4
+
+lektion|r-pause|3|Silence on purpose|Rests are played, too
+schritt|rhythmus|A rest isn’t a hole to fall into. Count it out loud and lift your finger exactly on its beat. Careful: sometimes it’s beat one that goes missing.
+bpm|88
+werte|1 1 -1 1 1 -1 1 -1 -1 1 1 1 -1 1 -1 1 1 1 1 -1 4
+schritt|stueck|Somebody is creeping to the fridge at night and keeps stopping on the stairs. In the rests your hand floats loosely in the air, only your foot keeps tapping.
+bpm|96
+r|c4(1) - e(3) - | g(5) g(5) -:2 | f(4) - d(2) - | e(3) e(3) -:2
+r|c4(1) - e(3) - | g(5) g(5) - g(5) | f(4) e(3) d(2) - | c(1) -:3
+schritt|stueck|Your thumb moves to G. In bars 5 and 6 beat one is missing, and in bar 8 there’s nothing at all. Hold your nerve and count to four, because everyone’s waiting for you now. Then finish it off.
+bpm|100
+vz|1
+r|g4(1):.5 a(2):.5 h(3) - h(3) | c5(4):.5 h4(3):.5 a(2) -:2 | g4(1):.5 a(2):.5 h(3) - d5(5) | c5(4) a4(2) -:2
+r|- h4(3) h(3) - | - c5(4) c5(4) - | h4(3) a(2) g(1) - | -:4 | d5(5) g4(1) -:2
+
+lektion|r-haende|4|Left ticks, right talks|Your left hand is the metronome
+schritt|rhythmus|First the right-hand rhythm. Count “one and two and three and four and”: quarter notes (crotchets) fall on the numbers, eighth notes (quavers) get one word each.
+bpm|76
+werte|1 .5 .5 1 1 .5 .5 1 .5 .5 1 .5 .5 .5 .5 1 1 2 2
+schritt|stueck|The same rhythm on G, while the left hand ticks along on C in quarter notes. Every tick lands with a right-hand note or inside a long one. The second eighth note is always out on its own.
+bpm|66
+r|g4(3) g:.5 g:.5 g g | g:.5 g:.5 g g:.5 g:.5 g | g:.5 g:.5 g:.5 g:.5 g g | g:2 g:2
+l|c3(5) c c c | c c c c | c c c c | c c c c
+schritt|stueck|Now the right hand really talks. The left stays soft and stubborn, even in bar 4, where almost nothing happens on the right. That’s where you notice how well your living metronome already runs.
+bpm|72
+r|c4(1) e(3):.5 d(2):.5 e(3) g(5) | f(4):.5 e(3):.5 d(2) f(4):.5 e(3):.5 d(2) | e(3):.5 f(4):.5 g(5):.5 f(4):.5 e(3) c(1) | d(2):2 g(5):2
+r|c4(1) e(3):.5 d(2):.5 e(3) g(5) | f(4):.5 e(3):.5 d(2) f(4):.5 e(3):.5 d(2) | e(3):.5 d(2):.5 c(1):.5 d(2):.5 e(3) d(2) | c(1):4
+l|c3(5) c c c | g3(1) g g g | c3(5) c c c | g3(1) g g g
+l|c3(5) c c c | g3(1) g g g | c3(5) c g3(1) g | c3(5):4
+
+lektion|r-walzer|4|March or waltz?|Four beats walk, three beats turn
+schritt|rhythmus|Four beats make a march. Beat one stamps a little louder than the rest, so every foot knows where it starts.
+bpm|100
+werte|1 1 1 1 1 1 2 1 1 1 1 4
+schritt|rhythmus|Three beats turn. If you walk along, the loud beat one lands on the other foot each time. Count “one, two, three” and lean into the one a little.
+takt|3/4
+bpm|112
+werte|2 1 2 1 1 1 1 3 2 1 2 1 1 1 1 3
+schritt|stueck|Frère Jacques is marching, straight ahead as ever. In bar 7 use your second finger for C, then your thumb easily reaches the low G.
+bpm|100
+r|c4(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g4(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g4(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c4(2) g3(1) c4(2):2 | c4(2) g3(1) c4(2):2
+l|c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):4 | c3(1):4
+schritt|stueck|The same Frère Jacques, the same notes, but three beats to a bar. Now he’s dancing through the monastery in his nightshirt. The left hand has just one note per bar, right on beat one.
+takt|3/4
+bpm|126
+r|c4(1):2 d(2) | e(3):2 c(1) | c(1):2 d(2) | e(3):2 c(1) | e(3):2 f(4) | g(5):3 | e(3):2 f(4) | g(5):3
+r|g4(4) a(5) g(4) | f(3) e(2) c(1) | g4(4) a(5) g(4) | f(3) e(2) c(1) | c4(2):2 g3(1) | c4(2):3 | c4(2):2 g3(1) | c4(2):3
+l|c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3
+l|c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | c3(1):3 | c3(1):3 | c3(1):3
+
+lektion|r-punkt|5|One dot, big effect|Long, short, and Beethoven’s happy
+schritt|rhythmus|Keep counting “one and two and”. First play on every word. Then hold the first note through “one and two”, and only the last “and” gets the short one. That’s a dotted quarter note (crotchet) and an eighth note (quaver).
+bpm|72
+werte|.5 .5 .5 .5 2 1.5 .5 2 .5 .5 .5 .5 2 1.5 .5 2 1.5 .5 1.5 .5 4
+schritt|stueck|Beethoven does just that: three bars of plain quarter notes, and only at the end of the line comes the dot. In bars 4 and 8 think “one and two and”, and the eighth note lands by itself.
+bpm|92
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | e(3):1.5 d(2):.5 d(2):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+schritt|stueck|With a middle section and left hand. In bars 4 and 8 the second left-hand note comes on beat three, right after the short eighth note in the right. In bar 12 your thumb reaches down to low G.
+bpm|96
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | e(3):1.5 d(2):.5 d(2):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+r|d4(2) d(2) e(3) c(1) | d(2) e(3):.5 f(4):.5 e(3) c(1) | d(3) e(4):.5 f(5):.5 e(4) d(3) | c(2) d(3) g3(1):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | c3(1):2 g2(4):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | g2(4):2 c3(1):2
+l|g2(4):2 c3(1):2 | g2(4):2 c3(1):2 | g2(4):4 | c3(1):2 g2(4):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | g2(4):2 c3(1):2
+
+lektion|r-auftakt|5|Take a run-up|Some songs start before beat one
+schritt|rhythmus|Lots of songs don’t start on beat one, they take a run-up. That’s called a pickup, or upbeat. Here it’s three notes, on two, three and four, and the long note lands on beat one. That one may be stronger, too.
+bpm|104
+werte|-1 1 1 1 4 -1 1 1 1 4 -1 1 1 1 2 2 2 2 4
+schritt|stueck|When the Saints Go Marching In. The first bar is shorter, because it’s only the run-up. Think a silent “one” first and you’ll come in right. After that, nearly every line takes a new run-up.
+bpm|120
+r|c4(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):2 e(3):2 | c(1):2 e(3):2 | d(2):4
+r|- e4(3) e(3) d(2) | c(1):3 c(1) | e(3):2 g(5) g(5) | f(4):4 | -:2 e(3) f(4) | g(5):2 e(3):2 | c(1):2 d(2):2 | c(1):4
+schritt|stueck|And now with the band, meaning your left hand. It’s off duty during the run-up and joins in exactly on beat one. If the two land together, half the village marches along.
+bpm|126
+r|c4(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):2 e(3):2 | c(1):2 e(3):2 | d(2):4
+r|- e4(3) e(3) d(2) | c(1):3 c(1) | e(3):2 g(5) g(5) | f(4):4 | -:2 e(3) f(4) | g(5):2 e(3):2 | c(1):2 d(2):2 | c(1):4
+l|-:3 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | g2+d3:4
+l|g2+d3:4 | c3+g3:4 | c3+g3:4 | f2+c3:4 | f2+c3:4 | c3+g3:4 | g2+d3:4 | c3+g3:4
+
+lektion|r-sechzehntel|6|Four to a beat|Sixteenth notes, but no rush, please
+schritt|rhythmus|Four sixteenth notes (semiquavers) fit in one beat. Say “tea” for a quarter note, “su-gar” for two eighths, “but-tered crum-pet” for four sixteenths. Keep the syllables in each group even, or the butter slides off.
+bpm|56
+werte|1 .5 .5 .25 .25 .25 .25 1 .25 .25 .25 .25 1 .5 .5 1 .25 .25 .25 .25 .25 .25 .25 .25 2
+schritt|stueck|Now with notes. The ones with two beams are the sixteenths, and your hand stays put. Take your speed from the four fast notes, not from the long ones. Then nobody has to run.
+bpm|50
+r|c4(1):.25 d(2):.25 e(3):.25 f(4):.25 g(5) g(5):.25 f(4):.25 e(3):.25 d(2):.25 e(3) | d(2):.25 e(3):.25 f(4):.25 e(3):.25 d(2) e(3):.25 d(2):.25 c(1):.25 d(2):.25 e(3)
+r|c4(1):.25 d(2):.25 e(3):.25 f(4):.25 g(5) g(5):.25 f(4):.25 e(3):.25 d(2):.25 e(3) | d(2):.25 e(3):.25 f(4):.25 d(2):.25 e(3) c(1):2
+schritt|rhythmus|Glue the first two together and you get “fish fin-ger”: one eighth, two sixteenths. Turn it round and the gull shouts “bis-cuits now”: two sixteenths, one eighth.
+bpm|60
+werte|.5 .25 .25 .5 .25 .25 1 1 .25 .25 .5 .25 .25 .5 1 1 .5 .25 .25 1 .25 .25 .5 1 4
+schritt|stueck|A gallop on the beach, thumb on A. “Fish fin-ger” turns up twice in each of the first three bars, and “bis-cuits now” rounds things off in bar 4. Horse and rider both keep their wrists loose.
+bpm|60
+r|a4(1):.5 a:.25 a:.25 c5(3):.5 c:.25 c:.25 e(5):.5 d(4):.5 c(3) | h4(2):.5 h:.25 h:.25 d5(4):.5 d:.25 d:.25 c(3):.5 h4(2):.5 a(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+schritt|stueck|The full ride. In the left hand the hooves clatter in quarter notes, on A and E only. Put the first right-hand note of each group exactly on a hoof, and the rest gallops after it by itself.
+bpm|66
+r|a4(1):.5 a:.25 a:.25 c5(3):.5 c:.25 c:.25 e(5):.5 d(4):.5 c(3) | h4(2):.5 h:.25 h:.25 d5(4):.5 d:.25 d:.25 c(3):.5 h4(2):.5 a(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+r|e5(5):.5 e:.25 e:.25 d(4):.5 d:.25 d:.25 c(3):.5 c:.25 c:.25 h4(2) | c5(3):.25 d(4):.25 e(5):.5 d(4):.25 c(3):.25 h4(2):.5 c5(3) a4(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+l|a2(5) e3(1) a2(5) e3(1) | e3(1) e3(1) a2(5) a2(5) | a2(5) e3(1) a2(5) a2(5) | e3(1) e3(1) a2(5):2
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) a2(5) | a2(5) e3(1) a2(5) a2(5) | e3(1) e3(1) a2(5):2
+
+lektion|r-synkope|7|Queue-jumping allowed|Syncopation won’t wait for the beat
+schritt|rhythmus|Short, long, short: the long note starts on “and” and lies across the next beat. Your foot sticks stubbornly to one, two, three, four. That quarrel between foot and finger is what gives it life.
+bpm|80
+werte|.5 1 .5 2 .5 1 .5 1 1 1 .5 1 .5 1 4
+schritt|rhythmus|Pop songs like to jump in ahead of beat one. The note comes early, on “four and”, and a tie holds it across the bar line. On beat one you hear only the click. Don’t press again.
+bpm|80
+werte|1 1 1 .5 2.5 2 1 1 1 .5 2.5 2 1 1 1 .5 4.5
+schritt|stueck|Now a tune made of nothing but short-long-short. Lean on the long note a little, even though it sits between the beats. Or precisely because it does.
+bpm|84
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | c(1):.5 e(3) c(1):.5 e(3) c(1) | d(2):.5 e(3) d(2):.5 c(1):2
+schritt|stueck|The left hand is your foot, walking along as a bass: four quarter notes in every bar. The right pushes in between. Practise the first two beats until they roll, because the rest is almost the same.
+bpm|88
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | c(1):.5 e(3) c(1):.5 e(3) c(1) | f(4):.5 f(4) e(3):.5 c(1):2
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | f(4):.5 e(3) d(2):.5 c(1) d(2) | c(1):4
+l|c3(1) c c c | g2(4) g g g | a2(3) a a a | f2(5) f f f
+l|c3(1) c c c | g2(4) g g g | f2(5) f g(4) g | c3(1):4
+
+lektion|r-swing|7|Lopsided eighths|Swing is strolling with intent
+schritt|rhythmus|You know the triplet. Glue its first two notes together and you’re left with long, short, long, short. That’s swing. It’s how a gull walks when it has a fish roll and would rather not discuss it.
+bpm|84
+werte|1 .6667 .3333 1 .6667 .3333 .6667 .3333 .6667 .3333 2 1 .6667 .3333 .6667 .3333 1 4
+schritt|stueck|A tune for strolling, with C, D, E, G and A. Swing is often written in ordinary eighth notes (quavers), with just “Swing” at the top. Here you see exactly what’s meant. The short note already belongs to the next one.
+bpm|88
+r|c4(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 c(1) d(2):2 | c(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 e(3) c(1):2
+schritt|stueck|The bass goes for a walk in the left hand, in perfectly even quarter notes, while the right hand sways. Bars 5 and 6 leave a beat free at the end. Somebody could click their fingers. You, say, if you find a third hand.
+bpm|96
+r|c4(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 c(1) d(2):2 | c(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 e(3) c(1):2
+r|a4(5) a:.6667 g(4):.3333 a(5) - | g(4) g:.6667 e(3):.3333 g(4) - | d(2):.6667 e(3):.3333 g(4) e(3):.6667 d(2):.3333 d(2) | c(1):4
+l|c3(5) e(3) g(1) e(3) | g2(5) h(3) d3(1) h2(3) | c3(5) e(3) g(1) e(3) | g2(5) h(3) c3(2):2
+l|f2(5) a(3) c3(1) a2(3) | c3(5) e(3) g(1) e(3) | g2(5) h(3) d3(1) h2(3) | c3(2):4
+
+lektion|r-sechsdrei|8|Two threes or three twos?|Six eighth notes, two worlds
+schritt|rhythmus|Six eighth notes (quavers) in 3/4 time are three groups of two. Count “one and two and three and” and give the numbers some weight. Remember the feeling, it’s about to tip over.
+takt|3/4
+bpm|84
+werte|.5 .5 .5 .5 .5 .5 1 1 1 .5 .5 .5 .5 .5 .5 3
+schritt|stueck|Six eighth notes again, but in 6/8 time they make two groups of three. Lean on one and four, and it starts to rock. Just as many notes, just as fast, and yet a different dance.
+takt|6/8
+bpm|84
+r|g4(3):.5 g:.5 g:.5 g:.5 g:.5 g:.5 | g:1.5 g:1.5 | g:.5 g:.5 g:.5 g:.5 g:.5 g:.5 | g:3
+schritt|stueck|A little tune in 6/8, thumb on A. The left hand plays only the two big beats. Lean into them as if you were on a swing.
+takt|6/8
+bpm|92
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3):1.5 a4(1):1.5 | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4):1.5 h4(2):1.5
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3):1.5 e(5):1.5 | d(4):.5 c(3):.5 h4(2):.5 h(2):1.5 | a(1):3
+l|a2(5):1.5 e3(1):1.5 | a2(5):1.5 e3(1):1.5 | g2(5):1.5 d3(1):1.5 | g2(5):1.5 d3(1):1.5
+l|a2(5):1.5 e3(1):1.5 | a2(5):1.5 e3(1):1.5 | e2(5):1.5 h2(1):1.5 | a2(5):3
+schritt|stueck|Almost the same notes in 3/4. The left hand now counts three quarter notes, and the swing becomes a merry-go-round. The right-hand eighths are as fast as before, only the weight has moved.
+takt|3/4
+bpm|92
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) h4(2) a(1) | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4) c(3) h4(2)
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) d(4) e(5) | d(4):.5 c(3):.5 h4(2) h(2) | a(1):3
+l|a2(5) e3(1) e(1) | a2(5) e3(1) e(1) | g2(5) d3(1) d(1) | g2(5) d3(1) d(1)
+l|a2(5) e3(1) e(1) | a2(5) e3(1) e(1) | e2(5) h2(1) h(1) | a2(5):3
+schritt|stueck|Now they take turns: one bar with two big beats, one bar with three quarter notes. Count “one, two, one, two, three”. Spanish dances love doing this, and your feet will notice before your head does.
+takt|6/8
+bpm|100
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) h4(2) a(1) | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4) c(3) h4(2)
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) d(4) e(5) | d(4):.5 c(3):.5 h4(2):.5 c5(3):.5 h4(2):.5 h(2):.5 | a(1):3
+l|a2(5):1.5 e3(1):1.5 | a2(5) e3(1) e(1) | g2(5):1.5 d3(1):1.5 | g2(5) d3(1) d(1)
+l|a2(5):1.5 e3(1):1.5 | a2(5) e3(1) e(1) | e2(5):1.5 h2(1):1.5 | a2(5):3

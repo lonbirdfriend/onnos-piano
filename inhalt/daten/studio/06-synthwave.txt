@@ -1,0 +1,283 @@
+paket|Synthwave|ph-sun-fill|#FF4FA3|100|Nachdenklich|Neonlicht, leere Autobahn, und die Sonne bleibt da.
+
+# Familie Küstenstraße: gerader Beat von leise bis Refrain
+beat|Küstenstraße leise|Roboter-Schlagzeug
+  36:X.......X.......
+  42:x.x.x.x.x.x.x.x.
+beat|Küstenstraße|Roboter-Schlagzeug
+  36:X.......X.X.....X.......X.X.....
+  38:....X.......X.......X.......X...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.xx
+beat|Küstenstraße voll|Roboter-Schlagzeug
+  36:X.....X.X.X.....X.....X.X.X...X.
+  38:....X.......X.......X.......X...
+  39:....o.......o.......o.......o..x
+  42:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxx
+  46:..............o...............o.
+  54:..x...x...x...x...x...x...x...x.
+beat|Küstenstr. Refrain|Rock-Schlagzeug
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X.X.X...X...X...X...X...X...X...X.X.
+  38:....X.......X.......X.......X.......X.......X.......X.......X.xx
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  54:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+# Familie Neonregen: Maschinenbeat
+beat|Neonregen leise|Disco-Maschine
+  36:X.......X.......
+  37:....X.......X...
+  70:x.x.x.x.x.x.x.x.
+beat|Neonregen|Roboter-Schlagzeug
+  36:X..X....X.......X..X....X..X....
+  38:....X.......X.......X.......X...
+  42:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxo.
+  46:...............................o
+beat|Neonregen voll|Roboter-Schlagzeug
+  36:X..X..X.X..X....X..X..X.X..X..X.
+  38:....X.......X.......X.......X..x
+  39:....X.......X.......X.......X...
+  42:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  45:..............o..............o.o
+  56:x...x...x...x...x...x...x...x...
+beat|Verfolgungsjagd|Roboter-Schlagzeug
+  36:X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.XX
+  38:....X.......X.......X.......X.x.
+  42:xXxXxXxXxXxXxXxXxXxXxXxXxXxXxXxx
+
+perk|Zahnräder|Roboter-Schlagzeug
+  42:XxoxXxoxXxoxXxoX
+  37:..x...x...x..xx.
+perk|Tamburin im Wind|Roboter-Schlagzeug
+  54:x.X.x.X.x.X.x.Xxx.X.x.X.x.X.xxXx
+perk|Tomtelefon|Roboter-Schlagzeug
+  48:X..X............X..X..........x.
+  45:......X.X.............X.X.......
+  41:...........X...............XX...
+perk|Neonklatscher|Disco-Maschine
+  39:....X.......X.......X.......X.xX
+  54:....x.......x.......x.......x...
+perk|Kuhglockengeist|Roboter-Schlagzeug
+  56:X..x..X...x.x...
+perk|Blinkersignal|Disco-Maschine
+  75:X...x...X...x...X...x...X...x.x.
+  70:..x...x...x...x...x...x...x...x.
+
+fill|Große Tomtreppe|Roboter-Schlagzeug
+  36:X...X...X...X...
+  50:XxX.............
+  48:....XxX.........
+  45:........XxX.....
+  41:............XxXX
+fill|Neonblitz|Roboter-Schlagzeug
+  36:X.......X.......
+  38:....X..X..X.XXXX
+  39:............X.XX
+fill|Zündschlüssel|Roboter-Schlagzeug
+  36:X...............
+  42:x.x.x.x.........
+  38:........X..X..X.
+fill|Auffahrt|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X.X.....
+  38:....x.......x...x.x.x.o.o.o.XXXX
+  41:............................X.X.
+fill|Motor aus|Rock-Schlagzeug
+  49:X...............
+  36:X..x............
+  41:X..o............
+
+# Familie Motor: Bass in Achteln und Sechzehnteln
+bass|Motor ruhig|Synth-Bass
+  C2-6! .-2 C2-4 .-2 G2-2?
+bass|Motor treibend|Synth-Bass
+  C2-2! C2-2? C2-2 C2-2? C2-2! C2-2? C2-2 G2-2
+bass|Motor Refrain|Synth-Bass
+  C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? C2-1! C2-1? C3-1 C2-1? G2-1! G2-1? B2-1 G2-1
+bass|Rücklicht|Weltraum
+  C2-2! .-1 C2-1 .-2 C2-2! .-1 C2-1 G2-2! .-2 E2-2 C2-2! .-1 C2-1 .-2 C2-2! .-1 C2-1 C3-2! B2-2 G2-2
+bass|Mitternachtsrunde|Synth-Bass
+  C2-3! .-1 G2-1 .-1 C2-3! .-1 C3-2 B2-2 G2-2
+bass|Kassettendeck|Videospiel
+  C3-1! .-1 C3-1? C3-1 .-1 C3-1! .-1 C3-1 G2-1! .-1 G2-1? B2-1 .-1 B2-1! C3-1 .-1
+bass|Garage Bass|Synth-Bass
+  C2-2! G2-2 C3-2! .-2 C2-8!
+
+# Familie Horizont: Flächen und Rhythmus
+akkorde|Horizont Fläche|Synth-Bläser
+  C4+G4+C5+E5-16? C4+G4+B4+D5-8? C4+G4+C5-8?
+akkorde|Horizont Rhythmus|Synth-Bläser
+  C4+E4+G4-2! .-1 C4+E4+G4-1? .-2 C4+E4+G4-2! .-2 C4+E4+G4-2? C4+E4+G4-2! .-2
+akkorde|Horizont Refrain|Synth-Bläser
+  G4+C5+E5-3 .-1 G4+C5+E5-2? .-1 G4+C5+E5-4 .-1 G4+B4+D5-4? G4+C5+E5-3 .-1 G4+C5+E5-2? .-1 G4+C5+E5-4 .-1 G4+C5-2 G4+B4-2
+akkorde|Lichterkette|Videospiel
+  C4-1! E4-1? G4-1 B4-1? C5-1! B4-1? G4-1 E4-1? C4-1! E4-1? G4-1 C5-1? E5-1! C5-1? G4-1 E4-1?
+akkorde|Sternenradio|Weltraum
+  C4-1! G4-1 C5-1? D5-1 C5-1! G4-1? C4-1 G4-1 C5-1! D5-1 E5-1? D5-1 C5-1! G4-1? D5-1 G4-1
+akkorde|Glasfassade|80er E-Piano
+  C4+D5-2! G4-2? B4-2 E4+C5-4! G4-2? B4-2 D5-2
+akkorde|Chor am Strand|Himmelschor
+  C4+G4+D5-8 C4+G4+E5-8? C4+G4+D5-8 C4+G4+B4-8?
+akkorde|Leitplanke|E-Gitarre
+  C3+G3-1! C3+G3-1? C3+G3-1! C3+G3-1? C3+G3-1! C3+G3-1? .-1 C3+G3-1! C3+G3-1? C3+G3-1! C3+G3-1? C3+G3-1! E3+B3-2! .-2
+akkorde|Horizont Ende|Synth-Bläser
+  C3+G3+E4-4 G4+D5-2? C4+G4+E5-10
+
+# Stimmung Am F C G
+melodie|Fernlicht Frage|Weltraum
+  E5-3! D5-1? C5-2 A4-4 .-2 C5-2 D5-2 E5-3! D5-1? C5-2 F5-6! E5-2 C5-2
+melodie|Fernlicht Antwort|Weltraum
+  E5-3! D5-1? C5-2 G5-4! .-2 E5-2 G5-2 D5-3! C5-1? B4-2 D5-6! .-4
+melodie|Fernlicht Refrain|Synth-Bläser
+  A5-6! G5-2 E5-4 A5-4! A5-6! G5-2 F5-4 C5-4 G5-6! E5-2 G5-4 C6-4! B5-6! A5-2 G5-4 D5-4
+melodie|Münztelefon Frage|Videospiel
+  A5-1! .-1 E5-1? .-1 C5-1 .-1 E5-2! .-2 G5-2 E5-2? .-2 A5-1! .-1 F5-1? .-1 C5-1 .-1 F5-2! .-2 G5-2 F5-2? .-2
+melodie|Münztelefon Antwort|Videospiel
+  G5-1! .-1 E5-1? .-1 C5-1 .-1 E5-2! .-2 G5-2 C6-2! .-2 B5-1! .-1 G5-1? .-1 D5-1 .-1 G5-6! .-4
+melodie|Rückspiegel|Kristallhöhle
+  E5-1! .-1 G5-1 A5-3! .-2 G5-1? .-1 E5-2 D5-2! .-2 E5-1! .-1 G5-1 A5-3! .-2 C6-1 .-1 A5-2! G5-2? .-2
+melodie|Nachthimmel|Saxophon
+  .-4 A4-2? C5-2 E5-8! F5-6! E5-2? C5-6 .-2 .-4 E5-2? G5-2 C6-8! B5-4! A5-2? G5-2 D5-6 .-2
+melodie|Abspann|Synth-Bläser
+  E5-3! G5-1? A5-2 .-2 E5-2 C5-2? A4-4!
+
+effekt|Sonnenaufgang|anlauf.wav
+effekt|Ausfahrt|abfahrt.wav
+effekt|Langer Laser|laser.wav
+effekt|Hallenschlag|hallenschlag.wav
+effekt|Neon-Schlag|orchesterschlag.wav
+effekt|Neonsurren|neonsurren.wav
+effekt|Glasschweif|glasschweif.wav
+effekt|Akkord rückwärts|rueckwaertsakkord.wav
+effekt|Aah im Tunnel|aah-chor.wav
+effekt|Vorbeigebraust|vorbeifahrt.wav
+effekt|Sternenstaub|weltraumwind.wav
+
+# Familie Tunnelblick: Bassdrum auf allen Vieren, Toms dazwischen, von leise bis Refrain
+beat|Tunnelblick leise|Disco-Maschine
+  36:X...X...X...X...
+  37:............x...
+  42:..x...x...x...x.
+beat|Tunnelblick|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  38:....X.......X.......X.......X...
+  44:..o...o...o...o...o...o...o...o.
+  54:x..xx..xx..xx..xx..xx..xx..xx..x
+  45:..............x...........x..x..
+beat|Tunnelblick voll|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X..xX.x.
+  38:....X.......X.......X.......X..x
+  39:....X.......X.......X.......X...
+  46:..X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  45:..........x..x........x...x..x..
+beat|Tunnelblick Refrain|Roboter-Schlagzeug
+  49:X...............................X...............................
+  36:X...X...X...X...X...X...X..xX...X...X...X...X...X...X...X.X.X.xx
+  38:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  51:X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.
+  54:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  48:..........................x..x........................x..x......
+  45:............................x..x........................x..x....
+# Familie Parkhaus: halbes Tempo mit großer Snare
+beat|Parkhaus leise|Roboter-Schlagzeug
+  36:X.........x.....X...............
+  38:........o...............o.......
+  70:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Parkhaus|Rock-Schlagzeug
+  36:X.....X.........X.....X...X.....
+  38:........X...............X......x
+  42:x.x.x.x.x.x.x.xxx.x.x.x.x.x.x.xx
+beat|Parkhaus voll|Rock-Schlagzeug
+  36:X..X..X.......X.X..X..X...X.X...
+  38:........X...............X....x.X
+  39:........X...............X.......
+  51:X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.
+  54:....x.......x.......x.......x...
+  41:............x.x.............x.x.
+beat|Ampel springt um|Disco-Maschine
+  36:X..X..X...X.....X..X..X...X..X..
+  39:....X.......X.......X.......X...
+  46:..............o.................
+  42:x.xxx.xxx.xxx.x.x.xxx.xxx.xxx.x.
+  75:..x....x..x.......x....x..x..x..
+perk|Kassettenklappern|Disco-Maschine
+  37:X..x..X..x..X.x.X..x..X..x..x.xx
+  44:....x.......x.......x.......x...
+perk|Ferne Trommeln|Roboter-Schlagzeug
+  41:X.........X.....X.........X..X..
+  45:...x..x............x..x......x..
+perk|Funkelbecken|Roboter-Schlagzeug
+  51:X..X..X.X..X..X.X..X..X.X..X..X.
+  81:....X.......................X...
+perk|Stadtautobahn|Disco-Maschine
+  70:XxxxXxxxXxxxXxxxXxxxXxxxXxxxXxxx
+  63:..x.....x..x......x.....x..x..x.
+  64:......X.......X.......X.........
+perk|Doppelklatscher|Disco-Maschine
+  39:............X.x.....X.......X.xX
+fill|Tom-Pingpong|Roboter-Schlagzeug
+  50:X.....X.....X...
+  45:..X.....X.....X.
+  41:....X.....X....X
+fill|Gegen die Wand|Rock-Schlagzeug
+  36:X.X.X.X.X.......
+  38:X.X.X.X.X...XXXX
+fill|Schranke geht auf|Roboter-Schlagzeug
+  36:X.......X.......X...X...X.X.....
+  38:....x.......x.......x...x.x.oXoX
+  45:..........x.x.............x.x...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+fill|Stille auf der Spur|Roboter-Schlagzeug
+  36:X...............
+  38:..............XX
+  49:X...............
+# Bass
+bass|Tempomat|Synth-Bass
+  C2-2! C3-2? C2-2 C3-2? C2-2! C3-2? C2-2 C3-2? C2-2! C3-2? C2-2 C3-2? G2-2! B2-2? C3-2 G2-2?
+bass|Standstreifen|Synth-Bass
+  C2-16! C2-10! G2-6 C2-16! C2-6! G2-6 E2-4
+bass|Schlagloch|Synth-Bass
+  C2-1! C2-1 .-1 C2-1! .-2 C2-2 .-2 G2-1! .-1 C3-1! .-1 G2-1 .-1 C2-1! C2-1 .-1 C2-1! .-2 C2-2 .-2 E2-1! .-1 G2-1! .-1 B2-1 .-1
+bass|Beifahrer|E-Bass
+  C2-3! C2-1? .-2 G2-2 .-2 E2-2! G2-2 E2-2 C2-3! C2-1? .-2 G2-2 .-2 D2-2! E2-2 G2-2
+bass|Kurve in Zeitlupe|Weltraum
+  C3-6! .-2 G2-6 .-2 E3-6! .-2 G2-4 B2-4
+# Akkorde
+akkorde|Wolkenkratzer Fläche|Himmelschor
+  C4+E4+G4-16? G4+C5+E5-16? C4+E4+G4-16? G4+C5+D5-16?
+akkorde|Wolkenkratzer Takt|Weltraum
+  C4+G4+E5-3! .-3 C4+G4+E5-3 .-3 C4+G4+E5-2! .-2 C4+G4+E5-3! .-3 C4+G4+E5-3 .-3 C4+G4+D5-4!
+akkorde|Wolkenkratzer Refrain|Synth-Bläser
+  C4+G4+C5-1! .-1 C4+G4+C5-1? .-1 C4+G4+E5-6! .-2 C4+G4+D5-4 C4+G4+C5-1! .-1 C4+G4+C5-1? .-1 C4+G4+E5-6! .-2 C4+G4+B4-4
+akkorde|Rasterfahrt|Kristallhöhle
+  C4-1! C5-1? G4-1 C5-1? D5-1! C5-1? G4-1 C5-1? E5-1! C5-1? G4-1 C5-1? D5-1! C5-1? B4-1 G4-1?
+akkorde|Klavier im Autoradio|Klavier
+  C3+C4-4! E4+G4-4? C4+E4+G4-4 E4+G4-4? C3+C4-4! E4+G4-4? G4+C5-4! E4+G4-4?
+akkorde|Streicher auf Zack|Streichorchester
+  C4+G4-1! .-1 C4+G4-1 C4+G4-1? C4+E4-1! .-1 C4+E4-1 .-1 C4+G4-1! .-1 C4+G4-1 C4+G4-1? G4+C5-1! .-1 E4+G4-1 .-1
+# Melodien über Am F C G
+melodie|Leuchtschrift Frage|Synth-Bläser
+  A4-2! C5-2 E5-3! D5-1? C5-4 .-4 A4-2! C5-2 F5-3! E5-1? C5-4 .-4
+melodie|Leuchtschrift Antwort|Synth-Bläser
+  G4-2! C5-2 E5-3! D5-1? G5-4 .-4 D5-2! E5-2 D5-3! B4-1? G4-4 .-4
+melodie|Leuchtschrift Refrain|Himmelschor
+  E5-4! A5-4 G5-2 E5-6 F5-4! A5-4 C6-2 A5-6 G5-4! C6-4 B5-2 G5-6 D5-4! G5-4 A5-2 G5-6
+melodie|Letzte Ausfahrt|Weltraum
+  A5-6! E5-6 G5-4 A5-6! C5-6 E5-4 G5-6! E5-6 C5-4 D5-6! G5-2? B4-8
+melodie|Pixelregen|Videospiel
+  E5-1! E5-1? A5-1 .-1 G5-1! .-1 E5-1 .-1 D5-1! D5-1? E5-1 .-1 C5-2! .-2 E5-1! E5-1? A5-1 .-1 C6-1! .-1 A5-1 .-1 G5-1! E5-1? D5-1 .-1 C5-2! .-2
+melodie|Gitarre am Horizont|E-Gitarre
+  .-4 E5-3! D5-1? C5-2 A4-6! .-4 C5-2! D5-2 C5-2 A4-6! .-4 G4-2! C5-2 E5-2 D5-2 C5-4! B4-3! C5-1? D5-8 .-4
+melodie|Zwei Worte zum Mond|Klavier
+  E5-2! .-2 C5-2 .-2 A4-4! .-4 C5-2! .-2 A4-2 .-2 F4-4! .-4
+effekt|Tom-Wasserfall|tom-wasserfall.wav|4
+effekt|Sterne zählen|sterne-zaehlen.wav|4
+effekt|Motor springt an|motor-springt-an.wav
+effekt|Neon-Fanfare|neon-fanfare.wav|4
+effekt|Snare rückwärts|snare-rueckwaerts.wav
+effekt|Roboter summt|roboter-summt.wav|4
+effekt|Vorspulen|vorspulen.wav
+effekt|Sternschnuppe|sternschnuppe.wav
+effekt|Donner überm Meer|donner.wav
+effekt|Gitarrenheuler|gitarrenheuler.wav
+
+# aufbau: 1|Horizont Fläche|4; 1|Lichterkette|8; 3|Küstenstraße leise|2; 3|Motor ruhig|2; 3|Sonnenaufgang|2; 5|Küstenstraße|7; 5|Motor treibend|8; 5|Fernlicht Frage|2; 7|Fernlicht Antwort|2; 9|Fernlicht Frage|2; 9|Horizont Rhythmus|4; 9|Tamburin im Wind|3; 11|Fernlicht Antwort|2; 12|Große Tomtreppe|1; 13|Küstenstr. Refrain|7; 13|Motor Refrain|8; 13|Horizont Refrain|8; 13|Chor am Strand|8; 13|Fernlicht Refrain|8; 13|Neonklatscher|7; 20|Neonblitz|1; 21|Neonregen leise|2; 21|Horizont Fläche|4; 21|Mitternachtsrunde|2; 21|Nachthimmel|4; 23|Auffahrt|2; 25|Küstenstr. Refrain|4; 25|Glasschweif|1; 25|Motor Refrain|4; 25|Horizont Refrain|4; 25|Lichterkette|4; 25|Fernlicht Refrain|4; 25|Neonklatscher|4; 29|Motor aus|1; 29|Garage Bass|1; 29|Horizont Ende|1; 29|Abspann|1

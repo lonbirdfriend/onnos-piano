@@ -1,0 +1,236 @@
+paket|Kino|musical-score|#A8232F|90|Nachdenklich|Popcorn festhalten, die Pauken haben Anlauf.
+
+# Orchestersatz: 35 und 36 tiefe Trommel, 86 und 87 dumpfes Fell, 41 bis 53 Pauken (gestimmt), 57 und 59 Becken
+# Familie Riesen: tiefe Trommeln von fern bis ganz nah
+beat|Riesen, weit weg|Orchester-Schlagzeug
+  36:o.......x..x....
+  86:....x.......x...
+beat|Riesen|Orchester-Schlagzeug
+  36:X..X......X.....X..X......X..x..X..X......X.....X..X....X.X.X...
+  87:......o.....o.........o.....o.o.......o.....o.........o.........
+  64:..xx..xx.xx.xxx...xx..xx.xx.x.xx..xx..xx.xx.xxx...xx..xx..xxoooX
+beat|Riesen, sehr nah|Orchester-Schlagzeug
+  36:X..X..X...X.X...X..X..X...X..XX.
+  35:X.........X.....X.........X.....
+  87:....X.......X.......X.......X..x
+  64:x.xxxxxxx.xxxxxxx.xxxxxxx.xxxooo
+  66:.......x.......x.......x....x...
+beat|Riesen Refrain|Orchester-Schlagzeug
+  59:X...............................X...............................
+  36:X..X..X...X.X...X..X..X...X..XX.X..X..X...X.X...X..X..X.X.X.XXXX
+  35:X.........X.....X.........X.....X.........X.....X.......X.....X.
+  38:....X..x....X..x....X..x....X.xx....X..x....X..x....X..x....XxXX
+  64:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxooXX
+  54:....o.......o.......o.......o.......o.......o.......o.......o.o.
+# Familie Verfolgung: Sechzehntel in Dreiergruppen
+beat|Verfolgung leise|Orchester-Schlagzeug
+  64:o..x..o..x..o.x.o..x..o..x..oxx.
+  86:x.......x.......x.......x.......
+beat|Verfolgung|Orchester-Schlagzeug
+  36:X.....X.....X...X.....X.....X.X.X.....X.....X...X.....X...X.X.X.
+  64:XxxXxxXxxXxxXxXxXxxXxxXxxXxxXxXxXxxXxxXxxXxxXxXxXxxXxxXxxXXxXxXX
+  31:....x.......x.......x.......x.......x.......x.......x.......x.x.
+beat|Verfolgung voll|Orchester-Schlagzeug
+  36:X..x..X..x..X.x.X..x..X..x..X.x.X..x..X..x..X.x.X..x..X..x..X.XX
+  64:XxxXxxXxxXxxXxXxXxxXxxXxxXxxXxXxXxxXxxXxxXxxXxXxXxxXxxXxxXxxXXXX
+  63:.xx.xx.xx.xx.x.x.xx.xx.xx.xx.x.x.xx.xx.xx.xx.x.x.xx.xx.xx.xx....
+  38:....X.......X.......X.......X..x....X.......X.......X.......XxXX
+  57:X...............................................................
+# Einzelgänger
+beat|Schwere Stiefel|Rock-Schlagzeug
+  36:X.......X.X.....X.......X.X...x.X.......X.X.....X.....X...X.X...
+  38:....X.......X.......X.......X.......X.......X.......X.......X.xX
+  41:......x........x......x......xxx......x........x......x.........
+  51:X...x...x...x...x...x...x...x...X...x...x...x...x...x...x.......
+beat|Stadt bei Nacht|Hip-Hop-Maschine
+  36:X.........X.....X......X..X.....X.........X.....X......X..X..X..
+  38:........X...............X...............X...............X.....x.
+  42:x.x.x.x.x.x.xxx.x.x.x.x.x.x.x.x.x.x.x.x.x.x.xxx.x.x.x.xxx.x.xxxx
+beat|Wache zieht auf|Orchester-Schlagzeug
+  36:X.......X.......X.......X...X...X.......X.......X...X...X.......
+  38:X..xX.x.X..xXxxxX..xX.x.XxxxX.x.X..xX.x.X..xXxxxX.xxX.xxX...xxxX
+beat|Drei gegen alle|Orchester-Schlagzeug
+  35:X..X..X..X..X...X..X..X..X..X...X..X..X..X..X...X..X..X.........
+  66:.xx.xx.xx.xx.xxx.xx.xx.xx.xx.xxx.xx.xx.xx.xx.xxx.xx.xx.xxXxxXxXX
+beat|Karawane|Pop-Schlagzeug
+  64:X.....X...X.....X.....X...X...x.X.....X...X.....X..X..X.........
+  63:...x....x....x.x...x....x....xx....x....x....x.x.xx.xx.xX.xxX.X.
+  54:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.x.x.
+beat|Turm mit Zahnrädern|Orchester-Schlagzeug
+  31:X.x.x.x.X.x.x.x.X.x.x.x.X.x.xxx.
+  37:...x..x....x..x....x..x....x....
+  86:X.......o.......X.......o.....o.
+beat|Endkampf|Rock-Schlagzeug
+  49:X.......................................X.......................
+  36:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.X.XXXX
+  38:....X.......X.......X.......X..x....X.......X.......X.......X.XX
+  41:......X.......X.......X.......X.......X.......X.......X..XX.....
+  51:x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.......
+
+perk|Hölzer im Dunkeln|Orchester-Schlagzeug
+  76:X..x..X.....x...X..x..X..x......
+  77:..........x...x.............x.x.
+perk|Triangel, ganz fern|Orchester-Schlagzeug
+  81:x.......................x.......
+  80:......x...........x...........x.
+perk|Sand rieselt|Orchester-Schlagzeug
+  82:Xxx.Xxx.Xxx.XxXx
+perk|Kleine Felle|Orchester-Schlagzeug
+  61:X.xx.x.xX.xx.x..X.xx.x.xX.x.....
+  60:....x.x.....x.xx....x.x.....xxxX
+perk|Becken atmet|Orchester-Schlagzeug
+  30:x.x.x.x.o.o.o.o.o.o.o.o.o.o.o.o.ooooooooooooooooooooooooXXXXXXXX
+  59:................x.......................x.......x.......o.......
+perk|Schwarm von Trommeln|Orchester-Schlagzeug
+  38:x.xxx.xxx.xxx.xxx.xxx.xxx.xxxooo
+perk|Fell aus der Tiefe|Orchester-Schlagzeug
+  35:..........X..X............X.....
+  87:X.....o.........X.....o.......o.
+perk|Kastagnette im Saal|Orchester-Schlagzeug
+  39:X...xx..X.......X...xx..X.xxX...
+perk|Eisen auf Eisen|Orchester-Schlagzeug
+  56:x.......X.......
+  54:....X.......X.x.
+
+# Füller stehen meist im vierten Takt (G-Dur), die Pauken sind darauf gestimmt
+fill|Paukenwirbel|Orchester-Schlagzeug
+  43:xxxxxxxxooooooXX
+  36:X...........X...
+fill|Trommeln rollen an|Orchester-Schlagzeug
+  36:X...............X.......X...X...
+  38:x.x.x.x.x.x.x.x.xxxxxxxxooooXXXX
+  59:............................o...
+fill|Stille vorm Sturm|Orchester-Schlagzeug
+  36:X...............
+  59:X...............
+  31:........x...x...
+fill|Zwei harte Schläge|Orchester-Schlagzeug
+  36:X...........X.X.
+  35:X...........X.X.
+  57:..............X.
+fill|Pauken im Gespräch|Orchester-Schlagzeug
+  43:X.xX......X...X.
+  50:....X.xX....X.X.
+fill|Trommeln fallen um|Orchester-Schlagzeug
+  63:XxX.............
+  64:...XxX..........
+  66:......XxX.......
+  87:.........XxX....
+  36:............X.XX
+fill|Wache rennt los|Orchester-Schlagzeug
+  38:X.xxX.xxXxxxXXXX
+  36:X.......X.......
+fill|Schlusspunkt|Orchester-Schlagzeug
+  36:X...............
+  35:X...............
+  59:X...............
+  57:X...............
+
+# Bässe. Celli in drei Stärken, dazu Bläser, Pauken, Orgel
+bass|Celli flüstern|Cello
+  C2-1 .-3 C2-1? .-3 C2-1 .-3 G2-1? .-1 C2-1? .-1
+bass|Celli in Achteln|Cello
+  C2-2! C2-1? .-1 G2-2 C2-1? .-1 C3-2! C2-1? .-1 G2-2 E2-1? .-1
+bass|Celli rennen|Cello
+  C2-1! C2-1? C2-1? C3-1! C2-1? C2-1? G2-1! C2-1? C2-1? C3-1! C2-1? C2-1? E2-1! C2-1? G2-1! C2-1? C2-1! C2-1? C2-1? C3-1! C2-1? C2-1? G2-1! C2-1? C2-1? C3-1! C2-1? C2-1? B2-1! G2-1? E2-1! D2-1? C2-1! C2-1? C2-1? C3-1! C2-1? C2-1? D3-1! C2-1? C2-1? E3-1! C2-1? C2-1? D3-1! C2-1? C3-1! B2-1? C3-1! C2-1? C2-1? B2-1! C2-1? C2-1? A2-1! C2-1? C2-1? G2-1! C2-1? C2-1? E2-1! G2-1? B2-1! D3-1?
+bass|Dunkler Boden|Streichorchester
+  C2+C3-16 C2+C3-16
+bass|Bläser aus der Tiefe|Blasorchester
+  C2+C3-6! .-10 C2+C3-3! .-1 C2+C3-3! .-1 C2+G2+C3-7! .-1
+bass|Pauken treten auf|Pauken
+  C3-1! .-2 C3-1 .-2 G2-1! .-1 C3-1! .-3 G2-1 G2-1? C3-1! .-1
+bass|Orgel im Fundament|Kirchenorgel
+  C3-16 C3-8 G2-8 C3-16 C3-8 B2-4 G2-4
+bass|U-Boot im Keller|Synth-Bass
+  C2-10! .-2 C2-1 .-1 C2-1? .-1
+bass|Schatten geht mit|Gezupfte Geigen
+  C2-1! .-3 G2-1 .-1 E2-1 .-1 C2-1! .-3 D2-1 .-1 E2-1? .-1 C2-1! .-3 G2-1 .-1 B2-1 .-1 A2-1! .-1 G2-1 .-1 E2-1 .-1 D2-1? .-1 C2-1! .-3 G2-1 .-1 E2-1 .-1 C2-1! .-3 D2-1 .-1 E2-1? .-1 C3-1! .-1 B2-1 .-1 G2-1 .-1 E2-1 .-3 D2-1? .-1 E2-1! .-1 G2-1! .-1
+bass|Abstieg ins Verlies|Cello
+  C3-6! .-2 B2-6 .-2 C3-4! B2-4 G2-6 .-2 C3-6! .-2 G2-6 .-2 C3-4! G2-4 E2-4 D2-4
+bass|Grummeln im Boden|Cello
+  C2-1? C2-1? C2-1? C2-1? C2-1? C2-1? C2-1? C2-1? C2-1 C2-1 C2-1 C2-1 C2-1! C2-1! C2-1! C2-1!
+bass|Boden bleibt liegen|Streichorchester
+  C2+C3-15 .-1
+
+# Akkorde. Flächen, Achtel, Zupfmuster, Rufe
+akkorde|Geigen holen Luft|Streichorchester
+  E4+G4+C5-15? .-1 E4+G4+B4-7? .-1 E4+G4+C5-7 .-1
+akkorde|Geigen in Achteln|Geige
+  C4+G4-1! .-1 E4+G4-1? .-1 C4+G4-1 .-1 E4+G4-1? .-1 C4+G4-1! .-1 E4+G4-1? .-1 D4+G4-1 .-1 E4+G4-1? .-1
+akkorde|Geigen Refrain|Streichorchester
+  G4+C5+E5-6 G4+C5+E5-2? G4+C5+E5-6? .-2 G4+C5+E5-6 G4+C5+D5-2? G4+B4+E5-6? .-2 G4+C5+E5-6 G4+C5+E5-2? G4+C5+G5-6 .-2 G4+C5+E5-4 G4+C5+D5-4? G4+C5+E5-7 .-1
+akkorde|Geigen zittern|Geige
+  E4+B4-1? E4+B4-1? E4+B4-1? E4+B4-1? E4+B4-1? E4+B4-1? E4+B4-1? E4+B4-1? E4+C5-1 E4+C5-1? E4+C5-1 E4+C5-1? E4+C5-1! E4+C5-1 E4+C5-1! E4+C5-1
+akkorde|Hörner halten Wache|Blasorchester
+  C4+G4-6 C4+E4+G4-9! .-1 C4+G4-6 E4+G4+C5-9! .-1
+akkorde|Hörner rufen zurück|Blasorchester
+  .-8 G3+C4+E4-1! .-1 G3+C4+E4-1 .-1 C4+E4+G4-3! .-1 .-16 .-8 G3+C4+E4-1! .-1 G3+C4+E4-1 .-1 C4+E4+G4-3! .-1 .-4 C4+E4+G4-2! .-2 E4+G4+C5-7! .-1
+akkorde|Chor im Nebel|Chor
+  C4+G4-16? C4+E4+G4-14? .-2
+akkorde|Chor Refrain|Chor
+  E4+G4+C5-3 .-1 E4+G4+C5-3 .-1 G4+C5+E5-7 .-1 E4+G4+C5-3 .-1 E4+G4+B4-3 .-1 E4+G4+C5-7 .-1 E4+G4+C5-3 .-1 E4+G4+C5-3 .-1 G4+C5+E5-7 .-1 E4+G4+C5-3 .-1 E4+G4+D5-3 .-1 G4+C5+E5-7 .-1
+akkorde|Kreise aus Glas|Glockenspiel
+  C5-2! G5-2? E5-2 G5-2? B5-2! G5-2? E5-2 D5-2?
+akkorde|Harfe rinnt|Harfe
+  C3-1! G3-1 C4-1? E4-1 G4-1! C5-1 E5-1? G5-1 C6-1! G5-1 E5-1? C5-1 G4-1! E4-1 C4-1? G3-1
+akkorde|Leerer Saal|Flügel
+  C3+C4-2! G4-2? E4-2 G4-2? C5-2! G4-2? E4-2 D4-2? C3+C4-2! G4-2? E4-2 G4-2? B4-2! G4-2? D4-2 E4-2? C3+C4-2! G4-2? E4-2 G4-2? D5-2! C5-2? G4-2 E4-2? C3+G3-2! E4-2? G4-2 B4-2? E5-2! B4-2? G4-4
+akkorde|Himmel reißt auf|Himmelschor
+  C4+E4+G4+C5-16 C4+E4+G4+B4-16 C4+E4+G4+D5-16 C4+G4+C5+E5-15! .-1
+akkorde|Spion im Lüftungsrohr|Gezupfte Geigen
+  C4-1! .-3 E4-1 .-1 G4-1? .-1 D4-1! .-3 E4-1 .-1 B3-1? .-1 C4-1! .-3 E4-1 .-1 G4-1? .-1 B4-1! .-1 G4-1 .-1 E4-1 D4-1? E4-1 .-1
+akkorde|Orgel im Dom|Kirchenorgel
+  C3+E4+G4-15 .-1 C3+D4+G4-7? .-1 C3+E4+G4-7 .-1
+akkorde|Abspann läuft|Streichorchester
+  C3+G3+E4+C5-15? .-1
+
+# Melodien über Am F C G, Fünftonreihe. Frage auf Takt 1 und 2, Antwort auf Takt 3 und 4
+melodie|Heldin kommt zu spät|Blasorchester
+  A4-6! E4-2 A4-4 C5-4! D5-6! C5-2 A4-7 .-1
+melodie|Heldin hat gute Gründe|Blasorchester
+  G4-6! C5-2 E5-4! D5-4 D5-6! C5-1 D5-1 E5-7! .-1
+melodie|Heldin Refrain|Blasorchester
+  E5-6! D5-2 C5-4 A4-3 .-1 A4-2 C5-2 D5-4! C5-7 .-1 G5-6! E5-2 D5-4 C5-2 D5-2 E5-4! D5-4 G5-7! .-1
+melodie|Fund auf dem Speicher|Spieluhr
+  E5-2! A5-2 C6-2 B5-2 A5-4 .-4 C6-2! A5-2 D6-2 C6-2 A5-4! .-4 E6-2! D6-2 C6-2 G5-2 E5-4 .-4 D6-2! C6-2 A5-2 G5-2 A5-2 B5-2? .-4
+melodie|Schlüssel im Schnee|Glockenspiel
+  A5-1! .-1 E5-1 .-1 G5-1 .-1 E5-1 .-3 C6-2! .-4 A5-1! .-1 E5-1 .-1 D5-1 .-1 E5-1 .-3 G5-2! .-4
+melodie|Geige erinnert sich|Geige
+  A4-4 C5-4! E5-8! D5-3 E5-1 C5-4 A4-7? .-1 G4-4 C5-4! G5-8! E5-3 D5-1 B4-4 D5-7? .-1
+melodie|Chor ohne Worte|Chor
+  A4-8! C5-8 D5-4! C5-4 A4-8 E5-8! D5-4 C5-4 D5-14! .-2
+melodie|Cello erzählt|Cello
+  A3-6! G3-2 E3-4 G3-4 A3-6! C4-2 D4-6 .-2 E4-6! D4-2 C4-4 G3-4 A3-2 C4-2 D4-4! E4-6 .-2
+melodie|Über den Wipfeln|Querflöte
+  .-4 E5-1? G5-1? A5-4 G5-2? E5-4? .-4 D5-1? E5-1? C6-4 A5-2? G5-4? .-4 G5-1? A5-1? E6-4 D6-2? C6-4? D6-2 C6-1? A5-1? G5-2? E5-2? D5-6? .-2
+melodie|Regen am Set|Flügel
+  E5-2! .-2 A5-2 .-2 G5-2 E5-2? .-4 D5-2! .-2 A5-2 .-2 E5-2 C5-2? .-4
+melodie|Fanfare am Tor|Trompete
+  E5-1! .-1 E5-1 E5-1 A5-4! G5-2 E5-2 .-4 D5-1! .-1 D5-1 D5-1 A5-4! C6-3 .-5
+melodie|Treppe ins Licht|Streichorchester
+  A4-2! C5-2 E5-2 C5-2 D5-2! E5-2 G5-2 E5-2 A4-2! C5-2 D5-2 C5-2 E5-2! D5-2 A5-2 G5-2 G4-2! C5-2 E5-2 D5-2 G5-2! E5-2 A5-2 G5-2 D5-2! E5-2 G5-2 A5-2 B5-2! D6-2 E6-3! .-1
+melodie|Ruf aus dem Tal|Panflöte
+  A5-3! G5-1 E5-6 .-6 A5-3! C6-1 D6-2 C6-2 A5-4 .-4
+melodie|Detektiv auf Socken|Klarinette
+  A4-1! .-1 C5-1 .-1 E5-2! D5-1 C5-1 .-2 A4-1 .-1 G4-2 .-2 A4-1! .-1 C5-1 .-1 D5-2! E5-1 G5-1 .-2 E5-3 .-3 G4-1! .-1 A4-1 .-1 C5-2! D5-1 E5-1 .-2 G5-1 .-1 E5-2 .-2 D5-1! .-1 E5-1 .-1 D5-2! C5-1 A4-1 .-2 G4-1! G4-1 G4-2! .-2
+melodie|Saallicht geht an|Glockenspiel
+  E5-1? G5-1 A5-1 C6-1 E6-8! .-4
+
+effekt|Einschlag nebenan|einschlag.wav
+effekt|Tiefer Bläserstoß|blaeserwand.wav
+effekt|Bläserstoß im Tunnel|blaeserwand-zwei.wav
+effekt|Spannung steigt|spannung-steigt.wav
+effekt|Trommeln laufen an|trommelanlauf.wav|4
+effekt|Rückwärtssog|rueckwaertssog.wav
+effekt|Alles stürzt ab|absturz.wav
+effekt|Herz klopft lauter|herzklopfen.wav
+effekt|Etwas fliegt vorbei|vorbeiflug.wav
+effekt|Geigen kriechen|geigen-kriechen.wav
+effekt|Chor sagt Ah|chor-stich.wav
+effekt|Chor zieht auf|chor-zieht-auf.wav
+effekt|Feenstaub, reichlich|zauberstaub.wav
+effekt|Die Uhr läuft|uhr-tickt.wav|4
+effekt|Stahl ächzt|stahl-aechzt.wav
+effekt|Ferner Donner|ferner-donner.wav
+
+# aufbau: 1|Geigen holen Luft|4; 1|Ferner Donner|1; 1|Dunkler Boden|4; 1|Fund auf dem Speicher|4; 3|Triangel, ganz fern|2; 5|Riesen, weit weg|4; 5|Celli flüstern|4; 5|Leerer Saal|4; 5|Geige erinnert sich|4; 8|Rückwärtssog|1; 9|Riesen|3; 12|Paukenwirbel|1; 9|Celli in Achteln|8; 9|Geigen in Achteln|8; 9|Heldin kommt zu spät|2; 11|Heldin hat gute Gründe|2; 13|Verfolgung|3; 16|Trommeln fallen um|1; 13|Hörner rufen zurück|4; 13|Cello erzählt|4; 16|Spannung steigt|1; 17|Einschlag nebenan|1; 17|Riesen Refrain|7; 24|Stille vorm Sturm|1; 17|Celli rennen|8; 17|Geigen Refrain|8; 17|Chor Refrain|8; 17|Heldin Refrain|8; 25|Herz klopft lauter|1; 25|Himmel reißt auf|4; 25|Orgel im Fundament|4; 25|Kreise aus Glas|4; 25|Über den Wipfeln|4; 27|Trommeln rollen an|2; 28|Chor zieht auf|1; 29|Einschlag nebenan|1; 29|Verfolgung voll|4; 33|Riesen Refrain|3; 36|Zwei harte Schläge|1; 29|Celli rennen|8; 29|Bläser aus der Tiefe|8; 29|Geigen Refrain|8; 29|Chor Refrain|8; 29|Heldin Refrain|4; 33|Treppe ins Licht|4; 37|Tiefer Bläserstoß|1; 37|Schlusspunkt|1; 37|Boden bleibt liegen|1; 37|Abspann läuft|1; 37|Saallicht geht an|1

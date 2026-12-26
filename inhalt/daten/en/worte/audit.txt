@@ -1,0 +1,144 @@
+beschädigt	damaged
+nicht geöffnet	not opened
+Dafür fehlt noch {0} Kluntje. Ein Lied üben hilft.	You’re {0} Kluntje short. Practising a song helps.
+Kein Lautsprecher gefunden. Sobald einer da ist, geht es los.	No speakers found. As soon as there are some, off we go.
+Eine neue Fassung wird eingespielt	Installing a new version
+Das dauert einen Moment, dann geht es von selbst los.	This takes a moment, then it starts by itself.
+Kommt in die Truhe und gehört dir weiter. Geht auch mit Entf.	Goes into the chest and stays yours. The Delete key works too.
+Einrasten an Kanten und Mitten. Mit gedrückter Alt-Taste geht es kurz ohne.	Snap to edges and centres. Hold Alt to do without for a moment.
+Dein Loop macht Pause. Du findest ihn hier unter „{0}“.	Your loop is having a rest. You’ll find it here under “{0}”.
+Dein Loop macht Pause. Im Looper geht er mit „{0}“ weiter.	Your loop is having a rest. “{0}” in the Looper gets it going again.
+Das Symbol ließ sich nicht anlegen. Macht nichts, das Programm läuft auch ohne.	The icon couldn’t be created. Never mind, the program runs without it.
+Schalt das Keyboard aus.	Switch the keyboard off.
+Stell den kleinen Schalter ADVANCED DRIVER am Gerät auf OFF.	Set the small ADVANCED DRIVER switch on the keyboard to OFF.
+Steck das USB-Kabel direkt an den Computer und schalt das Keyboard ein.	Plug the USB cable straight into the computer and switch the keyboard on.
+Schließ andere Musikprogramme. Nach ein paar Sekunden steht oben rechts der Name des Keyboards.	Close any other music programs. After a few seconds the keyboard’s name appears at the top right.
+Drück einmal PGM CHANGE und dreh dann am VALUE-Regler. Jeder Schritt ist ein Instrument weiter.	Press PGM CHANGE once, then turn the VALUE dial. Each step moves on one instrument.
+Drück einmal MIDI CH, dreh am VALUE-Regler und spiel eine Taste. Erst beim Spielen wechselt das Instrument.	Press MIDI CH once, turn the VALUE dial and play a key. The instrument only changes when you play.
+Von −4 bis +5. Auf dem Bildschirm siehst du es erst, wenn du danach spielst. Beide zusammen: zurück zur Mitte.	From −4 to +5. You’ll only see it on screen once you play again. Both together: back to the middle.
+Drück MIDI CH und PGM CHANGE gleichzeitig, bis beide leuchten. Dann sind sie START und STOP. Drück beide noch einmal, und alles ist wie vorher.	Press MIDI CH and PGM CHANGE together until both light up. They are now START and STOP. Press both again and everything is as it was.
+Ohne Keyboard: Mit der Maus zielen und klicken, Pfeiltaste lädt nach.	No keyboard? Aim and click with the mouse; an arrow key reloads.
+Die Klänge lassen sich nicht starten.	The sound won’t start.
+Eine Klangdatei fehlt: {0}. Wurde vielleicht nur ein Teil kopiert? Kopier den ganzen Ordner noch einmal.	A sound file is missing: {0}. Perhaps only part of the folder was copied? Copy the whole folder again.
+Jede Silbe wird ein Kreischen. Onno ist beeindruckt.	Every syllable becomes a squawk. Onno is impressed.
+Zieht jeden Ton auf die Tonleiter. Ganz rechts klingt es nach Roboter-Pop.	Pulls every note onto the scale. All the way to the right sounds like robot pop.
+Hier gehen nur Mono und 30 Sekunden.	Mono only here, and 30 seconds at most.
+Hier geht nur Mono, dein Klang ist Stereo.	Only mono works here, and your sound is in stereo.
+Das ist eine {0}-Datei.	This is a file of type {0}.
+Änderungen werden ein zweiter Klang, der alte bleibt.	Any changes become a second sound; the old one stays.
+Mit dem alten Namen ersetzt er den alten Klang, und der kommt in den Papierkorb	With the old name it replaces the old sound, which goes to the Recycle Bin
+Ohne Aufhübschen ist davon nichts zu hören.	Without sprucing up, there’s nothing to hear.
+Zum Aufhübschen ist das zu leise. Es bleibt, wie es ist.	That’s too quiet to spruce up. It stays as it is.
+Die Aufnahme davor ist noch da.	The recording before it is still there.
+Aufgehübscht: Rauschen gemindert, gleichmäßig laut. Der Loop bleibt genau so lang.	Spruced up: less hiss, even volume. The loop stays exactly the same length.
+Das ist ein Loop. Egal, was du änderst, er bleibt genau so lang.	This is a loop. Whatever you change, it stays exactly the same length.
+Such dir einen Effekt aus. Das Original heben wir auf.	Pick an effect. We’ll keep the original safe.
+Der alte ist im Papierkorb von Windows.	The old one is in the Windows Recycle Bin.
+Diese Sorte MIDI-Datei kann ich nicht lesen.	I can’t read this kind of MIDI file.
+Es fehlt der Ordner „motor“, und ohne ihn gibt es keinen Ton. Wurde vielleicht nur ein Teil kopiert? Kopier bitte den ganzen Ordner noch einmal.	The “motor” folder is missing, and without it there is no sound. Perhaps only part of the folder was copied? Please copy the whole folder again.
+Da ist etwas schiefgegangen. Meistens kannst du einfach weitermachen. Wenn nicht, schließ das Programm und öffne es neu.	Something went wrong. Usually you can simply carry on. If not, close the program and open it again.
+{0} konnte nicht starten. Öffne es noch einmal. Klappt es wieder nicht, hilft oft ein Neustart vom Computer.	{0} could not start. Open it again. If that doesn’t work either, restarting the computer often helps.
+Windows macht das Fenster gerade nicht auf. Probier es später noch einmal.	Windows won’t open the window just now. Try again later.
+Kürzer geht es nicht.	It won’t go any shorter.
+Alles, was geht. Auch mit der rechten Maustaste.	Everything you can do. The right mouse button works too.
+Am Keyboard: Drück PGM CHANGE und dreh dann am VALUE-Regler.	On the keyboard: press PGM CHANGE, then turn the VALUE dial.
+Drei Sterne gibt es ab 90 %.	Three stars from 90%.
+Die Band läuft im Kreis. Dein Instrument suchst du vorher unter „Instrumente“ aus.	The band goes round in a loop. Choose your instrument first under “Instruments”.
+Zehn Minuten: Aufwärmen, Noten, Rhythmus und eine neue Melodie.	Ten minutes: warm-up, notes, rhythm and a new tune.
+Alles übersprungen	Everything skipped
+Den Haken von neulich behältst du trotzdem.	You keep the tick from last time all the same.
+Dafür gibt es keinen Haken. Die Lektion läuft dir aber nicht weg.	No tick for that. The lesson isn’t going anywhere, though.
+Da war eine kleine Lücke. Halt die Taste unten, bis der nächste Ton klingt.	There was a small gap. Hold the key down until the next note sounds.
+Das war {0}. Versuch es noch einmal.	That was {0}. Have another go.
+Schau dir die Noten erst in Ruhe an. Dann drück auf „Start“ und spiel durch, auch wenn etwas danebengeht.	Take your time over the notes first. Then press “Start” and play right through, even if something goes astray.
+Noch einmal hören	Hear it again
+Da war noch kein Ton. Drück noch einmal auf „Aufnehmen“ und spiel los.	There were no notes yet. Press “Record” again and start playing.
+Letzte Spur löschen	Delete the last track
+Drück auf „Aufnehmen“ und spiel etwas ein.	Press “Record” and play something.
+Hier ist noch nichts. Speichere einen Loop, dann findest du ihn hier wieder.	Nothing here yet. Save a loop and this is where you’ll find it.
+Ordner öffnen und eigene Lieder als MIDI-Datei hineinlegen	Open the folder and add your own songs as MIDI files
+Dein letzter Song war beschädigt. Das hier ist der Stand kurz davor. Die kaputte Datei heißt jetzt „{0}“, weggeworfen ist nichts.	Your last song was damaged. This is how it was shortly before. The broken file is now called “{0}”; nothing has been thrown away.
+Dein letzter Song war beschädigt. Die kaputte Datei heißt jetzt „{0}“, weggeworfen ist nichts.	Your last song was damaged. The broken file is now called “{0}”; nothing has been thrown away.
+An deinen letzten Song komme ich gerade nicht heran, ein anderes Programm hält ihn fest.	I can’t get at your last song just now; another program is holding on to it.
+Das hier ist der Stand kurz davor.	This is how it was shortly before.
+Er bleibt unter „Deine Songs“ liegen.	It’s still there under “Your songs”.
+Die Datei mit deinen eigenen Bausteinen war beschädigt. Sie heißt jetzt „{0}“, weggeworfen ist nichts.	The file with your own blocks was damaged. It is now called “{0}”; nothing has been thrown away.
+Dein Song lässt sich gerade nicht sichern. Ist die Festplatte voll? Speicher ihn lieber selbst.	Your song can’t be backed up just now. Is the disk full? Better save it yourself.
+Drück auf „Abspielen“. Dann schieb die Bausteine herum.	Press “Play”. Then push the blocks around.
+Vorher werden vier Schläge eingezählt. Aufgenommen wird ab der Stelle, an der der Strich steht. Der Song spielt dazu.	You get a four-beat count-in. Recording starts where the line is, and the song plays along.
+Weggelegt. Noch ist alles da:	Put aside. It’s all still there:
+Hier ist noch nichts. Speichere einen Song, dann findest du ihn hier wieder.	Nothing here yet. Save a song and this is where you’ll find it.
+Deine Musikdatei ist erst zu {0} % fertig. Wart noch kurz, sonst ist sie weg.	Your audio file is only {0}% done. Give it a moment, or it will be lost.
+Trotzdem schließen	Close anyway
+Einen Moment noch, {0} % sind fertig.	Just a moment, {0}% done.
+Einen Moment, dein Song wird gerechnet. Du kannst so lange weiterbauen.	Just a moment, your song is being worked out. Carry on building in the meantime.
+Die Musikdatei ging nicht. {0}	The audio file didn’t work. {0}
+Die anderen Strophen bleiben, wie sie sind.	The other verses stay as they are.
+Schreib erst einen Text hinein.	Write some lyrics first.
+Schreib den Text hier hinein oder füg ihn ein, jede Zeile für sich. Silben trennt das Programm selbst. Stimmt eine nicht, setz Striche: Mö-wen-dreck. Ein _ dahinter hält eine Silbe einen Ton länger.	Type or paste the lyrics here, one line at a time. The program splits the syllables itself. If it gets one wrong, add hyphens: sea-gull-mess. A _ after a syllable holds it for one more note.
+Der Anfang sitzt neu, der Rest bleibt, wie er war.	The beginning is newly timed; the rest stays as it was.
+Der Anfang sitzt, den Rest habe ich geschätzt.	The beginning is in place; I’ve guessed the rest.
+Ab hier ohne Tastenlicht, das kannst du. Der Schalter ist oben links.	No key lights from here on; you can manage. The switch is at the top left.
+Das Metronom klickt den Takt. Das Tastenlicht zeigt, was als Nächstes kommt. Nach zwei Patzern hilft es von selbst.	The metronome clicks the beat. The key lights show what’s next. After two slips they help all by themselves.
+Das Metronom klickt den Takt. „Treffer“ zeigt bei jeder Note, wie genau sie saß.	The metronome clicks the beat. “Hits” shows how well-timed each note was.
+Diese Hand hat hier nichts zu spielen. Nimm die andere Hand.	This hand has nothing to do here. Use the other one.
+Die grauen Noten liegen außerhalb deiner Tasten, die spiele ich.	The grey notes are beyond your keys; I’ll play those.
+Gleich bist du dran.	You’re on in a moment.
+Vorspiel. Gleich bist du dran.	Intro. You’re on in a moment.
+Das Lied ist ohne dich zu Ende gegangen. Zählt nicht, macht aber auch nichts.	The song finished without you. It doesn’t count, but no harm done.
+Einmal daneben.	One slip.
+Sitzt! Nimm oben rechts den nächsten Abschnitt.	Got it! Pick the next section at the top right.
+Drei Tassen sind Ostfriesenrecht. Umrühren nicht.	Three cups are a right round here. Stirring is not.
+Windows lässt mich da nicht ran. Kopier die Datei erst auf den Desktop.	Windows won’t let me near it. Copy the file to the desktop first.
+Noch keine Favoriten.\nTipp bei einem Baustein auf den Stern.	No favourites yet.\nTap the star on a block.
+Musik und Klänge vom Computer holen. Du kannst sie auch einfach hierherziehen.	Fetch music and sounds from the computer. You can also just drag them here.
+Dein Song behält seinen Aufbau, die Bausteine kommen aus dem neuen Paket. Mit „Rückgängig“ ist alles wieder da.	Your song keeps its structure; the blocks come from the new pack. “Undo” brings everything back.
+Ein Klang ist da. {1}	One sound has arrived. {1}
+{0} Klänge sind da. {1}	{0} sounds have arrived. {1}
+{0} Klänge sind da, einer davon läuft im Takt mit.	{0} sounds have arrived, and one of them runs in time.
+Das Mikrofon wird gerade von einem anderen Programm benutzt. Schließ das erst.	Another program is using the microphone. Close that first.
+Das Mikrofon antwortet nicht. Probier es gleich noch einmal.	The microphone isn’t answering. Try again in a moment.
+Die Datei ist riesig. Bis zu {0} Sekunden Musik passen rein.	The file is enormous. Up to {0} seconds of music will fit.
+Der Klang ist {0} Sekunden lang. Bis zu {1} Sekunden passen rein.	The sound is {0} seconds long. Up to {1} seconds will fit.
+Der Klang ist {0} Minuten lang. Bis zu {1} Sekunden passen rein.	The sound is {0} minutes long. Up to {1} seconds will fit.
+Das dauert zu lange. Probier eine kürzere Datei.	That’s taking too long. Try a shorter file.
+Der Klang ist zu lang. Bis zu {0} Sekunden passen rein.	The sound is too long. Up to {0} seconds will fit.
+Mach erst die Aufnahme fertig.	Finish the recording first.
+Aus: Die Tasten leuchten nur, und du spielst, was du willst.	Off: the keys only light up, and you play whatever you like.
+Schön! Und jetzt noch mal?	Lovely! And once more?
+Zwei Bausteine, und schon ist es Musik. Drück auf „{0}“! Mit der Leertaste geht es auch.	Two blocks, and already it’s music. Press “{0}”! The space bar works as well.
+Das klingt nach dir. Heb ihn auf: Klick auf „{0}“, die kleine Diskette.	That sounds like you. Do keep it: click “{0}”, the little floppy disk.
+Gib ihm einen Namen und drück auf „{0}“.	Give it a name and press “{0}”.
+Dein Song von vorhin liegt unter „Deine Songs“.	Your song from earlier is under “Your songs”.
+Drück auf „{0}“. Du hast schon eine Klangdatei? Zieh sie einfach ins Fenster.	Press “{0}”. Already have a sound file? Just drag it into the window.
+Drück auf „{0}“. Du hast schon eine Klangdatei? Die holst du mit dem Knopf darunter.	Press “{0}”. Already have a sound file? The button below fetches it.
+Drück auf „{0}“ und klatsch oder sag Moin. Dann auf „{1}“.	Press “{0}” and clap, or say Moin. Then press “{1}”.
+Klingt gut? Dann gib ihm einen Namen und drück auf „{0}“.	Sounds good? Then give it a name and press “{0}”.
+Und jetzt „{0}“: Das bist du, mitten im Song.	And now “{0}”: that’s you, right in the middle of the song.
+Hier oben wechselst du die Seite. Klick auf „Songs“, da liegen die Lieder.	This is where you change pages. Click “Songs”; that’s where the music lives.
+Such dir später eins aus. Das Lied wartet, bis du die richtige Taste triffst. Noch nie gespielt? Klick auf „Lernen“.	Pick one later. The song waits until you find the right key. Never played before? Click “Learn”.
+Hier geht es bei null los, jeden Tag ein Häppchen. Und wer lieber selbst Musik baut, klickt auf „Studio“.	This one starts from scratch, a small bite a day. And if you’d rather build music yourself, click “Studio”.
+Es fehlt {0}	Short by {0}
+Robbert Robbe: noch {0} Kluntje offen	Robbert the seal: {0} Kluntje to go
+Hier passen nur 30 Sekunden rein.	Only 30 seconds will fit here.
+{0} ist weg.	{0} has gone.
+Ohne Keyboard: Pfeiltasten.	No keyboard? Use the arrow keys.
+Wiederherstellen (Strg+Y)	Redo (Ctrl+Y)
+Als Loop, Takte	As a loop, bars
+Wegwerfen	Throw away
+In den Song legen	Put it in the song
+Effekte in sieben Achteln	Effects in seven-eight
+Pfeiltaste: Nachladen!	Arrow key: reload!
+Neuer Rekord: {1}, {0} Punkt.	New record: {1}, {0} point.
+Neuer Rekord: {1}, {0} Punkte.	New record: {1}, {0} points.
+Fast!	Nearly!
+Rechnet {0} %	Working {0}%
+Tonleiter B-Dur	B♭ major scale
+Tonleiter C-Dur	C major scale
+Tonleiter D-Dur	D major scale
+Tonleiter F-Dur	F major scale
+Tonleiter G-Dur	G major scale
+Tonleiter a-Moll	A minor scale
+Tonleiter d-Moll	D minor scale
+Tonleiter e-Moll	E minor scale
+Tonleiter g-Moll	G minor scale

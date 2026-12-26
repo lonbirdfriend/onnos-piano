@@ -1,0 +1,28 @@
+# Die Seite „Für Erwachsene“
+# Aufbau: Deutsch<Tab>Englisch. Schon anderswo Übersetztes (Weiter, Anprobieren …) steht hier absichtlich nicht noch einmal
+# Für Erwachsene
+Für Erwachsene	For grown-ups
+{0} mal {1} =	{0} times {1} =
+Das stimmt nicht. Hier ist eine neue Aufgabe.	That’s not right. Here is a new one.
+Kurze Pause. In {0} Sekunden geht es weiter.	Short break. You can carry on in {0} seconds.
+Kostenlos zum Lernen	Free for learning
+Hier ist alles kostenlos: {0} Lieder, {1} Lektionen, {2} Instrumente, Mitsingen, der Looper, das Studio mit {3} Paketen und Onno mit {4} Sachen in seinem Laden.	Everything here is free: {0} songs, {1} lessons, {2} instruments, singing along, the looper, the studio with {3} packs, and Onno with {4} things in his shop.
+Im Laden kostet alles Kluntjes, und die gibt es nur fürs Üben und Spielen, nie für Geld.	In the shop, everything costs Kluntjes, and those are only earned by practising and playing, never bought with money.
+Einen Kaffee ausgeben	Buy a coffee
+Wer mag, kann das Projekt mit einem Kaffee unterstützen. Das ist freiwillig und ändert im Programm nichts.	If you like, you can support the project with a coffee. It is voluntary and changes nothing in the program.
+Kontakt und Sicherheit	Contact and security
+Fragen, Fehler oder eine Sicherheitslücke gefunden? Schreiben Sie uns:	Questions, a bug or a security problem? Write to us:
+Über das Programm	About the program
+{0}, Fassung {1}	{0}, version {1}
+Lizenzen öffnen	Open licences
+Windows macht das gerade nicht auf.	Windows won’t open that right now.
+Datenschutz	Privacy
+Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner. Nichts davon wird verschickt, auch keine Nutzungsstatistik.	Progress, recordings, songs and your own sounds stay on this computer. None of it is sent anywhere, and there are no usage statistics.
+Das Mikrofon läuft nur, solange im Studio ein eigener Klang aufgenommen wird, höchstens 15 Sekunden am Stück.	The microphone only runs while you are recording a sound of your own in the studio, for 15 seconds at most.
+Diese Fassung stellt von sich aus keine Verbindung ins Internet her.	This version never connects to the internet by itself.
+Es funktioniert ohne Internet. Nur die Suche nach neuen Fassungen fragt höchstens einmal am Tag bei GitHub nach. Dabei sieht GitHub, wie jede Internetseite, die IP-Adresse. Die Suche lässt sich hier abschalten.	It works without the internet. Only the check for new versions asks GitHub, once a day at most. GitHub then sees the IP address, as every website does. You can turn the check off here.
+Suche an	Update check on
+Suche aus	Update check off
+Alles hier ist kostenlos und quelloffen.	Everything here is free and open source.
+Keine Werbung, kein Abo, nichts zu kaufen. Das Programm ist mit KI gebaut.	No adverts, no subscription, nothing to buy. The program was built with AI.
+Quelltext ansehen	View the source code

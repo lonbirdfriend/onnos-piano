@@ -1,0 +1,36 @@
+﻿Licence terms for Onno’s Piano
+
+Provider: {anbieter}, {anschrift}, {kontakt}
+These terms cover the Windows program “Onno’s Piano”, called “Onnos Klavier” in German, version {fassung}.
+
+1. Using the program
+You may install the program free of charge and use it for as long as you like, at home, for teaching and at school.
+Everything in the program is free and open source. Supporting the project is voluntary and brings no extra content or rights.
+
+2. Kluntjes
+Kluntjes are play money. You earn them by practising and playing. They are never sold.
+
+3. Passing it on and changing it
+The program is licensed under the GNU Affero General Public License, version 3 (AGPL-3.0). You may use, study, change and share it. If you pass it on, or offer a modified version over a network, you must provide the source code under the same licence. The licence text is what counts: https://www.gnu.org/licenses/agpl-3.0.html
+New versions and the way to the source code are here: {webseite}
+
+4. Your music is yours
+Whatever you play, record and build with the program belongs to you. You may publish and sell it, including the supplied sounds and blocks in it. We ask for nothing in return.
+A small number of sounds and drum patterns belong to others who wish to be credited. “Third-Party.txt” lists them, with a sentence ready to copy.
+If you load other people’s pieces, clearing the rights is up to you.
+
+5. Third-party components
+Third-party libraries, sounds, scores, fonts and icons are covered by their own licences (folder “lizenzen”), which take precedence over these terms. Nothing here limits the rights those licences grant you.
+The libraries FluidSynth and libsndfile are licensed under the GNU Lesser General Public License 2.1. You may modify them and replace them in the “motor” folder with a compatible version of your own.
+
+6. Updates
+New versions fix faults and add things. Your progress and your own songs are kept.
+
+7. Faults and liability
+Your statutory rights in respect of faults are not affected.
+Our liability is unlimited for wilful intent and gross negligence, for injury to life, body or health, under product liability law, and where we have given a guarantee or deliberately concealed something. For ordinary negligence we are liable only if we breach an essential duty, one you are entitled to rely on, and only for typical, foreseeable damage.
+
+8. Law
+German law applies. If you live in another country, you keep the protection that mandatory consumer law gives you there.
+
+This is a translation. If the two differ, the German text (“Bedingungen.txt”) applies, as far as the law permits.

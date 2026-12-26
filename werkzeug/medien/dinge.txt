@@ -1,0 +1,81 @@
+# Einzelne Dinge freigestellt: Ordner|Kennung[:Farbe]|Höhe px oder szene (1000x800, zweifach)|Zeiten|Dateiname. Gleiche Nachtbilder entfallen
+orte|w1-sielhafen|1200|tag nacht|sielhafen
+orte|w1-faehre|1200|tag nacht|faehre
+orte|w2-strand|1200|tag nacht|strand
+orte|w2-watt|1200|tag nacht|watt
+orte|w3-dorfstrasse|1200|tag nacht|dorfstrasse
+orte|w3-marktplatz|1200|tag nacht|marktplatz
+orte|w4-gulfhof|1200|tag nacht|gulfhof
+orte|w4-kleingarten|1200|tag nacht|kleingarten
+orte|w5-fehn|1200|tag nacht|fehn
+orte|w5-bahnhof|1200|tag nacht|bahnhof
+orte|w6-pavillon|1200|tag nacht|pavillon
+orte|w6-jahrmarkt|1200|tag nacht|jahrmarkt
+orte|w7-teetasse|1200|tag nacht|teetasse
+orte|w7-sternwarte|1200|tag nacht|sternwarte
+orte|vb-duenen|900|tag nacht|duenen
+orte|vb-waeldchen|900|tag nacht|waeldchen
+orte|vb-bruecke|900|tag nacht|bachbruecke
+orte|vb-zaun|900|tag nacht|weidezaun
+orte|vb-teich|900|tag nacht|teich
+orte|vb-muehle|1200|tag nacht|muehle
+orte|vb-allee|1200|tag nacht|laternenweg
+orte|vb-heu|900|tag nacht|heuwiese
+leute|g1-post|600|tag|brieftraegerin
+leute|g1-oma|600|tag|oma
+leute|g1-bauer|600|tag|bauer
+leute|g1-skate|600|tag|skaterin
+leute|g2-drachenjunge|600|tag|drachenjunge
+leute|g2-joggerin|600|tag|joggerin
+leute|g3-enten|400|tag|enten
+leute|g3-krabbe|400|tag|krabbe
+leute|g3-dackel|400|tag|dackel
+leute|g3-radschaf|600|tag|radschaf
+leute|g4-akkordeon|600|tag|akkordeonspieler
+leute|g4-kuh|600|tag|kuh-mit-tuba
+leute|g4-kontrabass|600|tag|kontrabassistin
+leute|g4-igel|400|tag|igel-mit-triangel
+leute|robbert|600|tag|robbert
+himmel|h1-teekanne|500|tag|teekanne
+himmel|h1-moewen|500|tag|moewen
+himmel|h1-zeppelin|500|tag|zeppelin
+himmel|h1-kiste|600|tag|luftschaf
+himmel|h2-ufo|500|tag|ufo
+himmel|h2-gans|500|tag|gans
+himmel|h2-drache|600|tag|drachen
+himmel|h3-ballons|600|tag|ballons
+meer|m1-wal|400|tag|wal
+meer|m1-container|400|tag|klavierfrachter
+meer|m1-segler|400|tag|segelschaf
+meer|m1-kutter|400|tag nacht|kutter
+meer|m1-schlange|400|tag|seeschlange
+dinge|a8-strandkorb|1000|tag|strandkorb
+dinge|a7-schaf|800|tag|schaf-swantje
+dinge|a9-leuchtturm|1400@735,45,95,382|tag nacht|leuchtturm
+dinge|d4-leuchtturm|1000|tag nacht|leuchtturm-lampe
+dinge|a8-klavier|900|tag|klavier
+dinge|e4-fluegel|900|tag|fluegel
+dinge|a8-ohrensessel|900|tag|ohrensessel
+dinge|e4-harfe|900|tag|harfe
+dinge|e4-cello|900|tag|cello
+dinge|e6-monstera|900|tag|monstera
+dinge|b7-metronom|600|tag|metronom
+dinge|e4-notenstapel|400|tag|notenstapel
+dinge|e4-notenstaender|900|tag|notenstaender
+dinge|stoevchen|400|tag|stoevchen
+dinge|c7-lichterkette|400|tag nacht|lichterkette
+dinge|e1-leuchtschrift|400|tag nacht|leuchtschrift-moin
+dinge|e9-salon|500|tag|teppich
+dinge|a7-hund|600|tag|hund
+aussichten|a9-leuchtturm|szene|tag nacht|leuchtturminsel
+aussichten|a9-hafen|szene|tag nacht|hafen
+aussichten|draussen-strand|szene|tag nacht|strand
+aussichten|d6-lichterkutter|szene|nacht|lichterkutter
+aussichten|b9-laternenraum|szene|nacht|im-leuchtturm
+aussichten|b9-buehne|szene|tag|konzertbuehne
+aussichten|d5-bauernhof|szene|tag nacht|bauernhof
+aussichten|d5-nordlicht|szene|nacht|nordlicht
+aussichten|d5-sternwarte|szene|nacht|sternwarte
+# Dieselbe Leuchtturminsel in Ebenen. Tag: Himmel, Wolken, Meer, Segelboot, Wellen, Insel, Strand, Dünengras. Nacht: Himmel, Meer, Segelboot, Wellen, Insel, Strand, Lichtstrahl, Lichter, Dünengras
+ebenen|a9-leuchtturm|szene:11,22,37,42,50,102,147|tag|leuchtturminsel
+ebenen|a9-leuchtturm|szene:30,33,38,46,105,151,181,211|nacht|leuchtturminsel

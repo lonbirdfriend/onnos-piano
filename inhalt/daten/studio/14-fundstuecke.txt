@@ -1,0 +1,486 @@
+# Fundstücke: echte Klänge und echte Schlagzeuger aus offenen Sammlungen (CC0 und CC BY 4.0). Herkunft: Studio-Klaenge.txt
+paket|Fundstücke|djembe|#B7A27A|112|Fröhlich|Holz, Blech, Backen und ein Opa. Alles echt.
+
+# Nachschlag. Schlagzeugmuster nach Aufnahmen aus dem Groove MIDI Dataset (Google LLC, CC BY 4.0), auf Sechzehntel gerundet
+beat|Kalypso im Anorak|Pop-Schlagzeug
+  36:x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...
+  37:......X..X....X.......X....................X.......X............
+  38:.x.o.......o.....x.o.......o..X..x.o..X..X....X..x....X..X.o....
+  43:.........................o....................................X.
+  44:..o...X...o...X...o...X...o...X...X...X...X...X...X...X...o...X.
+  51:..x.......o.......x...............x.......o.......o.......x.....
+  53:X...X...o...X...o...X...o.x.o...X...X...o...X...X...X...o...X...
+beat|Kalypso, zweiter Gang|Pop-Schlagzeug
+  36:X...X...X...X...X...o...X...X...
+  37:...X.....X.X.......X.......X....
+  44:..X...X...X...X...X...X...X...X.
+  48:......X.......X.......X.......o.
+  51:ooX.ooX.ooo.oxo.ooX.ooX.ooX.oxo.
+beat|Gute Laune, gefaltet|Pop-Schlagzeug
+  36:o...o...o...o...X...X...X...X...
+  37:ox.o..o.ox.x....................
+  38:..............X.Xxxo..o.ox.o..o.
+  42:X...oo.oX.o.x.....X.oX.oX...XX.o
+  44:......X...............X.......X.
+  46:..x...........X.X.........o.....
+beat|Bügeln bei Musik|Besen-Schlagzeug
+  36:X...o...o...o...o...o...o...X...
+  38:Xx.Xx.o.Xo.o..o.Xo.X..X.Xo.Xxxx.
+  44:..X...X...X...X...X...X...X...X.
+  51:X.XX.X.oX.X.XX.oX.X.XX.oX.X.X...
+beat|Basar um die Ecke|Pop-Schlagzeug
+  36:x.....x.x.......x.....x.x.......
+  37:............X...............X...
+  38:..X..x.........o..X..o.........o
+  42:o.X.x.X.o.x.X.x.X...x.X.X.x.X.x.
+  46:..................X.............
+beat|Staubige Stiefel|Pop-Schlagzeug
+  36:X..X....o..o....o..o....o..o....o..o....o..o....o..o....o..o....
+  37:......X.......X.......Xx.o..X.................X.......o.........
+  38:..............................X.......X.........................
+  42:xxX.x.X.x.X.x.X.xxX.x.X.oxX.ooX.oxX.oxX.ooX.oxo.oxX.oxX.ooo.XxX.
+  43:............................................................o.X.
+  48:.........................................................X......
+beat|Hufe auf Asphalt|Pop-Schlagzeug
+  36:o..o..o.o..o..o.o..o..o.o..o..o.
+  37:..............X................X
+  38:......Xx.......x...x..Xx.x..o...
+  44:..X...X...X...X...X...X...X...X.
+  51:ooX.ooX.ooX.oxo.ooX.oxX.oxX.ooX.
+beat|Samba im Kleinwagen|Besen-Schlagzeug
+  36:o..xo..xx..xo..xo..xo..xx..xo..x
+  37:.......X.X.....X................
+  38:oooX.xo...xX.xx.xooo.xxxxX.o.xoX
+  43:....X.......X.......X.......X...
+  44:..o...o...o...o...X...o...o...o.
+beat|Samba zu viert|Pop-Schlagzeug
+  36:x...x..xx...x...x...x...x...x...x...x...x...x...x...x...x...x...
+  38:..X......X........X......X........o......X........X......X......
+  43:.....X......X.X......X......o.X......X......X.X......X......X.X.
+  44:..X...o...o...X...X...X...X...X...X...o...X...o...X...o...o...X.
+  45:X......X........o......X........X......o........X......X........
+  51:...o..o.o.............o.o.XoX.X....o..o....o......o...o.o...o...
+  53:o.X.o.....ooX.X.X.Xoo...........o.X.o...o.o.o.X.o..oo.....oo..Xo
+beat|Fuß auf der Glocke|Pop-Schlagzeug
+  36:X..x..x.X..o..o.X..x..x.X..o..o.
+  37:...x............................
+  38:..X..X.o.Xo..o....X..X.X.Xo..X..
+  43:..............XX................
+  44:X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.X.
+  48:...............................X
+  51:X...................X.......X...
+  53:....X...X...X...X.......X.......
+beat|Sattel quietscht|Besen-Schlagzeug
+  36:o...............o...............
+  38:....X..x.x..X..x....X.......X..x
+  42:..X...X...X...X...o...X...X...X.
+beat|Straßenfest, zu eng|Pop-Schlagzeug
+  36:X..o.o.xX.Xo..o.X..o.o.xo.oo....
+  38:X..X..X..X..X.X.X..X..X..X..X.X.
+  42:.xXoxxXxX.......XxXXxxX.X.X.....
+  46:X.........X.X.X.............X.X.
+beat|Tanzstunde, Reihe zwei|Pop-Schlagzeug
+  36:o.....x.......x.......x...x...x.
+  37:....o...x...o...o...o...x...x...
+  42:....X.x...x.X.x.X.x.X.x.X.x.X.o.
+  46:........X.......................
+  49:X...............................
+beat|Kontrabass fehlt|Besen-Schlagzeug
+  36:x...x...........................
+  38:.......o.......x.......o.......o
+  44:....X.......X.......X.......X...
+  51:X...o..Xo...X..Xo...X..XX...X..X
+
+perk|Glocke hat Vorfahrt|Pop-Schlagzeug
+  51:..o...oX..o...X...o...oX..o.....
+  53:X...X...X...X...X...X...X...o...
+perk|Kuhglocke, gesprächig|Pop-Schlagzeug
+  51:....................X...........
+  56:X.X.X.X.oX.X.oX.X.X...X.xX.X.oX.
+perk|Klanghölzer, streng|Pop-Schlagzeug
+  75:X..X...X..X.X...X..X...X..X.....
+perk|Specht am Vormittag|Pop-Schlagzeug
+  76:o.xo.xo.o..o.oo.x.xo.xo.o....xo.
+perk|Rand mit Rückfrage|Pop-Schlagzeug
+  37:...o..XX.X.X..XX..oX..XX.X.X..oX
+perk|Stock trifft Fell|Pop-Schlagzeug
+  63:...X.oX....X.......X.Xo....X.oX.
+  75:o.oo.ox.o.xo.oo.o.oo.xo.o.xo.xo.
+perk|Timbales im Flur|Pop-Schlagzeug
+  65:........X.......X.......X.......
+  66:....X.X.....oXXX....X.X.....XooX
+perk|Zwei gegen den Rand|Pop-Schlagzeug
+  37:..X......o........X......oo.....
+  62:......XX......oo......XX......XX
+perk|Rumba am Gartentor|Pop-Schlagzeug
+  63:........X..X............X..X....
+  75:...X...X..o.X...X..X...X..X.X...
+perk|Merengue im Regen|Pop-Schlagzeug
+  64:X............oxoX............oxX
+  75:...X..X...X........X..X.........
+perk|Bongo ohne Pause|Pop-Schlagzeug
+  61:o.x.xx.xx.x.xx.xx.x.xx.xo.x.xx..
+
+fill|Fünf Tropfen|Pop-Schlagzeug
+  36:..............x.
+  38:o.....x.X.......
+  43:..........o.X...
+  44:........o...o...
+  48:..o.o...........
+fill|Kistenstapel|Pop-Schlagzeug
+  43:........XoooX.X.
+  48:........ooooo.X.
+fill|Stolpern mit Absicht|Pop-Schlagzeug
+  36:...x..x.x..x..x.
+  37:...............X
+  38:..xx............
+  43:....X.......X...
+  44:..X...X...X...X.
+  48:.X.....o.X.....X
+fill|Alle tragen mit an|Pop-Schlagzeug
+  36:x..o..x.x..x..x.
+  38:.xx.xx.x.xx.xx.o
+  43:.oo.oo.o.oo.oo.X
+  44:X..X..o.X..X..X.
+fill|Treppe, dann Licht|Pop-Schlagzeug
+  36:....o.....o..o..
+  38:............X...
+  43:...X....oX......
+  44:..x.....X.......
+  48:XX....XX........
+fill|Einmal rundherum|Pop-Schlagzeug
+  43:Xo..........ooX.
+  45:...X.X..X.X.....
+  48:....x.Xx...X....
+fill|Blech sagt Ja|Pop-Schlagzeug
+  36:.............X..
+  37:.......o.X..X...
+  38:.......xX.Xo..X.
+  44:..............o.
+  46:.............X..
+fill|Murmeln im Eimer|Pop-Schlagzeug
+  36:...........x.o..
+  37:............X...
+  43:..X.o.X.Xoo.X...
+  44:o...............
+  48:..o.o.o.oo......
+
+# Noch mehr Fell
+effekt|Bongowirbel|bongo-wirbel.wav
+effekt|Bongo, Hand drauf|bongo-finger.wav
+effekt|Conga, offen|conga.wav
+effekt|Conga, tiefergelegt|conga-tief.wav
+effekt|Wüstentrommel, Rand|darbuka-rand.wav
+effekt|Kistenrand|kiste-rand.wav
+effekt|Kistenbauch|kiste-bauch.wav
+effekt|Fell, armlang|rahmen-tief.wav
+effekt|Burgtrommel|burgtrommel.wav
+effekt|Trommel mit Schellen|schellentrommel.wav
+effekt|Trommel hat Hunger|trommel-knurrt.wav
+
+# Noch mehr Holz und Knochen
+effekt|Hohler Baum, tief|schlitz-tief.wav
+effekt|Zwei Hirsche, ein Weg|geweih.wav
+effekt|Kuhzähne, gefallen|kuhzaehne.wav
+effekt|Zwei Bretter|patsche.wav
+effekt|Gurke am Reibebrett|ratsche-kurz.wav
+effekt|Reis kommt in Fahrt|maracas-takt.wav
+
+# Noch mehr Metall
+effekt|Eisenstangen|eisenstangen.wav
+effekt|Mistgabel, gestimmt|mistgabel.wav
+effekt|Schuster schlägt an|schusterambos.wav
+effekt|Ritter hat Feierabend|schwert.wav
+effekt|Blechglocken-Klatsch|agogo-takt.wav
+effekt|Triangel hat Einsatz|triangel.wav
+effekt|Glöckchen purzeln|glockenbaum.wav
+effekt|Wabbelblech|singende-saege.wav
+effekt|Anstoßen mit Saft|weinglas.wav
+effekt|Topfdeckel kreiselt|topfdeckel.wav
+effekt|Becken, gekratzt|becken-kratzt.wav
+effekt|Anlauf mit Geduld|becken-lang.wav
+
+# Noch mehr Puste und Saiten, auf C
+effekt|Fanfare fürs Frühstück|fanfare.wav
+effekt|Posaune ist beleidigt|trauerposaune.wav
+effekt|Gitarre singt lange|gitarre-singt.wav
+effekt|Glitzer runter|glitzer-runter.wav
+
+# Türen, Dampf und Maschinen
+effekt|Tür fällt zu|tuer.wav
+effekt|Bordtür auf|schiebetuer.wav
+effekt|Triebwerk, kalt|triebwerk.wav
+
+# Noch mehr Stimmen
+effekt|Stimme: Highscore|stimme-highscore.wav
+effekt|Stimme: You win|stimme-win.wav
+effekt|Stimme: Winner|stimme-winner.wav
+effekt|Stimme: Combo|stimme-combo.wav
+effekt|Stimme: Round one|stimme-round.wav
+effekt|Stimme: Wrong|stimme-wrong.wav
+effekt|Stimme: Three two one|stimme-drei-zwei-eins.wav
+effekt|Stimme hopst Treppen|stimme-hopst.wav
+effekt|Stimme vom Riesen|stimme-riese.wav
+effekt|Stimme der Maus|stimme-maus.wav
+
+# aufbau: 1|Alte Platte|4; 1|Gitarre träumt|2; 3|Rand-Geplauder|2; 4|Rückwärts, ein Takt|1; 5|Samtpfoten-Soul|3; 5|Volles Becken|2; 5|Conga-Gespräch|4; 8|Drei letzte Worte|1; 8|Stimme zählt ein|1; 9|Gehsteigkante|3; 9|Trompetenstoß|1; 11|Bläser fallen um|1; 12|Treppensturz|1; 13|Stadion, leere Ränge|4; 13|Glockenrand|4; 13|Volles Becken|2; 16|Stimme rückwärts|1; 17|Gong rückwärts|1; 18|Essen ist fertig|3
+
+# Schlagzeugmuster nach Aufnahmen aus dem Groove MIDI Dataset (Google LLC, CC BY 4.0), auf Sechzehntel gerundet
+beat|Großstadt-Afro|Pop-Schlagzeug
+  36:X.X...Xo..X..X..X.X...Xo..X..X..
+  38:....X....o..X.......X....o..X..o
+  42:o.....oX..o..o..o.....xo..o..X..
+  44:....X...o...........X...........
+  46:..X...............X.............
+beat|Afro im Schritt|Besen-Schlagzeug
+  36:X...X...oo..o...X...X...oo..X...
+  37:....x...........................
+  38:...X..X...X...XX...X..X....X..X.
+  42:o.x...x.o.x.....X.x...x.o.x.....
+  44:......o.......o.......o.......o.
+  46:....X.......X.......X.......X...
+beat|Disco, Doppeltritt|Disco-Maschine
+  36:X..o....X..o.o..X..o....o..o.o..
+  38:....X.......X.......X.......X...
+  42:Xooo.xooXxoo.oooXooo.xooXooo.ooo
+beat|Bahnhofs-Disco|Disco-Maschine
+  36:X...X...X...X...o...o...o...X...
+  42:x...ox..oo..xo..oo..ox..XX...o..
+  43:...........................oX...
+  44:...x...x...x...x...x...x...x...o
+  46:..Xx..Xx..Xx..Xx..Xx..Xx..X...Xx
+beat|Keller-Breakbeat|Rock-Schlagzeug
+  36:X.......X.......X.......X.......
+  38:....X.....X.........X.....X.....
+  42:Xxoo.o.xXo.oXoooXxoo.oxxXx.xXXoo
+beat|Funk mit Luft|Pop-Schlagzeug
+  36:X...X..oX.......X...X..oo.......
+  38:............X...............X...
+  42:..X...X.......X...X...X.......X.
+  44:............X...............X...
+  46:..........X...............X.....
+beat|Hibbel-Funk|Pop-Schlagzeug
+  36:X..o......X..o..Xo.o......X..o..
+  38:....X..X....X.......X..X....X...
+  42:XXXoXoXXXoooXoooooXoXoooooooXooo
+beat|Nicken erlaubt|Hip-Hop-Maschine
+  36:X......o.oo..o.oX..o...o.oX.X.o.
+  38:....X.......X.......X...........
+  42:....XoooooXxXooooooxXoooo.......
+beat|Gehsteigkante|Hip-Hop-Maschine
+  36:X.oo.oX.......X.X.Xo.oX.......X.
+  38:....X.......X.......X.......X...
+  42:Xx..ox..Xx..Xx..Xx..Xx..ox..ox..
+  44:X.x.X...X...X...X...X...X...o...
+  46:..X...X...X...X...X...X...X...X.
+beat|Hüfte sagt ja|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  37:...X..X..X.X..X....X..X....X..X.
+  42:o.o.x.X.o.o.o.X.o.o.o.X.o.o.o.o.
+beat|Trommelzug|Pop-Schlagzeug
+  36:o...o...o...o...o...o...o...o...
+  38:.xoX.x.x.xoX.....X.X.x.x.xoX....
+  43:............Xooo............XooX
+  44:..X...o...X...x...X...o...o...x.
+  45:....X.X.............o.X.........
+  48:X.......X.......o.x.....X.......
+beat|Umzug um halb drei|Orchester-Schlagzeug
+  36:x...x...x...x...x...x...x...o...
+  38:XxoXxxXoxXxoXxoXXxxXxxXxxXxoXxxo
+  42:..x...o...x...x...o...x...o...X.
+beat|Pop ohne Gedöns|Pop-Schlagzeug
+  36:X.......X...X...X.........X.....
+  38:....X.......X.......X.......X...
+  42:X.o.X.o.X.o.X.o.X.o.X.o.X.x.X.o.
+beat|Punk im Vorgarten|Rock-Schlagzeug
+  36:X....o.o.o.o.o..o....o.o.o.o.o..
+  38:..X...X...X...X...X...X...X...X.
+  43:o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.
+beat|Stadion, leere Ränge|Rock-Schlagzeug
+  36:X......oX.......X......oX....X..
+  38:....X.......X.......X......XX...
+  42:X.X.X.X.X.o.X.X.X.o.X.X.X.X.....
+  44:o...............................
+  46:.............................X..
+beat|Samtpfoten-Soul|Besen-Schlagzeug
+  36:X..o.....oX..X.oX..o.....oX..X.o
+  38:....X..X....X.......X..X....X...
+  42:XoXoXoXoXXXoXxXXXoXxXoXoXoXxXxXo
+beat|Klappstuhl-Country|Besen-Schlagzeug
+  36:o...o...o...o...o...o...o...o...
+  38:xxXxxxXxxxXxxXXxxxXxxxXxxxXxxXox
+
+perk|Rand-Geplauder|Pop-Schlagzeug
+  37:Xo.oox.oo.o.oo.xox.oox.oo.o.oo.x
+  42:X..X...X..X.X...X..X...X..X.X...
+perk|Conga-Gespräch|Pop-Schlagzeug
+  63:ox.o..o.........ox.o..o.........
+  64:........ox.o..o.........Xx.o..o.
+  75:o.o.ox.xo.x.x..xo.o.xo.oo.o.xx.x
+perk|Drei Congas im Zug|Pop-Schlagzeug
+  62:X.......X.......o.x.....X.......
+  63:....X.X.............o.X.........
+  64:............Xooo............XooX
+perk|Glockenrand|Pop-Schlagzeug
+  51:......xx..xo..ox..X...xx..xx..X.
+  56:o...o...X...X...X...o...o...o...
+perk|Besenkammer|Besen-Schlagzeug
+  42:..X...X...X...X...X...X...X...o.
+  51:X.o.XX.XX.X.oX.oX.X.oX.oX.X.X...
+
+fill|Snare mit Anhang|Pop-Schlagzeug
+  36:X...X...X...o...
+  38:xxXxxXxxoX......
+  48:..........XooXX.
+fill|Faust auf Fell|Rock-Schlagzeug
+  36:o.X.X.X.X.X.X...
+  38:x.x.o.o.XXXX....
+  43:x.x.o.o.......XX
+  48:............XX..
+fill|Treppensturz|Rock-Schlagzeug
+  36:...o.......X....
+  38:....X.X.....X...
+  43:Xoo.....XoX.....
+  46:....X.......X...
+  48:XXX.....XXX.....
+fill|Aufstampfen|Rock-Schlagzeug
+  36:o.o.o.o.o.X.X.X.
+  38:x.x.x.o.o.XXXXXX
+  43:o.o.o.X.X.......
+fill|Samba-Stolperer|Pop-Schlagzeug
+  36:..........X...X.
+  38:XX.oXX.XX.......
+  43:..........o...X.
+fill|Alles auf einmal|Rock-Schlagzeug
+  36:x.x.x.x.x....X..
+  38:..............X.
+  43:o.o.o.o.ooXXX...
+  44:..........X.X...
+  48:o.o.o.o.ooXXX...
+fill|Drei letzte Worte|Pop-Schlagzeug
+  43:............ooXX
+  48:........XXXX....
+fill|Höfliches Ende|Besen-Schlagzeug
+  38:........xxoooXX.
+  43:........xoooXXX.
+  44:....x...........
+
+# Dicke Trommeln
+effekt|Der lange Wumms|kick-wumms.wav
+effekt|Kellerkick|kick-keller.wav
+effekt|Türsteher|kick-haus.wav
+effekt|Fester Tritt|kick-fest.wav
+effekt|Tritt mit Wut|kick-wut.wav
+effekt|Runder Tritt|kick-rund.wav
+effekt|Holzfuß|kick-holzfuss.wav
+effekt|Riesentrommel|kick-riese.wav
+effekt|Bass-Schub|bass-schub.wav
+
+# Snares und Klatscher
+effekt|Snare im Schuhkarton|snare-karton.wav
+effekt|Peitschensnare|snare-peitsche.wav
+effekt|Ehrliche Snare|snare-ehrlich.wav
+effekt|Blechsnare|snare-blech.wav
+effekt|Gummisnare|snare-gummi.wav
+effekt|Schreddersnare|snare-schredder.wav
+effekt|Doppelt gemoppelt|snare-fett.wav
+effekt|Die ganze Reihe|klatscher-reihe.wav
+effekt|Einer klatscht|klatscher-einer.wav
+effekt|Stromklatscher|klatscher-strom.wav
+effekt|Klatscher im Saal|klatscher-saal.wav
+effekt|Schnipser|schnipser.wav
+effekt|Schnipser, hell|schnipser-zwei.wav
+
+# Kleines Schlagwerk
+effekt|Schüttel-Ei|ei.wav
+effekt|Große Rassel|rassel.wav
+effekt|Perlenreibe|perlen.wav
+effekt|Schellenring|schellenring.wav
+effekt|Schellen, aufgeregt|schellenwirbel.wav
+effekt|Schlitten verpasst|schlitten.wav
+effekt|Kuhglocke|kuhglocke.wav
+effekt|Blechglocke|glocke-tief.wav
+effekt|Holzkopf|holzklotz.wav
+effekt|Klanghölzer|klanghoelzer.wav
+effekt|Kastagnetten|kastagnetten.wav
+effekt|Ratzefatz|ratsche-lang.wav
+effekt|Klappergestell|klapperer.wav
+effekt|Knarrender Opa|knarre.wav
+effekt|Hohler Baum|schlitz.wav
+effekt|Bongo sagt Bescheid|bongo.wav
+effekt|Auf der Kiste|kiste.wav
+effekt|Wüstentrommel|darbuka.wav
+effekt|Rahmentrommel|rahmentrommel.wav
+effekt|Knochenarbeit|knochen.wav
+
+# Metall und Becken
+effekt|Amboss|amboss.wav
+effekt|Schrottplatz|bremstrommel.wav
+effekt|Kette fällt|kette.wav
+effekt|Volles Becken|knall-becken.wav
+effekt|Platschbecken|platsch.wav
+effekt|Stromzisch|zisch.wav
+effekt|Essen ist fertig|gong.wav
+effekt|Rückwärts, ein Takt|becken-rueck-takt.wav
+effekt|Rückwärts, halber Takt|becken-rueck-halb.wav
+effekt|Rückwärts, kurz|platsch-rueck.wav
+effekt|Anlauf auf Becken|becken-schwell.wav
+effekt|Gong rückwärts|gong-rueck.wav
+
+# Töne auf C
+effekt|Trompetenstoß|blaeserstoss.wav
+effekt|Dicke Backen|blaeser-dick.wav
+effekt|Bläser fallen um|blaeser-sturz.wav
+effekt|Posaune räumt auf|posaune.wav
+effekt|Gitarre, Hand drauf|gitarre-quint.wav
+effekt|Gitarre träumt|gitarre-traum.wav
+effekt|Gitarrenglöckchen|gitarre-glocke.wav
+effekt|Gitarre pfeift|gitarre-pfeift.wav
+effekt|Gitarre taucht ab|gitarre-sturz.wav
+effekt|Saitenkratzer|saitenkratzer.wav
+effekt|Bass schlägt ein|wackelbass.wav
+effekt|Grobian-Bass|grobian.wav
+effekt|Bass mit Mund|bassmund.wav
+effekt|Glasglocke|glastropfen.wav
+effekt|Kleine Berghütte|tempelglocke.wav
+effekt|Saiten hoch|zither-rauf.wav
+effekt|Saiten runter|zither-runter.wav
+effekt|Glitzer hoch|glitzer-rauf.wav
+
+# Luft, Wetter und Weltraum
+effekt|Sternenstaub|windspiel.wav
+effekt|Wusch|wusch.wav
+effekt|Dunkler Wusch|wusch-dunkel.wav
+effekt|Einschlag|einschlag.wav
+effekt|Langer Einschlag|einschlag-lang.wav
+effekt|Glas singt|glasflaeche.wav
+effekt|Spukflur|spukflur.wav
+effekt|Brandung|brandung.wav
+effekt|Donnerwetter|donner.wav
+effekt|Alte Platte|knistern.wav
+effekt|Roboter stolpert|roboter.wav
+effekt|Laserchen|laser.wav
+effekt|Extrapunkt|extrapunkt.wav
+effekt|Weltraumschrott|schrott-all.wav
+
+# Alltag
+effekt|Kluntjes klingeln|kasse.wav
+effekt|Spardose|muenzen.wav
+effekt|Trillerpfeife|trillerpfeife.wav
+effekt|Rutschpfeife|heuler.wav
+effekt|Bimmelbahn|bimmelbahn.wav
+effekt|Brummrohr|brummrohr.wav
+
+# Stimmen
+effekt|Stimme: Go|stimme-go.wav
+effekt|Stimme: Go go go|stimme-gogogo.wav
+effekt|Stimme: Ready|stimme-ready.wav
+effekt|Stimme: Hurry up|stimme-hurry.wav
+effekt|Stimme: Level up|stimme-levelup.wav
+effekt|Stimme: Power up|stimme-powerup.wav
+effekt|Stimme: Final round|stimme-finalround.wav
+effekt|Stimme: Game over|stimme-gameover.wav
+effekt|Stimme: Glückwunsch|stimme-congrats.wav
+effekt|Stimme zählt ein|stimme-einzaehlen.wav
+effekt|Stimme stottert|stimme-stottert.wav
+effekt|Stimme rückwärts|stimme-rueckwaerts.wav

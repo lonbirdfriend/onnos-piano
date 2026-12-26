@@ -1,0 +1,33 @@
+# Durchsicht aus Sicht von Kindern und Eltern
+# Laden: nichts verpassen können
+Heute im Laden	In the shop today
+Morgen liegt hier etwas anderes. Alles kommt irgendwann wieder.	Tomorrow there’ll be something else here. Everything comes round again.
+Jeden Montag etwas anderes. Alles kommt irgendwann wieder.	Something different every Monday. Everything comes round again.
+# Für Erwachsene und Wer spielt?
+Klick auf dein Bild. Jeder hat eigene Sterne, Kluntjes, Zimmer und Songs. Beim Wechseln startet das Programm kurz neu.	Click your picture. Everyone has their own stars, Kluntjes, rooms and songs. Switching restarts the program for a moment.
+Löschen lässt sich ein Spielstand, sobald es einen zweiten gibt.	A player can be deleted once there is a second one.
+Was geübt wurde, Spielzeit, Spielstände, Sprache und Datenschutz. Davor steht eine kleine Rechenaufgabe.	Practice so far, Arcade time, players, language and privacy. First, a little sum.
+# Zeit für die Spielekiste
+Spielekiste, Zeit am Tag	Arcade, time per day
+Sechs kleine Spiele in Onnos Teestube. Eine angefangene Runde darf zu Ende gespielt werden. Bei „Aus“ ist die Spielekiste im ganzen Programm nicht zu sehen.	Six small games in Onno’s Tea Room. A round that has begun may be finished. If you choose “Off”, the Arcade doesn’t appear anywhere in the program.
+Ohne Grenze	No limit
+10 Min.	10 min
+20 Min.	20 min
+30 Min.	30 min
+Gleich ist Feierabend. Diese Runde spielst du noch zu Ende.	Closing soon for today. Do finish this round first.
+Heute noch etwa {0} Minute offen.	Open for about {0} more minute today.
+Heute noch etwa {0} Minuten offen.	Open for about {0} more minutes today.
+Morgen ist sie wieder offen.	It opens again tomorrow.
+Feierabend!	That’s all for today!
+Morgen ist die Spielekiste wieder offen.	The Arcade opens again tomorrow.
+Für heute ist zu, morgen geht es weiter.	Closed for today, more tomorrow.
+# Lernen
+Füße auf den Boden, Schultern locker, Unterarme waagerecht. Und jetzt drück die leuchtende Taste.	Feet on the floor, shoulders loose, forearms level. Now press the lit key.
+Das war ein C! Mach die Hand rund, als läge ein Ball darin. Noch viermal, ganz entspannt.	That was a C! Keep your hand round, as if it were holding a ball. Four more times, nice and relaxed.
+Das war {0}. Jetzt ist {1} dran, die Taste leuchtet.	That was {0}. {1} is next, its key is lit.
+Schau, jede leuchtende Taste ist ein {0}. Drück eine davon.	Look, every lit key is {0}. Press any one of them.
+Das war {0}. Such zwei schwarze Tasten nebeneinander, gleich links davon liegt das C.	That was {0}. Look for a group of two black keys: C is just to the left of it.
+Das war {0}. Such drei schwarze Tasten nebeneinander, gleich links davon liegt das F.	That was {0}. Look for a group of three black keys: F is just to the left of it.
+Deine nächste Lektion	Your next lesson
+Zehn Minuten, von allem etwas	Ten minutes, a bit of everything
+Bass und Akkord im Wechsel: hum-ta-ta, wie ein Walzer. Der Daumen nimmt immer den obersten Ton.	Bass and chord taking turns: oom-pah-pah, like a waltz. Your thumb always plays the top note.

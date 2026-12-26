@@ -1,0 +1,206 @@
+# Extra-Lektionen für die Stufen 1 bis 5
+# Melodien: Alle meine Entchen (überliefert, 19. Jahrhundert, gemeinfrei), Hänschen klein (Volksweise, Text Franz Wiedemann, 1821 bis 1882, gemeinfrei). Alles andere sind eigene Stücke für dieses Programm.
+
+lektion|x-echo|1|Das Echo am Deich|Gleiche Töne, neue Höhe
+schritt|folge|Spiel C, E und G. Dann nimm die ganze Hand hoch und setz sie weiter rechts wieder ab, mit dem Daumen auf dem nächsten C. Dieselben Töne, nur heller. Dieser Abstand heißt Oktave. Und gleich noch einmal.
+ziel|60 64 67 72 76 79 60 64 67 72 76 79
+finger|1 3 5 1 3 5 1 3 5 1 3 5
+schritt|stueck|Ruf unten kräftig, dann antwortet das Echo oben ganz leise. Bei jedem langen Ton hast du Zeit für den Umzug. Und ganz am Schluss meldet sich noch jemand von weit oben.
+bpm|88
+r|c4(1) e(3) g(5):2 | c5(1) e(3) g(5):2 | f4(4) e(3) d(2):2 | f5(4) e(3) d(2):2
+r|e4(3) g(5) d(2):2 | e5(3) g(5) d(2):2 | c4(1):4 | c5(1):2 c6(5):2
+
+lektion|x-lieblingstoene|1|Deine Lieblingstöne|Drei Töne reichen für den Anfang
+schritt|schwarz|Such dir auf den schwarzen Tasten drei Töne aus, die du magst. Sieben Versuche hast du, dann stehen deine Lieblingstöne fest.
+anzahl|7
+schritt|folge|So macht es Onno mit seinen dreien: dreimal genau gleich, dann segelt er die schwarzen Tasten hinunter und landet. Beim ersten Mal klingt es wie Zufall, beim dritten Mal wie Absicht.
+ziel|70 68 73 70 68 73 70 68 73 75 73 70 68 66
+finger|3 2 4 3 2 4 3 2 4 5 4 3 2 1
+schritt|schwarz|Jetzt du: deine drei Töne dreimal gleich, dann drei andere als Landung. Gezählt werden hier nur die Tasten, ob es wirklich dreimal gleich war, musst du selbst hören. Lass den letzten Ton lange klingen.
+anzahl|12
+
+lektion|x-frage|2|Frage und Antwort|Welcher Ton führt nach Hause?
+schritt|folge|Auch Melodien können fragen. Diese hier hört auf dem D auf, und das klingt, als käme da noch was.
+ziel|60 62 64 67 62
+finger|1 2 3 5 2
+schritt|egal|Jetzt hilft dir keine leuchtende Taste, nur dein Ohr. Welcher Ton macht die Frage fertig? Probier ruhig herum. Rot heißt nur: noch nicht zu Hause.
+ziel|60
+schritt|folge|Genau, das C. Eine Antwort fängt oft an wie die Frage und biegt dann nach Hause ab.
+ziel|60 62 64 62 60
+finger|1 2 3 2 1
+schritt|stueck|Eine Möwe fragt nach deinem Fischbrötchen, zweimal, und du sagst jedes Mal dasselbe: nein. Dann fragt sie ganz lieb, mit langen Tönen. Hör mal, wie du nachgibst.
+bpm|96
+r|c4(1) d(2) e(3) g(5) | d(2):4 | c(1) d(2) e(3) d(2) | c(1):4
+r|f4(4) e(3) f(4) d(2) | g(5):4 | c(1) d(2) e(3) d(2) | c(1):4
+r|e4(3):2 g(5):2 | d(2):2 c(1):2
+
+lektion|x-keller|2|Ohrwurm im Keller|Die linke Hand bekommt Groove
+schritt|noten|Vier Noten reichen für einen guten Bass: C, E, F und G. Das F liegt zwischen den beiden Punkten, E direkt darunter, G direkt darüber.
+ziel|48 52 53 55
+anzahl|6
+schritt|rhythmus|Das ist der Rhythmus dazu. Nach drei Schlägen kommt ein Loch. Nicht füllen, nur mitwippen. Genau das Loch macht den Groove.
+bpm|96
+werte|1 1 1 -1 1 1 2 1 1 1 -1 1 1 2
+schritt|stueck|Jetzt mit Tönen, alles links. Drück die Tasten bis unten durch, ein Bass darf ruhig brummen. In Takt 6 schaut kurz das D vorbei. In Takt 9 bleibt plötzlich alles stehen: Halt die Stille aus, dann komm nach Hause.
+bpm|96
+l|c3(5) c(5) e(3) - | f(2) e(3) c(5):2 | c(5) c(5) e(3) - | f(2) g(1) g(1):2
+l|g3(1) g(1) f(2) - | e(3) f(2) d(4):2 | c(5) c(5) e(3) - | f(2) e(3) c(5):2
+l|g3(1) -:2 g(1) | c(5):4
+
+lektion|x-ebbe|2|Die Treppe ins Watt|Ein Motiv geht Stufe für Stufe hinab
+schritt|folge|Drei Töne: Sprung nach unten, Schritt zurück. So ein kleiner Baustein heißt Motiv. Hier zieht er zweimal um, immer eine Taste tiefer. Seine Form bleibt gleich.
+ziel|67 64 65 65 62 64 64 60 62
+finger|5 3 4 4 2 3 3 1 2
+schritt|rhythmus|Es ist ein Dreiertakt: lang, kurz, lang, Pause. Zwei Schritte, dann kurz stehen bleiben und gucken.
+takt|3/4
+bpm|96
+werte|2 1 2 -1 2 1 2 -1
+schritt|stueck|Dein Motiv steigt die Treppe hinunter, Stufe für Stufe. In Takt 7 dreht es um und läuft noch einmal hoch, als hätte es oben etwas vergessen. Dann geht es wirklich. Spiel den Schluss so ruhig wie das Watt.
+takt|3/4
+bpm|96
+r|g4(5):2 e(3) | f(4):2 - | f(4):2 d(2) | e(3):2 - | e(3):2 c(1) | d(2):2 -
+r|c4(1) d(2) e(3) | g(5):2 - | g(5):2 e(3) | f(4):2 - | e(3):2 d(2) | c(1):3
+
+lektion|x-gehoer|3|Ein Lied nach Gehör|Dein Ohr kennt es schon
+schritt|folge|Sechs Töne, dann bricht das Lied ab. Du kennst es bestimmt. Spiel sie und sing im Kopf weiter.
+ziel|67 64 64 65 62 62
+finger|5 3 3 4 2 2
+schritt|egal|„Hänschen klein, ging allein“, und jetzt kommt „in die weite Welt“. Auf welchem Ton fängt das an? Es leuchtet nichts, dein Ohr entscheidet. So machen es alle, die nach Gehör spielen: raten, hören, verbessern.
+ziel|60
+schritt|egal|Von da läuft das Lied Taste für Taste nach oben, bis zu „Welt hinein“. Das ist dreimal derselbe Ton. Welcher?
+ziel|67
+schritt|egal|Später kommt „Aber Mama“, viermal derselbe Ton. Er liegt tiefer, aber noch nicht ganz unten. Such ihn.
+ziel|62
+schritt|stueck|Das ganze Lied, und die Hand bleibt die ganze Zeit liegen: fünf Tasten, fünf Finger. Schau so wenig wie möglich auf die Noten, dein Ohr weiß den Weg. In Takt 13 kommt der Anfang zurück, da darfst du kräftiger werden.
+bpm|104
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) d(2) e(3) f(4) | g4(5) g(5) g(5):2
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) e(3) g(5) g(5) | c4(1):4
+r|d4(2) d(2) d(2) d(2) | d4(2) e(3) f(4):2 | e4(3) e(3) e(3) e(3) | e4(3) f(4) g(5):2
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) e(3) g(5) g(5) | c4(1):4
+
+lektion|x-moewe|3|Möwe klaut Fischbrötchen|Frech getippt, breit gesungen
+schritt|staccato|Der rechte Daumen liegt auf dem G. Das hier ist die Möwe: kurz, spitz, unverschämt. Die Finger federn sofort wieder hoch.
+ziel|74 71 74 71 72 69
+finger|5 3 5 3 4 2
+schritt|legato|Und das bist du, gemütlich auf der Bank: Jeder Ton bleibt liegen, bis der nächste klingt. Derselbe Fleck auf der Tastatur, ein ganz anderer Mensch.
+ziel|69 72 71 69 67
+finger|2 4 3 2 1
+schritt|stueck|Achtel und Viertel kurz, Halbe breit. Ab Takt 5 schleicht sie sich an. In Takt 7 schnappt sie zu, mit einem Cis, der schwarzen Taste links vom D. Der lange Ton danach bist du, ohne Brötchen.
+bpm|92
+vz|1
+r|d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 c5(4):2 | d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 g(1):2
+r|g4(1) - a(2) - | h4(3) - c5(4) - | d5(5):.5 cis(4):.5 d(5) -:2 | g4(1):4
+r|d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 c5(4):2 | h4(3) a(2) g(1):2 | g4(1) - d5(5) -
+
+lektion|x-leuchtturm|3|Die letzte Fähre|Sie kommt näher und fährt vorbei
+schritt|lauter|Leg den Daumen auf das A über dem mittleren C. Weit draußen kommt ein Schiff auf dich zu: Fang fast unhörbar an und werd mit jedem Ton kräftiger.
+ziel|69 71 72 74 76
+finger|1 2 3 4 5
+schritt|leiser|Und jetzt fährt es vorbei und wird leiser, bis nur noch das Wasser da ist.
+ziel|76 74 72 71 69
+finger|5 4 3 2 1
+schritt|stueck|Der hohe Ton ist jedes Mal am nächsten dran, danach wird es leiser. In Takt 9 zieht der Daumen aufs C: Dort antwortet ein zweites Schiff, das klingt freundlicher. Zum Schluss ein letzter Gruß, schon ganz weit weg.
+takt|3/4
+bpm|104
+r|a4(1):2 e5(5) | e5(5):3 | d(4) c(3) h4(2) | c5(3):3 | a4(1):2 e5(5) | e5(5):3 | d(4) c(3) h4(2) | a4(1):3
+r|c5(1):2 g(5) | g5(5):3 | f(4) e(3) d(2) | e5(3):3
+r|a4(1):2 e5(5) | e5(5):3 | d(4):2 h4(2) | a4(1):3 | e5(5):3 | a4(1):3
+
+lektion|x-walzer|4|Walzer zu zweit|Hol dir jemanden dazu
+schritt|stueck|Das ist deine Stimme, für die rechte Hand mit dem Daumen auf F. Aus jedem H wird ein B. Gib der Eins ein bisschen Schwung, dann dreht es sich von allein.
+takt|3/4
+bpm|108
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | b4(4) a(3) g(2) | a4(3):3 | b4(4):2 g(2) | b4(4):2 g(2) | a4(3) g(2) f(1) | g4(2):3
+schritt|stueck|Und das ist die Stimme für deinen Gast. Zwei Tasten, F und C, immer nur auf die Eins. Das schafft auch jemand, der noch nie Klavier gespielt hat. Bist du allein, nimmst du die linke Hand.
+takt|3/4
+bpm|108
+vz|-1
+l|f3(2):3 | f(2):3 | c(5):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3
+schritt|stueck|Jetzt zusammen. Der Gast sitzt links und hält die Eins, du tanzt darüber. In Takt 11 kippt die Melodie kurz ins Dunkle: As statt A, die schwarze Taste links daneben.
+takt|3/4
+bpm|108
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | b4(4) a(3) g(2) | a4(3):3 | b4(4):2 g(2) | b4(4):2 g(2) | a4(3) g(2) f(1) | g4(2):3
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | c5(5):2 as4(3) | g4(2):3 | b4(4) a(3) g(2) | c5(5):2 a4(3) | g4(2):2 g(2) | f4(1):3
+l|f3(2):3 | f(2):3 | c(5):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3
+l|f3(2):3 | f(2):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3 | f(2):3
+schritt|stueck|Zugabe für Mutige, nur die letzten acht Takte. Links macht jetzt hum-ta-ta: unten ein Ton mit Finger 5, dann zweimal zwei Töne mit 2 und 1. Der Gast darf dafür beide Hände nehmen. Danach tauscht ihr die Plätze.
+takt|3/4
+bpm|100
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | c5(5):2 as4(3) | g4(2):3 | b4(4) a(3) g(2) | c5(5):2 a4(3) | g4(2):2 g(2) | f4(1):3
+l|f3(5) a+c4 a3+c4 | f3(5) a+c4 a3+c4 | f3(5) as+c4 as3+c4 | c3(5) g+b g+b | c3(5) g+b g+b | f3(5) a+c4 a3+c4 | c3(5) g+b g+b | f3+a+c4:3
+
+lektion|x-entchen|4|Entchen in drei Farben|Kleine Änderung, neue Stimmung
+schritt|stueck|Erste Farbe: Dur, so wie du es kennst. Links greifst du immer nur zwei Töne mit Finger 5 und 1. Merk dir, wie hell das klingt, gleich wird es anders.
+bpm|92
+r|c4(1) d(2) e(3) f(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | e(2):2 e(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|Zweite Farbe: Moll. Aus E wird Es, aus A wird As, beides sind die schwarzen Tasten links daneben. Es sind dieselben Entchen, aber jetzt regnet es.
+bpm|76
+vz|-3
+r|c4(1) d(2) es(3) f(4) | g(5):2 g(4):2 | as(5) as(5) as(5) as(5) | g(4):4 | as(5) as(5) as(5) as(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | es(2):2 es(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+as3:4 | c3+g3:4 | c3+as3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|Dritte Farbe: verzaubert. Rechts alles wie in Dur, nur jedes F wird zum Fis. Eine einzige Taste, und der Teich liegt im Märchenwald. Filmmusik benutzt den Trick gern. Er heißt Lydisch.
+bpm|76
+vz|1
+r|c4(1) d(2) e(3) fis(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|fis4(3) fis(3) fis(3) fis(3) | e(2):2 e(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|Und jetzt alle drei in einem Lied: Takt 1 ist verzaubert, ab Takt 2 ist es Dur, in Takt 8 zieht eine Wolke auf. Erst ganz am Ende macht ein E in der linken Hand das Licht wieder an.
+bpm|80
+r|c4(1) d(2) e(3) fis(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | es(2):2 es(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+e3:4
+
+lektion|x-regen|5|Blätter im Wind|Akkorde, die zu Boden segeln
+schritt|akkord|d-Moll, ein Akkord wie ein Nachmittag im November. Greif ihn einmal ganz, damit die Hand die Form kennt.
+ziel|62 65 69
+finger|1 3 5
+name|Dm
+schritt|folge|Jetzt segelt er Ton für Ton nach unten, und der Wind hebt ihn wieder hoch. Das heißt gebrochener Akkord. Danach rutscht dieselbe Handform eine Taste nach links, das ist C-Dur. Die Finger bleiben, wie sie sind.
+ziel|69 65 62 65 69 67 64 60 64 67
+finger|5 3 1 3 5 5 3 1 3 5
+schritt|stueck|Links kommen Quinten dazu, mit Finger 5 und 1. Vier Akkorde wandern abwärts: Dm, C, B, A. Beim letzten liegt Finger 3 auf dem Cis. Spiel die Achtel leicht und lass den langen Ton nachklingen.
+bpm|72
+vz|-1
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):2 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):2 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):2 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+schritt|stueck|Erst einzelne Blätter, dann ein ganzer Windstoß. In Takt 11 kommt die Sonne durch: Aus F wird Fis, aus Moll wird Dur. Hast du ein Haltepedal, tritt es in jedem Takt kurz nach der Eins neu, dann schweben die Töne länger.
+bpm|76
+vz|-1
+r|- a4(5) - f(3) | - g(5) - e(3)
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):2 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):2 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):2 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):.5 f(3):.5 d(1):.5 f(3):.5 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):.5 e(3):.5 c(1):.5 e(3):.5 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):.5 d(3):.5 b3(1):.5 d4(3):.5 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+r|a4(5):.5 fis(3):.5 d(1):.5 fis(3):.5 a(5):2 | - a4(5) - fis(3) | d4(1):4
+l|d3+a3:4 | c3+g3:4
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+l|d3+a3:4 | d3+a3:4 | d3+a3:4
+
+lektion|x-einton|5|Ein Ton, vier Gesichter|Rechts bleibt, links färbt um
+schritt|akkord|Rechts liegt Finger 4 auf dem hohen G und bleibt da. Links greifst du G-Dur dazu, mit 5, 3 und 1. Der Ton klingt zufrieden, er ist ja zu Hause.
+ziel|55 59 62 79
+finger|5 3 1 4
+name|G
+schritt|akkord|Rechts bleibt alles liegen. Links rutscht nur der Daumen vom D aufs E. Schon wird derselbe Ton nachdenklich.
+ziel|55 59 64 79
+finger|5 3 1 4
+name|Em
+schritt|akkord|Noch eine Taste: Statt H nimmst du C, mit Finger 2. Jetzt steht der Ton auf einmal in der Sonne.
+ziel|55 60 64 79
+finger|5 2 1 4
+name|C
+schritt|stueck|Alle vier Gesichter, rechts immer das G. Das vierte ist die Überraschung: Es-Dur, links G, B und Es. Die beiden oberen Finger rutschen dafür auf schwarze Tasten. Klingt wie eine Tür, die man nie bemerkt hat.
+bpm|72
+r|g5(4):4 | g(4):4 | g(4):4 | g(4):4 | g(4):4
+l|g3+h+d4:4 | g3+h+e4:4 | g3+c4+e4:4 | g3+b+es4:4 | g3+h+d4:4
+schritt|stueck|Nun singt der Ton ein kleines Motiv, immer dasselbe, und links ändert sich die Welt darunter. In Takt 9 darf die Melodie einmal weg vom G und landet auf dem Fis. Hol vor jedem Es-Dur kurz Luft, dann öffnet sich die Tür noch schöner.
+bpm|84
+r|g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4
+r|fis5(3):1.5 g(4):.5 fis(3) d(1) | a5(5):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | d5(1):2 a(5):2 | g5(4):4
+l|g3+h+d4:4 | g3(5) h(3) d4(1) h3(3) | g3+h+e4:4 | g3(5) h(3) e4(1) h3(3) | g3+c4+e4:4 | g3(5) c4(2) e4(1) c4(2) | g3+b+es4:4 | g3(5) b(3) es4(1) b3(3)
+l|fis3+c4+d4:4 | fis3(5) c4(2) d4(1) c4(2) | g3+c4+e4:4 | g3(5) c4(2) e4(1) c4(2) | g3+b+es4:4 | g3(5) b(3) es4(1) b3(3) | fis3+c4+d4:4 | g3+h+d4:4

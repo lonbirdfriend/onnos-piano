@@ -1,0 +1,18 @@
+// Klang: Einzeltöne vom Flügel und die sechs Studiospuren. Beides wird erst geholt, wenn jemand etwas anklickt
+(function (O) {
+'use strict';
+var ctx, meister, still = true, toene = null, spuren = null, warten = {}, ab = 0;
+function roh(s) { var b = atob(s), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a.buffer; }
+function dekodiere(s) { return new Promise(function (ja, nein) { ctx.decodeAudioData(roh(s), ja, nein); }); }
+O.klangDa = function (name, d) { warten[name](d); };
+function hole(name) { return new Promise(function (ja, nein) { warten[name] = ja; var s = document.createElement('script'); s.src = O.wurzel + 'klang/' + name + '.js'; s.onerror = nein; document.head.appendChild(s); }).then(function (d) { var satz = d.t || d.s, k = Object.keys(satz); return Promise.all(k.map(function (x) { return dekodiere(satz[x]); })).then(function (l) { var o = { lang: d.lang, bpm: d.bpm, b: {} }; k.forEach(function (x, i) { o.b[x] = l[i]; }); return o; }); }); }
+var ladeT, ladeS;
+var K = O.klang = { get still() { return still; }, get zeit() { return ctx ? ctx.currentTime : 0; }, get schlag() { return spuren && spuren.da ? Math.max(0, (ctx.currentTime - ab) * spuren.bpm / 60) : -1; },
+  wecke: function () { if (!ctx) { var A = window.AudioContext || window.webkitAudioContext; if (!A) return Promise.reject(); ctx = new A({ latencyHint: 'interactive' }); meister = ctx.createGain(); var k = ctx.createDynamicsCompressor(); k.threshold.value = -12; k.ratio.value = 5; meister.connect(k); k.connect(ctx.destination); } still = false; meister.gain.setTargetAtTime(.9, ctx.currentTime, .03); if (ctx.state !== 'running') ctx.resume(); O.gemeldet && O.gemeldet(); return ladeT = ladeT || hole('i00').then(function (d) { toene = d; }); },
+  schweig: function () { still = true; if (ctx) meister.gain.setTargetAtTime(0, ctx.currentTime, .05); O.gemeldet && O.gemeldet(); },
+  ton: function (n, laut) { if (!ctx || still) return; if (!toene) { var t0 = performance.now(); ladeT && ladeT.then(function () { if (performance.now() - t0 < 1500) K.ton(n, laut); }); return; } var best = 60; Object.keys(toene.b).forEach(function (k) { if (Math.abs(k - n) < Math.abs(best - n)) best = +k; }); var q = ctx.createBufferSource(), g = ctx.createGain(), t = ctx.currentTime; q.buffer = toene.b[best]; q.playbackRate.value = Math.pow(2, (n - best) / 12); g.gain.setValueAtTime(laut, t); g.gain.setTargetAtTime(0, t + 1.1, .3); q.connect(g); g.connect(meister); q.start(t); q.stop(t + 3); },
+  // Studio: alle Spuren laufen zusammen, eingeschaltet wird nur die Lautstärke
+  spuren: function () { return ladeS = ladeS || hole('scheune').then(function (d) { spuren = d; spuren.g = {}; spuren.m = {}; ab = ctx.currentTime + .08; Object.keys(d.b).forEach(function (k) { var q = ctx.createBufferSource(), g = ctx.createGain(), a = ctx.createAnalyser(); a.fftSize = 1024; q.buffer = d.b[k]; q.loop = true; q.loopStart = Math.max(0, (d.b[k].duration - d.lang) / 2); q.loopEnd = q.loopStart + d.lang; g.gain.value = 0; q.connect(g); g.connect(meister); g.connect(a); q.start(ab, q.loopStart); spuren.g[k] = g; spuren.m[k] = a; }); spuren.da = true; }); },
+  spur: function (k, an) { if (spuren && spuren.da) spuren.g[k].gain.setTargetAtTime(an ? .8 : 0, ctx.currentTime, .03); },
+  pegel: function (k) { if (!spuren || !spuren.da || still) return 0; var a = spuren.m[k], f = K.puffer = K.puffer || new Float32Array(1024), s = 0; a.getFloatTimeDomainData(f); for (var i = 0; i < 1024; i++) s += f[i] * f[i]; s = Math.sqrt(s / 1024); a.gipfel = Math.max(.02, s, (a.gipfel || 0) * .9985); return Math.min(1, s / a.gipfel); } };
+})(window.ONNO);

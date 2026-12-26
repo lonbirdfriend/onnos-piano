@@ -1,0 +1,91 @@
+# Onno’s Piano · Onnos Klavier
+
+A piano program for Windows and the browser that wants to be fun first. Plug in a keyboard, pick an instrument, play. It is free, has no ads and nothing to buy, and its source code is open.
+
+*Deutsche Kurzfassung [weiter unten](#auf-deutsch).*
+
+What is in it:
+
+- around 350 songs with falling notes, sheet music, fingering and lyrics, from nursery rhymes to the Moonlight Sonata
+- a learning path with over 120 short lessons, plus training for notes, rhythm, ear, chords and scales
+- 55 instruments, a looper with beats, and a studio with about 2,900 blocks for building your own songs
+- Onno, an East Frisian seagull with opinions. He lives in a tea room you can furnish. Practising earns Kluntjes, his play money. Real money cannot buy them
+
+The program speaks German and English. It works with any keyboard or digital piano that has USB MIDI. A mouse and a computer keyboard are enough to try it out. It was developed with a Roland A-500S (49 keys), other sizes have only been tested with simulated input.
+
+**This program was built with AI.** The code, the drawings and much of the text were made with the help of AI. A human decided what went in and what did not.
+
+## Play
+
+- **In the browser:** on the project website, no installation. Chrome and Edge can talk to a MIDI keyboard, other browsers depend on their Web MIDI support.
+- **On Windows 10 or 11:** download `Onnos-Klavier-Setup.exe` from the [latest release](../../releases/latest) and run it. It needs no administrator rights. The installer is not code-signed, so Windows may warn you: “More info”, then “Run anyway”.
+
+The Windows program works offline. If an update source is set, it looks for a new version at most once a day and installs it only if the signature is valid. You can turn that off under “For grown-ups”.
+
+## Build for Windows
+
+You only need Windows 10 or 11. The compiler (C# 5, .NET Framework 4) is part of Windows.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File werkzeug\bauen.ps1 -Fassung 0.1     # ausgabe\Klavier.exe
+powershell -ExecutionPolicy Bypass -File werkzeug\packen.ps1 -Fassung 0.1    # ausgabe\programm, ready to run
+powershell -ExecutionPolicy Bypass -File werkzeug\installer.ps1              # optional, needs Inno Setup 6
+```
+
+Then start `ausgabe\programm\Klavier.exe`. `packen.ps1` warns about details only the publisher can fill in. For your own use you can ignore that.
+
+For development use Git Bash. `werkzeug/buehne.sh .` builds a test version in `ausgabe/b`, and `werkzeug/pruefe.sh . <name> <group>` runs one group of self-tests there, for example `studio` or `kind`. The groups are listed in `quelltext/SeiteProgramme.cs`.
+
+## Build for the web
+
+The web version compiles the same source files with the symbol `NETZ`. `netz/huelle` replaces the WPF classes, `netz/bruecke` connects sound and files, and the sound engine is `netz/klang`. You need the .NET 10 SDK, Node and Python 3.
+
+```
+python netz/bau.py       # website, web version and sounds, ready in fertig/
+```
+
+On Vercel, `vercel.json` runs the same build through `netz/vercel.sh`.
+
+Accounts, song sharing and problem reports are optional. How to set them up is described in `netz/konto/EINRICHTEN.md` (in German).
+
+## Where things are
+
+| Folder | Contents |
+|---|---|
+| `quelltext` | program source, shared by Windows and web |
+| `inhalt` | songs, lessons, texts, furniture and clothes, licences, libraries |
+| `klaenge-klein` | sounds as SF3, Ogg and FLAC |
+| `netz` | web version, sound engine, accounts, database |
+| `webseite` | website |
+| `werkzeug` | scripts for building, testing and packing |
+
+Names in the code are German. Most content is plain text, so you can add songs, jokes, clothes or furniture without writing code.
+
+## Contributing
+
+Bug reports, translations, songs and code are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. Found a security problem? See [SECURITY.md](SECURITY.md).
+
+## Licence
+
+The source code and the project’s own content are licensed under the [GNU Affero General Public License, version 3](LICENSE). This choice is provisional and may still change. Versions already published keep the licence they came with.
+
+Sounds, scores, fonts, icons and libraries made by others keep their own licences. They are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and, piece by piece, in `inhalt/lizenzen`. What you play, record and build with the program is yours.
+
+Onno’s Piano is not a Roland product and is not connected with Roland.
+
+## Coffee
+
+If you like the program, you can [buy us a coffee](https://buymeacoffee.com/federbox). It is voluntary and unlocks nothing, because nothing is locked.
+
+---
+
+## Auf Deutsch
+
+Onnos Klavier ist ein Klavierprogramm für Windows und den Browser. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung.
+
+- **Installieren:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
+- **Selbst bauen:** `werkzeug\bauen.ps1 -Fassung 0.1`, danach `werkzeug\packen.ps1 -Fassung 0.1`. Der Compiler steckt schon in Windows.
+- **Mitmachen:** siehe [CONTRIBUTING.md](CONTRIBUTING.md), gern auf Deutsch.
+- **Lizenz:** vorläufig [AGPL-3.0](LICENSE). Fremde Bestandteile haben eigene Lizenzen, siehe [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- **Mit KI gebaut:** Quelltext, Zeichnungen und viele Texte sind mit Hilfe von KI entstanden. Was hineinkommt, hat ein Mensch entschieden.
+- **Kaffee:** [freiwillig](https://buymeacoffee.com/federbox). Es schaltet nichts frei, denn es ist nichts gesperrt.

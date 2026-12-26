@@ -1,0 +1,164 @@
+# Writing your own songs and improvising, levels 5 to 8 (e-blues and e-loop are in stufe7.txt so that the order builds up)
+# Tunes: Twinkle, Twinkle, Little Star (French folk tune Ah! vous dirai-je, maman, 18th century) and Summ, summ, summ, here Buzz, buzz, buzz (German folk tune), both public domain and checked note by note against the songs already in the program.
+# Only the rhythm of the chorus is taken from Jingle Bells (James Lord Pierpont, died 1893).
+# Three Cups Is the Rule (verse in e-motiv, chorus in e-refrain, loop in e-loop, whole song in e-vorspiel) and everything else: written for this program, English words included.
+
+lektion|e-motiv|5|One motif will do|The same thing, nearly
+schritt|folge|Five notes: that’s all a song needs to begin with. Play them twice. The second time only the last note lands one key higher, and straight away you want to know what happens next.
+ziel|67 67 69 67 62 67 67 69 67 64
+finger|3 3 4 3 1 3 3 4 3 2
+schritt|stueck|The same motif four times, only the last note climbs: D, E, G, A. Sing along: “Rain is coming in, wet from toe to chin, not a soul about, still, we’re going out.”
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+schritt|stueck|The whole verse with left-hand fifths. Lines five to eight: “Someone’s left a light, warm and very bright, sugar cracks and sings, hear the tune it brings.” At “sugar” the motif slips one key higher, which cheers everyone up.
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4 | g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+schritt|rhythmus|Now yours. Invent a motif from D, E, G, A and B and play it four times in this rhythm. You may only ever change the last note. The beat gets checked, the notes are your own business.
+bpm|80
+werte|.5 .5 .5 .5 2 .5 .5 .5 .5 2 .5 .5 .5 .5 2 .5 .5 .5 .5 2
+
+lektion|e-gespraech|5|Who took the cake?|Left asks, right answers
+schritt|folge|The left hand asks: “Where is my cake?” It goes up, as questions do. The right replies: “How should I know?” The same steps on the white keys, only downwards. The answer is the question in a mirror.
+ziel|45 48 50 52 76 72 71 69
+finger|5 3 2 1 5 3 2 1
+schritt|stueck|In time it sounds like a conversation. The second time the left asks more indignantly, its last note one key higher. The right dodges and stops on C. Suspicious.
+bpm|88
+r|-:4 | e5(5) c(3):.5 h4(2):.5 a(1):2 | -:4 | d5(4) c(3):.5 h4(2):.5 c5(3):2
+l|a2(5) c3(3):.5 d(2):.5 e(1):2 | -:4 | a2(5) c3(3):.5 d(2):.5 f(1):2 | -:4
+schritt|stueck|The full argument. From bar 5 they interrupt each other, in bar 7 both talk at once, as families do at table. In bar 9 there’s a short silence. Then you can hear the crumbs.
+bpm|92
+r|-:4 | e5(5) c(3):.5 h4(2):.5 a(1):2 | -:4 | d5(4) c(3):.5 h4(2):.5 c5(3):2
+r|-:2 e5(5):.5 c(3):.5 a4(1) | -:2 d5(4):.5 h4(2):.5 h | e5(5) c(3):.5 h4(2):.5 a(1):2 | h4(2) d5(4) c(3):2
+r|-:2 e5(5):.5 e:.5 - | a4+c5:4
+l|a2(5) c3(3):.5 d(2):.5 e(1):2 | -:4 | a2(5) c3(3):.5 d(2):.5 f(1):2 | -:4
+l|a2(5):.5 c3(3):.5 e(1) -:2 | h2(4):.5 d3(2):.5 f(1) -:2 | a2(5) c3(3):.5 d(2):.5 e(1):2 | d3(2) e(1) a2(5):2
+l|-:4 | a2+e3:4
+schritt|rhythmus|Your own conversation: one bar left, one bar right, back and forth four times. Use A, B, C, D and E. Questions go up, answers go down. The last answer lands on A.
+bpm|84
+werte|1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2
+
+lektion|e-klau|5|Steal a rhythm|A Christmas song in a trench coat
+schritt|rhythmus|Play this on one single key. You’ll recognise the song anyway, by the second half at the latest. That’s how much there is in the rhythm alone.
+bpm|116
+werte|1 1 2 1 1 2 1 1 1.5 .5 4 1 1 1.5 .5 1 1 1 .5 .5 1 1 1 1 2 2
+schritt|stueck|Yes, that was Jingle Bells. Now the same rhythm with different notes, in A minor. The sleigh turns into a secret agent, creeping up the stairs at night. You borrow the rhythm, the tune is new.
+bpm|104
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | c5(4) h4(3) a(2) gis(1) | h(3):2 e5(5):2
+schritt|stueck|The left hand creeps along, only ever on one and three. Play softly and short. In bar 15 he realises which song he’s been humming all along, and he lands in major. Case closed.
+bpm|112
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | c5(4) h4(3) a(2) gis(1) | h(3):2 e5(5):2
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | cis5(3) cis cis:2 | a4+cis5+e:2 -:2
+l|a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) -
+l|d3(2) - a2(5) - | a2(5) - e3(1) - | d3(2) - e3(1) - | e3(1) - e2(5) -
+l|a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) -
+l|d3(2) - a2(5) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2+e3:2 -:2
+schritt|rhythmus|Your heist: the same rhythm, your notes. Use A, B, C, D and E and finish on A. It works with any song. Everybody borrows rhythms, only the tune and the words stay with whoever made them up.
+bpm|104
+werte|1 1 2 1 1 2 1 1 1.5 .5 4 1 1 1.5 .5 1 1 1 .5 .5 1 1 1 1 4
+
+lektion|e-refrain|6|Make the chorus count|Higher, longer, again
+schritt|stueck|Four bars from the verse of “One motif will do”, this time with a listening job: play very softly, almost speaking, and count how many notes there are in a bar. Remember the number, the chorus is next.
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+schritt|stueck|Five notes to a bar. A chorus usually has fewer, starts high and holds them: “Don’t go, the tea is still warm, don’t go, the pot is still full, don’t go, three cups is the rule, so sit down, there’s a stool.”
+bpm|88
+vz|1
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+schritt|stueck|First the verse, then the chorus. The left-hand fifths lie still in the verse and strike twice as often in the chorus. Play the verse softly, and the first “Don’t go” will throw the door open.
+bpm|88
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+l|g2+d3:2 g2+d3:2 | d3+a3:2 d3+a3:2 | e3+h3:2 e3+h3:2 | c3+g3:2 c3+g3:2
+l|g2+d3:2 g2+d3:2 | c3+g3:2 c3+g3:2 | d3+a3:2 d3+a3:2 | g2+d3:4
+schritt|rhythmus|Your chorus. Find two words people like to shout three times and put them on the two long notes at the start of each line, as high up as you can. The last note is a G.
+bpm|84
+werte|2 1.5 .5 1 .5 .5 2 2 1.5 .5 1 .5 .5 2 2 1.5 .5 1 .5 .5 2 1 1 1 .5 .5 4
+
+lektion|e-zwillinge|6|Swapping chords|Same tune, different weather
+schritt|akkord|Every major chord has a twin in minor. Start with C major, left hand, with 5, 3 and 1. Keep an eye on your thumb, it’s about to be busy.
+ziel|48 52 55
+finger|5 3 1
+name|C
+schritt|akkord|Your thumb slides one key further, to A, and the sun is gone. That’s A minor, just inverted: C at the bottom, A on top. Two notes stay the same, so the twin can nearly always step in. F and Dm are a pair, too, and so are G and Em.
+ziel|48 52 57
+finger|5 3 1
+name|Am
+schritt|stueck|Twinkle, Twinkle, Little Star, with the usual chords. All in order, not a cloud in the sky.
+bpm|88
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+l|c3+e+g:4 | c3+f+a:2 c+e+g:2 | c3+f+a:2 c+e+g:2 | h2+d3+g:2 c3+e+g:2
+schritt|stueck|The same keys in the right hand, the twins in the left: Am for C, Dm for F, Em for G. In bar 2 Em fills in for C as well. The star may still be up there. Or it may have gone home because of the drizzle.
+bpm|72
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+l|c3+e+a:4 | d3+f+a:2 h2+e3+g:2 | d3+f+a:2 c+e+a:2 | h2+e3+g:2 c3+e+a:2
+schritt|stueck|The whole song: bright at first, clouds in bars 7 and 8, and from bar 9 the twins arrive. In bar 12 C minor makes it properly dark. Then one single finger in the left hand slips from E♭ to E, and there’s the star after all.
+bpm|80
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+r|g4(5) g f(4) f | e(3) e d(2):2 | g(5) g f(4) f | e(3) e d(2):2
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2 | c4+e+g:4
+l|c3+e+g:4 | c3+f+a:2 c+e+g:2 | c3+f+a:2 c+e+g:2 | h2+d3+g:2 c3+e+g:2
+l|c3+e+g:2 c+f+a:2 | c3+e+g:2 h2+d3+g:2 | h2+e3+g:2 d3+f+a:2 | c3+e+a:2 h2+d3+g:2
+l|c3+e+a:4 | d3+f+a:2 h2+e3+g:2 | d3+f+a:2 c+e+a:2 | h2+d3+g:2 c3+es+g:2 | c3+e+g:4
+
+lektion|e-bienchen|6|Twiddly bits for a bee|Neighbour notes make it fancy
+schritt|stueck|Buzz, buzz, buzz: a nursery tune about a bee, nice and plain. Play it straight through once. Next, the bee gets a tailcoat.
+bpm|84
+r|g4(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2
+schritt|folge|The trick is called a neighbour note: one key down for a moment, then straight back. The note stays, but now it wiggles nicely. Once around G, once around F, once around E.
+ziel|67 65 67 65 64 65 64 62 64
+finger|5 4 5 4 3 4 3 2 3
+schritt|stueck|Twiddles on, hand stays put. Notes with two beams are sixteenths (semiquavers), four to a beat. On the long notes the bee buzzes to its upper neighbour. Mozart made twelve variations on Twinkle, Twinkle like this.
+bpm|52
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+schritt|stueck|Plain first, then from bar 7 in the tailcoat. You should still be able to sing the tune, so play the twiddles softer than the main notes. In bar 13 the bee has had enough of us and flies off.
+bpm|58
+r|g4(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2 | e(3):.5 f(4):.5 g(5):.5 e(3):.5 d(2):.5 e(3):.5 f(4):.5 d(2):.5
+r|e4(3):.5 f(4):.5 g(5):.5 e(3):.5 d(2):.5 e(3):.5 f(4):.5 d(2):.5 | g(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+r|e4(3):.5 f(4):.5 g(5):.25 f(4):.25 e(3):.5 d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 | e4(3):.5 f(4):.5 g(5):.25 f(4):.25 e(3):.5 d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+r|c4(1):.5 d(2):.5 e(3):.5 f(1):.5 g(2):.5 a(3):.5 h(4):.5 c5(5):.5 | - g5(2) c6(5):2
+l|c3+g3:4 | h2+g3:2 c3+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:4 | h2+g3:2 c3+g3:2
+l|c3+g3:4 | h2+g3:2 c3+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:4 | h2+g3:2 c3+g3:2
+l|c3+g3:4 | c3+g3:4
+
+lektion|e-vorspiel|8|Curtain up|Intro, outro, the whole song
+schritt|stueck|A good intro steals from its own song. This is the last line of the chorus, as bells, an octave higher. The fourth bar stays open, on A. In the silence after it the singer takes a breath. That’s you.
+bpm|88
+vz|1
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | c6(5) h5(4) a(3) a:.5 h(4):.5 | a(3):2 -:2
+l|d3+a3:4 | g2+d3:4 | c3+g3:4 | d3+a3:4
+schritt|stueck|The outro begins with a fright: the last note is G as always, but the left hand has F and C instead of G and D. Everyone thinks it’s going on. Then the bells ring once more, and only now is it over.
+bpm|80
+vz|1
+r|c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4 | c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | d5+g+h:4
+l|d3(5) a(2) d4(1) a3(2) | f3+c4:4 | d3+a3:4 | c3+g3:4 | g2+d3:4
+schritt|stueck|“Three Cups Is the Rule”, your whole song: intro, verse, chorus, outro. In the chorus the left hand now flows: root, fifth, octave. Sing along when nobody’s there. Or especially when somebody is.
+bpm|92
+vz|1
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | c6(5) h5(4) a(3) a:.5 h(4):.5 | a(3):2 -:2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | d5+g+h:4
+l|d3+a3:4 | g2+d3:4 | c3+g3:4 | d3+a3:4
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4 | g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+l|g2(5) d3(2) g(1) d(2) | d3(5) a(2) d4(1) a3(2) | e3(5) h(2) e4(1) h3(2) | c3(5) g(2) c4(1) g3(2)
+l|g2(5) d3(2) g(1) d(2) | c3(5) g(2) c4(1) g3(2) | d3(5) a(2) d4(1) a3(2) | f3+c4:4
+l|d3+a3:4 | c3+g3:4 | g2+d3:4
+schritt|rhythmus|Finally, an intro that’s all yours. Take four notes from a song you love, ideally your own, and play them right at the top. The second time, stop on A. Then: silence. And off you go.
+bpm|84
+werte|1 1 1 .5 .5 2 2 1 1 1 .5 .5 2 -2

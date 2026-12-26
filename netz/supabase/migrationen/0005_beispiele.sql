@@ -1,0 +1,27 @@
+-- Abdrücke der mitgelieferten Beispielsongs. Erzeugt mit pruefung/beispiele.mjs
+insert into klavier.bekannt (abdruck, was) values
+  ('\xf94674b36054e9ba0e4fe29901be22d67869850612bbd0c0612554351d1432df', 'Beispiel: Vier Spuren reichen'),
+  ('\x97406b13c7a3b486899670ad4cedf54cbe06c060299c0ff73c073f4e36d62dd2', 'Beispiel: Der Keller hat Licht'),
+  ('\x669f8259dffb5ac35c04633ed10c0faac4aaf8a444a447bc3c2d043860693959', 'Beispiel: Regen, Kakao, Sofa'),
+  ('\x84b88d12d89aff79108b7df6d66c57a742452beb4a76265b29dab10bef96a33a', 'Beispiel: Kutter mit Blaulicht'),
+  ('\x5d60a6a5e880aa0e7ab1d00422d84535da9f3243ee53fe291f079ee14058bf29', 'Beispiel: Nachbarn sind gewarnt'),
+  ('\xbd3a1b11e14a43041a40dcdf895164b2e2feeeb375f0b0014a8e22b4f92e90d6', 'Beispiel: Der Bus ist weg'),
+  ('\x73da239cc4dea948cb6cf6047c161ba4c092be4f07b83fb66c4faf5cad699a3d', 'Beispiel: Mütze vergessen'),
+  ('\x135e8e1f50f24be8633750c3c2fefd295e06421836d7d76cf1f4054b17c1ad69', 'Beispiel: Tankstelle bei Nacht'),
+  ('\xda4c359af867299478d3270835c44a4add4f671ac59988b901df31805f79e214', 'Beispiel: Alles in einen Topf'),
+  ('\x96deb6be400d24a02ea8e2ccef6ea7f971482250bb5a50f29f9cd91598a35c51', 'Beispiel: Onno klopft an'),
+  ('\xca0ef750269b6c94743d40749d04bd8d2e4519d5da1ce321e800bf64e9816789', 'Beispiel: Nicken reicht'),
+  ('\xc3fb360e965ea4bee0fc3ed7cd0c8674848358b0d9de8d8ee64fa01698a9baf6', 'Beispiel: Geduld am Anleger'),
+  ('\xd38d743cade8db5abae6fe3809a220fcb9a5185a9c0d36cae0db215b5cb0e050', 'Beispiel: Turnbeutel im Takt'),
+  ('\xafed39387b96c6b85f9d2a5ba277a0b1bf5c49bc4192c88ea68af9be60949a4d', 'Beispiel: Barfuß zum Briefkasten'),
+  ('\xd9d545a4aca875e7db2114316f87f5d06f863a5c0425a8d1fbc2d0d18d98eaff', 'Beispiel: Akku bei drei Prozent'),
+  ('\x0b1acd2c792a1d4e291ba238271aa3590707458f1f56f021ef2a631314dd0185', 'Beispiel: Onkel Hinnerk tanzt'),
+  ('\x51ba986792ea2005d9f4df872a6620e5abfef787ecb304bc3aa5539e8099b4c2', 'Beispiel: Popcorn ist alle'),
+  ('\xd6c41e84a95256f881c9e92985538d2459a0bb780ab4c2ddd89bc602b5edfadf', 'Beispiel: Heute nichts vor'),
+  ('\xfbde8e8d14e8eee2d71485204b16bf71105d03f475aa46d990a8a559eda27ac8', 'Beispiel: Socken auf Parkett'),
+  ('\xd7ec6f058dc754d368ff9de660da20ed97ac2b9e96f0297411c6e96a98f3d19b', 'Beispiel: Ohrwurm mit Glitzer'),
+  ('\x5872deb8c1a179dffdcd32fb432e92f8e16de43f027542a6e8ae1c64a787c4b3', 'Beispiel: Fünf Finger, ein Feuer'),
+  ('\x5950875c4e5650417f477543739aa1fbcb8ab45435d55fd7eca1b46bdd2dfde1', 'Beispiel: Kran mit Schluckauf'),
+  ('\xc11836cfcf3c29bd3f2dd2b95ccf75fbbb8397414a78911b7145f713d792c6ad', 'Beispiel: Sieben Möwen, ein Fischbrötchen'),
+  ('\xe2eb297bb14d12b871ddfb30402d647e41798550196aa72e9f8f084beb5aed7a', 'Beispiel: Klönschnack unter Baggern')
+on conflict do nothing;

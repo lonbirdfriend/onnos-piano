@@ -1,0 +1,195 @@
+# Fingertechnik, verteilt auf die Stufen 3 bis 8 (t-ddur steht in stufe8.txt, damit das Vorspielstück am Ende bleibt). Je Lektion eine Bewegung, von langsam über sicher bis frech.
+# Alle Riffs und Stücke sind eigene Stücke für dieses Programm.
+
+lektion|t-klopfen|3|Klopf, klopf|Drei Finger, eine Taste
+schritt|folge|Eine Taste, drei Finger: 3, 2, 1. Jeder wischt kurz über das G und macht dem nächsten Platz, als würdest du Krümel vom Tisch fegen. Danach sind A und H dran.
+ziel|67 67 67 69 69 69 71 71 71
+finger|3 2 1 3 2 1 3 2 1
+schritt|stueck|Jetzt wird es ein Klopfzeichen: kurz, kurz, lang. Das Handgelenk bleibt weich, und wenn etwas wehtut, hörst du sofort auf.
+bpm|66
+r|g4(3):.5 g(2):.5 g(1) h(3):.5 h(2):.5 h(1) | d5(3):.5 d(2):.5 d(1) c(3):.5 c(2):.5 c(1) | a4(3):.5 a(2):.5 a(1) h(3):.5 h(2):.5 h(1) | a(3):.5 a(2):.5 a(1) g(2):2
+schritt|stueck|Wer klopft, will auch etwas sagen: Nach jedem Klopfen kommt ein langer Ton. Hier hörst du selbst, ob alle drei Klopfer gleich laut sind.
+bpm|80
+r|g4(3):.5 g(2):.5 g(1) h(3):2 | a(3):.5 a(2):.5 a(1) c5(3):2 | h4(3):.5 h(2):.5 h(1) d5(3):2 | c5(3) h4(2) a(1):2
+r|g4(3):.5 g(2):.5 g(1) h(3):2 | a(3):.5 a(2):.5 a(1) c5(3):2 | h4(3):.5 h(2):.5 h(1) d5(3) h4(1) | a(2):2 g(1):2
+schritt|stueck|Und jetzt frech: dreimal, dreimal, einmal, dafür etwas langsamer. Alle Klopfer gleich kurz, dann klingt es wie echtes Holz. Die linke Hand wartet ab und klopft erst ganz am Schluss von drinnen zurück.
+bpm|72
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 h(2)
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 c5(3)
+r|e5(3):.5 e(2):.5 e(1):.5 c(3):.5 c(2):.5 c(1):.5 e(3) | d5(3):.5 d(2):.5 d(1):.5 h4(3):.5 h(2):.5 h(1):.5 d5(3)
+r|c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 c5(3) | h4(3):.5 h(2):.5 h(1):.5 a(3):.5 a(2):.5 a(1):.5 h(2)
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 g(2) | g(3):.5 g(2):.5 g(1) -:2
+l|-:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:2 g2(3):.5 g(2):.5 g(1)
+
+lektion|t-links|4|Links kriegt Muckis|Der Arm hilft dem kleinen Finger
+schritt|lauter|Links gewinnt nicht durch Drücken: Lass bei jedem Ton den Arm ein bisschen schwerer werden. Die Balken zeigen dir, wie laut du bist, und der letzte soll der höchste sein.
+ziel|52 50 48 47 45
+finger|1 2 3 4 5
+schritt|stueck|Ein Riff ist eine kurze Tonfolge, die immer wiederkommt. Dieses kommt aus dem Keller, erst langsam. Der kleine Finger fällt mit dem Arm ins A, dann ist sofort alles wieder locker. Lass die langen Töne bis zum Schluss liegen, dann knurrt es schön.
+bpm|69
+l|a2(5):2 c3(3) d(2) | e(1):2 d(2) c(3) | a2(5):2 c3(3) h2(4) | a(5):4
+schritt|stueck|Jetzt läuft es weiter und dreht am Ende um. Hier hörst du selbst, ob das tiefe A wirklich das kräftigste ist.
+bpm|84
+l|a2(5) a(5) c3(3) d(2) | e(1):2 d(2) c(3) | a2(5) a(5) c3(3) d(2) | e(1) c(3) d(2):2
+l|a2(5) a(5) c3(3) d(2) | e(1):2 d(2) c(3) | d(2) c(3) h2(4) c3(3) | a2(5):4
+schritt|stueck|Links fragt, rechts antwortet frech von oben. Lass dir den Chefsessel nicht wegnehmen: Links bleibt lauter.
+bpm|96
+l|a2(5) a(5) c3(3) d(2) | e(1) -:3 | a2(5) a(5) c3(3) d(2) | e(1) -:3 | d3(2) d(2) c(3) d(2) | e(1) -:3 | d3(2) c(3) h2(4) c3(3) | a2(5) -:3
+l|a2(5) a(5) c3(3) d(2) | e(1) -:3 | a2(5) a(5) c3(3) d(2) | e(1) -:3 | d3(2) d(2) c(3) d(2) | e(1) -:3 | d3(2) c(3) h2(4) c3(3) | a2(5):2 a(5):2
+r|-:4 | -:1 e5(5):.5 d(4):.5 c(3) d(4) | -:4 | -:1 c5(3):.5 d(4):.5 e(5):2 | -:4 | -:1 e5(5):.5 d(4):.5 c(3) h4(2) | -:4 | -:1 a4(1) a(1) -
+r|-:4 | -:1 e5(5):.5 d(4):.5 c(3) d(4) | -:4 | -:1 c5(3):.5 d(4):.5 e(5):2 | -:4 | -:1 e5(5):.5 d(4):.5 c(3) h4(2) | -:4 | -:2 a4(1):2
+
+lektion|t-daumen|4|Der Daumen taucht ab|Unten durch, ohne dass man es hört
+schritt|folge|Üb nur das Scharnier: Finger 3 steht auf dem F, der Daumen schlüpft darunter durch aufs G. Der Ellbogen bleibt ruhig hängen, nur der Daumen ist unterwegs.
+ziel|65 67 65 67 65 67 69 67 65 67
+finger|3 1 3 1 3 1 2 1 3 1
+schritt|legato|Jetzt mit Anlauf, von D bis A und zurück. Das Programm achtet auf Lücken, also lass jeden Ton liegen, bis der nächste klingt.
+ziel|62 64 65 67 69 67 65 64 62
+finger|1 2 3 1 2 1 3 2 1
+schritt|stueck|Daraus wird ein Seemannslied, das es noch gar nicht gab. Spiel es so langsam, dass der Daumen nie hetzen muss. Das G klingt am besten, wenn es genauso weich kommt wie das F davor.
+bpm|72
+r|d4(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) a(2) | g(1):.5 f(3):.5 e(2):.5 d(1):.5 e(2):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) c5(4) | h4(3) g(1) a(2):2
+schritt|stueck|Das ganze Lied mit Quinten links. Ab dem vorletzten Takt läuft die rechte Hand acht Töne am Stück nach oben, und genau dafür hast du den Daumen geübt.
+bpm|88
+r|d4(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) a(2) | g(1):.5 f(3):.5 e(2):.5 d(1):.5 e(2):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) c5(4) | h4(3) g(1) a(2):2
+r|a4(2):.5 h(3):.5 c5(4):.5 h4(3):.5 a(2) g(1) | f(3) g(1):.5 f(3):.5 e(2) c(1) | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) g(1) | f(3):.5 e(2):.5 d(1) d(1):2
+r|a4(2):.5 h(3):.5 c5(4):.5 h4(3):.5 a(2) g(1) | f(3) g(1):.5 f(3):.5 e(2) c(1) | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2):.5 h(3):.5 c5(4) | d5(5):4
+l|d3+a3(1):4 | c3+g3(1):4 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2
+l|a2+e3(1):4 | d3+a3(1):2 c3+g3(1):2 | d3+a3(1):4 | d3+a3(1):4
+l|a2+e3(1):4 | d3+a3(1):2 c3+g3(1):2 | d3+a3(1):4 | d3+a3(1):4
+
+lektion|t-spruenge|4|Weitsprung|Erst schauen, dann landen
+schritt|folge|Links springt vom tiefen G zum nächsten G und zurück, dann dasselbe vom A. Schau immer schon auf die Landestelle, solange der alte Ton noch klingt.
+ziel|43 55 43 55 45 57 45 57 43
+finger|5 1 5 1 5 1 5 1 5
+schritt|folge|Jetzt wird die Grube breiter: erst zum G, dann zum H, dann bis zum D. Der Arm fliegt in einem flachen Bogen, und der Daumen landet weich, damit oben nichts knallt.
+ziel|43 55 43 59 43 62 43 62 45 62 45 62 43
+finger|5 1 5 1 5 1 5 1 5 1 5 1 5
+schritt|stueck|Oben landen jetzt zwei Finger zugleich, 2 und 1. Gib dem tiefen Ton etwas Gewicht und tupf den Griff oben nur an, dann hüpft es von selbst.
+bpm|63
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+schritt|stueck|Fertig ist eine Polka. Rechts bleibt in einer Lage liegen, damit deine Augen links zuschauen können.
+bpm|72
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | h(3) h(3) c5(4) d(5) | a4(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2) c5(4) h4(3) a(2) | g(1):2 g(1):2
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1)
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+schritt|stueck|Jetzt springt der Bass abwechselnd noch tiefer, bis zum ganz tiefen D. Triffst du daneben, lach kurz und spring weiter, denn am Ende zählt nur, dass getanzt wird.
+bpm|84
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | h(3):.5 c5(4):.5 h4(3) c5(4) d(5) | a4(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2):.5 h(3):.5 c5(4) h4(3) a(2) | g(1):4
+r|c5(4) c(4) h4(3):2 | a(2) a(2) d5(5):2 | c5(4) c(4) h4(3) g(1) | a(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2):.5 h(3):.5 c5(4) h4(3) a(2) | g(1) g(1) g(1) -
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1)
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+l|a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1)
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) d2(5) g2(5) -
+
+lektion|t-gdur|5|G-Dur gibt Gas|Finger 4 holt sich das Fis
+schritt|folge|G-Dur geht wie C-Dur, nur wartet kurz vor dem Ziel das Fis. Finger 4 streckt sich ein Stück nach vorn zur schwarzen Taste, ohne dass die Hand sich verdreht.
+ziel|67 69 71 72 74 76 78 79
+finger|1 2 3 1 2 3 4 5
+schritt|stueck|Nur das obere Ende, als kleines Riff. Lass das Fis ein bisschen leuchten, es zieht nach oben zum G. Genau das macht den Klang so hell.
+bpm|76
+vz|1
+r|d5(2):.5 e(3):.5 fis(4) g(5) fis(4) | e(3):.5 fis(4):.5 g(5) d(2):2 | d5(2):.5 e(3):.5 fis(4) g(5) fis(4) | e(3) fis(4) g(5):2
+schritt|stueck|Jetzt fährt der Song los, von ganz unten bis übers Fis. Links liegen nur Quinten, damit du oben Zeit hast.
+bpm|88
+vz|1
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):1.5 e(3):.5 | fis(4) g(5) d(2):2 | e(3):.5 fis(4):.5 g(5) fis(4) e(3) | d(2):3 -
+r|g5(5):.5 fis(4):.5 e(3):.5 d(2):.5 c(1):1.5 h4(3):.5 | a(2) h(3) c5(1) d(2) | e(3) d(2):.5 c(1):.5 h4(3) a(2) | g(1):3 -
+l|g2+d3(1):4 | d3+a3(1):4 | c3+g3(1):4 | g2+d3(1):4 | e3+h3(1):2 a2+e3(1):2 | d3+a3(1):4 | c3+g3(1):2 d3+a3(1):2 | g2+d3(1):4
+schritt|stueck|Links läuft jetzt der Motor, in ruhigen Vierteln, immer kleiner Finger, Daumen. Ganz am Schluss saust die Leiter einmal komplett hoch, und Finger 4 trifft das Fis im Vorbeifahren.
+bpm|92
+vz|1
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):1.5 e(3):.5 | fis(4) g(5) d(2):2 | e(3):.5 fis(4):.5 g(5) fis(4) e(3) | d(2):3 -
+r|g5(5):.5 fis(4):.5 e(3):.5 d(2):.5 c(1):1.5 h4(3):.5 | a(2) h(3) c5(1) d(2) | e(3) d(2):.5 c(1):.5 h4(3) a(2) | g(1):3 -
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 fis(4) | g5(5):4
+l|g2(5) d3(1) g2(5) d3(1) | d3(5) a(1) d(5) a(1) | c3(5) g(1) c(5) g(1) | g2(5) d3(1) g2(5) d3(1)
+l|e3(5) h(1) a2(5) e3(1) | d3(5) a(1) d(5) a(1) | c3(5) g(1) d(5) a(1) | g2(5) d3(1) g2(5):2
+l|g2+d3(1):2 d3+a3(1):2 | g2+d3(1):4
+
+lektion|t-fdur|5|F-Dur tanzt|Der Daumen wartet auf Finger 4
+schritt|folge|In F-Dur sitzt das B auf der schwarzen Taste, und der Daumen mag dort nicht hin. Darum taucht er hier einen Ton später: erst nach Finger 4.
+ziel|65 67 69 70 72 74 76 77
+finger|1 2 3 4 1 2 3 4
+schritt|folge|Zurück steigt Finger 4 über den Daumen aufs B. Schau beim ersten Mal ruhig hin, danach findet er allein.
+ziel|77 76 74 72 70 69 67 65
+finger|4 3 2 1 4 3 2 1
+schritt|stueck|Langsam und sonnig, nur die rechte Hand. Lass jeden langen Ton ausklingen und spiel die Achtel etwas leichter, dann fängt es von selbst an zu wippen.
+bpm|76
+vz|-1
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) c(1) | d(2) c(1) b4(4):2 | a(3):.5 b(4):.5 c5(1) a4(3) f(1) | g(2):4
+schritt|stueck|Links kommt ein Rhythmus aus der Karibik dazu: lang, lang, kurz. In Takt 9 und 10 fegt die ganze Leiter hoch und wieder herunter.
+bpm|100
+vz|-1
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) c(1) | d(2) c(1) b4(4):2 | a(3):.5 b(4):.5 c5(1) a4(3) f(1) | g(2):3 -
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) d(2) | e(3):.5 f(4):.5 e(3) d(2) c(1) | b4(4):.5 a(3):.5 g(2) a(3) g(2) | f(1):3 -
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1):.5 d(2):.5 e(3):.5 f(4):.5 | e(3):.5 d(2):.5 c(1):.5 b4(4):.5 a(3):.5 g(2):.5 a(3):.5 g(2):.5 | f(1) c5(5) a4(3) f(1) | f(1) -:3
+l|f2(5):1.5 c3(1):1.5 f2(5) | b2(5):1.5 f3(1):1.5 b2(5) | f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5)
+l|f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5) | c(5):1.5 g(1):1.5 c(5) | f2(5):1.5 c3(1):1.5 f2(5)
+l|f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5) | f2(5):1.5 c3(1):1.5 f2(5) | f2(5) -:3
+
+lektion|t-emoll|6|Auf leisen Sohlen|Die e-Moll-Leiter schleicht
+schritt|folge|e-Moll hat nur ein Fis, und das liegt gleich unter Finger 2. Rutsch mit der ganzen Hand etwas tiefer in die Tasten hinein, dann muss sich kein Finger strecken.
+ziel|64 66 67 69 71 72 74 76
+finger|1 2 3 1 2 3 4 5
+schritt|leiser|Dieselbe Treppe hinunter, und auf jeder Stufe leiser, damit unten niemand aufwacht. Die Balken zeigen, ob du wirklich schleichst.
+ziel|76 74 72 71 69 67 66 64
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|Der Dieb tastet sich im Dunkeln vor. Bleib mit den Fingern dicht an den Tasten, dann wird es leise. Die Pausen spielst du mit, da hält er nämlich die Luft an.
+bpm|80
+vz|1
+r|e4(1):.5 fis(2):.5 g(3) -:.5 g(3):.5 a(1) | h(2):1.5 a(1):.5 g(3):.5 fis(2):.5 e(1) | e(1):.5 fis(2):.5 g(3):.5 a(1):.5 h(2) d5(4) | h4(2):3 -
+schritt|stueck|Jetzt schleicht links der Bass mit, immer 5, 2, 1, 2. In Takt 11 rennt rechts der Dieb die ganze Treppe hinunter, bleib dabei trotzdem leise.
+bpm|100
+vz|1
+r|-:4 | -:4 | e4(1):.5 fis(2):.5 g(3) -:.5 g(3):.5 a(1) | h(2):1.5 a(1):.5 g(3):.5 fis(2):.5 e(1)
+r|e4(1):.5 fis(2):.5 g(3):.5 a(1):.5 h(2) d5(4) | h4(2):3 - | c5(3) h4(2):.5 a(1):.5 c5(3) e(5) | d(4):.5 c(3):.5 h4(2) h(2) a(1)
+r|a4(1):.5 g(3):.5 fis(2) g(3) fis(2) | e(1):3 - | e5(5):.5 d(4):.5 c(3):.5 h4(2):.5 a(1):.5 g(3):.5 fis(2):.5 g(3):.5 | e4(1) - e5(5) -
+l|e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2)
+l|e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | a2(5) e3(2) g(1) e(2) | e2(5) h(2) d3(1) h2(2)
+l|h2(5) fis3(2) a(1) fis(2) | e2(5) h(2) d3(1) h2(2) | a2(5) e3(2) h2(5) fis3(2) | e2(5) - e2(5) -
+
+lektion|t-doppel|6|Doppelt hält besser|Zwei Tasten, ein Schlag
+schritt|akkord|Nur Grundton und Quinte, ohne Ton dazwischen: So greifen Rockgitarren, sie nennen es Powerchord. Der Grundton ist der, nach dem der Akkord heißt, hier A. Lass den Arm in beide Tasten zugleich fallen, statt mit den Fingern zu drücken.
+ziel|45 52
+finger|5 1
+name|A5
+schritt|stueck|Die Handform bleibt fest wie ein Kleiderbügel, der Arm schiebt sie weiter. Kommen beide Töne genau zusammen, klingt es wie eine einzige, richtig dicke Saite.
+bpm|72
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+schritt|stueck|Rechts nimmt Quarten, immer mit 1 und 4. Hör selbst hin: Klappert es, kommt ein Finger zu spät.
+bpm|80
+r|a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4):2 | g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):3 | c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4) g4+c5(4) e4+a4(4):2
+schritt|stueck|Beide Hände, volle Bühne. Erst fragt links und rechts wirft etwas dazwischen, ab Takt 9 schlagen beide zusammen zu.
+bpm|104
+r|-:4 | - a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4) | -:4 | - g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):2
+r|-:4 | - a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4) | -:4 | - g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):2
+r|c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4):1.5 a4+d5(4):.5 g4+c5(4):2 | c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4):.5 a4+d5(4):.5 a4+d5(4) h4+e5(4):2
+r|e4+a4(4) e4+a4(4):.5 e4+a4(4):.5 g4+c5(4) a4+d5(4) | e4+a4(4):4 | e4+a4(4) e4+a4(4):.5 e4+a4(4):.5 g4+c5(4) a4+d5(4) | e4+a4(4) - e4+a4(4) -
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+l|f2+c3(1):2 e2+h2(1):2 | d3+a3(1):2 c3+g3(1):2 | f2+c3(1):2 e2+h2(1):2 | d3+a3(1):2 e3+h3(1):2
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1) - a2+e3(1) -
+
+lektion|t-rollen|7|Die Hand geht auf Reisen|Ein Akkord über zwei Oktaven
+schritt|folge|Gebrochene Akkorde kennst du schon, aber da blieb die Hand bei jedem Akkord an ihrem Platz. Neu ist die Reise: Eine Hand rollt über zwei Oktaven, und der Arm trägt sie nach rechts, bis der Daumen von allein auf dem nächsten C steht.
+ziel|60 64 67 72 76 79 84 79 76 72 67 64 60
+finger|1 2 3 1 2 3 5 3 2 1 3 2 1
+schritt|legato|Jetzt ganz gebunden über die Nahtstelle vom G zum C. Lass das G liegen, bis der Arm drüben ist, und setz den Daumen ganz leicht auf. Dann hört niemand, wo die Hand umzieht.
+ziel|60 64 67 72 67 64 60
+finger|1 2 3 1 3 2 1
+schritt|stueck|Hoch auf C, herunter auf a-Moll, dann dasselbe mit F und G. Das Handgelenk schwingt mit wie ein Boot am Steg, und oben ruht es kurz aus.
+bpm|72
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+schritt|stueck|Mit Bass wird daraus Filmmusik, bei der gleich der Abspann läuft. Hör selbst, ob man den Daumen heraushört, denn am schönsten klingt es wie eine einzige lange Bewegung.
+bpm|92
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|d4(1):.5 f(2):.5 a(3):.5 d5(1):.5 f(2):.5 a(3):.5 f(2) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | c6(5):4
+l|c3(1):4 | a2(3):4 | f2(5):4 | g2(4):4 | c3(1):4 | a2(3):4 | d3(1):4 | g2(5):4 | f2(5):4 | g2(4):4 | c3(1):4 | c2(5):4

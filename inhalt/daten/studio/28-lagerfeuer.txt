@@ -1,0 +1,223 @@
+paket|Lagerfeuer|campfire|#C65A2E|96|Fröhlich|Klampfe raus, Marshmallow rein, Rauch im Auge.
+
+# Familie Stampfkreis: leise, normal, voll, Refrain. Feldweg: leise, normal, voll
+beat|Stampfkreis leise|Pop-Schlagzeug
+  36:X.......o.......X.......o.......
+  39:....x.......x.......x.......x.x.
+beat|Stampfkreis|Pop-Schlagzeug
+  36:X.....x.X.......X.....x.X..x....
+  39:....X.......X.......X.......X...
+  54:..x...x...x...x...x...x...x...x.
+beat|Stampfkreis voll|Pop-Schlagzeug
+  36:X...o...X...o...X...o...X...o.x.X...o...X...o...X...o...X..xo.x.
+  41:X.......X.......X.......X.......X.......X.......X.......X.......
+  39:....X.......X.......X.......X.......X.......X.......X.....x.X.x.
+  54:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Stampfkreis Refrain|Pop-Schlagzeug
+  49:X...............................................................
+  36:X...o..xX...o...X...o..xX...o.x.X...o..xX...o...X...o..xX..xo.x.
+  38:....o..x....o.......o..x....o..x....o..x....o.......o..x....o.oo
+  39:....X.......X.......X.......X.......X.......X.......X.......X.X.
+  54:x.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.oxx.ox
+beat|Feldweg leise|Besen-Schlagzeug
+  36:o.......o.......o.......o.......
+  38:..x...x...x...x...x...x...x.x.x.
+beat|Feldweg|Besen-Schlagzeug
+  36:X.......X.......X.......X.......
+  38:..x.X.xx..x.X.xx..x.X.xx..x.X.x.
+  42:....x.......x.......x.......x...
+beat|Feldweg voll|Pop-Schlagzeug
+  36:X.....x.X.....x.X.....x.X...x...X..x..x.X.....x.X.....x.X.x.x...
+  38:x.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.xxX.xxx.oxX.oX
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+beat|Holzkiste|Pop-Schlagzeug
+  36:X..x..X...x.X...X..x..X...x.....
+  37:....X..x....X..x....X..x..x.X.x.
+  70:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Trommel auf dem Schoß|Pop-Schlagzeug
+  64:X.....o.X..o....X.....o.X..o..o.
+  63:....X..x....X.x.....X..x....X...
+  62:..x.......x....x..x.......x..x..
+beat|Reel mit Gummistiefel|Rock-Schlagzeug
+  36:X.....X.X..x..X.X.....X.X...X...
+  38:..Xx..X...Xx..X...Xx..X...Xx.xXx
+  42:x.x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.
+beat|Marsch zum Klohaus|Orchester-Schlagzeug
+  36:X.......X.......X.......X.......
+  38:X.x.X.xxX.x.X...X.x.X.xxX.xxXxxx
+beat|Glut statt Flamme|Pop-Schlagzeug
+  36:X.........o.....X......x..o.....X.........o.....X......x..o...x.
+  37:........o...............o...............o...............o..x....
+  69:x...x...x...x...x...x...x.x.x...x...x...x...x...x...x...x.x.x.x.
+
+perk|Zwei Löffel|Pop-Schlagzeug
+  75:X.xxX.xxX.xxX.x.X.xxX.xxX.x.oxXx
+perk|Tamburin am Knie|Pop-Schlagzeug
+  54:..x.X..x..x.X.xx
+perk|Klatschen, zu früh|Pop-Schlagzeug
+  39:....X.....x.X.......X..x....X.X.
+perk|Specht am Werk|Pop-Schlagzeug
+  76:Xxxo....Xxxo........Xxxo........
+  77:......o.......o...........o...o.
+perk|Rassel aus Eicheln|Pop-Schlagzeug
+  70:X.xxo.xxX.xxo.xx
+perk|Geliehenes Waschbrett|Pop-Schlagzeug
+  73:X..xX..xX..xX.xxX..xX..xX.xxX...
+  74:..o...o...o.......o...o.........
+perk|Topf und Deckel|Pop-Schlagzeug
+  56:x.....x...x.....x.....x...x.x...
+  80:....X.......X.......X.......X...
+perk|Bongo auf Baumstumpf|Pop-Schlagzeug
+  60:X..xo..x..X.o.x.X..xo..x..X..oX.
+  61:..o...o.X....o....o...o.X......o
+perk|Fingerschnipser|Besen-Schlagzeug
+  37:....X.......X..x....X..x....X...
+
+fill|Alle Füße|Pop-Schlagzeug
+  36:X.X.X.X.XxXxX.X.
+  41:X...X...X.X.X.X.
+fill|Klatschen bis zur Eins|Pop-Schlagzeug
+  39:x...x...x.x.oXXX
+  36:X.......X.......
+fill|Holz fällt vom Stapel|Pop-Schlagzeug
+  76:Xx..............
+  50:..Xx............
+  48:....Xx..x.......
+  45:.........Xx.x...
+  41:.............XxX
+  36:X...............
+fill|Stock auf Stein|Pop-Schlagzeug
+  37:X..x..X.x.xxoxoX
+  36:X.......X.......
+fill|Tamburin fällt um|Pop-Schlagzeug
+  54:XxXxXx.x..x.....
+  36:X...........X.X.
+  39:............X.X.
+fill|Einmal ums Feuer|Rock-Schlagzeug
+  38:XxxXxxX.........
+  48:.......xXx......
+  43:..........XxXxXX
+  36:X.....X...X...X.
+fill|Kurz verschluckt|Pop-Schlagzeug
+  36:X..X............
+  39:......X.......XX
+fill|Feuer aus|Pop-Schlagzeug
+  36:X...............
+  49:X...............
+  39:X...............
+  41:X...............
+
+# Bass. Familie Stiefel: links rechts (ruhig), laufen los (treibend), tanzen (Refrain)
+bass|Stiefel links rechts|E-Bass
+  C2-4! .-4 G2-4? .-4
+bass|Stiefel laufen los|E-Bass
+  C2-2! .-2 C2-2? .-2 G2-2! .-2 E2-2? D2-2?
+bass|Stiefel tanzen|E-Bass
+  C2-2! C2-2? E2-2 G2-2! G2-2? E2-2? D2-2 B1-2? C2-2! C2-2? E2-2 G2-2! A2-2? G2-2? E2-2 D2-2?
+bass|Eimer mit Besenstiel|Gezupfte Geigen
+  C3-3! C3-1? .-2 G2-2 C3-2! .-2 G2-2 A2-2?
+bass|Kontrabass auf Kies|Gezupfte Geigen
+  C3-4! E3-4? G3-4 E3-4? C3-4! D3-4? E3-4 G2-2? B2-2? C3-4! G3-4? E3-4 G3-4? C3-4! B2-4? A2-4 G2-2? B2-2?
+bass|Cello im Schlafsack|Cello
+  C3-16? C3-8? G2-7? .-1
+bass|Tuba trägt Holz|Blasorchester
+  C2-3! .-1 G2-2 .-2 C2-3! .-1 E2-2 G2-2?
+bass|Hat heute frei|E-Bass
+  C2-10! .-6 .-12 G2-4? C2-10 .-6 C2-4! E2-4? G2-6 .-2
+bass|Daumen allein|Lagerfeuer-Gitarre
+  C3-4! G3-4? C3-4 E3-2? G3-2?
+bass|Treppe zum Hochsitz|E-Bass
+  C2-4! D2-4? E2-4 G2-4? A2-4! G2-4? E2-4 D2-4?
+bass|Synkope mit Rucksack|E-Bass
+  C2-3! C2-3 C2-2? .-2 E2-2! G2-2 E2-2?
+bass|Brummt im Moos|Cello
+  C3-4! C3-2? C3-2? C3-4 G2-2? C3-2?
+
+# Akkorde. Familie Feuer: glimmt (Fläche), brennt (Wechselbass), lodert (Schlagen). Zupfen: Daumen weiß Bescheid, Banjo rollt los
+akkorde|Feuer glimmt|Lagerfeuer-Gitarre
+  C3+G3+C4+E4+G4-14? .-2 C3+G3+C4+D4+G4-8? C3+G3+C4+E4+G4-6? .-2
+akkorde|Feuer brennt|Lagerfeuer-Gitarre
+  C3-2! E4+G4+C5-2 E4+G4+C5-1? E4+G4+C5-1? E4+G4+C5-2 G3-2! E4+G4+C5-2 E4+G4+C5-1? E4+G4+C5-1? E4+G4+C5-2
+akkorde|Feuer lodert|Lagerfeuer-Gitarre
+  C3+G3+C4+E4-4 C3+G3+C4+E4-2? C4+E4+G4-4? C4+E4+G4-2? C3+G3+C4+E4-2 C4+E4+G4-2? C3+G3+C4+E4-4 C3+G3+C4+E4-2? C4+E4+G4-2? C3+G3+C4+E4-2 C4+E4+G4-2? C3+G3+C4+D4-2? C4+E4+G4-2?
+akkorde|Daumen weiß Bescheid|Lagerfeuer-Gitarre
+  C3-2! E4-2? G3-2 C4-2? C3-2! G4-2? G3-2 C4-2? C3-2! C5-2? G3-2 E4-2? C3-2! G4-1 E4-1? G3-2 C4-2? C3-2! E4-2? G3-2 C4-1? E4-1? C3-2! C5-2? G3-2 E4-2? C3-2! G4-2? G3-2 E4-2? C3-2! D4-1 E4-1? G3-4
+akkorde|Banjo rollt los|Banjo
+  C4-1! E4-1? G4-1? C5-1! E4-1? G4-1? C4-1 G4-1? C5-1! E4-1? G4-1? C4-1! E4-1? G4-1? C5-1 G4-1?
+akkorde|Banjo hackt Holz|Banjo
+  C4-2! E4+G4+C5-1 E4+G4+C5-1? G3-2 E4+G4+C5-1 E4+G4+C5-1? C4-2! E4+G4+C5-1 E4+G4+C5-1? G3-2 E4+G4+C5-2!
+akkorde|Quetsche atmet|Akkordeon
+  E4+G4+C5-15? .-1 E4+A4+C5-8? E4+G4+C5-7? .-1
+akkorde|Quetsche tanzt|Akkordeon
+  .-4 E4+G4+C5-2! .-6 E4+G4+C5-2! .-2 .-4 E4+G4+C5-2! .-4 E4+G4+C5-1? .-1 E4+G4+C5-2! E4+G4+C5-1? .-1 .-4 E4+G4+C5-2! .-6 E4+G4+C5-2! .-2 E4+G4+C5-2! .-2 E4+G4+C5-2 .-2 E4+G4+C5-1? E4+G4+C5-1? E4+G4+C5-2! .-4
+akkorde|Ukulele im Moos|Ukulele
+  G4+C5+E5-2! .-1 G4+C5+E5-1? G4+C5+E5-2 G4+C5+E5-1? .-1 .-2 G4+C5+E5-2 G4+C5+E5-1! G4+C5+E5-1? G4+C5+E5-2?
+akkorde|Geigen wärmen sich|Streichorchester
+  C4+G4+E5-16? C4+G4+D5-16? C4+A4+C5-16? C4+G4+E5-15? .-1
+akkorde|Fiedel brummt mit|Geige
+  G4+C5-5 .-1 G4+C5-2? G4+C5-4? G4+C5-3? .-1
+akkorde|Klavier im Vorzelt|Western-Saloon
+  C3-2! E4+G4-2 G3-2 E4+G4-2 C3-2! E4+G4-2 G3-2 E4+G4-1 E4+G4-1?
+akkorde|Gitarre zählt Funken|Gitarre
+  C3-2! G3-2? C4-2 E4-2? G4-2! E4-2? C4-2 G3-2? C3-2! G3-2? D4-2 E4-2? G4-2! D4-2? C4-2 G3-2? C3-2! A3-2? C4-2 E4-2? A4-2! E4-2? C4-2 A3-2? C3-2! G3-2? B3-2 D4-2? G4-2! D4-2? B3-2 G3-2?
+akkorde|Zupfgeigen im Gras|Gezupfte Geigen
+  C4-1! .-1 G4-1? .-1 E4+C5-1! .-2 G4-1? .-1 E4-1 G4-1? .-1 E4+C5-1! .-1 G4-2?
+akkorde|Maultrommel nickt|Maultrommel
+  C4-2! C4-1 C4-1 C4-2! E4-2! C4-2! C4-1 C4-1 G4-2! E4-2
+akkorde|Aah aus dem Zelt|Chor
+  E4+G4+C5-12? D4+G4+B4-4? E4+G4+C5-14? .-2
+akkorde|Letzter Schrumm|Lagerfeuer-Gitarre
+  C3+G3+C4+E4+C5-16
+
+# Melodien über C F G C. Paare: Wer hat das Holz? / Ich bestimmt nicht, Eule fragt / Fuchs winkt ab. Refrain: Alle rücken zusammen, zweite Stimme: Hintere Reihe auch
+melodie|Wer hat das Holz?|Geige
+  G4-2 A4-2 C5-4! D5-2 E5-4 .-2 C5-2 A4-2 C5-4! A4-2 G4-4? .-2 G4-2 A4-2 D5-4! E5-2 D5-4 .-2 E5-2 D5-2 C5-8! .-4
+melodie|Ich bestimmt nicht|Geige
+  .-4 E5-2 G5-2 E5-2! D5-2? C5-4 .-4 C5-2 D5-2 C5-2! G4-2? A4-4 .-4 D5-2 E5-2 D5-2! A4-2? G4-4 C5-2 D5-2 C5-8! .-4
+melodie|Alle rücken zusammen|Akkordeon
+  E5-4! G5-4 E5-2 D5-2? C5-4 C5-4! A5-4 G5-4 .-4 D5-4! G5-4 E5-2 D5-2? G4-4 C5-12! .-4
+melodie|Hintere Reihe auch|Klarinette
+  G4-4! C5-4 G4-2 G4-2? E4-4 A4-4! C5-4 C5-4 .-4 G4-4! D5-4 A4-2 G4-2? D4-4 E4-12! .-4
+melodie|Flöte ums Zelt|Querflöte
+  .-2 G5-1 A5-1 G5-2! E5-2 D5-2 E5-2? C5-4 .-2 A5-1 G5-1 A5-2! G5-2 D5-2 C5-2? A4-4 .-2 G5-1 A5-1 G5-2! E5-2 D5-2 E5-2? G4-4 .-2 C5-1 D5-1 E5-2! D5-2 C5-6 .-2
+melodie|Mücke am Ohr|Blockflöte
+  E6-1! D6-1? E6-1 D6-1? C6-2! .-2 G5-2 C6-2! .-4 C6-1! A5-1? C6-1 A5-1? G5-2! .-2 A5-2 C6-2! .-4 D6-1! E6-1? D6-1 A5-1? G5-2! .-2 A5-2 D6-2! .-4 C6-2! G5-2? E5-2 G5-2 C6-4! .-4
+melodie|Tanz ums Brennholz|Geige
+  C5-1! D5-1? E5-1 G5-1? E5-2! D5-1? C5-1 D5-1! E5-1? D5-1 C5-1? A4-2! G4-2? A4-1! C5-1? D5-1 C5-1? A5-2! G5-1? E5-1 D5-1! C5-1? A4-1 C5-1? D5-2! C5-2? D5-1! E5-1? G5-1 A5-1? G5-2! E5-1? D5-1 G5-1! E5-1? D5-1 A4-1? G4-2! A4-2? C5-1! E5-1? G5-1 E5-1? D5-1! E5-1? D5-1 A4-1? C5-4! .-4
+melodie|Banjo sucht Anschluss|Banjo
+  C5-1! .-1 C5-1 D5-1? E5-2! G5-2? E5-1 D5-1? C5-2! .-4 A4-1! .-1 A4-1 C5-1? D5-2! C5-2? A4-1 G4-1? A4-2! .-4 G4-1! .-1 G4-1 A4-1? D5-2! E5-2? D5-1 A4-1? G4-2! .-4 C5-1! .-1 E5-1 D5-1? C5-2! G4-2? C5-4! .-4
+melodie|Eule fragt|Panflöte
+  .-4 E5-3! E5-1? G5-8 .-4 C5-3! C5-1? A5-8? .-4 D5-3! D5-1? G5-8 E5-4 D5-4? C5-6! .-2
+melodie|Fuchs winkt ab|Klarinette
+  C4-4 E4-2 G4-2? A4-4! G4-4? A4-4 C5-2 A4-2? G4-6! .-2 G4-4 A4-2 D5-2? A4-4! G4-4? E4-4 D4-4? C4-6! .-2
+melodie|Pfiff durch die Lücke|Okarina
+  E5-2! G5-2 A5-2 G5-2? .-2 E5-2 D5-2? .-2 C5-2! D5-2 A4-2 C5-2? .-2 A4-4 .-2
+melodie|Gitarre erzählt was|Lagerfeuer-Gitarre
+  C4-2! E4-2 G4-4 A4-2! G4-2? E4-4 .-4 A4-2! C5-2 A4-4 G4-4? G4-2! A4-2 D5-4 .-2 D5-2? A4-2 G4-2 E4-2! D4-2? C4-8 .-4
+melodie|Saloon ohne Tür|Western-Saloon
+  E5+G5-1! .-2 E5+G5-1 .-2 D5-2? C5-2! .-2 G4-2? A4-2 A4+C5-1! .-2 A4+C5-1 .-2 G4-2? A4-2! .-2 C5-2? D5-2 D5+G5-1! .-2 D5+G5-1 .-2 E5-2? D5-2! .-2 A4-2? G4-2 E5-1! D5-1 C5-2 .-2 G4-2? C5-4! .-4
+melodie|Summen, Mund voll|Chor
+  E4-8? G4-8 A4-8! G4-6? .-2 D4-6 E4-2? G4-8! E4-12? .-4
+melodie|Eine Runde noch|Geige
+  G5-3! A5-1 G5-2 E5-2? C5-4 E5-4? A5-3! C6-1 A5-2 G5-2? A5-4 C5-4? G5-3! A5-1 G5-2 D5-2? E5-2 D5-2 A4-2? G4-2 C5-2! E5-2 G5-4 C6-6! .-2
+melodie|Ukulele will ans Meer|Ukulele
+  G4-2! C5-2 E5-2 .-2 D5-2? C5-2 G4-2 .-2 A4-2! C5-2 D5-2 .-2 C5-2? A4-2 G4-2 .-2
+
+effekt|Knistern, gemütlich|knistern.wav
+effekt|Holz nachgelegt|holz.wav
+effekt|Funken steigen auf|funken.wav
+effekt|Streichholz an|streichholz.wav
+effekt|Alle Mann stampfen|stampfen.wav
+effekt|Applaus, na ja|klatschen.wav
+effekt|Hey ums Feuer|hey.wav
+effekt|Ho aus dem Wald|ho.wav
+effekt|Ein Schrumm|schrumm.wav
+effekt|Schrumm rückwärts|schrumm-rueck.wav
+effekt|Banjo fällt hin|banjofall.wav
+effekt|Geige rutscht ab|geigenrutscher.wav
+effekt|Quetsche holt Luft|quetsche.wav
+effekt|Eule vom Dienst|eule.wav
+effekt|Flasche angepustet|flasche.wav
+effekt|Topfdeckel|topfdeckel.wav
+
+# aufbau: 1|Streichholz an|1;1|Knistern, gemütlich|1;1|Feuer glimmt|4;3|Eule vom Dienst|1;5|Daumen weiß Bescheid|4;5|Gitarre erzählt was|4;5|Cello im Schlafsack|4;5|Rassel aus Eicheln|4;9|Stampfkreis leise|7;16|Alle Füße|1;9|Stiefel links rechts|8;9|Feuer brennt|8;9|Wer hat das Holz?|4;13|Ich bestimmt nicht|4;13|Quetsche atmet|4;17|Stampfkreis voll|7;24|Klatschen bis zur Eins|1;17|Stiefel laufen los|8;17|Feuer lodert|8;17|Banjo rollt los|8;17|Alle rücken zusammen|8;21|Hintere Reihe auch|4;25|Trommel auf dem Schoß|7;32|Stock auf Stein|1;25|Eimer mit Besenstiel|8;25|Daumen weiß Bescheid|8;25|Eule fragt|4;29|Fuchs winkt ab|4;29|Geigen wärmen sich|4;32|Funken steigen auf|1;33|Stampfkreis Refrain|7;40|Einmal ums Feuer|1;33|Stiefel tanzen|8;33|Feuer lodert|8;33|Quetsche tanzt|8;33|Zwei Löffel|7;33|Alle rücken zusammen|4;33|Hintere Reihe auch|4;37|Eine Runde noch|4;41|Reel mit Gummistiefel|3;44|Alle Füße|1;41|Stiefel laufen los|4;41|Feuer brennt|4;41|Banjo hackt Holz|4;41|Tanz ums Brennholz|4;45|Feuer aus|1;45|Letzter Schrumm|1;45|Hey ums Feuer|1;45|Knistern, gemütlich|1

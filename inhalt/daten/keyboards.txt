@@ -1,0 +1,37 @@
+# Bekannte Keyboards: Art, Muster, Tasten, tiefster Ton (- = wie bei dieser Größe üblich)
+# name: Muster im Gerätenamen (regulärer Ausdruck, Groß- und Kleinschreibung egal), die erste passende Zeile gilt. auskunft: Anfang der Antwort auf die MIDI-Geräteauskunft (Hersteller, Familie, Modell)
+# Nur Modelle, deren Tastenzahl nachgelesen ist, fast alle beim Hersteller. Eine falsche Zeile ist schlimmer als keine: Was hier fehlt, erkennt das Programm an der Zahl im Namen oder beim Spielen
+name	\bP-?121\b	73	28
+name	\bP-?1[24]5a?\b	88	21
+name	\bNP-?1[25]\b	61	36
+name	\bNP-?3[25]\b	76	28
+name	\bFP-?(10|90X)\b	88	21
+name	\bRD-?2000\b	88	21
+name	\bA-?300PRO	32	-
+name	\bA-?500PRO	49	36
+name	\bA-?800PRO	61	36
+name	\b(CN-?[23]7|CA-?49)\b	88	21
+name	\bPX-?S1100	88	21
+name	\bCT-?S1-76	76	28
+name	\bCT-?S1\b	61	36
+name	\bnanoKEY2	25	48
+name	\bMiniLab ?3\b	25	48
+name	\bKeyStep ?(Pro|37)\b	37	-
+name	\bKeyStep( ?mk ?2)?$	32	-
+name	\bMPK ?mini ?plus\b	37	48
+name	\bMPK ?225\b	25	48
+name	\bMPK ?249\b	49	36
+name	\bMPK ?261\b	61	36
+name	\bLPK ?25	25	48
+name	\bKeystation ?Mini ?32	32	-
+# Pads und Regler, keine Tasten: Sie gelten nur dann als Keyboard, wenn sonst keins da ist
+name	\b(nanoPAD|nanoKONTROL|Launchpad|Launch ?Control|MPD ?\d|LPD ?8|BeatStep|X-?Touch|FaderPort|Midi ?Fighter)	0	-
+# MIDI-Geräteauskunft
+auskunft	00 20 29 34 01	25	48
+auskunft	00 20 29 35 01	37	48
+auskunft	00 20 29 36 01	49	36
+auskunft	00 20 29 37 01	61	36
+auskunft	00 20 29 40 01	88	21
+auskunft	00 20 29 7A 00 00 00	25	48
+auskunft	00 20 29 7A 00 01 00	49	36
+auskunft	00 20 29 7A 00 02 00	61	36

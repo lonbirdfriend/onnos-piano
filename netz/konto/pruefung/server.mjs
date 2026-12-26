@@ -1,0 +1,23 @@
+// Nachgebauter Supabase-Server: Anmeldung als Attrappe, Datenbankfunktionen echt gegen eine eigene Postgres-Instanz. Dazu die Dateien aus netz/ für die Ansicht
+import http from 'http'; import fs from 'fs'; import path from 'path'; import crypto from 'crypto'; import { starte } from '../../supabase/pruefung/pg.mjs';
+export const SCHLUESSEL = 'sb_publishable_attrappe';
+export async function server({ port = 0, seite = null } = {}) {
+  const db = starte(), codes = new Map(), ausweise = new Map(), erneuerung = new Map(), post = [], log = []; const zust = { aus: false, verschluck: 0, erneuert: 0, lebt: 3600 };
+  const nutzer = mail => { const v = db.sql(`select id from auth.users where email = $m$${mail}$m$`); return v || db.konto(mail, zust.alter ?? 5); }, neu = konto => { const a = crypto.randomUUID(), r = crypto.randomUUID(); ausweise.set(a, { konto, bis: Date.now() + zust.lebt * 1000 }); erneuerung.set(r, konto); return { access_token: a, refresh_token: r, expires_in: zust.lebt, user: { id: konto, email: db.sql(`select email from auth.users where id = '${konto}'`) } }; };
+  const s = http.createServer(async (q, a) => {
+    const u = new URL(q.url, 'http://x'); let t = ''; for await (const x of q) t += x; const kopf = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization,apikey,content-type', 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }, sag = (n, j) => { a.writeHead(n, kopf); a.end(j === undefined ? '' : JSON.stringify(j)); };
+    if (q.method === 'OPTIONS') return sag(204); if (zust.aus && /^\/(auth|rest)\//.test(u.pathname)) return q.socket.destroy(); log.push({ weg: q.url, kopf: q.headers, inhalt: t });
+    try {
+      if (/^\/(auth|rest)\//.test(u.pathname) && q.headers.apikey !== SCHLUESSEL && u.pathname !== '/auth/v1/authorize') return sag(401, { message: 'No API key' }); const j = t ? JSON.parse(t) : {}, bearer = (q.headers.authorization || '').replace('Bearer ', '');
+      if (u.pathname === '/auth/v1/authorize') { const c = crypto.randomUUID(), z = new URL(u.searchParams.get('redirect_to')); codes.set(c, { mail: u.searchParams.get('provider') + '@attrappe.test', probe: u.searchParams.get('code_challenge') }); z.searchParams.set('code', c); a.writeHead(302, { Location: z.href }); return a.end(); }
+      if (u.pathname === '/auth/v1/otp') { const c = crypto.randomUUID(), code = String(crypto.randomInt(100000, 999999)), z = new URL(u.searchParams.get('redirect_to')); z.searchParams.set('code', c); codes.set(c, { mail: j.email, probe: j.code_challenge }); post.push({ mail: j.email, code, link: z.href }); return sag(200, {}); }
+      if (u.pathname === '/auth/v1/verify') { const p = post.findLast(p => p.mail === j.email && p.code === j.token); if (!p) return sag(403, { error_code: 'otp_expired', msg: 'Token has expired or is invalid' }); p.code = null; return sag(200, neu(nutzer(j.email))); }
+      if (u.pathname === '/auth/v1/token') { if (u.searchParams.get('grant_type') === 'pkce') { const c = codes.get(j.auth_code); codes.delete(j.auth_code); if (!c) return sag(404, { error_code: 'flow_state_not_found' }); if (crypto.createHash('sha256').update(j.code_verifier).digest('base64url') !== c.probe) return sag(400, { error_code: 'bad_code_verifier' }); return sag(200, neu(nutzer(c.mail))); }
+        zust.erneuert++; const k = erneuerung.get(j.refresh_token); erneuerung.delete(j.refresh_token); return k ? sag(200, neu(k)) : sag(400, { error_code: 'refresh_token_not_found' }); }
+      if (u.pathname === '/auth/v1/logout') { ausweise.delete(bearer); return sag(204); }
+      const r = /^\/rest\/v1\/rpc\/([a-z_]+)$/.exec(u.pathname); if (r) { let wer = null; if (bearer) { const x = ausweise.get(bearer); if (!x || x.bis < Date.now()) return sag(401, { code: 'PGRST301', message: 'JWT expired' }); wer = x.konto; }
+        let erg; try { erg = db.ruf(r[1], j, wer, { 'x-forwarded-for': q.socket.remoteAddress }); } catch (e) { return /permission denied/.test(e.message) ? sag(401, { code: '42501', message: e.kurz }) : sag(400, { code: /^[a-z_]{3,40}$/.test(e.kurz || '') ? 'P0001' : '42000', message: e.kurz }); } if (zust.verschluck > 0 && r[1] === 'stand_speichern') { zust.verschluck--; return q.socket.destroy(); } return sag(200, erg); }
+      if (seite) return seite(q, a, u, t); sag(404, {}); } catch (e) { console.error('Attrappe', e.message); sag(500, {}); } });
+  await new Promise(g => s.listen(port, '127.0.0.1', g)); const p = s.address().port;
+  return { db, post, log, zust, ausweise, nutzer, port: p, adresse: 'http://127.0.0.1:' + p, ende() { s.closeAllConnections(); s.close(); db.ende(); } };
+}

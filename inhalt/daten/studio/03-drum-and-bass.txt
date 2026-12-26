@@ -1,0 +1,311 @@
+paket|Drum and Bass|rocket-flight|#2FD6A3|174|Heimweh|Schnelle Trommeln, langsame Wolken. Renn und träum.
+
+# Familie Sprinter: von leise bis Refrain
+beat|Sprinter leise|Roboter-Schlagzeug
+  36:X.........X.....
+  37:....x.......x...
+  42:x.x.x.x.x.x.x.x.
+beat|Sprinter|Pop-Schlagzeug
+  36:X.........X.....X.........X.....
+  38:....X.......X.......X.......X..x
+  42:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.oo
+beat|Sprinter voll|Pop-Schlagzeug
+  36:X.x.......X.....X.x......xX.....
+  38:....X..x.x..X..x....X..x.x..X.xx
+  42:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  46:..............o...............o.
+  54:..x...x...x...x...x...x...x...x.
+beat|Sprinter Refrain|Rock-Schlagzeug
+  49:X...............................................................
+  36:X.X.......X.....X.X.......X...x.X.X.......X.....X.X......XX...X.
+  38:....X..x.x..X..x....X..x.x..X.xx....X..x.x..X..x....X.xx.x..X.Xo
+  51:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+  54:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+# Familie Stolperkante: zerhackter Schlagzeugbeat
+beat|Stolperkante leise|Pop-Schlagzeug
+  36:X.X.......X.....
+  38:....o..x.x......
+  42:x.x.x.x.x.x.x.x.
+beat|Stolperkante|Pop-Schlagzeug
+  36:X.X.......XX....X.X.......X.....
+  38:....X..x.x..X..x....X..x.x....X.
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x...x.
+  46:............................o...
+beat|Stolperkante voll|Rock-Schlagzeug
+  36:X.X...x..XX...x.X.X......XX.X...
+  38:....X..x.x.xX..x....X.xx.x..x.Xo
+  51:x.x.o.x.x.x.o.x.x.x.o.x.x.x.o.x.
+  42:.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x
+beat|Halbe Kraft|Roboter-Schlagzeug
+  36:X.............x.X..X............
+  38:........X...............X......x
+  42:x.x.xxx.x.x.x.xxx.x.xxx.x.x.xxxx
+  46:.......o...............o........
+
+perk|Regenrinne|Pop-Schlagzeug
+  70:xxXxxxXxxxXxxxXxxxXxxxXxxxXxxxXx
+  81:..........x...............x...x.
+perk|Rasselbande|Pop-Schlagzeug
+  54:x.Xxx.Xxx.XxxxXx
+  69:.x...x...x...x..
+perk|Bongoflitzer|Pop-Schlagzeug
+  60:X.xx..X.x..x..X.X.xx..X.x.X.x.xx
+  61:.x..X..x.X..x..x.x..X..x.x.X....
+perk|Holzwurm|Roboter-Schlagzeug
+  76:X..X..X.....X...X..X..X.....X.X.
+  77:.....x..x..x.........x..x..x....
+perk|Schienenstoß|Roboter-Schlagzeug
+  37:X..x..x.X..x..x.
+  44:..x.x.....x.x.x.
+perk|Weite Kuhglocke|Pop-Schlagzeug
+  56:X.....x.........X.....x...x.....
+  51:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+
+fill|Vollbremsung|Pop-Schlagzeug
+  36:X.X.............
+  38:....X..X..X.....
+  49:..........X.....
+fill|Trommelfell|Pop-Schlagzeug
+  36:X.......X.....X.
+  38:xoXxoXxoXxoXXoXX
+fill|Treppensturz|Rock-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  38:X..x.x..X..x.x..XxXx............
+  48:....................XxXx........
+  45:........................XxXx....
+  41:............................XXXX
+fill|Anlauf zum Sprung|Roboter-Schlagzeug
+  36:X.......X.......X...X...........
+  38:x...x...x...x...x.x.o.o.ooooXXXX
+fill|Bogenlampe|Pop-Schlagzeug
+  49:X...............
+  36:X...............
+  38:X...............
+
+# Familie Unterwelt: Bass
+bass|Unterwelt ruhig|Synth-Bass
+  C2-10! .-2 G2-4?
+bass|Unterwelt treibend|Synth-Bass
+  C2-4! .-2 C2-2 .-2 C2-2! E2-2 G2-2 C2-4! .-2 C2-2 .-2 G2-2! E2-2 C2-2?
+bass|Unterwelt Refrain|Synth-Bass
+  C2-3! C3-1 .-2 C2-2 G2-3! .-1 E2-2 G2-2 C2-3! C3-1 .-2 C2-2 B2-3! .-1 G2-2 E2-2
+bass|Brummkreisel|Kobolde
+  C3-6! .-2 C3-6 E3-2 C3-6! .-2 G3-4 E3-4
+bass|Kontraständchen|E-Bass
+  C2-3! .-1 C2-2? E2-2 .-2 C2-2! .-2 E2-2 C2-3! .-1 C2-2? E2-2 F2-2! E2-2 C2-2 .-2
+bass|Halt und los|Synth-Bass
+  C2-2! C2-1? .-3 C2-2! .-4 C3-2! .-2 C2-2! C2-1? .-3 C2-2! .-2 G2-2 B2-2! G2-2
+bass|Ausrollen|Synth-Bass
+  C2-3! .-1 G2-3 .-1 C2-8!
+
+# Familie Wolkenbahn: Akkorde mit Septimen (keine Nonen, weil Em in der Stimmung steckt)
+akkorde|Wolkenbahn Fläche|Himmelschor
+  C4+G4+B4+E5-16? E4+G4+B4+C5-16?
+akkorde|Wolkenbahn Rhythmus|80er E-Piano
+  C4+E4+G4+B4-3! .-3 C4+E4+G4+B4-2 .-2 C4+E4+G4+B4-2! .-1 C4+E4+G4+B4-3? E4+G4+B4+C5-3! .-3 E4+G4+B4+C5-2 .-2 E4+G4+B4+C5-2! .-1 C4+E4+G4+B4-3?
+akkorde|Wolkenbahn Refrain|Synth-Bläser
+  C4+G4+B4+E5-6! .-2 C4+G4+B4+E5-3! .-1 C4+G4+B4+E5-4 C4+G4+B4+E5-6! .-2 C4+G4+B4+E5-3! .-1 E4+G4+B4+C5-4
+akkorde|Harfenregen|Harfe
+  C4-2! G4-2 B4-2 E5-2! B4-2 G4-2 E4-2? G4-2
+akkorde|Zugfenster|Klavier
+  C4-2! G4-1? B4-1 E5-2! B4-1? G4-1 C4-2 G4-1? B4-1 E5-2! C5-1 G4-1?
+akkorde|Traumteppich|Traumwelt
+  C4+G4-8? E4+B4-8? C4+G4-8? G4+C5-8?
+akkorde|Kurzwelle|Weltraum
+  .-4 C4+E4+G4+B4-1! .-1 C4+E4+G4+B4-1? .-3 C4+E4+G4+B4-1! .-1 C4+E4+G4+B4-1? .-3
+akkorde|Streicherwelle|Streichorchester
+  C4+E4+G4-12 E4+G4+B4-4! C4+G4+C5-8 E4+G4+B4-8!
+akkorde|Heimkommen|80er E-Piano
+  C3+G3-2! C4+E4-2 G4-2 B4+E5-10!
+
+# Stimmung F G Em Am
+melodie|Regentram Frage|Panflöte
+  A4-4 C5-4! .-2 C5-2? D5-2 E5-2 B4-4 D5-4! .-2 D5-2? G5-4!
+melodie|Regentram Antwort|Panflöte
+  G5-4! E5-4 .-2 D5-2? B4-4 C5-4! B4-2 A4-6 .-4
+melodie|Regentram Refrain|Weltraum
+  C6-6! A5-2 .-2 G5-2 A5-4 B5-6! G5-2 .-2 A5-2 B5-4 B5-6! G5-2 .-2 E5-2 G5-4 A5-8! .-2 E5-2 G5-2 A5-2
+melodie|Glühwürmchen Frage|Kalimba
+  C5-3! A4-3 C5-2 F5-4! E5-4 D5-3! B4-3 D5-2 G5-6! .-2
+melodie|Glühwürmchen Antwort|Kalimba
+  B5-3! G5-3 E5-2 D5-4! E5-4 C5-3! E5-3 A5-2 G5-2! E5-2 .-4
+melodie|Pfützenspringer|Xylophon
+  E5-2! .-1 A5-1 G5-2 .-2 D5-2! .-1 G5-1 E5-2 .-2 E5-2! .-1 A5-1 G5-2 .-2 A5-1 G5-1 E5-2 D5-2! .-2
+melodie|Nebelmorgen|Querflöte
+  A5-10 G5-2? F5-4 G5-12 D5-4? E5-10 G5-2? B5-4 A5-12 .-4
+melodie|Letzter Tropfen|Kalimba
+  E5-2! C5-2 B4-2 E5-2 A4-8!
+
+effekt|Startbahn|anlauf-rauschen.wav
+effekt|Heulboje|anlauf-sirene.wav
+effekt|Bremsspur|abfahrt.wav
+effekt|Knurrhahn|knurrbass.wav
+effekt|Erdrutsch|tiefschlag.wav
+effekt|Becken rückwärts|rueckwaertsbecken.wav
+effekt|Doppellaser|laser.wav
+effekt|Alarm im Keller|dub-sirene.wav
+effekt|Stolper-Hey|zerhackte-stimme.wav|4
+effekt|Kleiner Amboss|amboss.wav
+effekt|Kratzfuß|scratch.wav
+
+# Familie Gegenwind: rollender Beat mit Geistertönen, von leise bis Refrain
+beat|Gegenwind leise|Besen-Schlagzeug
+  36:X.........x.....
+  38:....o..x.x..o...
+  51:x.xxx.xxx.xxx.xx
+beat|Gegenwind|Pop-Schlagzeug
+  36:X.......x.X.....X..x......X.....
+  38:....X..x.x..X..x....X.x..x..X.x.
+  51:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.
+  44:....x.......x.......x.......x...
+beat|Gegenwind voll|Rock-Schlagzeug
+  36:X.x.....x.X..x..X..x....x.X.x...
+  38:....X.xx.x..X.xx....X.xx.xx.X.xX
+  42:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxx
+  51:....o.......o..o....o.......o..o
+  54:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Gegenwind Refrain|Pop-Schlagzeug
+  49:X...............................X...............................
+  36:X.x.......X..x..X..x......X.x...X.x.......X..x..X..x....X.X.X.x.
+  38:....X..x.x..X..x....X.x..x..X.xx....X..x.x..X..x....X.xx.X.xX.XX
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+# Familie Halbmond: halbes Tempo, viel Luft
+beat|Halbmond leise|Roboter-Schlagzeug
+  36:X...............X.....x.........
+  37:........X...............X.......
+  42:x...x.x.x...x.xxx...x.x.x...x.xx
+beat|Halbmond|Pop-Schlagzeug
+  36:X.....x.........X.....x...X.....
+  38:........X......x........X..x.x..
+  42:x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.
+  70:..x...x...x...x...x...x...x...x.
+beat|Halbmond voll|Rock-Schlagzeug
+  36:X..X..x...X.....X..X..x...X..XX.
+  38:........X..x.x.x........X..x.xXX
+  51:X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.
+  45:............x...............x.x.
+beat|Vier auf den Boden|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....X.......X.......X.......X..x
+  46:..o...o...o...o...o...o...o...o.
+  42:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  37:..x..x....x..x....x..x....x.xx.x
+perk|Kieselsteine|Pop-Schlagzeug
+  70:X.xxX.xxX.xxX.xxX.xxX.xxX.xxXxXx
+  75:...x......x........x......x..x..
+perk|Dschungel im Topf|Pop-Schlagzeug
+  63:X..x.xX...X.x...X..x.xX...X.xxX.
+  64:..x.X...xx...xX...x.X...xx......
+  62:.x.....x...x...x.x.....x...x...x
+perk|Laternenpfahl|Roboter-Schlagzeug
+  56:..x...x....x..x.................
+  81:X...................x.......x...
+perk|Tomgalopp|Pop-Schlagzeug
+  45:X..x............X..x........x.x.
+  41:......X..x............X..x......
+  48:............X.x.................
+perk|Handgepäck|Disco-Maschine
+  39:....X.......X..x....X..x....X...
+  69:..xX..xX..xX..xX..xX..xX..xX..xX
+fill|Kurz stolpern|Pop-Schlagzeug
+  36:X.X...X.X.......
+  38:....X..X..X.X.XX
+  42:x.x.x.x.x.x.....
+fill|Beckenrand|Rock-Schlagzeug
+  36:X..X..X...X.....
+  49:X..X..X.........
+  38:..........X.XXXX
+fill|Doppelter Salto|Pop-Schlagzeug
+  36:X.X.......X.....X.....X...X.....
+  38:....X..x.x..X.xxxXxxXxxXxxXxXXXX
+  48:..................x..x..x..x....
+fill|Stille mit Snare|Pop-Schlagzeug
+  36:X...............
+  38:............X.XX
+  46:X...............
+# Bass
+bass|Tiefflug|Synth-Bass
+  C2-6! C2-2? .-2 G2-2 C2-4! C2-6! C2-2? .-2 E2-2 G2-4!
+bass|Gummistiefel|Synth-Bass
+  C2-1! .-1 C2-1 .-3 G2-1! .-1 C2-2 .-2 E2-1! .-1 G2-2 C2-1! .-1 C2-1 .-3 G2-1! .-1 C3-2 .-2 B2-1! .-1 G2-2
+bass|Bodennebel|Synth-Bass
+  C2-16! C2-12! G2-4 C2-16! C2-8! G2-4 E2-4
+bass|Quietscheente|Weltraum
+  C3-3! .-1 C3-1? .-1 G2-3! .-1 C3-2 E3-2! .-2 C3-3! .-1 C3-1? .-1 G2-3! .-3 B2-2! G2-2
+bass|Spaziergang im Regen|E-Bass
+  C2-4! E2-4 G2-4 E2-4? C2-4! D2-2 E2-2 F2-4! E2-2 D2-2
+# Akkorde
+akkorde|Hochhausdach Fläche|Streichorchester
+  C4+G4+C5-16? C4+G4+E5-16? C4+G4+C5-16? C4+G4+B4-16?
+akkorde|Hochhausdach Schlag|Klavier
+  C4+E4+G4+B4-2! .-8 C4+E4+G4+B4-2? .-4 C4+E4+G4+B4-2! .-4 C4+E4+G4+B4-2? .-2 E4+G4+C5-4! .-2
+akkorde|Hochhausdach Refrain|Himmelschor
+  E4+G4+C5-6! E4+G4+B4-2 E4+G4+C5-8 G4+C5+E5-6! G4+B4+E5-2 G4+C5+E5-8 E4+G4+C5-6! E4+G4+B4-2 E4+G4+C5-8 G4+B4+E5-8! E4+G4+B4-8
+akkorde|Sanduhr|Kalimba
+  G5-1! .-1 E5-1 C5-1? .-1 G4-1 C5-1! .-1 E5-1 .-1 C5-1? G4-1 E4-1! .-1 G4-1 C5-1?
+akkorde|Gitarre in Eile|E-Gitarre
+  C4+E4+G4-1! C4+E4+G4-1? .-1 C4+E4+G4-1 .-2 E4+G4+C5-1! .-1 .-2 E4+G4+C5-1! E4+G4+C5-1? .-2 C4+E4+G4-1! .-1
+akkorde|Glöckchen im Tunnel|Glockenspiel
+  C5-4! .-2 G4-2 E5-4! .-4 B4-4! .-2 G4-2 C5-4! .-4
+# Melodien über F G Em Am
+melodie|Papierflieger Frage|Querflöte
+  C5-2! .-2 A4-2 C5-2 E5-6! .-2 D5-2! .-2 B4-2 D5-2 G5-6! .-2
+melodie|Papierflieger Antwort|Querflöte
+  G5-2! .-2 E5-2 D5-2 B4-6! .-2 C5-2! .-2 D5-2 E5-2 A4-6! .-2
+melodie|Papierflieger Lied|Streichorchester
+  A5-8! G5-4 E5-4 D5-8! B4-4 D5-4 E5-8! D5-4 B4-4 C5-6! D5-2 E5-8
+melodie|Funkloch|Videospiel
+  A5-1! .-1 E5-1 .-1 .-4 C5-1! .-1 E5-1 .-1 .-4 B5-1! .-1 G5-1 .-1 .-4 D5-1! .-1 G5-1 .-1 G5-1? .-3
+melodie|Schlafender Riese|Cello
+  A3-12! C4-4 B3-8! D4-8 G4-10! E4-2 D4-2 B3-2 A3-12! .-4
+melodie|Kaugummi am Schuh|Synth-Bläser
+  E5-3! E5-3 D5-2 C5-2 .-6 D5-3! D5-3 E5-2 G5-2 .-6 E5-3! E5-3 D5-2 B4-2 .-6 A4-2! C5-2 D5-2 E5-6! .-4
+melodie|Wetterhahn|Panflöte
+  E5-1! G5-1 A5-4! .-2 G5-2 E5-2 D5-2 .-2 E5-1! G5-1 D5-4! .-2 B4-2 D5-2 G4-2 .-2
+effekt|Keller gähnt|keller-gaehnt.wav
+effekt|Trommel rückwärts|trommel-rueckwaerts.wav
+effekt|Chor hinterm Berg|ferner-chor.wav
+effekt|Klavier im Nebel|klavier-im-nebel.wav
+effekt|Snare-Salve|snare-anlauf.wav|8
+effekt|Wackelkontakt|wackelkontakt.wav
+effekt|Düsenjäger|duesenjaeger.wav
+effekt|Tropfsteinhöhle|tropfstein.wav
+effekt|Jaa aus dem Off|jaa.wav
+effekt|Reißverschluss|reissverschluss.wav
+
+effekt|Strandläufer|strandlaeufer.wav|7
+effekt|Strandläufer mit Krach|strandlaeufer-krach.wav|7
+effekt|Priel im Galopp|wattlaeufer.wav|3.5
+effekt|Pommes geklaut|pommes-geklaut.wav|3.5
+effekt|Schnabel klappert|schnabel-klappert.wav|3.5
+effekt|Kutter kippt|kutter-kippt.wav|3.5
+effekt|Nebelhorn Schluckauf|nebelhorn-schluckauf.wav|3.5
+effekt|Quallentanz|quallen-tanz.wav|3.5
+effekt|Ganze Kombüse|ganze-kombuese.wav|3.5
+effekt|Taue los|taue-los.wav|3.5
+effekt|Möwe im Mixer|naehnadel.wav|3.5
+effekt|Drei gegen Sieben|drei-gegen-sieben.wav|3.5
+effekt|Alles rückwärts|ebbe.wav|3.5
+effekt|Hafentreppe hoch|trommel-treppe.wav|3.5
+effekt|Hafentreppe runter|trommel-runter.wav|3.5
+effekt|Doppelt so eilig|doppelt-eilig.wav|3.5
+effekt|Snare an Deck|snare-an-deck.wav
+effekt|Tritt an Deck|tritt-an-deck.wav
+effekt|Becken an Deck|becken-an-deck.wav
+effekt|Snare tuschelt|ghost-an-deck.wav
+effekt|Gezupft: Zehen nass|g-zupf-1.wav|7
+effekt|Gezupft: Knie nass|g-zupf-2.wav|7
+effekt|Gezupft: Bauch nass|g-zupf-3.wav|7
+effekt|Gezupft: Alles nass|g-zupf-4.wav|7
+effekt|Gestrichen: Ausguck|g-strich-1.wav|7
+effekt|Gestrichen: Wind|g-strich-2.wav|7
+effekt|Gestrichen: Welle|g-strich-3.wav|7
+effekt|Gestrichen: Ufer|g-strich-4.wav|7
+effekt|Ruck am Tau in a|g-ruck-a.wav
+effekt|Ruck am Tau in E|g-ruck-e.wav
+effekt|Zittern im Wind|g-zittern.wav|7
+effekt|Kellertreppe brummt|kellerbass.wav
+
+# aufbau: 1|Wolkenbahn Fläche|4; 1|Harfenregen|4; 1|Regenrinne|4; 3|Unterwelt ruhig|2; 4|Becken rückwärts|1; 5|Sprinter|7; 5|Unterwelt treibend|8; 5|Zugfenster|4; 5|Regentram Frage|2; 7|Regentram Antwort|2; 9|Wolkenbahn Rhythmus|4; 9|Regentram Frage|2; 9|Rasselbande|3; 11|Regentram Antwort|2; 12|Trommelfell|1; 13|Sprinter Refrain|7; 13|Unterwelt Refrain|8; 13|Wolkenbahn Refrain|8; 13|Regentram Refrain|8; 13|Rasselbande|7; 20|Vollbremsung|1; 21|Halbe Kraft|2; 21|Traumteppich|4; 21|Glühwürmchen Frage|2; 23|Unterwelt ruhig|2; 23|Glühwürmchen Antwort|2; 23|Anlauf zum Sprung|2; 23|Heulboje|2; 25|Sprinter Refrain|7; 25|Unterwelt Refrain|7; 25|Wolkenbahn Refrain|7; 25|Regentram Refrain|4; 25|Harfenregen|7; 25|Kleiner Amboss|1; 29|Regentram Refrain|3; 32|Bogenlampe|1; 32|Ausrollen|1; 32|Heimkommen|1; 32|Letzter Tropfen|1

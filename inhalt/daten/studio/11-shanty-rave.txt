@@ -1,0 +1,273 @@
+paket|Shanty-Rave|rettungsring|#2D8FE3|138|Feierlich|Der Kutter hat jetzt Subwoofer. Wat mutt, dat mutt.
+
+# Familie: Ebbe im Club (karg), Gummistiefel (normal), Deichbruch (voll)
+beat|Ebbe im Club|Disco-Maschine
+  36:X...X...X...X...
+  42:..x...x...x...x.
+beat|Gummistiefel|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  39:....X.......X.......X.......X.x.
+  54:..x...x...x...x...x...x...x..xx.
+beat|Dieselmotor|Disco-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  46:..o...o...o...o...o...o...o...o.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  38:....X.......X.......X.......X...
+beat|Decksplanken|Pop-Schlagzeug
+  36:X.......X.......X.......X..x....
+  41:X..x....X..x..x.X..x....X..x....
+  38:....X.......X.......X.......X.xx
+  54:....o.......o.......o.......o...
+beat|Windstärke neun|Rock-Schlagzeug
+  36:X..x......X.....X..x......X..x..
+  38:....X..x.x..X.......X..x.x..X.xx
+  42:o.o.o.o.o.o.o.o.o.o.o.o.o.o.o...
+  46:..............................o.
+beat|Kaffee an Land|Hip-Hop-Maschine
+  36:X.........x.....X......x..x.....
+  39:........X...............X.......
+  42:x...x...x...x.x.x...x...x.x.xxxx
+beat|Polka mit Blaulicht|Pop-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  38:..X...X...X...X...X...X...X..xXx
+  42:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Deichbruch|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X..xX...X...X...X...X...X...X...X.X.
+  39:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  38:....X..x....X.......X..x....X..x....X..x....X..x....X..x....X.xx
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+
+perk|Holzbein|Pop-Schlagzeug
+  76:X..x..X...x.X...X..x..X...x.X.x.
+  77:..............o.....o.......o...
+perk|Schiffsglocke|Pop-Schlagzeug
+  67:X.o.....X.o.....X.o.....X.......
+perk|Löffel aus der Kombüse|Pop-Schlagzeug
+  85:X.xxX.xxX.xxXxxx
+perk|Möwe hat Meinung|Pop-Schlagzeug
+  78:X.....x.....X.x.....X.....x.....
+  79:...o.....o........o....o......oo
+perk|Kettenrasseln|Pop-Schlagzeug
+  54:x.xXx.xXx.xXx.xX
+
+fill|Welle kommt|Disco-Maschine
+  36:X...X...X...X...X.X.X.X.XXXX....
+  38:x...x...x...x...x.x.o.o.ooXXXXXX
+fill|Kiste über Bord|Pop-Schlagzeug
+  36:X...X...X...X...
+  50:XxX.............
+  47:....XxX.........
+  45:........XxX.....
+  41:............XxXX
+fill|Alle an die Reling|Disco-Maschine
+  36:X...X...........
+  39:X...X...X.X.XXX.
+fill|Motor stottert|Disco-Maschine
+  36:X...X..X.X.X....
+  39:....X.......X...
+  42:x.xx............
+  46:..............o.
+fill|Leinen fest|Pop-Schlagzeug
+  36:X...X...X.......
+  38:X...X...X.......
+  49:X...X...X.......
+
+# Bass. Ruhig: Tiefgang. Treibend: Offbeat an Bord, Schiffsschraube
+bass|Offbeat an Bord|Synth-Bass
+  .-2 C2-2! .-2 C2-2 .-2 C2-2! .-2 C2-2
+bass|Schiffsschraube|Synth-Bass
+  .-1 C2-1 C2-1! C2-1? .-1 C2-1 C2-1! C2-1? .-1 C2-1 C2-1! C2-1? .-1 G1-1 C2-1! E2-1
+bass|Tuba tanzt mit|Blasorchester
+  C2-2! .-2 G1-2 .-2 C2-2! .-2 G1-2 B1-2?
+bass|Tiefgang|Synth-Bass
+  C2-14! .-2 C2-6! G1-6 C2-3 .-1
+bass|Seemannsgang|E-Bass
+  C2-3! C2-1? E2-3 E2-1? G2-3! E2-1? D2-2 B1-2
+bass|Oktavhopser|Synth-Bass
+  C2-2! C3-1! C2-1? C2-2 C3-1! C2-1? C2-2! C3-1! C2-1? G2-2 C3-2!
+bass|Schwerer Seegang|Synth-Bass
+  C2-3! C2-3! C2-2 .-2 G1-2! A1-2 B1-2 C2-3! C2-3! C2-2 .-2 E2-2! D2-2 B1-2
+
+# Akkorde. Fläche: Horizont. Rhythmus: Quetsche auf Strom, Blitzlicht
+akkorde|Quetsche auf Strom|Akkordeon
+  .-2 E4+G4+C5-2! .-2 E4+G4+C5-2 .-2 E4+G4+C5-2! .-2 E4+G4+C5-1! E4+G4+C5-1?
+akkorde|Blitzlicht|Synth-Bläser
+  G4+C5+E5-2! .-1 G4+C5+E5-2? .-1 G4+C5+E5-2! .-2 G4+C5+E5-2? .-1 G4+C5+E5-2 .-1
+akkorde|Horizont|Himmelschor
+  C4+E4+G4-16? E4+G4+C5-16?
+akkorde|Schunkeln für Profis|Akkordeon
+  C4+E4+G4-6 C4+E4+G4-2? E4+G4+C5-6 C4+E4+G4-2?
+akkorde|Banjo im Laufrad|Banjo
+  C4-1! E4-1 G4-1 C5-1! E4-1 G4-1 C5-1! E4-1 G4-1 C5-1! G4-1 E4-1 C4-1! E4-1 G4-1 C5-1!
+akkorde|Dauerton mit Karo|Dudelsack
+  C3+G3-16
+akkorde|Neonfisch|Weltraum
+  C5-1! .-1 G4-1 C5-1! .-1 E5-1 G4-1 .-1 C5-1! .-1 G4-1 E5-1! .-1 C5-1 G5-1! .-1
+akkorde|Maultrommelmotor|Maultrommel
+  C3-1! C3-1? .-1 C3-1 C3-1! .-1 G2-1! .-1 C3-1! C3-1? .-1 C3-1 G2-1! .-1 C3-2
+akkorde|Kutter liegt fest|Akkordeon
+  C3+G3+E4+C5-12? .-4
+
+# Melodien über C Am F G. Paar: Käpt'n ruft / Mannschaft mault. Refrain: Hoch die Brause, als Rave: Leuchtturm dreht durch
+melodie|Käpt'n ruft|Akkordeon
+  G4-2 G4-2 C5-4! E5-2 D5-2 C5-3 .-1 A4-2 A4-2 C5-4! E5-2 D5-2 C5-3 .-1 A4-2 C5-2 F5-4! E5-2 D5-2 C5-3 .-1 B4-2 C5-2 D5-7! .-5
+melodie|Mannschaft mault|Chor
+  E5-4! E5-2 D5-2 C5-4 G4-3 .-1 C5-4! C5-2 B4-2 A4-4 E4-3 .-1 F4-2 A4-2 C5-4! D5-2 C5-2 A4-3 .-1 G4-2 B4-2 D5-2! B4-2 G4-6! .-2
+melodie|Hoch die Brause|Blasorchester
+  C5-3! C5-1 E5-4! G5-4! E5-3 .-1 A5-3! G5-1 E5-4 C5-4! E5-3 .-1 F5-3! F5-1 A5-4! G5-2 F5-2 C5-3 .-1 D5-3! E5-1 D5-2 B4-2 G4-6! .-2
+melodie|Leuchtturm dreht durch|Synth-Bläser
+  C5-2! .-1 C5-1 E5-2! .-1 E5-1 G5-2! E5-2 C5-2 G4-2 C5-2! .-1 C5-1 E5-2! .-1 E5-1 A5-2! E5-2 C5-2 A4-2 C5-2! .-1 C5-1 F5-2! .-1 F5-1 A5-2! F5-2 C5-2 A4-2 D5-2! .-1 D5-1 G5-2! .-1 G5-1 B5-2! G5-2 D5-4
+melodie|Reel im Fischladen|Geige
+  C5-1! D5-1 E5-1 G5-1 E5-1! D5-1 C5-1 G4-1 C5-1! D5-1 E5-1 G5-1 E5-2! C5-2 C5-1! D5-1 E5-1 A5-1 E5-1! D5-1 C5-1 A4-1 C5-1! D5-1 E5-1 A5-1 E5-2! C5-2 C5-1! D5-1 F5-1 A5-1 F5-1! D5-1 C5-1 A4-1 C5-1! D5-1 F5-1 A5-1 F5-2! C5-2 D5-1! E5-1 G5-1 B5-1 G5-1! E5-1 D5-1 B4-1 D5-2! B4-2 G4-4!
+melodie|Möwe klaut Pommes|Panflöte
+  G5-1 .-1 G5-1 E5-1 .-2 C5-2! E5-2 G5-2! .-4 A5-1 .-1 A5-1 E5-1 .-2 C5-2! E5-2 A5-2! .-4 A5-1 .-1 A5-1 F5-1 .-2 C5-2! F5-2 A5-2! .-4 B5-1! .-1 A5-1 G5-1 .-2 D5-2! G5-6! .-2
+melodie|Dudelsack will auch|Dudelsack
+  G4-1? A4-1? C5-4! E5-2 D5-2 C5-2 G4-4 A4-1? B4-1? C5-4! E5-2 D5-2 C5-2 A4-4 A4-1? C5-1? F5-4! E5-2 D5-2 C5-2 A4-4 B4-1? C5-1? D5-4! G5-2 E5-2 D5-6
+melodie|Nebelhorn|Blasorchester
+  C3-6! .-2 G2-6! .-2 A2-6! .-2 E3-6! .-2 F2-6! .-2 C3-6! .-2 G2-6! .-2 D3-3! .-1 G2-3! .-1
+melodie|Sonnenaufgang an Deck|Himmelschor
+  E5-8! G5-8 E5-8! C5-8 F5-8! A5-8 G5-8! D5-7 .-1
+
+effekt|Alle Segel hoch|anlauf-segel.wav
+effekt|Mann über Bord|abfahrt.wav
+effekt|Dampfpfeife|dampfpfeife.wav
+effekt|Hey-Ho der Mannschaft|hey-ho.wav
+effekt|Hey mit Schluckauf|hey-zerhackt.wav|4
+effekt|Ankerkette|ankerkette.wav
+effekt|Kanonenschlag|kanonenschlag.wav
+effekt|Doppelt geglast|glasen.wav
+effekt|Wellenbrecher|wellenbrecher.wav
+effekt|Quetschstich|quetschstich.wav
+effekt|Welle rückwärts|rueckwaertswelle.wav
+
+# Nachschlag. Familie: Niedrigwasser (leise), Volle Fahrt voraus (normal), Orkan mit Ansage (voll)
+beat|Niedrigwasser|Besen-Schlagzeug
+  36:X.......X.......
+  38:..x.X.x...x.X.xx
+  70:x.x.x.x.x.x.x.x.
+beat|Volle Fahrt voraus|Disco-Maschine
+  36:X...X...X...X...X...X...X..XX...
+  39:....X.......X..X....X.......X...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+  46:..X...X...X...X...X...X...X...XX
+beat|Schunkelmaschine|Pop-Schlagzeug
+  36:X.......X.......X.......X.....X.
+  38:....X.xx....X.x.....X.xx....X.xX
+  42:..x...x...x...x...x...x...x...x.
+  54:x...X...x...X...x...X...x...X...
+beat|Stampft übers Deck|Rock-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  41:X...X...X...X.xxX...X...X..XX.XX
+  39:....X.......X.......X.......X...
+beat|Hafenbecken-Breakbeat|Hip-Hop-Maschine
+  36:X.X...X...XX....X.X...X....X..X.X.X...X...XX....X.X...X...X.....
+  38:....X..x.X..X..x....X..x.X..X.......X..x.X..X..x....X..X.xX.XxXX
+  42:X.xX.xX.xX.xX.x.X.xX.xX.xX.x....X.xX.xX.xX.xX.x.X.xX.xX.x.......
+  46:.............................X..................................
+beat|Trance bis Helgoland|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  46:..X...X...X...X...X...X...X...X.
+  70:xXxxXxxXxxXxxXxXxXxxXxxXxxXxxXxX
+  37:...x..x..x....x....x..x..x.x....
+  39:............X...............X.xX
+beat|Halbe Kraft, viel Bug|Rock-Schlagzeug
+  36:X..X......X.....X..X..X...X..X..
+  38:........X...............X.....xX
+  49:X...............................
+  51:X...X...X...X...X...X...X...X.X.
+beat|Orkan mit Ansage|Disco-Maschine
+  49:X...............................X...............................
+  36:X...X...X...X...X...X...X...X.X.X...X...X...X...X...X...X.X.XXXX
+  39:....X.......X.......X.......X.XX....X.......X.......X..X..X.X.XX
+  38:....X..x.x..X..x....X..x.x..X..x....X..x.x..X..x....X..xXxXxXXXX
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  54:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xx
+
+perk|Taue am Mast|Pop-Schlagzeug
+  56:X..x..X.........
+  75:........X..X..X.
+perk|Eimer auf Reisen|Pop-Schlagzeug
+  64:X..x....X..x..x.X..x....X.x.X...
+  62:....X.x.....X.......X.x.......X.
+perk|Alle Mann klatschen|Pop-Schlagzeug
+  39:X...X...X...X...X...X...X.X.X...
+  54:..x...x...x...x...x...x.......xx
+perk|Triangel in Seenot|Pop-Schlagzeug
+  81:X.......x.......
+  80:..x.x.x...x.x.xx
+
+fill|Fässer rollen|Pop-Schlagzeug
+  41:X.xxX.xx........
+  45:........X.xxX...
+  48:.............xXX
+  36:X...X...X...X...
+fill|Zwei Takte Anlauf|Disco-Maschine
+  36:X...X...X...X...X...X...X.......
+  39:....X.......X...X.X.X.X.XXXXXXXX
+  42:x.x.x.x.x.x.x.x.xxxxxxxx........
+  46:..............................X.
+fill|Mast bricht ab|Rock-Schlagzeug
+  49:X.....X.........
+  36:X.....X.....X...
+  38:X.....X...X.X.XX
+fill|Kurze Flaute|Pop-Schlagzeug
+  36:X...............
+  37:....x..x..x.....
+  54:..............XX
+
+bass|Rollender Diesel|Synth-Bass
+  C2-1? C2-1 C2-1! C2-1 C2-1? C2-1 C3-1! C2-1 C2-1? C2-1 C2-1! C2-1 G2-1? C2-1 C3-1! C2-1
+bass|Drei Wellen, ein Tal|Synth-Bass
+  C2-3! C2-3! C2-3! C2-3! C2-2 G1-2
+bass|Kontrabass seekrank|Cello
+  C3-2! .-2 E3-2? .-2 G2-2! .-2 E3-2? .-2 C3-2! .-2 E3-2? .-2 G2-2! A2-2 B2-2 .-2
+bass|Anker hält, Bass nicht|Synth-Bass
+  C2-2! .-1 C2-1 .-2 C2-2! .-1 E2-1 .-2 G2-2! E2-2 C2-2! .-1 C2-1 .-2 C2-2! .-1 C3-1 .-2 A2-2! G2-2
+bass|Marsch auf der Mole|E-Bass
+  C2-2! .-2 G2-2 .-2 E2-2! .-2 G2-2 .-2 C2-2! .-2 G2-2 .-2 C2-2! D2-2 E2-2 G2-2
+bass|Grund in Sicht|Synth-Bass
+  C2-12! .-4 C2-8! E2-4 D2-4
+
+akkorde|Trance im Hafen|Synth-Bläser
+  E4+G4+C5-1! .-1 E4+G4+C5-1? E4+G4+C5-1! .-1 E4+G4+C5-1? E4+G4+C5-1! .-1 G4+C5+E5-1! .-1 G4+C5+E5-1? G4+C5+E5-1! .-1 G4+C5+E5-1? E4+G4+C5-1! .-1
+akkorde|Akkordeon pumpt|Akkordeon
+  C4+E4+G4-1? E4+G4+C5-3! C4+E4+G4-1? E4+G4+C5-3! C4+E4+G4-1? E4+G4+C5-3! C4+E4+G4-1? E4+G4+C5-3!
+akkorde|Gitarre an der Pier|Lagerfeuer-Gitarre
+  C3-2! G3+C4+E4-1 G3+C4+E4-1? G3-2 G3+C4+E4-2! C3-2! G3+C4+E4-1 G3+C4+E4-1? G3-2 G3+C4+E4-1! G3+C4+E4-1?
+akkorde|Orgel aus der Koje|Kirchenorgel
+  C4+E4+G4-8 E4+G4+C5-8? G4+C5+E5-8 E4+G4+C5-8?
+akkorde|Bugwelle aus Strom|Weltraum
+  C4+G4-4! E4+C5-4 G4+E5-4! E4+C5-4?
+akkorde|Klavier im Schwimmring|Klavier
+  C4+E4+G4+C5-3! C4+E4+G4+C5-3! C4+E4+G4+C5-2 .-2 C4+E4+G4+C5-2! C4+E4+G4+C5-2 .-2
+akkorde|Zupfnetz|Gezupfte Geigen
+  C4-1! E4-1? G4-1 C5-1? E4-1! G4-1? C5-1 E5-1? G4-1! C5-1? E5-1 G5-1? E5-1! C5-1? G4-1 E4-1?
+
+# Paar: Wer steuert hier? / Der Hund. Refrain: Nordwind im Haar, als Rave: Strobo im Motorraum
+melodie|Wer steuert hier?|Akkordeon
+  E5-2! E5-1 D5-1 C5-2 G4-2 C5-4! .-4 E5-2! E5-1 D5-1 C5-2 A4-2 E5-4! .-4 F5-2! F5-1 E5-1 C5-2 A4-2 F5-4! .-4 D5-2! D5-1 E5-1 D5-2 B4-2 G4-4! .-4
+melodie|Der Hund|Klarinette
+  .-8 G4-2! C5-2 E5-3! .-1 .-8 A4-2! C5-2 E5-3! .-1 .-8 F5-2! E5-2 C5-3! .-1 .-4 D5-2! E5-2 D5-2 B4-2 G4-3! .-1
+melodie|Nordwind im Haar|Chor
+  G4-4! C5-4 E5-6! D5-2 E5-4! C5-4 A4-6! .-2 A4-4! C5-4 F5-6! E5-2 D5-6! E5-2 D5-6! .-2
+melodie|Strobo im Motorraum|Weltraum
+  C5-1! C5-1? G5-1! C5-1? E5-1! C5-1? G5-1! E5-1 .-1 C5-1! G5-1! .-1 E5-2! D5-2 C5-1! C5-1? A5-1! C5-1? E5-1! C5-1? A5-1! E5-1 .-1 C5-1! A5-1! .-1 E5-2! C5-2
+melodie|Pfiff mit Kapuze|Okarina
+  G5-3! E5-1 C5-2 E5-2 G5-4! .-4 A5-3! E5-1 C5-2 E5-2 A5-4! .-4 A5-3! F5-1 C5-2 F5-2 A5-4! .-4 G5-2! D5-2 E5-2 D5-2 B4-4! .-4
+melodie|Fiedel hat Oberwasser|Geige
+  E5-1! G5-1 C5-1 G5-1 E5-2! C5-2 E5-1! G5-1 C5-1 G5-1 C6-4! E5-1! A5-1 C5-1 A5-1 E5-2! C5-2 E5-1! A5-1 C5-1 A5-1 C6-4! F5-1! A5-1 C5-1 A5-1 F5-2! C5-2 F5-1! A5-1 C5-1 A5-1 C6-4! D5-1! G5-1 B4-1 G5-1 D5-2! B4-2 G5-2! E5-2 D5-4!
+
+effekt|Heulboje|heulboje.wav
+effekt|Typhon im Takt|typhon-takt.wav|4
+effekt|Akkordeon rückwärts|akkordeon-rueck.wav
+effekt|Taucherglocke|taucherglocke.wav
+effekt|Rave-Orgelstich|orgelstich.wav
+effekt|Hoo-ruck!|hoo-ruck.wav
+effekt|Motor springt an|motor-start.wav
+effekt|Segel knallt|segelknall.wav
+effekt|Funkspruch|funkspruch.wav
+effekt|Bass geht unter|bass-untergang.wav
+
+# aufbau: 1|Horizont|4;1|Nebelhorn|4;3|Schiffsglocke|2;5|Ebbe im Club|4;5|Tiefgang|4;5|Käpt'n ruft|4;5|Quetsche auf Strom|8;9|Dieselmotor|2;11|Welle kommt|2;9|Offbeat an Bord|4;9|Mannschaft mault|4;13|Deichbruch|7;20|Kiste über Bord|1;13|Schiffsschraube|8;13|Hoch die Brause|8;13|Blitzlicht|8;13|Quetsche auf Strom|8;13|Banjo im Laufrad|8;21|Kaffee an Land|2;23|Welle kommt|2;21|Tiefgang|4;21|Horizont|4;21|Sonnenaufgang an Deck|4;25|Deichbruch|7;32|Leinen fest|1;25|Oktavhopser|7;25|Leuchtturm dreht durch|4;29|Hoch die Brause|3;25|Blitzlicht|7;25|Dauerton mit Karo|7;25|Kettenrasseln|7;32|Kutter liegt fest|1

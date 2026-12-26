@@ -1,0 +1,268 @@
+paket|Afrobeats|xylophone|#149C9C|104|Heimweh|Der Groove lehnt sich an, die Füße nicht.
+
+# Familie 1: Erst mal ankommen (leise), Barfuß im Flur (normal), Flur mit Besuch (voll), Alle im Flur (Refrain)
+beat|Erst mal ankommen|Pop-Schlagzeug
+  36:X.........X.....
+  37:...X..X.....X...
+  82:x...x...x...x...
+beat|Barfuß im Flur|Pop-Schlagzeug
+  36:X.....x...X.....X..x..x...X..x..
+  37:...X..X.....X......X..X.....X.x.
+  82:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+beat|Flur mit Besuch|Pop-Schlagzeug
+  36:X..x..x...X...x.X..x..x...X..x..
+  37:...X..X.....X......X..X.....X..x
+  39:............X...............X...
+  42:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o...
+  46:..............................o.
+  82:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  63:.......x.o.............x.o....oo
+beat|Alle im Flur|Pop-Schlagzeug
+  49:X...............................................................
+  36:X...x.x.X.X...x.X...x.x.X.X..x..X...x.x.X.X...x.X...x.x.X.X.X.x.
+  38:...o..o.....X......o..o.....X..x...o..o.....X......o..o.....X.xo
+  39:............X...............X...............X...............X...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+  82:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  64:.........oo..............oo...o..........oo............oo.o.o.o.
+# Familie 2: durchgehende Viertel
+beat|Viertel stehen gerade|Disco-Maschine
+  36:X...X...X...X...
+  37:...X..X....X..X.
+  42:x.x.x.x.x.x.x.x.
+beat|Dachboden mit Aussicht|Disco-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  37:...X..X....X..X....X..X....X..X.
+  39:............o...............o...
+  46:..o...o...o...o...o...o...o...o.
+  82:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+beat|Dachboden bebt|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X.x.X...X...X...X...X...X...X..XX.x.
+  38:...o..o....o..X....o..o....o..X....o..o....o..X....o..o....o.xXx
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  82:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  56:x..x..x...x.x...x..x..x...x.x...x..x..x...x.x...x..x..x...x.x...
+# Familie 3: Nachtbetrieb, langsam und tief
+beat|Laterne flackert|Hip-Hop-Maschine
+  36:X......X..X.....X......X..X..x..
+  37:...X........X......X..x.....X...
+  42:x.xx..x.x.xx..x.x.xx..x.x.xx..x.
+beat|Laterne läuft mit|Hip-Hop-Maschine
+  36:X......X..X...x.X..x...X..X.....
+  39:............X...............X...
+  37:...X..X............X..X.......x.
+  42:x.xxx.x.x.xxx.x.x.xxx.x.x.xxxxxx
+  82:..o...o...o...o...o...o...o...o.
+# Familie 4: echtes Schlagzeug mit Glocke
+beat|Glocke kennt den Weg|Pop-Schlagzeug
+  36:X.....X...X.....X..x..X...X.....
+  38:....x..x....o..x....x..x....o.x.
+  56:X..x..x.x..x.x..X..x..x.x..x.x..
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.
+beat|Großes Blech|Pop-Schlagzeug
+  36:X..x..X...X..x..X..x..X...X...x.X..x..X...X..x..X..x..X.X.X.....
+  38:....o..x.x..X..x....o..x.x..X.x.....o..x.x..X..x....o..x.x..X.oo
+  51:X.o.x.o.x.o.x.o.X.o.x.o.x.o.x.o.X.o.x.o.x.o.x.o.X.o.x.o.x.o.x.o.
+  56:X..x..x.x..x.x..X..x..x.x..x.x..X..x..x.x..x.x..X..x..x.x..x.x..
+  64:...........oo..........o...oo..............oo..........o........
+# Einzelgänger
+beat|Ohne Bassdrum geht's|Pop-Schlagzeug
+  37:..X..X....X..X....X..X....X.X..x
+  75:X..X..X...X.X...X..X..X...X.X...
+  69:xXxoxXxoxXxoxXxoxXxoxXxoxXxoxXxo
+  62:......................x......x..
+beat|Stolpern mit Absicht|Pop-Schlagzeug
+  36:X....X....X..X..X....X..X....X..
+  37:...X....X...X......X....x..X..X.
+  42:x.xx.xx.x.xx.xx.x.xx.xx.x.xx.xx.
+  70:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxx
+beat|Rücken an der Wand|Hip-Hop-Maschine
+  36:X..X..X...X...X.X..X..X.....X...
+  38:............X...........o...X..x
+  82:x.xox.xox.xox.xox.xox.xox.xox.xo
+  54:..x...x...x...x...x...x...x...x.
+
+# Percussion: Shaker, dann Trommelgespräche (Frage und Antwort zwischen hoch und tief)
+perk|Reis in der Dose|Pop-Schlagzeug
+  82:xxoxxxoxxxoxxxXx
+perk|Dose auf Achteln|Pop-Schlagzeug
+  69:X.x.X.x.X.x.X.xx
+  82:..o...o...o...o.
+perk|Trommel fragt|Pop-Schlagzeug
+  63:X..X.oX.........X..X.oX..o......
+  62:..x..x....x..x....x..x........x.
+perk|Trommel antwortet|Pop-Schlagzeug
+  64:........X..o.XX.........X.oX..X.
+  61:..........o.x............o..o...
+  60:x...x.x.........x...x.x.........
+perk|Trommeln unter sich|Pop-Schlagzeug
+  63:X.oX....................X.oX....X.oX..X.........X.X.X...........
+  64:........X..X..o...o.o.........X.........X.oX..........X.X.X..XX.
+  62:....x.x...x.....x.....x.....x.......x.x.......x....x.x.x.x.x....
+  61:.......x....x......x...................x....x...................
+perk|Doppelglocke|Pop-Schlagzeug
+  67:X...x.....X.x...X...x.....x.....
+  68:..X...X.X.....X...X...X.X...X.X.
+perk|Zwei Hölzer reichen|Pop-Schlagzeug
+  76:X..X..X.....X...X..X......X.....
+  77:..........X...........X.....X.X.
+perk|Rand und Fell|Pop-Schlagzeug
+  65:..xX..x...xX..x...xX..x...x.x.x.
+  66:......o.......o.......o.....o..o
+  75:X.....X.....X...X.....X.....X...
+perk|Alle Trommeln am Tisch|Pop-Schlagzeug
+  86:X.....x.X.......X.....x.X...x...X.....x.X.......X..X..X.X.......
+  63:...X.X.....X.X.....X.X....XX.......X.X.....X.X..............X.XX
+  62:x.x.....x.x....xx.x.....x.....xxx.x.....x.x....xx.x..x..x.x.....
+  69:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+perk|Triangel hat Zeit|Pop-Schlagzeug
+  81:X.....x.....X.....X.....x.......
+  80:...x..........x......x......x...
+
+fill|Einmal rundherum|Pop-Schlagzeug
+  36:X.....X.........
+  50:..XxX...........
+  48:.......XxX......
+  43:...........XxX.X
+fill|Rand klappert|Pop-Schlagzeug
+  36:X.........X.....
+  37:X..XxX.XxX.XX.XX
+  82:x.o.x.o.x.......
+fill|Kurz mal nichts|Pop-Schlagzeug
+  36:X...............
+  39:X.............XX
+  37:...X..X.........
+fill|Trommeln räumen auf|Pop-Schlagzeug
+  63:X.XxX...X.Xx....
+  64:.....XxX....XxXX
+  36:X.......X.......
+fill|Snare nimmt Anlauf|Pop-Schlagzeug
+  38:x..x..x.x.x.xXXX
+  36:X.....X...X.....
+fill|Dreimal klopfen|Pop-Schlagzeug
+  36:X..X..X.........
+  38:X..X..X.........
+  48:..........X..X..
+  43:............X..X
+fill|Zwei Takte Anlauf|Pop-Schlagzeug
+  82:xxoxxxoxxxoxxxoxoxoxoxoxoooooooo
+  37:...X..X....X..X.X.X.X.X.XXXXXXXX
+  64:........................X.X.X.XX
+  36:X.......X.......X...X...X.X.X.X.
+fill|Punkt mit Becken|Pop-Schlagzeug
+  49:X...............
+  36:X...............
+  39:X...............
+
+# Bass. Ruhig: Liegt in der Matte. Federnd: Sprungfeder. Refrain: Sprungfeder Refrain. Holztrommelbass: Klopft von unten
+bass|Liegt in der Matte|E-Bass
+  C2-6! .-4 C2-4 .-2
+bass|Federt nach|E-Bass
+  C2-2! .-1 C2-1? .-2 G2-2! .-2 E2-2 .-1 C2-1? .-2
+bass|Sprungfeder|Synth-Bass
+  C2-3! C2-1? .-2 C3-1! .-1 .-2 G2-2 E2-1 .-1 D2-1? .-1 C2-3! C2-1? .-2 C3-1! .-1 .-1 B2-1 G2-2! .-2 G2-1? .-1
+bass|Sprungfeder Refrain|Synth-Bass
+  C2-2! C2-1 C3-1! .-1 C2-1? G2-1! .-1 C2-2 E2-1 G2-1! .-1 G2-1 E2-1! D2-1 C2-2! C2-1 C3-1! .-1 C2-1? G2-1! .-1 C2-2 C3-1! B2-1 .-1 G2-1 E2-1 .-1
+bass|Kommt nach der Eins|E-Bass
+  .-3 C2-3! G2-2 .-3 E2-1 G2-2! C2-2?
+bass|Klopft von unten|Synth-Bass
+  C2-1! .-2 C2-1! .-2 C2-2! .-2 G2-1! .-1 E2-1 .-1 C2-2!
+bass|Zwei Pfeiler|E-Bass
+  C2-4! .-2 G2-4! .-2 C2-2? E2-2
+bass|Treppe mit Geländer|E-Bass
+  C2-2! .-1 D2-1 E2-2! .-1 E2-1? G2-2! .-2 E2-2 D2-2 C2-2! .-1 D2-1 E2-2! .-1 G2-1? A2-2! G2-2 E2-2 .-2
+bass|Gummistiefel im Takt|Synth-Bass
+  C3-1! .-1 C2-2 .-1 C2-1? C3-1! .-1 C2-2 .-2 G2-1! .-1 C3-1 .-1
+bass|Geduld mit Punkt|E-Bass
+  C2-3! .-3 C2-2? .-8 C2-3! .-3 G2-2 E2-2! .-2 D2-2? .-2 C2-3! .-3 C2-2? .-6 G2-2 C2-3! .-1 E2-2 G2-2! .-2 E2-3 .-3
+bass|Der lange Weg heim|E-Bass
+  C2-3! .-1 G2-2 .-2 C2-2! .-2 E2-2 G2-2 C2-3! .-1 E2-2 .-2 G2-3! .-1 E2-2? .-2 C2-3! .-1 G2-2 .-2 C2-2! .-2 G2-2 E2-2 C2-3! C2-1? .-2 E2-2! .-1 G2-1 A2-2 G2-2! .-2
+bass|Bass übt Volleyball|Synth-Bass
+  C2-2! .-1 G2-1 C3-2! .-2 G2-1! .-1 E2-1 .-1 C2-2! .-2 .-2 C2-1! C2-1? .-2 G2-2! B2-1 .-1 C3-2! .-1 G2-1? E2-2 C2-2! .-1 G2-1 C3-2! .-2 G2-1! .-1 E2-1 .-1 C2-2! .-2 .-2 C2-1! C2-1? .-2 E2-2! G2-1 .-1 E2-1 D2-1 C2-3! .-1
+bass|Punkt unten drunter|Synth-Bass
+  C2-14! .-2
+
+# Akkorde. Flächen: Warmer Teppich, Weiche Wolke. Zupfer: Gitarren und Marimba, passen ineinander. Refrain: Goldene Stunde
+akkorde|Warmer Teppich|Streichorchester
+  G3+C4+E4-16? G3+B3+E4-16?
+akkorde|Weiche Wolke|Traumwelt
+  C4+E4+G4-14? .-2 E4+G4+C5-14? .-2 C4+G4+B4-14? .-2 C4+E4+G4-8? E4+G4+C5-8?
+akkorde|Abends um halb acht|80er E-Piano
+  C4+E4+G4+B4-6! .-2 C4+E4+G4+B4-2? .-6 E4+G4+B4-3! .-3 C4+E4+G4+B4-6 .-4 C4+E4+G4+B4-6! .-4 E4+G4+B4-4? .-2 E4+G4+C5-3! .-3 C4+E4+G4-3 .-1 C4+E4+G4-6?
+akkorde|Versetzte Tasten|80er E-Piano
+  .-3 E4+G4+B4-1! .-2 E4+G4+B4-2 .-3 E4+G4+B4-1! .-2 E4+G4+B4-1? .-1
+akkorde|Zupfer Nummer eins|Gitarre
+  C4-1! E4-1 G4-1 .-1 E4-1? G4-1! .-1 C5-1 .-1 G4-1 E4-1! .-1 G4-1? E4-1 C4-1 .-1
+akkorde|Zupfer Nummer zwei|E-Gitarre
+  E4+G4-1! .-2 E4+G4-1? .-2 G4+C5-1! .-2 G4+C5-1 .-1 E4+G4-1! .-2 E4+G4-2? E4+G4-1! .-2 E4+G4-1? .-2 G4+C5-1! .-2 E4+G4-1 .-1 C4+E4-1! .-1 C4+E4-1? .-2 E4+G4-1! .-2 E4+G4-1? .-2 G4+C5-1! .-2 G4+C5-1 .-1 E4+G4-1! .-2 E4+G4-2? C5+E5-1! .-1 G4+C5-1 .-2 E4+G4-1! .-1 G4+C5-1 .-2 E4+G4-1! .-1 C4+E4-3 .-1
+akkorde|Marimba dreht Kreise|Xylophon
+  C5-1! G4-1? E5-1 .-1 G4-1? C5-1! .-1 E5-1 G4-1? .-1 C5-1! E5-1 .-1 G4-1? G5-1! .-1
+akkorde|Regen auf Kalimba|Kalimba
+  C5-1! .-1 G4-1? E5-1 .-2 C5-1 G4-1? .-1 E5-1! .-2 G5-1 .-1 E5-1? .-1 C5-1! .-1 G4-1? E5-1 .-2 B4-1 G4-1? .-1 E5-1! .-2 C5-1 .-1 G4-1? .-1
+akkorde|Orgel lehnt am Zaun|Jazzorgel
+  .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1 .-1 .-2 C4+E4+G4-1! .-1 .-2 E4+G4+C5-2?
+akkorde|Bläser mit Ansage|Blasorchester
+  E4+G4+C5-1! .-2 E4+G4+C5-1! .-2 E4+G4+C5-3! .-7 .-10 G4+C5+E5-1! .-1 E4+G4+C5-1! .-3 E4+G4+C5-1! .-2 E4+G4+C5-1! .-2 G4+C5+E5-3! .-7 .-2 E4+G4+C5-1 .-1 E4+G4+C5-1 .-1 G4+C5+E5-6! .-4
+akkorde|Klavier schaukelt|Klavier
+  C3+C4-2! .-1 E4+G4-1! .-1 G3-1? E4+G4+C5-2 .-1 G3-1? E4+G4-1! .-1 C4-1? .-1 E4+G4-2
+akkorde|Dach im Nieselregen|Gezupfte Geigen
+  .-3 G4-1! .-2 C5-1 .-1 .-3 E5-1! .-2 C5-1? .-1
+akkorde|Goldene Stunde|Synth-Bläser
+  E4+C5-3 E4+C5-3? E4+G4+C5-2 .-2 G4+C5+E5-2 E4+C5-2? .-2
+akkorde|Lange Schatten|Lagerfeuer-Gitarre
+  C3-1! G3-1 E4-1 C4-1? .-1 G3-1 E4-1! .-1 G4-1 E4-1? C4-1 .-1 G3-1 C4-1? .-2 C3-1! G3-1 E4-1 C4-1? .-1 G3-1 G4-1! .-1 E4-1 C4-1? G3-1 .-1 E3-1 G3-1? .-2 C3-1! G3-1 E4-1 C4-1? .-1 G3-1 E4-1! .-1 G4-1 C5-1? G4-1 .-1 E4-1 C4-1? .-2 C3-1! E3-1 G3-1 C4-1? .-1 E4-1 G4-1! .-1 E4+G4-2! .-1 C4+E4-3 .-2
+akkorde|Alle Lichter an|Flügel
+  C3+C4+E4+G4-12 .-4
+
+# Melodien über F G Em Am, Fünftonreihe. Paare: Marimba fragt / antwortet, Gitarre plaudert / widerspricht. Refrain: Fahrtwind mit Zweiter Reihe
+melodie|Marimba fragt|Xylophon
+  .-2 A4-1! C5-1 .-1 A4-1 C5-2 D5-1! .-1 C5-1 A4-1 .-4 .-2 G4-1! A4-1 .-1 G4-1 A4-2 D5-1! .-1 C5-1 D5-1 .-4 .-2 E4-1! G4-1 .-1 E4-1 G4-2 A4-1! .-1 G4-1 E4-1 .-4 .-2 A4-1! C5-1 .-1 C5-1 D5-2 E5-3! .-5
+melodie|Marimba antwortet|Xylophon
+  E5-1! .-2 D5-1 .-2 C5-2 A4-1 .-1 C5-1 .-5 D5-1! .-2 C5-1 .-2 D5-2 G4-1 .-1 A4-1 .-5 D5-1! .-2 C5-1 .-2 A4-2 G4-1 .-1 E4-1 .-5 C5-1! .-2 D5-1 .-2 E5-2! D5-1 C5-1 A4-3 .-3
+melodie|Fahrtwind|Saxophon
+  C5-3! C5-1 .-2 D5-2 E5-4! .-4 D5-3! D5-1 .-2 E5-2 G5-4! .-4 G5-3! E5-1 .-2 D5-2 E5-3 D5-1 C5-2 .-2 A4-2 C5-2 D5-2! C5-2 A4-5 .-3
+melodie|Zweite Reihe|Saxophon
+  A4-3! A4-1 .-2 A4-2 C5-4! .-4 G4-3! G4-1 .-2 C5-2 D5-4! .-4 D5-3! C5-1 .-2 A4-2 C5-3 A4-1 G4-2 .-2 E4-2 G4-2 A4-2! G4-2 E4-5 .-3
+melodie|Fahrtwind auf Zehen|Kalimba
+  C5-2! .-1 C5-1 .-2 D5-2 E5-2! C5-1 E5-1 .-4 D5-2! .-1 D5-1 .-2 E5-2 G5-2! D5-1 G5-1 .-4 G5-2! .-1 E5-1 .-2 D5-2 E5-2 D5-1 C5-1 .-4 A4-2 C5-2 D5-2! C5-2 A4-3 E4-1 A4-2 .-2
+melodie|Gitarre plaudert|E-Gitarre
+  A4-1! .-1 C5-1 A4-1 D5-1! .-1 C5-1 .-1 E5-1! D5-1 .-1 C5-1 A4-1 .-3 G4-1! .-1 A4-1 C5-1 .-1 D5-1! .-1 C5-1 A4-2 G4-1 A4-1 .-4
+melodie|Gitarre widerspricht|E-Gitarre
+  E5-1! .-1 E5-1 D5-1 .-1 C5-1 D5-1! .-1 C5-1 A4-1 .-1 G4-1 A4-2 .-2 .-2 C5-1 D5-1 .-1 E5-1! .-1 G5-1 E5-2 D5-1 C5-1 A4-3! .-1
+melodie|Trompeten im Hof|Synth-Bläser
+  .-3 A4-1! C5-2 .-1 D5-1! .-2 C5-1 .-1 A4-2 .-2 .-3 A4-1! C5-2 .-1 E5-2! D5-1 C5-1 .-5 .-3 A4-1! C5-2 .-1 D5-1! .-2 E5-1 .-1 G5-2 .-2 E5-2! D5-1 C5-1 .-1 D5-1 C5-1 A4-3! .-6
+melodie|Kalimba zählt nach|Kalimba
+  A4-1! E5-1 C5-1 .-1 A4-1 D5-1 .-1 C5-1! .-1 A4-1 E5-1 .-1 D5-1 C5-1 .-2 G4-1! D5-1 C5-1 .-1 G4-1 D5-1 .-1 E5-1! .-1 D5-1 G4-1 .-1 A4-1 D5-1 .-2 G4-1! E5-1 D5-1 .-1 G4-1 E5-1 .-1 D5-1! .-1 A4-1 G4-1 .-1 E4-1 G4-1 .-2 A4-1! E5-1 C5-1 .-1 A4-1 E5-1 .-1 G5-1! .-1 E5-1 D5-1 .-1 C5-2 .-2
+melodie|Flöte schaut vorbei|Querflöte
+  .-4 E5-2 D5-1? E5-3 C5-2? A4-4? .-4 D5-2 C5-1? D5-3 G4-2? A4-4? .-4 E5-2 D5-1? E5-3 G5-2 E5-4? .-2 C5-2? D5-2 E5-2 D5-1? C5-1? A4-4? .-2
+melodie|Summen beim Abwasch|Chor
+  A4-3! C5-3 A4-6 .-4 G4-3! C5-3 D5-6 .-4 E5-3! D5-3 G4-6 .-4 A4-3! C5-3 A4-8 .-2
+melodie|Einer ruft, alle da|Blasorchester
+  A4-1! C5-1 D5-2! .-4 E4+A4-1! .-1 E4+A4-1! .-1 G4+C5-2! .-2 D5-1! C5-1 A4-2! .-4 E4+A4-1! .-1 E4+A4-1! .-1 D4+G4-2! .-2 E5-1! D5-1 E5-2! .-4 E4+A4-1! .-1 E4+A4-1! .-1 G4+C5-2! .-2 D5-1! E5-1 C5-1 A4-3! .-2 A4+E5-1! .-1 A4+E5-1! .-1 A4+E5-3! .-1
+melodie|Tasten mit Geduld|80er E-Piano
+  .-3 E5-1! D5-2 .-2 C5-1 .-1 A4-2 .-4 .-3 D5-1! C5-2 .-2 D5-1 .-1 E5-4! .-2
+melodie|Offenes Fenster|Klarinette
+  E5-6! D5-2 C5-5 .-3 D5-6! C5-2 G4-5 .-3 G4-4 A4-2 D5-2 E5-5! .-3 C5-3 D5-1 C5-2 A4-7 .-3
+melodie|Kleiner Schlussdreh|Xylophon
+  A5-1! G5-1 E5-1 .-1 G5-1 E5-1 D5-1 .-1 E5-1! D5-1 C5-1 .-1 A4-3! .-1
+
+effekt|Trommel stellt Frage|sprechtrommel-frage.wav
+effekt|Trommel hat Antwort|sprechtrommel-antwort.wav
+effekt|Trommel redet viel|sprechtrommel-lauf.wav|4
+effekt|Holzbass fällt um|holzbass-sturz.wav
+effekt|Holzbass sagt Moin|holzbass-stich.wav
+effekt|Marimba rennt hoch|marimba-hoch.wav
+effekt|Dose nimmt Fahrt auf|rassel-anlauf.wav|4
+effekt|Perlen am Kürbis|perlenkette.wav
+effekt|Bläser winken|blaeser-ruf.wav
+effekt|Bläser ziehen hoch|blaeser-hoch.wav
+effekt|Ruf übers Dach|ruf-eh-oh.wav
+effekt|Antwort vom Dach|antwort-chor.wav
+effekt|Aah rückwärts|aah-rueckwaerts.wav
+effekt|Zupfer verläuft sich|zupfer-echo.wav
+effekt|Sack Mehl|warmer-schlag.wav
+effekt|Sonne geht unter|abfahrt.wav
+
+# aufbau: 1|Erst mal ankommen|4; 1|Zupfer Nummer eins|8; 1|Warmer Teppich|4; 3|Trommel stellt Frage|1; 4|Dose nimmt Fahrt auf|1; 5|Barfuß im Flur|7; 5|Federt nach|8; 5|Marimba fragt|4; 9|Marimba antwortet|4; 9|Zupfer Nummer zwei|4; 9|Trommel fragt|2; 11|Trommel antwortet|2; 12|Trommeln räumen auf|1; 12|Bläser ziehen hoch|1; 13|Alle im Flur|7; 13|Sprungfeder Refrain|8; 13|Goldene Stunde|8; 13|Fahrtwind|8; 13|Regen auf Kalimba|8; 13|Sack Mehl|1; 17|Zweite Reihe|4; 20|Snare nimmt Anlauf|1; 21|Glocke kennt den Weg|7; 21|Sprungfeder|8; 21|Versetzte Tasten|8; 21|Zupfer Nummer eins|8; 21|Gitarre plaudert|2; 23|Gitarre widerspricht|2; 25|Gitarre plaudert|2; 27|Gitarre widerspricht|2; 25|Trommeln unter sich|4; 28|Dreimal klopfen|1; 29|Ohne Bassdrum geht's|2; 29|Liegt in der Matte|4; 29|Weiche Wolke|4; 29|Fahrtwind auf Zehen|4; 29|Ruf übers Dach|1; 30|Antwort vom Dach|1; 31|Zwei Takte Anlauf|2; 32|Aah rückwärts|1; 33|Alle im Flur|7; 33|Sprungfeder Refrain|7; 33|Goldene Stunde|7; 33|Fahrtwind|7; 33|Zweite Reihe|7; 33|Marimba dreht Kreise|7; 33|Doppelglocke|7; 33|Sack Mehl|1; 37|Bläser winken|1; 40|Punkt mit Becken|1; 40|Punkt unten drunter|1; 40|Alle Lichter an|1; 40|Trommel hat Antwort|1

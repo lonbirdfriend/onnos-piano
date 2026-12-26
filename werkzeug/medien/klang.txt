@@ -1,0 +1,6 @@
+# Hörproben: Name|Lied oder studio:Paket|Instrument rechts+links|von|bis|Titel. Zeiten in Sekunden oder T9 für den Anfang von Takt 9. Nur eigene oder gemeinfreie Stücke und nur Klänge unter CC0
+klavier-onnos-morgenflug|Lieder/3 Extra/Onnos Morgenflug.mid|Klavier|0|T9|Onnos Morgenflug
+klavier-kluntjewalzer|Lieder/3 Extra/Kluntjewalzer.mid|Altes Klavier|0|T17|Kluntjewalzer
+floete-harfe-freude|Lieder/1 Zum Anfangen/Freude, schöner Götterfunken.mid|Blockflöte+Harfe|0|T9|Freude, schöner Götterfunken
+kalimba-sommernacht|Lieder/3 Extra/Sommernacht.mid|Kalimba+Harfe|0|T9|Sommernacht
+studio-regen-am-fenster|studio:lofi||0|0|Aus dem Studio: Regen am Fenster

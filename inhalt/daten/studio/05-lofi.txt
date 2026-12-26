@@ -1,0 +1,277 @@
+paket|Lofi|ph-coffee-fill|#C89B6C|80|Feierlich|Regen am Fenster, Kakao auf dem Tisch, Hausaufgaben später.
+
+# Familie Fensterbank: schleppender Beat von leise bis Refrain
+beat|Fensterbank leise|Hip-Hop-Maschine
+  36:o.........o.....
+  37:....o.......o...
+  42:x.x.x.x.x.x.x.x.
+beat|Fensterbank|Hip-Hop-Maschine
+  36:X......x..X.....X......x..X..x..
+  38:....o.......o.......o.......o..x
+  42:x.x.x.xxx.x.x.x.x.x.x.xxx.x.x.x.
+  46:..............................x.
+beat|Fensterbank voll|Pop-Schlagzeug
+  36:X..x...x..X....xX..x...x..Xx....
+  38:....X..x.x..X.......X..x.x..X.x.
+  42:o.x.o.xxo.x.o.x.o.x.o.xxo.x.o...
+  46:..............................x.
+  70:..x...x...x...x...x...x...x...x.
+beat|Fensterbank Refrain|Pop-Schlagzeug
+  36:X..x..x...X..x..X..x..x...X...x.
+  38:....X.......X..x....X....x..X..x
+  51:o.x.o.xxo.x.o.xxo.x.o.xxo.x.o.xx
+  54:....o.......o.......o.......o...
+# Familie Pantoffel: noch gemütlicher
+beat|Pantoffel leise|Besen-Schlagzeug
+  36:X.......x.......
+  38:....X.......X...
+  51:x...x.x.x...x.x.
+beat|Pantoffel|Besen-Schlagzeug
+  36:X.........X..x..X.........X.....
+  38:....X..o.o..X..o....X..o.o..X.oo
+  51:X.o.X.ooX.o.X.ooX.o.X.ooX.o.X.o.
+beat|Pantoffel voll|Hip-Hop-Maschine
+  36:X.x....X..X.....X.x....X..X.x...
+  38:....X.......X.......X......xX...
+  39:....o.......o.......o.......o...
+  42:xx.xx.xxxx.xx.x.xx.xx.xxxx.xx.xx
+  46:..............o.................
+beat|Verschlafen|Hip-Hop-Maschine
+  36:X..........X....X.X........X..x.
+  38:.....o......X........o......X...
+  42:x.x..xx.x.x..xx.x.x..xx.x.x..xxx
+
+perk|Regentropfen|Hip-Hop-Maschine
+  81:x.....x......x......x.....x.....
+  75:....x....x.......x..........x..x
+perk|Teelöffel|Pop-Schlagzeug
+  81:....X.......X.x.....X.......X..x
+  37:..x.......x..x....x.......x.....
+perk|Reisdose|Hip-Hop-Maschine
+  70:X.oxX.ooX.oxX.oo
+perk|Bongo unterm Tisch|Pop-Schlagzeug
+  60:...xo......x..o....xo....x......
+  61:X.....x.X.......X.....x...X.x...
+perk|Streichholz|Besen-Schlagzeug
+  69:X.oXX.ooX.oXXooX
+  37:..............X.
+perk|Dielenknarzen|Pop-Schlagzeug
+  73:......X...................X.....
+  76:X..o.....o....o.X..o.....o..X...
+
+fill|Umblättern|Hip-Hop-Maschine
+  36:X...............
+  38:....o..x.x.xxo..
+  42:x.x.x.........x.
+fill|Stolperschritt|Pop-Schlagzeug
+  36:X..X....X.......
+  38:....X..x.xx.x.oX
+  46:............x...
+fill|Kissenschlacht|Pop-Schlagzeug
+  36:X...X...........
+  48:.....xXo........
+  45:........xXo.....
+  41:...........xXoX.
+fill|Augen zu|Hip-Hop-Maschine
+  36:X...............X...............
+  38:....o.......o.......o...........
+  42:x.x.x.x.x.x.x.x.x.x.............
+fill|Buch zu|Besen-Schlagzeug
+  36:X...............
+  51:X...............
+  38:X...............
+
+# Familie Kakao: Bass
+bass|Kakao ruhig|E-Bass
+  C2-6! .-2 C2-3 .-1 E2-2 D2-2?
+bass|Kakao treibend|E-Bass
+  C2-3! C2-1? .-2 E2-2 F2-2! E2-1? .-1 D2-2 B1-2 C2-3! C2-1? .-2 E2-2 F2-2! E2-2 D2-2 .-2
+bass|Kakao Refrain|E-Bass
+  C2-2! .-1 C2-1? E2-2! D2-2 C2-2! .-1 C2-1? A1-2 B1-2 C2-2! .-1 C2-1? E2-2! F2-2 E2-2! D2-2 C2-2 .-2
+bass|Kater auf Samt|Synth-Bass
+  C2-4! .-3 C2-1? G2-4! .-2 E2-2
+bass|Kontrabrumm|E-Bass
+  C2-8! E2-4? D2-4? C2-8! F2-4? E2-4?
+bass|Fauler Sonntag|E-Bass
+  .-2 C2-4! .-2 E2-3! .-1 C2-2? .-2
+bass|Decke drüber|E-Bass
+  C2-3! .-1 E2-2? D2-2? C2-8!
+
+# Familie Plüschsofa: Septimen und Nonen
+akkorde|Plüschsofa Fläche|80er E-Piano
+  E4+G4+B4+D5-14 .-2 G4+B4+D5+E5-8 E4+G4+B4+D5-6? .-2
+akkorde|Plüschsofa Rhythmus|80er E-Piano
+  C4+E4+G4+B4+D5-3 .-1 E4+G4+B4+D5-1? .-2 E4+G4+B4+D5-3? .-2 E4+G4+B4+D5-2? .-2
+akkorde|Plüschsofa Refrain|Altes Klavier
+  C4+E4+G4+B4+D5-3 .-1 G4+B4+D5+E5-2? .-1 E4+G4+B4+D5-3 .-2 G4+B4+D5+E5-2? E4+G4+B4+D5-2? C4+E4+G4+B4+D5-3 .-1 G4+B4+D5+E5-2? .-1 E4+G4+B4+D5-5 .-2 E4+G4+C5-2?
+akkorde|Zerlesenes Buch|Gitarre
+  C4-2! G4-2? B4-2 D5-2! B4-2? G4-2 E4-2 G4-2?
+akkorde|Wohnzimmerjazz|Klavier
+  .-2 E4+G4+B4+D5-2! .-3 E4+G4+B4+D5-1? .-2 G4+B4+D5+E5-3! .-3 .-2 E4+G4+B4+D5-2! .-3 E4+G4+B4+D5-1? E4+G4+B4+D5-4 .-4
+akkorde|Kerzenwachs|Jazzorgel
+  C4+G4+B4-16? C4+G4+D5-8? C4+G4+B4-8?
+akkorde|Schallplatte|80er E-Piano
+  C4+E4+G4+B4-1! E4-1? G4-1? B4-1 D5-4! .-2 B4-1? D5-1 G4-4
+akkorde|Hängematte|Lagerfeuer-Gitarre
+  C4-2! .-1 G4-1? E4+B4-2 .-2 C4-2! .-1 G4-1? E4+D5-2! .-2
+akkorde|Gute Nacht|80er E-Piano
+  C3+G3-2! E4-2? G4-2? B4-2 D5+G5-8!
+
+# Stimmung C Am F G
+melodie|Papierboot Frage|Altes Klavier
+  E5-3! D5-1? C5-2 G4-4 .-2 A4-2? B4-2 C5-3! B4-1? A4-2 E4-4 .-2 G4-2? A4-2
+melodie|Papierboot Antwort|Altes Klavier
+  A4-3! C5-1? E5-2 C5-4 .-2 D5-2? C5-2 B4-3! D5-1? G4-8 .-4
+melodie|Papierboot Refrain|Klarinette
+  G5-4! E5-2 D5-2? E5-6 .-2 E5-4! C5-2 B4-2? C5-6 .-2 A4-2 C5-2 E5-4! G5-2 E5-2? C5-4 D5-6! B4-2 G4-6 .-2
+melodie|Schneekugel Frage|Kalimba
+  G5-2! .-1 E5-1? B4-2 D5-2 E5-4! .-4 E5-2! .-1 C5-1? G4-2 B4-2 C5-4! .-4
+melodie|Schneekugel Antwort|Kalimba
+  C5-2! .-1 E5-1? A5-2 G5-2 E5-4! .-4 D5-2! .-1 E5-1? G5-2 A5-2 G5-2 D5-2? .-4
+melodie|Tagtraum|Xylophon
+  .-4 E5-1? G5-1 A5-2! .-2 G5-2? E5-2 D5-2 .-4 E5-1? G5-1 E5-2! .-2 D5-2? C5-2 A4-2
+melodie|Regenpause|Querflöte
+  E5-6 D5-2? G5-8 E5-6 C5-2? A4-8 C5-6 E5-2? A5-6! G5-2 G5-4 D5-4? B4-8
+melodie|Welt auf leise|Altes Klavier
+  E5-3! D5-1? G4-2? B4-2 C5-8
+
+effekt|Plattenknistern|plattenknistern.wav
+effekt|Regen am Fenster|regen.wav
+effekt|Band ab|bandanlauf.wav
+effekt|Band steht|bandstopp.wav
+effekt|Nadel aufsetzen|nadel.wav
+effekt|Müdes Ooh|stimme-ooh.wav
+effekt|Seite umblättern|umblaettern.wav
+effekt|Schiefe Spieluhr|nachtglocke.wav
+effekt|Langsamer Kratzer|scratch.wav
+effekt|Teekessel atmet|kessel.wav
+effekt|Kissenschlag|tiefschlag.wav
+
+# Familie Teppichkante: Rimshot-Beat, der sich hinten anlehnt, von leise bis Refrain
+beat|Teppichkante leise|Besen-Schlagzeug
+  36:o......x........o......x..x.....
+  37:....o.......o.......o.......o...
+  42:x...x...x...x...x...x...x...x...
+beat|Teppichkante|Hip-Hop-Maschine
+  36:X..x......X.....X..x...x..X.....
+  37:....X.......X..x....X..x....X...
+  42:x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.
+  70:..x...x...x...x...x...x...x...x.
+beat|Teppichkante voll|Pop-Schlagzeug
+  36:X..x......X..x..X..x...x..X...x.
+  38:....X..x.x..X..x....X.x..x..X.xx
+  51:o.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.
+  44:....x.......x.......x.......x...
+  37:..........x...........x.......x.
+beat|Teppichkante Refrain|Hip-Hop-Maschine
+  49:o...............................................................
+  36:X..X...x..X.....X..X...x..X..x..X..X...x..X.....X..X...x.XX...x.
+  38:....X.......X.......X..x....X..x....X.......X.......X..x.x..X.xX
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+  42:o.x.oxx.o.x.o.xxo.x.oxx.o.x.o.xxo.x.oxx.o.x.o.xxo.x.oxx.o.x.o.xx
+  46:..............................o.................................
+  54:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.
+# Familie Dachluke: Besen und Jazzbecken
+beat|Dachluke leise|Besen-Schlagzeug
+  51:X...X..oX...X...
+  36:o.......o.....x.
+  44:....X.......X...
+  37:..............o.
+beat|Dachluke|Besen-Schlagzeug
+  51:X...X..xX...X..xX...X..xX...X..x
+  36:X.....x...X.....X.....x....X....
+  38:..x.o..x..x.o.....x.o..x.x..o.x.
+  44:....x.......x.......x.......x...
+beat|Dachluke voll|Pop-Schlagzeug
+  51:X...X..xX..xX..xX...X..xX..xX..x
+  36:X.....X..xX.....X..x..X....X..x.
+  38:..x.X..x.x..X.x...x.X.x..x..X.xx
+  44:....X.......X.......X.......X...
+  45:..........................x..x..
+beat|Herzklopfen|Hip-Hop-Maschine
+  36:X.x.....X.x.....X.x.....X.x...x.
+  37:......x.....x.........x.....x..x
+  70:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+perk|Büroklammer|Hip-Hop-Maschine
+  75:..x....x..x.......x....x.....x..
+  37:......x...............x...x.....
+perk|Besen in der Ecke|Besen-Schlagzeug
+  38:x.xxo.xxx.xxo.x.x.xxo.xxx.x.oxxx
+perk|Leises Tamburin|Pop-Schlagzeug
+  54:....o..x....o.x.....o..x..x.o...
+  81:..............x.................
+perk|Congas auf Socken|Pop-Schlagzeug
+  63:..x...X...x..X....x...X..x...Xx.
+  64:X..x....X.......X..x....X..x....
+perk|Erbsen im Glas|Hip-Hop-Maschine
+  69:..xo..xo..xo..xx
+  42:o.......o.......
+fill|Nochmal eingenickt|Hip-Hop-Maschine
+  36:X.....X.........
+  37:....o...........
+  70:x.x.x.x.x...x...
+fill|Besenrunde|Besen-Schlagzeug
+  36:X.......X.......
+  38:x.xxo.xxoxxooxoX
+  51:X...x...x.......
+fill|Drei Stufen runter|Pop-Schlagzeug
+  36:X..x..X.........
+  50:......o.x.......
+  48:.........ox.....
+  45:............o.x.
+  41:..............oX
+fill|Plattenpause|Hip-Hop-Maschine
+  36:X..x......X.....X..X............
+  37:....X.......X.......X...........
+  70:xxxxxxxxxxxxxxxxx.x...........xx
+# Bass
+bass|Müder Dackel|E-Bass
+  C2-3! .-1 E2-2 G2-4! .-2 E2-2 C2-2 C2-3! .-1 E2-2 G2-4! .-2 F2-2 D2-2
+bass|Honigglas|Synth-Bass
+  C2-12! .-4 C2-8! .-2 G2-6 C2-12! .-4 C2-6! D2-2? E2-4 G2-4
+bass|Hausschuh-Funk|E-Bass
+  C2-2! .-1 C2-1? .-2 C2-1 .-1 E2-2! .-2 G2-2 E2-1? D2-1 C2-2! .-1 C2-1? .-2 C2-1 .-1 G2-3! .-1 F2-2 D2-2
+bass|Spaziergang zum Bäcker|E-Bass
+  C2-4! D2-4 E2-4 G2-4? C2-4! E2-4 F2-4 G2-4?
+bass|Halb wach|Synth-Bass
+  C2-2! .-6 .-2 C2-2? G2-4!
+# Akkorde
+akkorde|Samstag Fläche|Traumwelt
+  C4+G4+B4-16? C4+G4+D5-16? C4+E4+B4-16? C4+G4+B4-16?
+akkorde|Samstag Zupfen|Lagerfeuer-Gitarre
+  C4-2! G4-1? B4-1 D5-2 B4-1? G4-1 E4-2! G4-1? B4-1 E5-2 B4-2? C4-2! G4-1? B4-1 E5-2 D5-1? B4-1 G4-2! B4-1? D5-1 B4-4
+akkorde|Samstag Refrain|80er E-Piano
+  C4+E4+G4+B4-4! .-2 E4+G4+B4+D5-2? E4+G4+B4+D5-4! .-4 C4+E4+G4+B4-4! .-2 E4+G4+B4+D5-2? G4+B4+D5-3! E4+G4+B4-3? D4+G4+B4-2
+akkorde|Harfe im Hausflur|Harfe
+  C4-1! E4-1 G4-1 B4-1 D5-4! .-2 B4-2? G4-4 C4-1! E4-1 G4-1 B4-1 E5-4! .-2 D5-2? B4-4
+akkorde|Orgel auf Zehen|Jazzorgel
+  .-2 C4+G4+B4-1! .-1 .-4 .-2 C4+G4+B4-1! C4+G4+B4-1? .-4 .-2 C4+G4+B4-1! .-1 .-4 .-1 E4+G4+D5-2! .-1 E4+G4+B4-2? .-2
+akkorde|Klavier mit Kaugummi|Altes Klavier
+  C3-4! E4+B4-4? G3-4 E4+B4-2? D4+G4-2?
+# Melodien über C Am F G
+melodie|Bäckerduft Frage|Klarinette
+  .-2 G4-2 C5-2! D5-2 E5-6! .-2 .-2 G4-2 C5-2! D5-2 C5-2 A4-4 .-2
+melodie|Bäckerduft Antwort|Klarinette
+  .-2 A4-2 C5-2! E5-2 G5-6! .-2 E5-2! D5-2 B4-2 D5-2 G4-6! .-2
+melodie|Bäckerduft Refrain|Altes Klavier
+  E5-2! G5-4 E5-2? D5-2 C5-4! .-2 E5-2! A5-4 G5-2? E5-2 C5-4! .-2 A4-2! C5-4 E5-2? G5-2 E5-4! .-2 D5-3! E5-1? D5-2 B4-2 G4-6 .-2
+melodie|Milchschaum|Glockenspiel
+  G5-1! .-2 E5-1 .-2 D5-2! .-8 G5-1! .-2 E5-1 .-2 C5-2! .-4 A4-2? C5-2
+melodie|Gitarre am Fluss|Gitarre
+  E5-2! D5-1 C5-1? G4-4 .-4 A4-2 C5-2 E5-2! D5-1 C5-1? A4-4 .-8 C5-2! D5-1 E5-1? A4-4 .-4 C5-2 E5-2 D5-6! B4-2? G4-4 .-4
+melodie|Langsamer Aufzug|Handpan
+  A4-2! C5-2 D5-2 .-2 G4-2! A4-2 E4-2 .-2
+melodie|Kopf auf der Bank|Saxophon
+  G4-4! .-2 E4-2 G4-2 A4-2 C5-4! A4-6! G4-2? E4-4 .-4 A4-4! .-2 C5-2 D5-2 C5-2 A4-4! G4-6! A4-2? D5-4 .-4
+effekt|Löffel in der Tasse|loeffel-in-der-tasse.wav
+effekt|Bleistift kritzelt|bleistift.wav
+effekt|Kassette klackt|kassette-klackt.wav
+effekt|Kater schnurrt|kater-schnurrt.wav
+effekt|Akkord mit Eselsohr|eselsohr-akkord.wav
+effekt|Pfeifen beim Abwasch|abwasch-pfeifen.wav
+effekt|Küchenuhr|kuechenuhr.wav|2
+effekt|Großes Gähnen|grosses-gaehnen.wav
+effekt|Gestern rückwärts|gestern-rueckwaerts.wav
+effekt|Zwei Flageoletts|flageoletts.wav
+
+# aufbau: 1|Plattenknistern|2; 1|Plüschsofa Fläche|4; 3|Plattenknistern|2; 3|Fensterbank leise|2; 5|Fensterbank|7; 5|Kakao ruhig|8; 5|Plüschsofa Rhythmus|8; 5|Papierboot Frage|2; 7|Papierboot Antwort|2; 9|Papierboot Frage|2; 9|Reisdose|4; 11|Papierboot Antwort|2; 12|Umblättern|1; 13|Fensterbank Refrain|7; 13|Kakao Refrain|8; 13|Plüschsofa Refrain|8; 13|Kerzenwachs|8; 13|Papierboot Refrain|8; 13|Teelöffel|7; 20|Stolperschritt|1; 21|Pantoffel leise|2; 21|Zerlesenes Buch|4; 21|Schneekugel Frage|2; 23|Kontrabrumm|2; 23|Schneekugel Antwort|2; 23|Augen zu|2; 24|Band ab|1; 25|Fensterbank Refrain|4; 25|Kakao Refrain|4; 25|Plüschsofa Refrain|4; 25|Kerzenwachs|4; 25|Papierboot Refrain|4; 25|Reisdose|4; 29|Buch zu|1; 29|Decke drüber|1; 29|Gute Nacht|1; 29|Welt auf leise|1

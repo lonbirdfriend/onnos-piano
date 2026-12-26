@@ -1,0 +1,1 @@
+<Project><PropertyGroup><Fach Condition="'$(Selbst)' == '1'">selbst/</Fach><BaseIntermediateOutputPath>$(TEMP)/onno-pruefstand/$(Fach)obj/</BaseIntermediateOutputPath><BaseOutputPath>$(TEMP)/onno-pruefstand/$(Fach)bin/</BaseOutputPath></PropertyGroup></Project>

@@ -1,0 +1,171 @@
+﻿ONNOS KLAVIER
+
+So geht’s los
+1. "Onnos-Klavier-Setup.exe" starten. Wer das Programm als Ordner bekommen hat: den ganzen Ordner auf den
+   Computer kopieren, nicht nur die einzelne Datei.
+2. Keyboard oder Digitalpiano einschalten und per USB direkt an den Computer anschließen. Gedacht ist das
+   Programm für alle mit USB-MIDI, am besten mit 49 bis 88 Tasten. Ausprobieren geht auch ohne, mit Maus und
+   Computertastatur.
+3. "Onnos Klavier" doppelklicken, im Ordner heißt die Datei "Klavier.exe". Onno kommt angeflogen,
+   ein Klick oder eine Taste, und es geht los.
+   Ein neues Keyboard erkennt das Programm selbst und nimmt an, wie viele Tasten es hat. Hat es mehr, merkt
+   es das beim Spielen. Stimmt die Zahl nicht, oben rechts auf den Namen klicken und die Tasten zählen.
+   Falls Windows beim ersten Mal warnt: "Weitere Informationen", dann "Trotzdem ausführen".
+Alles läuft ohne Internet (Windows 10 oder 11).
+{nur suche}
+Gibt es Internet, sieht das Programm höchstens einmal am Tag nach, ob es eine neue Fassung gibt, und spielt
+sie beim Schließen ein. Spielstand und eigene Sachen bleiben. Abschalten lässt sich das im Programm unter
+"Für Erwachsene".
+{ende}
+Die Sprache lässt sich im Programm unter "Für Erwachsene" umstellen. This program also speaks English, see README.txt.
+Ein Symbol für den Desktop legt das Programm beim ersten Start auf Wunsch an.
+
+Was kostet das?
+Nichts. Alles ist kostenlos und quelloffen. Keine Werbung, kein Abo, nichts zu kaufen.
+Wer mag, gibt freiwillig einen Kaffee aus. Der Knopf dafür steht im Programm unter "Für Erwachsene".
+
+Was ist drin?
+- Instrumente  55 Stück zum Anklicken und Losspielen. "Überrasch mich" sucht eins für dich aus.
+- Looper       Bis zu sechs Spuren, die im Kreis laufen, dazu sieben Beats. Aufnehmen drücken, spielen,
+               noch einmal drücken: Es läuft weiter, und du spielst dazu. Loops lassen sich speichern.
+- Studio       Eigene Songs bauen: rund 2.900 Bausteine in 29 großen und sechs kleinen Paketen, von Techno über
+               Swing bis Shanty-Rave. Auf Spuren ziehen, länger oder kürzer machen, Hall und Echo dazu. Der
+               Würfel baut einen ganzen Song vor, und fertige Beispiele zum Auseinandernehmen gibt es auch.
+               Rechtsklick auf einen Baustein zeigt, was noch geht: höher, tiefer, dumpfer, ein- und ausblenden.
+               Eigenes geht genauso: einspielen, Beats antippen, Loops aus dem Looper holen, Klangdateien
+               laden oder mit dem Mikrofon aufnehmen, verfremden und auf den Tasten spielen.
+               Fertige Songs gibt es als MP3 zum Verschicken oder als WAV zum Weiterbearbeiten.
+               Onno zeigt beim ersten Mal alles, wenn du magst.
+               Später findest du ihn oben unter dem Fragezeichen.
+- Songs        Rund 350 Stücke, von "Alle meine Entchen" bis zur Mondscheinsonate. Viele Lieder gibt es lang
+               (mit Vorspiel, mehreren Strophen und Band) und kurz.
+               Üben (wartet auf dich), Mitspielen (mit Sternen) oder Anhören. Schwere Stellen lassen
+               sich als Abschnitt üben, das Tempo passt sich an.
+               Noten, Balken, Tastenlicht, Notennamen, Fingersatz, Oktopus, Metronom, Treffer und Band
+               lassen sich einzeln an- und ausschalten. "Treffer" zeigt beim Mitspielen, wie genau jede
+               Note saß. "Oktopus" lässt zwei Oktopusse über die Tasten laufen, einen je Hand. Die Zahl am Arm
+               ist der Finger, den du nimmst: 1 ist der Daumen, 5 der kleine Finger.
+               Das Druckerzeichen in derselben Zeile bringt die Noten auf Papier, mit Fingersatz und
+               Notennamen, wenn sie eingeschaltet sind.
+               Am Ende gibt es eine Auswertung und von Onno etwas Wissenswertes. Das meiste stimmt sogar.
+- Lernen       Lernweg mit über 120 Lektionen in acht Stufen, eine kurze Übung für jeden Tag, dazu Training für
+               Noten, Blattspiel, Rhythmus, Gehör, Akkorde und Tonleitern. Und eine Band zum Mitspielen.
+
+Onno
+Onno ist eine Möwe, trinkt zu viel Tee und hat zu allem eine Meinung. Die Flamme oben rechts zeigt, wie
+viele Tage in Folge du gespielt hast. Ein Klick darauf oder auf das Zimmer auf der Startseite öffnet
+seine Teestube.
+- Serie        Kalender, Rekord und Rettungsringe. Verpasst du einen Tag, rettet ein Rettungsring die
+               Serie. Höchstens zwei liegen bereit, nach sieben Tagen gibt es einen neuen. Hier stellst
+               du auch ein, wie viel Onno redet, oder schickst ihn in den Urlaub.
+- Stammplatz   Auf den anderen Seiten steht Onno rechts unten in der Ecke. Liegt etwas hinter ihm, halt die Maus
+               kurz darauf, dann geht er zur Seite. In der Stube kannst du ihn mit der Maus hochheben.
+- Kluntjes     So heißt der Kandis im Ostfriesentee, und so heißt hier das Geld. Kluntjes gibt es für
+               Lieder, Lektionen, Übungen und eine Dose am Tag. Zehn ganze Lieder, und das
+               Tagesangebot im Laden ist so gut wie bezahlt. Für echtes Geld gibt es sie nie.
+- Laden        Jeden Tag liegt etwas anderes im Regal, manches nur eine Woche lang, manches nur zu Ostern,
+               im Sommer oder an Weihnachten. Ein Klick zeigt das Teil groß, die Lupe geht noch näher ran.
+               Anprobieren kostet nichts, auch mehrere Teile auf einmal.
+- Schrank      Onno anziehen: Hüte, Brillen, Bärte, Pullover, Schuhe, und einen Freund bekommt er auch.
+- Einrichten   Möbel aus der Liste ins Zimmer ziehen oder anklicken. Klick auf ein Möbel im Zimmer:
+               Farbe wechseln, spiegeln, größer, kleiner, nach vorn, nach hinten, wegräumen. Pfeiltasten
+               schieben fein, Entf räumt weg, Strg+Z macht rückgängig. Die Kamera macht ein Foto.
+- Zimmer       Robbert Robbe vermittelt drei weitere, auf Kredit und ohne Zinsen.
+- Farbtag      Mittwochs und samstags gibt es deine Sachen im Laden auch in anderen Farben.
+- Spaziergang  Auf der Startseite ist Onno unterwegs. Orte, Wetter und Leute wechseln, je weiter er kommt.
+- Bildschirmschoner
+               Die Sonne oben rechts schickt Onno sofort los. In der Teestube unter "Serie" macht
+               "Als Windows-Bildschirmschoner" ihn zum Bildschirmschoner für den ganzen Computer.
+- Spielekiste  Gibt es im Laden. Sechs kleine Spiele, gespielt mit den Klaviertasten, dem Pedal oder dem Hebel.
+               Jedes kostet Kluntjes, die Reihenfolge ist egal.
+               Eltern können sie unter "Für Erwachsene" für jeden Spielstand auf 10, 20 oder 30 Minuten am
+               Tag begrenzen oder ganz ausschalten.
+- Deichhuhn    Je fester der Anschlag, desto höher fliegt der Schuss. Nachladen: Pedal, Leertaste oder
+               Hebel zur Seite.
+               Jede Runde läuft gleich ab. Wer sie sich merkt, holt mehr Punkte.
+- Witze        Ein Vorrat ist da, drei Pakete gibt es im Laden: schlechte, okaye und “gute”.
+Und es gibt Geheimnisse. Mehr steht hier nicht.
+Eigene Witze: eine Textdatei "eigene-witze.txt" in den Ordner "daten" legen, je Zeile ein Witz. Teile mit
+| trennen, der letzte ist die Pointe. Ein ~ macht eine kleine Kunstpause. Vorbild: "daten\witze.txt".
+Eigene Sprüche: genauso in "eigene-sprueche.txt", Aufbau wie in "daten\onno.txt".
+
+Mehrere Spieler
+Oben beim Fragezeichen steht "Wer spielt?". Dort bekommt jeder einen eigenen Spielstand, höchstens sechs, mit
+eigenen Sternen, Kluntjes, Zimmern, Loops und Songs. Ab dem zweiten fragt das Programm beim Start, wer spielt.
+Eltern sehen unter "Für Erwachsene", wie viel gespielt und was geschafft wurde. Nur dort lässt sich ein
+Spielstand löschen, er kommt in den Papierkorb von Windows. Nichts davon verlässt den Computer.
+
+Dein Keyboard
+Oben rechts steht sein Name. Ein Klick darauf öffnet alles, was dazugehört: Tasten neu zählen, Anschlag
+leicht, normal oder schwer, und bei mehreren Geräten die Auswahl. Drückst du am Keyboard einen Knopf, den
+das Programm kennt, leuchtet dort ein Punkt auf.
+- Haltepedal: hält die Töne, auch beim Mitspielen.
+- Oktavtaste an kleinen Keyboards: Der Bildschirm wandert mit, sobald du danach spielst.
+- Hebel oder Räder: biegen den Ton oder lassen ihn vibrieren.
+- Programmtasten + und -: ein Instrument weiter oder zurück, an Keyboards bis 61 Tasten.
+- Start und Stopp: im Looper aufnehmen und anhalten, bei Songs starten.
+- Wenige Tasten: Passt ein Lied nicht, rückt das Programm deine Tasten um eine Oktave. Was dann noch
+  übersteht, spielt es selbst und sagt, wie viele Töne das sind.
+- 76 oder 88 Tasten in einem kleinen Fenster: Zu sehen sind fünf Oktaven, der Ausschnitt folgt dem Spiel.
+
+Cakewalk/Roland A-500S
+Die Knöpfe dieses Keyboards kennt das Programm genau. Onnos Klavier ist kein Produkt von Roland.
+- Vor dem ersten Mal den kleinen Schalter ADVANCED DRIVER (seitlich am Gerät) auf OFF stellen, dann das
+  Keyboard einmal aus- und wieder einschalten. Ein Treiber ist so nicht nötig.
+- PGM CHANGE drücken, dann am VALUE-Regler drehen: durch alle Instrumente blättern.
+- MIDI CH drücken, am VALUE-Regler drehen und eine Taste spielen: 16 Lieblingsinstrumente. Der Wechsel
+  kommt mit dem nächsten Ton, vorher schickt das Keyboard nichts.
+- OCTAVE - und +: höher oder tiefer spielen, von -4 bis +5. Beide zusammen: zurück zur Mitte. Das
+  Keyboard verrät die Taste nicht. Das Programm erkennt sie an den nächsten Tönen und wandert dann mit.
+- Hebel: zur Seite biegt den Ton, nach vorn lässt ihn vibrieren.
+- MIDI CH und PGM CHANGE gleichzeitig drücken, bis beide leuchten: Jetzt sind sie START und STOP.
+  START nimmt im Looper auf und beendet die Aufnahme, STOP hält an und spielt wieder ab. VALUE regelt
+  die Lautstärke. Noch einmal beide drücken schaltet zurück.
+
+Am Computer
+- Buchstabentasten A bis L spielen Töne, die Leertaste startet Aufnahme oder Song. Ist kein Keyboard
+  angesteckt, stehen die Buchstaben auf den Tasten.
+- Im Studio spielt die Leertaste immer den Song ab und hält ihn an. Strg+C, X und V kopieren, schneiden aus und
+  fügen beim Strich ein, Strg+D verdoppelt, Entf löscht, Strg+Z und Y gehen zurück und wieder vor.
+
+Anhören im Studio
+Steht der Song, spielt ein angeklickter Baustein sich allein vor. Noch ein Klick hält ihn an.
+
+Effekte im Studio
+Einen Baustein anklicken und in der Leiste auf die Sterne drücken: Da liegen 14 Effekte, von Stottern bis
+Band-Stopp. Der farbige Balken sagt, wo der Effekt wirkt, an den Enden wird er kürzer und länger. In die Kurve
+klicken setzt einen Punkt, Ziehen verschiebt ihn, ein Rechtsklick nimmt ihn weg. Oben ist viel, unten ist nichts.
+Mehrere Effekte übereinander gehen auch.
+
+Eigene Töne im Studio
+Einen Baustein anklicken und auf "Dazuspielen" drücken: Er läuft im Kreis, und was du spielst, kommt dazu.
+Ein Doppelklick zeigt seine Töne. Klicken setzt einen, Ziehen verschiebt ihn, am rechten Rand wird er länger,
+Entf löscht ihn. Mitgelieferte Bausteine bleiben dabei, wie sie sind: Du änderst immer deine eigene Fassung.
+
+Eigene Songs
+MIDI-Dateien (Endung .mid oder .kar) in den Ordner "Lieder\Eigene Songs" legen. Sie erscheinen dann bei
+"Songs". Steckt ein Liedtext darin, läuft er mit. Viele Lieder im Programm haben ihren Text schon dabei,
+bei den übrigen geht es über "Text einfügen".
+Eigene Texte liegen als Textdateien im Ordner "Eigene Liedtexte".
+
+Wenn etwas nicht klappt
+- Oben rechts steht "Keyboard anschließen": Keyboard aus- und einschalten, USB-Kabel neu einstecken, am
+  besten direkt am Computer. Manche Geräte brauchen den Treiber des Herstellers.
+- Oben rechts steht "Keyboard ist belegt": Ein anderes Programm benutzt es gerade. Andere Musikprogramme
+  und Browser-Seiten mit Klavier schließen, dann ist es nach ein paar Sekunden frei.
+- Es klingt doppelt: Das Keyboard spielt selbst mit. Dort leiser drehen oder "Local Off" einstellen.
+- Der Anschlag ist zu leise oder immer gleich laut: oben rechts auf den Namen klicken, dann "Leicht" oder
+  "Schwer" wählen. Ein Keyboard ohne Anschlagdynamik klingt immer gleich laut.
+- Das Mikrofon nimmt nichts auf: In den Windows-Einstellungen unter "Datenschutz und Sicherheit", "Mikrofon"
+  den Zugriff für Desktop-Apps erlauben.
+- Der Ton kommt verzögert: Kabelkopfhörer oder Lautsprecher statt Bluetooth benutzen.
+- Aus dem Keyboard kommt nichts: Die Klänge spielt der Computer, also dort die Lautstärke prüfen.
+
+Mit KI gebaut
+Das Programm, seine Zeichnungen und viele Texte sind mit Hilfe von KI entstanden. Was hineinkommt und was
+nicht, hat ein Mensch entschieden. Findest du einen Fehler, freuen wir uns über eine Nachricht.
+
+Kontakt: {kontakt}
+Webseite: {webseite}
+Im Ordner "lizenzen" liegen Bedingungen.txt, Datenschutz.txt, Sicherheit.txt und Fremdteile.txt mit allen
+fremden Bestandteilen und ihren Lizenzen. Alle vier zeigt auch das Programm unter "Für Erwachsene".

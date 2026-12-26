@@ -1,0 +1,43 @@
+{
+ "_hinweis": "Alles Veränderliche der Webseite. Nach jeder Änderung: python bauen.py. Leere Adressen lassen den Verweis einfach weg.",
+ "domain": "https://www.example.org",
+ "spielen": "spielen/",
+ "spielen_en": "spielen/?sprache=en",
+ "_repo": "Adresse des Quelltextes bei GitHub, z. B. https://github.com/name/onnos-klavier. Ist download_adresse leer, zeigt der Windows-Knopf auf die neueste Fassung dort",
+ "repo": "https://github.com/lonbirdfriend/onnos-piano",
+ "download_datei": "Onnos-Klavier-Setup.exe",
+ "download_adresse": "",
+ "fassung": "1.1",
+ "kaffee_adresse": "https://buymeacoffee.com/federbox",
+ "lektionen": 125,
+ "stufen": 8,
+ "lieder": 300,
+ "instrumente": 55,
+ "windows": "10 oder 11",
+ "windows_en": "10 or 11",
+ "getestete_keyboards": [
+  "Roland A-500S"
+ ],
+ "impressum": {
+  "name": "",
+  "strasse": "",
+  "ort": "",
+  "land": "Deutschland",
+  "land_en": "Germany",
+  "email": "",
+  "zweiter_weg": "",
+  "ustid": ""
+ },
+ "hoster": "",
+ "log_tage": "",
+ "avv": "",
+ "konto_anbieter": "",
+ "_zaehlung": "Name des Besucherzählers. Leer = der Abschnitt im Datenschutz entfällt",
+ "zaehlung": "",
+ "update_weg": "",
+ "download_hoster": "",
+ "meta": "",
+ "aufsicht": "",
+ "stand": "Dezember 2026",
+ "stand_en": "December 2026"
+}

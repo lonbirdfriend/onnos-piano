@@ -1,0 +1,10 @@
+﻿Found a security problem?
+
+Please write to {kontakt} with the subject “Security”. It helps to know the version (this one is {fassung}), what happens and how to reproduce it. Please do not publish anything until a new version is out.
+
+How the program is protected
+- It runs without administrator rights.
+{nur suche}
+- It downloads new versions over https only and installs them only with a valid signature. If a new version fails to start, it puts the old one back.
+{ende}
+- Components made by others are listed with their versions in “Third-Party.txt”.

@@ -1,0 +1,363 @@
+{
+ "keyboard": {
+  "titel": "Kabelhilfe: Welches Kabel passt an mein Keyboard?",
+  "beschreibung": "Vier Buchsen, vier Antworten. So kommt dein Keyboard an den Rechner und in Onnos Klavier.",
+  "h1": "Erst mal hinten draufschauen.",
+  "vor": "Fast alles entscheidet sich an der Buchse auf der Rückseite. Dreh das Keyboard um und such dir das passende Bild aus.",
+  "buchsen": true,
+  "bloecke": [
+   {
+    "h": "Reihenfolge",
+    "l": [
+     "Keyboard ausschalten und das Kabel anschließen, erst am Keyboard, dann am Rechner.",
+     "Keyboard einschalten.",
+     "Onnos Klavier öffnen. Im Browser einmal erlauben, dass die Seite MIDI-Geräte benutzen darf.",
+     "Eine Taste drücken. Leuchtet sie auf, war es das schon."
+    ]
+   },
+   {
+    "h": "Es kommt nichts an",
+    "l": [
+     "Ist das Keyboard an? Klingt albern, ist aber der häufigste Grund.",
+     "Anderes USB-Kabel nehmen. Reine Ladekabel haben keine Leitungen für Daten.",
+     "Direkt am Rechner einstecken, nicht am Verteiler.",
+     "Bei runden MIDI-Steckern: „IN“ am Kabel gehört an „OUT“ am Keyboard. Vertauschen kostet nichts, einfach probieren.",
+     "Manche älteren Keyboards haben einen Schalter „Generic“ oder „USB Driver“ in den Einstellungen. Dort „Generic“ wählen."
+    ]
+   },
+   {
+    "h": "Man hört nichts, aber die Tasten leuchten",
+    "p": [
+     "Dann stimmt das Kabel, und es fehlt nur der Ton. Er kommt aus dem Rechner: Lautstärke in Windows prüfen und dort auch, ob der richtige Lautsprecher oder Kopfhörer ausgewählt ist. Das Programm nimmt den, den Windows nimmt."
+    ]
+   },
+   {
+    "h": "Welche Keyboards gehen",
+    "p": [
+     "Jedes, das sich bei Windows als MIDI-Gerät meldet. Das Programm erkennt es von selbst. Wie viele Tasten es hat, weiß es oft gleich, sonst merkt es das beim Spielen. Stimmt die Zahl nicht, zählst du mit zwei Tastendrücken nach.",
+     "Mit jedem Modell getestet haben wir es nicht. Ausprobiert ist es bisher mit: {geraete}. Wenn eins nicht will, sag es uns im Programm unter „Problem melden“."
+    ]
+   },
+   {
+    "h": "Gar kein Keyboard da",
+    "p": [
+     "Zum Ausprobieren reichen Maus und Computertastatur. Zum Lernen ist etwas Richtiges schöner. Es muss kein teures sein: ein gebrauchtes mit USB und fünf Oktaven genügt lange."
+    ]
+   }
+  ]
+ },
+ "impressum": {
+  "titel": "Impressum",
+  "h1": "Impressum",
+  "entwurf": true,
+  "bloecke": [
+   {
+    "h": "Angaben nach § 5 DDG",
+    "adresse": [
+     "{?impressum.name|Vor- und Nachname oder Firma}",
+     "{?impressum.strasse|Straße und Hausnummer, kein Postfach}",
+     "{?impressum.ort|Postleitzahl und Ort}",
+     "{impressum.land}"
+    ]
+   },
+   {
+    "h": "Kontakt",
+    "adresse": [
+     "E-Mail: {?impressum.email|E-Mail-Adresse}",
+     "{?impressum.zweiter_weg|zweiter schneller Weg, zum Beispiel Telefon oder Kontaktformular}"
+    ]
+   },
+   {
+    "h": "Umsatzsteuer",
+    "p": [
+     "{?impressum.ustid|Umsatzsteuer-Identifikationsnummer, falls vorhanden. Sonst diesen Abschnitt streichen.}"
+    ],
+    "wenn": "impressum.ustid"
+   },
+   {
+    "h": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
+    "p": [
+     "{?impressum.name|Name und Anschrift wie oben}"
+    ]
+   }
+  ]
+ },
+ "datenschutz": {
+  "titel": "Datenschutz",
+  "h1": "Datenschutz",
+  "entwurf": true,
+  "vor": "Kurzfassung: Keine Cookies, keine Werbung, nichts von fremden Servern. Ohne Konto bleibt alles auf deinem Gerät.",
+  "bloecke": [
+   {
+    "h": "Wer verantwortlich ist",
+    "adresse": [
+     "{?impressum.name|Name}",
+     "{?impressum.strasse|Straße}, {?impressum.ort|Ort}",
+     "{?impressum.email|E-Mail-Adresse}"
+    ]
+   },
+   {
+    "h": "Beim Besuch dieser Seite",
+    "p": [
+     "Wer eine Webseite aufruft, schickt dem Server immer ein paar Angaben mit: IP-Adresse, Zeitpunkt, aufgerufene Adresse, Browser. Ohne die IP-Adresse wüsste der Server nicht, wohin mit der Seite.",
+     "Die Seite liegt bei {?hoster|Name und Anschrift des Hosters}. Dort stehen diese Angaben für {?log_tage|Zahl} Tage im Serverprotokoll und werden dann gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, das Interesse an einem sicheren und funktionierenden Betrieb. Mit dem Hoster besteht ein Vertrag nach Art. 28 DSGVO. {?avv|Vertrag abschließen und diesen Satz bestätigen}"
+    ]
+   },
+   {
+    "h": "Kurze Adressen in Anzeigen und Beiträgen",
+    "p": [
+     "In Anzeigen stehen Adressen wie „/w/moewe/“. Gezählt wird nur, wie oft eine solche Adresse aufgerufen wurde, nicht von wem. In deinem Browser wird dafür nichts gespeichert."
+    ]
+   },
+   {
+    "h": "Das Windows-Programm",
+    "p": [
+     "Lernstand, Aufnahmen und Einstellungen liegen auf deinem Rechner. Es gibt keine Nutzungsstatistik. Nur wer sich anmeldet, legt den Lernstand zusätzlich online ab.",
+     "Das Programm funktioniert ohne Internet. Nur die Update-Suche fragt online nach, und die lässt sich abschalten. Dabei erfährt GitHub (GitHub Inc., USA) deine IP-Adresse. {?update_weg|Update-Adresse und Rechtsgrundlage der Übermittlung prüfen}"
+    ]
+   },
+   {
+    "h": "Download",
+    "p": [
+     "Beim Laden der Datei fallen dieselben Angaben an wie beim Besuch der Seite. {?download_hoster|Falls die Datei woanders liegt: Anbieter nennen}"
+    ]
+   },
+   {
+    "h": "Spielen im Browser",
+    "p": [
+     "Ohne Konto bleibt alles in deinem Browser: Lernstand, Einstellungen und eigene Songs liegen in dessen Speicher auf deinem Gerät. Dort landen auch das Programm und seine Klänge, damit es beim nächsten Mal schneller startet und zur Not ohne Internet läuft. Löschst du dort die Daten der Seite, sind sie weg.",
+     "Mikrofon und angeschlossene Keyboards fragt der Browser einzeln ab, und zwar erst, wenn du sie benutzen willst. Was du damit aufnimmst, bleibt auf dem Gerät, bis du einen Song selbst veröffentlichst."
+    ]
+   },
+   {
+    "h": "Konto und Spielstand",
+    "p": [
+     "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail, Google oder Apple) und deinen Spielstand, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
+     "Datenbank und Anmeldung laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Beides benutzen wir nicht.",
+     "Bist du noch keine 16, frag bitte vorher deine Eltern."
+    ]
+   },
+   {
+    "h": "Veröffentlichte Songs",
+    "p": [
+     "Veröffentlichst du einen Song, sehen alle den Song, seinen Titel und deinen Spielnamen. Der Spielname ist aus einer Liste zusammengesetzt, dein echter Name steht nirgends. Du kannst den Song jederzeit wieder herunternehmen. Sterne zählen wir je Konto, angezeigt wird nur die Summe.",
+     "Damit niemand einen Song durch ständiges Abspielen nach oben schiebt, rechnen wir aus der IP-Adresse eine Prüfzahl aus, die nur einen Tag lang gilt und danach gelöscht wird. Die IP-Adresse selbst speichern wir dabei nicht. Dasselbe gilt, wenn du ohne Konto einen Song meldest."
+    ]
+   },
+   {
+    "h": "Problem melden",
+    "p": [
+     "Was du über „Problem melden“ schreibst, wird ein öffentlich lesbarer Eintrag im Projekt bei GitHub (GitHub Inc., USA). Schreib also nichts Persönliches hinein. Vor dem Absenden siehst du genau, was mitgeht.",
+     "Ein Bild vom Bildschirm ist nur dabei, wenn du es anhängst. Es ist nicht öffentlich, wir sehen es uns an und löschen es nach 30 Tagen."
+    ]
+   },
+   {
+    "h": "Besuche zählen",
+    "wenn": "zaehlung",
+    "p": [
+     "Wir zählen Besuche mit {?zaehlung|Name des Zählers}, ohne Cookies und ohne dich wiederzuerkennen. Festgehalten werden aufgerufene Seite, Herkunft, Land und Art des Geräts, zusammengefasst zu Zahlen."
+    ]
+   },
+   {
+    "h": "Buy me a coffee",
+    "p": [
+     "Der Verweis führt zu einem fremden Anbieter. Erst beim Klick erfährt er, dass es dich gibt. Dort gelten dessen Datenschutzhinweise."
+    ]
+   },
+   {
+    "h": "Unsere Seiten bei Facebook und Instagram",
+    "p": [
+     "Für Besuche dort sind wir gemeinsam mit Meta Platforms Ireland Ltd. verantwortlich. Meta zeigt uns nur zusammengefasste Zahlen. {?meta|Adressen der Seiten und Verweis auf die Vereinbarung mit Meta einsetzen}"
+    ]
+   },
+   {
+    "h": "Deine Rechte",
+    "p": [
+     "Du kannst Auskunft verlangen, Angaben berichtigen oder löschen lassen, die Verarbeitung einschränken lassen, ihr widersprechen und deine Daten mitnehmen. Eine E-Mail genügt. Beschweren kannst du dich bei jeder Datenschutzaufsicht, zuständig ist {?aufsicht|Aufsichtsbehörde des Bundeslands}."
+    ]
+   },
+   {
+    "p": [
+     "Stand: {stand}"
+    ]
+   }
+  ]
+ },
+ "lizenzen": {
+  "titel": "Lizenzen und Quellen",
+  "h1": "Womit Onno sich schmückt",
+  "vor": "Das Programm und diese Seite sind mit KI gebaut. Ein paar Klänge, Schriften und Bibliotheken stammen von anderen Leuten. Ohne die wäre es hier sehr still.",
+  "bloecke": [
+   {
+    "h": "Eigener Quelltext",
+    "wenn": "repo",
+    "p": [
+     "Onnos Klavier ist quelloffen. Der [Quelltext]({repo}) steht bei GitHub, die Bedingungen dazu in der Datei LICENSE."
+    ]
+   },
+   {
+    "h": "Klänge",
+    "l": [
+     "Flügel: YDP Grand Piano, Zenph Studios / FreePats, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.de)",
+     "Schlagzeug: MuldjordKit, Lars Muldjord / FreePats, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)",
+     "Schlagzeugmuster: Groove MIDI Dataset, Google LLC, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), bearbeitet",
+     "Weitere Klänge: GeneralUser GS von S. Christian Collins; FreePats, VCSL und andere (CC0)"
+    ],
+    "p": [
+     "Für diese Webseite wurden daraus einzelne Töne aufgenommen, gekürzt und als MP3 gespeichert."
+    ]
+   },
+   {
+    "h": "Symbole",
+    "p": [
+     "Icons made by Lorc, Delapouite, Caro Asercion, Skoll, Zajkonur and Carl Olsen. Available on [game-icons.net](https://game-icons.net). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.de). Bearbeitet: Hintergrund entfernt, Farben und Größe geändert.",
+     "Weitere Symbole im Programm: Phosphor Icons (MIT-Lizenz)."
+    ]
+   },
+   {
+    "h": "Schriften",
+    "p": [
+     "Outfit und die Notenschrift Bravura, beide unter der SIL Open Font License 1.1. Auf dieser Seite wird Outfit in verkleinertem Zeichenumfang benutzt. Die Notenzeichen sind als Zeichnung eingebaut."
+    ]
+   },
+   {
+    "h": "Bibliotheken",
+    "p": [
+     "Das Programm benutzt FluidSynth 2.6.4 und libsndfile 1.2.2 (mit mpg123 und LAME). Sie stehen unter der GNU Lesser General Public License 2.1. Der Lizenztext liegt im Ordner „lizenzen“, die Quelltexte liegen neben dem Programm-Download. Du darfst diese Bibliotheken ändern und im Ordner „motor“ austauschen.",
+     "Außerdem SDL 3 (zlib-Lizenz) sowie FLAC, Ogg, Vorbis und Opus (BSD-Lizenz).",
+     "Im Browser läuft Onnos Klavier auf der Laufzeit [.NET](https://github.com/dotnet/runtime) (MIT-Lizenz, Copyright .NET Foundation and Contributors). Der Klang entsteht dort mit eigenem Quelltext, ohne FluidSynth."
+    ]
+   },
+   {
+    "h": "Lieder",
+    "p": [
+     "Die Melodien sind überliefert, gemeinfrei oder eigens geschrieben. Einige Noten stammen vom [Mutopia Project](https://www.mutopiaproject.org) und aus dem Datensatz PDMX (CC0). Die Angaben je Stück stehen im Programm.",
+     "Zwei schwedische Volkstänze: gesetzt von Erik Sjölund, Mutopia Project, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/deed.de). Chopin, Nocturne op. 9 Nr. 2: [The Fryderyk Chopin Institute](https://chopinscores.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), bearbeitet."
+    ]
+   },
+   {
+    "h": "Marken",
+    "p": [
+     "Windows ist eine Marke von Microsoft, Roland eine Marke der Roland Corporation. Onno kennt beide nur flüchtig."
+    ]
+   }
+  ]
+ },
+ "entwurf": "Entwurf. Gelb markierte Stellen fehlen noch, und vor der Veröffentlichung sollte jemand vom Fach darüberschauen.",
+ "zurueck": "Zurück zum Planeten",
+ "onno_wort": {
+  "keyboard": "Ich halte so lange das andere Ende.",
+  "impressum": "Hier wird es kurz ernst.",
+  "datenschutz": "Ich habe nichts gesehen.",
+  "lizenzen": "Die Mütze gehört mir.",
+  "fragen": "Frag ruhig. Ich weiß es sowieso.",
+  "regeln": "Ich habe die Regeln nicht gemacht. Ich setze sie nur durch."
+ },
+ "fragen": {
+  "titel": "Fragen und Antworten",
+  "beschreibung": "Kostet Onnos Klavier etwas? Brauche ich ein Keyboard oder ein Konto? Läuft es auf Mac, Tablet und Handy? Kurze Antworten.",
+  "h1": "Fragen. Auch die, die keiner laut stellt.",
+  "fragen": [
+   {
+    "f": "Brauche ich ein Keyboard?",
+    "a": "Zum Ausprobieren reichen Maus und Computertastatur. Richtig schön wird es mit einem Keyboard, das einen USB- oder MIDI-Anschluss hat. Das Programm erkennt jedes MIDI-Keyboard von selbst. Mit jedem Modell getestet haben wir es nicht, dafür gibt es zu viele. Es muss kein teures sein. Das aus dem Schrank ist gut."
+   },
+   {
+    "f": "Ich kann keine Noten. Schlimm?",
+    "a": "Nein. Stufe 1 fängt mit Sitzen an. Noten kommen auf Stufe 2, eine nach der anderen. Wer mag, spielt nach fallenden Balken und leuchtenden Tasten und lässt die Noten erst mal links liegen."
+   },
+   {
+    "f": "Für welches Alter ist das?",
+    "a": "Für Kinder, die lesen können, und für alle danach. Der Vogel redet mit jedem gleich."
+   },
+   {
+    "f": "Kostet das wirklich nichts?",
+    "a": "Ja, wirklich nichts. Es gibt nichts zu kaufen und nichts freizuschalten, auch später nicht. Wer sich freut, kann [Onno einen Tee ausgeben]({kaffee_adresse}), muss aber nicht."
+   },
+   {
+    "f": "Brauche ich ein Konto?",
+    "a": "Nein. Einfach aufmachen und spielen. Ein Konto lohnt sich nur, wenn dein Spielstand auf mehreren Geräten liegen soll oder du eigene Songs veröffentlichen magst. Ein neues Konto übernimmt, was du bis dahin gespielt hast, samt Kluntjes."
+   },
+   {
+    "f": "Gibt es Werbung oder ein Abo?",
+    "a": "Weder noch. Für Üben gibt es Kluntjes, und dafür Hüte für eine Möwe. Mit echtem Geld kann man keine kaufen."
+   },
+   {
+    "f": "Läuft das auf Mac, Tablet oder Handy?",
+    "a": "Im Browser ja, am besten am Rechner oder auf dem Tablet quer. Ein Keyboard am Kabel versteht der Browser in Chrome, Edge und Firefox. Wer lieber etwas installiert: Die feste Fassung läuft unter Windows {windows}."
+   },
+   {
+    "f": "Ersetzt das den Klavierunterricht?",
+    "a": "Nein. Eine Lehrerin sieht deine Hände, Onno sieht nur, ob noch Tee da ist. Zum Üben zwischen zwei Stunden ist er aber ganz brauchbar."
+   },
+   {
+    "f": "Sind meine Lieblingshits drin?",
+    "a": "Aktuelle Hits nicht, die gehören anderen Leuten. Drin sind Volkslieder, Seemannslieder, Klassik, Blues und eigene Stücke. MIDI-Dateien, die du hast, kannst du dazulegen."
+   },
+   {
+    "f": "Warum warnt Windows beim Installieren?",
+    "a": "Weil das Programm neu und noch wenig verbreitet ist. Auf „Weitere Informationen“ klicken, dann „Trotzdem ausführen“. Oder im Browser spielen, da warnt niemand."
+   },
+   {
+    "f": "Was steckt dahinter?",
+    "a": "Ein kleines privates Projekt. Programm und Webseite sind mit KI gebaut. Die Quellen von Klängen, Liedern und Bildern stehen auf der Lizenzseite."
+   },
+   {
+    "f": "Redet die Möwe wirklich ständig?",
+    "a": "Nein. Wie viel Onno sagt, kannst du einstellen. Du kannst ihn auch in den Urlaub schicken. Er schreibt dann nicht."
+   }
+  ],
+  "bloecke": []
+ },
+ "regeln": {
+  "titel": "Regeln fürs Board",
+  "beschreibung": "Was auf dem Studio-Board geht und was nicht. Kurz genug, um es wirklich zu lesen.",
+  "h1": "Regeln fürs Board",
+  "vor": "Hier zeigen Leute, was sie im Studio gebaut haben. Damit das nett bleibt, gelten ein paar Sachen.",
+  "bloecke": [
+   {
+    "h": "Was geht",
+    "l": [
+     "Songs, die du selbst im Studio gebaut hast.",
+     "Songs, die auf dem Song von jemand anderem aufbauen. Das Board schreibt dann dazu, von wem er kam.",
+     "Alte Volkslieder und Klassik. Die gehören längst allen."
+    ]
+   },
+   {
+    "h": "Was nicht geht",
+    "l": [
+     "Nachgebaute Hits. Auch wenn du jede Note selbst gesetzt hast, gehört die Melodie jemand anderem.",
+     "Titel, die jemanden beleidigen, bedrohen oder bloßstellen.",
+     "Echte Namen, Adressen, Telefonnummern, Schulen, Links.",
+     "Werbung und derselbe Song in zwanzig Fassungen."
+    ]
+   },
+   {
+    "h": "Was mit deinem Song passiert",
+    "p": [
+     "Alle können ihn hören und eine Kopie davon weiterbauen. Dafür erlaubst du ihnen, ihn zu benutzen und zu verändern, solange er auf diesem Board bleibt. Er gehört weiter dir.",
+     "Du kannst ihn jederzeit herunternehmen. Kopien, die andere schon gemacht haben, bleiben bei ihnen."
+    ]
+   },
+   {
+    "h": "Wenn etwas nicht passt",
+    "p": [
+     "Unter jedem Song steht „Melden“. Dafür brauchst du kein Konto. Melden mehrere denselben Song, verschwindet er von allein, bis ihn jemand geprüft hat.",
+     "Was gegen die Regeln verstößt, nehmen wir herunter. Wer es immer wieder macht, kann nichts mehr zeigen. Der Spielstand bleibt davon unberührt.",
+     "Findest du, dass wir falsch lagen, oder geht es um deine Rechte: Schreib an {?impressum.email|E-Mail-Adresse}. Das liest ein Mensch und antwortet auch."
+    ]
+   },
+   {
+    "h": "Wenn du unter 16 bist",
+    "p": [
+     "Frag vorher deine Eltern. Spielen und Bauen geht ohne Konto, nur zum Zeigen brauchst du eins."
+    ]
+   },
+   {
+    "p": [
+     "Stand: {stand}"
+    ]
+   }
+  ]
+ }
+}

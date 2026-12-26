@@ -1,0 +1,278 @@
+paket|Rock|lightning-trio|#E5484D|132|Nachdenklich|Verstärker an, Nachbarn vorwarnen.
+
+# Beats von karg bis voll. Familie: Garagentakt (Strophe), Geradeaus (normal), Großer Refrain (voll)
+beat|Garagentakt|Rock-Schlagzeug
+  36:X.......X.......
+  38:....X.......X...
+  42:o.x.o.x.o.x.o.x.
+beat|Bassdrum und Mut|Rock-Schlagzeug
+  36:X..X..X...X..X..X..X..X...X.....
+  37:....o.......o.......o.......o.x.
+beat|Geradeaus|Rock-Schlagzeug
+  36:X.....x.X.......X.....x.X.X.....
+  38:....X.......X.......X.......X...
+  42:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o...
+  46:..............................o.
+beat|Mit Geisternoten|Rock-Schlagzeug
+  36:X..x......X..x..X..x......X.....
+  38:....X..x.x..X..x....X..x.x..X.xx
+  42:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.
+beat|Halbe Kraft|Rock-Schlagzeug
+  36:X.....X.........X.....X...x..X..
+  38:........X...............X......x
+  46:o...o...o...o...o...o...o...o...
+beat|Trommelwald|Rock-Schlagzeug
+  36:X.......X.......X.......X.......
+  41:X.xx..x.o.xx..x.X.xx..x.o.x.....
+  45:............................o.x.
+  38:....X.......X.......X.......X...
+beat|Großer Refrain|Rock-Schlagzeug
+  49:X...............................................................
+  36:X.....X.X.X.....X..x..X.X.X...x.X.....X.X.X.....X..x..X.X.X.X...
+  38:....X.......X.......X.......X..o....X.......X.......X.......X.oX
+  51:..o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.
+  54:....o.......o.......o.......o.......o.......o.......o.......o...
+beat|Wilder Keller|Rock-Schlagzeug
+  36:X...X..xX...X...X...X..xX...X.x.
+  38:..X...X...X...X...X...X...X..oXX
+  42:X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.
+
+perk|Schellenkranz|Pop-Schlagzeug
+  54:x.o.X.o.x.o.X.oo
+perk|Kuhglocke ohne Kuh|Pop-Schlagzeug
+  56:X...o...X...o.x.X...o...X.x.o...
+perk|Rasselbande|Pop-Schlagzeug
+  70:o.xxX.xxo.xxX.xxo.xxX.xxo.xxXxxx
+perk|Hände aus den Taschen|Pop-Schlagzeug
+  39:....X.......X.......X.......X.X.
+perk|Stöckchen holen|Rock-Schlagzeug
+  37:..x..o....x..o....x..o....x.o.x.
+  76:X.......o.......X.......o.......
+
+# Füller, je ein Takt, ersetzen den letzten Beat-Takt
+fill|Einmal drum herum|Rock-Schlagzeug
+  36:X...X...X...X...
+  38:X.xxX...........
+  48:......XxX.......
+  45:.........oX.....
+  41:............XoXX
+fill|Anlauf nehmen|Rock-Schlagzeug
+  36:X...X...X...X...
+  38:x.x.x.x.xxxxooXX
+fill|Treppe gefallen|Rock-Schlagzeug
+  36:X.....X.....X...
+  42:o.x.o.x.........
+  38:....X...X..x....
+  48:.........X..x...
+  45:..........X..X..
+  41:...........X..XX
+fill|Vollbremsung|Rock-Schlagzeug
+  49:X..X..X.........
+  36:X..X..X.........
+  38:X..X..X.........
+  37:..........x.x.x.
+fill|Stecker raus|Rock-Schlagzeug
+  49:X.......X.......
+  36:X..XX.X.X.......
+  38:X.X..X.XX.......
+
+# Bass, über C geschrieben. Ruhig: Große Wellen, Mehr Pause als Bass. Treibend: Achtel, was sonst
+bass|Achtel, was sonst|E-Bass
+  C2-2! C2-2? C2-2 C2-2? C2-2! C2-2? C2-2 C2-2? C2-2! C2-2? C2-2 C2-2? C2-2! E2-2 G2-2 E2-2
+bass|Locker bleiben|E-Bass
+  C2-5! .-1 C2-2 .-4 G1-2 B1-2?
+bass|Treppenhaus|E-Bass
+  C2-3! C2-1? E2-3 .-1 G2-3! G2-1? E2-3 .-1
+bass|Brummbär|Synth-Bass
+  C2-2! C2-1? .-1 C2-2 E2-2! .-2 D2-2 C2-2! G1-2
+bass|Mehr Pause als Bass|E-Bass
+  C2-2! .-6 C2-1 .-1 C2-2! .-2 E2-2
+bass|Große Wellen|E-Bass
+  C2-14! G1-2? C2-8! G1-4 B1-4
+bass|Angeber am Bass|E-Bass
+  C2-2! .-1 C2-1 E2-2 G2-2! A2-2 G2-2 E2-2? D2-2? C2-2! .-1 C2-1 E2-2 G2-2! .-2 G1-2 A1-2 B1-2!
+
+# Akkorde. Fläche: Orgel im Nebel. Rhythmus: Handballen (Strophe), Dicke Quinten (Refrain)
+akkorde|Dicke Quinten|Rockgitarre
+  C3+G3+C4-6 C3+G3-2? C3+G3+C4-4! C3+G3-2? C3+G3-2?
+akkorde|Handballen|E-Gitarre
+  C3+G3-1! .-1 C3+G3-1? .-1 C3+G3-1? .-1 C3+G3-1! .-1 C3+G3-1? .-1 C3+G3-1? .-1 C3+G3-1! .-1 C3+G3-2
+akkorde|Einmal und Schluss|Rockgitarre
+  C3+G3+C4-13! .-3
+akkorde|Zupfen im Regen|E-Gitarre
+  C3-2! G3-2 E4-2 C4-2 G4-2! C4-2 E4-2 G3-2
+akkorde|Synkopenbrett|Rockgitarre
+  C3+G3-3! C3+G3-3! C3+G3-2 .-2 C3+G3-2! C3+G3-2? C3+G3-2?
+akkorde|Kurz mal hängen|E-Gitarre
+  C4+E4+G4-4! C4+F4+G4-2 C4+E4+G4-4 .-2 C4+E4+G4-2? C4+F4+G4-2
+akkorde|Orgel im Nebel|Rockorgel
+  E4+G4+C5-16? E4+G4+C5-10? G4+C5+E5-6
+akkorde|Klavier hat Hunger|Klavier
+  C4+E4+G4-2! C4+E4+G4-2? C4+E4+G4-2? E4+G4+C5-2! C4+E4+G4-2? C4+E4+G4-2? E4+G4+C5-2! C4+E4+G4-2?
+akkorde|Lagerfeuer eskaliert|Lagerfeuer-Gitarre
+  C3+G3+C4+E4-4 G3+C4+E4-2? G3+C4+E4-2? .-2 G3+C4+E4-2! C3+G3+C4+E4-2? G3+C4+E4-2?
+
+# Melodien über Am F C G. Paar: Hallo Keller? / Keller sagt nein. Refrain: Herz auf elf, Antwort dazu: Herz auf zwölf
+melodie|Riff mit Stiefeln|Rockgitarre
+  A3-2! A3-2? C4-2 A3-2 D4-2! C4-2 A3-2 G3-2 A3-2! A3-2? C4-2 A3-2 C4-4! A3-4 G3-2! G3-2? C4-2 G3-2 E4-2! D4-2 C4-2 A3-2 G3-2! G3-2? B3-2 D4-2 G4-4! D4-3 .-1
+melodie|Hallo Keller?|Rockorgel
+  A4-2! C5-2 E5-4! D5-2 E5-2 .-4 A4-2! C5-2 F5-4! E5-2 C5-2 .-4 G4-2! C5-2 E5-4! D5-2 E5-2 .-4 G4-2! B4-2 D5-4! E5-2 G5-3! .-3
+melodie|Keller sagt nein|Rockorgel
+  E5-2! D5-2 C5-4! A4-2 C5-2 .-4 F5-2! E5-2 C5-4! A4-2 C5-2 .-4 G5-2! E5-2 C5-4! D5-2 E5-2 .-4 D5-2! B4-2 A4-2 B4-2 G4-6! .-2
+melodie|Herz auf elf|Rockgitarre
+  E5-6! D5-2 C5-4 A4-4 C5-6! D5-2 C5-4 A4-4 G4-4 C5-4 E5-6! G5-2 D5-12! .-4
+melodie|Herz auf zwölf|Rockgitarre
+  E5-6! G5-2 A5-6! E5-2 F5-6! E5-2 C5-4 A4-4 G5-6! E5-2 C5-4 E5-4 D5-4! B4-4 G4-6! .-2
+melodie|Alle grölen mit|Chor
+  A4-4! A4-2 C5-2 E5-8! C5-4! C5-2 A4-2 C5-8 E5-4! E5-2 G5-2 E5-8! D5-4! D5-2 E5-2 D5-7 .-1
+melodie|Tastenfeger|Rockorgel
+  A4-1 C5-1 D5-1 E5-3! E5-2 G5-2! E5-2 D5-2 C5-2 A4-1 C5-1 D5-1 C5-3! A4-2 C5-4! .-4 G4-1 A4-1 C5-1 E5-3! E5-2 G5-2! E5-2 D5-2 C5-2 G4-1 A4-1 B4-1 D5-3! B4-2 G4-4! .-4
+melodie|Staubige Straße|E-Gitarre
+  A3-3! C4-3 E4-2 D4-2 C4-2 A3-4 F3-3! A3-3 C4-2 D4-2 C4-2 A3-4 G3-3! C4-3 E4-2 G4-2 E4-2 C4-4 D4-6! B3-2 G3-7 .-1
+melodie|Flinke Finger|Rockgitarre
+  A4-1! C5-1 E5-1 C5-1 A4-1! C5-1 E5-1 C5-1 A5-1! E5-1 C5-1 E5-1 A4-1! C5-1 E5-1 C5-1 A4-1! C5-1 F5-1 C5-1 A4-1! C5-1 F5-1 C5-1 A5-1! F5-1 C5-1 F5-1 A4-1! C5-1 F5-1 C5-1 G4-1! C5-1 E5-1 C5-1 G4-1! C5-1 E5-1 C5-1 G5-1! E5-1 C5-1 E5-1 G4-1! C5-1 E5-1 C5-1 G4-1! B4-1 D5-1 B4-1 G4-1! B4-1 D5-1 G5-1 B5-2! G5-2 D5-4
+melodie|Pfeif drauf|Panflöte
+  E5-2 E5-2? C5-2 E5-2! .-2 D5-2 C5-2 A4-2 C5-2 C5-2? A4-2 C5-6! .-4 E5-2 E5-2? C5-2 E5-2! .-2 G5-2 E5-2 C5-2 D5-2 E5-2? D5-2 B4-6! .-4
+
+effekt|Verstärker pfeift|anlauf-pfeifen.wav
+effekt|Kraftakkord|kraftakkord.wav
+effekt|Saitenrutscher|saitenrutscher.wav
+effekt|Hand drauf|schrammelstopp.wav
+effekt|Beckenschweif|beckenschweif.wav
+effekt|Rückwärtsbecken|rueckwaertsbecken.wav
+effekt|Volle Turnhalle|publikum.wav
+effekt|Hey aus der Kurve|hey-rufe.wav
+effekt|Jaulhebel|jaulhebel.wav
+effekt|Kabel rein|verstaerkerbrumm.wav
+effekt|Bühnenboden|tiefschlag.wav
+
+# Nachschlag. Familie: Besen im Proberaum (leise), Fahrt zum Baggersee (normal), Alles auf Anschlag (voll)
+beat|Besen im Proberaum|Besen-Schlagzeug
+  36:X.........o.....X.....x...o.....
+  38:x.x.X.xxx.x.X.x.x.x.X.xxx.x.X.xx
+  51:X...x...X...x...X...x...X...x.x.
+beat|Fahrt zum Baggersee|Rock-Schlagzeug
+  36:X.....X...X.....X.....X...X...x.
+  38:....X..x....X.......X..x....X..x
+  51:X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.
+  44:....x.......x.......x.......x...
+beat|Zappelbude|Rock-Schlagzeug
+  36:X...X...X...X...X...X...X..XX...
+  38:....X.......X.......X.......X.xx
+  42:x...x...x...x...x...x...x...x...
+  46:..X...X...X...X...X...X...X...X.
+beat|Rempeln erlaubt|Rock-Schlagzeug
+  36:X..X..X.X..X..X.X..X..X.X..XX.X.
+  38:..X...X...X...X...X...X...X..XXX
+  49:X...............X...............
+  42:..o.o.o.o.o.o.o...o.o.o.o.o.o.o.
+beat|Glocke am Gurt|Rock-Schlagzeug
+  36:X...X.....X.X...X...X..X..X.X...
+  38:....X.......X.......X.......X..o
+  56:X.o.X.o.X.o.X.o.X.o.X.o.X.o.X.o.
+beat|Schwerer Schrank|Rock-Schlagzeug
+  49:X...............................
+  52:................X...............
+  36:X..X..X.......X.X..X..X....X.X..
+  38:........X...............X.....xX
+  46:....o...o...o.......o...o...o...
+beat|Ein Bein im Graben|Rock-Schlagzeug
+  36:X..X....X.X.....X..X....X.X..X..X..X....X.X.....X..X..X.X.X.....
+  38:....X.X.....X..x....X.X.....X.......X.X.....X..x....X.X.....XxXX
+  42:X.oxX.oxX.oxX.oxX.oxX.oxX.oxX...X.oxX.oxX.oxX.oxX.oxX.oxX.o.....
+  46:..............................o.................................
+beat|Alles auf Anschlag|Rock-Schlagzeug
+  49:X...............................X...............................
+  57:................X...............................X.........X.....
+  36:X..X..X.X..X.X..X..X..X.X.X.X.xxX..X..X.X..X.X..X..X..X.X.X.....
+  38:....X.......X..x....X..x....X.......X.......X..x....X..x....XXXX
+  46:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.......
+
+perk|Rassel an, Kopf aus|Pop-Schlagzeug
+  82:X.xxX.xxX.xxX.xx
+perk|Holzkiste mit Gefühl|Pop-Schlagzeug
+  64:X.....x...X.....X.....x..xX.....
+  62:....X..x....X.x.....X..x....X.xX
+perk|Blech am Rand|Rock-Schlagzeug
+  53:X..o..X..o..X.o.X..o..X..o..X...
+  55:............................X...
+
+fill|Rums mit Pause|Rock-Schlagzeug
+  36:X.........X.....
+  38:....XX......X.XX
+  49:X...............
+fill|Rolltreppe defekt|Rock-Schlagzeug
+  48:Xxx.............
+  47:...Xxx..........
+  45:......Xxx.......
+  43:.........Xxx....
+  41:............XXXX
+  36:X..X..X..X..X...
+fill|Zwei Hände, ein Tom|Rock-Schlagzeug
+  36:..X..X..X..X....
+  41:X..X..X..X..XxXx
+  38:.X..X..X..X.....
+fill|Zwei Takte Eskalation|Rock-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  38:X...X...X...X...X.X.X.X.XXXXXXXX
+  41:........................o.o.X.X.
+fill|Letzter Versuch|Rock-Schlagzeug
+  42:o.o.o.o.........
+  36:X.......X..X....
+  38:....X.....X..X..
+  57:........X..X..X.
+
+bass|Oben, unten, oben|E-Bass
+  C2-2! C2-2? E2-2 C2-2? G2-2! E2-2? D2-2 E2-2?
+bass|Punkt, Punkt, Komma|E-Bass
+  C2-3! C2-3 C2-2? E2-3! E2-3 G2-2
+bass|Bass drückt sich|E-Bass
+  .-8 C2-2! C2-2 E2-2 G2-2 A2-3! G2-3 E2-2 C2-4! .-4
+bass|Sechzehntel-Säge|Synth-Bass
+  C2-1! C2-1? C2-1? C2-1 C2-1! C2-1? C2-1? C2-1 C2-1! C2-1? C2-1? C2-1 E2-1! E2-1? G2-1 G2-1?
+bass|Wandert durchs Haus|E-Bass
+  C2-4! E2-4 G2-4 E2-4? C2-4! E2-4 G2-2 A2-2 G2-4 C2-4! D2-4 E2-4 G2-4 A2-4! G2-4 E2-2 D2-2 C2-4
+bass|Ein Ton, viel Meinung|Synth-Bass
+  C2-6! .-2 C2-3! C2-3 .-2
+
+akkorde|Quinten im Galopp|Rockgitarre
+  C3+G3-2! C3+G3-1? C3+G3-1? C3+G3-2! C3+G3-1? C3+G3-1? C3+G3-2! C3+G3-1? C3+G3-1? E3+B3-2! D3+A3-2
+akkorde|Erst mal ausklingen|E-Gitarre
+  C3+G3+C4+E4-10! G4-2? E4-2? C4-2?
+akkorde|Hammerorgel|Rockorgel
+  C4+E4+G4-2! .-1 C4+E4+G4-1? E4+G4+C5-2! .-2 C4+E4+G4-1? C4+E4+G4-1 .-1 E4+G4+C5-3! .-2
+akkorde|Lagerfeuer im Mai|Lagerfeuer-Gitarre
+  C3-2! E4-1? G4-1 C5-2! G4-2 G3-2 E4-1? G4-1 C5-2! E4-2
+akkorde|Geigen mit Lederjacke|Streichorchester
+  C4+G4-1! C4+G4-1? C4+G4-1? .-1 C4+G4-1! C4+G4-1? E4+C5-2! E4+C5-1! E4+C5-1? .-2 C4+G4-1! C4+G4-1? C4+G4-2
+akkorde|Vorhang aus Strom|E-Gitarre
+  C4-1! G4-1? C5-1 G4-1? D5-1! G4-1? C5-1 G4-1? E5-1! G4-1? D5-1 G4-1? C5-1! G4-1? E4-1 G4-1?
+akkorde|Aufstehen, bitte|Rockgitarre
+  C3+G3+C4-4! .-4 C3+G3+C4-4! .-4 C3+G3+C4-2! .-2 C3+G3+C4-2! .-2 C3+G3+C4-1! C3+G3+C4-1 C3+G3+C4-1 C3+G3+C4-1 C3+G3+C4-2! .-2
+
+# Paar: Wer war das? / Ich nicht. Refrain: Laut nach Hause, Antwort: Leise zurück
+melodie|Wer war das?|E-Gitarre
+  E4-2! E4-1 G4-1 A4-4! .-8 A4-2! A4-1 C5-1 A4-4! .-8 G4-2! G4-1 A4-1 C5-4! .-4 A4-2 G4-2 D5-3! B4-1 G4-4 .-8
+melodie|Ich nicht|E-Gitarre
+  .-8 C5-2! A4-2 G4-2 E4-2 .-8 C5-2! A4-2 G4-2 A4-2 .-8 E5-2! D5-2 C5-2 G4-2 .-4 D5-2! C5-1 A4-1 G4-6! .-2
+melodie|Laut nach Hause|Rockgitarre
+  A4-4! E5-6! D5-2 C5-4 C5-4! A5-6! G5-2 F5-4 G5-8! E5-4 C5-4 D5-6! E5-2 D5-6 .-2
+melodie|Leise zurück|Klavier
+  E5-4 .-2 C5-2 A4-6 .-2 F5-4 .-2 C5-2 A4-6 .-2 E5-4 .-2 D5-2 C5-4 G4-4? B4-4 .-2 D5-2 G4-6? .-2
+melodie|Säge im Takt|Rockgitarre
+  A3-1! A3-1? A3-1? C4-1! A3-1? A3-1? D4-1! A3-1? E4-2! D4-2 C4-2 A3-2 A3-1! A3-1? A3-1? C4-1! A3-1? A3-1? D4-1! A3-1? C4-4! .-4
+melodie|Ohohoh im Regen|Chor
+  E5-3! D5-3 C5-2 .-8 F5-3! E5-3 C5-2 .-8 G5-3! E5-3 D5-2 C5-4 .-4 D5-6! B4-2 G4-6 .-2
+
+effekt|Wackelkontakt|wackelkontakt.wav|4
+effekt|Akkord taucht ab|akkord-sturzflug.wav
+effekt|Akkord rückwärts|akkord-rueckwaerts.wav
+effekt|Stöcke zählen ein|stoecke.wav|4
+effekt|Gitarre mit Mund|gitarre-mund.wav
+effekt|Becken abgewürgt|becken-stopp.wav
+effekt|Tomgewitter|tomgewitter.wav|4
+effekt|Oh aus der Menge|oh-menge.wav
+effekt|Alles auf einmal|alle-zusammen.wav
+effekt|Gitarrenregen|gitarrenregen.wav
+
+# aufbau: 1|Garagentakt|4;1|Handballen|8;5|Geradeaus|3;8|Einmal drum herum|1;5|Mehr Pause als Bass|4;5|Hallo Keller?|4;9|Großer Refrain|8;9|Achtel, was sonst|8;9|Dicke Quinten|8;9|Orgel im Nebel|8;9|Herz auf elf|4;13|Herz auf zwölf|4;13|Schellenkranz|4;17|Halbe Kraft|3;20|Anlauf nehmen|1;17|Große Wellen|4;17|Zupfen im Regen|4;17|Keller sagt nein|4;21|Großer Refrain|7;28|Treppe gefallen|1;21|Achtel, was sonst|8;21|Dicke Quinten|8;21|Hände aus den Taschen|7;21|Herz auf elf|4;25|Herz auf zwölf|4;21|Klavier hat Hunger|8;29|Stecker raus|1;29|Einmal und Schluss|1

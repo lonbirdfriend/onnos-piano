@@ -1,0 +1,206 @@
+# Extra lessons for levels 1 to 5
+# Tunes: Alle meine Entchen (German, traditional, 19th century, public domain), Lightly Row (the German folk tune Haenschen klein; English words traditional, in print since 1847, public domain). Everything else was written for this program.
+
+lektion|x-echo|1|Echo on the shore|Same notes, higher up
+schritt|folge|Play C, E and G. Then lift your whole hand and put it down further right, with your thumb on the next C. The same notes, only brighter. This distance is called an octave. And once more.
+ziel|60 64 67 72 76 79 60 64 67 72 76 79
+finger|1 3 5 1 3 5 1 3 5 1 3 5
+schritt|stueck|Call out firmly down low, and the echo answers very softly up high. Each long note gives you time to move. And right at the end somebody pipes up from a long way off.
+bpm|88
+r|c4(1) e(3) g(5):2 | c5(1) e(3) g(5):2 | f4(4) e(3) d(2):2 | f5(4) e(3) d(2):2
+r|e4(3) g(5) d(2):2 | e5(3) g(5) d(2):2 | c4(1):4 | c5(1):2 c6(5):2
+
+lektion|x-lieblingstoene|1|Your favourite notes|Three notes will do for a start
+schritt|schwarz|Find three notes you like on the black keys. You have seven tries, then your favourites are settled.
+anzahl|7
+schritt|folge|This is how Onno does it with his three: three times exactly the same, then he glides down the black keys and lands. The first time it sounds like luck, the third time like a plan.
+ziel|70 68 73 70 68 73 70 68 73 75 73 70 68 66
+finger|3 2 4 3 2 4 3 2 4 5 4 3 2 1
+schritt|schwarz|Now you: your three notes, three times the same, then three others to land on. Only the keys are counted here. Whether it really was the same three times, your ear must judge. Let the last note ring.
+anzahl|12
+
+lektion|x-frage|2|Question and answer|Which note leads home?
+schritt|folge|Tunes can ask questions, too. This one stops on D, and it sounds as if there’s more to come.
+ziel|60 62 64 67 62
+finger|1 2 3 5 2
+schritt|egal|No key lights up this time, you only have your ear. Which note finishes the question? Do try a few. Red just means: not home yet.
+ziel|60
+schritt|folge|That’s it, C. An answer often starts like the question and then turns off for home.
+ziel|60 62 64 62 60
+finger|1 2 3 2 1
+schritt|stueck|A gull asks for your fish roll, twice, and both times you say the same thing: no. Then it asks very sweetly, in long notes. Listen to yourself giving in.
+bpm|96
+r|c4(1) d(2) e(3) g(5) | d(2):4 | c(1) d(2) e(3) d(2) | c(1):4
+r|f4(4) e(3) f(4) d(2) | g(5):4 | c(1) d(2) e(3) d(2) | c(1):4
+r|e4(3):2 g(5):2 | d(2):2 c(1):2
+
+lektion|x-keller|2|Basement earworm|The left hand finds its groove
+schritt|noten|Four notes are enough for a good bass: C, E, F and G. F sits between the two dots of the clef, E just below it, G just above.
+ziel|48 52 53 55
+anzahl|6
+schritt|rhythmus|This is the rhythm for it. After three beats comes a gap. Don’t fill it, just nod along. That gap is exactly what makes the groove.
+bpm|96
+werte|1 1 1 -1 1 1 2 1 1 1 -1 1 1 2
+schritt|stueck|Now with notes, all in the left hand. Press the keys right down, a bass is allowed to rumble. In bar 6, D drops by for a moment. In bar 9 everything suddenly stops: sit out the silence, then come home.
+bpm|96
+l|c3(5) c(5) e(3) - | f(2) e(3) c(5):2 | c(5) c(5) e(3) - | f(2) g(1) g(1):2
+l|g3(1) g(1) f(2) - | e(3) f(2) d(4):2 | c(5) c(5) e(3) - | f(2) e(3) c(5):2
+l|g3(1) -:2 g(1) | c(5):4
+
+lektion|x-ebbe|2|Steps to the mudflats|A motif goes down, step by step
+schritt|folge|Three notes: jump down, step back up. A little building block like this is called a motif. Here it moves twice, one key lower each time. Its shape stays the same.
+ziel|67 64 65 65 62 64 64 60 62
+finger|5 3 4 4 2 3 3 1 2
+schritt|rhythmus|There are three beats to a bar: long, short, long, rest. Two steps, then stop and look around.
+takt|3/4
+bpm|96
+werte|2 1 2 -1 2 1 2 -1
+schritt|stueck|Your motif goes down the stairs, step by step. In bar 7 it turns and runs back up, as if it had forgotten something. Then it really leaves. Play the ending as calmly as the sea at low tide.
+takt|3/4
+bpm|96
+r|g4(5):2 e(3) | f(4):2 - | f(4):2 d(2) | e(3):2 - | e(3):2 c(1) | d(2):2 -
+r|c4(1) d(2) e(3) | g(5):2 - | g(5):2 e(3) | f(4):2 - | e(3):2 d(2) | c(1):3
+
+lektion|x-gehoer|3|A song by ear|Your ear knows the way
+schritt|folge|Six notes, then the tune stops short. It’s called “Lightly Row”. Play them and sing on in your head.
+ziel|67 64 64 65 62 62
+finger|5 3 3 4 2 2
+schritt|egal|“Lightly row, lightly row”, and now comes “o’er the glassy waves we go”. Which note does that start on? Nothing lights up, your ear decides. That’s how everyone plays by ear: guess, listen, adjust.
+ziel|60
+schritt|egal|From there the tune walks up key by key, as far as “waves we go”. That’s the same note three times. Which one?
+ziel|67
+schritt|egal|Later comes “Let the winds and”, the same note four times. It’s lower, but not quite at the bottom. Find it.
+ziel|62
+schritt|stueck|The whole song, and your hand stays put: five keys, five fingers. Look at the music as little as you can, your ear knows the way. In bar 13 the beginning comes back, and you may play a little stronger.
+bpm|104
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) d(2) e(3) f(4) | g4(5) g(5) g(5):2
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) e(3) g(5) g(5) | c4(1):4
+r|d4(2) d(2) d(2) d(2) | d4(2) e(3) f(4):2 | e4(3) e(3) e(3) e(3) | e4(3) f(4) g(5):2
+r|g4(5) e(3) e(3):2 | f4(4) d(2) d(2):2 | c4(1) e(3) g(5) g(5) | c4(1):4
+
+lektion|x-moewe|3|Gull steals fish roll|Cheeky taps, broad singing
+schritt|staccato|Your right thumb is on G. This is the gull: short, pointed, shameless. Your fingers spring straight back up.
+ziel|74 71 74 71 72 69
+finger|5 3 5 3 4 2
+schritt|legato|And this is you, comfortable on your bench: each note stays down until the next one sounds. Same spot on the keyboard, very different character.
+ziel|69 72 71 69 67
+finger|2 4 3 2 1
+schritt|stueck|Eighths (quavers) and quarters (crotchets) short, half notes (minims) broad. From bar 5 the gull creeps up. In bar 7 it snaps, with a C♯, the black key left of D. The long note after that is you, without a roll.
+bpm|92
+vz|1
+r|d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 c5(4):2 | d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 g(1):2
+r|g4(1) - a(2) - | h4(3) - c5(4) - | d5(5):.5 cis(4):.5 d(5) -:2 | g4(1):4
+r|d5(5):.5 d(5):.5 h4(3) d5(5):.5 d(5):.5 h4(3) | a4(2):2 c5(4):2 | h4(3) a(2) g(1):2 | g4(1) - d5(5) -
+
+lektion|x-leuchtturm|3|The last ferry|It comes closer, then passes by
+schritt|lauter|Put your thumb on the A above middle C. Far out, a ship is heading your way: start almost too softly to hear and get stronger with every note.
+ziel|69 71 72 74 76
+finger|1 2 3 4 5
+schritt|leiser|And now it sails past and gets softer, until only the water is left.
+ziel|76 74 72 71 69
+finger|5 4 3 2 1
+schritt|stueck|The high note is always the closest, and after it things get softer. In bar 9 your thumb moves to C: a second ship answers, and it sounds friendlier. At the end, one last greeting, already far away.
+takt|3/4
+bpm|104
+r|a4(1):2 e5(5) | e5(5):3 | d(4) c(3) h4(2) | c5(3):3 | a4(1):2 e5(5) | e5(5):3 | d(4) c(3) h4(2) | a4(1):3
+r|c5(1):2 g(5) | g5(5):3 | f(4) e(3) d(2) | e5(3):3
+r|a4(1):2 e5(5) | e5(5):3 | d(4):2 h4(2) | a4(1):3 | e5(5):3 | a4(1):3
+
+lektion|x-walzer|4|Waltz for two|Bring someone along
+schritt|stueck|This is your part, for the right hand with your thumb on F. Every B becomes B♭. Give beat one a little push and the whole thing starts turning by itself.
+takt|3/4
+bpm|108
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | b4(4) a(3) g(2) | a4(3):3 | b4(4):2 g(2) | b4(4):2 g(2) | a4(3) g(2) f(1) | g4(2):3
+schritt|stueck|And this is your guest’s part. Two keys, F and C, always on beat one. Even someone who has never touched a piano can do it. If you’re alone, use your left hand.
+takt|3/4
+bpm|108
+vz|-1
+l|f3(2):3 | f(2):3 | c(5):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3
+schritt|stueck|Now together. Your guest sits on the left and holds beat one while you dance on top. In bar 11 the tune turns dark for a moment: A♭ instead of A, the black key just to its left.
+takt|3/4
+bpm|108
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | b4(4) a(3) g(2) | a4(3):3 | b4(4):2 g(2) | b4(4):2 g(2) | a4(3) g(2) f(1) | g4(2):3
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | c5(5):2 as4(3) | g4(2):3 | b4(4) a(3) g(2) | c5(5):2 a4(3) | g4(2):2 g(2) | f4(1):3
+l|f3(2):3 | f(2):3 | c(5):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3
+l|f3(2):3 | f(2):3 | f(2):3 | c(5):3 | c(5):3 | f(2):3 | c(5):3 | f(2):3
+schritt|stueck|An encore for the brave, just the last eight bars. The left hand goes oom-pah-pah: one low note with finger 5, then two notes together, twice, with 2 and 1. Guests may use both hands. Then swap places.
+takt|3/4
+bpm|100
+vz|-1
+r|c5(5):2 a4(3) | c5(5):2 a4(3) | c5(5):2 as4(3) | g4(2):3 | b4(4) a(3) g(2) | c5(5):2 a4(3) | g4(2):2 g(2) | f4(1):3
+l|f3(5) a+c4 a3+c4 | f3(5) a+c4 a3+c4 | f3(5) as+c4 as3+c4 | c3(5) g+b g+b | c3(5) g+b g+b | f3(5) a+c4 a3+c4 | c3(5) g+b g+b | f3+a+c4:3
+
+lektion|x-entchen|4|Ducks in three colours|Small change, new mood
+schritt|stueck|An old German tune about ducklings. First colour: major. The left hand plays just two notes at a time, with 5 and 1. Notice how bright it is, that’s about to change.
+bpm|92
+r|c4(1) d(2) e(3) f(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | e(2):2 e(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|Second colour: minor. E becomes E♭ and A becomes A♭, the black keys just to their left. The same ducklings, but now it’s raining.
+bpm|76
+vz|-3
+r|c4(1) d(2) es(3) f(4) | g(5):2 g(4):2 | as(5) as(5) as(5) as(5) | g(4):4 | as(5) as(5) as(5) as(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | es(2):2 es(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+as3:4 | c3+g3:4 | c3+as3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|Third colour: enchanted. The right hand is as in major, but every F becomes F♯. One single key, and the pond is in a fairy-tale wood. Film music loves this trick. It’s called Lydian.
+bpm|76
+vz|1
+r|c4(1) d(2) e(3) fis(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|fis4(3) fis(3) fis(3) fis(3) | e(2):2 e(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4
+schritt|stueck|And now all three in one song: bar 1 is enchanted, from bar 2 it’s major, and in bar 8 a cloud drifts in. Only at the very end does an E in the left hand switch the light back on.
+bpm|80
+r|c4(1) d(2) e(3) fis(4) | g(5):2 g(4):2 | a(5) a(5) a(5) a(5) | g(4):4 | a(5) a(5) a(5) a(5) | g(4):4
+r|f4(3) f(3) f(3) f(3) | es(2):2 es(2):2 | d(1) d(1) d(2) d(2) | c(1):4
+l|c3+g3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | c3+a3:4 | c3+g3:4 | h2+g3:4 | c3+g3:4 | h2+g3:4 | c3+e3:4
+
+lektion|x-regen|5|Falling leaves|Chords that sail to the ground
+schritt|akkord|D minor, a chord like an afternoon in November. Play it whole once, so your hand knows the shape.
+ziel|62 65 69
+finger|1 3 5
+name|Dm
+schritt|folge|Now it drifts down note by note, and the wind lifts it up again. That’s called a broken chord. Then the same hand shape slides one key to the left: C major. Your fingers stay just as they are.
+ziel|69 65 62 65 69 67 64 60 64 67
+finger|5 3 1 3 5 5 3 1 3 5
+schritt|stueck|The left hand adds fifths, with fingers 5 and 1. Four chords wander downwards: Dm, C, B♭, A. In the last one, finger 3 is on C♯. Play the eighth notes (quavers) lightly and let the long note ring.
+bpm|72
+vz|-1
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):2 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):2 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):2 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+schritt|stueck|First single leaves, then a proper gust. In bar 11 the sun comes out: F becomes F♯, minor becomes major. If you have a sustain pedal, press it afresh just after beat one in every bar, and the notes will float longer.
+bpm|76
+vz|-1
+r|- a4(5) - f(3) | - g(5) - e(3)
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):2 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):2 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):2 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+r|a4(5):.5 f(3):.5 d(1):.5 f(3):.5 a(5):.5 f(3):.5 d(1):.5 f(3):.5 | g4(5):.5 e(3):.5 c(1):.5 e(3):.5 g(5):.5 e(3):.5 c(1):.5 e(3):.5 | f4(5):.5 d(3):.5 b3(1):.5 d4(3):.5 f(5):.5 d(3):.5 b3(1):.5 d4(3):.5 | e4(5):.5 cis(3):.5 a3(1):.5 cis4(3):.5 e(5):2
+r|a4(5):.5 fis(3):.5 d(1):.5 fis(3):.5 a(5):2 | - a4(5) - fis(3) | d4(1):4
+l|d3+a3:4 | c3+g3:4
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+l|d3+a3:4 | c3+g3:4 | b2+f3:4 | a2+e3:4
+l|d3+a3:4 | d3+a3:4 | d3+a3:4
+
+lektion|x-einton|5|One note, four faces|Right stays, left recolours it
+schritt|akkord|In the right hand, finger 4 goes on the high G and stays there. The left adds G major with 5, 3 and 1. The note sounds contented. Well, it is at home.
+ziel|55 59 62 79
+finger|5 3 1 4
+name|G
+schritt|akkord|The right hand stays put. In the left, only the thumb slides from D to E. At once the same note turns thoughtful.
+ziel|55 59 64 79
+finger|5 3 1 4
+name|Em
+schritt|akkord|One more key: play C instead of B, with finger 2. All of a sudden the note is standing in the sunshine.
+ziel|55 60 64 79
+finger|5 2 1 4
+name|C
+schritt|stueck|All four faces, the right hand always on G. The fourth is the surprise: E♭ major, with G, B♭ and E♭ in the left. The top two fingers slide onto black keys for it. It’s like a door you’d never noticed.
+bpm|72
+r|g5(4):4 | g(4):4 | g(4):4 | g(4):4 | g(4):4
+l|g3+h+d4:4 | g3+h+e4:4 | g3+c4+e4:4 | g3+b+es4:4 | g3+h+d4:4
+schritt|stueck|Now the note sings a little motif, always the same, while the left hand changes the world beneath it. In bar 9 the tune may leave G for once and lands on F♯. Take a breath before each E♭ major, and the door opens all the better.
+bpm|84
+r|g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4
+r|fis5(3):1.5 g(4):.5 fis(3) d(1) | a5(5):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | g5(4):1.5 a(5):.5 g(4) d(1) | g5(4):4 | d5(1):2 a(5):2 | g5(4):4
+l|g3+h+d4:4 | g3(5) h(3) d4(1) h3(3) | g3+h+e4:4 | g3(5) h(3) e4(1) h3(3) | g3+c4+e4:4 | g3(5) c4(2) e4(1) c4(2) | g3+b+es4:4 | g3(5) b(3) es4(1) b3(3)
+l|fis3+c4+d4:4 | fis3(5) c4(2) d4(1) c4(2) | g3+c4+e4:4 | g3(5) c4(2) e4(1) c4(2) | g3+b+es4:4 | g3(5) b(3) es4(1) b3(3) | fis3+c4+d4:4 | g3+h+d4:4

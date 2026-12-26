@@ -1,0 +1,267 @@
+# Level 8: Concert-Ready
+# Tunes checked against printed music, all in the public domain:
+# Frere Jacques (traditional); Trumpet Voluntary (Jeremiah Clarke, d. 1707), ABC notation “Trumpet Voluntary” and “The Temple” (Playford 1701) on abcnotation.com, collection colinhume.com;
+# Sonata in C major K. 545 (Mozart), bars 1 to 4; Habanera from Carmen (Bizet, d. 1875, after Iradier, d. 1865), 8notes.com/scores/458.asp and en.wikipedia.org/wiki/Habanera_(aria), tune slightly simplified;
+# In the Hall of the Mountain King (Grieg, d. 1907), en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King, moved from B minor to A minor; My Hat, It Has Three Corners (traditional), sheet music from the Bavarian Music Council.
+# “Evening Tide” and “The Beacon” were written for this program, and so were all accompaniments except Mozart’s.
+
+lektion|s8-fingerpedal|8|Pedal by hand|Your fingers keep the sound alive
+schritt|akkord|A piano pedal holds notes. Your fingers can do that too. With your left hand, press C, G and B one after another and keep them down until all three ring together. The E that Cmaj7 still needs will come from the right hand in the piece.
+ziel|48 55 59
+finger|5 2 1
+name|Cmaj7
+schritt|akkord|The same from F. Here the missing A comes from the right hand later. Only move your hand once everything is ringing. The later you let go, the smaller the gap between the chords.
+ziel|41 48 52
+finger|5 2 1
+name|Fmaj7
+schritt|legato|The right hand plays legato: each note waits until the next one is there. This is how the tune begins.
+ziel|76 74 72 71 67
+finger|5 4 3 2 1
+schritt|stueck|“Evening Tide”. In every bar, keep all three left-hand keys down, even if the music only shows quarter notes (crotchets). Then the sound floats, as if you had a pedal under your foot.
+takt|3/4
+bpm|84
+r|e5(5):2 d(4) | c(3) h4(2) g(1) | a(2):2 c5(4) | h4(3):3
+r|e5(5):2 d(4) | c(3) h4(2) g(1) | a(2) c5(4) d(5) | h4(3):2 g(1)
+r|g4(1) h(2) e5(5) | d(4):2 c(3) | h4(2):2 d5(4) | c(3):3
+l|f2(5) c3(2) e(1) | c3(5) g(2) h(1) | f2(5) c3(2) e(1) | c3(5) g(2) h(1)
+l|f2(5) c3(2) e(1) | a2(5) e3(2) g(1) | d3(5) a(2) c4(1) | g2(5) d3(2) f(1)
+l|c3(5) g(2) h(1) | d3(5) a(2) c4(1) | g2(5) d3(2) f(1) | c3(5) g(2) c4(1)
+
+lektion|s8-kanon|8|Two hands, two minds|A round, all by yourself
+schritt|stueck|You know “Frère Jacques”. Today the left hand learns it, so well that it no longer needs you. Play it until you can think about something else at the same time.
+bpm|92
+l|c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5) | e(3) f(2) g(1):2 | e(3) f(2) g(1):2
+l|g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2
+schritt|stueck|Now the tricky spot: the right hand is already two bars ahead. Don’t listen to both hands equally. Follow one and simply let the other run.
+bpm|66
+r|e5(3) f(4) g(5):2 | e(3) f(4) g(5):2 | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1)
+l|c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5) | e(3) f(2) g(1):2 | e(3) f(2) g(1):2
+schritt|stueck|The whole round, also called a canon. The right hand starts, the left joins two bars later and stays behind to the end. Both hands sing the same tune, just not together. At the end, two bells ring.
+bpm|76
+r|c5(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+r|c5(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+r|c5(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+l|-:4 | -:4 | c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5)
+l|e(3) f(2) g(1):2 | e(3) f(2) g(1):2 | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5)
+l|c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2 | c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5)
+l|e(3) f(2) g(1):2 | e(3) f(2) g(1):2 | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5)
+l|c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2
+
+lektion|s8-ddur|8|D major shines|Two sharps for the trumpets
+schritt|folge|D major has two black keys: F♯ and C♯. The fingers move as in C major. After F♯, the thumb tucks under to G.
+ziel|62 64 66 67 69 71 73 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|The left hand too: after the thumb on A, finger 3 crosses over to B, and finger 2 takes C♯.
+ziel|50 52 54 55 57 59 61 62
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|The “Trumpet Voluntary” by Jeremiah Clarke, over 300 years old and heard at many weddings. Baroque trumpets loved D major best of all. The thumb waits on A, the rest is already in place.
+bpm|100
+vz|2
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+schritt|stueck|The march with its middle section. The left hand strides in half notes (minims), rests on fifths, then sets off in quarter notes (crotchets) the second time. Proud, not fast. Someone is walking into church. Nobody is running for a bus.
+bpm|96
+vz|2
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+r|a4(3) fis(1):.5 g(2):.5 a(3) d5(5) | a4(3) fis(1):.5 g(2):.5 a(3) d5(5) | a4(1) d5(2):.5 e(3):.5 fis(5) d(3) | cis(2):1.5 h4(1):.5 a(2):2
+r|e5(4) cis(2):.5 d(3):.5 e(4) fis(5) | e(4) cis(2):.5 d(3):.5 e(4) fis(5) | e(4) d(3):.5 cis(2):.5 h4(1):1.5 a(2):.5 | a(1):4
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+l|d3(1):2 a2(4):2 | d3(1):2 a2(4):2 | h2(3):2 d3(1):2 | a2(4):4
+l|d3(1):2 a2(4):2 | d3(1):2 a2(4):2 | g2(5):2 a(4):2 | d3(1):4
+l|d3+a3(1):2 d+a(1):2 | d3+a3(1):2 d+a(1):2 | d3+a3(1):4 | a2+e3(1):4
+l|a2+e3(1):3 d3+a3(1) | a2+e3(1):3 d3+a3(1) | a2+e3(1):2 e2+h2(1):2 | a2+e3(1):4
+l|d3(2) h2(4) cis3(3) a2(5) | d3(2) e(1) d(2) cis(3) | h2(4) cis3(3) d(2) e(1) | a2(5) h(4) cis3(3) a2(5)
+l|d3(2) h2(4) cis3(3) a2(5) | d3(1) cis(2) h2(3) a(4) | g(5):2 a(4):2 | d3(1):4
+
+lektion|s8-triller|8|The trill|The march goes on, now with sparkle
+schritt|stueck|A trill is a quick switch between two neighbouring notes. Slow at first, then twice as fast, then twice as fast again. Your fingers stay close to the keys, your wrist stays loose.
+bpm|60
+vz|2
+r|e5(2) fis(3) e fis | e5(2):.5 fis5(3):.5 e5:.5 fis5:.5 e5:.5 fis5:.5 e5:.5 fis5:.5 | e5(2):.25 fis5(3):.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 | d5(1):4
+schritt|stueck|In Clarke’s day, a trill usually began on the upper note. It rubs for a moment, then falls. At the end comes a little swing from below: D, E, and you land on F♯.
+bpm|60
+vz|2
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):4 | d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):4
+schritt|stueck|The new middle section, right hand only. Now A and G♯ do the trilling, with the same fingers as before. After bar 4, the thumb jumps from the low D up to F♯. Practise the jump silently a few times: first the eye looks, then the hand follows.
+bpm|66
+vz|2
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) d(1) d(4) a4(1) | d5(5) a4(3) fis(2) d(1)
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) e(1):.5 d(2):.5 d(1):.5 e(2):.5 fis(3):.5 g(4):.5 | e(2):4
+schritt|stueck|The march from the last lesson goes on: four bars with trills, the new middle section, then the march again to finish. The left hand is as calm as an organ. Only the fanfare in bar 8 is for both hands. Better slow and even than fast.
+bpm|76
+vz|2
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):1.5 g(4):.5 fis(3) e(2) | d(1):.5 e(2):.5 d(1):.5 e(2):.5 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.5 | d:4
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) d(1) d(4) a4(1) | d5(5) a4(3) fis(2) d(1)
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) e(1):.5 d(2):.5 d(1):.5 e(2):.5 fis(3):.5 g(4):.5 | e(2):4
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):1.5 g(4):.5 fis(3) e(2) | d(1):.5 e(2):.5 d(1):.5 e(2):.5 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.5 | d:4
+l|d3+a3(1):2 a2+e3(1):2 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2 | d3+a3(1):4
+l|d3+a3(1):2 h2+e3(1):2 | a2+e3(1):4 | d3+a3(1):4 | d3(1) a2(2) fis(3) d(5)
+l|d3+a3(1):2 h2+e3(1):2 | a2+e3(1):4 | d3+a3(1):2 g2+d3(1):2 | a2+e3(1):4
+l|d3+a3(1):2 a2+e3(1):2 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2 | d3+a3(1):4
+
+lektion|s8-alberti|8|Mozart’s motor|The Alberti bass runs by itself
+schritt|stueck|Mozart called this sonata a little one for beginners. The left hand plays whole chords first. That way it learns the route before it has to run. Both hands live up here, so the left hand is written in the treble clef.
+bpm|66
+l|c4+e+g(1):4 | d4+f+g(1):2 c4+e+g(1):2 | c4+f+a(1):2 c4+e+g(1):2 | h3+d4+g(1):2 c4+e+g(1):2
+schritt|stueck|The same chords, fanned out: bottom, top, middle, top. You know the Alberti bass from Level 7. What is new: it only hums. The thumb is busy all the time, so it plays the softest of all.
+bpm|84
+l|c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | d4(5):.5 g4(1):.5 f4(2):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4(5):.5 a4(1):.5 f4(2):.5 a4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | h3(5):.5 g4(1):.5 d4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+schritt|stueck|The tune. Three notes climb up, and everyone knows who wrote it. The rests are there on purpose: that is where it takes a breath.
+bpm|84
+r|c5(1):2 e(3) g(5) | h4(1):1.5 c5(2):.25 d(3):.25 c(2) -:1 | a5(3):2 g(2) c6(5) | g5(3) f(2):.5 e(1):.25 f(2):.25 e(1) -:1
+schritt|stueck|Both together, just as Mozart wrote it in 1788, only without the trill on F. Put it back in if you like. We added the final chord, because the real piece goes on for a good while yet.
+bpm|92
+r|c5(1):2 e(3) g(5) | h4(1):1.5 c5(2):.25 d(3):.25 c(2) -:1 | a5(3):2 g(2) c6(5) | g5(3) f(2):.5 e(1):.25 f(2):.25 e(1) -:1
+r|e5+g5+c6(5):4
+l|c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | d4(5):.5 g4(1):.5 f4(2):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4(5):.5 a4(1):.5 f4(2):.5 a4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | h3(5):.5 g4(1):.5 d4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4+e+g(1):4
+
+lektion|s8-chromatik|8|All twelve notes|The chromatic scale
+schritt|folge|Chromatic means: leave out no key, white or black. Finger 3 takes all the black ones, the thumb takes the white ones. Only where two white keys sit side by side, finger 2 helps out.
+ziel|60 61 62 63 64 65 66 67 68 69 70 71 72
+finger|1 3 1 3 1 2 3 1 3 1 3 1 2
+schritt|folge|Going down, it sounds like someone slowly sliding off a sofa. Keep your hand small and close to the black keys.
+ziel|72 71 70 69 68 67 66 65 64 63 62 61 60
+finger|2 1 3 1 3 1 3 2 1 3 1 3 1
+schritt|stueck|Carmen walks on stage and slides down exactly this scale, from high D to G without a single gap. Bizet needs no more than that for one of the most famous tunes in opera.
+takt|2/4
+bpm|58
+vz|-1
+r|-:1 d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1)
+schritt|stueck|Now the Habanera bass: long, short, then two the same. It stays stubborn, whatever happens above. The right hand may dawdle a little, the left may not. Try it softer the second time, and everyone will listen harder.
+takt|2/4
+bpm|54
+vz|-1
+r|-:1 d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1) d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1):2
+l|-:2 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5
+l|a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5
+l|d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5
+l|a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5
+l|d3+a3(1):2
+
+lektion|s8-tempo|8|Getting faster|The Mountain King wakes up
+schritt|stueck|You get fast by going slowly. This is Grieg’s Mountain King, here in A minor and still half asleep. Play so calmly that no note goes wrong. What your fingers learn now, they can do at a gallop later.
+bpm|60
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+schritt|stueck|An old practice trick: make the eighth notes (quavers) limp on purpose, long and short in turn. The short note makes each finger get ready early. After that, the even tempo feels easy.
+bpm|63
+r|a4(1):.75 h(2):.25 c5(3):.75 d(4):.25 e(5):.75 c(3):.25 e(5) | dis5(4):.75 h4(1):.25 dis5(4) d(4):.75 b4(2):.25 d5(4)
+r|a4(1):.75 h(2):.25 c5(1):.75 d(2):.25 e(3):.75 c(1):.25 e(3):.75 a(5):.25 | g5(4):.75 e(2):.25 c(1):.75 e(2):.25 g(4) -:1
+schritt|stueck|The trolls stomp along in the left hand, always little finger and thumb. In bar 5 the tune leaps up and the bass leaps down, and the rest just before is there for the jump. Only raise the tempo once it works twice, and then just a little.
+bpm|76
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(5):.5 gis(3):.5 h(5) | e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(4) -:1
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) -:1
+l|e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) -:1
+schritt|stueck|Now everything runs. Start softly and get louder with every line. If it goes wrong, it was a touch too fast, nothing more. Go back a notch. The crashes at the end are ours, the fright is all yours.
+bpm|112
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(5):.5 gis(3):.5 h(5) | e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(4) -:1
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|a4+c5+e5(5) -:1 a4+c5+e5(5) -:1 | a4(1):4
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) -:1
+l|e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) -:1
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) g(1)
+l|a2+e3(1) -:1 a2+e3(1) -:1 | a2(5):4
+
+lektion|t-ddur|8|Sprint with a tailwind|How a scale gets fast
+schritt|stueck|You know the D major scale, now it picks up speed. First it has to limp, like the Mountain King: long and short, then short and long. So every finger is quick once and then has time to relax.
+bpm|60
+vz|2
+r|d4(1):.75 e(2):.25 fis(3):.75 g(1):.25 a(2):.75 h(3):.25 cis5(4):.75 d(5):.25 | cis(4):.75 h4(3):.25 a(2):.75 g(1):.25 fis(3):.75 e(2):.25 d(1)
+r|d4(1):.25 e(2):.75 fis(3):.25 g(1):.75 a(2):.25 h(3):.75 cis5(4):.25 d(5):.75 | cis(4):.25 h4(3):.75 a(2):.25 g(1):.75 fis(3):.25 e(2):.75 d(1)
+schritt|stueck|Now sprints: four fast notes, then stop and let your arm go heavy. If your forearm aches or anything hurts, training is over for today.
+bpm|60
+vz|2
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2) a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4) | d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1) g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1)
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+schritt|stueck|The sprints turn into a hornpipe, a sailors’ dance, with calm quarter notes (crotchets) in the left. In bar 5 the thumb jumps up an octave, and at the end the scale races home in one go.
+bpm|69
+vz|2
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.5 a(2):.5 h(3):.5 a(2):.25 g(1):.25 fis(3) | e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.5 h(3):.5 a(2):.25 g(1):.25 fis(3):.25 e(2):.25 fis(3):.5 e(2):.5
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+r|d5(1):.5 fis(3):.5 a(5):.5 fis(3):.5 g(4):.25 fis(3):.25 e(2):.25 d(1):.25 e(2) | e5(2):.5 g(4):.5 fis(3):.25 g(4):.25 fis(3):.25 e(2):.25 d(1) fis(3)
+r|d5(1):.5 fis(3):.5 a(5):.5 fis(3):.5 g(4):.25 fis(3):.25 e(2):.25 d(1):.25 e(2) | g5(4):.25 fis(3):.25 e(2):.25 d(1):.25 cis(3):.25 h4(2):.25 a(1):.25 h(2):.25 cis5(3):.5 e(5):.5 a4(1)
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+r|d4(1):.5 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):2
+l|d3(5) a(1) d(5) a(1) | a2(4) g(5) a(4) e3(1) | d3(5) a(1) e(2) d(3) | a2(5) a(5) d3(2):2
+l|d3(5) fis(3) g(2) a(1) | a2(5) cis3(3) d(2) a2(5) | d3(5) fis(3) g(2) a(1) | e3(1) a2(5) e3(1) a2(5)
+l|d3(5) a(1) e(2) d(3) | a2(5) a(5) d3(2):2 | d3(1) a2(2) d2(5):2
+
+lektion|s8-auswendig|8|By heart|Music gone, tune stays
+schritt|stueck|“My hat, it has three corners, three corners has my hat.” Play the first half and look for landmarks: where does it jump? Where is a rest? Which note is highest? Then you needn’t memorise every single note.
+takt|3/4
+bpm|126
+r|-:2 g4(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(2) | f(3):2 g(4) | a(5):2 g(4) | e(2):3
+schritt|rhythmus|Now only the rhythm is left, and you play the notes from memory. It starts on G. Only the timing is checked here. Whether the notes are right, only your ear can tell you. If you get stuck, come back in at the next landmark.
+takt|3/4
+bpm|112
+werte|-2 1 2 1 2 1 1 2 -2 1 2 1 2 1 3
+schritt|stueck|Now the whole song, with the left hand too. The second half is almost the same as the first, only the ending climbs up to C. So you just need to remember one half and one turning.
+takt|3/4
+bpm|120
+r|-:2 g4(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(2) | f(3):2 g(4) | a(5):2 g(4) | e(2):2 -:1
+r|-:2 g(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(3) | f(1):2 g(2) | a(3):2 h(4) | c5(5):3
+l|-:3 | c3(5) e+g(1):2 | c3(5) e+g(1):2 | h2(5) d3+f(1):2
+l|g2(5) h+f3(1):2 | h2(5) d3+f(1):2 | g2(5) h+f3(1):2 | c3(5) e+g(1):2
+l|c3(5):3 | c3(5) e+g(1):2 | c3(5) e+g(1):2 | h2(5) d3+f(1):2
+l|g2(5) h+f3(1):2 | h2(5) d3+f(1):2 | g2(5) h+f3(1):2 | c3+e+g(1):3
+schritt|rhythmus|To finish, the whole song from memory, right hand only. Do it as singers do: on “hat” you stay silent and just think the note. Only the very last hat is played again. If you can do that, the song really is in your head.
+takt|3/4
+bpm|108
+werte|-2 1 -2 1 2 1 1 2 -2 1 2 1 2 1 -3 -2 1 2 1 2 1 1 2 -2 1 2 1 2 1 3
+
+lektion|s8-vorspiel|8|Your recital piece|The Beacon, in three parts
+schritt|stueck|“The Beacon”, part one: a quiet evening in D major. The left-hand keys stay down, as in “Pedal by hand”. It sings on top and glows below.
+bpm|80
+vz|2
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(3) d(2) | e5(3):1.5 fis(4):.5 e(3):2 | d(2):4
+l|d3(5) fis(3) a(1):2 | cis3(5) e(3) a(1):2 | h2(5) d3(3) fis(1):2 | g2(5) h(3) d3(1):2
+l|fis2(5) a(4) d3(1):2 | g2(5) h(3) d3(1):2 | a2(5) cis3(3) e(1):2 | d3(5) fis(3) a(1):2
+schritt|stueck|Part two: the wind picks up. The Alberti bass runs in the left hand, and from bar 5 the right hand slides down the chromatic scale. Get softer as you go. The trill at the end opens the door back to the beginning.
+bpm|80
+vz|2
+r|h4(1) cis5(2) d(3) fis(5) | fis(5):1.5 e(4):.5 cis(2):2 | h4(1) cis5(2) d(3) h4(1) | g5(5):2 e(2):2
+r|fis5(3) f(2) e(1) dis(3) | d(1) cis(3) c(2) h4(1) | ais4(3):2 a(1):2 | a:2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25
+l|h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 | h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5 h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5) cis3(3) e(2) g(1) | a2+g3(1):4
+schritt|stueck|Part three: the opening tune returns, and the left hand’s chords now flow in eighth notes (quavers): bottom, middle, top, middle. Here you only practise the last six bars, with trill and ending. Let the final chord ring until it fades by itself.
+bpm|80
+vz|2
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(2) d(1) | e5(2):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | d5(1):4
+r|a4(1) d5(2) fis(4):2 | fis4+a4+d5(5):4
+l|fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 | a2+e3(1):4 | d3(5) fis(3) a(1):2
+l|d2(5) a(2) d3(1):2 | d2+d3(1):4
+schritt|stueck|Now all of it, from start to finish. Breathe in first and hear bar one in your head. If something goes wrong, play on, hardly anyone will notice. Then hands in your lap, wait a moment, take a bow. You are concert-ready.
+bpm|84
+vz|2
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(3) d(2) | e5(3):1.5 fis(4):.5 e(3):2 | d(2):4
+r|h4(1) cis5(2) d(3) fis(5) | fis(5):1.5 e(4):.5 cis(2):2 | h4(1) cis5(2) d(3) h4(1) | g5(5):2 e(2):2
+r|fis5(3) f(2) e(1) dis(3) | d(1) cis(3) c(2) h4(1) | ais4(3):2 a(1):2 | a:2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(2) d(1) | e5(2):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | d5(1):4
+r|a4(1) d5(2) fis(4):2 | fis4+a4+d5(5):4
+l|d3(5) fis(3) a(1):2 | cis3(5) e(3) a(1):2 | h2(5) d3(3) fis(1):2 | g2(5) h(3) d3(1):2
+l|fis2(5) a(4) d3(1):2 | g2(5) h(3) d3(1):2 | a2(5) cis3(3) e(1):2 | d3(5) fis(3) a(1):2
+l|h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 | h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5 h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5) cis3(3) e(2) g(1) | a2+g3(1):4
+l|d3(5):.5 fis3(3):.5 a3(1):.5 fis3(3):.5 d3(5):.5 fis3(3):.5 a3(1):.5 fis3(3):.5 | cis3(5):.5 e3(3):.5 a3(1):.5 e3(3):.5 cis3(5):.5 e3(3):.5 a3(1):.5 e3(3):.5 | h2(5):.5 d3(3):.5 fis3(1):.5 d3(3):.5 h2(5):.5 d3(3):.5 fis3(1):.5 d3(3):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5
+l|fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 | a2+e3(1):4 | d3(5) fis(3) a(1):2
+l|d2(5) a(2) d3(1):2 | d2+d3(1):4

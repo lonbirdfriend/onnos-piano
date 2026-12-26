@@ -1,0 +1,16 @@
+# Dieselbe Grundausstattung in Bewegung, nahtlos und alle im selben Maßstab (Fußpunkt und Maße stehen in masse.json). Name|Akt+Akt|von|bis|Bilder je s|Stücke|Angaben
+steht|steh|0|5.4636|20||skala=4.5
+winkt|wink+steh|0|3.2|25||skala=4.5
+tanzt|tanz|0|5.6|25||skala=4.5
+hoert-zu|hoer|0|4.8|25||skala=4.5
+trinkt-tee|tee|1|4.4|20||skala=4.5
+lacht|lach+steh|0|3|25||skala=4.5
+verbeugt|verbeug+steh|0|3|25||skala=4.5
+geht|bummel|0|2.6736|25||skala=4.5
+rennt|lauf|0|2.9568|25||skala=4.5
+fliegt|flieg|0|2.9568|25||skala=4.5
+huepft|hops+steh|0|2.6|25||rein skala=4.5
+zeigt|zeig+steh|0|3.4|25||skala=4.5
+tippt-an-muetze|huetchen+steh|0|2.8|25||skala=4.5
+guckt|guck+steh|0|3.7|25||skala=4.5
+schlaeft|schlaf|3|7.488|18||skala=4.5

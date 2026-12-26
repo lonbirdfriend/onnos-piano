@@ -1,0 +1,55 @@
+﻿Was in Onnos Klavier von anderen stammt
+
+Vielen Dank an alle, die ihre Arbeit frei weitergeben. Die vollständigen Lizenztexte liegen im Ordner „lizenzen“.
+
+Das Programm selbst
+Onnos Klavier steht unter der GNU Affero General Public License 3.0, agpl-3.0.txt. Quelltext: {projekt}
+
+Bibliotheken (Ordner „motor“)
+Dieses Programm benutzt FluidSynth 2.6.4 und libsndfile 1.2.2 (mit mpg123 und LAME). Sie stehen unter der GNU Lesser General Public License 2.1. Der Lizenztext liegt im Ordner „lizenzen“, die Quelltexte liegen neben dem Programm-Download: {quellen}
+Sie dürfen diese Bibliotheken ändern und im Ordner „motor“ austauschen. Sie sind unverändert.
+  FluidSynth 2.6.4    LGPL 2.1, lgpl-2.1.txt. Copyright (C) Peter Hanappe, David Henningsson, Tom Moebert und andere
+                      https://github.com/FluidSynth/fluidsynth/releases/tag/v2.6.4
+  libsndfile 1.2.2    LGPL 2.1, lgpl-2.1.txt. Copyright (C) Erik de Castro Lopo und andere
+                      https://github.com/libsndfile/libsndfile/releases/tag/1.2.2
+                      Darin enthalten:
+                      mpg123, LGPL 2.1, https://www.mpg123.de
+                      LAME 3.100, LGPL, https://lame.sourceforge.io
+                      FLAC 1.4.2, Ogg, Vorbis 1.3.7, Opus 1.4, BSD, Xiph.txt, https://xiph.org
+  SDL 3               zlib, SDL3.txt, https://github.com/libsdl-org/SDL
+
+Klänge (Ordner „klaenge“)
+  Flügel              YDP Grand Piano von Zenph Studios und FreePats, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Schlagzeug          MuldjordKit von Lars Muldjord und FreePats, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  GeneralUser GS      von S. Christian Collins, eigene freie Lizenz, GeneralUser-GS.txt
+  Alle übrigen        FreePats, VCSL, Meta und andere, CC0. Angaben je Klang im Ordner „lizenzen\klaenge“
+  Bearbeitet          Alle Klangdateien sind für Onnos Klavier verkleinert: die Aufnahmen als FLAC oder Ogg Vorbis verpackt (SF3 statt
+                      SF2, Studio-Klänge statt WAV), einzelne höchstens 0,2 dB leiser. Flügel, Klavier, Klarinette und
+                      GeneralUser GS sind bitgenau gleich.
+Studio-Klänge und Muster: Studio-Klaenge.txt. Fast alles ist selbst errechnet oder CC0.
+  Schlagzeugmuster im Paket „Fundstücke“: Groove MIDI Dataset, Google LLC, CC BY 4.0, bearbeitet
+
+Für Ihre eigenen Aufnahmen
+Veröffentlichen Sie Musik mit dem Flügel, dem Schlagzeug oder Mustern aus „Fundstücke“, nennen Sie bitte, was davon vorkommt:
+  Klänge: YDP Grand Piano (Zenph Studios / FreePats, CC BY 3.0), MuldjordKit (Lars Muldjord / FreePats, CC BY 4.0). Muster: Groove MIDI Dataset (Google LLC, CC BY 4.0, bearbeitet).
+Bei allen anderen Klängen ist keine Nennung nötig. Für die mitgelieferten Stücke gelten die Angaben in „Lieder-Quellen.txt“ und „Mutopia-Quellen.txt“. Einige Stücke vom Mutopia Project sind bearbeitet, damit sie einmal schlüssig durchlaufen: meist ohne Wiederholungen, Klammern bereinigt, Da capo ausgeschrieben. Welche das sind, steht dort beim Stück.
+
+Webfassung im Browser
+Sie läuft auf der Laufzeit .NET, MIT, dotnet.txt, https://github.com/dotnet/runtime. Copyright (c) .NET Foundation and Contributors. FluidSynth, libsndfile und SDL sind dort nicht enthalten, der Klang entsteht mit eigenem Quelltext.
+
+Lieder und Texte
+Fast alle Noten sind gemeinfrei, CC0 oder eigene Sätze. Genannt werden möchten:
+  Schweden - Volkstanz Nr. 1 und Nr. 3: gesetzt von Erik Sjölund, Mutopia Project, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
+  Chopin - Nocturne Es-Dur op. 9 Nr. 2: The Fryderyk Chopin Institute, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, bearbeitet
+Angaben zu jedem Stück: Lieder-Quellen.txt, Mutopia-Quellen.txt und Liedtexte.txt
+
+Symbole
+Icons made by Lorc, Delapouite, Caro Asercion, Skoll, Zajkonur and Carl Olsen. Available on https://game-icons.net. CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Bearbeitet: Hintergrund entfernt, Farben und Größe geändert.
+Phosphor Icons, MIT, Phosphor.txt, https://phosphoricons.com. Bearbeitet: nur als Formen gespeichert.
+
+Schriften
+Outfit, SIL Open Font License 1.1, Outfit.txt, https://github.com/Outfitio/Outfit-Fonts
+Bravura von Steinberg, SIL Open Font License 1.1, Bravura.txt, https://github.com/steinbergmedia/bravura
+
+Marken
+Cakewalk und Roland sind Marken ihrer Inhaber. Onnos Klavier ist kein Produkt von Roland und nicht mit Roland verbunden.

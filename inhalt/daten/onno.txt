@@ -1,0 +1,587 @@
+# Onnos Sprüche. Eigene dazuschreiben ist erlaubt: eine Zeile je Spruch, Datei als UTF-8 speichern.
+# Anlass|Haltung|Text|kleine Zeile darunter (Übersetzung, darf leer sein)
+# Haltungen: steh, wink, zeig, hops, tanz, lach, tee, schmoll, wut, schreck, verbeug, klapper, stolper
+# {n} = Tage in Folge, {r} = Rekord, {g} = Tage insgesamt, {k} = Rettungsringe in Reserve
+anfang|wink|Moin{name}! Ich bin Onno. Möwe, Ostfriese, Musikkenner. Spiel einfach drauflos! Oder soll ich dir die ersten Töne zeigen?|
+erstes1|wink|Moin{name}! Ich bin Onno. Möwe, Ostfriese, Musikkenner. In der Reihenfolge.|
+erstes2|tee|Ich wohn jetzt hier. Hinterm Klavier. War frei, und es zieht nicht so wie am Deich.|
+erstes3|zeig|Du spielst, ich trink Tee und sag meine Meinung. Ob du willst oder nicht. Nu man to!|Nu man to = Na dann los
+start|wink|Moin! Hab gar nicht auf dich gewartet. Steh hier nur zufällig. Seit gestern.|
+start|steh|Moin. Ein Moin reicht. Moin Moin ist schon Gesabbel.|
+start|lach|Moin! Schön, dass du da bist. So, jetzt ist es raus. Weiter im Programm.|
+start|tee|Moin! Eerst Tee, denn Klaveer. Ich hab schon mal ohne dich angefangen.|Erst Tee, dann Klavier
+start|zeig|Moin! Ich hab die Tasten gezählt, als du weg warst. Sind noch alle da. Hab’s zweimal nachgeprüft.|
+start|steh|Moin! Setz dich. Das Klavier beißt nicht. Ich schon, aber nur bei Fischbrötchen.|
+start|hops|Da bist du ja! Ich mein … ach, hallo. Zufall, dass ich grad hier steh.|
+start|wink|Moin! Ich hab die Tasten warmgesessen. Gern geschehen. Daar neet för!|Daar neet för = Nichts zu danken
+start|verbeug|Hochverehrtes Publikum! Also du. Und die zwei Schafe da hinten.|
+start|steh|Moin! Heute spielst du, und ich hör zu. Zuhören kann ich richtig gut. Frag das Klavier.|
+start|tee|Moin! Bin noch bei Tasse zwei. Drei sind Ostfriesenrecht. Vorher red ich eigentlich nicht.|
+start|tee|Moin! Bin noch bei Tasse zwei. Ganze Sätze gibt’s ab Tasse drei.|
+start|lach|Moin! Ich hatte mir was Lustiges zur Begrüßung überlegt. Ist weg. Fang ruhig schon mal an.|
+start|zeig|Moin! Butter bei die Fische: Was spielen wir heute?|
+start|steh|Moin! Das Wetter? Schietwetter. Also bestes Klavierwetter.|
+start|wink|Moin! Man driest!|Man driest = Trau dich ruhig
+morgens|steh|Moin! Schon wach? Ich nicht. Das hier ist nur mein Körper.|
+morgens|tee|Moin! So früh? Da schlafen ja sogar die Schafe noch. Und die haben sonst nix vor.|
+morgens|wink|Moin! Jetzt passt das sogar von der Uhrzeit her.|
+morgens|schmoll|Moin. Vor der ersten Tasse bin ich gnaddelig. Spiel was Leises.|gnaddelig = schlecht gelaunt
+mittags|wink|Moin! Ja, auch mittags. Moin geht immer. Moin geht sogar nachts.|
+mittags|zeig|Moin! Schule aus? Oder gar keine gehabt? Egal, jetzt kommt was Vernünftiges.|
+mittags|steh|Moin! Gibt’s was zu essen? Nee? Na gut, dann eben Musik.|
+mittags|tee|Moin! Früher hab ich mittags Hausaufgaben gemacht. Also gefressen. Waren lecker.|
+abends|wink|Moin! Abends sagt man auch Moin. Fertig aus.|
+abends|tee|Moin! Ein Lied noch, dann ist Fieravend.|Fieravend = Feierabend
+abends|steh|Moin! Draußen macht der Tag langsam zu, hier leuchten die Tasten. Ich find das mooi.|mooi = schön
+abends|lach|Moin! Mit Kopfhörern kannst du so laut spielen, wie du willst, und im Haus bleibt Frieden.|
+nachts|schreck|Hest du mi verfehrt! Ich mein … hast du mich erschreckt. Weißt du, wie spät es ist?|
+nachts|schmoll|In d’ Klapp! Aber sofort. Na gut. Ein Lied.|In d’ Klapp = Ab ins Bett
+nachts|steh|Psst. Die Schafe schlafen. Nimm Kopfhörer und was Leises. Nachts klingt das sowieso am schönsten.|
+wochenende|tanz|Wochenende! Das Klavier weiß das nicht. Verrat’s ihm nicht.|
+wochenende|tee|Moin! Mooi Wekenenn! Ich mach heute genauso wenig wie sonst.|Mooi Wekenenn = Schönes Wochenende
+montag|schmoll|Montag. Da hilft nur Tee. Oder laut Schlagzeug. Oder beides.|
+montag|steh|Moin! Montag ist auch nur ein Sonntag mit schlechtem Marketing.|
+winter|tee|Kalte Finger? Erst Tee, dann Tasten. Ich hab gar keine Finger und beschwer mich auch nicht.|
+winter|steh|En Winter sünner Sneei is as en Koppke sünner Tee.|Ein Winter ohne Schnee ist wie eine Tasse ohne Tee
+sommer|steh|Moin! In Ostfriesland sind zwei Sommer nass, und der dritte ist nicht trocken.|
+sommer|lach|Eis in der Hand? Leg das ruhig kurz bei mir ab. Vertrau mir.|
+advent|wink|Moin! Es ist Advent. Ich hab schon alle Türchen auf. Auch deine. Waren lecker.|
+advent|zeig|Schneeflöckchen, Jingle Bells, Stille Nacht: liegt alles unter Songs. Nu man to!|Nu man to = Na dann los
+weihnachten|verbeug|Mooi Wiehnachten! Spiel mir was vor, das ist mir Geschenk genug. Und Kekse.|Mooi Wiehnachten = Frohe Weihnachten
+weihnachten|hops|Frohe Weihnachten! Ich war unterm Baum. Mir hat keiner was hingelegt. Ich sag’s nur.|
+weihnachten|tanz|Heute wird vorgespielt! Oma weint, Onkel filmt hochkant, alles wie immer.|
+neujahr|hops|Frohes Neues! Die alten Fehler zählen nicht mehr. Ab jetzt nur noch frische.|
+neujahr|wink|Neues Jahr, neue Vorsätze. Meiner: weniger Tee. Haha. Nee.|
+serie0|zeig|Eine Übung, ein Lied oder einfach drauflosspielen: Schon läuft deine Serie.|
+serie0|steh|Noch brennt hier keine Flamme. Ein Lied genügt. Streichhölzer darf ich nicht mehr haben.|
+serie0|tee|Eine Serie fängt mit einem Tag an. Ich würd heute nehmen. Der liegt grad so da.|
+serie0|wink|Tag eins ist der leichteste: hinsetzen, ein Lied, fertig. Das Hinsetzen üb ich schon mal mit.|
+serie1|hops|Tag eins! Steht jetzt im Buch. Ist ein ganz neues Buch. Ich hatte gehofft, dass wir das mal brauchen.|
+serie1|steh|Erster Tag im Buch. Morgen wieder? Ich bin da. Ich wohn ja hier.|
+serie2|lach|Zwei Tage! Einmal ist Zufall, zweimal ist Absicht.|
+serie3|tee|Drei Tage! Drei ist Ostfriesenrecht. Wie beim Tee. Ab jetzt ist das amtlich.|
+serie5|tanz|Fünf Tage! So lange hat bei mir noch kein Fischbrötchen überlebt.|
+serie7|tanz|Sieben Tage, sieben Inseln! Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog, Wangerooge. Alle durch!|
+serie14|schreck|Vierzehn Tage! Ich muss mich erst mal hinsetzen. Ach nee, ich kann gar nicht sitzen.|
+serie21|verbeug|Drei Wochen! Du hast es dir vorgenommen, und dann hast du es gemacht. Die meisten schaffen nur das Erste.|
+serie30|verbeug|Dreißig Tage! Mir fällt fast der Tee aus dem Flügel. Hier, die Krone. Die drückt eh.|
+serie50|hops|Fünfzig Tage! Ich hab’s den Schafen erzählt. Die haben Mäh gesagt. Vor Rührung.|
+serie100|hops|Hunnert Daag! Dat is hunnert!|hunnert heißt hundert, aber auch: super
+serie200|verbeug|Zweihundert Tage. Ich sag jetzt Sie zu dir.|
+serie365|tanz|Ein ganzes Jahr! Ich mach den Deich zu und lad alle Schafe ein. DU BIST EINE LEGENDE.|
+serieN|wink|Schon wieder geübt! Läuft. Sagt man ja so. Bei mir fliegt’s.|
+serieN|steh|Guck mal, die Flamme wächst! Nicht schlecht. In Ostfriesland ist das ein Heiratsantrag an Lob.|
+serieN|steh|Guck mal, die Flamme wächst! Nicht schlecht. Mehr Lob passt bei uns in keinen Satz.|
+serieN|tee|Der Tag ist im Kasten. Dafür trink ich eine Tasse. Und eine für dich mit.|
+serieN|lach|So viele Tage am Stück! Rechne ich in Fischbrötchen um: sehr viele.|
+serieN|lach|So viele Tage am Stück! Ich wollt sie an den Zehen abzählen. Da ist aber Schwimmhaut dazwischen.|
+serieN|zeig|Dat löppt! Wieder ein Tag mehr. Ich hab Zeugen. Zwei davon blöken.|Dat löppt = Das läuft
+serieN|hops|Da bist du ja wieder! Ich gewöhn mich da langsam dran. Sag’s keinem.|
+rekord|hops|Rekord! So hoch ist hier sonst nur der Deich.|
+rekord|verbeug|Neuer Rekord! So lange am Stück warst du noch nie dabei. Ich hab extra den Hut geradegerückt.|
+comeback|hops|Zurück im Spiel! Was du schon geübt hast, nimmt dir keine Sau. Auch kein Schaf.|
+comeback|hops|Zurück im Spiel! Was du kannst, ist alles noch da. Muss nur mal einer den Staub wegpusten. Pfff.|
+comeback|tee|Da bist du ja wieder. Der Tee ist noch warm. Na gut. Er ist wieder warm.|
+comeback|wink|Neuer Anlauf, aber nicht von null. Das war schon dein {g}. geübter Tag.|
+comeback|steh|Die Tasten haben gar nicht gemerkt, dass du weg warst. Ich schon. Ich sag aber nix.|
+knapp|steh|Ich sag nix. Ich steh nur zufällig neben deiner Serie. Falls du noch Lust auf ein Lied hast.|
+knapp|zeig|Ein Lied, das dauert kürzer als eine Tasse Tee. Und wenn nicht, dann eben morgen.|
+knapp|schmoll|Heute noch kein Ton? Macht nix. Falls doch noch ein Lied kommt: Ich steh bereit. Mit Tee.|
+knapp|tee|De Sack is noch neet tobunnen! Ein Lied, und die Serie wächst.|Der Sack ist noch nicht zu = Noch ist nichts verloren
+kluntje|tee|Gestern warst du weg. Ich hab einen Rettungsring geworfen, deine Serie schwimmt noch. Daar neet för!|Daar neet för = Nichts zu danken
+kluntje|schmoll|Gestern Pause? Gut so. Ich hab den Rettungsring geworfen, deine Serie schwimmt noch. Und nasse Füße hab ich eh immer.|
+gerissen|tee|Serie futsch? Halb so wild. Was du kannst, kannst du. Und die geübten Tage bleiben im Kalender.|
+gerissen|steh|Der Hund hat die Serie gefressen. Wir haben keinen Hund? Dann war’s ein Schaf. Neu anfangen!|
+gerissen|wink|Vandaag en Doodsteek, mörgen en Flohsteek. Komm, wir fangen einfach neu an.|Heute ein Todesstich, morgen ein Flohstich
+langeweg|schmoll|Da bist du ja. Ich tu nur so, als wär ich beschäftigt. … Na, wie geht’s?|
+langeweg|schmoll|Ich bin nicht eingeschnappt. Ich guck immer so.|
+langeweg|tee|Moin! Ich hab deinen Tee ausgetrunken. Die ganze Kanne. Jeden Tag.|
+langeweg|schreck|Da bist du ja! Ich hätt dein Klavier fast an zwei Schafe vermietet. Anständige Leute. Mit Anzahlung.|
+langeweg|steh|Lange Pause, was? Kenn ich. Ich mach seit 1987 eine.|
+langeweg|zeig|De Hund hett woll de Weg upfreten!|Der Hund hat wohl den Weg aufgefressen = Wo warst du denn?
+hut|verbeug|Guck mal, neuer Hut! Hast du freigespielt. Steht mir. Mir steht ja alles.|
+stern3|hops|DREI STERNE! Ich hab Gänsehaut. Als Möwe! Das ist biologisch Quatsch!|
+stern3|lach|Das ist keine Träne. Das ist Gischt.|
+stern3|tanz|Dat is hunnert! Noch mal! Noch mal!|hunnert = super
+stern3|verbeug|Drei Sterne. Ich zieh den Hut. Und setz ihn wieder auf, es zieht.|
+stern3|hops|Blixem! Warst du das selbst, oder hast du ein zweites Paar Hände bestellt?|Blixem = Donnerwetter
+stern3|tee|So froh wie ein Kluntje im Tee bin ich grad. Und dem geht’s richtig gut.|
+stern3|tee|Genau so. Nicht lauter, nicht schneller. Genau so wollte das Lied das haben.|
+stern3|steh|Nicht schlecht. Das ist hier oben das höchste Lob, das wir haben.|
+stern2|lach|Zwei Sterne! Der dritte sitzt noch beim Tee, der kommt gleich.|
+stern2|steh|Da kannste nicht meckern. Und ich mecker gern.|
+stern2|zeig|Mooi! Einmal noch, dann hast du den dritten im Sack.|mooi = schön
+stern1|steh|Das waren keine falschen Töne. Das waren Vorschläge.|
+stern1|tee|So spielt das jeder beim ersten Mal. Die Großen erzählen’s bloß nicht.|
+stern1|lach|Die Note stand da ganz woanders. Deine fand ich aber besser.|
+stern1|zeig|Bisschen langsamer, dann sitzt das. Die Noten laufen nicht weg. Ist ja kein Watt.|
+stern1|wink|Kopf hoch! Ich bin beim ersten Flug gegen den Leuchtturm geflogen. Beim zweiten auch.|
+stern0|tee|Die erste Runde ist nur zum Gucken, wo die Töne wohnen. In der zweiten klingeln wir.|
+stern0|steh|Keen Boom fallt up de eerste Slag. Übersetzt: Noch mal!|Kein Baum fällt beim ersten Schlag
+stern0|lach|Ich fand’s mutig. Sehr mutig. Komm, wir nehmen erst mal nur eine Hand.|
+lektion|hops|Lektion im Kasten! Du wirst ja richtig plietsch.|plietsch = schlau
+lektion|steh|Wieder was gelernt. Ich nicht. Ich konnte das schon. Glaub ich.|
+lektion|tee|Fertig! Morgen einmal kurz wiederholen, dann bleibt es drin. Heute reicht ein Koppke Tee.|Koppke = Tasse
+lektion|zeig|Weiter so, dann spielst du bald auf der Fähre nach Norderney. Vor Publikum, das nicht wegkann.|
+zwischendurch|steh|Spiel was, sonst sing ich. Das ist keine Bitte. Das ist eine Drohung.|
+zwischendurch|zeig|Leg das Handy weg. Das hat gar keine Tasten.|
+zwischendurch|tee|Abwarten und Tee trinken. Ich mach beides gleichzeitig. Multitasking.|
+zwischendurch|tee|Lieber jeden Tag ein bisschen als sonntags alles auf einmal. Mach ich mit dem Tee auch so.|
+zwischendurch|steh|Schwarz und weiß wie eine Kuh, so ein Klavier. Gibt nur keine Milch. Hab’s probiert.|
+zwischendurch|lach|Mir fällt grad ein Witz ein. Aber der ist flach. Sehr flach. Ostfriesland.|
+zwischendurch|lach|Weißt du, was ich an dir mag? Du machst das hier freiwillig. Das hört man.|
+zwischendurch|schmoll|Ich geb’s ungern zu, aber langsam üben hilft. Halb so schnell, doppelt so gut.|
+zwischendurch|steh|Ich bin nicht faul. Ich segel im Aufwind. Das sieht nur von außen gleich aus.|
+zwischendurch|zeig|Schon mal Weltraum probiert? Das Instrument, mein ich. Der Rest wird teuer.|
+zwischendurch|tee|’t geiht all, blot de Pogg, de hüppt.|Es geht alles, nur der Frosch, der hüpft
+zwischendurch|tanz|Ich tanz mich schon mal warm. Du kannst jederzeit einsteigen. Mit Musik wär’s leichter.|
+zwischendurch|steh|Gähnen steckt an. Ich gähn nicht, ich sag’s nur. Uaah. Mist.|
+entchen|wut|Alle meine ENTCHEN? Entchen?! Ich bin eine MÖWE! Wo ist MEIN Lied?|
+entchen|schmoll|Köpfchen in das Wasser, Schwänzchen in die Höh. So würd ich mich nie zeigen.|
+elise|schmoll|Für Elise. Immer für Elise. Für Onno schreibt ja keiner was.|
+laut|schreck|Das war laut! Jetzt sind auf Norderney alle wach. Mach das noch mal!|
+laut|lach|Geht das auch in laut? Kleiner Scherz. Ich hör auf dem Ohr nix mehr.|
+faust|schreck|Mit dem ganzen Arm zählt das nicht! … Oder doch? Das nennt man Moderne.|
+faust|lach|Du hast zehn Finger, und du nimmst alle auf einmal. Respekt.|
+gleich|steh|Der Ton gefällt dir, ne? Es gibt noch andere. Ich mein ja nur.|
+gleich|schmoll|Pling. Pling. Pling. Das tropft hier! Ruf mal einer den Klempner.|
+schnell|schreck|Langsam! Du hast hier schon Rauch an den Tasten!|
+schnell|lach|Bei dem Tempo bist du fertig, bevor das Lied angefangen hat.|
+nebelhorn|schreck|Was war das? Die Fähre? Ach so. Du. Ich hatte schon das Gepäck in der Hand.|
+instrument:Akkordeon|tanz|Akkordeon! Das Klavier zum Umhängen. Jetzt noch Seegang, und ich bin zu Hause.|
+instrument:Dudelsack|schreck|Wer tritt da auf ein Schaf?! Ach, Dudelsack. Verzeihung.|
+instrument:Weltraum|steh|Weltraum. War ich mal. Kein Fisch, kein Tee, ein Stern von fünf.|
+instrument:Kirchenorgel|verbeug|Kirchenorgel! Da steh ich automatisch gerade. Amen.|
+instrument:Schlagzeug|hops|Schlagzeug! Endlich was für Leute mit Gefühl. Und ohne Nachbarn.|
+instrument:Panflöte|lach|Panflöte! Lauter kleine Flöten, die sich nicht auf eine Länge einigen konnten.|
+instrument:Videospiel|tanz|Piep piep! Level eins: Finde das C.|
+instrument:Geige|tee|Geige! Klingt bei dir besser als bei allen, die das fünf Jahre üben müssen. Unfair, aber schön.|
+stups|lach|Hihi! Nicht am Bauch! Da ist Tee drin!|
+stups|lach|Hihi! Ich bin kitzelig! Das Klavier nicht. Das kannst du drücken, so viel du willst.|
+stups|steh|Ja? Bitte? Was gibt’s?|
+stups|schreck|Huch! Anfassen nur mit gewaschenen Fingern!|
+stups|zeig|Die Tasten sind DA unten.|
+stups2|schmoll|Sag mal, hast du sonst nix zu tun?|
+stups2|wut|Ich bin doch kein Klingelknopf!|
+stups2|wut|Noch einmal, und ich fress dein Pausenbrot. Mit Papier.|
+stups3|schmoll|So. Ich geh. Ich bin nicht beleidigt. Ich geh nur. Tschüss!|
+stups4|tee|Hab meinen Tee vergessen.|
+wach|schreck|ICH HAB NICHT GESCHLAFEN! Ich hab meine Augen von innen angeguckt!|
+wach|schreck|Hä? Was? Flut? Ach, du bist’s. Spiel weiter.|
+tee1|tee|Erst der Kluntje. Hör mal, wie der knackt. Das ist Musik.|
+tee2|tee|Dann die Sahne, links rum, bis ein Wulkje kommt. Rühren ist verboten. Das ist Gesetz.|Wulkje = Wölkchen
+tee3|tee|Drei Tassen! Dree is Oostfresenrecht. Jetzt darf ich offiziell reden.|Drei ist Ostfriesenrecht
+tee4|tee|Löffel in die Tasse heißt: Ich will nicht mehr. Siehst du einen Löffel? Eben.|
+tee5|tee|Das ist jetzt kein Durst mehr. Das ist Sport.|
+tee6|schreck|Ich muss mal. DRINGEND. Bin gleich wieder da!|
+tee7|steh|So. Leichter Vogel. Wo waren wir?|
+schnack|steh|Warum ist Ostfriesland so flach? Damit du heute schon siehst, wer morgen zum Tee kommt.|
+schnack|steh|Am Klavier darf man zehn Sachen gleichzeitig falsch machen und trotzdem weiterspielen. Mach das mal beim Kochen.|
+schnack|lach|Was ist flacher als der Deich? Meine Witze.|
+schnack|lach|Wenn es mal schief klingt: Das Klavier kann nix dafür. Du auch nicht. Meistens war’s der Daumen.|
+schnack|zeig|Neulich war ich in den Bergen. Da steht ja ständig was im Weg.|
+schnack|steh|Mein Arzt sagt, ich brauch mehr Pausen. Viertel oder halbe, hab ich gefragt. Jetzt soll ich zu einem anderen.|
+schnack|tee|Ebbe ist, wenn das Wasser mal kurz was anderes vorhat. Kenn ich.|
+schnack|lach|Was sagt ein Schaf am Klavier? Mäh-Dur. Und bei Regen? Mäh-Moll.|
+schnack|lach|Moll ist gar nicht traurig. Moll guckt nur gern aus dem Fenster.|
+schnack|zeig|Ich hab mal auf einem Klavier gewohnt. War mir auf Dauer zu taktlos.|
+schnack|steh|Bei uns gibt’s zwei Jahreszeiten: Winter und August. Und August ist an einem Dienstag.|
+schnack|steh|Der Wetterbericht hatte für heute etwas Sonne angesagt. Ich war grad drinnen. Soll schön gewesen sein.|
+schnack|lach|Mit Kopfhörern hört keiner, dass du die Stelle zum zehnten Mal spielst. Nur ich. Und ich mag die Stelle.|
+schnack|steh|Früher saß hier ein Busebeller. Der sollte Kinder erschrecken. Ist jetzt im Homeoffice.|Busebeller = ostfriesischer Kinderschreck
+schnack|tee|Eine Walriderske fährt nachts im Sieb übers Wasser. Hexe, klar. Und ich krieg Ärger ohne Fahrradlicht.|Walriderske = ostfriesische Hexe
+schnack|zeig|Der Klabautermann klopft, wenn alles gut ist. Hört er auf, wird’s nass. Also immer schön im Takt bleiben.|
+schnack|steh|Leg nie dein Fischbrötchen neben eine Möwe. Das ist kein Witz. Das ist ein Hilferuf.|
+tanzen|tanz|Platz da! Jetzt kommt der Teetassen-Tango!|
+tanzen|tanz|Links, rechts, Flügel, Schnabel. Kann jeder. Also ich.|
+tanzen|tanz|So tanzt man auf der Fähre bei Windstärke neun. Freiwillig ist das nicht.|
+urlaub|wink|Alles klar, ich bin auf Borkum. Wenn du mich brauchst: Klick auf die Flamme. Tschüss!|
+kennich|schmoll|Kennst du schon. Kennst du schon! Dann erzähl DU doch einen.|
+kennich|schmoll|Pff. Aber keiner erzählt ihn so schön wie ich.|
+kennich|wut|Dann tu doch wenigstens so! Ich bin Künstler!|
+kennich|tee|Na gut. Dann trink ich den Witz eben selber.|
+witzende|verbeug|Danke, danke. Ich bin die ganze Woche hier. Wo soll ich auch hin.|
+witzende|lach|Der ist so alt, der hat schon Dinosaurier zum Lachen gebracht.|
+witzende|schmoll|Nicht mal ein Schmunzeln? Du bist schwieriger als die Schafe.|
+witzende|steh|Und ich darf das. Ich bin selber von hier.|
+witzende|tanz|Tusch! Applaus! Konfetti! Muss man hier denn alles selber machen?|
+an:hut|steh|Finger weg vom Hut. Das hat Jahre gedauert, bis der so zufällig aussah.|
+an:hut|steh|Nicht schubsen! Unter dem Hut wohnt mein Frühstück.|
+an:hut|steh|Hier wird nix geklaut. Klauen ist Möwensache.|
+an:hut|steh|Der Hut bleibt auf. Darunter ist nur Wind.|
+an:kopf|steh|Klopf, klopf. Keiner da. Alle beim Tee.|
+an:kopf|steh|Au! Da oben denk ich. Manchmal.|
+an:kopf|steh|Das ist kein Knopf, das ist ein Kopf. Verwechselt man leicht.|
+an:kopf|steh|Wenn du kraulen willst: hin und her. Nicht draufhauen.|
+an:schnabel|steh|Nich anne Nase! Die ist frisch poliert.|
+an:schnabel|steh|Hatschi! Siehste. Jetzt hast du Möwe an den Fingern.|
+an:schnabel|steh|Vorsicht. Da sind schon ganze Fischbrötchen drin verschwunden.|
+an:schnabel|steh|Der Schnabel ist zum Meckern da, nicht zum Drücken.|
+an:schnabel|steh|Klapp, klapp. Fast hätt ich dich gehabt.|
+an:fluegel|steh|Das ist mein Flügel. Der große Bruder vom Klavier heißt auch so. Auf dem darfst du spielen.|
+an:fluegel|steh|Frisch gebügelt! Jetzt kann ich von vorn anfangen.|
+an:fluegel|steh|Links ist Gas, rechts ist Bremse. Glaub ich.|
+an:fluegel|steh|Gib mir Fünf! Ach nee. Ich hab ja gar keine Finger.|
+an:bauch|steh|Hihihi! Aufhören! Der Tee schwappt!|
+an:bauch|steh|Das ist kein Bauch. Das ist Vorrat für den Winter.|
+an:bauch|steh|Hör auf, ich bin kitzelig! Und zwar überall, wo ich Pulli hab!|
+an:bauch|steh|Da drin sind drei Fischbrötchen und ein Geheimnis.|
+an:bauch|steh|Der Pulli macht schlank. Sagt der Pulli.|
+an:fuss|steh|Aua! Das ist mein Paddelfuß!|
+an:fuss|steh|Ich hab zwei linke Füße. Beim Tanzen fällt’s nicht auf.|
+an:fuss|steh|Nicht kitzeln, sonst fall ich vom Klavier!|
+an:fuss|steh|Schuhgröße? Flosse.|
+kraul|steh|Ooooh ja. Bisschen weiter links. Mein Links.|
+kraul|steh|Wehe, du erzählst das den anderen Möwen.|
+kraul|steh|Weitermachen. Ich sag dann Bescheid. Nächste Woche.|
+kraul|steh|Mooi. Jetzt schmeckt der Tee gleich doppelt.|mooi = schön
+kraul|steh|Ich schnurr nicht. Das ist der Wind.|
+kraul|steh|Dafür kriegst du einen Stern. Ich hab nur grad keinen dabei.|
+kraul|steh|So muss sich ein Schaf fühlen. Gar nicht übel.|
+zurueck|wink|Was denn? Kaum bin ich weg, vermisst du mich.|
+zurueck|schmoll|Ich war schon fast in Norddeich!|
+zurueck|tee|Na gut. Eine Tasse noch.|
+zurueck|zeig|Du hast gerufen? Ich hab’s im Bürzel gespürt.|
+leiter|zeig|Eine Tonleiter! Oben angekommen? Schön da? Und jetzt wieder runter.|
+leiter|lach|Acht Stufen, kein Geländer. Sauber geklettert!|
+leiter|hops|Die ganze Treppe gebohnert! Rutscht richtig gut!|
+hoch|schreck|So hoch hören das nur noch Hunde. Und ich. Leider.|
+hoch|zeig|Vorsicht da oben, da ist dünne Luft!|
+hoch|lach|Das war kein Ton. Das war eine Mücke mit Musikschulabschluss.|
+leise|steh|Pssst. So leise. Ich hör sogar den Kluntje knacken.|
+leise|tee|Schön zart. Da schlafen selbst die Schafe weiter.|
+leise|zeig|Leise spielen ist schwerer als laut. Du kannst das.|
+stups|steh|Ja, ich bin echt. Nein, du kannst mich nicht ausstopfen.|
+stups|steh|Ding Dong. Teestube Onno, was kann ich nicht für dich tun?|
+stups|steh|Du hast eine neue Nachricht: Spiel Klavier.|
+stups|steh|Ich hab heute schon geübt. Stehen.|
+stups|steh|Psst. Die Schafe glauben, ich arbeite.|
+stups|steh|Wenn du drei Wünsche frei hast: Ich nehm Tee, Tee und Kluntje.|
+stups2|klapper|Ich zähl bis drei. Weiter kann ich nicht.|
+stups2|wut|Achtung, ich plustere! Das sieht dann gefährlich aus!|
+stups2|schmoll|Andere Leute streicheln ihre Haustiere.|
+stups2|zeig|So viele schöne Tasten, und du drückst auf MIR rum.|
+schnack|zeig|Mein Opa war Wetterhahn. Der hatte richtig den Dreh raus.|
+schnack|steh|Bei uns grüßt man mit Moin. Wer mehr sagt, will was verkaufen.|
+schnack|lach|Warum haben Fische kein Klavier? Die kommen nicht über die Tonleiter.|
+schnack|tee|Erst Kluntje, dann Tee, dann Sahne. Wer rührt, muss abwaschen.|
+schnack|tee|Vor einer schweren Stelle hilft: Schultern runter, ausatmen, Tee. Wer keinen Tee hat, nimmt nur das andere.|
+schnack|steh|Ich kann drei Instrumente: Triangel, und die anderen zwei hab ich vergessen.|
+schnack|zeig|Das Meer ist zweimal am Tag weg. Montags wär ich das auch gern.|
+schnack|lach|Schaf Berta hat jetzt Geigenunterricht. Der ganze Deich zieht weg.|
+schnack|steh|Ich bin mal mit dem Bus gefahren. Fliegen ist günstiger, aber man kriegt keinen Fensterplatz.|
+schnack|tee|Drei Tassen sind Pflicht. Danach darfst du den Löffel in die Tasse stellen. Dann ist Schluss.|
+schnack|tee|Ein Lied ist fertig, wenn du es gern spielst. Alles danach ist Politur.|
+schnack|zeig|Der Wind kommt hier immer von vorn. Auch auf dem Rückweg.|
+schnack|lach|Was spielt eine Möwe am liebsten? Fis-Dur. Weil da Fisch drinsteckt. Fast.|
+schnack|steh|Mein Zeugnis? Singen: vier. Klauen: eins mit Stern.|
+schnack|zeig|Wenn man eine Krabbe ganz leise ans Ohr hält, kneift sie.|
+schnack|tee|Ich lese gern im Teesatz. Da steht: Nachschenken.|
+zwischendurch|zeig|Pssst. Die schwarze Taste da hinten guckt so. Drück sie mal.|
+zwischendurch|lach|Ich hab grad Alle meine Entchen gesummt. Jetzt sind zwölf Enten da.|
+zwischendurch|steh|Ich wollt nur mal gucken, ob du noch da bist. Bist du. Gut.|
+zwischendurch|tee|Kennst du die Handpan? Sieht aus wie zwei Pfannen. Klingt wie Tee mit Sahne.|
+zwischendurch|tee|Kennst du die Handpan? Kochen kann man damit nicht. Klingt aber, als hätte jemand den Regen gestimmt.|
+zwischendurch|zeig|Leg mal zwei Loops übereinander. Dann bist du deine eigene Band.|
+zwischendurch|steh|Draußen ist Wind. Drinnen bin ich. Such dir was aus.|
+zwischendurch|hops|Fünf Minuten! Nur fünf Minuten Klavier! Ich stopp auch nicht die Zeit!|
+zwischendurch|schmoll|Keiner krault mich. Ich sag’s nur.|
+kennich|zeig|Dann kennst du auch die Pointe. Dann lach wenigstens schon mal vor.|
+kennich|lach|Klar kennst du den. Der hängt bei uns im Rathaus.|
+kennich|schmoll|Ich hab noch zwei. Den einen kennst du auch, und den anderen kenn ich nicht.|
+witzende|steh|Hast du’s? Ich warte. Ich hab Zeit. Ich bin Ostfriese.|
+witzende|tee|Den hat mir ein Schaf erzählt. Beschwerden also bitte an den Deich.|
+witzende|zeig|Lachen ist gesund. Steht auf meiner Teepackung.|
+witzende|hops|Der war gut! Ich lach schon, bevor ich ihn erzähl!|
+witzende|schmoll|Bei den Möwen in Greetsiel war das der Brüller.|
+stern3|zeig|Drei Sterne! Such dir was aus: Konfetti oder Kluntje. Konfetti ist alle.|
+stern3|hops|Mama, guck mal! Ach, die ist ja in Dänemark. Trotzdem: WOW!|
+stern3|wink|Ich hab’s aufgenommen. Im Kopf. Läuft jetzt den ganzen Tag.|
+stern2|hops|Zwei Sterne! Da fehlt nur noch eine Kleinigkeit. Meistens ist das bloß einmal Durchatmen.|
+stern2|tee|Fast perfekt. Wie Tee ohne Sahne. Eine Kleinigkeit fehlt noch.|
+stern2|tee|Fast perfekt. Spiel die eine Stelle noch mal allein. Die weiß schon, dass sie gemeint ist.|
+stern1|lach|Ein Stern ist einer mehr als bei Nebel.|
+stern1|zeig|Nimm dir nur den Anfang vor. Auch ein Deich fängt mit einem Eimer Erde an.|
+stern0|steh|Erster Versuch zählt als Aufwärmen. Steht im Möwengesetz.|
+stern0|wink|Vergiss die Sterne. Bei uns sieht man die eh nie, immer bewölkt.|
+start|zeig|Moin! Die Tasten sind geputzt. Also, eine. Such sie.|
+start|hops|Moin, moin! Ups. Jetzt bin ich auch ein Quasselkopp.|
+start|tee|Da bist du ja. Der Tee zieht, der Wind zieht, und du ziehst jetzt am Klavier.|
+start|tee|Da bist du ja. Der Tee zieht noch. Spiel dir so lange schon mal die Finger warm.|
+start|lach|Moin! Heute schon gelacht? Klick mich an, ich hab da was vorbereitet.|
+tanzen|tanz|Platz da! Links zwei drei, rechts zwei Schaf!|
+tanzen|tanz|Das nennt man Deichtanz. Hauptsache, man rollt nicht runter.|
+april|steh|Moin. Bei mir ist alles normal. Warum hängst du an der Decke?|
+april|steh|Mir ist das ganze Blut in den Schnabel gelaufen. Schönen ersten April.|
+teezeit|tee|Drei Uhr. Teetied! Wer jetzt arbeitet, kriegt Ärger mit meiner Oma.|Teetied = Teezeit
+teezeit|zeig|Es ist drei durch. Ab jetzt wird hier nix mehr erledigt, nur noch eingeschenkt.|
+teezeit|tee|Teetied! Drei Tassen für dich, drei für mich. Wenn du nicht magst: sechs für mich.|Teetied = Teezeit
+teezeit|hops|Hörst du den Kessel? Ein einziger Ton, und trotzdem mein Lieblingslied.|
+geheim:disco|tanz|Wer hat den Leuchtturm auf Disco gestellt? Draußen fahren jetzt drei Kutter im Kreis!|
+geheim:disco|tanz|Der Leuchtturmwärter hat gekündigt. Der legt jetzt auf.|
+geheim:schafe|steh|Fünf. Sechs. Sieb… Nicht Schafe zählen, da werd ich immer so…|
+geheim:schafe|steh|Du zählst. Ich schlaf. Gute Arbeitsteilung.|
+geheim:sonne|zeig|Guck mal, die Sonne trägt Sonnenbrille. Die blendet sich selbst.|
+geheim:sonne|steh|So cool war hier ewig keiner mehr. Und das war auch schon die Sonne.|
+geheim:mond|steh|Pssst. Der hat Nachtschicht und schläft trotzdem. Beamter.|
+geheim:heringe|hops|Es regnet Heringe! Bestes Wetter seit Jahren!|
+geheim:heringe|hops|Der Wetterbericht hat Schauer gesagt. Mit Zwiebeln hat keiner gerechnet.|
+geheim:post|zeig|Flaschenpost! „Hilfe, bin auf einer einsamen Insel gestrandet. Sie heißt Baltrum. Schickt Kuchen.“|
+geheim:post|zeig|Flaschenpost! „Wer das liest, hat nasse Finger.“|
+geheim:post|zeig|Flaschenpost! „Suche Mitfahrgelegenheit nach Helgoland. Habe selbst kein Boot. Nur diese Flasche.“|
+geheim:post|zeig|Flaschenpost von 1893! „Bin gleich zurück, hol nur Milch.“ Oha.|
+geheim:post|zeig|Flaschenpost! „Ihr Paket konnte nicht zugestellt werden. Es liegt jetzt bei einem Seehund.“|
+geheim:post|zeig|Flaschenpost! „An alle Möwen: Das Fischbrötchen war meins. Ich weiß, wer du bist.“ Kenn ich nicht.|
+geheim:post|zeig|Flaschenpost! Eine Rechnung. Schnell wieder rein damit.|
+geheim:post|zeig|Flaschenpost! „Bitte Flasche zurückbringen. Fünfundzwanzig Cent Pfand.“|
+geheim:uboot|schreck|Du hast das U-Boot erschreckt! Das ist jetzt unten. Na ja. Da soll es ja hin.|
+geheim:uboot|lach|Unsere Marine. Die haben angeklopft bekommen und aufgemacht.|
+geheim:fenster|zeig|Kundschaft! Nee, Swantje. Der Rasen hier drin ist ein Teppich.|
+geheim:fenster|steh|Die guckt jeden Tag rein. Die will bloß wissen, was es zu essen gibt.|
+geheim:moebel|schreck|Lass die Möbel hüpfen, und sie wollen nie wieder stillstehen!|
+geheim:moebel|steh|So kommt man auch an saubere Ecken. Oma hätte einen Besen genommen.|
+geheim:kluntje|steh|Zählst du nach? Da fehlt keiner. Und das Knirschen kommt vom, äh, Fußboden.|
+geheim:kluntje|steh|Bearbeitungsgebühr. Einer für mich, der Rest ist deiner.|
+geheim:seegang|stolper|Windstärke zehn! Im Wohnzimmer! Halt die Teetasse fest!|
+geheim:seegang|stolper|Mir ist schlecht. Ich bin eine Möwe, mir darf davon gar nicht schlecht werden.|
+geheim:wort:cafe|wut|C, A, F, E. Café?! Unter meinem Dach wird Tee getrunken!|
+geheim:wort:affe|schmoll|A, F, F, E. Das hab ich genau gehört, du. Möwe, bitte. Mit M.|
+geheim:wort:bach|verbeug|B, A, C, H. Der Herr Bach hat sich selbst gespielt. Das nenn ich Selbstbewusstsein.|
+geheim:wort:schaf|lach|Es, C, H, A, F. Schaf! Jetzt gucken draußen drei Leute ganz beleidigt.|
+geheim:wort:dach|zeig|D, A, C, H. Dach! Mein Lieblingsplatz. Von da trifft man am besten.|
+geheim:schwarz|steh|Nur die schwarzen? Die weißen Tasten haben sich schon bei mir beschwert.|
+geheim:schwarz|steh|Das klingt wie in einem sehr teuren Teeladen. Nicht aufhören.|
+geheim:moin|wink|Moin. Endlich schreibt mir mal einer.|
+geheim:moinmoin|steh|Moin moin? Na, du bist ja eine Quasselstrippe.|
+geheim:altschule|hops|Dreißig Extraleben! Was mach ich denn jetzt mit so viel Montag?|
+geheim:altschule|hops|Hoch, hoch, runter, runter. So bin ich damals auch durch die Fahrschule gekommen.|
+geheim:watt|steh|Hä? Ich hör nichts. Hab ich etwa Watt in den Ohren?|
+geheim:watt|steh|Mach ruhig lauter. Mein Nachbar ist ein Leuchtturm, den stört das nicht.|
+tipp:disco|zeig|Der große Gestreifte da draußen langweilt sich. Dreimal anklopfen hilft.|
+tipp:schafe|steh|Wenn ich nicht schlafen kann, zähl ich draußen durch. Bis sieben bin ich nie gekommen.|
+tipp:sonne|steh|Schau mal hoch. Da oben scheint jemand auf Stupser zu warten.|
+tipp:heringe|steh|Wolken sind auch bloß Schwämme. Drück mal ordentlich drauf rum.|
+tipp:post|steh|Behalt das Meer im Auge. Manchmal bringt es Post.|
+tipp:uboot|steh|Auf See ist nicht immer das ganze Schiff zu sehen. Wart mal ein bisschen und guck genau.|
+tipp:fenster|steh|In der Teestube zieht es. Klopf mal ans Glas, vielleicht ist wer da.|
+tipp:moebel|steh|Möbel sind auch nur Menschen. Stups in der Teestube eins an. Und dann noch mal und noch mal.|
+tipp:kluntje|steh|Zähl ruhig mal deine Kluntjes nach. Mit dem Finger drauf, ganz genau.|
+tipp:seegang|steh|Das kleine Bild ganz oben links am Klavier ist seetüchtig. Fünfmal kräftig drücken.|
+tipp:wort|steh|Tasten haben Buchstaben. Ein paar Wörter kann man spielen. Eins, da gibt es Kuchen. Aber keinen Tee.|
+tipp:schwarz|steh|Lass die weißen Tasten mal ganz in Ruhe. Länger, als du denkst.|
+tipp:moin|steh|Der Computer hat auch Tasten. Schreib mir mal, was man hier zur Begrüßung sagt.|
+tipp:altschule|steh|Wer früher Videospiele gespielt hat, kennt das: hoch, hoch, runter, runter, links, rechts, links, rechts, B, A.|
+tipp:watt|steh|Dreh mich mal ganz leise. So leise, dass gar nichts mehr da ist.|
+schnack|zeig|Hier sind Geheimnisse versteckt. Eine ganze Menge. Von mir weißt du das nicht.|
+automat|hops|Eine Spielekiste! Endlich was Vernünftiges in der Bude. Nur eine Runde. Oder neun.|
+automat|zeig|Die frisst keine Münzen, die frisst Zeit. Stell sie neben den Ofen, dann hat sie es warm.|
+luftschaf|zeig|Das Schaf hatte Urlaub gebucht. Einfache Strecke.|
+luftschaf|lach|Fallschirm wär auch gegangen. Aber gut.|
+luftschaf|steh|Der landet hier öfter. Meistens auf Hinnerks Trecker.|
+luftschaf|tee|Flugsicherung Ostfriesland: einmal runter, alles gut.|
+ballon|lach|Peng, sagt der Ballon. Letzte Worte.|
+ballon|schmoll|Den hätt ich auch getroffen. Mit dem Schnabel. Rückwärts.|
+ballon|steh|Was hochkommt, muss auch wieder runter. Physik. Oder Hinnerk.|
+ballon|zeig|Aufheben tust du das aber.|
+# ---- Laden, Schrank, Teestube und mehr ----
+schnack|zeig|Ich wollte mal Zugvogel werden. Der Zug hatte Verspätung. Jetzt bin ich hier.|
+schnack|steh|Ich hab einen Brieffreund auf Helgoland. Der Brief bin ich.|
+schnack|tee|Tagebuch. Montag: Wind. Dienstag: Wind. Mittwoch: Fischbrötchen! Donnerstag: Wind. Und Ärger wegen Mittwoch.|
+schnack|steh|Geheimnis gefällig? Ich kann gar keine Noten lesen. Ich nick nur immer an den schönen Stellen.|
+schnack|zeig|Die schwarzen Tasten stehen immer zu zweit oder zu dritt. Keine steht allein. Find ich nett von denen.|
+schnack|tee|Beethoven soll für jeden Kaffee sechzig Bohnen abgezählt haben. Mit Tee wär er schneller fertig gewesen.|
+schnack|lach|Mozart hatte einen Star, der seine Musik nachpfiff. Mit falschem Ton drin. Eine Möwe hätte wenigstens alles falsch gemacht.|
+schnack|steh|Ein Konzertflügel hat über zweihundert Saiten. Falls mal eine fehlt: Ich war’s nicht.|
+schnack|wink|Im Leuchtturm wohnt keiner mehr, das Licht geht von allein an. Ich flieg trotzdem hin und sag Gute Nacht.|
+schnack|verbeug|Ein Seehund hat mir mal applaudiert. Gut, die klatschen immer. Zählt trotzdem.|
+schnack|zeig|Am Hafen steht: Möwen füttern verboten. Von Selbstbedienung steht da nix.|
+schnack|lach|Mein Vetter in Hamburg isst jetzt Sushi. Das ist Fischbrötchen, aber sie haben das Brötchen vergessen.|
+schnack|lach|Lass nach dem letzten Ton die Finger noch kurz liegen. Da kommt oft das Schönste: nix.|
+schnack|steh|Was man hier abends macht? Dasselbe wie morgens. Bloß mit Licht an.|
+schnack|steh|Erst übt die linke Hand allein, dann die rechte. Und dann stellt man die zwei einander vor.|
+schnack|hops|Ich hab ein Lied geschrieben! Es hat einen Ton. Den zweiten heb ich mir für die Zugabe auf.|
+schnack|steh|In Suurhusen steht der Kirchturm schiefer als in Pisa. Wir geben damit nur nicht an. Außer jetzt.|
+schnack|tee|Jeder Ostfriese trinkt rund dreihundert Liter Tee im Jahr. Wenn du deinen nicht schaffst: Ich bin da.|
+schnack|steh|Die halbe Pause sitzt auf der Linie, die ganze hängt drunter. Wie ich vor und nach dem Mittagessen.|
+schnack|zeig|Das Schaf da draußen guckt seit einer Stunde her. Entweder ein Fan, oder es schläft. Sieht man bei denen nicht.|
+schnack|steh|Krabbe und Wattwurm hatten Streit, wem das Watt gehört. Dann kam die Flut. Thema erledigt.|
+schnack|tee|Proot man to, ich hör dir zu. Mit einem Ohr. Das andere ist beim Wasserkessel.|Proot man to = Red ruhig
+schnack|steh|Wat mutt, dat mutt. Sagt man hier zum Deichbau, zum Abwasch und zum dritten Stück Torte.|Wat mutt, dat mutt = Was sein muss, muss sein
+schnack|verbeug|Ich hab mal für Wattwürmer gesungen. Die haben keine Ohren. Bestes Publikum, das ich je hatte.|
+schnack|tanz|Walzer hat drei Schläge, ich hab zwei Beine. Einer von uns hat sich da vertan.|
+schnack|schmoll|Im Chor haben sie mir einen Platz an der Tür gegeben. Draußen.|
+schnack|steh|Ein Metronom sagt den ganzen Tag dasselbe und hat immer recht. Wie meine Oma.|
+schnack|zeig|Pianoforte heißt leise und laut. Klingt wie unser Wetterbericht: Mit allem ist zu rechnen.|
+schnack|tee|Wenn du mal traurig bist, spiel was Trauriges. Klingt verkehrt, hilft aber. Ich bring den Tee.|
+schnack|wink|Hab mal im Strandkorb übernachtet. Morgens saß ein Ehepaar aus Bochum drin. Wir schreiben uns noch.|
+schnack|verbeug|Mein größter Auftritt war in Greetsiel. Der ganze Hafen hat gerufen! Und zwar: Mein Brötchen!|
+schnack|lach|In Kassel gibt es kaum Möwen. In Kassel lässt ja auch keiner eine Krabbe fallen.|
+schnack|lach|Geiger müssen jeden Ton erst suchen. Am Klavier liegen alle schon fertig da. Du musst nur noch hingreifen.|
+start|tee|Ach, du bist’s. Gut. Ich dachte schon, es kommt Besuch.|
+start|wink|Moin! Ich hab dir den Platz freigehalten. Zwei Schafe und ein Herr aus Emden wollten auch.|
+start|steh|Moin! Komm rein, dann kannste rausgucken. Klavier haben wir auch.|
+start|steh|Moin! Das hier ist mein fröhliches Gesicht. Doch. Guck genau hin.|
+start|lach|Moin! Ich hab grad von dir erzählt. Nur Gutes. Die Schafe wollten Beweise.|
+start|lach|Moin! Spiel heute mal was, das du schon kannst. Einfach, weil es schön ist.|
+start|verbeug|Moin! Ich hab eine Begrüßungsrede vorbereitet. Das war sie.|
+start|zeig|Moin! Zehn Finger mitgebracht? Dann sind wir vollzählig.|
+start|hops|Da bist du! Licht an, Ton an, Möwe an! … Die Möwe braucht noch einen Moment.|
+start|tee|Moin! Wie geht’s dir? Musst du nicht sagen. Kannst du auch spielen. Ich versteh beides.|
+start|zeig|Moin! Irgendeine Taste muss heute die erste sein. Ich tippe auf eine weiße.|
+start|verbeug|Kiek an, de Baas is daar! Alle Mann stillgestanden! Also ich.|Kiek an, de Baas is daar = Guck an, der Boss ist da
+start|wink|Moin! Rutsch mal ein Stück. Ich brauch nicht viel Platz. Eine Handbreit und Kekse.|
+start|lach|Moin! Ich wollte grad anfangen zu singen. Du hast soeben das ganze Dorf gerettet.|
+start|steh|Moin! Ich hab die Stille einmal durchgelüftet. Du kannst jetzt wieder was reinspielen.|
+start|tee|Moin! Du machst Musik, ich mach Tee. So hat jeder einen richtigen Beruf.|
+zwischendurch|zeig|Drück mal eine Taste, bis sie ganz verklungen ist. Ich halt so lange die Luft an. Also bitte keine Orgel.|
+zwischendurch|steh|Dir fällt kein Anfang ein? Nimm das Ende. Machen Krimis auch.|
+zwischendurch|zeig|Spiel mal nur auf den schwarzen Tasten. Klingt sofort, als hättest du das so geplant.|
+zwischendurch|schmoll|Ich sag ja nix. Ich steh hier nur und sag, dass ich nix sag.|
+zwischendurch|tee|Ich wollte Schafe zählen. Bin schon bei Berta eingeschlafen.|
+zwischendurch|tee|Zwei Tasten auf einmal, und schon ist es ein Gespräch. Probier mal, welche sich mögen.|
+zwischendurch|zeig|Falsche Taste? Der richtige Ton wohnt meistens gleich nebenan. Klingel einfach da.|
+zwischendurch|lach|Wetten, du spielst drei Töne, und ich hab den ganzen Tag einen Ohrwurm? Als Möwe find ich Würmer ja gut.|
+zwischendurch|tee|Brauchst du eine Pause? Ich kann dir eine empfehlen. Hab sie selber getestet.|
+zwischendurch|steh|Mit dir kann man gut nix sagen. Das ist bei uns ein großes Kompliment.|
+zwischendurch|zeig|Lass mal die linke Hand die Melodie spielen. Die freut sich. Die wird sonst nie gefragt.|
+zwischendurch|wink|Besuch mal wieder das Cis ganz unten. Da kommt ja sonst keiner vorbei.|
+zwischendurch|hops|Summ was und such es auf den Tasten. Findest du es nicht, hast du eben was Neues komponiert.|
+zwischendurch|tee|Ich steh nur so gerade, weil die Tasse so voll ist. Mit Haltung hat das nix zu tun.|
+zwischendurch|schreck|So guck ich, wenn ich überrascht bin. Hab ich geübt. Jetzt brauch ich nur noch einen Anlass von dir.|
+zwischendurch|steh|Ist das noch Pause oder schon Kunst? Ich frag nur, damit ich an der richtigen Stelle klatsche.|
+stern3|steh|Halt, noch nicht weiterklicken. Ich möchte hier noch kurz stehen und das schön finden.|
+stern3|zeig|Merk dir, wie sich das grad anfühlt. Das war kein Glück. Das warst du.|
+stern3|hops|Das muss ich sofort jemandem erzählen! BERTA! … BEEERTA!|
+stern3|verbeug|Falls einer fragt, wer dir das beigebracht hat: ich. Falls keiner fragt, sag’s trotzdem.|
+stern3|schmoll|Ich hatte drei Einwände vorbereitet. Kann ich jetzt alle wegschmeißen. Frechheit. Schön war’s.|
+stern3|tanz|Alle drei! Mehr hab ich nicht. Für einen vierten müsste ich anbauen.|
+stern3|wink|Daar kannst di mit sehn laten! Und hören lassen erst recht.|Daar kannst di mit sehn laten = Damit kannst du dich sehen lassen
+stern3|tee|Mir ist der Keks in den Tee gefallen. Und ich hab’s erst nach dem letzten Ton gemerkt.|
+stern1|zeig|Seeleute haben mit einem einzigen Stern nach Hause gefunden. Also: Kurs halten, noch mal.|
+stern1|tee|Beim ersten Mal ist jedes Lied ein Fremder. Beim dritten Mal duzt ihr euch.|
+stern1|steh|Die schwierige Stelle hat angefangen. Ich hab’s genau gesehen. Nimm sie dir mal einzeln vor.|
+stern1|wink|Das war die Ebbe. Danach kommt immer Flut. Da gibt’s sogar einen Kalender für.|
+stern1|lach|Da waren schon richtig schöne Stellen dabei. Der Rest zieht noch ein.|
+stern1|tee|Ich hab mitgezählt: ganz viele richtige Töne. Über die anderen reden wir beim Tee. Oder gar nicht.|
+stups|steh|Das war mein Einschalter. Einen Ausschalter haben sie nicht eingebaut.|
+stups|wink|Wer stupst da? Ach, du. Du darfst.|
+stups|steh|Einmal stupsen heißt Moin. Zweimal stupsen heißt auch Moin. Ich bin da einfach gebaut.|
+stups|hops|Stups zurück! Gemerkt? Nee? Mist, da ist eine Scheibe dazwischen.|
+stups|schmoll|Jetzt hätt ich fast was gedacht. Weg ist es.|
+stups|zeig|Suchst du den Leiseregler? Die Schafe auch.|
+stups|steh|Bitte nur im Notfall drücken. Langeweile zählt.|
+stups|lach|Treffer! Dafür kriegst du einen Krümel. Den Keks dazu hatte ich schon.|
+tanzen|tanz|Den Schritt hab ich von einer Krabbe. Darum geht der nur seitwärts.|
+tanzen|tanz|Achtung, jetzt kommt die Drehung! … Das war sie. Da muss man schnell gucken.|
+tanzen|tanz|Einer führt, einer folgt. Ich mach beides und tret mir trotzdem auf die Füße.|
+tanzen|tanz|Eigentlich wollte ich nur geradeaus zum Keks. Der Rest ist Seitenwind.|
+lektion|lach|Ich hab heimlich mitgelernt. Erzähl’s keinem, ich gelte hier als Fachmann.|
+lektion|hops|Geschafft, und das bleibt! Ist wie Radfahren. Nur ohne Gegenwind.|
+lektion|steh|Was du jetzt kannst, konntest du vorhin noch nicht. Lass das kurz wirken. Ich hol Kekse.|
+lektion|tanz|Dat sitt! Und jetzt spiel damit rum. Dafür ist es da.|Dat sitt = Das sitzt
+laden|wink|Moin! Gucken kostet nix. Mach ich hier auch den ganzen Tag.|
+laden|tee|Bezahlt wird mit Kluntjes. Ich bin der einzige Händler, der sein Geld im Tee versenkt.|
+laden|steh|Kann ich helfen? Nein? Gut. Ich kenn mich hier nämlich auch nicht aus.|
+laden|zeig|Alles von mir persönlich ausgesucht. Also das Gute. Den Rest hat Schaf Berta bestellt.|
+laden|lach|Nach Ladenschluss probier ich hier alles an. Die Schaufensterpuppe sagt nix dazu. Die bin ja ich.|
+laden|steh|Ich bin hier Verkäufer, Kunde und Schaufensterpuppe. Der Chef spart.|
+laden|hops|Kundschaft! Schnell, alle auf ihre Plätze! … Ach so. Ich bin ja alle.|
+laden|verbeug|Willkommen beim besten Ausstatter hinterm Deich. Und beim einzigen.|
+laden|zeig|Ich räum hier nachts gern um. Andere Leute schlafen da. Die finden morgens aber auch ihre Sachen wieder.|
+laden|steh|Fachberatung ist hier umsonst. Vom Fach bin ich aber nicht.|
+laden|tanz|Hörst du die Ladenmusik? Nein? Dann spielst du wohl gleich selber welche.|
+laden|tee|Laat di Tied. Das Klavier läuft nicht weg, und ich bin noch bei Tasse eins.|Laat di Tied = Lass dir Zeit
+kauf|verbeug|Sehr gute Wahl! Ich hätte dir auch zu allem anderen gratuliert. Aber nicht so laut.|
+kauf|tanz|Meins! Also, deins. Aber bei mir. Also meins.|
+kauf|steh|Kassenbon? Hab ich gegessen. Umtausch hat sich damit erledigt.|
+kauf|hops|Alles selbst erspielt! Von meinem Gesang könnten wir uns nicht mal einen Knopf leisten.|
+kauf|tee|Kling, Kasse! Das Geräusch mach ich selber. Die Kasse ist eine Keksdose.|
+kauf|lach|Ich hätt’s dir auch eingepackt. Aber dann muss ich’s ja wieder auspacken.|
+kauf|zeig|Das muss ich den Schafen zeigen. Die haben seit Jahren dasselbe an.|
+kauf|steh|Nicht schlecht. Und du weißt ja, was das bei mir heißt.|
+kauf|schreck|So viele Kluntjes auf einmal! Ich muss mich kurz am Tresen festhalten.|
+kauf|wink|Danke schön! Und keine Eile mit dem nächsten Mal. Hier läuft nix weg. Ich auch nicht.|
+kauf|hops|Dat is wat Moois! Da pass ich drauf auf wie auf mein Fischbrötchen. Nee, besser. Das Brötchen ist weg.|Dat is wat Moois = Das ist was Schönes
+kauf|lach|Kluntjes weg, Pracht da. Ist auch besser für die Zähne. Also für deine.|
+arm|tee|Da fehlt noch Zucker in der Dose. Macht nix. Der wird ja nicht schlecht.|
+arm|zeig|Das Portemonnaie sagt Nein. Das Klavier sagt: Komm mal her.|
+arm|lach|Kluntjes wachsen nicht auf Bäumen. Wir haben hier ja kaum welche. Sie wachsen am Klavier.|
+arm|wink|Zu wenig Kluntjes? Kenn ich. Ich müsste jetzt klauen. Du kannst zum Glück Klavier.|
+arm|steh|Anschreiben geht leider nicht. Ich kann nicht schreiben. Aber du kannst spielen!|
+arm|hops|Beim fünften Mal dasselbe Lied werd ich geizig. Bei was Neuem werd ich schwach. Man driest!|Man driest = Trau dich ruhig
+arm|zeig|Jede große Band hat mal für ein Butterbrot gespielt. Bei mir gibt’s wenigstens Zucker.|
+arm|lach|Fast! Gut, fast ist ein dehnbares Wort. Komm, wir dehnen es mit ein paar Liedern.|
+arm|tee|Sparen geht bei mir so: hinsetzen, Tee trinken, dir beim Spielen zuhören. Bin bereit.|
+arm|tanz|Dann machen wir eben Straßenmusik. Du spielst, ich tanze, und keiner guckt auf meine Füße.|
+anprobe|zeig|Von vorn gut, von der Seite gut. Von oben muss ich die anderen Möwen fragen.|
+anprobe|verbeug|So. Jetzt bitte alle klatschen. Du zählst als alle.|
+anprobe|tanz|Einmal drehen! Noch mal! Jetzt ist mir schwindlig. Aber ich seh gut aus dabei.|
+anprobe|steh|Gibt’s das auch in meiner Größe? Ach, das IST meine Größe.|
+anprobe|lach|So erkennt mich nicht mal meine Mutter. Die hat mich aber vorher auch schon verwechselt.|
+anprobe|schreck|Wer ist denn diese elegante Möwe da in der Scheibe? Ach. Ich.|
+anprobe|steh|Kann man damit fliegen? Kann man damit landen? Fragen für später.|
+anprobe|zeig|Sitzt, wackelt und hat Luft. Wie mein Rhythmusgefühl.|
+anprobe|hops|So geh ich auf Tournee! Erster Abend in Leer. Zweiter Abend hoffentlich voll.|
+anprobe|tee|Zieh du dich mal mit Flügeln an! Nach einer Stunde sitzt es. Nach zweien sogar an der richtigen Stelle.|
+anprobe|wink|Die Schafe gucken schon. Neid ist ein hartes Wort. Aber ein schönes.|
+anprobe|wink|Die Schafe gucken schon. Vielleicht vor Bewunderung. Vielleicht steh ich auch bloß vorm Gras.|
+anprobe|schmoll|Sag jetzt nix. … Doch, sag was. Was Nettes.|
+moebel|zeig|Das bleibt jetzt genau da. Bis du es woanders haben willst. Dann bleibt es genau da.|
+moebel|tee|Jetzt fehlt nur noch jemand, der Tee bringt. Ich guck mal niemanden an.|
+moebel|hops|Wird ja richtig mooi hier! Am Ende muss ich mir noch die Füße abputzen.|mooi = schön
+moebel|steh|Ich hätt ja mit angefasst. Aber du hast das so schön allein gemacht.|
+moebel|lach|Ganz ohne Anleitung aufgebaut! Und nur drei Schrauben übrig.|
+moebel|steh|Ostfriesisches Feng-Shui: Hauptsache, man kommt noch an die Teekanne.|
+moebel|steh|Einrichten ist ganz einfach: Hauptsache, man kommt noch an die Teekanne.|
+moebel|tanz|Passt! Und zum Tanzen ist auch noch Platz. Ich mess mal nach.|
+moebel|verbeug|Willkommen in meiner bescheidenen Hütte. Das „bescheiden“ streichen wir jetzt.|
+moebel|wink|Moin, neues Stück! Hausordnung: Um drei ist Tee, und gewackelt wird hier nur von mir.|
+moebel|schreck|Halt, da wollt ich grad stehen! Ach, lass. Du hast den besseren Geschmack. Knapp.|
+truhe|steh|Deckel zu. Falls es nachts klopft: Es will wieder raus.|
+truhe|zeig|Mit der Truhe ist es wie mit dem Watt: Irgendwann kommt alles wieder zum Vorschein.|
+truhe|tee|Endlich Platz! Da stell ich jetzt erst mal nix hin. Das wirkt.|
+truhe|wink|Tschüss, gutes Stück! Ist nicht für immer. Nur, bis wir dich vermissen.|
+truhe|lach|Wie viel passt da eigentlich rein? Ich war mal drin. Viel. Und eine Möwe.|
+umzug|hops|Neue Gegend! Gibt’s hier Tee? Egal. Ich hab welchen dabei.|
+umzug|wink|Moin, neue Nachbarn! Ich bin ganz ruhig. Das Klavier nicht.|
+umzug|zeig|Eine einzige Kiste hab ich gepackt, und keiner konnte sie heben. Kein Wunder. Ich saß noch drin.|
+umzug|tee|Hier bleib ich. Mindestens, bis die Kanne leer ist.|
+umzug|tanz|Andere Bühne, selbe Band! Du an den Tasten, ich an der Tasse.|
+umzug|steh|Wo sind wir hier? Egal. Der Wind kommt bestimmt auch hier von vorn.|
+nackt|lach|Onno unplugged. Nur Möwe, keine Effekte.|
+nackt|steh|Es zieht. Ich sag’s nur. Die Schafe haben Wolle. Ich hab dich.|
+nackt|wink|So bin ich geschlüpft! Nur kleiner. Und mit weniger Meinung.|
+nackt|schreck|Nicht gucken! Und sag den Seehunden, die sollen sich auch umdrehen!|
+nackt|schmoll|Alles weg? Ich hatte mich grad dran gewöhnt, so gut auszusehen.|
+tageskiste|hops|Kling! Das hast du ganz allein verdient. Ich hab nur gut danebengestanden.|
+tageskiste|tee|Kluntjes! Die kommen nicht in den Tee. Na gut, einer. Nee, keiner. … Einer.|
+tageskiste|tanz|Gage! Wer fürs Spielen bezahlt wird, ist Profi. Glückwunsch, Profi.|
+tageskiste|zeig|Frisch verdient! Steck sie schnell weg, bevor ich Durst kriege.|
+tageskiste|lach|Für mein letztes Konzert gab’s auch Kluntjes. Ich sollte sie nehmen und aufhören.|
+tageskiste|steh|Kluntje auf Kluntje. So baut man auch Deiche. Nur nicht bei Regen.|
+tageskiste|verbeug|Nach Konzerten gibt’s sonst Blumen. Hier gibt’s Zucker. Die Blumen hatten die Schafe.|
+tageskiste|wink|Alles für dich! Bis auf drei Prozent in Fischbrötchen für mich. Steht im Kleingedruckten.|
+tageskiste|hops|Deckel auf! … Keine Kekse. Aber Kluntjes! Lass ich gelten.|
+tageskiste|tee|Eine Dose, ganz für dich! Ich hab nur mal kurz dran gerochen. Von innen.|
+tageskiste|zeig|Hab ich persönlich abgefüllt. Falls was fehlt: Das war der Wind.|
+tageskiste|lach|Wer geübt hat, darf in die Dose greifen. Ich darf das nie. Keine Ahnung, warum.|
+tageskiste|schreck|Nanu, da ist ja noch was drin! Dabei hab ich gestern extra gründlich nachgeguckt.|
+tageskiste|wink|Bisschen Klavier, den Rest macht die Dose. Und eilig hat die’s auch nicht. Ist ja eine Dose.|
+witzpaket|verbeug|Frische Ware! Jede Pointe einzeln verpackt.|
+witzpaket|zeig|Vorsicht beim Öffnen. Die sind so flach, die rutschen gleich raus.|
+witzpaket|tee|Haltbar bis 1974. Macht nix. Schlecht waren die vorher schon.|
+witzpaket|hops|Endlich Nachschub! Bei den alten konnten die Schafe schon mitblöken.|
+witzpaket|verbeug|Meine besten Stücke! An einer Pointe hab ich drei Winter gefeilt. Sie ist jetzt sehr klein.|
+witzpaket|tanz|Für die bin ich auf drei Inseln berühmt! Auf zweien darf ich sogar wieder landen.|
+witzpaket|zeig|Die hat schon mein Opa erzählt, und der ganze Deich hat gebebt! Gut, es war Sturm. Aber auch wegen Opa.|
+witzpaket|lach|Ich hab sie alle Probe gelesen. Zwei hab ich sogar verstanden.|
+witzpaket|steh|Umtausch geht nicht. Ich hab schon drüber gelacht, die sind jetzt gebraucht.|
+neueszimmer|hops|Ein ganzes Zimmer! Hör mal, wie das hallt. Moin, moin, moin.|
+neueszimmer|zeig|Hier kommt das Sofa hin. Oder ein zweites Sofa. Oder zwei Sofas.|
+neueszimmer|tanz|Neue Bude! Ich zieh sofort ein. Bin schon drin. War einfach.|
+neueszimmer|schmoll|Schulden bei einem Seehund. Mama wäre so stolz.|
+neueszimmer|wink|Platz ohne Ende. Man könnte hier ein Klavier reinstellen. Nur so als Idee.|
+abbezahlt|tanz|Abbezahlt! Gehört jetzt alles uns. Auch die Spinne.|
+abbezahlt|hops|Schuldenfrei! Robbert hat geweint. Ich glaub, vor Freude. Oder vor Zwiebelmett.|
+abbezahlt|verbeug|Keinen Kluntje mehr schuldig. So fühlt sich also Erwachsensein an.|
+abbezahlt|lach|Bezahlt ist bezahlt. Jetzt grüßt Robbert wieder von Weitem.|

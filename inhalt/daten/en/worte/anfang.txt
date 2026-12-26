@@ -1,0 +1,41 @@
+# Die ersten fünf Minuten (Anfang.cs): eine Frage, der erste Ton, das erste kleine Lied
+Wie gut kannst du schon spielen?	How well can you play?
+Noch nie	Never tried
+Dann fangen wir ganz vorn an.	Then we’ll start at the very beginning.
+Ein bisschen	A little
+Dann ein Lied, das du kennst.	Then a tune you know.
+Ganz gut	Quite well
+Dann gleich mit beiden Händen.	Then both hands, straight away.
+Das hier sind deine Tasten. Drück eine, egal welche.	These are your keys. Press one. Any one will do.
+Dein Keyboard ist da. Drück eine Taste, egal welche.	Your keyboard is here. Press a key. Any one will do.
+Mit dem Finger, der Maus oder mit {0} auf der Computertastatur.	With a finger, the mouse, or {0} on the computer keyboard.
+Mit der Maus oder mit {0} auf der Computertastatur.	With the mouse, or {0} on the computer keyboard.
+Das warst du! Klingt doch.	That was you. Rather good.
+Das warst du! Spiel ruhig weiter. Hörst du auf, geht es los.	That was you. Do carry on. When you stop, we begin.
+Jetzt ein Lied. Drück immer die blaue Taste.	Now a tune. Always press the blue key.
+Du kennst es bestimmt.	You’ll know this one.
+Knapp. Die blaue Taste ist dran.	Close. It’s the blue key’s turn.
+Die blaue hier unten. Keine Eile, sie läuft nicht weg.	The blue one, down here. No hurry. It isn’t going anywhere.
+Gut. Und noch mal das Gleiche.	Good. And the same again.
+Jetzt geht es ein Stück nach oben.	Now we go up a little.
+Und noch mal. Gleich hast du es.	And once more. Nearly there.
+Das war „Bruder Jakob“. Und jetzt mit mir zusammen.	That was “Frère Jacques”. Now with me in it.
+Ein Kanon: Ich fange zwei Takte später an.	It’s a round: I come in two bars late. On purpose.
+Auch gut. Womit fangen wir an?	Fair enough. Where shall we start?
+Da bist du ja wieder. Drück eine Taste, dann geht es weiter.	There you are again. Press a key and we’ll carry on.
+Da bist du ja wieder. Wir waren mitten im Lied, die blaue Taste ist dran.	There you are again. We were halfway through a tune. The blue key is next.
+Da bist du ja wieder. Womit machen wir weiter?	There you are again. Where shall we carry on?
+Da ist dein Keyboard. Spiel einfach darauf weiter.	There’s your keyboard. Do carry on there.
+Das Keyboard ist weg. Macht nichts, hier geht es auch so weiter.	The keyboard has gone. No matter, we can carry on without it.
+Jedes Keyboard mit USB passt. Einfach anstecken, dann geht es darauf weiter.	Any USB keyboard will do. Plug it in and carry on there.
+Ein anderes Programm benutzt dein Keyboard. Schließ es, dann geht es hier weiter.	Another program is using your keyboard. Close it and we’ll carry on here.
+Kein Lautsprecher da. Die Tasten leuchten auch so.	No speakers found. The keys light up all the same.
+Nichts zu hören?	Can’t hear anything?
+Dreh den Ton am Computer lauter und schau, ob Lautsprecher oder Kopfhörer stecken.	Turn up the computer’s volume and check that speakers or headphones are plugged in.
+Hier im Programm ist es jetzt laut genug.	In here, it’s loud enough now.
+Deine erste Lektion	Your first lesson
+Dein nächstes Lied	Your next song
+Ein Lied aussuchen	Pick a song
+Selbst umsehen	Look around
+Die ersten Töne	Your first notes
+Noch nie gespielt? In einer Minute kannst du ein Lied	Never played before? One minute to your first tune

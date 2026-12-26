@@ -1,0 +1,22 @@
+{
+ "name": "Onno’s Piano",
+ "short_name": "Onno",
+ "lang": "en",
+ "start_url": "spielen/?sprache=en",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#0B1420",
+ "theme_color": "#0B1420",
+ "icons": [
+  {
+   "src": "bild/icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "bild/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

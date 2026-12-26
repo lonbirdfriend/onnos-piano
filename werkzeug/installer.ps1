@@ -1,0 +1,10 @@
+﻿# Baut aus dem fertigen Programmordner den Installer: ausgabe\Onnos-Klavier-Setup.exe. Er wird hier nur gebaut, nie gestartet.
+# Aufruf: installer.ps1 [-Kompression lzma2/max]     Danach liegt in ausgabe\installer-inhalt.txt, was drin ist.
+param([string]$Kompression = 'lzma2/fast')
+$ErrorActionPreference = 'Stop'; $wurzel = Split-Path $PSScriptRoot; $aus = Join-Path $wurzel 'ausgabe'; $prog = Join-Path $aus 'programm'; . (Join-Path $PSScriptRoot 'festes.ps1')
+$iscc = @("$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe", "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\Inno Setup 6\ISCC.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1; if (-not $iscc) { throw 'Inno Setup 6 fehlt.' }
+if (-not (Test-Path "$prog\daten\dateien.txt")) { throw 'Erst packen.ps1 ausführen.' }; $fassung = [IO.File]::ReadAllText("$prog\daten\fassung.txt").Trim(); $wer = (Hole-Angabe "$prog\daten" 'anbieter').Replace('"', ''); $seite = (Hole-Angabe "$prog\daten" 'webseite').Replace('"', '')
+$zeilen = & $iscc "/DFassung=$fassung" "/DAnbieter=$wer" "/DWebseite=$seite" "/DKompression=$Kompression" (Join-Path $PSScriptRoot 'klavier.iss'); if ($LASTEXITCODE -ne 0) { $zeilen | Select-Object -Last 15; throw 'Installer nicht gebaut.' }
+$drin = @($zeilen | Where-Object { $_ -match '^\s+(Compressing|Storing): (.+)$' } | ForEach-Object { ($_ -replace '^\s+(Compressing|Storing): ', '') -replace '\s+\(\d[\d.]*\)$', '' } | Where-Object { $_ -match '\\ausgabe\\programm\\(.+)$' } | ForEach-Object { $Matches[1] } | Sort-Object)
+[IO.File]::WriteAllText("$aus\installer-inhalt.txt", ($drin -join "`r`n") + "`r`n", (New-Object Text.UTF8Encoding $true)); $soll = @(Get-ChildItem $prog -Recurse -File | Where-Object { $_.FullName -notlike "$prog\Lieder\Eigene Songs\*" }).Count
+$zeilen | Where-Object { $_ -match '^Warning|Warnung' }; $f = Get-Item "$aus\Onnos-Klavier-Setup.exe"; Write-Host "Installer: $([math]::Round($f.Length / 1MB)) MB, Fassung $fassung, $($drin.Count) von $soll Dateien, SHA-256 $((Get-FileHash $f.FullName).Hash)"; if ($drin.Count -ne $soll) { Write-Warning 'Die Zahl der Dateien passt nicht, bitte installer-inhalt.txt ansehen.' }

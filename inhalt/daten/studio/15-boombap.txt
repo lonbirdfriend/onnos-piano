@@ -1,0 +1,244 @@
+paket|Boom Bap|ph-speaker-high-fill|#8F9BB0|90|Geheimnisvoll|Der Kopf nickt. Der Rest bleibt sitzen.
+
+# Familie Bordstein: trockener Kopfnicker von leise bis Refrain. Der Swing steckt in den späten Sechzehnteln
+beat|Bordstein leise|Pop-Schlagzeug
+  36:X......x..X.....
+  37:....o.......o...
+  42:x.x.x.xxx.x.x.xx
+beat|Bordstein|Pop-Schlagzeug
+  36:X......x..X.....X..x......XX....
+  38:....X..x....X..x....X..x.x..X...
+  42:o.x.o.xxo.x.o.x.o.x.o.xxo.x.o.xx
+beat|Bordstein voll|Pop-Schlagzeug
+  36:X......x..X..x..X..x......XX...xX..x......XX...xX..x...X..X.X...
+  38:....X..x.x..X..x....X..x....X.x.....X..x....X.x.....X..x.x..X.xx
+  42:oxxxo.xxoxx.o.xxoxxxo.xxoxx.o...oxxxo.xxoxx.o.xxoxxxo.xxoxx.o...
+  46:..............................x...............................o.
+beat|Bordstein Refrain|Rock-Schlagzeug
+  49:X...............................................................
+  36:X..x...X..X..x..X..x......XX..x.X..x...X..X..x..X..X...X..X.X.x.
+  38:....X..x.x..X..x....X..x.x..X.......X..x.x..X..x....X..x.x..X.oX
+  51:....x..xo.x.x.xxo.xxx..xo.x.x.xxo.xxx..xo.x.x.xxo.xxx..xo.x.x...
+  54:....x.......x.......x.......x.......x.......x.......x.......x...
+# Familie Pfandflasche: schwerer, mit Klatscher und viel Luft
+beat|Pfandflasche leise|Hip-Hop-Maschine
+  36:X.........x.....X..x............
+  39:....o.......o.......o.......o...
+  42:x...x.x.x...x.xxx...x.x.x...x.xx
+beat|Pfandflasche|Hip-Hop-Maschine
+  36:X..X.....XX.....X..X...X..X.....
+  38:....X.......X.......X.......X..x
+  42:o.xxo.x.o.xxo.x.o.xxo.x.o.xxo.x.
+beat|Pfandflasche voll|Hip-Hop-Maschine
+  36:X..X.....XX....xX..X...X..X..X..X..X.....XX....xX.XX...X.XX.....
+  38:....X..x....X..x....X.......X..x....X..x....X..x....X....x..X.xX
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+  42:o.xxoxx.o.xxo.xxo.xxoxx.o.xxo...o.xxoxx.o.xxo.xxo.xxoxx.o.xxo...
+  46:..............................o...............................o.
+# Einzelstücke
+beat|Hinkefuß|Pop-Schlagzeug
+  36:X....X.x..X.....X....X....X..X..
+  38:....X......xX.......X..x...xX...
+  42:x..xo..xx..xo..xx..xo..xx..xo...
+  46:.............................o..
+beat|Gestaubt und genickt|Besen-Schlagzeug
+  36:X.....X...X.....X..x..X...X.....
+  38:....X..o.o..X..o....X..o.o..X.oo
+  51:X..xX..xX..xX..xX..xX..xX.oxX..x
+beat|Fahrstuhl steckt fest|Pop-Schlagzeug
+  36:XX......X.......X......X..X.....
+  38:....X.......X.......X.......X...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x...
+  46:..............................o.
+beat|Kopfsteinpflaster|Rock-Schlagzeug
+  36:X.x....X..x.X...X.x....X.Xx.....X.x....X..x.X...X.x....X.X....X.
+  38:....X..x.x.x.X......X..x....X..x....X..x.x.x.X......X..x....X.X.
+  42:x.x.x.x.x.x.x.x.x.xxx.x.x.xxx.x.x.x.x.x.x.x.x.x.x.xxx.x.x.xxx.x.
+beat|Hut tief im Gesicht|Hip-Hop-Maschine
+  36:X.......X..X....X.........XX.x..
+  38:....X.......X.......X.......X...
+  42:x..xx..xx..xx..xx..xx..xx.xxx..x
+  70:..x...x...x...x...x...x...x...x.
+beat|Halbes Tempo, bitte|Pop-Schlagzeug
+  36:X..x..X.........X......x..Xx....
+  38:........X...............X.....x.
+  42:x.x.x.x.x.x.x.xxx.x.x.xxx.x.x...
+  46:..............................o.
+beat|Ganzer Block wippt|Rock-Schlagzeug
+  49:X...............................X...............................
+  36:X..X..X...X..X..X..X...X..X..X..X..X...X..X..X..X..X...X..XX....
+  38:....X..x.x..X..x....X..x.x..X.xx....X..x.x..X..x....X..x.xx.X.XX
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+  42:o.x.o.xxo.x.o.xxo.x.o.xxo.x.o...o.x.o.xxo.x.o.xxo.x.o.xxo.x.o...
+  46:..............................o...............................o.
+  56:..x...x....x..x...x...x....x..x...x...x....x..x...x...x....x..x.
+
+perk|Eierkarton|Pop-Schlagzeug
+  70:X..xX..xX..xX.xx
+perk|Schlüssel in der Hose|Pop-Schlagzeug
+  54:....X.......X..x..x.X.......X...
+  81:x.......x.............x.........
+perk|Bongo hat Feierabend|Pop-Schlagzeug
+  60:X..x..X....x....X..x..X..x.xX...
+  61:.....x...X....X......x...X....xX
+perk|Besteckschublade|Pop-Schlagzeug
+  76:X..x...x..X.....X..x...x....X...
+  77:.....X.......x.......X...x.....x
+perk|Kuhglocke im Keller|Hip-Hop-Maschine
+  56:X......x..X.....X......x..X..x.x
+perk|Conga vom Nachbarn|Pop-Schlagzeug
+  62:...x..x.....x..x...x..x...xx....
+  63:X.......oX......X.......o.....X.
+  64:....o.........X.....o.......Xx..
+perk|Klatschverein|Hip-Hop-Maschine
+  39:....X.......X.......X.......X.x.....X.......X.......X..x....X.XX
+perk|Rand statt Mitte|Besen-Schlagzeug
+  37:...x..X..x..X......x..X..x.xX..x
+perk|Kabasa kehrt aus|Pop-Schlagzeug
+  69:o.xxX.xxo.xxX.xxo.xxX.xxo.xxXxxx
+
+fill|Zwei Stufen auf einmal|Pop-Schlagzeug
+  36:X..x....X.......
+  38:....X..x..XxX.XX
+  42:o.x.o.x.........
+fill|Snare verplappert sich|Pop-Schlagzeug
+  36:X......X........
+  38:....X..x.xXx.xXX
+  46:..............o.
+fill|Luftloch|Hip-Hop-Maschine
+  36:X..X............
+  38:....X.........xX
+  42:x.x.............
+fill|Kiste kippt um|Rock-Schlagzeug
+  36:X...X.......X...
+  38:..xx............
+  48:....XxX.........
+  45:.......X.Xx.....
+  41:...........X.XXX
+fill|Beinahe pünktlich|Pop-Schlagzeug
+  36:X..x...x..X.....X..x....X..X....
+  38:....X..x....X..x....X..x.xXx.XxX
+  42:o.x.o.x.o.x.o.x.o.x.o...........
+fill|Deckel zu|Rock-Schlagzeug
+  49:X...............
+  36:X...............
+  38:X...............
+fill|Klatschen und weg|Hip-Hop-Maschine
+  36:X.......X.......
+  39:....X..X..X.X.X.
+fill|Tom von unten|Pop-Schlagzeug
+  36:X..x............
+  41:....X.xX........
+  45:........X.xX....
+  48:............XxXX
+
+# Kontrabass gezupft (tiefe gezupfte Streicher), dazu E-Bass und Synth-Bass. Familie Dachbalken
+bass|Dachbalken ruhig|Gezupfte Geigen
+  C2-6! .-1 G1-1? C2-3 .-1 E2-2 D2-2?
+bass|Dachbalken|Gezupfte Geigen
+  C2-3! .-1 E2-2 G2-3! .-1 G2-1? E2-1 D2-2 B1-2 C2-3! .-1 G1-2 C2-3! .-1 E2-1? D2-1 C2-2 B1-2
+bass|Dachbalken Refrain|Gezupfte Geigen
+  C2-3! C2-1? E2-2 G2-2! .-1 A2-1 G2-2 E2-2 D2-2 C2-3! C2-1? E2-2 C3-2! .-1 B2-1 G2-2 E2-2 D2-2 C2-3! C2-1? E2-2 G2-2! .-1 A2-1 G2-2 E2-2 D2-2 C2-2! E2-2 G2-2 A2-2! G2-2 E2-2 D2-2 B1-2
+bass|Läuft im Kreis|Gezupfte Geigen
+  C2-4! E2-3 .-1 G2-4! E2-3 B1-1? C2-4! D2-3 .-1 E2-4! G2-3 B1-1?
+bass|Schuhgröße 48|E-Bass
+  C2-3! .-4 C2-1? .-2 C2-2! E2-2 .-2
+bass|Erst denken, dann Bass|E-Bass
+  .-2 C2-2! .-3 C2-1 E2-3! .-1 D2-2 .-2 C2-3! .-3 C2-2? .-2 E2-1 D2-1 C2-2 .-2
+bass|Tieflader|Synth-Bass
+  C2-7! .-3 C2-2! G1-4 C2-7! .-1 C2-2? E2-2! D2-2 B1-2
+bass|Teppichkante|E-Bass
+  C2-1! .-2 C2-1 .-3 E2-1 D2-2! .-1 C2-1? .-4 C2-1! .-2 C2-1 .-3 E2-1 F2-2! E2-2 D2-2 .-2
+bass|Kontra gibt Kontra|Gezupfte Geigen
+  C2-2! .-1 C3-1? .-2 G2-2! .-1 E2-1 .-2 D2-2 B1-2 C2-2! .-1 C3-1? .-2 B2-2! .-1 G2-1 .-2 E2-2 D2-2 C2-2! .-1 C3-1? .-2 G2-2! .-1 E2-1 .-2 D2-2 B1-2 C2-2! .-2 E2-2 G2-2! E2-1? D2-1 .-2 C2-2 B1-2
+bass|Aufzug in den Keller|E-Bass
+  G2-2! F2-2 E2-2 D2-2 C2-4! .-4
+bass|Drei Töne reichen doch|Synth-Bass
+  C2-2! .-1 C2-2! .-3 G1-2 .-1 B1-1? C2-2! .-2
+bass|Alle vier Ecken|Gezupfte Geigen
+  C2-3! .-1 C2-3? .-1 E2-3! .-1 D2-3? .-1 C2-3! .-1 G2-3? .-1 E2-3! .-1 D2-3? .-1 C2-3! .-1 C2-3? .-1 E2-3! .-1 G2-3? .-1 C3-3! .-1 G2-3? .-1 E2-3! B1-1? D2-2 B1-2
+
+# Familie Kellerlicht: E-Piano mit Septimen. Dazu Klavierschnipsel, kurze Bläser, Zupfmuster
+akkorde|Kellerlicht Fläche|80er E-Piano
+  C4+E4+G4+B4-14 .-2 C4+E4+G4+B4-7 .-3 E4+G4+B4-4? .-2
+akkorde|Kellerlicht Rhythmus|80er E-Piano
+  C4+E4+G4+B4-3 .-4 E4+G4+B4-1? .-2 C4+E4+G4+B4-2? .-4 C4+E4+G4+B4-3 .-4 E4+G4+B4-1? .-2 G4+B4+E5-3? .-3
+akkorde|Kellerlicht Refrain|80er E-Piano
+  C4+E4+G4+B4-3 .-1 E4+G4+B4-1? .-2 G4+B4+E5-3 .-2 E4+G4+B4-2? .-2 C4+E4+G4+B4-3 .-1 E4+G4+B4-1? .-2 G4+B4+E5-5 .-4 C4+E4+G4+B4-3 .-1 E4+G4+B4-1? .-2 G4+B4+E5-3 .-2 E4+G4+B4-2? .-2 C4+E4+G4+B4-2 .-2 E4+G4+B4-2? .-1 E4+G4+B4-1? G4+B4+E5-4 .-4
+akkorde|Klavier vom Flohmarkt|Altes Klavier
+  C3+G3-2! .-1 E4+G4+B4-1? .-3 E4+G4+B4-1 .-2 C4+E4+G4-2! .-4 C3+G3-2! .-1 E4+G4+B4-1? .-2 G4+B4+E5-2! .-2 E4+G4+B4-1? .-5
+akkorde|Platte mit Sprung|Altes Klavier
+  E4+G4+B4-1! .-2 E4+G4+B4-1! .-2 E4+G4+B4-3! .-1 C4+E4+G4-2? .-4
+akkorde|Zupfkarton|Gitarre
+  C3-2! G3-1? C4-2 E4-1? B4-2! G4-2 E4-1? C4-2 G3-3
+akkorde|Orgel unterm Dach|Jazzorgel
+  C4+G4+B4-16? C4+E4+B4-12? C4+E4+G4-4? C4+G4+B4-16? E4+G4+B4-6? .-2 C4+E4+G4-6? .-2
+akkorde|Drei Hörner, ein Wort|Blasorchester
+  E4+G4+C5-1! .-15 .-6 E4+G4+B4-1! .-1 E4+G4+C5-2! .-6
+akkorde|Blech um halb drei|Synth-Bläser
+  .-3 E4+G4+B4-1! .-2 E4+G4+B4-1! .-9 .-3 E4+G4+B4-1! .-2 G4+B4+E5-4! .-6
+akkorde|Geigen im Karton|Streichorchester
+  G4+B4+E5-16? G4+B4+E5-8? G4+C5+E5-8? G4+B4+E5-16? E4+G4+B4-12? .-4
+akkorde|Kalimba in der Küche|Kalimba
+  C4-1! .-1 G4-1? B4-1 .-2 E5-2! B4-1? G4-1 .-2 E4-2 G4-2? C4-1! .-1 G4-1? B4-1 .-2 G5-2! E5-1? B4-1 .-2 G4-2 .-2
+akkorde|Chor von nebenan|Chor
+  .-8 C4+E4+G4-6 .-2 E4+G4+B4-10 .-6
+akkorde|Bratsche hat Husten|Gezupfte Geigen
+  C4+E4-1! .-1 G4-1? .-1 E4+B4-1! .-2 G4-1? C4+E4-1! .-1 G4-1? .-1 B4-2 .-2
+akkorde|Gitarre auf der Treppe|E-Gitarre
+  C4+G4+B4-2! .-4 E4+G4+B4-1? .-1 E4+G4+B4-1! .-7 C4+G4+B4-2! .-4 E4+G4+B4-1? .-1 E4+G4+B4-1! .-2 E4-1? G4-1 B4-3
+akkorde|Licht aus im Keller|80er E-Piano
+  C3+G3+E4+B4-14 .-2
+
+# Melodien über Am Dm F Em, Fünftonreihe. Frage und Antwort gehören zusammen
+melodie|Dachrinne Frage|Querflöte
+  E5-2! .-1 D5-1 C5-2 A4-4 .-2 C5-2 D5-2 D5-3! C5-1 A4-4 .-8
+melodie|Dachrinne Antwort|Querflöte
+  A4-2! .-1 C5-1 D5-2 E5-2 .-2 A5-2! G5-2 E5-2 D5-3! E5-1 G4-4 .-8
+melodie|Hut ab Frage|Trompete
+  A4-1! .-1 C5-1 A4-1 .-2 E5-4! .-6 D5-1! .-1 F5-1 D5-1 .-2 A4-4! .-6
+melodie|Hut ab Antwort|Trompete
+  C5-1! .-1 D5-1 C5-1 .-2 A5-4! G5-2 .-4 E5-2! D5-1 .-1 E5-6 .-6
+melodie|Hut ab Refrain|Trompete
+  E5-3! E5-1 G5-2 E5-2 .-2 D5-2 C5-2 A4-2 D5-3! D5-1 F5-2 D5-2 .-2 C5-2 A4-4 C5-3! C5-1 D5-2 C5-2 .-2 E5-2 G5-2 A5-2! G5-3! E5-1 D5-2 E5-6! .-4
+melodie|Saxophon wartet|Saxophon
+  .-8 E4-2 G4-2 A4-4! A4-6 .-10 .-8 A4-2 C5-2 D5-4! E5-3! D5-1 B4-2 G4-4 .-6
+melodie|Tasten im Dunkeln|80er E-Piano
+  A4-1! C5-1 E5-2 .-2 G5-1! E5-1 .-2 C5-2 A4-2 .-2 A4-1! D5-1 F5-2 .-2 A5-1! F5-1 .-2 D5-2 A4-2 .-2 A4-1! C5-1 E5-2 .-2 G5-1! E5-1 .-2 C5-2 A4-2 .-2 G4-1! B4-1 D5-2 .-2 E5-4! .-6
+melodie|Fingerhut|Xylophon
+  E5-1! .-2 E5-1 G5-1 .-1 E5-1 .-1 D5-1! .-2 C5-1 A4-2 .-2 D5-1! .-2 D5-1 F5-1 .-1 D5-1 .-1 C5-1! .-2 A4-1 .-4
+melodie|Klavier auf Zehen|Altes Klavier
+  C6-2! .-1 A5-1? G5-2 E5-2 .-8 A5-2! .-1 G5-1? F5-2 D5-2 .-8 A5-2! .-1 G5-1? E5-2 C5-2 .-4 D5-2 E5-2 G5-6! E5-2 .-8
+melodie|Klarinette im Hof|Klarinette
+  A4-6! C5-2 E5-4 D5-2 C5-2 D5-6! A4-2 .-8 C5-6! D5-2 E5-4 G5-2 A5-2 G5-4! E5-2 D5-2 E5-4 .-4
+melodie|Panflöte vom Band|Panflöte
+  A5-1! G5-1 E5-2 .-4 A5-1! G5-1 E5-2 .-4 .-4 D5-2 E5-2 F5-2! D5-2 A4-2 .-2 A5-1! G5-1 E5-2 .-4 A5-1! C6-1 A5-2 .-4 .-4 E5-2 D5-2 B4-2! D5-2 E5-2 .-2
+melodie|Weltschmerz, klein|Geige
+  E5-12! .-4 D5-8 A4-6 .-2 C5-12! .-4 B4-8 G4-6 .-2
+melodie|Gitarre redet mit|E-Gitarre
+  .-2 A4-1! C5-1 D5-2 C5-1 A4-1 .-4 G4-2 A4-2 .-2 A4-1! C5-1 D5-2 F5-1 D5-1 .-8 .-2 A4-1! C5-1 D5-2 E5-1 C5-1 .-4 C5-2 A4-2 .-2 G4-1! B4-1 D5-2 E5-6! .-4
+melodie|Letzter Bus, bitte|Saxophon
+  E5-4! D5-2 C5-2 A4-6 .-2 A4-2 C5-2 D5-8! .-4 E5-2! D5-2 C5-2 A4-2 C5-6 .-2 B4-4! G4-2 D4-2 E4-6 .-2
+melodie|Spieluhr im Rucksack|Spieluhr
+  A5-2! E5-2? C6-2 .-2 B5-2 E5-2? A5-2 .-2 A5-2! D5-2? C6-2 .-2 A5-2 F5-2? D5-2 .-2
+
+# Alle Effekte selbst errechnet mit klaenge-15-16.py
+effekt|Knistern im Karton|knistern.wav
+effekt|Zwick und zwack|scratch-kurz.wav
+effekt|Dreimal gekratzt|scratch-dreier.wav|2
+effekt|Ein Takt Nadelquälerei|scratch-takt.wav|4
+effekt|Kratzer mit Hey|scratch-hey.wav
+effekt|Platte zurückgezogen|rueckspulen.wav
+effekt|Hand auf der Platte|plattenstopp.wav
+effekt|Bläserstich|blaeserstich.wav
+effekt|Bläser rutschen aus|blaeserrutscher.wav
+effekt|Klavierhieb mit Staub|klavierhieb.wav
+effekt|Platte in Scheiben|zerhackt.wav|4
+effekt|Geigen rennen hoch|streicherlauf.wav
+effekt|Akkord fährt rückwärts|rueckwaerts.wav
+effekt|Dicker Rumms|rumms.wav
+effekt|Hinterhof ruft Ho|hinterhof-ho.wav
+effekt|Sprühdose|spraydose.wav
+effekt|Kontrabass rutscht ab|bassrutscher.wav
+
+# aufbau: 1|Knistern im Karton|2; 1|Kellerlicht Fläche|8; 5|Bordstein leise|4; 5|Dachbalken ruhig|4; 8|Zwick und zwack|1; 9|Bordstein|7; 9|Dachbalken|8; 9|Kellerlicht Rhythmus|8; 9|Dachrinne Frage|2; 11|Dachrinne Antwort|2; 13|Dachrinne Frage|2; 15|Dachrinne Antwort|2; 13|Eierkarton|3; 16|Zwei Stufen auf einmal|1; 16|Geigen rennen hoch|1; 17|Bordstein Refrain|7; 17|Dicker Rumms|1; 17|Dachbalken Refrain|8; 17|Kellerlicht Refrain|8; 17|Drei Hörner, ein Wort|8; 17|Hut ab Refrain|8; 17|Schlüssel in der Hose|8; 24|Kiste kippt um|1; 25|Hut tief im Gesicht|4; 25|Schuhgröße 48|4; 25|Zupfkarton|8; 25|Saxophon wartet|8; 28|Kratzer mit Hey|1; 29|Pfandflasche|3; 29|Tieflader|4; 29|Orgel unterm Dach|4; 32|Luftloch|1; 32|Hand auf der Platte|1; 33|Ganzer Block wippt|7; 33|Bläserstich|1; 33|Dachbalken Refrain|8; 33|Kellerlicht Refrain|8; 33|Blech um halb drei|8; 33|Hut ab Refrain|4; 37|Klarinette im Hof|4; 33|Klatschverein|7; 40|Snare verplappert sich|1; 41|Deckel zu|1; 41|Licht aus im Keller|1; 41|Knistern im Karton|1

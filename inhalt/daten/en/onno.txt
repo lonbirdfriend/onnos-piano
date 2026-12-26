@@ -1,0 +1,564 @@
+# Onno’s sayings. You may add your own: one line each, save the file as UTF-8.
+# Occasion|Posture|Text|small line underneath (explanation, may be empty)
+# Postures: steh, wink, zeig, hops, tanz, lach, tee, schmoll, wut, schreck, verbeug
+# {n} = days in a row, {r} = record, {g} = days in all, {k} = lifebelts in reserve
+anfang|wink|Moin{name}! I’m Onno. Gull, music critic, tea drinker. Just start playing. Or shall I show you the first few notes?|Moin = Hello. All day.
+erstes1|wink|Moin{name}! I’m Onno. Gull, music critic, tea drinker. Not always in that order.|Moin = Hello. All day.
+erstes2|tee|I live behind the piano now. It was vacant, and there’s less of a draught than on the sea wall.|
+erstes3|zeig|The arrangement is simple. You play, I drink tea and have opinions. Do begin.|
+start|wink|Moin! I haven’t been waiting. I was inspecting this spot, and it took until you arrived.|
+start|steh|Moin. One is sufficient. People who say it twice are generally after something.|
+start|lach|Moin! I told the sheep you’d come. They said nothing, which is as near as sheep get to a bet.|
+start|tee|Moin! Tea first, then piano. I’ve gone ahead with the first part on your behalf.|
+start|zeig|Moin! I counted the keys while you were out. They’re all still here. I thought you’d want to know.|
+start|steh|Moin. Do sit down. The piano doesn’t bite. I might, but only in connection with a fish roll.|
+start|hops|You’re here! That is to say: ah. You’re here.|
+start|wink|Moin! I’ve kept the keys warm for you. Please don’t ask how.|
+start|verbeug|Ladies and gentlemen! By which I mean you. And two sheep, who only came in for the warmth.|
+start|steh|Moin. You play, I’ll frown. It isn’t criticism. It’s how the face was fitted.|
+start|tee|Moin! I’m on my second cup. Full sentences are usually available from the third.|
+start|lach|Moin! I practised a witty greeting all morning. This isn’t it. It’s gone.|
+start|zeig|Moin! What shall we play? I have no preference whatsoever. Apart from the obvious one.|
+start|steh|Moin. The weather’s dreadful. Everyone’s delighted, as it gives us something to talk about.|
+start|wink|Moin! Go on, be bold. Nobody’s listening but me, and I’m told I don’t count.|
+morgens|steh|Good morning. I’m told it’s a good one. I shall want to see some evidence.|
+morgens|tee|Moin. It’s so early that even the tide hasn’t made up its mind.|
+morgens|wink|Moin! At this hour I’m even using the word correctly.|
+morgens|schmoll|I’m not at my best before the first cup. Do play something soft. A rest, for instance.|
+mittags|wink|Moin! Yes, at midday too. It’s the only greeting I know that doesn’t close for lunch.|
+mittags|zeig|Moin! School’s out? Or never in at all? Either way, here’s something sensible to do.|
+mittags|steh|Is lunch being served? No? Then we must live on music. I give it ten minutes.|
+mittags|tee|Moin! I always did my homework at midday. Ate it, that is. The teacher was impressed, until she asked for it back.|
+abends|wink|Moin! Still correct in the evening. We only bought the one greeting, and we mean to wear it out.|
+abends|tee|Moin! One more piece, and then we may call it a day. I called it one at four.|
+abends|steh|Moin. The day is packing up outside, and the keys are all lit up. It’s rather lovely. I shall deny having said so.|
+abends|lach|Moin! With headphones on you can play fortissimo, and the whole house stays on speaking terms.|fortissimo = very loud
+nachts|schreck|Good heavens, you gave me a turn. Have you any idea what time it is? I haven’t. I was asleep.|
+nachts|schmoll|It’s bedtime. I’m quite firm about this. … One piece, then. Firmly.|
+nachts|steh|Hush. The sheep are asleep. Headphones, please, and something with very few drums in it.|
+wochenende|tanz|It’s the weekend! Nobody has told the piano, and I think that’s kinder.|
+wochenende|tee|Moin! The weekend. I intend to do nothing at all, exactly as on weekdays, but with more conviction.|
+montag|schmoll|Monday. There’s tea for it. For the more serious cases, there’s the drum kit.|
+montag|steh|Moin. It’s Monday. Somebody had to say it, and you were being so brave.|
+winter|tee|Cold fingers? Tea first, then keys. I haven’t any fingers, and I still manage to complain.|
+winter|steh|The north wind is at the door. It would like to know if you’re playing something. It can wait in the hall.|
+sommer|steh|Moin! It’s summer. I saw it on Tuesday, between two clouds. Very pleasant.|
+sommer|lach|Ice cream and piano keys don’t get on. I could hold it for you. Both scoops. I’m very steady.|
+advent|wink|Moin! It’s Advent. I’ve opened all the little doors. Yours too. One likes to be sure they work.|
+advent|zeig|Jingle Bells, Deck the Halls, Silent Night: they’re all under Songs. The sheep do the bells. Nobody asked them.|
+weihnachten|verbeug|Merry Christmas! Play me something, that’s present enough for me. That, and biscuits.|
+weihnachten|hops|Merry Christmas! There was nothing under the tree with my name on it, so I’ve written it on several.|
+weihnachten|tanz|A concert at home today! Someone will cry, someone will film it sideways, and it’ll be perfect.|
+neujahr|hops|Happy New Year! All last year’s wrong notes are hereby forgiven. Kindly use fresh ones.|
+neujahr|wink|A new year. I’ve resolved to complain less. It’s going badly, the weather being what it is.|
+serie0|zeig|One exercise, one song, or simply play what you like: that starts your streak. I’ll hold your coat.|
+serie0|steh|There’s no flame here yet. One song would do it. I’m no longer allowed matches.|
+serie0|tee|A streak begins with a single day. I’d suggest today. It’s just lying about.|
+serie0|wink|Day one is the easiest: sit down, one song, done. I’ve been practising the sitting down.|
+serie1|hops|Day one! I’ve put it in the book. It’s a new book. I did so hope we’d need it.|
+serie1|steh|The first day is done. The same again tomorrow? I’ll be here. I live here.|
+serie2|lach|Two days! Once may be an accident. Twice is a hobby.|
+serie3|tee|Three days! On this coast you drink three cups, or you haven’t had tea. So now it counts.|
+serie5|tanz|Five days! I’ve never kept anything going that long, apart from a grudge.|
+serie7|tanz|Seven days, one for each of our islands! I flew round to tell them. Baltrum was still in bed.|Baltrum = the smallest of the seven
+serie14|schreck|Fourteen days! I must sit down. It turns out I don’t know how. I shall lean.|
+serie21|verbeug|Three weeks! You said you would, and then you did. I don’t meet many people who do both halves.|
+serie30|verbeug|Thirty days! That comes with a crown. I shall wear it for you. It’s no trouble. It’s a little trouble.|
+serie50|hops|Fifty days! I told the sheep. One of them looked up. You don’t know what that means, but I do.|
+serie100|hops|A hundred days! I’d prepared something dignified to say, and now look at me.|
+serie200|verbeug|Two hundred days. From now on I shall stand up whenever you come in. I was standing anyway. But now I mean it.|
+serie365|tanz|A WHOLE YEAR! I’m closing the sea wall, inviting every sheep and getting the good cups out. The GOOD cups.|
+serieN|wink|Practised again today! I’ve told everyone it was my influence. I do hope that’s all right.|
+serieN|steh|The flame has grown. I noticed at once. I’m not one to gush, so that was it.|
+serieN|tee|That’s today done. I’m having a cup to celebrate, and one on your behalf. You enjoyed it.|
+serieN|lach|All those days in a row! I tried to count them on my toes, but they’re webbed. It came to two.|
+serieN|zeig|Another day in the book! I’ve underlined it. With a ruler. One doesn’t do that for just anybody.|
+serieN|hops|There you are again! I’m beginning to rely on it. Please don’t tell anyone.|
+rekord|hops|A new record! I’d throw my hat in the air, but the wind here keeps them.|
+rekord|verbeug|Your longest streak yet. I’ve straightened my hat for this. I don’t straighten it for visitors.|
+comeback|hops|You’re back! Everything you learned is still in there. It only wants the dust blowing off. Allow me.|
+comeback|tee|Ah, you’re back. The tea is still warm. Very well, it’s warm again. I made a second pot.|
+comeback|wink|A fresh start, but hardly from scratch. That makes {g} days of practice in all. I keep the books.|
+comeback|steh|The keys never noticed you were gone. I did. I mention it only for the record.|
+knapp|steh|I’m not saying anything. I’m merely standing next to your streak, looking at the weather.|
+knapp|zeig|One song is shorter than a cup of tea. I timed it once. The tea went cold, but science is science.|
+knapp|schmoll|Not a note today? No matter. Should one turn up after all, I’m standing comfortably.|
+knapp|tee|The evening isn’t over yet. One small song would do. A very small one. I won’t measure it.|
+kluntje|tee|You were away yesterday, so I threw out a lifebelt. Your streak is bobbing about nicely. Don’t mention it.|
+kluntje|schmoll|A day off? Quite right. I threw your streak a lifebelt and got my feet wet. They’re always wet. Still.|
+gerissen|tee|The streak has gone. What you can play hasn’t. I’ve checked, and that’s the half that matters.|
+gerissen|steh|Your streak has ended. I blame the sheep. They deny it, but they would. Shall we start a new one?|
+gerissen|wink|Well, that’s that. The nice thing about day one is that you’ve done it before, and you were very good at it.|
+langeweg|schmoll|Oh, it’s you. I’ve been very busy. I’ve been looking at the door, for instance.|
+langeweg|schmoll|I’m not offended. This is merely my face. It’s been practising while you were out.|
+langeweg|tee|Moin! I kept your tea warm in the only way I know. It’s inside me.|
+langeweg|schreck|You’re back! I’d very nearly let your seat to a pair of sheep. Most respectable. They’d paid a deposit.|
+langeweg|steh|A long break? I approve of those. I’ve been on one since 1987, and I’m only now getting into it.|
+langeweg|zeig|There you are! The piano’s over here, where you left it. I told it you were at sea.|
+hut|verbeug|A new hat! You earned it, I wear it. I think we both know who has the harder job.|
+stern3|hops|THREE STARS! I’ve come out in goose bumps. I’m a gull. This is most irregular.|
+stern3|lach|I’m not crying. It’s sea spray. It’s come a long way, and it’s very determined.|
+stern3|tanz|Three stars! AGAIN! I mean: very good. Would you perhaps consider … oh, AGAIN!|
+stern3|verbeug|Three stars. I take my hat off to you. And now I’ll put it back on, there’s a draught.|
+stern3|hops|Good gracious! Was that all you, or is somebody under there with a spare pair of hands?|
+stern3|tee|I let my tea go cold listening to that. I want you to understand what I’m saying here.|
+stern3|steh|That was not entirely unpleasant. I’m sorry. I get carried away.|
+stern2|lach|Two stars! The third is on its way. It stopped for a cup of tea, and one can hardly blame it.|
+stern2|steh|I looked for something to complain about. I shall have to go back to the weather.|
+stern2|zeig|Very nearly! Once more, and the third star will have run out of excuses.|
+stern1|steh|Those weren’t wrong notes. They were opinions.|
+stern1|tee|Everyone plays it like that once. The great ones simply never mention it.|
+stern1|lach|That note was next door to the right one. They’re on very good terms. It’s an easy mistake.|
+stern1|zeig|A little slower, and it’ll settle. The notes will wait. They’ve nothing else on today.|
+stern1|wink|Chin up! On my first flight I hit the lighthouse. On my second I hit it much more elegantly.|
+stern0|tee|The first go is for finding out where the notes live. One doesn’t ring the bell until the second.|
+stern0|steh|That was the rehearsal. Nobody counts the rehearsal. I was looking out of the window anyway.|
+stern0|lach|That was brave, and I mean it kindly. Shall we try one hand at a time and let the other watch?|
+lektion|hops|Lesson complete! You’re getting rather good at this. I’d better read up.|
+lektion|steh|That’s something new learned. I knew it already, of course. More or less. Less.|
+lektion|tee|Finished! This calls for tea. Most things do, but this one has a case.|
+lektion|zeig|Carry on like this and you’ll be playing on the ferry. They’re a wonderful audience. They can’t leave.|
+zwischendurch|steh|If nobody plays anything, I shall sing. I mention it purely so that you can take steps.|
+zwischendurch|zeig|You could put the phone down for a bit. Poor thing hasn’t a single key.|
+zwischendurch|tee|I’m waiting and drinking tea. They say nobody can do two things at once. Amateurs.|
+zwischendurch|steh|Black and white, and stands about in the corner all day. A piano is really just a tidy cow.|
+zwischendurch|lach|I’ve just remembered something terribly funny. Never mind. It was about plankton.|
+zwischendurch|schmoll|I’ve counted the white keys twice and got two different answers. One of them must be moving.|
+zwischendurch|steh|I’m not idle. I’m gliding. It’s a technical term, and it looks much the same from outside.|
+zwischendurch|zeig|Have you tried Outer Space? The instrument, I mean. The other one’s draughty, and miles from the shops.|
+zwischendurch|tee|Everything is going well. I find that deeply suspicious, but I’m trying to enjoy it.|
+zwischendurch|tanz|I’m just warming up. Join in whenever you like. It’s considerably easier with music.|
+zwischendurch|steh|Yawning is catching. I’m not yawning, I’m only mentioning it. Oh, now look what I’ve done.|
+entchen|wut|DUCKLINGS? A whole song about ducklings? I’m a GULL! Where, may I ask, is mine?|
+entchen|schmoll|Heads in the water, tails in the air. In public. I was brought up differently.|
+elise|schmoll|Für Elise. It’s always for Elise. Two hundred years, and not one person has written Für Onno.|
+laut|schreck|Good heavens! They’ve put the lights on in Norderney. Do it again!|Norderney = the island across the water
+laut|lach|Does it go any louder? I’m joking. I’M JOKING. Sorry, I can’t hear myself.|
+faust|schreck|With the whole arm? That isn’t … Well. In a concert hall they’d call it modern and charge extra.|
+faust|lach|Ten fingers, and you used them all at once. Nobody can say you held anything back.|
+gleich|steh|You’ve found a note you like. I’m pleased for you both. There are others, when you’re ready.|
+gleich|schmoll|Plink. Plink. Plink. I’ve put a bucket under it.|
+schnell|schreck|Steady on! There’s smoke coming off the keys, and I’ve only just dusted them.|
+schnell|lach|At that speed you’ll get to the end before the song does. You might put the kettle on.|
+nebelhorn|schreck|Was that a foghorn? Three trawlers have just turned left.|
+instrument:Akkordeon|tanz|An accordion! It’s a piano you have to hug. I wish more things were.|
+instrument:Dudelsack|schreck|Is someone standing on a sheep? Oh. Bagpipes. I do beg your pardon. And the sheep’s.|
+instrument:Weltraum|steh|Space. I went there once. One star, out of a possible several billion.|
+instrument:Kirchenorgel|verbeug|The church organ! I’m standing up straight, and nobody even asked. Grandmother should see this.|
+instrument:Schlagzeug|hops|Drums! At last, an instrument for sensitive people with distant neighbours.|
+instrument:Panflöte|lach|Panpipes! A dozen little flutes that couldn’t agree on a length.|
+instrument:Videospiel|tanz|Beep beep! Level one: find middle C. There’s no level two. One simply goes on finding it.|
+instrument:Geige|tee|A violin, and not a single squeak. Other people need five years and very patient parents for that.|
+stups|lach|Hee hee! Not the tummy! It’s full of tea, right up to the brim.|
+stups|steh|Yes? How may I help? I probably can’t, but it’s polite to ask.|
+stups|schreck|Goodness! One generally knocks.|
+stups|zeig|The keys are down THERE. I’m the one with the beak.|
+stups2|schmoll|Is there nothing else you ought to be doing? There is for me. I’m rather enjoying not doing it.|
+stups2|wut|I’m not a doorbell! And if I were, nobody would be in!|
+stups2|wut|Once more, and I shall eat your sandwich. Including the paper. I’ve done it before.|
+stups3|schmoll|Right. I’m leaving. I’m not upset. I simply have somewhere to be, and it isn’t here. Goodbye!|
+stups4|tee|I’ve come back for my tea. This changes nothing.|
+wach|schreck|I WASN’T ASLEEP! I was checking the insides of my eyelids. They’re fine.|
+wach|schreck|What? Where? Is it the tide? Oh, it’s you. Carry on, I was listening the whole time.|
+tee1|tee|First, the Kluntje. Listen to it crackle when the tea goes in. That’s the overture.|Kluntje = a lump of rock sugar
+tee2|tee|Then the cream, round the edge, and up comes a little cloud. We don’t stir. We knew a man who stirred. Once.|
+tee3|tee|The third cup! Three is the rule here. After that, it’s between you and the pot.|
+tee4|tee|A spoon in the cup means “no more, thank you”. Do you see a spoon? I’ve hidden mine.|
+tee5|tee|This is no longer thirst. I believe it’s now a sporting event.|
+tee6|schreck|I’m terribly sorry. I have to go. No, I mean I have to GO. Excuse me!|
+tee7|steh|There. I’m a new gull. Where were we?|
+schnack|steh|It’s very flat here. Hills are something we read about. I always found them a little far-fetched.|
+schnack|lach|I told the sheep my best joke. Three hours later, one of them laughed. By then it was about something else.|
+schnack|zeig|I visited the mountains once. Very grand, I’m sure, but they were standing right in front of the view.|
+schnack|steh|The doctor told me I need more rest. “A quarter rest or a half rest?” I asked. He’s sent me to somebody else.|
+schnack|tee|Low tide is when the sea remembers it left something on the stove. It’s always back in six hours.|
+schnack|lach|The sheep have formed a choir. They sing everything in Baa minor. It was meant to be major, but then it rained.|
+schnack|lach|Berta the sheep has been given a solo. It’s one note long. She’s asked for her own dressing room.|
+schnack|zeig|I used to live on top of a metronome. A very regular sort of place. I never quite settled.|
+schnack|steh|The forecast promised a sunny interval. I was indoors for it. I’m told it was very nice.|
+schnack|lach|I own a very good pair of headphones. They aren’t plugged into anything. Best thing I’ve ever heard.|
+schnack|steh|There used to be a Busebeller here who frightened people. He’s given it up. The damp got into his BOO.|Busebeller = our local bogeyman
+schnack|tee|Our local witch crosses the sea in a sieve. I admire her confidence, if not her plumbing.|She’s called a Walriderske
+schnack|zeig|Every ship has a goblin who knocks as long as all is well. He’s never once been on the beat.|He’s called the Klabautermann
+schnack|steh|Never leave a fish roll next to a gull. It isn’t a threat. I’m speaking as someone who knows himself.|
+tanzen|tanz|Make way! This is the Teacup Tango. Kindly remove any teacups.|
+tanzen|tanz|Left foot, right foot, wing, beak. Anyone can do it. Not everyone should.|
+tanzen|tanz|This is how one dances on a ferry in a force nine. It isn’t a choice.|
+urlaub|wink|I’m off to Borkum for a while. If you need me, click the flame. I shall pretend to be surprised.|Borkum = an island, and a great place for sandwiches
+kennich|schmoll|You’ve heard it. I see. Then perhaps you’d like to tell one. I shall be extremely supportive.|
+kennich|schmoll|You may have heard it. But have you heard it told with this much dignity?|
+kennich|wut|You might have PRETENDED! I’m an artist! … Of a sort.|
+kennich|tee|Very well. I’ll laugh at it myself. Ha. There. Somebody had to.|
+witzende|verbeug|Thank you, thank you. I’m here all week. I’ve nowhere else to go.|
+witzende|lach|That one’s so old, it was first told by a fish.|
+witzende|schmoll|Not even a smile? I’ve had warmer receptions from herring.|
+witzende|steh|I was rather pleased with that one. I’ll try to get over it.|
+witzende|tanz|Applause! Confetti! Must one do absolutely everything oneself?|
+an:hut|steh|Hands off the hat, please. It took me years to get it to look this accidental.|
+an:hut|steh|Do mind the hat. My breakfast lives under it.|
+an:hut|steh|Nothing gets stolen here. Stealing is a gull’s job, and I’m off duty.|
+an:hut|steh|The hat stays on. It’s the only thing holding my thoughts in, and there’s a wind.|
+an:kopf|steh|Knock, knock. Nobody’s in. They’ve all gone to tea.|
+an:kopf|steh|Ow! I do my thinking up there. I’d only just got one started.|
+an:kopf|steh|That isn’t a button. I can see how you’d think so. It’s round, and nothing happens.|
+an:kopf|steh|If it’s affection, stroke. If it’s percussion, the drums are under Instruments.|
+an:schnabel|steh|Not the beak! I’ve just polished it for company. You’re company. Oh dear.|
+an:schnabel|steh|Atishoo! There. Now you’ve got gull on your fingers.|
+an:schnabel|steh|Careful. Whole fish rolls have gone in there and never written home.|
+an:schnabel|steh|The beak is for remarks. It isn’t for pressing.|
+an:schnabel|steh|Snap! Missed. I do that on purpose, you understand.|
+an:fluegel|steh|That’s my wing. In German, a grand piano is called a wing, too. Please don’t try to play this one.|
+an:fluegel|steh|I’d only just got that folded. Now I shall have to start again from the shoulder.|
+an:fluegel|steh|One wing is for going left, the other’s for going right. I forget which is which. It adds interest.|
+an:fluegel|steh|High five! Ah. I haven’t any. High wing, then.|
+an:bauch|steh|Hee hee! Stop it! You’ll spill me!|
+an:bauch|steh|That isn’t a tummy. Those are provisions.|
+an:bauch|steh|I’m ticklish everywhere the jumper goes. You’d think the jumper would help.|
+an:bauch|steh|In there are three fish rolls and a secret. The secret is a fourth fish roll.|
+an:bauch|steh|This jumper is very slimming. It told me so itself.|
+an:fuss|steh|Ow! That’s my good paddle!|
+an:fuss|steh|I’ve two left feet. It only shows when I dance, walk or stand.|
+an:fuss|steh|Don’t tickle! It’s a long way down for somebody who keeps forgetting he can fly.|
+an:fuss|steh|I take a size eleven. In puddles.|
+kraul|steh|Oh, that’s nice. A little to the left. No, MY left.|
+kraul|steh|If you tell the other gulls about this, I shall say you made it up.|
+kraul|steh|Do carry on. I’ll let you know when to stop. Probably in March.|
+kraul|steh|Mooi. That’s our word for lovely. I don’t get it out for just anybody.|mooi = lovely
+kraul|steh|That wasn’t a purr. That was the wind. It purrs a good deal, in this area.|
+kraul|steh|I’d give you a star for that, but I seem to have left them all in the sky.|
+kraul|steh|So this is what it’s like to be a sheep. I’ve been very unfair to them.|
+zurueck|wink|I’d been gone four seconds, and you missed me. I’m touched. I shan’t let it show.|
+zurueck|schmoll|I’d nearly reached the ferry! I was going on holiday! I’d packed a biscuit!|
+zurueck|tee|Oh, very well. One more cup, and then I really must. Stay, I mean.|
+zurueck|zeig|You called? I felt it in my tail feathers. The left one’s very sensitive to that sort of thing.|
+leiter|zeig|A scale! All the way up. Splendid view, I expect. And now down again, please. Mind the last step.|
+leiter|lach|Eight steps and no handrail. That was very neatly climbed.|
+leiter|hops|Straight to the top in one go! I always stop halfway and pretend to admire the view.|
+hoch|schreck|Only dogs can hear that. Dogs and I. We’ve just exchanged a look.|
+hoch|zeig|Careful up there. The air is thin, and so are the strings.|
+hoch|lach|Charming. Somewhere, a window is thinking about its future.|
+leise|steh|Hush. That’s so soft, I can hear the sugar thinking.|
+leise|tee|Beautifully gentle. The sheep never even woke up. From them, that’s a standing ovation, lying down.|
+leise|zeig|Playing softly is much harder than playing loudly. And you’ve got it. I’m whispering this.|
+stups|steh|Yes, I’m real. No, you may not have me stuffed. It’s been suggested.|
+stups|steh|Ding-dong. Onno’s Tea Room. What can I not do for you today?|
+stups|steh|You have one new message. It says: play the piano. I wrote it myself.|
+stups|steh|I’ve already practised today. Standing. I’m getting rather good.|
+stups|steh|Hush. The sheep think I’m working.|
+stups|steh|If you’ve three wishes going, I’ll have tea, tea and a biscuit. Do keep the change.|
+stups2|klapper|I’ll count to three. After that, I shall have to ask someone what comes next.|
+stups2|wut|I’m warning you, I shall fluff myself up! It looks extremely menacing! From below!|
+stups2|schmoll|Other people stroke their pets. I’m not a pet. But I’d be open to a discussion.|
+stups2|zeig|All those lovely keys, and you’re pressing ME.|
+schnack|zeig|My grandfather was a weathercock. He always knew which way the wind blew, and never once did anything about it.|
+schnack|steh|A proper conversation here goes: “Moin.” “Moin.” Anything after that is considered a speech.|
+schnack|lach|Fish would make splendid pianists. They’ve got all the scales. They just never practise them.|
+schnack|tee|First sugar, then tea, then cream. If you stir it, nobody will say anything. For years.|
+schnack|steh|I play three instruments. They’re all the same triangle, but I approach it differently.|
+schnack|zeig|The sea goes out twice a day and comes back twice a day. And people say I can’t make up my mind.|
+schnack|lach|Berta the sheep has taken up the violin. The rest of the flock has taken up travelling.|
+schnack|steh|I took the bus once. Flying’s cheaper, but it was nice to let somebody else do the flapping.|
+schnack|tee|When you’ve had enough tea, you put the spoon in your cup. I’ve never seen it done. I’ve read about it.|
+schnack|zeig|The wind here always blows in your face. I’ve tried turning round. It goes round as well.|
+schnack|lach|My favourite key is F sharp major. Six sharps! It’s like a picnic with plenty of forks.|
+schnack|steh|My school report said: Singing, best appreciated from a distance. Sandwiches, outstanding.|
+schnack|zeig|Hold a shell to your ear and you’ll hear the sea. Hold a crab to your ear and you’ll hear me laughing.|
+schnack|tee|I read the tea leaves this morning. They said: more hot water.|
+zwischendurch|zeig|That black key over there has been looking at you. I’d press it. It’s only polite.|
+zwischendurch|lach|I was humming the one about the ducklings. Twelve of them have turned up. They’d like to discuss royalties.|
+zwischendurch|steh|I only came to see if you were still here. You are. Good. That’s all. Carry on.|
+zwischendurch|tee|Have you met the handpan? It’s an instrument like a flying saucer that has found inner peace.|
+zwischendurch|zeig|Put one loop on top of another, and you’re your own band. There’s nobody to argue with but you.|
+zwischendurch|steh|Outside there’s a gale. Inside there’s me. I’d call that a narrow win for indoors.|
+zwischendurch|hops|Just five minutes of piano! I won’t time it! I’ve no wrists, so I’ve no watch!|
+zwischendurch|schmoll|Nobody is scratching my head. I mention it only for the minutes.|
+kennich|zeig|Then you know the ending. Would you mind laughing in advance? It would help me with the timing.|
+kennich|lach|Of course you’ve heard it. It’s been in the family for years. We only use it on special occasions.|
+kennich|schmoll|I do have two others. You’ve heard the first, and I’ve forgotten the second.|
+witzende|steh|Take your time. It’s one of those that arrive later, like the bus.|
+witzende|tee|A sheep told me that one. Complaints should be addressed to the sea wall, second sheep from the left.|
+witzende|zeig|Laughter is good for you. It says so on my tea packet, just under “Store in a dry place”.|
+witzende|hops|Oh, that was good! I always laugh before I tell it. It saves time.|
+witzende|schmoll|That one brought the house down in Greetsiel. It was a small house. It was also very windy.|Greetsiel = a fishing village
+stern3|zeig|Three stars! You may choose between confetti and a biscuit. I ought to say that there’s no biscuit.|
+stern3|hops|Mother, look! Oh, she’s in Denmark. Never mind, I’ll shout. THREE STARS!|
+stern3|wink|I’ve recorded that. In my head. I’ll be playing it to myself all day, and I shan’t mind a bit.|
+stern2|hops|Two stars! I was listening so hard, I forgot to drink. That’s happened twice in my life.|
+stern2|tee|Nearly perfect. Like tea without the cream. There’s just one small cloud missing.|
+stern1|lach|One star. On this coast, with our clouds, that’s considered a clear night.|
+stern1|zeig|Take only the beginning. Even the sea wall started with one bucket of earth, and look at it now.|
+stern0|steh|The first attempt counts as warming up. It’s gull law. I’ve just passed it.|
+stern0|wink|Never mind the stars. One hardly ever sees them here, and people live perfectly happily.|
+start|zeig|Moin! I’ve polished the keys. Well, one of them. Do see if you can find it.|
+start|hops|Moin, moin! Oh dear. That was two. I’m becoming a chatterbox.|
+start|tee|There you are. The tea has been drawn, the curtains haven’t, and the piano is all yours.|
+start|lach|Moin! Have you laughed yet today? Click on me. I’ve prepared something. I can’t promise anything. But I’ve prepared it.|
+tanzen|tanz|Make way! One, two, three, and one, two, sheep!|
+tanzen|tanz|This is the traditional Sea Wall Dance. The tradition is not to roll off.|
+april|steh|Moin. Everything’s perfectly normal over here. What are you doing on the ceiling?|
+april|steh|The tea has gone straight to my head. I mean that literally. A happy first of April to you.|
+teezeit|tee|It’s three o’clock, and there are rules. Put everything down. If it’s a cup, you may keep hold of it.|
+teezeit|zeig|It’s gone three. Nothing gets done from here on. Things get poured.|
+teezeit|tee|Tea time! Three cups for you, three for me. If you’d rather not, that’s six for me.|
+teezeit|hops|Can you hear the kettle? It only knows the one note, and it’s still my favourite song.|
+geheim:disco|tanz|Who has put the lighthouse on disco? There are three trawlers going round in circles, and one is enjoying it!|
+geheim:disco|tanz|The harbour master has rung. He’d like to complain, and also to know the name of this song.|
+geheim:schafe|steh|Five. Six. Sev… One really shouldn’t count sheep in front of me. It’s extremely …|
+geheim:schafe|steh|You count, I’ll sleep. I feel we’ve each found our strengths.|
+geheim:sonne|zeig|Look at that. The sun’s put on sunglasses. It must finally have seen itself.|
+geheim:sonne|steh|I’ve known that sun for years, and it’s never once been cool before. It’s always been more of a warm person.|
+geheim:mond|steh|Shh. It’s on the night shift, and it’s fast asleep. Nightcap and all. I respect that enormously.|
+geheim:heringe|hops|It’s raining herring! I’ve waited my whole life for a forecast like this!|
+geheim:heringe|hops|They said scattered showers! They were far too modest to say of what!|
+geheim:post|zeig|A message in a bottle! “Stranded on a small island. It’s called Baltrum. It’s very nice. Don’t send help, send cake.”|
+geheim:post|zeig|A message in a bottle! “To whoever finds this: I’m afraid it isn’t for you. Kindly put it back.”|
+geheim:post|zeig|A message in a bottle! “Seeking lift to Heligoland. I had no boat, only this bottle, and I’ve just posted it.”|
+geheim:post|zeig|A message in a bottle, dated 1893! “Just popped out for milk. Back in five minutes.” Oh dear.|
+geheim:post|zeig|A message in a bottle! “We called to deliver your parcel, but you were out. We have left it with a seal.”|
+geheim:post|zeig|A message in a bottle! “To the gull who took my fish roll: I know who you are.” I can’t think who that might be.|
+geheim:post|zeig|A message in a bottle! It’s a bill. Let’s put it back before anyone notices.|
+geheim:post|zeig|A message in a bottle! “Please return the bottle.” That’s all it says. I do like a good clear letter.|
+geheim:uboot|schreck|You’ve startled the submarine! It’s gone under. Well. I suppose that’s what it’s for.|
+geheim:uboot|lach|They’ve dived without a word. That’s the navy for you. Lovely manners, very poor at goodbyes.|
+geheim:fenster|zeig|A visitor! Oh, it’s only Swantje. No, dear, the green thing on the floor is a carpet.|
+geheim:fenster|steh|She looks in every day. She doesn’t want anything. She just likes to know what we’re having.|
+geheim:moebel|schreck|You’ve made the furniture jump! Now it’ll want to do it in front of guests!|
+geheim:moebel|steh|Well, that’s one way to dust behind it. Grandmother used a broom, but she lacked imagination.|
+geheim:kluntje|steh|Counting them, are you? They’re all there. That crunching noise is the, ah, the floor.|
+geheim:kluntje|steh|There’s a small handling fee. One for me, the rest for you. I handled it very thoroughly.|
+geheim:seegang|stolper|Force ten! In the sitting room! Save the teacups! I’ll save the one I’m holding!|
+geheim:seegang|stolper|I feel seasick. I’m a gull. If this gets out, I’m finished.|
+geheim:wort:cafe|wut|C, A, F, E. A CAFÉ? In this house we drink TEA! I shall have to lie down. With tea.|
+geheim:wort:affe|schmoll|A, F, F, E. That’s German for monkey. I’m choosing to believe you meant someone else.|Affe = monkey
+geheim:wort:bach|verbeug|B flat, A, C, B. In German, that spells BACH. He used to sign his music with it. I call that confident.|German calls B flat “B”, and B “H”
+geheim:wort:schaf|lach|E flat, C, B, A, F. In German, that spells SCHAF: a sheep. Three of them outside have gone quite pink.|Es, C, H, A, F
+geheim:wort:dach|zeig|D, A, C, B. In German, that spells DACH: the roof. My favourite seat. One can aim so well from there.|German calls B “H”
+geheim:schwarz|steh|Only the black ones? The white keys have sent me a letter. It’s terribly polite, and it’s furious.|
+geheim:schwarz|steh|That sounds like a very expensive tea shop. The sort where nobody mentions the price. Do go on.|
+geheim:moin|wink|Moin. Somebody’s finally written to me. I shall treasure it.|
+geheim:moinmoin|steh|Moin moin? Goodness. You do go on, don’t you?|
+geheim:altschule|hops|Thirty extra lives! What am I to do with thirty? I haven’t finished the first!|
+geheim:altschule|hops|Up, up, down, down. That’s how I learnt to fly. The instructor got out after the second “down”.|
+geheim:watt|steh|Pardon? I can’t hear a thing. Have I got mud in my ears? It does happen here.|
+geheim:watt|steh|You may turn me up again. My only neighbour is a lighthouse, and he’s never said a word about it.|
+tipp:disco|zeig|The tall, stripy fellow out there is bored. Knocking three times is said to help.|
+tipp:schafe|steh|When I can’t sleep, I count whatever’s grazing outside. I’ve never made it past seven.|
+tipp:sonne|steh|Do look up. There’s somebody up there who’s been waiting for years to be nudged.|
+tipp:heringe|steh|Clouds are only sponges with ambition. Give one a good few squeezes.|
+tipp:post|steh|Keep an eye on the sea. Now and then, it brings the post.|
+tipp:uboot|steh|At sea, one doesn’t always see the whole ship. Wait a little, and look closely.|
+tipp:fenster|steh|There’s a draught in the Tea Room. Try tapping on the glass. Somebody may be in. Or out.|
+tipp:moebel|steh|Furniture has feelings. Nudge a piece in the Tea Room. And again. And again. And once more.|
+tipp:kluntje|steh|Do count your Kluntjes now and then. With your finger, one at a time. One can’t be too careful.|
+tipp:seegang|steh|The little picture at the very top left is seaworthy. Press it firmly, five times.|
+tipp:wort|steh|Keys have letters, and some of them spell things. One is a place with cake. And, I regret to say, no tea.|
+tipp:schwarz|steh|Leave the white keys completely alone for a while. A longer while than that.|
+tipp:moin|steh|The computer has keys, too. Do type me a line. The local greeting would do nicely.|
+tipp:altschule|steh|Somebody’s dad may remember this one: up, up, down, down, left, right, left, right, B, A.|
+tipp:watt|steh|Turn me down. Further. Until there’s nothing left of me at all. I shan’t take it personally.|
+schnack|zeig|There are secrets hidden in here. I’m not at liberty to say where. I’m barely at liberty to say there.|
+automat|hops|An arcade machine! At last, something sensible in this house. One go. Or nine. I’ve cleared my afternoon.|
+automat|zeig|It doesn’t take coins, it takes time. I’d stand it by the stove. It looks the sort that feels the cold.|
+luftschaf|zeig|That sheep had booked a holiday. One way, it seems.|
+luftschaf|lach|There’s such a thing as a parachute. But nobody likes to interfere.|
+luftschaf|steh|That one often lands here. Usually on Hinnerk’s tractor. Hinnerk has put down a cushion.|
+luftschaf|tee|Air traffic control here. One sheep, arrived. Slightly ahead of schedule.|
+ballon|lach|Bang. Not the longest of farewells, but it was heartfelt.|
+ballon|schmoll|I could have hit that myself. With the beak. Backwards. I just don’t like to show off.|
+ballon|steh|What goes up must come down. Round here, it generally comes down on Hinnerk.|
+ballon|zeig|You’ll be picking that up, I trust. I’d help, but I’m decorative.|
+# ---- Shop, wardrobe, tea room and more ----
+schnack|zeig|I did once consider migrating. I got as far as the timetable.|
+schnack|steh|I’ve a pen friend on Heligoland. I also deliver the letters, so I know what’s in them. I still act surprised.|
+schnack|tee|My diary. Monday: wind. Tuesday: wind. Wednesday: fish roll! Thursday: some unpleasantness regarding Wednesday.|
+schnack|steh|Between ourselves, I can’t read music. I simply nod at the nice bits. It’s got me into three orchestras.|
+schnack|zeig|The black keys always stand in twos and threes. Not one is ever left on its own. I think that’s rather decent.|
+schnack|tee|Beethoven is said to have counted sixty beans into every cup of coffee. With tea, he’d have had time for a Tenth.|He wrote nine symphonies
+schnack|lach|Mozart’s pet starling whistled his music with one wrong note. A gull would have been more thorough.|
+schnack|steh|A concert grand has over two hundred strings. If any should be missing, I was nowhere near it.|
+schnack|wink|Nobody lives in the lighthouse now. The lamp lights itself. I still fly over and say good night. It seems only fair.|
+schnack|verbeug|A seal once applauded me. I’m aware that they applaud everything. I’ve chosen not to look into it.|
+schnack|zeig|The sign at the harbour says: Do not feed the gulls. It says nothing whatever about gulls helping themselves.|
+schnack|lach|My cousin in Hamburg eats sushi now. It’s a fish roll without the roll, and he’s too polite to mention it.|
+schnack|steh|What do we do here of an evening? Much the same as in the morning, but with a lamp.|
+schnack|hops|I’ve written a song! It has one note. I’m saving the second for the encore.|
+schnack|steh|The church tower at Suurhusen leans more than the one in Pisa. We don’t like to make a fuss. I only mention it daily.|
+schnack|tee|People here drink three hundred litres of tea a year. Each. If you can’t manage yours, I’m free most days.|
+schnack|steh|A half rest sits on its line like a hat. A whole rest hangs underneath like a bat. So do I, depending on lunch.|
+schnack|zeig|That sheep’s been staring at me for an hour. It’s either an admirer or asleep. With sheep, the difference is slight.|
+schnack|steh|The crab and the lugworm fell out over who owned the mudflats. Then the tide came in. It’s been very quiet since.|
+schnack|tee|Do go on, I’m listening. With one ear. The other one’s minding the kettle. It worries.|
+schnack|steh|Wat mutt, dat mutt. We say it when mending sea walls, washing up, and accepting a third slice of cake.|Wat mutt, dat mutt = What must be, must be
+schnack|verbeug|I once sang for the lugworms. They have no ears. I’ve never had such an attentive house.|
+schnack|tanz|A waltz has three beats, and I’ve two legs. One of us has been badly planned.|
+schnack|schmoll|The choir found me a place right by the door. On the far side of it.|
+schnack|steh|A metronome says the same thing all day long, and it’s always right. I’ve an aunt like that. We write.|
+schnack|zeig|Pianoforte means “soft-loud”. It’s the only instrument named like one of our weather forecasts.|
+schnack|tee|If you’re ever sad, play something sad. It sounds the wrong way round, but it works. I’ll bring the tea.|
+schnack|wink|I fell asleep in a beach chair once. When I woke, there was a married couple in it. We still send cards.|
+schnack|verbeug|My greatest triumph was at Greetsiel harbour. The whole quay rose and shouted! “My sandwich!”, mostly.|
+schnack|lach|There are hardly any gulls inland. I looked into it. Nobody there ever drops a prawn.|
+start|tee|Ah, it’s only you. Good. I thought we had visitors, and I’d have had to find the other cup.|
+start|wink|Moin! I’ve kept your seat. Two sheep and a gentleman from Emden wanted it. There was very nearly a scene.|
+start|steh|Moin. Do come in, then you can look out. That’s the main attraction here. There’s also a piano.|
+start|steh|Moin. This is my cheerful face. Look closely. No, closer. There.|
+start|lach|Moin! I was just telling the sheep about you. All good things. They’ve asked for references.|
+start|verbeug|Moin! I’ve prepared a few words of welcome. Those were them.|
+start|zeig|Moin! Have you brought all ten fingers? Then we’re complete, and may begin.|
+start|hops|You’re here! Lights on, sound on, gull on! … The gull takes a moment.|
+start|tee|Moin! How are you? You needn’t say. You can play it instead. I understand both.|
+start|zeig|Moin! One of these keys has to go first today. I’d suggest a white one. The black ones like to be asked.|
+start|verbeug|Attention on deck! Everyone stand up straight! … That’s me. I’m everyone.|
+start|wink|Moin! Budge up a little. I don’t need much room. A hand’s breadth, and somewhere to put the biscuits.|
+start|lach|Moin! I was just about to start singing. You’ve no idea what you’ve saved these people from.|
+start|steh|Moin. I’ve given the silence a good airing. You may now put something in it.|
+start|tee|Moin! You do the music, I’ll do the tea. That way, everybody has a proper job.|
+zwischendurch|zeig|Hold a key until it’s faded away completely. I’ll hold my breath until then. So not the organ, please.|
+zwischendurch|steh|Can’t think how to begin? Start with the ending. Detective stories do it, and nobody complains.|
+zwischendurch|zeig|Try the black keys only. It sounds at once as though you’d been planning it for weeks.|
+zwischendurch|schmoll|I’m not saying anything. I’d just like it to be noticed how well I’m not saying it.|
+zwischendurch|tee|I tried counting sheep last night. I never got past Berta. She wanted to know what it was for.|
+zwischendurch|zeig|Wrong key? The right one usually lives next door. Do ring. They’re expecting you.|
+zwischendurch|lach|You play three notes, and I have them in my head all day. There’s plenty of room. Do play a few more.|
+zwischendurch|tee|Do you need a break? I can recommend several. I’ve tested them all personally, some of them twice.|
+zwischendurch|steh|You’re very good to say nothing with. It’s the highest compliment we have. I don’t hand it out.|
+zwischendurch|zeig|Let the left hand have the tune for once. It’ll be so pleased. Nobody ever asks it anything.|
+zwischendurch|wink|Do drop in on the lowest C sharp some time. It has such a lovely voice, and hardly any visitors.|
+zwischendurch|hops|Hum something, then look for it on the keys. If you can’t find it, congratulations: you’ve composed something.|
+zwischendurch|tee|I’m only standing so straight because the cup’s so full. It has nothing to do with character.|
+zwischendurch|schreck|This is my surprised face. I’ve been rehearsing it. All it needs now is something from you.|
+zwischendurch|steh|Is this still the rest, or has the performance begun? I’d just like to clap in the right place.|
+stern3|steh|Don’t click on just yet. I’d like to stand here a moment and think how lovely that was.|
+stern3|zeig|Remember what that felt like. It wasn’t luck. I’ve met luck, and it plays nothing like that.|
+stern3|hops|I must tell someone at once! BERTA! … BERTAAA! … She’s looked up. She’s thrilled. She’s eating again.|
+stern3|verbeug|If anyone asks who taught you that, it was me. If nobody asks, do mention it anyway.|
+stern3|schmoll|I’d prepared three objections, and now I can’t use any of them. Most inconsiderate. It was beautiful.|
+stern3|tanz|All three! That’s every star I’ve got. For a fourth, we’d need planning permission.|
+stern3|wink|One doesn’t like to say “magnificent” out loud. So I’ve written it down, and I’m pointing at it.|
+stern3|tee|My biscuit fell in my tea, and I didn’t notice until the last note. Nobody’s ever done that to me before.|
+stern1|zeig|Sailors have found their way home by a single star. Steady as she goes, and once more.|
+stern1|tee|The first time, every song’s a stranger. By the third time, you’re on first-name terms.|
+stern1|steh|It was the tricky bit that started it. I saw the whole thing. Do have a quiet word with it on its own.|
+stern1|wink|That was low tide. High tide comes next. It’s been doing that for ages. There’s a timetable.|
+stern1|lach|Some lovely bits in there already. The others are still looking for their shoes.|
+stern1|tee|I kept count: a great many right notes. The others we’ll discuss over tea. Or, better, not at all.|
+stups|steh|That was my “on” switch. They never fitted an “off”. There was a meeting about it.|
+stups|wink|Who’s prodding me? Oh, it’s you. That’s different. Carry on.|
+stups|steh|One prod means hello. Two prods also mean hello. It isn’t a very good system, but it’s friendly.|
+stups|hops|And a prod back! Did you feel it? No? There seems to be a pane of glass in the way.|
+stups|schmoll|I was about to have a thought. It’s gone. It looked like a good one, from behind.|
+stups|zeig|Are you looking for the volume? So are the sheep. They’ve been looking for years.|
+stups|steh|In case of emergency, press gull. Being bored counts.|
+stups|lach|A hit! You’ve won a crumb. There was a biscuit attached to it until quite recently.|
+tanzen|tanz|I learnt this step from a crab. That’s why it never gets anywhere.|
+tanzen|tanz|And now, the pirouette! … That was it. One has to be quick.|
+tanzen|tanz|One leads, the other follows. I do both, and I still tread on my own feet.|
+tanzen|tanz|I was only trying to walk to the biscuits. The rest is crosswind.|
+lektion|lach|I’ve been secretly learning along. Please don’t tell anyone. I’m supposed to be the expert.|
+lektion|hops|Done, and it’s yours for good! It’s like riding a bicycle, only without the headwind.|
+lektion|steh|There’s something you can do now that you couldn’t do before. Take a moment. I’ll fetch the biscuits.|
+lektion|tanz|That’s settled in nicely! Now go and play about with it. That’s what it’s for.|
+laden|wink|Moin! Looking costs nothing. It’s what I do in here all day.|
+laden|tee|The currency is Kluntjes. I’m the only shopkeeper I know who dissolves his takings in tea.|Kluntjes = lumps of rock sugar
+laden|steh|May I help you? No? That’s a relief. I’ve no idea where anything is.|
+laden|zeig|I chose everything here myself. That is, the nice things. Berta ordered the rest.|
+laden|lach|I try everything on after closing time. There’s a waistcoat in here that knows too much.|
+laden|steh|I’m the salesman, the customer and the window dummy. It keeps the staff meetings short.|
+laden|hops|A visitor! Quickly, everyone to their places! … Ah. I’m everyone.|
+laden|verbeug|Welcome to the leading outfitter in its field. It’s a small field. There’s a sheep in it.|
+laden|zeig|I like to rearrange the shop at night. It’s very peaceful. In the morning, I can’t find the door.|
+laden|steh|Expert advice is free of charge. It’s also free of expertise.|
+laden|tanz|Can you hear the shop music? No? Nor can I. I’m dancing to the idea of it.|
+laden|tee|Take your time. Nothing here runs away, nothing goes off, and I’m only on my first cup.|
+kauf|verbeug|An excellent choice. I’d have said that about any of them, but I’d have meant it less.|
+kauf|tanz|It’s mine! That is, it’s yours. But I get to stand next to it.|
+kauf|steh|The receipt? I’ve eaten it. It seemed the tidiest solution.|
+kauf|hops|And all of it earned by playing! With my singing, we couldn’t have afforded a button.|
+kauf|tee|Ker-ching! That was the till. I do the noise myself. The till is a biscuit tin.|
+kauf|lach|I’d have wrapped it for you. But then I’d only have had to unwrap it again and act surprised.|
+kauf|zeig|I must show this to the sheep. They’ve been wearing the same thing for years.|
+kauf|steh|Not bad. I’m aware of how that sounds. I’m quite giddy, really.|
+kauf|schreck|So many Kluntjes at once! I’ll just hold on to the counter for a moment.|
+kauf|wink|Thank you kindly. There’s no need to hurry back. It’ll all still be here, and so shall I.|
+kauf|hops|What a beauty! I’ll guard it like my own fish roll. Better, in fact. The fish roll’s gone.|
+kauf|lach|Sugar gone, splendour in its place. It’s better for the teeth. Yours, that is. I haven’t any.|
+arm|tee|There isn’t quite enough sugar in the tin yet. No hurry. It’s never once gone off.|
+arm|zeig|The purse says “not today”. The piano says “oh, hello”. I know which I’d rather talk to.|
+arm|lach|Kluntjes don’t grow on trees. Mind you, we’ve hardly any trees here, so nobody’s been able to check.|
+arm|wink|A few Kluntjes short? I’m a few feathers short myself. One carries on.|
+arm|steh|I’d put it on the slate, but I’ve eaten the chalk. It was a misunderstanding.|
+arm|hops|The fifth time through the same song, I get stingy. Play me something new and I’m putty!|
+arm|zeig|Every great band once played for a sandwich. Here, one gets sugar. I’ve already had the sandwich.|
+arm|lach|Nearly! I’ve always been fond of “nearly”. I’ve nearly been to Norway.|
+arm|tee|My method for saving up: stand very still, drink tea, and listen to you play. I’ve begun.|
+arm|tanz|Then we’ll be buskers! You play, I’ll dance, and we ask people not to look at my feet.|
+anprobe|zeig|Good from the front, good from the side. For the view from above, I’d have to ask the other gulls.|
+anprobe|verbeug|Thank you. You may applaud now. You’re standing in for quite a large audience.|
+anprobe|tanz|One twirl! And another! Now I’m dizzy. But I’m dizzy in style.|
+anprobe|steh|Do they have this in my size? Oh. This IS my size. How very reassuring.|
+anprobe|lach|My own mother wouldn’t know me in this. In fairness, she’s always had trouble.|
+anprobe|schreck|Who’s that distinguished gull in the glass? … Ah. We’ve met.|
+anprobe|steh|Can one fly in it? Can one land in it? Those are two quite separate questions.|
+anprobe|zeig|Tight here, loose there, flaps in the wind. It’s like having a second me.|
+anprobe|hops|I could go on tour in this! First stop, Leer. It’s a town. It’s also the German for “empty”. We’ll see.|
+anprobe|tee|You try getting dressed with wings. After an hour, it’s on. After two, it’s the right way round.|
+anprobe|wink|The sheep are staring. It may be admiration. It may also be that I’m standing in front of the grass.|
+anprobe|schmoll|Please don’t say anything. … Well, say something. Something nice.|
+moebel|zeig|There it stays. Until you want it somewhere else. Then that’s where it stays.|
+moebel|tee|All that’s missing is someone to bring the tea. I’m not looking at anyone. I’m looking near someone.|
+moebel|hops|It’s getting rather lovely in here. Soon I’ll have to start wiping my feet. Both of them.|
+moebel|steh|I’d have lent a wing, but you had everything so well in hand. I supervised with my eyes shut.|
+moebel|lach|Put together without instructions, and only three screws left over. They’re always so generous with those.|
+moebel|steh|The secret of a well-arranged room: one must be able to reach the teapot. The rest is taste.|
+moebel|tanz|It fits! And there’s still room to dance. I’m only measuring. This is how I measure.|
+moebel|verbeug|Welcome to my humble home. I shall have to stop saying “humble”. I’d only just got the hang of it.|
+moebel|wink|Moin, new arrival! House rules: tea’s at three, and the only one who wobbles here is me.|
+moebel|schreck|Stop, that’s where I stand! … Oh, leave it. It looks better there than I ever did.|
+truhe|steh|The lid’s shut. Should you hear knocking in the night, be firm with it.|
+truhe|zeig|That chest is like the mudflats. Sooner or later, everything turns up again, only damper.|
+truhe|tee|At last, some space! I’m going to put nothing there. I’ve always wanted a nothing.|
+truhe|wink|Goodbye, dear thing! It’s not for ever. It’s only until we can’t remember why we did it.|
+truhe|lach|How much does it hold? I got in once to find out. A great deal, and one gull.|
+umzug|hops|A new neighbourhood! Is there tea here? Never mind. I travel with my own.|
+umzug|wink|Moin, neighbours! I’m very quiet. The piano will introduce itself.|
+umzug|zeig|I packed a single box, and nobody could lift it. It was a mystery, until they asked me to get out.|
+umzug|tee|I’ll stay. At least until the pot’s empty. It’s a very large pot.|
+umzug|tanz|A new stage, the same band! You on keys, me on saucer.|
+umzug|steh|Where are we? It doesn’t matter. The wind will find us. It always asks around.|
+nackt|lach|Onno, unplugged. Just the gull. No special effects.|
+nackt|steh|There’s a draught. I’m not complaining. The sheep have wool, and I have a stiff upper beak.|
+nackt|wink|This is how I hatched! Smaller, of course, and with fewer opinions. Not many fewer.|
+nackt|schreck|Don’t look! And tell the seals to turn round! All of them! I can see you, Robbert!|
+nackt|schmoll|All of it? I’d only just got used to being this good-looking. I shall have to fall back on charm.|
+tageskiste|hops|Ping! You earned that all by yourself. I merely stood nearby, very supportively.|
+tageskiste|tee|Kluntjes! They’re not for the tea. Well, one is. No, none. … One.|
+tageskiste|tanz|Your fee! Anyone who’s paid for playing is a professional. Congratulations, colleague.|
+tageskiste|zeig|Freshly earned! I’d put them away. The kettle’s on, and I’m not made of stone.|
+tageskiste|lach|They gave me Kluntjes for my last concert, too. I was to take them and stop.|
+tageskiste|steh|Kluntje by Kluntje. That’s how they built the sea wall. Not out of sugar. They tried, and then it rained.|
+tageskiste|verbeug|After a concert, one usually gets flowers. We did have flowers. Then we had sheep.|
+tageskiste|wink|All for you! I keep back three per cent, payable in fish rolls. I’m rather proud of the small print.|
+tageskiste|hops|Lid off! … No biscuits. But Kluntjes! I’ll allow it.|
+tageskiste|tee|A whole tin, just for you! I only had a quick sniff. From the inside.|
+tageskiste|zeig|I filled it personally. If any are missing, it was the wind. The wind has a very sweet tooth.|
+tageskiste|lach|Anyone who’s practised may dip into the tin. I never may. Nobody will say why. There’s a list.|
+tageskiste|schreck|Goodness, there’s something in it! And I went over it so thoroughly last night, too.|
+tageskiste|wink|You play a little, the tin does the rest. It isn’t in any hurry. It’s a tin.|
+witzpaket|verbeug|Fresh stock! Each one individually wrapped, in case of accidents.|
+witzpaket|zeig|Mind how you open it. Some of these are so dry, they need a glass of water.|
+witzpaket|tee|Best before 1974. Don’t worry. They weren’t any better in 1973.|
+witzpaket|hops|New material at last! The sheep had started joining in with the old ones.|
+witzpaket|verbeug|My finest work! I polished one of them for three winters. There’s hardly any of it left.|
+witzpaket|tanz|These have made me famous on three islands! On two of them, I’m even allowed to land again.|
+witzpaket|zeig|When Grandfather told this sort, the whole sea wall shook! There was a gale, admittedly. But it shook in time.|
+witzpaket|lach|I’ve proofread every one of them. Two of them, I even understood.|
+witzpaket|steh|No returns, I’m afraid. I’ve already laughed at them. They’re second-hand.|
+neueszimmer|hops|A whole room! Listen to that echo. Moin! … It said moin. What a polite room.|
+neueszimmer|zeig|The sofa goes here. Or a second sofa. Or we could simply have two sofas.|
+neueszimmer|tanz|A new room! I’ll move in at once. I have moved in. It was very easy.|
+neueszimmer|schmoll|We now owe money to a seal. I don’t think Mother need hear about this.|
+neueszimmer|wink|So much space! One could put a piano in here. I only mention it.|
+abbezahlt|tanz|All paid off! It’s ours now, every plank. Even the spider, though she sees it differently.|
+abbezahlt|hops|Out of debt! Robbert wept. I think it was joy. He may just have been wet.|
+abbezahlt|verbeug|Not a single Kluntje owing. So this is what it feels like to be respectable. It’s slightly itchy.|
+abbezahlt|lach|Paid is paid! Robbert is waving at us again. With the flipper he doesn’t count with.|

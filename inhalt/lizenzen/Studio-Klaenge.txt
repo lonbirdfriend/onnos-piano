@@ -1,0 +1,450 @@
+Studio-Klänge: woher die Fundstücke kommen
+Paket 14 „Fundstücke“, Klänge in studio/klaenge/fundstuecke, Muster in studio/14-fundstuecke.txt. Geprüft am 24.12.2026.
+
+Alle Klangdateien stehen unter CC0 1.0 (gemeinfrei, Weitergabe erlaubt, Namensnennung freiwillig):
+https://creativecommons.org/publicdomain/zero/1.0/
+Die Schlagzeugmuster stehen unter CC BY 4.0 (Namensnennung Pflicht, diese Datei bitte immer mitgeben):
+https://creativecommons.org/licenses/by/4.0/
+
+Geändert an allen Klängen: einkanalig, 44,1 kHz, 16 Bit, Anfang und Ende geschnitten, geblendet, Lautheit angeglichen, Spitze höchstens rund -3 dBFS.
+Im Paket sind sie für Onnos Klavier verkleinert: als Ogg Vorbis oder FLAC statt WAV.
+Je nach Klang außerdem: Rauschen gemindert, tiefe Störgeräusche gefiltert, auf C gestimmt, umgedreht oder mehrere Aufnahmen übereinandergelegt.
+Keiner der genannten Urheber hat dieses Programm geprüft oder empfohlen.
+
+
+1. Groove MIDI Dataset (Muster, CC BY 4.0)
+Urheber: Google LLC; Jon Gillick, Adam Roberts, Jesse Engel, Douglas Eck, David Bamman: „Learning to Groove with Inverse Sequence Transformations“, ICML 2019
+Adresse: https://magenta.tensorflow.org/datasets/groove
+Geändert: ein oder zwei Takte ausgewählt, auf Sechzehntel gerundet, Anschlagstärken in drei Stufen, Trommeln auf die Klänge im Programm umgelegt, bei Perkussion nur einzelne Trommeln übernommen
+Daraus alle Bausteine beat, perk und fill in 14-fundstuecke.txt:
+  Großstadt-Afro = drummer8/session2/17_afrobeat_85_beat_4-4.mid, Takt 4 bis 5
+  Afro im Schritt = drummer8/session1/16_afrobeat_90_beat_4-4.mid, Takt 6 bis 7
+  Disco, Doppeltritt = drummer8/session2/27_dance-disco_137_beat_4-4.mid, Takt 21 bis 22
+  Bahnhofs-Disco = drummer1/session3/7_dance-disco_120_beat_4-4.mid, Takt 14 bis 15
+  Keller-Breakbeat = drummer1/session1/81_dance-breakbeat_170_beat_4-4.mid, Takt 13 bis 14
+  Funk mit Luft = drummer8/session1/8_funk_96_beat_4-4.mid, Takt 27 bis 28
+  Hibbel-Funk = drummer8/eval_session/5_funk-groove5_84_beat_4-4.mid, Takt 2 bis 3
+  Nicken erlaubt = drummer8/eval_session/6_hiphop-groove6_87_beat_4-4.mid, Takt 5 bis 6
+  Gehsteigkante = drummer8/session1/4_hiphop_90_beat_4-4.mid, Takt 10 bis 11
+  Hüfte sagt ja = drummer1/session1/79_latin-reggaeton_90_beat_4-4.mid, Takt 7 bis 8
+  Trommelzug = drummer5/session1/11_latin-brazilian-sambareggae_96_beat_4-4.mid, Takt 17 bis 18
+  Umzug um halb drei = drummer5/session2/6_neworleans-secondline_99_beat_4-4.mid, Takt 39 bis 40
+  Pop ohne Gedöns = drummer8/eval_session/7_pop-groove7_138_beat_4-4.mid, Takt 9 bis 10
+  Punk im Vorgarten = drummer1/session2/35_punk_128_beat_4-4.mid, Takt 30 bis 31
+  Stadion, leere Ränge = drummer8/eval_session/8_rock-groove8_65_beat_4-4.mid, Takt 11 bis 12
+  Samtpfoten-Soul = drummer8/eval_session/3_soul-groove3_86_beat_4-4.mid, Takt 14 bis 15
+  Klappstuhl-Country = drummer1/session2/10_country_114_beat_4-4.mid, Takt 6 bis 7
+  Rand-Geplauder = drummer1/session2/161_afrocuban-rhumba_110_beat_4-4.mid, Takt 7 bis 8
+  Conga-Gespräch = drummer8/session1/27_latin_122_beat_4-4.mid, Takt 4 bis 5
+  Drei Congas im Zug = drummer5/session1/11_latin-brazilian-sambareggae_96_beat_4-4.mid, Takt 17 bis 18
+  Glockenrand = drummer1/session1/183_afrocuban_105_beat_4-4.mid, Takt 26 bis 27
+  Besenkammer = drummer8/session2/42_highlife_126_beat_4-4.mid, Takt 5 bis 6
+  Snare mit Anhang = drummer1/session2/14_country_114_fill_4-4.mid, Takt 1
+  Faust auf Fell = drummer1/session2/98_funk-rock_92_fill_4-4.mid, Takt 1
+  Treppensturz = drummer1/session2/107_funk-rock_92_fill_4-4.mid, Takt 1
+  Aufstampfen = drummer1/session2/97_funk-rock_92_fill_4-4.mid, Takt 1
+  Samba-Stolperer = drummer1/session1/30_latin-samba_116_fill_4-4.mid, Takt 1
+  Alles auf einmal = drummer1/session1/99_neworleans-funk_84_fill_4-4.mid, Takt 1
+  Drei letzte Worte = drummer1/session2/20_country_114_fill_4-4.mid, Takt 1
+  Höfliches Ende = drummer7/session3/15_pop-soft_83_fill_4-4.mid, Takt 1
+
+
+2. Versilian Community Sample Library, VCSL (CC0 1.0)
+Urheber: Versilian Studios LLC (Sam Gossner) und Mitwirkende
+Adresse: https://github.com/sgossner/VCSL
+  klatscher-reihe.wav  <-  Claps / Clap_rr1-4
+  klatscher-einer.wav  <-  Claps / SoloClap_vl4
+  rassel.wav  <-  Shaker_Large / LShaker_Shake1D_rr2_Mid
+  perlen.wav  <-  Cabasa / Cabasa1_Rub_v2_rr1_Mid
+  schellenring.wav  <-  Tambourine_1 / Tamb1_Hit_v2_rr1_Mid
+  schellenwirbel.wav  <-  Tambourine_2 / Tamb2_Roll_v2_rr1_Mid
+  schlitten.wav  <-  Sleigh_Bells / Sleighbells_Hit_rr1_Mid
+  glocke-tief.wav  <-  Agogo_Bells / Agogo_Low_v2_rr1_Mid
+  holzklotz.wav  <-  Woodblock / wood_click_ff
+  ratsche-lang.wav  <-  Guiro / Guiro_Slow_rr2_Mid
+  klapperer.wav  <-  Legacy / vibraslap_rr1
+  knarre.wav  <-  Ratchet / Ratchet1_Fast_rr1_Mid
+  schlitz.wav  <-  Slit_Drum / LogDrumHi_MedM_v3_rr1_Sum
+  kiste.wav  <-  Cajon / Cajon_hit1_fff_rr1
+  amboss.wav  <-  Anvil / Anvil_Hit1_v3_rr1_Mid
+  bremstrommel.wav  <-  Brake_Drum / BrakeDrum1_Hammer_v3_rr1_Mid
+  knall-becken.wav  <-  Clash_Cymbals_1 / cymbal_crash1_ff2
+  gong.wav  <-  Gong_1 / gong_f
+  becken-rueck-takt.wav  <-  Suspended_Cymbal_1 / susCymb1_hit_fff1
+  becken-rueck-halb.wav  <-  Clash_Cymbals_1 / cymbal_crash1_ff2
+  becken-schwell.wav  <-  Suspended_Cymbal_1 / susCymb1_cresc_2s
+  gong-rueck.wav  <-  Gong_1 / gong_f
+  tempelglocke.wav  <-  Hand_Bells_Nepalese / HB_1
+  zither-rauf.wav  <-  Gliss / Gliss_Up_Med_ff_1
+  zither-runter.wav  <-  Gliss / Gliss_Dwn_Med_ff_1
+  windspiel.wav  <-  Legacy / windchimes_desc1
+  brandung.wav  <-  Ocean_Drum / OceanDrum_Sus_2_Mid
+  trillerpfeife.wav  <-  Ball_Whistle / Main_BallWhistle_Short-001
+  heuler.wav  <-  Siren / Main_SirenWhistle-005
+  bimmelbahn.wav  <-  Train_Whistle_Toy / Main_TrainLow_Double-001
+  brummrohr.wav  <-  Didgeridoo / Didgeridoo1_BarkDown2_Main
+
+
+3. VSCO 2 Community Edition (CC0 1.0)
+Urheber: Versilian Studios LLC (Sam Gossner) und Mitwirkende
+Adresse: https://github.com/sgossner/VSCO-2-CE
+  blaeserstoss.wav  <-  C3, D#3, G3, D4
+  blaeser-dick.wav  <-  C3, D#3, G3, D4; A#1, A#2, D3
+  blaeser-sturz.wav  <-  C3, D#3, G3, D4; A#1, A#2, D3
+  glitzer-rauf.wav  <-  glock_fx_up_pentatonic_med_01
+  posaune.wav  <-  A#0, A#1
+
+
+4. Klänge aus Sonic Pi (CC0 1.0)
+Adresse: https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+Urheber (Namen bei freesound.org, Lizenz jedes Klangs dort einzeln geprüft): AlaskaRobotics, ani_music, BStateham, Dolfeus, DWSD, EcoDTR, hullum, kaligari, looppool, menegass, Peram, Snapper4298, SoundCollectah, Sub-d, veezay, Zott820
+  kick-wumms.wav  <-  bd_boom, https://freesound.org/people/Snapper4298/sounds/157245
+  kick-fest.wav  <-  bd_tek, https://freesound.org/people/DWSD/sounds/171104
+  snare-peitsche.wav  <-  sn_dolf, https://freesound.org/people/Dolfeus/sounds/57534
+  snare-ehrlich.wav  <-  drum_snare_hard, https://freesound.org/people/menegass/sounds/100058
+  snare-schredder.wav  <-  elec_filt_snare, https://freesound.org/people/looppool/sounds/13141
+  snare-fett.wav  <-  drum_snare_hard, https://freesound.org/people/menegass/sounds/100058
+  schnipser.wav  <-  perc_snap, https://freesound.org/people/SoundCollectah/sounds/109400
+  schnipser-zwei.wav  <-  perc_snap2, https://freesound.org/people/Peram/sounds/158615
+  platsch.wav  <-  drum_splash_hard, https://freesound.org/people/menegass/sounds/100060
+  platsch-rueck.wav  <-  drum_splash_hard, https://freesound.org/people/menegass/sounds/100060
+  gitarre-quint.wav  <-  guit_e_fifths, https://freesound.org/people/Sub-d/sounds/46990
+  gitarre-traum.wav  <-  guit_em9, https://freesound.org/people/Sub-d/sounds/46992
+  gitarre-glocke.wav  <-  guit_harmonics, https://freesound.org/people/BStateham/sounds/141524
+  wackelbass.wav  <-  bass_drop_c, https://freesound.org/people/ani_music/sounds/165320
+  grobian.wav  <-  bass_hard_c, https://freesound.org/people/ani_music/sounds/165309
+  bassmund.wav  <-  bass_voxy_hit_c, https://freesound.org/people/ani_music/sounds/165327
+  glastropfen.wav  <-  perc_bell, https://freesound.org/people/AlaskaRobotics/sounds/221515
+  wusch.wav  <-  perc_swoosh, https://freesound.org/people/hullum/sounds/415580
+  wusch-dunkel.wav  <-  ambi_dark_woosh, https://freesound.org/people/EcoDTR/sounds/27281
+  glasflaeche.wav  <-  ambi_glass_rub, https://freesound.org/people/ani_music/sounds/198403
+  spukflur.wav  <-  ambi_haunted_hum, https://freesound.org/people/kaligari/sounds/35392
+  knistern.wav  <-  vinyl_hiss, https://freesound.org/people/veezay/sounds/130393
+  roboter.wav  <-  glitch_robot1, https://freesound.org/people/hullum/sounds/415557
+  kasse.wav  <-  perc_till, https://freesound.org/people/Zott820/sounds/209578
+
+
+5. Stargate Sample Pack, Teil „Fugue State Audio“ (CC0 1.0)
+Urheber: Kevin B., Fugue State Audio
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  kick-haus.wav  <-  drums/kicks/x0xproc1-kick
+  kick-wut.wav  <-  drums/kicks/distkit-kick
+  kick-rund.wav  <-  drums/kicks/synthkit-kick
+  bass-schub.wav  <-  drums/kicks/sdbkit-sub-a
+  snare-karton.wav  <-  drums/snares/sdbkit-snare
+  snare-gummi.wav  <-  drums/snares/x0xproc1-snare
+  snare-fett.wav  <-  drums/claps/x0xproc1-clap
+  klatscher-strom.wav  <-  drums/claps/sdbkit-clap
+  klatscher-saal.wav  <-  drums/claps/x0xproc2-clap
+  kuhglocke.wav  <-  drums/percussion/x0xproc2-cowbell
+  zisch.wav  <-  drums/cymbals/x0xproc2-cymbal
+  gitarre-pfeift.wav  <-  guitar-fx/a-harm
+  gitarre-sturz.wav  <-  guitar-fx/a-dive1
+  saitenkratzer.wav  <-  guitar-fx/stringscrape
+  donner.wav  <-  found-sounds/thunder
+  muenzen.wav  <-  found-sounds/coinshake2
+
+
+6. Stargate Sample Pack, Teil „Karoryfer Samples“ (CC0 1.0)
+Urheber: Karoryfer Samples
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  kick-holzfuss.wav  <-  kicks/kick_Szpaderski_24_open
+  kick-riese.wav  <-  percussion/medieval_drum_24
+  snare-blech.wav  <-  snares/snare_12x5
+  rahmentrommel.wav  <-  percussion/frame_drum_16
+  knochen.wav  <-  percussion/bones_up
+  kette.wav  <-  percussion/chain_drop
+
+
+7. Stargate Sample Pack, Teil „Stargate DAW“ (CC0 1.0)
+Urheber: Stargate-DAW-Team
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  kick-keller.wav  <-  kick-2-B.wav
+
+
+8. FreePats, World Percussion (CC0 1.0)
+Urheber: Xavimart, Gonzalo, Roberto (FreePats)
+Adresse: https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html
+  ei.wav  <-  EggShaker/fast_02
+  klanghoelzer.wav  <-  Claves/01
+  kastagnetten.wav  <-  Castanets/02
+  bongo.wav  <-  Bongos/1_05
+  darbuka.wav  <-  Darbuka/doom_01_03
+
+
+9. Kenney: Voiceover Pack, Voiceover Pack Fighter, Sci-Fi Sounds (CC0 1.0)
+Urheber: Kenney Vleugels, www.kenney.nl
+Adressen: https://kenney.nl/assets/voiceover-pack , https://kenney.nl/assets/voiceover-pack-fighter , https://kenney.nl/assets/sci-fi-sounds
+  stimme-go.wav  <-  go
+  stimme-ready.wav  <-  ready
+  stimme-hurry.wav  <-  hurry_up
+  stimme-levelup.wav  <-  level_up
+  stimme-congrats.wav  <-  congratulations
+  stimme-einzaehlen.wav  <-  1 bis 4
+  stimme-stottert.wav  <-  go
+  stimme-rueckwaerts.wav  <-  level_up
+  stimme-gogogo.wav  <-  war_go_go_go
+  stimme-powerup.wav  <-  power_up
+  stimme-gameover.wav  <-  game_over
+  stimme-finalround.wav  <-  final_round
+  einschlag.wav  <-  lowFrequency_explosion_000
+  einschlag-lang.wav  <-  explosionCrunch_004
+  laser.wav  <-  laserRetro_004
+
+Alle Klänge, die hier und im Nachtrag nicht stehen, sind selbst errechnet (auch extrapunkt.wav und schrott-all.wav).
+
+
+Studio-Klänge, Nachtrag: woher die neuen Fundstücke und das Paket „Schlagzeuger“ kommen
+Paket 14 „Fundstücke“ (Nachschlag, 14-fundstuecke.txt) und Paket 29 „Schlagzeuger“ (29-schlagzeuger.txt), Klänge in studio/klaenge/fundstuecke und studio/klaenge/schlagzeuger. Geprüft am 24.12.2026 anhand der beiliegenden Lizenzdateien.
+
+Alle Klangdateien stehen unter CC0 1.0 (gemeinfrei, Weitergabe erlaubt, Namensnennung freiwillig):
+https://creativecommons.org/publicdomain/zero/1.0/
+Die Schlagzeugmuster stehen unter CC BY 4.0 (Namensnennung Pflicht, diese Datei bitte immer mitgeben):
+https://creativecommons.org/licenses/by/4.0/
+
+Geändert an allen Klängen: einkanalig, 44,1 kHz, 16 Bit, Anfang und Ende geschnitten, geblendet, Lautheit angeglichen, Spitze höchstens rund -3 dBFS.
+Je nach Klang außerdem: Rauschen gemindert, tiefe Störgeräusche gefiltert, in der Tonhöhe verschoben, umgedreht oder mehrere Aufnahmen zu einer Folge zusammengesetzt.
+Bässe, Akkorde und Melodien im Paket „Schlagzeuger“ sind selbst geschrieben.
+Keiner der genannten Urheber hat dieses Programm geprüft oder empfohlen.
+
+
+1. Groove MIDI Dataset (Muster, CC BY 4.0)
+Urheber: Google LLC; Jon Gillick, Adam Roberts, Jesse Engel, Douglas Eck, David Bamman: „Learning to Groove with Inverse Sequence Transformations“, ICML 2019
+Adresse: https://magenta.tensorflow.org/datasets/groove
+Geändert: ein, zwei oder vier Takte ausgewählt, auf Sechzehntel gerundet, Anschlagstärken in drei Stufen, sehr leise Schläge weggelassen, Trommeln auf die Klänge im Programm umgelegt, Tempo angepasst, bei Perkussion nur einzelne Trommeln übernommen
+Daraus alle Bausteine beat, perk und fill in 29-schlagzeuger.txt:
+  Rock 1: Warmspielen = drummer7/session1/11_rock_93_beat_4-4.mid, Takt 11 bis 14
+  Rock 2: Zähe Ecke = drummer3/session1/9_rock_105_beat_4-4.mid, Takt 7 bis 8
+  Rock 3: Feierabend = drummer3/session1/13_rock_120_beat_4-4.mid, Takt 2 bis 5
+  Rock 4: Zappelfuß = drummer7/session3/109_rock_95_beat_4-4.mid, Takt 3 bis 4
+  Rock 5: Vier zu vier = drummer8/session1/28_rock_102_beat_4-4.mid, Takt 7 bis 8
+  Rock 6: Blech offen = drummer3/session1/24_rock_120_beat_4-4.mid, Takt 1 bis 4
+  Rock 7: Auf der Kuppe = drummer3/session2/16_rock_100_beat_4-4.mid, Takt 12 bis 15
+  Rock 8: Schiebung = drummer8/session2/37_rock_112_beat_4-4.mid, Takt 77 bis 80
+  Rock 9: Voller Einkauf = drummer3/session2/37_rock_92_beat_4-4.mid, Takt 7 bis 10
+  Rock 10: Möbelpacker = drummer3/session2/5_rock_100_beat_4-4.mid, Takt 3 bis 4
+  Funk 1: Klinken putzen = drummer8/session1/25_funk-latin_100_beat_4-4.mid, Takt 6 bis 7
+  Funk 2: Trockendock = drummer8/session1/2_funk_95_beat_4-4.mid, Takt 14 bis 15
+  Funk 3: Zwei Zimmer = drummer7/session3/48_funk_112_beat_4-4.mid, Takt 1 bis 2
+  Funk 4: Auf Kante = drummer8/session2/15_funk_95_beat_4-4.mid, Takt 14 bis 15
+  Funk 5: Kein Zufall = drummer8/session2/11_funk_81_beat_4-4.mid, Takt 9 bis 12
+  Funk 6: Gelenkig = drummer8/eval_session/2_funk-groove2_105_beat_4-4.mid, Takt 5 bis 8
+  Funk 7: Geisternoten = drummer7/eval_session/1_funk-groove1_138_beat_4-4.mid, Takt 5 bis 8
+  Funk 8: Kribbeln = drummer7/session1/13_funk_102_beat_4-4.mid, Takt 23 bis 24
+  Funk 9: Fahrstuhlfuß = drummer8/session1/7_funk_80_beat_4-4.mid, Takt 18 bis 19
+  Hip-Hop 1: Halbe Kraft = drummer8/session1/23_hiphop_70_beat_4-4.mid, Takt 13 bis 16
+  Hip-Hop 2: Kapuze = drummer3/session2/26_hiphop_92_beat_4-4.mid, Takt 5 bis 8
+  Hip-Hop 3: Bordstein = drummer7/eval_session/6_hiphop-groove6_87_beat_4-4.mid, Takt 13 bis 16
+  Hip-Hop 4: Nachtbus = drummer3/session2/25_hiphop_92_beat_4-4.mid, Takt 13 bis 14
+  Hip-Hop 5: Dachboden = drummer3/session2/40_hiphop_110_beat_4-4.mid, Takt 2 bis 3
+  Hip-Hop 6: Hinterhof = drummer1/eval_session/6_hiphop-groove6_87_beat_4-4.mid, Takt 8 bis 9
+  Soul 1: Warme Milch = drummer5/session2/11_soul_96_beat_4-4.mid, Takt 1 bis 4
+  Soul 2: Sonntagsschuh = drummer5/eval_session/10_soul-groove10_102_beat_4-4.mid, Takt 3 bis 4
+  Soul 3: Breites Kreuz = drummer8/eval_session/4_soul-groove4_80_beat_4-4.mid, Takt 12 bis 15
+  Soul 4: Tanztee = drummer7/session2/54_soul-motown_148_beat_4-4.mid, Takt 6 bis 7
+  Soul 5: Feiner Sand = drummer7/eval_session/3_soul-groove3_86_beat_4-4.mid, Takt 6 bis 9
+  Soul 6: Fusseln = drummer1/eval_session/3_soul-groove3_86_beat_4-4.mid, Takt 5 bis 6
+  Pop 1: Flüstertüte = drummer5/eval_session/7_pop-groove7_138_beat_4-4.mid, Takt 13 bis 16
+  Pop 2: Handtuchhalter = drummer7/session3/11_pop-soft_83_beat_4-4.mid, Takt 44 bis 45
+  Pop 3: Regenjacke = drummer7/session3/23_pop-soft_83_beat_4-4.mid, Takt 2 bis 5
+  Pop 4: Radiowetter = drummer7/session2/104_pop_132_beat_4-4.mid, Takt 15 bis 16
+  Afro 1: Langer Atem = drummer8/session2/13_afrobeat_103_beat_4-4.mid, Takt 18 bis 19
+  Afro 2: Offene Tür = drummer8/session2/3_afrobeat_114_beat_4-4.mid, Takt 4 bis 5
+  Afro 3: Kreisverkehr = drummer8/session2/31_afrobeat_98_beat_4-4.mid, Takt 9 bis 10
+  Afro 4: Alle Hände = drummer8/session2/4_afrobeat_114_beat_4-4.mid, Takt 30 bis 31
+  Latin 1: Halbe Drehung = drummer8/session2/7_latin_95_beat_4-4.mid, Takt 31 bis 34
+  Latin 2: Rand und Band = drummer1/session1/28_latin-samba_116_beat_4-4.mid, Takt 5 bis 6
+  Latin 3: Küchenparty = drummer8/session1/27_latin_122_beat_4-4.mid, Takt 66 bis 67
+  Latin 4: Bergziege = drummer8/session2/29_latin-bounce_106_beat_4-4.mid, Takt 25 bis 26
+  Parade 1: Straßenecke = drummer1/session1/82_neworleans-funk_84_beat_4-4.mid, Takt 19 bis 20
+  Parade 2: Um den Block = drummer1/session1/100_neworleans-secondline_94_beat_4-4.mid, Takt 11 bis 12
+  Disco 1: Glatte Sohle = drummer1/session1/101_dance-disco_120_beat_4-4.mid, Takt 98 bis 99
+  Disco 2: Kugel dreht = drummer1/session3/6_dance-disco_120_beat_4-4.mid, Takt 5 bis 8
+  Reggae 1: Hängematte = drummer5/session2/5_reggae_126_beat_4-4.mid, Takt 38 bis 39
+  Reggae 2: Liegestuhl = drummer1/session1/184_reggae_78_beat_4-4.mid, Takt 35 bis 36
+  Punk 1: Garagentor = drummer1/session2/62_punk_144_beat_4-4.mid, Takt 3 bis 6
+  Punk 2: Kurz und laut = drummer1/session2/32_punk_140_beat_4-4.mid, Takt 22 bis 25
+  Jazz 1: Krumme Beine = drummer7/session2/115_jazz-fusion_96_beat_4-4.mid, Takt 2 bis 5
+  Jazz 2: Rollkragen = drummer1/session1/4_jazz-funk_116_beat_4-4.mid, Takt 15 bis 16
+  Rand: Samba am Zaun = drummer1/session1/28_latin-samba_116_beat_4-4.mid, Takt 42 bis 43
+  Holz: Klopf an = drummer5/session1/6_latin-brazilian-maracatu_96_beat_4-4.mid, Takt 58 bis 59
+  Stäbe: Fast zu spät = drummer5/session1/20_latin-brazilian-baiao_110_beat_4-4.mid, Takt 11 bis 12
+  Ride: Kuppe im Takt = drummer1/session1/4_jazz-funk_116_beat_4-4.mid, Takt 27 bis 28
+  Ride: Große Schritte = drummer8/session1/28_rock_102_beat_4-4.mid, Takt 64 bis 65
+  Ride: Galopp = drummer1/session1/146_latin-brazilian-baiao_95_beat_4-4.mid, Takt 63 bis 64
+  Glocke: Frühschicht = drummer8/session2/36_latin_118_beat_4-4.mid, Takt 3 bis 4
+  Hi-Hat: Atmet aus = drummer1/session1/1_funk_80_beat_4-4.mid, Takt 12 bis 13
+  Hi-Hat: Macht auf = drummer8/session1/5_hiphop_90_beat_4-4.mid, Takt 4 bis 5
+  Hi-Hat: Halb offen = drummer8/session2/3_afrobeat_114_beat_4-4.mid, Takt 10 bis 11
+  Hi-Hat: Tanzfläche = drummer1/session3/6_dance-disco_120_beat_4-4.mid, Takt 73 bis 74
+  Rassel: Nebensatz = drummer8/eval_session/2_funk-groove2_105_beat_4-4.mid, Takt 12 bis 13
+  Rassel: Eilpost = drummer8/session2/26_dance-disco_137_beat_4-4.mid, Takt 103 bis 104
+  Toms: Rollkoffer = drummer3/session2/1_rock_100_beat_4-4.mid, Takt 4 bis 5
+  Toms: Zwei Etagen = drummer1/session3/13_rock_115_beat_4-4.mid, Takt 38 bis 39
+  Congas: Hin und her = drummer6/session3/6_rock_88_beat_4-4.mid, Takt 36 bis 37
+  Congas: Ein Fell = drummer8/session2/28_latin-bounce_106_beat_4-4.mid, Takt 60 bis 61
+  Congas: Treppauf = drummer8/session2/29_latin-bounce_106_beat_4-4.mid, Takt 6 bis 7
+  Bongos: Pausenlos = drummer1/session3/1_rock-prog_125_beat_4-4.mid, Takt 43 bis 44
+  Fill 1: Räuspern = drummer7/session2/83_country_78_fill_4-4.mid, Takt 1
+  Fill 2: Kurzer Haken = drummer7/session1/23_hiphop_100_fill_4-4.mid, Takt 1
+  Fill 3: Zwei Felle = drummer7/session3/19_pop-soft_83_fill_4-4.mid, Takt 1
+  Fill 4: Drei Stufen = drummer7/session3/41_rock-indie_63_fill_4-4.mid, Takt 1
+  Fill 5: Nachgereicht = drummer7/session3/16_pop-soft_83_fill_4-4.mid, Takt 1
+  Fill 6: Blech geht auf = drummer7/session3/155_soul_98_fill_4-4.mid, Takt 1
+  Fill 7: Drei Murmeln = drummer7/session3/17_pop-soft_83_fill_4-4.mid, Takt 1
+  Fill 8: Quer durch = drummer7/session3/13_pop-soft_83_fill_4-4.mid, Takt 1
+  Fill 9: Marschgepäck = drummer1/session2/25_country_114_fill_4-4.mid, Takt 1
+  Fill 10: Aufgerafft = drummer7/session1/24_hiphop_100_fill_4-4.mid, Takt 1
+  Fill 11: Zusammen los = drummer1/session1/108_funk_95_fill_4-4.mid, Takt 1
+  Fill 12: Umweg = drummer7/session3/136_soul_105_fill_4-4.mid, Takt 1
+  Fill 13: Schulterblick = drummer7/session3/12_pop-soft_83_fill_4-4.mid, Takt 1
+  Fill 14: Hagelschauer = drummer1/session1/135_funk-fast_125_fill_4-4.mid, Takt 1
+  Fill 15: Zapfenstreich = drummer1/session2/17_country_114_fill_4-4.mid, Takt 1
+  Fill 16: Drei und drei = drummer1/session1/90_neworleans-funk_84_fill_4-4.mid, Takt 1
+  Fill 17: Kellertreppe = drummer1/session2/59_punk_128_fill_4-4.mid, Takt 1
+  Fill 18: Zickzack = drummer1/session1/24_jazz-funk_116_fill_4-4.mid, Takt 1
+  Fill 19: Dampfwalze = drummer7/session1/6_rock_86_fill_4-4.mid, Takt 1
+  Fill 20: Purzelbaum = drummer7/session3/135_soul_105_fill_4-4.mid, Takt 1
+  Fill 21: Schotterweg = drummer1/session1/12_jazz-funk_116_fill_4-4.mid, Takt 1
+  Fill 22: Klare Ansage = drummer1/session2/41_punk_128_fill_4-4.mid, Takt 1
+  Fill 23: Alle Mann = drummer1/session1/85_neworleans-funk_84_fill_4-4.mid, Takt 1
+  Fill 24: Abrissbirne = drummer1/session2/105_funk-rock_92_fill_4-4.mid, Takt 1
+Daraus alle Bausteine beat, perk und fill in 14-fundstuecke.txt:
+  Kalypso im Anorak = drummer5/session1/13_afrocuban-calypso_124_beat_4-4.mid, Takt 24 bis 27
+  Kalypso, zweiter Gang = drummer1/session3/17_afrocuban-calypso_108_beat_4-4.mid, Takt 31 bis 32
+  Gute Laune, gefaltet = drummer8/session2/41_highlife_126_beat_4-4.mid, Takt 8 bis 9
+  Bügeln bei Musik = drummer8/session2/42_highlife_126_beat_4-4.mid, Takt 21 bis 22
+  Basar um die Ecke = drummer5/session1/19_middleeastern_126_beat_4-4.mid, Takt 52 bis 53
+  Staubige Stiefel = drummer1/session1/145_latin-brazilian-baiao_95_beat_4-4.mid, Takt 5 bis 8
+  Hufe auf Asphalt = drummer1/session1/146_latin-brazilian-baiao_95_beat_4-4.mid, Takt 32 bis 33
+  Samba im Kleinwagen = drummer5/session1/3_latin-brazilian-samba_89_beat_4-4.mid, Takt 4 bis 5
+  Samba zu viert = drummer5/session2/18_latin-brazilian-samba_93_beat_4-4.mid, Takt 3 bis 6
+  Fuß auf der Glocke = drummer8/session2/35_latin-brazilian-songo_120_beat_4-4.mid, Takt 58 bis 59
+  Sattel quietscht = drummer7/session2/80_country_78_beat_4-4.mid, Takt 19 bis 20
+  Straßenfest, zu eng = drummer8/session1/10_neworleans-funk_82_beat_4-4.mid, Takt 42 bis 43
+  Tanzstunde, Reihe zwei = drummer5/session2/8_neworleans-chacha_124_beat_4-4.mid, Takt 38 bis 39
+  Kontrabass fehlt = drummer1/session1/48_jazz_93_beat_4-4.mid, Takt 32 bis 33
+  Glocke hat Vorfahrt = drummer5/session1/14_latin-brazilian-songo_112_beat_4-4.mid, Takt 100 bis 101
+  Kuhglocke, gesprächig = drummer5/session2/19_latin-brazilian-ijexa_108_beat_4-4.mid, Takt 27 bis 28
+  Klanghölzer, streng = drummer8/session2/36_latin_118_beat_4-4.mid, Takt 12 bis 13
+  Specht am Vormittag = drummer1/session3/12_latin-bomba_96_beat_4-4.mid, Takt 10 bis 11
+  Rand mit Rückfrage = drummer1/session3/11_afrobeat_94_beat_4-4.mid, Takt 41 bis 42
+  Stock trifft Fell = drummer1/session3/12_latin-bomba_96_beat_4-4.mid, Takt 7 bis 8
+  Timbales im Flur = drummer5/session1/12_latin-brazilian-sambareggae_96_beat_4-4.mid, Takt 25 bis 26
+  Zwei gegen den Rand = drummer1/session1/176_afrocuban_105_beat_4-4.mid, Takt 37 bis 38
+  Rumba am Gartentor = drummer1/session2/161_afrocuban-rhumba_110_beat_4-4.mid, Takt 30 bis 31
+  Merengue im Regen = drummer5/session1/9_latin-dominican-merengue_130_beat_4-4.mid, Takt 65 bis 66
+  Bongo ohne Pause = drummer8/session2/41_highlife_126_beat_4-4.mid, Takt 89 bis 90
+  Fünf Tropfen = drummer7/session2/109_soul-motown_104_fill_4-4.mid, Takt 1
+  Kistenstapel = drummer1/session2/21_country_114_fill_4-4.mid, Takt 1
+  Stolpern mit Absicht = drummer1/session1/173_latin-brazilian-baiao_95_fill_4-4.mid, Takt 1
+  Alle tragen mit an = drummer1/session1/154_latin-brazilian-baiao_95_fill_4-4.mid, Takt 1
+  Treppe, dann Licht = drummer1/session1/93_neworleans-funk_84_fill_4-4.mid, Takt 1
+  Einmal rundherum = drummer7/session3/69_neworleans-funk_93_fill_4-4.mid, Takt 1
+  Blech sagt Amen = drummer1/session2/148_gospel_120_fill_4-4.mid, Takt 1
+  Murmeln im Eimer = drummer1/session1/20_jazz-funk_116_fill_4-4.mid, Takt 1
+
+
+2. Versilian Community Sample Library, VCSL (CC0 1.0)
+Urheber: Versilian Studios LLC (Sam Gossner) und Mitwirkende
+Adresse: https://github.com/sgossner/VCSL
+  fundstuecke/kiste-bauch.wav  <-  Cajon / Cajon_hit3_f_rr1
+  fundstuecke/rahmen-tief.wav  <-  Frame_Drum / HDrumL_Hit_v3_rr1_Sum
+  fundstuecke/schlitz-tief.wav  <-  Slit_Drum / LogDrumLo_MedM_v3_rr1_Sum
+  fundstuecke/patsche.wav  <-  Slapstick / slapstick_rr1
+  fundstuecke/ratsche-kurz.wav  <-  Guiro / Guiro_Fast_rr1_Mid
+  fundstuecke/agogo-takt.wav  <-  Agogo_Bells / Agogo_High_v3_rr1_Mid; Agogo_Bells / Agogo_Low_v2_rr1_Mid
+  fundstuecke/singende-saege.wav  <-  Flexatone / flexatone1
+  fundstuecke/becken-kratzt.wav  <-  Suspended_Cymbal_1 / susCymb1_scrape_1
+  fundstuecke/becken-lang.wav  <-  Suspended_Cymbal_1 / susCymb1_cresc_4s
+
+
+3. VSCO 2 Community Edition (CC0 1.0)
+Urheber: Versilian Studios LLC (Sam Gossner) und Mitwirkende
+Adresse: https://github.com/sgossner/VSCO-2-CE
+  fundstuecke/fanfare.wav  <-  Sum_SHTrumpet_stac_G3_v3_rr1; Sum_SHTrumpet_stac_As3_v3_rr1; Sum_SHTrumpet_stac_F4_v3_rr1; Sum_SHTrumpet_stac_A4_v3_rr1
+  fundstuecke/glitzer-runter.wav  <-  glock_fx_down_pentatonic_med_03
+  fundstuecke/trauerposaune.wav  <-  tenortbn_stac_D3_v4_rr1
+
+
+4. Klänge aus Sonic Pi (CC0 1.0)
+Adresse: https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+Urheber (Namen bei freesound.org, Lizenz jedes Klangs dort einzeln geprüft): Heigh-hoo, hullum
+  fundstuecke/tuer.wav  <-  perc_door, https://freesound.org/people/hullum/sounds/415579
+  schlagzeuger/trommelwirbel.wav  <-  drum_roll, https://freesound.org/people/Heigh-hoo/sounds/19433
+
+
+5. Stargate Sample Pack, Teil „sgossner“ (CC0 1.0)
+Urheber: Versilian Studios LLC (Sam Gossner) und Mitwirkende, Auswahl aus VCSL und VSCO 2 Community Edition
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  fundstuecke/bongo-wirbel.wav  <-  Bongos/BongoH_Roll_v3_rr1_Mid
+  fundstuecke/bongo-finger.wav  <-  Bongos/BongoL_HitMuted2_v3_rr1_Mid
+  fundstuecke/conga.wav  <-  Conga/Conga_HitN_v3_rr1_Sum
+  fundstuecke/conga-tief.wav  <-  Conga/Tumba_HitN_v4_rr1_Sum
+  schlagzeuger/kick-konzert.wav  <-  Bass Drum 1/BDrumNew_hit_v7_rr1_Sum
+  schlagzeuger/snare-kante.wav  <-  Snare Drum, Modern 3/Snare4_rimshot_v4_rr1_Mid
+  schlagzeuger/snare-rand.wav  <-  Snare Drum, Modern 3/Snare4_Xstick_v2_rr1_Mid
+  schlagzeuger/snare-wirbel.wav  <-  Snare Drum, Modern 3/Snare4_rollSN_v5_rr1_Mid
+  schlagzeuger/stoecke.wav  <-  Snare Drum, Modern 3/Snare4_stick_v3_rr1_Mid; Snare Drum, Modern 3/Snare4_stick_v3_rr2_Mid
+  fundstuecke/trommel-knurrt.wav  <-  bassdrum_rub1_v1
+  fundstuecke/triangel.wav  <-  Triangle3-Hit_v1_rr1_Sum
+  fundstuecke/glockenbaum.wav  <-  BellTree_Stroke1_v1_Sum
+
+
+6. Stargate Sample Pack, Teil „Fugue State Audio“ (CC0 1.0)
+Urheber: Kevin B., Fugue State Audio
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  fundstuecke/weinglas.wav  <-  found-sounds/glass-hit
+  fundstuecke/topfdeckel.wav  <-  found-sounds/lid-swirl
+  fundstuecke/gitarre-singt.wav  <-  guitar-fx/e-harm
+
+
+7. Stargate Sample Pack, Teil „Karoryfer Samples“ (CC0 1.0)
+Urheber: Karoryfer Samples
+Adresse: https://github.com/stargatedaw/stargate-sample-pack
+  fundstuecke/burgtrommel.wav  <-  percussion/medieval_drum_20
+  fundstuecke/schellentrommel.wav  <-  percussion/canvas_head_drum_with_jingles_14
+  fundstuecke/geweih.wav  <-  percussion/antlers_large_clash
+  fundstuecke/kuhzaehne.wav  <-  percussion/cow_teeth_drop
+  fundstuecke/eisenstangen.wav  <-  percussion/big_metal_rods
+  fundstuecke/mistgabel.wav  <-  percussion/pitchfork_socket
+  fundstuecke/schusterambos.wav  <-  percussion/shoemakers_last
+  fundstuecke/schwert.wav  <-  percussion/sword
+  schlagzeuger/kick-trocken.wav  <-  kicks/kick_Polmuz_mod_20_clean
+  schlagzeuger/kick-marsch.wav  <-  kicks/kick_marching_20_old
+  schlagzeuger/snare-hoch.wav  <-  snares/snare_10x6
+  schlagzeuger/snare-tief.wav  <-  snares/snare_16x7
+  schlagzeuger/snare-alu.wav  <-  snares/snare_Pearl_alumunum_14x8
+  schlagzeuger/tom-hoch.wav  <-  toms/tom_Szpaderski_14
+  schlagzeuger/tom-tief.wav  <-  toms/tom_Szpaderski_18
+  schlagzeuger/tom-riese.wav  <-  toms/tom_RMIF_22
+  schlagzeuger/hihat-zu.wav  <-  hihats/hihat_BRD_tight
+  schlagzeuger/hihat-offen.wav  <-  hihats/hihat_BRD_open
+  schlagzeuger/ride.wav  <-  cymbals/ride_BRD_22
+  schlagzeuger/crash.wav  <-  cymbals/crash_BRD_17
+  schlagzeuger/crash-rueck.wav  <-  cymbals/crash_UD_16
+
+
+8. FreePats, World Percussion (CC0 1.0)
+Urheber: Xavimart, Gonzalo, Roberto (FreePats)
+Adresse: https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html
+  fundstuecke/darbuka-rand.wav  <-  Darbuka/tak_02_01
+  fundstuecke/kiste-rand.wav  <-  CajonFlamenco/201
+  fundstuecke/maracas-takt.wav  <-  Maracas/01_07; Maracas/02_01; Maracas/02_05; Maracas/02_08
+
+
+9. Kenney: Voiceover Pack, Voiceover Pack Fighter, Sci-Fi Sounds (CC0 1.0)
+Urheber: Kenney Vleugels, www.kenney.nl; Stimmen im Voiceover Pack: Giselle (Female), Jeffrey M. Smith (Male)
+Adressen: https://kenney.nl/assets/voiceover-pack , https://kenney.nl/assets/voiceover-pack-fighter , https://kenney.nl/assets/sci-fi-sounds
+  fundstuecke/stimme-highscore.wav  <-  Female/new_highscore
+  fundstuecke/stimme-hopst.wav  <-  Female/ready
+  fundstuecke/stimme-maus.wav  <-  Female/level_up
+  fundstuecke/stimme-win.wav  <-  Male/you_win
+  fundstuecke/stimme-wrong.wav  <-  Male/wrong
+  fundstuecke/stimme-drei-zwei-eins.wav  <-  Male/3; Male/2; Male/1; Male/go
+  fundstuecke/stimme-riese.wav  <-  Male/ready
+  fundstuecke/stimme-winner.wav  <-  Fighter/winner
+  fundstuecke/stimme-combo.wav  <-  Fighter/combo
+  fundstuecke/stimme-round.wav  <-  Fighter/round_1
+  fundstuecke/schiebetuer.wav  <-  Sci-Fi/doorOpen_001
+  fundstuecke/triebwerk.wav  <-  Sci-Fi/thrusterFire_002

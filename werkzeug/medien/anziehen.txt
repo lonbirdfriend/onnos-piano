@@ -1,0 +1,26 @@
+# Kleidung für die Ankleidefigur: Kennung|Farben. Dazu kommen von selbst Ringelshirt, rotes Halstuch und Mütze
+hut-bommel|0,1,2
+a1-strohhut|0
+a1-suedwester|0
+a2-klavier|0
+b1-kopfhoerer|0,1,3
+c1-zauberhut|0
+c2-dreispitz|0
+b4-sonnenhut|0
+a3-nerdbrille|0
+a3-sternbrille|0,1,2
+d3-klavierbrille|0
+c4-sonnenbrille|0
+a5-strickschal|0,2,3
+d2-klavierschal|0
+a5-fliege|0
+pulli-norweger|0,1
+d1-klavierpulli|0
+a4-friesennerz|0,1,2
+a4-regenbogen|0
+a4-smoking|0
+a4-latzhose|0
+bart-kaeptn|0
+d2-notenumhang|0
+stiefel-gummi|0,1,2
+c4-karosneaker|0

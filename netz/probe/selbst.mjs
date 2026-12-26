@@ -1,0 +1,1 @@
+export default async s => { await s.groesse(1366, 730); await s.geh('http://127.0.0.1:' + process.env.TOR + '/pruef.html', 1500); for (let i = 0; i < 9000; i++) { if (await s.js('S.zuende || document.title === "getrennt"')) break; await s.warte(300); } console.log(await s.js('JSON.stringify(fehler.slice(0, 5))')); };

@@ -1,0 +1,83 @@
+# Gruppen
+Klaviere	Pianos
+Orgeln und Akkordeon	Organs and accordion
+Zum Träumen	For dreaming
+Gitarren und Bass	Guitars and bass
+Geigen und Chor	Strings and choir
+Zum Pusten	Wind & brass
+Trommeln	Drums
+Verrückt und elektronisch	Weird and electronic
+# Kurze Namen der Gruppen (SeiteInstrumente.cs), „Geigen“ ist auch ein Spurname in den Beispielen
+Orgeln	Organs
+Gitarren	Guitars
+Geigen	Strings
+Verrückt	Weird
+# Namen
+Flügel	Grand piano
+Klavier	Upright piano
+Altes Klavier	Old piano
+Western-Saloon	Western saloon
+80er E-Piano	80s e-piano
+Cembalo	Harpsichord
+Kirchenorgel	Church organ
+Jazzorgel	Jazz organ
+Rockorgel	Rock organ
+Akkordeon	Accordion
+Harfe	Harp
+Kalimba	Kalimba
+Spieluhr	Music box
+Klingende Gläser	Singing glasses
+# Hang ist der Name eines bestimmten Herstellers, deshalb hier der Gattungsname (siehe befunde.md)
+Handpan	Handpan
+Handpan	Handpan
+Xylophon	Xylophone
+Glockenspiel	Glockenspiel
+Große Glocken	Big bells
+Karibische Steel Drums	Caribbean steel drums
+Gitarre	Guitar
+Lagerfeuer-Gitarre	Campfire guitar
+Ukulele	Ukulele
+E-Gitarre	Electric guitar
+Rockgitarre	Rock guitar
+Banjo	Banjo
+E-Bass	Bass guitar
+Sitar	Sitar
+Geige	Violin
+Cello	Cello
+Streichorchester	String orchestra
+Gezupfte Geigen	Plucked strings
+Chor	Choir
+Blockflöte	Recorder
+Okarina	Ocarina
+Querflöte	Flute
+Panflöte	Panpipes
+Klarinette	Clarinet
+Saxophon	Saxophone
+Trompete	Trumpet
+Blasorchester	Brass band
+Dudelsack	Bagpipes
+Schlagzeug	Drum kit
+Trommeln der Welt	World drums
+Elektro-Drums	Electronic drums
+Pauken	Timpani
+Weltraum	Outer space
+Kobolde	Goblins
+Kristallhöhle	Crystal cave
+Traumwelt	Dream world
+Himmelschor	Angel choir
+Maultrommel	Jaw harp
+Synth-Bass	Synth bass
+Synth-Bläser	Synth brass
+# Schlagzeuge im Studio
+Pop-Schlagzeug	Pop drum kit
+Rock-Schlagzeug	Rock drum kit
+Hip-Hop-Maschine	Hip-hop machine
+Disco-Maschine	Disco machine
+Roboter-Schlagzeug	Robot drum kit
+Besen-Schlagzeug	Brush drum kit
+Orchester-Schlagzeug	Orchestra drum kit
+# Eigene Klänge (Gruppe)
+Meine Klänge	My sounds
+# Beats im Looper
+Samba	Samba
+Klick	Click

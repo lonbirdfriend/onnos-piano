@@ -1,0 +1,10 @@
+# Eigene MIDI-Dateien öffnen und kleine Ergänzungen im Lernweg
+MIDI-Datei öffnen	Open a MIDI file
+MIDI-Dateien	MIDI files
+Welche Lieder?	Which songs?
+Ein eigenes Lied als MIDI-Datei. Du kannst sie auch einfach auf diese Seite ziehen.	A song of your own as a MIDI file. You can also just drag it onto this page.
+{0} Lieder sind da, unten bei „Eigene Songs“.	{0} songs are here, further down under “Your own songs”.
+{0} von {1} Dateien sind da. Der Rest waren keine lesbaren MIDI-Dateien.	{0} of {1} files are here. The rest weren’t readable MIDI files.
+{0} Stufen, {1} kurze Lektionen. Fang einfach vorn an. Wenn du schon mal gespielt hast, such dir unten eine spätere Stufe aus.	{0} levels, {1} short lessons. Just start at the beginning. If you have played before, pick a later level below.
+Halbe Noten haben einen hohlen Kopf und dauern zwei Schläge. Ganze Noten ohne Hals dauern vier. Vier Schläge sind hier ein Takt, das sagt die 4/4 ganz vorn. Nach jedem Takt kommt ein senkrechter Strich.	Half notes (minims) have a hollow head and last two beats. Whole notes (semibreves) have no stem and last four. Here, four beats make a bar: that is what the 4/4 at the very front means. Each bar ends with an upright line.
+Im Dreivierteltakt zählst du eins, zwei, drei. Die Eins ist ein bisschen lauter, wie beim Walzer. Die Halbe mit Punkt dauert drei Schläge, sie füllt also den ganzen Takt. Vorn steht dafür 3/4.	In three-four time you count one, two, three. The one is a little louder, as in a waltz. The dotted half note lasts three beats, so it fills the whole bar. The 3/4 at the front tells you so.

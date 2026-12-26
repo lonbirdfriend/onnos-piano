@@ -1,0 +1,10 @@
+Lagerfeuer-Gitarre (lagerfeuer.sf2)
+-----------------------------------
+
+Aufnahmen: Meta Steel Guitar aus "Meta Open Sound", herausgegeben von Meta Platforms, Inc.
+Fassung 1.0.1, https://github.com/facebookincubator/Meta-open-sound
+Lizenz der Aufnahmen: Creative Commons CC0 1.0 (gemeinfrei),
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Für dieses Programm bearbeitet: 67 der Aufnahmen ausgewählt, gekürzt, in der Lautstärke
+angeglichen, nachgestimmt und zu einer Klangbank zusammengesetzt. Auch die Klangbank steht unter CC0 1.0.

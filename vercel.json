@@ -1,0 +1,132 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo nichts zu installieren",
+  "buildCommand": "bash netz/vercel.sh",
+  "outputDirectory": "fertig",
+  "redirects": [
+    {
+      "source": "/spielen",
+      "destination": "/spielen/",
+      "permanent": false
+    },
+    {
+      "source": "/en",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/play",
+      "destination": "/spielen/?sprache=en",
+      "permanent": false
+    },
+    {
+      "source": "/studio",
+      "destination": "/spielen/#studio",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/song/:id",
+      "destination": "/api/song?id=:id"
+    },
+    {
+      "source": "/board",
+      "destination": "/spielen/konto-seite.html"
+    },
+    {
+      "source": "/konto",
+      "destination": "/spielen/konto-seite.html"
+    },
+    {
+      "source": "/konto/zurueck",
+      "destination": "/spielen/konto-seite.html"
+    },
+    {
+      "source": "/konto/programm",
+      "destination": "/spielen/konto-seite.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://*.supabase.co; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "microphone=(self), midi=(self), fullscreen=(self), camera=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/konto/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/spielen/konto-seite.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/klang/daten/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/spielen/fern/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/schrift/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/bild/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ]
+}

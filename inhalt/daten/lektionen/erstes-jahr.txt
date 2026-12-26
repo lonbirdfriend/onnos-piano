@@ -1,0 +1,230 @@
+# Lektionen fürs erste Jahr: Noten außerhalb der fünf Töne (n-), richtig üben (u-), Zeichen in den Noten (z-), Vorzeichen (v-), Haltepedal (p-)
+# Alles eigene Stücke für dieses Programm. Wo eine Lektion im Lernweg steht, regelt daten/lernweg.txt.
+# zeichen|p 1:1, auf 1:3 2:4 (Gabel auf), ab ..., bogen von bis, halte Stelle, fermate Stelle, wdh Takt Takt, ped von bis. Stelle = Takt:Schlag, gezählt in Vierteln. ohne|namen blendet die Notennamen aus.
+
+lektion|n-weiter|3|Über das G hinaus|A, H und C: drei Noten mehr
+schritt|noten|Über dem G geht es genauso weiter: A im Zwischenraum, H auf der Linie in der Mitte, C wieder im Zwischenraum. Die mittlere Linie ist dein neuer Anker. Merk dir: H wie Halbzeit.
+ziel|67 69 71 72
+anzahl|8
+schritt|stueck|Leg den Daumen aufs F, dann wartet der kleine Finger schon auf dem C. Alles spielt sich rund um die Mittellinie ab. Lies wieder die Richtung: rauf, runter, Schritt oder Sprung.
+bpm|84
+r|f4(1) a(3) g(2) a(3) | h(4) c5(5) a4(3):2 | g(2) h(4) a(3) h(4) | c5(5):4
+r|c5(5) h4(4) c5(5) a4(3) | h(4) a(3) g(2):2 | f(1) g(2) a(3) h(4) | c5(5):4
+schritt|stueck|Jetzt mit Umzug: Du fängst unten beim C an, und in der Pause in Takt 2 wandert der Daumen aufs F. Schau in der Pause schon auf die nächste Note, dann ist die Hand rechtzeitig da.
+bpm|88
+r|c4(1) d(2) e(3) g(5) | e(3):2 -:2 | f4(1) g(2) a(3) c5(5) | a4(3):2 -:2
+r|g4(2) a(3) h(4) g(2) | c5(5):2 a4(3):2 | g(2) a(3) h(4):2 | c5(5):4
+
+lektion|n-hoch|3|Hoch bis zur Hilfslinie|Wenn fünf Linien nicht reichen
+schritt|noten|Neuer Anker: Das hohe F liegt auf der obersten Linie, das G sitzt obendrauf. Fürs A reichen die Linien nicht mehr, darum bekommt es eine eigene, ganz kurze. Die heißt Hilfslinie.
+ziel|74 76 77 79 81
+anzahl|9
+schritt|stueck|Der Daumen liegt auf dem hohen D, der kleine Finger auf dem A mit der Hilfslinie. Zähl nicht jede Note von unten ab, sondern vom F ganz oben aus. Das geht viel schneller.
+bpm|84
+r|d5(1) f(3) e(2) f(3) | g(4) a(5) f(3):2 | e(2) g(4) f(3) e(2) | d(1):4
+r|a5(5) g(4) a(5) f(3) | g(4) f(3) e(2):2 | f(3) a(5) g(4) e(2) | d(1):4
+schritt|stueck|Eine Möwe steigt auf, erst nur ein Stück, dann höher. Nach Takt 4 zieht der Daumen vom A aufs D. Du endest auf dem höchsten Ton, den lässt du oben im Wind stehen.
+takt|3/4
+bpm|96
+r|a4(1) h(2) c5(3) | e(5):2 d(4) | c(3) h4(2) a(1) | h(2):3
+r|d5(1) e(2) f(3) | a(5):2 g(4) | f(3) e(2) d(1) | a(5):3
+
+lektion|n-mitte|3|Zwischen den Systemen|Rund ums mittlere C
+schritt|noten|Links nach oben: Das A liegt auf der obersten Linie, das H sitzt darauf, das mittlere C bekommt wieder eine Hilfslinie, diesmal oben. Und das tiefe H? Zweite Linie von unten.
+ziel|47 55 57 59 60
+anzahl|9
+schritt|stueck|Jetzt klettert die rechte Hand nach unten. Das H hängt unter der Hilfslinie vom C, und das A braucht sogar zwei kleine Linien. Der Daumen liegt auf dem A. Klingt gleich ein bisschen nach Nebel.
+bpm|80
+r|a3(1) c4(3) h3(2) c4(3) | d(4) e(5) c(3):2 | h3(2) d4(4) c(3) h3(2) | a(1):4
+r|e4(5) d(4) e(5) c(3) | d(4) c(3) h3(2):2 | c4(3) e(5) d(4) h3(2) | a(1):4
+schritt|stueck|Erkennst du es? Erst ruft rechts C, H, A, dann antwortet links mit genau denselben Tasten. Oben und unten sieht das ganz verschieden aus, klingt aber gleich. Räum die Tasten nach deinem Ruf schnell frei.
+bpm|80
+r|c4(3) h3(2) a(1):2 | -:4 | e4(5) d(4) c(3):2 | -:4 | c4(3) h3(2) a(1) h(2) | a(1):4
+l|-:4 | c4(1) h3(2) a(3):2 | -:4 | c4(1) h3(2) g(4):2 | -:4 | a2+e3:4
+
+lektion|n-tief|4|Unter Deck|Die tiefen Noten für links
+schritt|noten|Links unten gibt es auch einen Anker: Das tiefe G liegt auf der untersten Linie. Darüber kommen A, H und C, darunter hängt das F. Und das E bekommt eine Hilfslinie, wie ein Brett unter den Füßen.
+ziel|40 41 43 45 47 48
+anzahl|10
+schritt|stueck|Links allein, ganz tief: Der kleine Finger liegt auf dem E mit der Hilfslinie, der Daumen auf dem H. So klingt es, wenn unter dem Boot etwas Großes schwimmt. Es ist aber freundlich. Glaube ich.
+bpm|76
+l|e2(5) g(3) a(2):2 | h(1) a(2) g(3):2 | a(2) g(3) f(4) g(3) | e(5):4
+schritt|stueck|Jetzt trägt die linke Hand das ganze Lied. Der Daumen liegt auf dem C, der kleine Finger auf dem tiefen F. Rechts bleibt in der C-Lage, damit deine Augen unten mitlesen können.
+bpm|76
+r|e4(3):2 g(5):2 | f(4) e(3) d(2):2 | e(3):2 c(1):2 | d(2):4 | e(3):2 g(5):2 | f(4) e(3) d(2):2 | e(3) c(1) d(2):2 | c(1):4
+l|c3(1) h2(2) a(3) g(4) | f(5):2 g(4):2 | a(3) g(4) f(5):2 | g(4):4 | c3(1) h2(2) a(3) g(4) | f(5):2 g(4):2 | a(3):2 g(4):2 | c3(1):4
+
+lektion|u-klein|2|Häppchen statt Hunger|So übt man, ohne zu verzweifeln
+schritt|stueck|Ein ganzes Stück auf einmal schafft niemand gut. Nimm zwei Takte und spiel sie dreimal, dafür gibt es gleich den Knopf „Noch einmal“. Erst wenn es sich langweilig anfühlt, geht es weiter.
+bpm|76
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2
+schritt|stueck|Das nächste Häppchen, wieder nur zwei Takte. Verhaspelst du dich, war es einfach nur zu schnell. Langsam richtig ist besser als flott falsch, denn deine Finger merken sich beides.
+bpm|76
+r|f4(4) d(2) e(3) c(1) | d(2):4
+schritt|stueck|Jetzt die Naht. Fast alle stolpern genau da, wo zwei Häppchen zusammenstoßen, weil das nie jemand übt. Du schon. Darum: das Ende vom ersten und der Anfang vom zweiten.
+bpm|76
+r|e4(3) g(5) e(3):2 | f(4) d(2) e(3) c(1)
+schritt|stueck|Und nun das Ganze. Drei Viertel kennst du schon, nur der Schluss ist neu. So lernst du jedes Lied: Häppchen, Häppchen, Naht, alles. Zehn Minuten am Tag reichen dafür völlig.
+bpm|84
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | f(4) d(2) e(3) c(1) | d(2):4
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | f(4) d(2) e(3) d(2) | c(1):4
+
+lektion|u-haende|4|Erst einzeln, dann zu zweit|Rechts, links, langsam, zusammen
+schritt|stueck|Zwei Hände sind zwei Aufgaben. Also teilst du sie auf. Zuerst nur rechts, bis du dabei an etwas anderes denken kannst. Kekse zum Beispiel.
+bpm|80
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+r|d4(2) e(3) f(4):2 | e(3) f(4) g(5):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+schritt|stueck|Jetzt nur links. Wirkt leicht, wird aber gern vergessen, und dann rächt es sich. Summ dabei die Melodie von rechts, dann hören sich die beiden schon mal kennen.
+bpm|80
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+l|g3(1):2 d(4):2 | c(5):2 e(3):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+schritt|stueck|Zusammen, aber nur vier Takte und im Schneckentempo. Sag laut mit, wer dran ist: beide, rechts, beide, rechts. Stockt es an einer Stelle, spiel nur diese zwei Töne, bis die Hände sich einig sind.
+bpm|56
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+schritt|stueck|Und jetzt alles. Fällt es auseinander, ist das kein Weltuntergang: Geh einen Schritt zurück, also langsamer oder wieder einzeln. Genau so machen es auch Leute, die im Konzertsaal spielen.
+bpm|76
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+r|d4(2) e(3) f(4):2 | e(3) f(4) g(5):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+l|g3(1):2 d(4):2 | c(5):2 e(3):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+
+lektion|u-schwer|5|Die fiese Stelle zuerst|Nicht immer von vorn anfangen
+schritt|stueck|Wer immer vorn anfängt, kann am Ende den Anfang richtig gut. Mach es andersherum: Such den schwersten Takt und fang mit dem an. Hier ist es der siebte, da taucht der Daumen nach dem H aufs C.
+bpm|56
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1)
+schritt|stueck|Jetzt baust du die Nachbarn an: einen Takt davor, einen danach. So weiß die Hand, woher sie kommt und wohin sie will. Beim langen D hat der Daumen Zeit, aufs G zu ziehen.
+bpm|66
+r|f4(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+schritt|stueck|Dieselben drei Takte, links kommt dazu. Der Lauf bleibt genauso ruhig wie vorher. Wird er holprig, ist die linke Hand schuld, und du übst sie kurz allein.
+bpm|60
+r|f4(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+l|f3(2):2 g(1):2 | g(1):2 c(5):2 | g(1):2 c(5):2
+schritt|stueck|Jetzt von vorn, und plötzlich freust du dich auf Takt 7. Bei den Liedern hilft dir oben rechts der Knopf „Abschnitt üben“: Er wiederholt genau die Takte, die dich ärgern.
+bpm|76
+r|e4(3) g(5) e(3) c(1) | d(2) e(3) d(2):2 | e(3) g(5) e(3) c(1) | d(2):4
+r|e4(3) g(5) e(3) c(1) | f(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+l|c3(5):4 | g(1):4 | c(5):4 | g(1):4
+l|c3(5):4 | f(2):2 g(1):2 | g(1):2 c(5):2 | g(1):2 c(5):2
+
+lektion|z-bogen|3|Zwei Bögen, zwei Jobs|Bindebogen und Haltebogen
+schritt|stueck|Ein Bogen über oder unter verschiedenen Tönen heißt Bindebogen: Alles darin spielst du legato, wie in einem Atemzug. Wo er endet, hebst du kurz die Hand. Das ist das Komma in der Musik.
+bpm|84
+r|e4(3) d(2) c(1) d(2) | e(3) g(5) e(3):2 | f(4) e(3) d(2) e(3) | d(2):4
+r|e4(3) d(2) c(1) d(2) | e(3) g(5) e(3):2 | f(4) d(2) e(3) d(2) | c(1):4
+zeichen|bogen 1 2:3, bogen 3 4, bogen 5 6:3, bogen 7 8
+schritt|stueck|Verbindet der Bogen zwei gleiche Noten, ist es ein Haltebogen. Die zweite drückst du nicht noch einmal, du hältst einfach weiter und zählst mit. So reicht ein Ton über den Taktstrich hinaus.
+bpm|80
+r|c4(1) d(2) e(3):2 | e(3) f(4) e(3) d(2) | e(3) f(4) g(5):2 | g(5):2 f(4) e(3)
+r|d4(2) e(3) f(4):2 | f(4) e(3) d(2) c(1) | e(3):2 d(2):2 | c(1):4
+zeichen|halte 1:3, halte 3:3, halte 5:3
+schritt|stueck|Jetzt stehen beide Sorten durcheinander. Unter allen Bögen ist nur einer ein Haltebogen. Findest du ihn, bevor du losspielst? Tipp: Schau, wo zweimal dieselbe Note steht.
+takt|3/4
+bpm|92
+r|e4(3) f(4) g(5) | e(3):2 d(2) | c(1) d(2) e(3) | d(2):3
+r|d4(2):2 e(3) | f(4) e(3) d(2) | e(3):2 d(2) | c(1):3
+zeichen|bogen 1 2:3, halte 4, bogen 6 8
+
+lektion|z-pf|3|Zwei Buchstaben: p und f|Italienisch für leise und laut
+schritt|stueck|f heißt forte, das ist laut. p heißt piano, das ist leise. Der Buchstabe steht unter den Noten und gilt, bis ein neuer kommt. Das Klavier hieß früher wirklich Pianoforte, also Leiselaut.
+bpm|92
+r|c4(1) e(3) g(5):2 | f(4) d(2) c(1):2 | c(1) e(3) g(5):2 | f(4) d(2) c(1):2
+r|d4(2) f(4) e(3) g(5) | f(4) e(3) d(2):2 | c(1) e(3) g(5):2 | d(2):2 c(1):2
+zeichen|f 1, p 3, f 5, p 7
+schritt|stueck|Es gibt noch mehr Stufen: pp ist ein Flüstern, mf ist halblaut, ff richtig laut. Hier schleicht jemand durchs Haus und erschreckt dich. Mit „Vorspielen“ hörst du die Unterschiede vorher.
+bpm|100
+r|c4(1) - d(2) - | e(3) - f(4) - | c(1) - d(2) - | e(3) - f(4) -
+r|e4(3) f(4) e(3) f(4) | e(3) d(2) e(3) f(4) | g(5):4 | c(1):4
+zeichen|pp 1, p 3, mf 5, ff 7, p 8
+
+lektion|z-gabel|3|Gabeln ohne Besteck|Langsam lauter, langsam leiser
+schritt|lauter|Das Crescendo kennst du schon. In den Noten sieht es aus wie eine lange Gabel: An der Spitze ist es leise, an der offenen Seite laut. Öffne sie mit fünf Tönen.
+ziel|60 62 64 65 67
+finger|1 2 3 4 5
+schritt|stueck|Geht die Gabel auf, wirst du lauter. Geht sie zu, wirst du leiser, das heißt Decrescendo. Die Buchstaben sagen dir, wo du startest und wo du landest. Dazwischen liegt kein Sprung, sondern eine Rampe.
+bpm|84
+r|c4(1) d(2) e(3) f(4) | g(5):2 e(3):2 | g(5) f(4) e(3) d(2) | c(1):4
+r|e4(3) f(4) e(3) f(4) | g(5):2 f(4):2 | e(3) d(2) c(1) d(2) | c(1):4
+zeichen|p 1, auf 1 2, f 2, ab 3 4, p 4, auf 5 6, mf 6, ab 7 8, pp 8
+schritt|stueck|Eine Welle: Sie kommt, bricht und läuft zurück. Spiel die Gabeln ruhig ein bisschen übertrieben. Was sich für dich nach zu viel anfühlt, ist für alle anderen meistens genau richtig.
+takt|3/4
+bpm|104
+r|a4(1) h(2) c5(3) | d(4):2 c(3) | d(4) e(5) d(4) | e(5):3
+r|e5(5) d(4) c(3) | d(4) c(3) h4(2) | c5(3) h4(2) c5(3) | a4(1):3
+zeichen|p 1, auf 1 4, f 4, ab 5 8, p 8
+
+lektion|z-wieder|4|Noch mal, bitte!|Wiederholungszeichen und Fermate
+schritt|stueck|Zwei Punkte vor dem dicken Strich: Das ist das Wiederholungszeichen. Von dort springst du zurück zum Anfang und spielst alles noch einmal, hier beim zweiten Mal leiser. Das Programm springt mit.
+bpm|92
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | d(2) f(4) e(3) d(2) | c(1):4
+zeichen|wdh 1 4
+schritt|stueck|Stehen die Punkte rechts vom dicken Strich, fängt da die Wiederholung an. Du springst also nicht ganz nach vorn, nur bis zu diesem Zeichen. Hier kommen Takt 3 und 4 zweimal dran.
+bpm|84
+r|g4(5) f(4) e(3) d(2) | e(3):2 c(1):2 | e(3) e(3) f(4) g(5) | f(4) d(2) e(3):2 | g(5) f(4) e(3) d(2) | d(2):2 c(1):2
+l|c3(5):4 | c(5):4 | c(5):4 | g(1):2 c(5):2 | c(5):4 | g(1):2 c(5):2
+zeichen|wdh 3 4
+schritt|stueck|Der Punkt unter dem kleinen Dach heißt Fermate. Da bleibt die Zeit stehen: Halt den Ton länger, als er dasteht, so lange du willst. Alle warten auf dich. Genieß das ruhig.
+bpm|88
+r|g4(5) e(3) g(5) e(3) | f(4):4 | f(4) d(2) f(4) d(2) | e(3):4
+r|c4(1) d(2) e(3) f(4) | g(5):4 | e(3) d(2) c(1) d(2) | c(1):4
+l|c3(5):4 | g(1):4 | g(1):4 | c(5):4 | c(5):4 | e(3):4 | g(1):4 | c(5):4
+zeichen|mf 1, auf 5 6, f 6, fermate 6, p 7, fermate 8
+
+lektion|v-dauer|4|Wie lange gilt ein Kreuz?|Bis zum Taktstrich, dann ist Schluss
+schritt|stueck|Ein Kreuz vor einer Note gilt bis zum nächsten Taktstrich, auch wenn es kein zweites Mal dasteht. In Takt 1 spielst du also zweimal Fis. In Takt 2 ist alles vergessen, da steht wieder ein F.
+bpm|80
+r|d4(1) fis(3) a(5) fis(3) | d(1) f(3) a(5) f(3) | e(2) g(4) f(3) e(2) | d(1):4
+r|d4(1) fis(3) a(5):2 | g(4) fis(3) g(4) fis(3) | f(3) e(2) f(3) e(2) | d(1):4
+schritt|stueck|Soll es im selben Takt schon vorbei sein, kommt das Auflösungszeichen, ein schiefes Kästchen mit zwei Strichen. Ab da gilt wieder die weiße Taste. Hier rutscht die Melodie so Taste für Taste hinunter.
+bpm|69
+r|d4(1) fis(4) f(3) e(2) | d(1):2 a(5):2 | a(5) gis(4) g(3) f(2) | e(1):4
+r|d4(1) fis(4) f(3) e(2) | d(1):2 a(5):2 | g(4) f(3) e(2) cis(1) | d(2):4
+l|d3+a3:4 | d3+a3:4 | a2+e3:4 | a2+e3:4 | d3+a3:4 | d3+a3:4 | a2+e3:4 | d3+a3:4
+schritt|stueck|Vorzeichen ganz vorn gelten das ganze Stück. Hier macht das b aus jedem H ein B. Nur in Takt 3 hebt das Auflösungszeichen es auf, und schon steht da ein H. In Takt 5 bist du wieder beim B.
+bpm|80
+vz|-1
+r|f4(1) a(3) c5(5) b4(4) | a(3):2 c5(5):2 | c(5) h4(4) c5(5) h4(4) | c5(5):4
+r|b4(4) a(3) g(2) b(4) | a(3):2 f(1):2 | g(2) b(4) a(3) g(2) | f(1):4
+l|f3+c4:4 | f3+c4:4 | g3+d4:4 | e3+c4:4 | e3+c4:4 | f3+c4:4 | e3+c4:4 | f3+a3:4
+
+lektion|v-tonart|5|Welche Tonart ist das?|Zwei Tricks für Kreuz und b
+schritt|egal|Die Vorzeichen am Anfang verraten die Tonart. Der Trick bei Kreuzen: Vom letzten Kreuz gehst du eine Taste nach rechts. Ein Kreuz, das ist das Fis. In welcher Dur-Tonart steht das Stück? Drück den Ton.
+ziel|67
+schritt|egal|Genau, G-Dur. Jetzt stehen da zwei Kreuze: erst Fis, dann Cis. Es zählt nur das letzte. Und wieder eine Taste nach rechts.
+ziel|62
+schritt|egal|D-Dur, richtig. Bei b geht es anders: Ein einzelnes b ist F-Dur, das merkst du dir einfach. Ab zwei b trägt das vorletzte den Namen. Hier stehen B und Es. Welche Tonart ist es?
+ziel|70
+schritt|stueck|Es war B-Dur. Aber Achtung: Ein Kreuz kann auch e-Moll heißen. Schau auf den letzten Ton, der ist meistens zu Hause. Takt 1 bis 4 endet auf G, das ist Dur. Danach endet es auf E, das ist Moll.
+bpm|84
+vz|1
+r|g4(1) h(3) d5(5) h4(3) | c5(4) a4(2) h(3):2 | a(2) c5(4) h4(3) a(2) | g(1):4
+r|e4(1) g(3) h(5) g(3) | a(4) fis(2) g(3):2 | fis(2) a(4) g(3) fis(2) | e(1):4
+l|g2+d3:4 | d3+a3:2 g2+d3:2 | d3+a3:4 | g2+d3:4 | e3+h3:4 | h2+fis3:2 e3+h3:2 | h2+fis3:4 | e3+h3:4
+
+lektion|p-klang|5|Das Haltepedal|Der Fuß hält, die Hand ist frei
+schritt|folge|Ein Haltepedal lässt Töne weiterklingen, wenn die Finger schon weg sind. Viele Keyboards haben hinten eine Buchse dafür. Ohne Pedal machen es die Finger: Spiel die vier Töne und lass alle Tasten liegen.
+ziel|48 55 60 64
+finger|5 1 1 3
+schritt|stueck|„Ped.“ heißt: Fuß runter. Solange die Linie läuft, bleibt er unten. Hör es dir mit „Vorspielen“ an. Ohne Pedal lässt du die Tasten rechts einfach liegen, bis der Takt vorbei ist. Klingt fast gleich.
+bpm|66
+r|- g4(5) e(3) c(1) | - a(5) f(3) c(1) | - g(5) d(2) h3(1) | - g4(5) e(3) c(1)
+r|- g4(5) e(3) c(1) | - a(5) f(3) c(1) | - g(5) d(2) h3(1) | c4+e+g:4
+l|c3+g3:4 | c3+a3:4 | h2+g3:4 | c3+g3:4 | c3+g3:4 | c3+a3:4 | h2+g3:4 | c3+g3:4
+zeichen|ped 1 1:4.8, ped 2 2:4.8, ped 3 3:4.8, ped 4 4:4.8, ped 5 5:4.8, ped 6 6:4.8, ped 7 7:4.8, ped 8 8:4.8
+
+lektion|p-wechsel|6|Der Pedalwechsel|Erst die Taste, dann der Fuß
+schritt|legato|Beim Pedalwechsel treffen sich zwei Klänge für einen winzigen Moment. Das lernst du am besten mit den Fingern: Lass den alten Basston erst los, wenn der neue schon klingt.
+ziel|48 45 41 43 48
+finger|1 3 5 4 1
+schritt|stueck|Das Häkchen in der Linie heißt: Fuß kurz hoch und gleich wieder runter, sobald der neue Akkord klingt. Also Taste, hoch, runter. Ohne Pedal bleiben die Finger bis zum letzten Moment liegen.
+bpm|60
+r|c4+e+g:4 | c4+e+a:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4
+l|c3(1):4 | a2(3):4 | f2(5):4 | g2(4):4 | c3(1):4
+zeichen|ped 1 2, ped 2 3, ped 3 4, ped 4 5, ped 5 5:4.8
+schritt|stueck|Jetzt schwimmt es richtig: Links perlt, rechts singt, das Pedal wechselt mit jedem Akkord, in Takt 7 zweimal. Ohne Pedal hältst du links den tiefen Ton mit dem kleinen Finger fest, das trägt auch.
+bpm|76
+r|e5(5):3 d(4) | c(3):2 h4(2) c5(3) | a4(1):3 c5(3) | h4(2):4
+r|e5(5):3 d(4) | c(3):2 a4(1):2 | c5(3) a4(1) h(2) d5(4) | c(3):4
+l|c3(5) g(2) c4(1) g3(2) | a2(5) e3(2) a(1) e(2) | f2(5) c3(2) f(1) c(2) | g2(5) d3(2) g(1) d(2)
+l|c3(5) g(2) c4(1) g3(2) | a2(5) e3(2) a(1) e(2) | f2(5) c3(1) g2(5) d3(1) | c3(5) g(2) c4(1):2
+zeichen|p 1, ped 1 2, ped 2 3, ped 3 4, ped 4 5, ped 5 6, ped 6 7, ped 7 7:3, ped 7:3 8, ped 8 8:4.8

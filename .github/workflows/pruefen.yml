@@ -1,0 +1,43 @@
+name: Prüfen
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bauen:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Übersetzen und packen
+        shell: powershell
+        run: ./werkzeug/bauen.ps1 -Fassung 0.0.1; ./werkzeug/bauen.ps1 -Entwicklung; ./werkzeug/packen.ps1 -Fassung 0.0.1
+      - name: Kram und Wege prüfen
+        shell: bash
+        run: |
+          cp -r inhalt ausgabe/pruefung && cp ausgabe/entwicklung/Klavier.exe ausgabe/pruefung/ && cd ausgabe/pruefung; fehler=0
+          for f in daten/kram/*.txt daten/weg/*.txt; do
+            ./Klavier.exe --kram "$(cygpath -w "$f")" "$(cygpath -w "$RUNNER_TEMP/bogen.png")" 4 || fehler=1
+            head -5 "$RUNNER_TEMP/bogen.png.txt"; echo " ($f)"
+          done; exit $fehler
+      - name: Startet das Programm?
+        shell: powershell
+        run: |
+          $p = Start-Process -FilePath ausgabe\programm\Klavier.exe -ArgumentList '--startprobe' -PassThru -RedirectStandardError startprobe-fehler.txt
+          $null = $p.Handle
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); throw 'Startprobe hängt' }
+          Get-Content startprobe-fehler.txt
+          if ($p.ExitCode -ne 0) { throw "Startprobe fehlgeschlagen: $($p.ExitCode)" }
+      - name: Selbsttest, Texte, Lektionen und Pakete
+        shell: bash
+        timeout-minutes: 40
+        run: mkdir -p ausgabe/pruefung/klaenge && cp klaenge-klein/{GeneralUser-GS,fluegel}.sf3 ausgabe/pruefung/klaenge/ && bash werkzeug/pruefen.sh ausgabe/pruefung "$RUNNER_TEMP/selbsttest"
+      - name: Ergebnisse und Bilder aufheben
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selbsttest
+          path: ${{ runner.temp }}/selbsttest
+          if-no-files-found: ignore

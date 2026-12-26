@@ -1,0 +1,284 @@
+paket|Techno|vintage-robot|#7C5CFF|130|Geheimnisvoll|Vier Schläge, kaum Licht, und der Boden macht mit.
+
+# Familie Keller: gerader Beat von leise bis Refrain
+beat|Keller leise|Disco-Maschine
+  36:X...X...X...X...
+  42:..o...o...o...ox
+beat|Keller|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....o.......o.......o.......o...
+  46:..o...o...o...o...o...o...o...o.
+  42:x..xx..xx..xx..xx..xx..xx..xx.xx
+beat|Keller voll|Disco-Maschine
+  36:X...X...X...X...X...X...X..xX...
+  39:....X.......X.......X.......X..x
+  46:..X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  70:x.oxx.oxx.oxx.oxx.oxx.oxx.oxx.ox
+beat|Keller Refrain|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X.x.X...X...X...X...X...X...X..xX.X.
+  38:....o.......o.......o.......o.......o.......o.......o.......o.xx
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  51:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  42:xoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxoxo
+# Familie Halle: gebrochener Beat
+beat|Halle leise|Roboter-Schlagzeug
+  36:X.....X.....X...
+  37:..x.....x..x....
+  42:x...x...x...x.x.
+beat|Halle|Roboter-Schlagzeug
+  36:X..X..X.....X...X..X..X...X.....
+  38:....X.......X.......X.......X..x
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x.
+  46:..............................o.
+beat|Halle voll|Roboter-Schlagzeug
+  36:X..X..X.X..XX...X..X..X.X.XX..X.
+  38:....X..x.x..X.......X..x.x..X.xx
+  39:....X.......X.......X.......X...
+  42:xoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxx
+  46:..o.......o.......o.......o.....
+beat|Kaputter Drucker|Roboter-Schlagzeug
+  36:X..X..X..X..X...X..X....X.X..X..
+  37:.x..x..x..x..x.x.x..x.xx..x.x.xx
+  42:x.x..xx.x.x.xx..x.xx.x.x.xx.xxxx
+  39:....o.........o.....o.......o...
+  56:............x.............x.....
+
+perk|Uhrwerk|Disco-Maschine
+  42:XxoxXxoxXxoxXxoo
+  37:..x.......x..x..
+perk|Shaker-Dauerlauf|Disco-Maschine
+  70:XxoxXxoxXxoxXxoxXxoxXxoxXxoxXxox
+  54:......x.......x.......x.....x.x.
+perk|Blechdose|Roboter-Schlagzeug
+  56:X..x..X..x..X...
+  76:..x..x..x..x..x.
+perk|Tomkarussell|Roboter-Schlagzeug
+  45:X..x..X.........X..x..X.........
+  48:........X..x............X..x..x.
+  41:..............X.............X..X
+perk|Klackerkette|Disco-Maschine
+  75:X..x..x..x..x...X..x..x..x..x.x.
+  77:..x..x..x..x..x...x..x..x..x.x..
+perk|Dampfventil|Disco-Maschine
+  46:..X.......o....x
+  44:x...x..xx...x.x.
+  82:.xx..xx..xx..xx.
+
+fill|Luft anhalten|Disco-Maschine
+  36:X...............
+  42:..x...x...x.....
+  39:............X.XX
+fill|Snaretreppe|Disco-Maschine
+  36:X...X...X...X...X...X...X.X.X.X.
+  38:x...x...x.x.x.x.x.o.o.o.ooooXXXX
+fill|Tomrutsche|Roboter-Schlagzeug
+  36:X...X...X.......
+  50:oxX.............
+  48:....oxX.........
+  45:........oxX.....
+  41:............XxXX
+fill|Großer Anlauf|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X.......
+  38:x...x...x...x...x.x.x.x.ooooXXXX
+  42:..x...x...x...x.................
+fill|Türknall|Disco-Maschine
+  49:X...............
+  36:X...............
+  39:X..o..x.........
+
+# Familie Gummiball: Bass neben dem Schlag
+bass|Gummiball ruhig|Synth-Bass
+  .-2 C2-2! .-2 C2-2 .-2 C2-2! .-2 C2-2
+bass|Gummiball treibend|Synth-Bass
+  .-1 C2-1? C2-1! C2-1? .-1 C2-1? C2-1! C2-1? .-1 C2-1? C2-1! C2-1? .-1 C2-1? C2-1! G2-1
+bass|Gummiball Refrain|Synth-Bass
+  .-1 C2-1 C2-1! C3-1 .-1 C2-1 C2-1! C3-1 .-1 C2-1 C2-1! C3-1 .-1 C2-1 C3-1! G2-1 .-1 C2-1 C2-1! C3-1 .-1 C2-1 C2-1! C3-1 .-1 C2-1 E2-1! G2-1 .-1 B2-1 C3-1! G2-1
+bass|Säurebad|Weltraum
+  C2-1! C2-1? .-1 C3-1! C2-1 .-1 E2-1 G2-1! .-1 C2-1 C2-1? C3-1! .-1 B2-1 G2-1 E2-1 C2-1! C2-1? .-1 C3-1! C2-1 .-1 E2-1 G2-1! .-1 C3-1 .-1 B2-1! G2-1 .-1 E2-1 G2-1
+bass|Tiefgarage|Synth-Bass
+  C2-6! .-2 C2-2 .-1 C2-1? G2-2 E2-2
+bass|Drei gegen vier|Synth-Bass
+  C2-2! .-1 C2-2 .-1 C2-2! .-1 C2-2 .-1 C2-2! G2-2
+bass|Endstation Bass|Synth-Bass
+  C2-2! .-2 G2-2 .-2 C2-8!
+
+# Familie Nebel: Fläche, Rhythmus, Refrain
+akkorde|Nebel Fläche|Himmelschor
+  C4+E4+G4+B4-16? C4+E4+G4+B4-16?
+akkorde|Nebel Rhythmus|Synth-Bläser
+  C4+E4+G4-1! .-2 C4+E4+G4-1? .-2 C4+E4+G4-1! .-3 C4+E4+G4-1 .-2 C4+E4+G4-1! .-2
+akkorde|Nebel Refrain|Synth-Bläser
+  C4+E4+G4-2! .-1 C4+E4+G4-2! .-1 C4+E4+G4-2 .-2 C4+E4+G4-2! .-1 C4+E4+G4-1? G4+C5+E5-2!
+akkorde|Echo im Schacht|80er E-Piano
+  .-3 C4+E4+G4+B4-1! .-2 C4+E4+G4+B4-1 .-2 C4+E4+G4+B4-1? .-6 .-3 C4+E4+G4+B4-1! .-2 C4+E4+G4+B4-1 .-2 C4+E4+G4+B4-1? .-2 C4+E4+G4+B4-1! .-3
+akkorde|Leuchtröhre|Videospiel
+  C4-1! E4-1 G4-1? C5-1 G4-1! E4-1 C5-1? G4-1 C4-1! E4-1 B4-1? G4-1 C5-1! G4-1 E4-1? G4-1
+akkorde|Glaspuls|Kristallhöhle
+  C5-1! .-1 G4-1 .-1 B4-1 .-1 G4-1? .-1 C5-1! .-1 E5-1 .-1 B4-1 .-1 G4-1? .-1
+akkorde|Kolbenmotor|Rockorgel
+  .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1! .-1 .-2 C4+E4+G4-1! C4+E4+G4-1?
+akkorde|Flutlicht|Streichorchester
+  C4+G4+C5+E5-14! .-2 C4+G4+B4+E5-14 .-2
+akkorde|Licht an|Synth-Bläser
+  C3+G3+C4+E4+G4-14! .-2
+
+# Stimmung Am Dm F Em. Frage passt auf Takt 1-2, Antwort auf Takt 3-4
+melodie|Nachtbus Frage|Weltraum
+  A4-1! A4-1? .-1 C5-1 .-2 E5-2! .-2 D5-2 C5-2 .-2 A4-1! A4-1? .-1 D5-1 .-2 F5-2! .-2 E5-2 D5-2 .-2
+melodie|Nachtbus Antwort|Weltraum
+  A4-1! A4-1? .-1 C5-1 .-2 F5-2! .-2 E5-2 C5-2 .-2 B4-1! B4-1? .-1 D5-1 .-2 G5-2! E5-6 .-2
+melodie|Nachtbus Refrain|Synth-Bläser
+  E5-3! E5-3 A5-4! G5-2 E5-4 F5-3! F5-3 A5-4! G5-2 F5-4 E5-3! E5-3 C6-4! B5-2 A5-4 G5-3! G5-3 B5-4! A5-2 G5-4
+melodie|Blinklicht Frage|Videospiel
+  .-2 E5-1! .-1 E5-1 .-1 C5-2 .-2 A4-2! C5-1 .-3 .-2 F5-1! .-1 F5-1 .-1 D5-2 .-2 A4-2! D5-1 .-3
+melodie|Blinklicht Antwort|Videospiel
+  .-2 C6-1! .-1 C6-1 .-1 A5-2 .-2 F5-2! A5-1 .-3 .-2 B5-1! .-1 G5-1 .-1 E5-2 B4-2 D5-2! E5-4
+melodie|Dreierschleife|Kristallhöhle
+  A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 A5-1! E5-1? D5-1 E5-2
+melodie|Morgens um sechs|Himmelschor
+  E5-12! D5-2 C5-2 D5-8 F5-8! A5-10! G5-2 F5-4 G5-4 B4-4 E5-8
+melodie|Letzte Bahn|Weltraum
+  A5-2! E5-2 C5-2 B4-2 A4-8!
+
+effekt|Rauschanlauf|anlauf-rauschen.wav
+effekt|Sägen-Anlauf|anlauf-saege.wav
+effekt|Kellerfahrt|abfahrt.wav
+effekt|Tiefschlag|tiefschlag.wav
+effekt|Laserstrahl|laser.wav
+effekt|Rückwärtsbecken|rueckwaertsbecken.wav
+effekt|Stahltreffer|stahltreffer.wav
+effekt|Lagerhallen-Akkord|akkordstich.wav
+effekt|Säuretropfen|saeuretropfen.wav|4
+effekt|Zerhacktes Aah|zerhackte-stimme.wav|4
+
+# Familie Nebelmaschine: Offbeat-Becken statt dichter Hi-Hats, von leise bis Refrain
+beat|Nebelmaschine leise|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  70:..x...x...x...x...x...x...x...x.
+  37:..........................x..x..
+beat|Nebelmaschine|Disco-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  46:..o...o...o...o...o...o...o...o.
+  37:...x..x....x..x....x..x....x.xx.
+  44:x...x...x...x...x...x...x...x...
+beat|Nebelmaschine voll|Disco-Maschine
+  36:X...X...X...X...X...X...X..xX.x.
+  51:..X...X...X...X...X...X...X...X.
+  39:....X.......X.......X.......X...
+  37:...x..x....x..x....x..x....x.xx.
+  70:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+beat|Nebelmaschine Refrain|Disco-Maschine
+  49:X...............................X...............................
+  36:X...X...X...X...X...X...X...X..xX...X...X...X..xX...X...X.X.XX..
+  39:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  54:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  45:...x..x....x..x....x..x....x..x....x..x....x..x....x..x....x....
+  37:..x..x.x..x..x.x..x..x.x..x..x.x..x..x.x..x..x.x..x..x.x..x..x.x
+# Familie Schwerlast: halbes Tempo im Kopf, dicke Trommeln
+beat|Schwerlast leise|Roboter-Schlagzeug
+  36:X.........x.....
+  39:........X.......
+  42:x...x...x...x...
+beat|Schwerlast|Roboter-Schlagzeug
+  36:X.....X...X.....X.....X...X..X..
+  38:........X...............X.......
+  39:........X...............X.......
+  42:x.x.x.xxx.x.x.x.x.x.x.xxx.x.xxx.
+  41:..............x.............x.X.
+beat|Schwerlast voll|Roboter-Schlagzeug
+  36:X..X..X...X..X..X..X..X...X.X.X.
+  38:........X......x........X...x.xX
+  39:........X...............X.......
+  42:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+  46:....o.......o.......o.......o...
+  41:...x......x........x........x.x.
+beat|Nur das Nötigste|Disco-Maschine
+  36:X...X...X...X...X...X...X..X....
+  75:......x...............x......x..
+perk|Dreierpendel|Roboter-Schlagzeug
+  76:X..x..X..x..X..x..X..x..X..x..X..x..X..x..X..x..X..x..X..x..X...
+  42:....x.......x.......x.......x.......x.......x.......x.......x...
+perk|Hydraulik|Disco-Maschine
+  44:..x...x...x...xx..x...x...x...xx
+  39:.......x..x............x..x..x..
+  45:X.....x...o.....X.....x...o.....
+perk|Ventilator|Disco-Maschine
+  51:x.xxx.xxx.xxx.xx
+  81:........x.......
+perk|Tackerkolonne|Roboter-Schlagzeug
+  37:X.X..X.x..X.x.X.X.X..X.x..Xxx.X.
+  56:....o...............o.......x...
+perk|Werkbank|Roboter-Schlagzeug
+  63:..x..X..x..x......x..X..x..x.Xx.
+  64:X.......X.....x.X.......X.......
+  69:.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x
+fill|Kurzschluss|Roboter-Schlagzeug
+  36:X..X............
+  39:X..X..X..X..X.X.
+  42:..............xx
+fill|Fließband stockt|Disco-Maschine
+  36:X...X...X..X..X.X..X..X.X.X.....
+  39:....X.......X.......X.....X.....
+  37:..x...x...x...x.............XXXX
+fill|Klatschlawine|Disco-Maschine
+  36:X...X...X...X...X...X...........
+  39:x.......x.......x...x...x.x.xxXX
+  54:........x.x.x.x.x.x.x.x.xxxxoooo
+fill|Pause mit Ansage|Roboter-Schlagzeug
+  36:X...............
+  41:..........X..X..
+  38:............X..X
+# Bass
+bass|Förderband|Synth-Bass
+  C2-1! C2-1? C2-1 C2-1? C2-1! C2-1? C2-1 C2-1? C2-1! C2-1? C2-1 C2-1? C2-1! C2-1? E2-1 G2-1?
+bass|Kabeltrommel|Synth-Bass
+  C2-3! C2-3 C2-2 C2-3! G2-3 C3-2 C2-3! C2-3 C2-2 C3-3! B2-3 G2-2
+bass|Pressluft|Weltraum
+  C2-2! .-2 C3-1! .-1 C2-2 .-2 C2-1! .-1 G2-2 .-2 C2-2! .-2 C3-1! .-1 C2-2 .-1 E2-1 G2-1! .-1 C3-1 .-1 B2-1! G2-1
+bass|Unter der Halle|Synth-Bass
+  C2-14! .-2 C2-10! .-2 G2-4 C2-14! .-2 C2-6! .-2 E2-4 G2-4!
+bass|Kein Handyempfang|Synth-Bass
+  .-4 C2-1! C2-1 .-2 .-4 C2-1! .-1 G2-1 .-1 .-4 C2-1! C2-1 .-2 .-2 E2-1 .-1 G2-1! .-1 B2-1 .-1
+# Akkorde
+akkorde|Grubenlampe Fläche|Traumwelt
+  C4+G4+C5-16? C4+G4+E5-16? C4+G4+C5-16? C4+E4+G4-16?
+akkorde|Grubenlampe Puls|Weltraum
+  C4+G4-1! .-1 C4+G4-1? .-1 C4+G4-1 .-1 C4+G4-1? .-1 E4+G4-1! .-1 E4+G4-1? .-1 E4+G4-1 .-1 G4+C5-1? .-1
+akkorde|Sirenenstich|Synth-Bläser
+  C4+E4+G4+C5-2! .-14 C4+E4+G4+C5-2! .-4 C4+E4+G4+C5-1 .-1 C4+E4+G4+C5-2! .-6
+akkorde|Rolltreppe|Weltraum
+  C4-1! G4-1? C5-1 E4-1? G4-1! C5-1? E5-1 G4-1? C5-1! E5-1? G5-1 C5-1? E5-1! C5-1? G4-1 E4-1?
+akkorde|Kirche im Keller|Kirchenorgel
+  C4+G4+C5-8! E4+G4+C5-8 C4+G4+E5-12 C4+G4+C5-4?
+akkorde|Dreiklang im Takt|80er E-Piano
+  C4+E4+G4-3! C4+E4+G4-3? C4+E4+G4-3! C4+E4+G4-3? C4+E4+G4-2! G4+C5-2 C4+E4+G4-3! C4+E4+G4-3? C4+E4+G4-3! C4+E4+G4-3? E4+G4+C5-4!
+# Melodien über Am Dm F Em
+melodie|Notausgang Frage|Synth-Bläser
+  E5-2! .-1 E5-1 D5-2 C5-2 A4-3! .-5 D5-2! .-1 D5-1 C5-2 A4-2 D5-3! .-5
+melodie|Notausgang Antwort|Synth-Bläser
+  C5-2! .-1 C5-1 D5-2 E5-2 G5-3! .-1 E5-2 D5-2 E5-2! .-1 E5-1 D5-2 G4-2 E4-4! .-4
+melodie|Notausgang Refrain|Weltraum
+  A5-4! .-1 G5-1 E5-2 A5-2! G5-2 E5-4 D5-4! .-1 E5-1 G5-2 A5-6! .-2 C6-4! .-1 A5-1 G5-2 A5-2! G5-2 E5-4 G5-6! E5-2 D5-2 E5-4! .-2
+melodie|Morsezeichen|Videospiel
+  A5-1! .-1 A5-1 .-1 A5-1 .-1 E5-3! .-1 E5-1 .-1 G5-2 .-2 .-8 A5-1! .-1 A5-1 .-1 E5-2! .-2
+melodie|Neonfisch|Kristallhöhle
+  A4-1! C5-1 E5-1 .-1 G5-2! E5-1 .-1 D5-1! E5-1 C5-1 .-1 A4-2! .-2 A4-1! D5-1 E5-1 .-1 A5-2! E5-1 .-1 D5-1! C5-1 A4-1 .-1 D5-2! .-2
+melodie|Leere Halle|Panflöte
+  A4-6 C5-2? E5-8! D5-6 E5-2? A5-8! G5-6 E5-2? C5-8! D5-4 E5-2 G5-2 E5-8!
+melodie|Zwei Töne reichen|Videospiel
+  A4-1! .-2 A4-1 .-2 C5-1! .-1 A4-1 .-2 A4-1? .-1 C5-1! .-2
+effekt|Stromtreppe|stromtreppe.wav|4
+effekt|Aah von hinten|rueckwaerts-aah.wav
+effekt|Stecker gezogen|stecker-gezogen.wav
+effekt|Sprungfeder|sprungfeder.wav
+effekt|Blechtor-Akkord|blechtor.wav
+effekt|Robo sagt Budabu|robo-silben.wav|4
+effekt|Knisterkasten|knisterkasten.wav|4
+effekt|Dampf ablassen|dampf-ab.wav
+effekt|Trafohäuschen|trafo.wav
+effekt|Scherben im Flur|scherben.wav
+
+# aufbau: 1|Keller leise|4; 1|Nebel Fläche|4; 3|Gummiball ruhig|10; 3|Rauschanlauf|2; 5|Keller|6; 5|Echo im Schacht|8; 5|Nachtbus Frage|2; 7|Nachtbus Antwort|2; 9|Uhrwerk|4; 9|Nachtbus Frage|2; 11|Snaretreppe|2; 11|Nachtbus Antwort|2; 13|Keller Refrain|7; 13|Tiefschlag|1; 13|Gummiball Refrain|7; 13|Nebel Refrain|8; 13|Leuchtröhre|8; 13|Nachtbus Refrain|8; 13|Shaker-Dauerlauf|7; 20|Luft anhalten|1; 21|Halle leise|2; 21|Flutlicht|4; 21|Morgens um sechs|4; 21|Tiefgarage|1; 23|Großer Anlauf|2; 23|Rauschanlauf|2; 25|Keller Refrain|4; 25|Stahltreffer|1; 25|Gummiball Refrain|4; 25|Nebel Refrain|4; 25|Glaspuls|4; 25|Nachtbus Refrain|4; 25|Shaker-Dauerlauf|4; 29|Türknall|1; 29|Endstation Bass|1; 29|Licht an|1; 29|Letzte Bahn|1

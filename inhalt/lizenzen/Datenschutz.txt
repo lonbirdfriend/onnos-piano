@@ -1,0 +1,40 @@
+﻿Datenschutz in Onnos Klavier
+
+Verantwortlich: {anbieter}, {anschrift}, {kontakt}
+
+Kurz gesagt
+Kein Konto nötig, keine Werbung, keine Nutzungsstatistik. Das Programm funktioniert ohne Internet.
+{nur suche}
+Nur die Suche nach neuen Fassungen fragt online nach, und die lässt sich abschalten.
+{ende}
+{nur ohnesuche}
+Diese Fassung stellt von sich aus keine Verbindung ins Internet her.
+{ende}
+
+Was auf diesem Rechner gespeichert wird
+- Spielstand, Einstellungen und gewählte Sprache: %APPDATA%\OnnosKlavier
+- Eigene Songs, Loops, Liedtexte und Klänge: im Programmordner
+- Fotos von Onnos Zimmer, wenn Sie welche machen: in Ihrem Bilderordner
+- Zwischendateien für eigene Klänge: im Ordner für temporäre Dateien
+Nichts davon bekommen wir zu sehen. Beim Deinstallieren können Sie Spielstand und eigene Songs mit löschen. Fotos bleiben, bis Sie sie selbst löschen.
+
+Mikrofon
+Es läuft nur, solange im Studio ein eigener Klang aufgenommen wird, höchstens 15 Sekunden am Stück. Die Aufnahme bleibt auf diesem Rechner.
+
+{nur suche}
+Suche nach neuen Fassungen
+Höchstens einmal am Tag fragt das Programm bei GitHub, ob es eine neue Fassung gibt, und lädt sie bei Bedarf herunter. GitHub sieht dabei, wie jede Internetseite, die IP-Adresse, den Zeitpunkt und die aufgerufene Adresse. Namen, Spielstand oder andere Angaben schickt das Programm nicht mit. Wir selbst erhalten keine IP-Adressen.
+Anbieter: GitHub, Inc., USA. Datenschutzhinweise: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+Zweck und Grundlage: aktuelle und sichere Fassungen verteilen, Art. 6 Abs. 1 Buchstabe f DSGVO.
+Abschalten: im Programm unter „Für Erwachsene“, Abschnitt „Datenschutz“.
+{ende}
+{nur store}
+Neue Fassungen
+Sie kommen über den Microsoft Store. Dafür gelten die Datenschutzhinweise von Microsoft.
+{ende}
+
+Links
+Unter „Für Erwachsene“ gibt es Knöpfe, die eine Internetseite oder Ihr E-Mail-Programm öffnen. Erst wenn Sie darauf klicken, gelten die Datenschutzhinweise der jeweiligen Seite. Schreiben Sie uns, benutzen wir Ihre Angaben nur für die Antwort.
+
+Ihre Rechte
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch und dürfen sich bei einer Datenschutzbehörde beschweren. Schreiben Sie dazu an {kontakt}.

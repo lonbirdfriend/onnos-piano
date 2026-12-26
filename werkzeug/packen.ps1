@@ -1,0 +1,55 @@
+﻿# Stellt den Programmordner und das Paket für die Selbstaktualisierung zusammen. Vorher bauen.ps1 laufen lassen.
+# Aufruf: packen.ps1 -Fassung 1.2 -Quelle besitzer/projekt [-Veroeffentlichen]     Die kleinen Klänge müssen in "klaenge-klein" liegen (werkzeug\klaenge-klein.py), sonst kommen die großen aus "klaenge" hinein. Beide sind zu groß für Git.
+# Quelle ist das GitHub-Projekt, in dessen Releases neue Fassungen liegen. Name, Anschrift, Kontakt und Adressen kommen aus inhalt\daten\kauf.txt.
+# Fehlt eine Angabe, warnt das Skript. Mit -Veroeffentlichen bricht es dann ab, ebenso bei allem, was pruefe-paket.ps1 beanstandet.
+param([Parameter(Mandatory)][ValidatePattern('^\d+(\.\d+){1,3}$')][string]$Fassung, [ValidatePattern('^$|^[\w.-]+/[\w.-]+$')][string]$Quelle = '', [switch]$Veroeffentlichen)
+$ErrorActionPreference = 'Stop'; $wurzel = Split-Path $PSScriptRoot; $aus = Join-Path $wurzel 'ausgabe'; $prog = Join-Path $aus 'programm'; . (Join-Path $PSScriptRoot 'festes.ps1')
+$bau = Lies-Bau "$aus\Klavier.exe"; if ($bau.Fassung -ne $Fassung) { throw "Klavier.exe ist Fassung $($bau.Fassung), gepackt werden soll $Fassung. Erst bauen.ps1 -Fassung $Fassung ausführen." }
+if ($bau.Store) { $Quelle = '' } # den Nachschub liefert der Store
+
+# ---------- Angaben, die nur der Anbieter machen kann ----------
+$daten = Join-Path $wurzel 'inhalt\daten'; $braucht = 'anbieter', 'anschrift', 'kontakt', 'webseite', 'projekt', 'quellen', 'kaffee'; $projekt = if ($Quelle) { "https://github.com/$Quelle" } else { '' } # gilt, wenn projekt= leer ist
+$fehlt = @($braucht | Where-Object { -not (Hole-Angabe $daten $_) -and -not ($_ -eq 'projekt' -and $projekt) } | ForEach-Object { "$_= in daten\kauf.txt" })
+if (-not $bau.Store) { if (-not $Quelle) { $fehlt += '-Quelle, das GitHub-Projekt mit den Releases' }; if (-not ((Lies-Zeilen "$daten\update.txt") -match '^schluessel=.{40,}')) { $fehlt += 'öffentlicher Schlüssel in daten\update.txt (schluessel-anlegen.ps1)' } }
+foreach ($f in $fehlt) { Write-Warning "Noch leer: $f" }; if ($fehlt -and $Veroeffentlichen) { throw "Nicht veröffentlichbar, $($fehlt.Count) Angaben fehlen." }
+
+# ---------- Inhalt ----------
+if (Test-Path $prog) { Remove-Item -Recurse -Force $prog }; New-Item -ItemType Directory -Force $prog | Out-Null
+Copy-Item -Recurse (Join-Path $wurzel 'inhalt\*') $prog; $klein = Join-Path $wurzel 'klaenge-klein'
+# Studio-Klänge gegen die kleinen tauschen, jeder muss da sein
+if (Test-Path "$klein\studio") { $st = "$prog\daten\studio\klaenge"; $soll = @(Get-ChildItem $st -Recurse -Filter *.wav); foreach ($w in $soll) { $n = Join-Path "$klein\studio" $w.FullName.Substring($st.Length + 1); $k = '.ogg', '.flac' | ForEach-Object { [IO.Path]::ChangeExtension($n, $_) } | Where-Object { Test-Path $_ } | Select-Object -First 1; if (-not $k) { throw "Kleiner Klang fehlt: $n (werkzeug\klaenge-klein.py laufen lassen)" }; Copy-Item $k $w.DirectoryName; Remove-Item -Force $w.FullName } }
+Copy-Item (Join-Path $aus 'Klavier.exe') $prog; foreach ($n in 'Onno geht spazieren.scr', 'Onno Goes for a Walk.scr') { Copy-Item (Join-Path $aus 'Schoner.scr') (Join-Path $prog $n) }
+# Was in der exe steckt, liegt nicht noch einmal offen daneben
+$still = Hole-Stille (Join-Path $wurzel 'quelltext')
+# Kommentare braucht das Programm nur in zwei Fällen: "# aufbau:" im Studio und die Herkunft unter den Liedtexten (daten\texte). Dazu die Anleitung oben in den Dateien, die man ergänzen darf
+foreach ($f in Get-ChildItem "$prog\daten" -Recurse -File -Filter *.txt | Where-Object { $_.FullName -notlike "$prog\daten\texte\*" }) {
+    $r = $f.FullName.Substring("$prog\daten\".Length).Replace('\', '/'); $offen = $f.Name -in 'witze.txt', 'onno.txt', 'wissen.txt'; $kopf = $true; $weg = 0
+    $neu = foreach ($z in [IO.File]::ReadAllLines($f.FullName, $utf8)) {
+        if ($z.TrimStart().StartsWith('#')) { if (($offen -and $kopf) -or ($r -like 'studio/*' -and $z -match '^\s*#\s*aufbau:')) { $z } else { $weg++ }; continue }; if ($z.Trim()) { $kopf = $false }
+        if (($f.Name -eq 'onno.txt' -and (Ist-Spruch $z)) -or ($r -like 'en/worte/*' -and (Ist-Still $z $still))) { $weg++; continue }; $z }
+    if ($weg) { [IO.File]::WriteAllText($f.FullName, ((@($neu) -join "`n").Trim("`n") + "`n"), $utf8) } }
+[IO.File]::WriteAllText("$prog\daten\fassung.txt", "$Fassung`n", $utf8)
+$u = [regex]::Replace([IO.File]::ReadAllText("$prog\daten\update.txt"), '(?m)^quelle=.*$', "quelle=$Quelle"); [IO.File]::WriteAllText("$prog\daten\update.txt", $u, $utf8)
+if ($projekt -and -not (Hole-Angabe $daten 'projekt')) { $u = [regex]::Replace([IO.File]::ReadAllText("$prog\daten\kauf.txt"), '(?m)^projekt=.*$', "projekt=$projekt"); [IO.File]::WriteAllText("$prog\daten\kauf.txt", $u, $utf8) }
+
+# ---------- Texte: {name} einsetzen, {nur suche} … {ende} auswählen. Dieselben Regeln wie in Rechtstexte.cs ----------
+$gilt = @(if ($Quelle) { 'suche' } else { 'ohnesuche' }) + $(if ($bau.Store) { 'store' } else { 'direkt' }); $bom = New-Object Text.UTF8Encoding $true; $eigene = 'Bedingungen', 'Terms', 'Datenschutz', 'Privacy', 'Sicherheit', 'Security', 'Fremdteile', 'Third-Party'
+foreach ($f in @("$prog\LIESMICH.txt", "$prog\README.txt") + ($eigene | ForEach-Object { "$prog\lizenzen\$_.txt" })) {
+    $en = (Split-Path $f -Leaf) -in 'README.txt', 'Terms.txt', 'Privacy.txt', 'Security.txt', 'Third-Party.txt'; $t = [IO.File]::ReadAllText($f, $utf8)
+    $t = [regex]::Replace($t, '(?ms)^\{nur (\w+)\}\r?\n(.*?)^\{ende\}\r?\n?', { param($m) if ($gilt -contains $m.Groups[1].Value) { $m.Groups[2].Value } else { '' } }); $t = [regex]::Replace($t, '(\r?\n){3,}', "`r`n`r`n")
+    $t = [regex]::Replace($t, '\{(\w+)\}', { param($m) $n = $m.Groups[1].Value; if ($n -eq 'fassung') { return $Fassung }; $v = if ($en) { Hole-Angabe $daten "${n}_en" }; if (-not $v) { $v = Hole-Angabe $daten $n }; if (-not $v -and $n -eq 'projekt') { $v = $projekt }; if ($v) { $v } elseif ($en) { "[$n to follow]" } else { "[$n folgt]" } })
+    [IO.File]::WriteAllText($f, $t, $bom) }
+
+# Liste aller Dateien mit Prüfsumme: Daran erkennt eine neue Fassung, was jemand selbst geändert hat und was weg kann
+$zeilen = Get-ChildItem $prog -Recurse -File | Where-Object { $_.Name -ne 'dateien.txt' } | Sort-Object FullName | ForEach-Object { (Get-FileHash $_.FullName -Algorithm SHA256).Hash + '|' + $_.FullName.Substring($prog.Length + 1).Replace('\', '/') }
+[IO.File]::WriteAllText("$prog\daten\dateien.txt", ($zeilen -join "`n") + "`n", $utf8)
+# Klänge ändern sich selten und bleiben aus dem Aktualisierungspaket draußen
+Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+$zip = Join-Path $aus 'aktualisierung.zip'; if (Test-Path $zip) { Remove-Item $zip }
+if (-not $bau.Store) { $z = [IO.Compression.ZipFile]::Open($zip, 'Create'); try { Get-ChildItem $prog -Recurse -File | ForEach-Object { $n = $_.FullName.Substring($prog.Length + 1).Replace('\', '/'); [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($z, $_.FullName, $n, 'Optimal') } } finally { $z.Dispose() } }
+$kl = Join-Path $wurzel 'klaenge'; $namen = [IO.File]::ReadAllLines("$prog\daten\instrumente.txt") | Where-Object { $_ -match '\|klaenge/([^|]+)\.sf2\|' } | ForEach-Object { $matches[1] } | Sort-Object -Unique
+if (Test-Path "$klein\*.sf3") { New-Item -ItemType Directory -Force "$prog\klaenge" | Out-Null; foreach ($n in $namen) { if (-not (Test-Path "$klein\$n.sf3")) { throw "Kleiner Klang fehlt: $n.sf3 (werkzeug\klaenge-klein.py laufen lassen)" }; Copy-Item "$klein\$n.sf3" "$prog\klaenge" } }
+elseif (Test-Path $kl) { Write-Warning 'Ordner klaenge-klein fehlt: Das Paket bekommt die großen Klänge und wird riesig.'; Copy-Item -Recurse $kl $prog } else { Write-Warning 'Ordner klaenge fehlt: Der Programmordner hat keine Klänge.' }
+
+# Zum Schluss prüft ein eigenes Skript den fertigen Ordner und bricht bei jeder Beanstandung ab
+& (Join-Path $PSScriptRoot 'pruefe-paket.ps1') -Ordner $prog -Veroeffentlichen:$Veroeffentlichen

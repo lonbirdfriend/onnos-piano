@@ -1,0 +1,50 @@
+# Was in der Browserfassung anders heißt. Deutsch wie im Quelltext<Tab>Deutsch im Browser<Tab>Englisch im Browser
+Zeigen	Noch einmal laden	Download again
+Im Ordner zeigen	Herunterladen	Download
+In den Papierkorb	Löschen	Delete
+Der alte ist im Papierkorb von Windows.	Der alte ist weg.	The old one is gone.
+Mit dem alten Namen ersetzt er den alten Klang, und der kommt in den Papierkorb	Mit dem alten Namen ersetzt er den alten Klang	With the old name it replaces the old sound
+{0} liegt im Papierkorb von Windows.	{0} ist gelöscht.	{0} has been deleted.
+„{0}“ liegt im Papierkorb von Windows.	„{0}“ ist gelöscht.	“{0}” has been deleted.
+Sterne, Lektionen, Kluntjes, Zimmer, Loops, Songs und aufgenommene Klänge kommen in den Papierkorb von Windows. Von dort lassen sie sich zurückholen, bis er geleert wird.	Sterne, Lektionen, Kluntjes, Zimmer, Loops, Songs und aufgenommene Klänge sind dann weg. Direkt danach lässt es sich noch einmal zurückholen.	Stars, lessons, Kluntjes, rooms, loops, songs and recorded sounds will be gone. You get one chance to undo it straight afterwards.
+Gelöscht.	Gelöscht.	Deleted.
+Zurückholen	Zurückholen	Undo
+Es ist wieder da.	Es ist wieder da.	It’s back.
+Noch einmal laden	Noch einmal laden	Download again
+Foto gemacht. Es liegt bei deinen Bildern.	Foto gemacht.	Photo taken.
+Ordner öffnen und eigene Lieder als MIDI-Datei hineinlegen	Eigene Lieder als MIDI-Datei holen	Add your own songs as MIDI files
+Windows lässt mich da nicht ran. Kopier die Datei erst auf den Desktop.	Der Browser lässt mich da nicht ran.	The browser won’t let me near it.
+Windows macht das gerade nicht auf.	Der Browser macht das gerade nicht auf.	The browser won’t open that right now.
+Dieses Windows kann solche Dateien nicht lesen. Eine WAV-Datei geht immer.	Diese Datei kann der Browser nicht lesen. Eine WAV-Datei geht immer.	The browser can’t read this file. A WAV file always works.
+Diese Sorte kennt Windows nicht. Eine WAV-Datei geht immer.	Diese Sorte kennt der Browser nicht. Eine WAV-Datei geht immer.	The browser doesn’t know this kind. A WAV file always works.
+Das Mikrofon lässt sich nicht einschalten. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	Das Mikrofon lässt sich nicht einschalten. Erlaub es links neben der Adresse und probier es noch einmal.	The microphone won’t switch on. Allow it next to the address bar and try again.
+Es kam gar nichts an. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	Es kam gar nichts an. Schau links neben der Adresse, ob das Mikrofon erlaubt ist.	Nothing came through at all. Check next to the address bar that the microphone is allowed.
+Der Browser lässt mich nicht ans Mikrofon. Erlaub es links neben der Adresse und probier es noch einmal.	Der Browser lässt mich nicht ans Mikrofon. Erlaub es links neben der Adresse und probier es noch einmal.	The browser won’t let me use the microphone. Allow it next to the address bar and try again.
+Ich finde kein Mikrofon. Steck eins an oder nimm ein Headset.	Ich finde kein Mikrofon. Steck eins an oder nimm ein Headset.	I can’t find a microphone. Plug one in or use a headset.
+Mikrofon {0}	Mikrofon {0}	Microphone {0}
+Mikrofon von Windows	Mikrofon vom Gerät	The device’s microphone
+Bluetooth: Windows reicht Keyboards ohne Kabel meist nicht an Programme wie dieses weiter. Mit dem USB-Kabel klappt es.	Bluetooth: Keyboards ohne Kabel kommen im Browser meist nicht an. Mit dem USB-Kabel klappt es.	Bluetooth: wireless keyboards usually don’t reach the browser. Use the USB cable instead.
+An deinen Spielstand komme ich nicht heran, ein anderes Programm hält ihn fest. Mach {0} zu und gleich wieder auf, sonst wird nichts gesichert.	An deinen Spielstand komme ich nicht heran. Lade die Seite neu, sonst wird nichts gesichert.	I can’t get at your progress. Reload the page, or nothing will be saved.
+An deinen letzten Song komme ich gerade nicht heran, ein anderes Programm hält ihn fest.	An deinen letzten Song komme ich gerade nicht heran.	I can’t get at your last song just now.
+Aus einer Tür wird ein Schlagzeug. Deine Klänge bleiben auf diesem Computer. {0}	Aus einer Tür wird ein Schlagzeug. Deine Klänge bleiben in diesem Browser. {0}	A door becomes a drum kit. Your sounds stay in this browser. {0}
+Da ist etwas schiefgegangen. Meistens kannst du einfach weitermachen. Wenn nicht, schließ das Programm und öffne es neu.	Da ist etwas schiefgegangen. Meistens kannst du einfach weitermachen. Wenn nicht, lade die Seite neu.	Something went wrong. Usually you can simply carry on. If not, reload the page.
+Das Mikrofon wird gerade von einem anderen Programm benutzt. Schließ das erst.	Das Mikrofon wird gerade woanders benutzt. Schließ das erst.	Something else is using the microphone. Close that first.
+Das alles bleibt auf diesem Computer. Nichts davon wird verschickt.	Das alles bleibt in diesem Browser. Verschickt wird nur, was du selbst teilst.	All of it stays in this browser. Only what you share yourself gets sent.
+Das ließ sich nicht speichern. Ist die Festplatte voll?	Das ließ sich nicht speichern. Ist der Speicher voll?	That couldn’t be saved. Is the storage full?
+Dein Loop lässt sich gerade nicht sichern. Ist die Festplatte voll? Speicher ihn lieber selbst.	Dein Loop lässt sich gerade nicht sichern. Ist der Speicher voll? Speicher ihn lieber selbst.	Your loop can’t be backed up right now. Is the storage full? Better save it yourself.
+Dein Song lässt sich gerade nicht sichern. Ist die Festplatte voll? Speicher ihn lieber selbst.	Dein Song lässt sich gerade nicht sichern. Ist der Speicher voll? Speicher ihn lieber selbst.	Your song can’t be backed up right now. Is the storage full? Better save it yourself.
+Dein Spielstand lässt sich gerade nicht sichern. Ist die Festplatte voll? Ich versuche es weiter.	Dein Spielstand lässt sich gerade nicht sichern. Ist der Speicher voll? Ich versuche es weiter.	Your progress can’t be saved right now. Is the storage full? I’ll keep trying.
+Deine Aufnahmen bleiben auf diesem Computer, im Ordner „{0}“. Das Original heben wir immer auf.	Deine Aufnahmen bleiben in diesem Browser. Das Original heben wir immer auf.	Your recordings stay in this browser. We always keep the original.
+Ein anderes Programm benutzt dein Keyboard. Schließ es, dann geht es hier weiter.	Ein anderes Programm benutzt dein Keyboard. Schließ es und lade die Seite neu.	Another program is using your keyboard. Close it and reload the page.
+Hier im Programm ist es jetzt laut genug.	Hier ist es jetzt laut genug.	It’s loud enough in here now.
+Klick auf dein Bild. Jeder hat eigene Sterne, Kluntjes, Zimmer und Songs. Beim Wechseln startet das Programm kurz neu.	Klick auf dein Bild. Jeder hat eigene Sterne, Kluntjes, Zimmer und Songs. Beim Wechseln lädt die Seite kurz neu.	Click your picture. Everyone has their own stars, Kluntjes, rooms and songs. Switching reloads the page.
+Hast du schon eins? Schalt es ein und steck das USB-Kabel an. Das Programm merkt es von allein.	Hast du schon eins? Schalt es ein, steck das USB-Kabel an und erlaub es dem Browser, wenn er fragt.	Already have one? Switch it on, plug in the USB cable and say yes when the browser asks.
+Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner. Nichts davon wird verschickt, auch keine Nutzungsstatistik.	Spielstand, Aufnahmen, Songs und eigene Klänge bleiben in diesem Browser. Zum Server gehen sie nur, wenn du dich anmeldest oder etwas teilst.	Progress, recordings, songs and your own sounds stay in this browser. They only go to the server if you sign in or share something.
+Diese Fassung stellt von sich aus keine Verbindung ins Internet her.	Leert jemand die Browserdaten, ist auch der Spielstand weg. Mit einer Anmeldung bleibt er erhalten.	If someone clears the browser data, the progress goes too. Signing in keeps it safe.
+Musik und Klänge vom Computer holen. Du kannst sie auch einfach hierherziehen.	Musik und Klänge vom Gerät holen. Du kannst sie auch einfach hierherziehen.	Get music and sounds from your device. You can also just drag them here.
+Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran. Auf dem Bildschirm spielen geht trotzdem.	Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran. Auf dem Bildschirm spielen geht trotzdem.	On iPhone and iPad, a browser can’t reach keyboards. Playing on the screen works all the same.
+Dieser Browser kommt nicht an Keyboards heran. Mit Chrome, Edge oder Firefox klappt es.	Dieser Browser kommt nicht an Keyboards heran. Mit Chrome, Edge oder Firefox klappt es.	This browser can’t reach keyboards. Chrome, Edge or Firefox can.
+Der Browser lässt mich nicht an dein Keyboard. Klick links neben der Adresse auf das Symbol, erlaub dort MIDI-Geräte und lade die Seite neu.	Der Browser lässt mich nicht an dein Keyboard. Klick links neben der Adresse auf das Symbol, erlaub dort MIDI-Geräte und lade die Seite neu.	The browser won’t let me near your keyboard. Click the icon to the left of the address, allow MIDI devices there and reload the page.
+Der Browser findet gerade gar keine Keyboards. Steck deins neu ein und lade die Seite neu.	Der Browser findet gerade gar keine Keyboards. Steck deins neu ein und lade die Seite neu.	The browser can’t find any keyboards at the moment. Plug yours in again and reload the page.
+Es ist gerade kein Keyboard verbunden. Fragt der Browser nach MIDI-Geräten, sag Ja.	Es ist gerade kein Keyboard verbunden. Fragt der Browser nach MIDI-Geräten, sag Ja.	No keyboard is connected right now. If the browser asks about MIDI devices, say yes.
+Keyboard verbinden	Keyboard verbinden	Connect a keyboard

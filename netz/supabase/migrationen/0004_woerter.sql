@@ -1,0 +1,11 @@
+-- Wörter, die in Titeln nichts zu suchen haben (Beleidigungen, Hetze, Sexuelles, Drogen), deutsch und englisch, schon vereinheitlicht wie in klavier.glatt.
+-- „teil“ (true) sucht auch mitten im Wort und steht nur, wo das nichts Harmloses trifft: „Nachttischlampe“ enthält „schlampe“, „therapist“ enthält „rapist“.
+-- Eine Wortliste fängt nie alles. Sie ist die erste Hürde, danach kommen Meldungen und Moderation.
+-- Ergänzen im Supabase-SQL-Editor: insert into klavier.sperrwort (wort, teil) values ('beispiel', false);
+insert into klavier.sperrwort (wort, teil) values
+  ('arsch', false), ('arschloch', true), ('arschgeige', true), ('fick', false), ('fickt', false), ('gefickt', false), ('ficken', true), ('fotze', true), ('hure', false), ('huren', false), ('hurensohn', true), ('nutte', false), ('schlampe', false), ('schlampen', false), ('wichser', true), ('wichsen', false), ('schwuchtel', true), ('scheisse', true), ('scheiss', true), ('kacke', false), ('pisser', false), ('missgeburt', true), ('spast', false), ('spasti', false), ('mongo', false), ('behindert', false), ('kanake', true), ('zigeuner', true), ('neger', false), ('untermensch', true), ('vergasen', true),
+  ('hitler', true), ('heil hitler', false), ('sieg heil', false), ('siegheil', true), ('nazi', false), ('nazis', false), ('holocaust', true), ('auschwitz', true), ('hakenkreuz', true), ('kkk', false),
+  ('fuck', true), ('fucker', true), ('shit', false), ('bullshit', true), ('bitch', true), ('cunt', false), ('whore', false), ('slut', false), ('dick', false), ('cock', false), ('pussy', false), ('asshole', false), ('bastard', false), ('faggot', true), ('fag', false), ('retard', false), ('nigger', true), ('nigga', true), ('rape', false), ('rapist', false), ('kys', false),
+  ('porno', true), ('porn', false), ('sex', false), ('sexy', false), ('nackt', false), ('nude', false), ('nudes', false), ('penis', false), ('vagina', false), ('titten', true), ('tits', false), ('boobs', false), ('blowjob', true), ('dildo', true), ('hentai', true), ('orgasmus', true), ('orgasm', false),
+  ('kokain', true), ('cocaine', true), ('heroin', false), ('meth', false), ('selbstmord', true), ('suizid', true), ('suicide', false), ('umbringen', false)
+on conflict do nothing;

@@ -1,0 +1,12 @@
+* -text
+*.cs text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+*.mid binary
+*.sf3 binary
+*.ogg binary
+*.flac binary
+inhalt/motor/** linguist-vendored
+inhalt/lizenzen/** linguist-documentation
+webseite/w/** linguist-generated

@@ -1,0 +1,355 @@
+01 Das mittlere C.mid|(3210/.-,+*)(3210/.-,+*)(3210/.-,+*)
+02 Zwei Nachbarn.mid|*543210/.-,+*543210/.-,+*543210/.-,+
+03 Drei Stufen zum Deich.mid|,76543210/.-,76543210/.-,76543210/.-
+04 Fünf Finger gehen spazieren.mid|/:9876543210/:9876543210/:9876543210
+05 Guten Morgen, linke Hand.mid|((((((((((((/:9876543210/:9876543210
+06 Frage und Antwort.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+07 Der erste Dreiklang.mid|/:9876543210/:9876543210/:9876543210
+08 Drei Akkorde reichen.mid|((((((((((((=<;:98765432=<;:98765432
+09 Beide Hände, ganz langsam.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+10 Ein Walzer zu zweit.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+11 Die erste schwarze Taste.mid|10/:98765432=<;FEDCBA@?>=<;FEDCBA@?>
+12 Das kleine Konzert.mid|1<;:98765432=HGFEDCBA@?>=HGFEDCBA@?>
+Abspann, alle bleiben sitzen.mid|987654?>=<;:QPONMLWVUTSRQPONMLWVUTSR
+Air (Bach).mid|;:987654?>=<SRQRQZYXWVUTSRQRQZYXWVUT
+Alla Hornpipe (Wassermusik).mid|4>=<;:988765UTSTSRQPYXWVUTSTSRQPYXWV
+Alle Jahre wieder.mid|;FEDCBA@?>=<LKJIHGFEIHIHLKJIHGFEIHIH
+Alle Vögel sind schon da.mid|4?>=<;:98765@HGFEDCBA@?>@HGFEDCBA@?>
+Alle meine Entchen.mid|1<;:98765432=HGFEDCBA@?>=HGFEDCBA@?>
+Allegretto (7. Sinfonie, Beethoven).mid|GFEDCBA@?>=<PONMLLKJIKRQPONMLLKJIKRQ
+Amazing Grace.mid|;:987654?>=<GONMLKJIHGFEDONMLKJIHGFE
+An der schönen blauen Donau.mid|@HGFEDCBA@A@TSRRQPONXWVUTSRRQPONXWVU
+Anitras Tanz (Peer Gynt).mid|=<;=EDCBA@?>RQPPOQPQPUTSRQPPOQPQPUTS
+Arbeitermarseillaise.mid|654?>=<;:987NMLKJKJLRQPONMLKJKJLRQPO
+Auflaufend Wasser.mid|=<;;:9CBA@?>SRQRQPONNMUTSRQRQPONNMUT
+Auld Lang Syne.mid|6?>?>=<;:987LKJIHGHGFEDMLKJIHGHGFEDM
+Bach (Notenbüchlein) - Menuett B-Dur (BWV Anh. 118).mid|987BA@?>=<;:ONMLKJMLSRQPONMLKJMLSRQP
+Bach (Notenbüchlein) - Menuett G-Dur (BWV Anh. 116).mid|;:987BA@?>=<SRQPONMLKJUTSRQPONMLKJUT
+Bach (Notenbüchlein) - Menuett a-Moll (BWV Anh. 120).mid|<;:988765?>=SRQPOONMLKKTSRQPOONMLKKT
+Bach - Invention 13 a-Moll.mid|=?>DCBA@?>?>RQPPONMLKLNMRQPPONMLKLNM
+Bach - Invention 4 d-Moll.mid|<<;EDCBA@?>=QRQPONMMNMSRQRQPONMMNMSR
+Bach - Invention 8 F-Dur.mid|@IHGFEDCBABAUTSRQPONNMLVUTSRQPONNMLV
+Bach - Kleines Präludium d-Moll (BWV 926).mid|98CBA@?>=<;:PONNMLKJTSRQPONNMLKJTSRQ
+Bach - Präludium C-Dur (BWV 846).mid|DCBA@??>HGFEPONMLKJIMSRQPONMLKJIMSRQ
+Backe, backe Kuchen.mid|1<;:98765432=HGFEDCBA@?>=HGFEDCBA@?>
+Bandiera rossa.mid|4?>=<;:98765LKJIHGRQPONMLKJIHGRQPONM
+Barcarole (Offenbach).mid|;:987654?>=<RQPONMLKVUTSRQPONMLKVUTS
+Barfuß über Stoppeln.mid|:98CBA@?>=<;PONMLKJITSRQPONMLKJITSRQ
+Beethoven - Für Elise.mid|@HGIHGFEDCBATSRRSZYXWVVUTSRRSZYXWVVU
+Beethoven - Menuett Es-Dur (WoO 82).mid|MLKJIHGFGFENWWVV^]\[ZYXXWWVV^]\[ZYXX
+Beethoven - Mondscheinsonate, 1. Satz.mid|A@A@@GFFEDCBTXWVUTSRQSRQTXWVUTSRQSRQ
+Beethoven - Pathétique, 2. Satz.mid|CEMLKJIHGFEDONMLSTSRQQPPONMLSTSRQQPP
+Beethoven - Sonate G-Dur op. 49 Nr. 2, 1. Satz.mid|AA@IHGFEDCBAMMUTSRQPPONMMMUTSRQPPONM
+Beethoven - Sonate G-Dur op. 49 Nr. 2, Menuett.mid|BA@?>=<GFEDCLMLTSRQPPONMLMLTSRQPPONM
+Behr - Im Mai.mid|/:9876543210GFEDCBA@?>=<GFEDCBA@?>=<
+Bella ciao.mid|98765@?>=<;:PONMLWVUTSRQPONMLWVUTSRQ
+Beyer - Übung Nr. 10.mid|/:9876543210;:987654?>=<;:987654?>=<
+Beyer - Übung Nr. 38.mid|6543210/:987BA@?>=<;FEDCBA@?>=<;FEDC
+Bleib noch fünf Minuten.mid|;<;<;BA@?>=<SRQPONONWVUTSRQPONONWVUT
+Blow the Man Down.mid|1<;:98765432IHGFEDCBMLKJIHGFEDCBMLKJ
+Blues vom kalten Tee.mid|2=<;:9876543JIHGFEFENMLKJIHGFEFENMLK
+Blumenwalzer (Der Nussknacker).mid|::9CBA@?>=<;NMLKJIHGKJPONMLKJIHGKJPO
+Brahms - Walzer op. 39 Nr. 15.mid|>BHGFEDCBA@?VWVUUTZYXWVWVWVUUTZYXWVW
+Bruder Jakob.mid|=<;:9876A@?>GRQPONMLKJIHGRQPONMLKJIH
+Brüder, zur Sonne, zur Freiheit.mid|8CBA@?>=<;:9NMLKJIJIRQPONMLKJIJIRQPO
+Bunt sind schon die Wälder.mid|654?>=<;:987LKJIHGFEEDDCLKJIHGFEEDDC
+Burgmüller - Etüde 01 - Aufrichtigkeit.mid|;:98765454=<GHGIHNMLKJIHGHGIHNMLKJIH
+Burgmüller - Etüde 02 - Arabeske.mid|DDCDCDCBAGFELKJIHIHGINNMLKJIHIHGINNM
+Burgmüller - Etüde 03 - Pastorale.mid|;:98787;?>=<FEDCBBABJIHGFEDCBBABJIHG
+Burgmüller - Etüde 04 - Kleine Gesellschaft.mid|@A@A@GFEDCBALMLKJKRQPONMLMLKJKRQPONM
+Burgmüller - Etüde 05 - Unschuld.mid|IHGFEDCBDCKJSRQPONYXWVUTSRQPONYXWVUT
+Burgmüller - Etüde 06 - Fortschritt.mid|@?>=<GFEDCBAKJIKJRQPONMLKJIKJRQPONML
+Burgmüller - Etüde 07 - Der klare Bach.mid|GFEDCBA@?>?>SRQPONMLWVUTSRQPONMLWVUT
+Burgmüller - Etüde 08 - Die Anmutige.mid|GFEDCBA@KJIHQRQUTUWVUTSRQRQUTUWVUTSR
+Burgmüller - Etüde 09 - Die Jagd.mid|;:987BA@?>=<GRQPONMLKJIHGRQPONMLKJIH
+Burgmüller - Etüde 10 - Zarte Blume.mid|BA@?>A@GFEDCKJIHGHGFEDMLKJIHGHGFEDML
+Burgmüller - Etüde 11 - Die Bachstelze.mid|GFEDCBA@?>IHSRQPONMLWVUTSRQPONMLWVUT
+Burgmüller - Etüde 12 - Der Abschied.mid|@?>=<;:987BAKJIHGGFEDGMLKJIHGGFEDGML
+Burgmüller - Etüde 13 - Trost.mid|;:987654?>=<GFEDCBA@DCIHGFEDCBA@DCIH
+Burgmüller - Etüde 14 - Steirischer Tanz.mid|=<;FEDCBA@?>GFEPONMLKJIHGFEPONMLKJIH
+Burgmüller - Etüde 15 - Ballade.mid|@CBA@?>==<=<NMLKJIHGIHNMNMLKJIHGIHNM
+Burgmüller - Etüde 16 - Zärtliche Klage.mid|;:98;BA@?>=<DCBACKJIHGFEDCBACKJIHGFE
+Burgmüller - Etüde 17 - Plappermäulchen.mid|=<;:9DCBA@?>GHGFENMLKJIHGHGFENMLKJIH
+Burgmüller - Etüde 18 - Unruhe.mid|?HGFEDCBA@A@IHGFGPONMLKJIHGFGPONMLKJ
+C-a-f-f-e-e.mid|4326<;:98765LKJIHGRQPONMLKJIHGRQPONM
+Cancan (Offenbach).mid|?>=<;;:9CBA@SRQPONONWVUTSRQPONONWVUT
+Cellolied (Etüde für die linke Hand).mid|:9876544>=<;FFEMLKJIHGHGFFEMLKJIHGHG
+Chopin - Nocturne Es-Dur op. 9 Nr. 2.mid|KJIHGGFEGNMLaa`__^^]\[cbaa`__^^]\[cb
+Chopin - Prélude 20 c-Moll.mid|BA@?JIHGFEDCXWXWVUTS\[ZYXWXWVUTS\[ZY
+Chopin - Prélude 4 e-Moll.mid|=?>=BA@?>=<;KJIHGFEDCBAAKJIHGFEDCBAA
+Chopin - Prélude 6 h-Moll.mid|65@?>=<;:987NMLKJIHGFEFENMLKJIHGFEFE
+Chopin - Prélude 7 A-Dur.mid|=<GFEDCBA@?>MLKJITSRQPONMLKJITSRQPON
+Chopin - Regentropfen-Prélude.mid|EDCBA@?>=HGFQPONNVUTSSRQQPONNVUTSSRQ
+Chopin - Walzer h-Moll op. 69 Nr. 2.mid|BA@?>=<<<;<CWVUTSRQPPOOOWVUTSRQPPOOO
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 1. Satz.mid|@HGFEDCBCBA@STSRQPQPWVUTSTSRQPQPWVUT
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 2. Satz.mid|987:A@?>=<;:GPONMLKJIHGHGPONMLKJIHGH
+Clementi - Sonatine C-Dur op. 36 Nr. 1, 3. Satz.mid|??>HGFEDCBA@IRQPONMLMLKJIRQPONMLMLKJ
+Csárdás um Mitternacht.mid|;:9877A@?>=<SRQPONONWVUTSRQPONONWVUT
+Danke fürs Spielen.mid|>=<;:998BA@?UUTSSR[ZYXWVUUTSSR[ZYXWV
+Das Mädchen mit den flachsblonden Haaren (Debussy).mid|FEDCBA@A@IHGONPONMLTSRQPONPONMLTSRQP
+Das Uhrwerk im Turm (Etüde für zwei Launen).mid|=HGFEDCBA@?>IHONMLKJIHIJIHONMLKJIHIJ
+Das alte Karussell.mid|=<;:9:9887?>SRQPOPONMLUTSRQPOPONMLUT
+Dat du min Leevsten büst.mid|=<;:98765432SRQPONMLKJIHIRQPONMLKJIH
+Debussy - Arabesque 1.mid|KJIHGFEDEGMLUTSRQRSUTUVUUTSRQRSUTUVU
+Debussy - Clair de Lune.mid|HNMLKJIHGHGIYXWVUTUTS\[ZYXWVUTUTS\[Z
+Deck the Halls.mid|=<;:98765432IHGFEDCBMLKJIHGFEDCBMLKJ
+Deichschaf-Boogie.mid|;:987665?>=<QPONMLWVUTSRQPONMLWVUTSR
+Der Frühling (Vivaldi).mid|4<;:98765432LTSRQPONPONMLTSRQPONPONM
+Der Hahn ist tot.mid|=<;:9876:;?>GFEDCBA@KJIHGFEDCBA@KJIH
+Der Kuckuck und der Esel.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Der Mai ist gekommen.mid|3>=<;:987654@HGFEDCBA@A@@HGFEDCBA@A@
+Der Mond ist aufgegangen.mid|65432101:987LKJIHGFEHGNMLKJIHGFEHGNM
+Der Vogelfänger bin ich ja.mid|@HGFEDDCBABAQRQPONWVUTSRQRQPONWVUTSR
+Der Wecker meint es ernst.mid|<;:9876654>=SRQPOPONWVUTSRQPOPONWVUT
+Der Winter ist vergangen.mid|432=<;:98765LKJIHGFEFENMLKJIHGFEFENM
+Der Winter, Largo (Vivaldi).mid|;:98787@?>=<SRQPONMLWVUTSRQPONMLWVUT
+Der letzte Zug von Gleis 3.mid|9876545432;:PONMLKVUTSRQPONMLKVUTSRQ
+Der müde Wattwurm.mid|45432;:98765LKJIHGRQPONMLKJIHGRQPONM
+Die Forelle (Schubert).mid|87654?>=<;:9LMLKJIHGPONMLMLKJIHGPONM
+Die Fähre legt ab.mid|=<;=<DCBA@?>STSSRQYXWVUTSTSSRQYXWVUT
+Die Gedanken sind frei.mid|876A@?>=<;:9PONMLKJIHGFEDONMLKJIHGFE
+Die Internationale (leicht).mid|876546>=<;:9PONMLKKJTSRQPONMLKKJTSRQ
+Die Internationale.mid|BA@?>=<;:987LKJMLLRQPONMLKJMLLRQPONM
+Die Katze auf den Tasten (Etüde in Halbtönen).mid|::987A@?>=<;PONMLKJIHGRQPONMLKJIHGRQ
+Die Moldau (Smetana).mid|987:9@?>=<;:PONMLKKJIHRQPONMLKKJIHRQ
+Die erste Flocke.mid|=HGFEDCBA@?>SRQPONYXWVUTSRQPONYXWVUT
+Dorf hinterm Deich.mid|87654?>=<;:9NMLKJKJIRQPONMLKJKJIRQPO
+Dornröschen war ein schönes Kind.mid|65432=<;:987LKJIHGHGPONMLKJIHGHGPONM
+Down by the Riverside.mid|43254;:98765LKJIHGFEPONMLKJIHGFEPONM
+Drowsy Maggie (Reel).mid|;:9:9BA@?>=<RQPONNMLVUTSRQPONNMLVUTS
+Drunken Sailor.mid|454=<;:98765@KJIHGFEDCBA?JIHGFEDCBA@
+Ebbe.mid|765454=<;:98NMLKKJKJRQPONMLKKJKJRQPO
+Ein Männlein steht im Walde.mid|654321<;:987@A@IHGFEDCBA@A@IHGFEDCBA
+Ein Vogel wollte Hochzeit machen.mid|;FEDCBA@?>=<QPONMLKJIHGFQPONMLKJIHGF
+Eine Kerze mehr.mid|876A@?>=<;:9NMLKJIHGRQPONMLKJIHGRQPO
+Eine Minute vor zwölf.mid|=<;:987BA@?>TSRQPPONMLVUTSRQPPONMLVU
+Eine kleine Nachtmusik (Allegro).mid|=<;:9;:9A@?>SSRQPOONWVUTSSRQPOONWVUT
+Eishöhle.mid|@?>=<GFEDCBAWVUTSRQQPOYXWVUTSRQQPOYX
+Endgegner im Wattenmeer.mid|;:987654?>=<QPONMLWVUTSRQPONMLWVUTSR
+Erste Liebe, letzte Reihe.mid|=<;:9878A@?>SRQRQPOPWVUTSRQRQPOPWVUT
+Es ist ein Ros entsprungen.mid|6A@?>=<;:987LKJIHGHGFEDMLKJIHGHGFEDM
+Es klappert die Mühle am rauschenden Bach.mid|654?>=<;:987NMLKJIHGFEDCNMLKJIHGFEDC
+Es tönen die Lieder.mid|68765=<;:987LKJIHGRQPONMLKJIHGRQPONM
+Fantasie d-Moll (Mozart).mid|IHGFEDCBAAKJSRQRQPONMLUTSRQRQPONMLUT
+Feierabend an der Mole.mid|876A@?>=<;:9NMLKJIHIRQPONMLKJIHIRQPO
+Ferien im Strandkorb.mid|BA@?>=<;:9:9NMLKJIHGRQPONMLKJIHGRQPO
+Feuer unter den Absätzen.mid|=<;:9:CBA@?>TSRQPRZYXWVUTSRQPRZYXWVU
+Freitag, kurz nach sechs.mid|98765432=<;:QPONYXWVUTSRQPONYXWVUTSR
+Freude, schöner Götterfunken.mid|/:9876543210SRQPONMLKJIHQPONMLKJIHGF
+Freylekhs fun der Khupe.mid|654?>=<;:987LKJKJIHGPONMLKJKJIHGPONM
+Für Elise (Thema).mid|8CBA@?>=<;:9PONMLKJIHGRQPONMLKJIHGRQ
+Für dich.mid|=<;:9998A@?>SRQQPPPOWVUTSRQQPPPOWVUT
+Geisterhaus mit Meerblick.mid|;:9876545>=<QPONMMLLMTSRQPONMMLLMTSR
+Glück auf, der Steiger kommt.mid|=<;:987654?>GFEFEFEDFEIHGFEFEFEDFEIH
+Go Tell Aunt Rhody.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Greensleeves.mid|;:98765@?>=<PONMLKJIHGFEPONMLKJIHGFE
+Grieg - Arietta op. 12 Nr. 1.mid|GFEDCBA@?>=HSRQPONMLKJIHSRQPONMLKJIH
+Grieg - Volksweise op. 12 Nr. 5.mid|BA@?>=<;:<<;NMLKJIHKJIPONMLKJIHKJIPO
+Grün, grün, grün sind alle meine Kleider.mid|:98:9A@?>=<;LKJIHGFEJJNMLKJIHGFEJJNM
+Gurlitt - Allegretto a-Moll op. 82.mid|?>=<;:987BA@IHGFEDCBA@KJIHGFEDCBA@KJ
+Guten Abend, gut’ Nacht.mid|4?>=<;:98765@JIHGFEDCBA@@JIHGFEDCBA@
+Habanera (Carmen).mid|65487=<;:987MLKVUTSRQPONMLKVUTSRQPON
+Halb elf in der Küche.mid|87654354<;:9PONMLWVUTSRQPONMLWVUTSRQ
+Halleluja (Der Messias).mid|8CBA@?>=<;:9NMLKJIJIRQPONMLKJIJIRQPO
+Hamborger Veermaster.mid|4?>=<;:98765@KJIHGFEDCBA@KJIHGFEDCBA
+Happy Birthday.mid|98765432=<;:QPONMLKJIHGFGONMLKJIHGFE
+Haul Away, Joe.mid|654?>=<;:987NMLKJIHGFEPONMLKJIHGFEPO
+Hejo, spann den Wagen an.mid|??>=<FEDCBA@UTSRQPONPOWVUTSRQPONPOWV
+Hexenflug.mid|87654?>=<;:9EONMLKJIHGFEEONMLKJIHGFE
+Hopp, hopp, hopp.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Horch, was kommt von draußen rein.mid|65@?>=<;:987NMLKJIHGRQPONMLKJIHGRQPO
+House of the Rising Sun.mid|=<;:9DCBA@?>UTSRQPONMLWVUTSRQPONMLWV
+Humoreske (Dvořák).mid|=<;;;:CBA@?>SRQRQPONWVUTSRQRQPONWVUT
+Hänschen klein.mid|/:9876543210GFEDCBA@?>=<GFEDCBA@?>=<
+Häschen in der Grube.mid|4?>=<;:98765@KJIHGFEDCBA@KJIHGFEDCBA
+Ich geh mit meiner Laterne.mid|/:9876543210GRQPONMLKJIHGONMLKJIHGFE
+Ihr Kinderlein, kommet.mid|654324<;:987EKJIHGHGFEGFEKJIHGHGFEGF
+Im Keller war nichts.mid|87665?>=<;:9PONMLKJIIHRQPONMLKJIIHRQ
+In der Halle des Bergkönigs (Grieg).mid|IHGFEDCBABBJTSRQPPOPOOVUTSRQPPOPOOVU
+Jan Hinnerk.mid|654?>=<;:987NMLKJIHGRQPONMLKJIHGRQPO
+Jenny-Lind-Polka.mid|887A@?>=<;:9PONMLKJITSRQPONMLKJITSRQ
+Jesu bleibet meine Freude (Bach).mid|;:987BA@?>=<PONONMLKTSRQPONONMLKTSRQ
+Jingle Bells.mid|/:9876543210;FEDCBA@?>=<;DCBA@?>=<;:
+John Brown’s Body.mid|87654?>=<;:9NMLKJIJIRQPONMLKJIJIRQPO
+Joplin - Maple Leaf Rag.mid|@?>>HGFEDCBAVUTSWXZYXWVWVUTSWXZYXWVW
+Joplin - Solace.mid|@A@A@EDCBA@@UUTSRQRQTXWVUUTSRQRQTXWV
+Joplin - The Easy Winners.mid|>=>==<DCBA@?TUTSTSSYXWVUTUTSTSSYXWVU
+Joplin - The Entertainer.mid|BA@A@IHGFEDCXWVWVUUT\[ZYXWVWVUUT\[ZY
+Joshua Fit the Battle of Jericho.mid|654?>=<;:987IHGGFEDCBAKJIHGGFEDCBAKJ
+Kanon (Pachelbel).mid|87654?>=<;:9LKJIHGFEDCBALKJIHGFEDCBA
+Kein Netz, kein Problem.mid|987654?>=<;:PONMLKMLKJRQPONMLKMLKJRQ
+Kein schöner Land in dieser Zeit.mid|432=<;:98765LKJIHGFEPONMLKJIHGFEPONM
+Kleiner Sturm.mid|87654?>=<;:9PQPYXWVUTSRQPQPYXWVUTSRQ
+Kling, Glöckchen, klingelingeling.mid|@KJIHGFEDCBASRQPONMLWVUTSRQPONMLWVUT
+Kluntjewalzer.mid|98765@?>=<;:LKJIHGKJPONMLKJIHGKJPONM
+Komm, lieber Mai, und mache (Mozart).mid|:CBA@?>=<;:9LKJIHGFEKJNMLKJIHGFEKJNM
+Kopfhörer teilen.mid|9DCBA@?>=<;:PONMLKMLTSRQPONMLKMLTSRQ
+Korobeiniki.mid|98765@?>=<;:PONMLLKJIHRQPONMLLKJIHRQ
+Krabbenpuler-Rag.mid|98765654=<;:PONMLKKJTSRQPONMLKKJTSRQ
+Kuckuck, Kuckuck, ruft’s aus dem Wald.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Kumbaya.mid|876A@?>=<;:9PONMLKJITSRQPONMLKJITSRQ
+La Cucaracha.mid|4?>=<;:98765LKJIHGRQPONMLKJIHGRQPONM
+La donna è mobile (Rigoletto).mid|876A@?>=<;:9NMLKJIHGRQPONMLKJIHGRQPO
+Laden ohne Preisschilder.mid|987655?>=<;:PONMLKONTSRQPONMLKONTSRQ
+Largo (Aus der Neuen Welt).mid|8A@?>=<;:987LKJIHGHGHGNMLKJIHGHGHGNM
+Lascia ch’io pianga (Händel).mid|9:987@?>=<;:QPONMLKJIHIRQPONMLKJIHIR
+Lasst uns froh und munter sein.mid|132:98765432IHGFEDCBA@?>IHGFEDCBA@?>
+Laterne, Laterne.mid|=HGFEDCBA@?>IRQPONMLKJKJIRQPONMLKJKJ
+Laurentia, liebe Laurentia mein.mid|654?>=<;:987KJIHGFEDDCDCKJIHGFEDDCDC
+Lauter als gestern.mid|=>=<;DCBA@?>T_^]\[ZYXWVUT_^]\[ZYXWVU
+Leave Her, Johnny.mid|654324<;:987NMLKJIJIIHGONMLKJIJIIHGO
+Leise rieselt der Schnee.mid|8765432110:9EONMLKJIHGFEDMLKJIHGFEDC
+Letzte Stunde vor den Ferien.mid|;:9876543232SRQPONONWVUTSRQPONONWVUT
+Letzter Bus nach Norden.mid|;:98765432=<QPONMLONUTSRQPONMLONUTSR
+Letzter Tango im Hafencafé.mid|<;::9CBA@?>=SRQPOPYXWVUTSRQPOPYXWVUT
+Licht hinterm Deich.mid|6A@?>=<;:987NMLKJIJIRQPONMLKJIJIRQPO
+Liebestraum Nr. 3 (Liszt).mid|7BA@?>=<;:98LKKJKJNQPONMLKKJKJNQPONM
+London Bridge.mid|432=<;:98765@KJIHGFEDCBA@KJIHGFEDCBA
+Londonderry Air (Danny Boy).mid|989BA@?>=<;:PONMLKVUTSRQPONMLKVUTSRQ
+Lütt Matten de Has.mid|;:987654?>=<SRQPONMLKJIHGPONMLKJIHGF
+Maple Leaf Rag (leichter gesetzt).mid|=HGFEDCBA@?>SRQPONMMWVUTSRQPONMMWVUT
+Marsch des Prinzen von Dänemark (Clarke).mid|:98768@?>=<;QQPONMLKUTSRQQPONMLKUTSR
+Mary Had a Little Lamb.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Menuett (Boccherini).mid|;:9DCBA@?>=<SRQPONMLWVUTSRQPONMLWVUT
+Mondlandung, bitte leise.mid|;:987BA@?>=<STSR[ZYXWVUTSTSR[ZYXWVUT
+Morgen kommt der Weihnachtsmann.mid|1<;:98765432=FEDCBA@?>=<=FEDCBA@?>=<
+Morgenstimmung (Peer Gynt).mid|??>HGFEDCBA@KTSRQPONMLMLKTSRQPONMLML
+Mozart - Sonata facile KV 545, 2. Satz.mid|=<;:9878A@?>GFEHONMLKJIHGFEHONMLKJIH
+Mozart - Sonate A-Dur, Thema.mid|:9:98A@?>=<;FEFFEMLKJIHGFEFFEMLKJIHG
+Mozart - Türkischer Marsch.mid|A@?>==<;:;CBYXWVUTSRQP[ZYXWVUTSRQP[Z
+Musette D-Dur (Bachs Notenbüchlein).mid|=<;FEDCBA@?>UTS^]\[ZYXWVUTS^]\[ZYXWV
+My Bonnie Lies over the Ocean.mid|87654?>=<;:9DMLKJIHGFEDCDMLKJIHGFEDC
+Möwe auf Zehenspitzen.mid|3>=<;:987654KJIHGFEDONMLKJIHGFEDONML
+Nach dem Endgegner.mid|<;:9876554>=RQPONMNMMLTSRQPONMNMMLTS
+Nachts am Leuchtturm.mid|=<;FEDCBA@?>QPORQPRQUTSRQPORQPRQUTSR
+Nebel überm Moor (Etüde im Weiterreichen).mid|;<;DCBA@?>=<QPONMLMLKKSRQPONMLMLKKSR
+Nebelhorn-Blues.mid|98BA@?>=<;;:NMLWVUTSRQPONMLWVUTSRQPO
+Nun will der Lenz uns grüßen.mid|4?>=<;:98765JIHGFEFEDCLKJIHGFEFEDCLK
+Nur noch eine Seite.mid|87654321<;:9PONMLKJITSRQPONMLKJITSRQ
+Näher, mein Gott, zu dir.mid|8A@?>=<;:987NMLMLUTSRQPONMLMLUTSRQPO
+O Tannenbaum.mid|;:9876545432IRQPONMLKJIHGRQPONMLKJIH
+O du fröhliche.mid|;:98765@?>=<RQPONMLKKJKJRQPONMLKKJKJ
+O wie wohl ist mir am Abend.mid|8CBA@?>=<;:9NONMLKJIRQPONONMLKJIRQPO
+Oh Shenandoah.mid|::9A@?>=<;:9PONMLKJITSRQPONMLKJITSRQ
+Oh! Susanna.mid|4<;:98765432=HGFEDCBA@?>=HGFEDCBA@?>
+Old MacDonald.mid|321<;:987654?>=HGFEDCBA@?>=HGFEDCBA@
+Onno hat es eilig.mid|;:9876A@?>=<QPONMLMLUTSRQPONMLMLUTSR
+Onnos Morgenflug.mid|878A@?>=<;:9NMLKJKJIJIPONMLKJKJIJIPO
+Papierdrachen.mid|=<;:9878A@?>SRQRQPONWVUTSRQRQPONWVUT
+Petzold - Menuett G-Dur (BWV Anh. 114).mid|;:9:987@?>=<GFEHGNMLKJIHGFEHGNMLKJIH
+Petzold - Menuett g-Moll (BWV Anh. 115).mid|=<;;:9CBA@?>IIHRQPONMLKJIIHRQPONMLKJ
+Polarlicht über dem Deich.mid|HGFEDCBA@@A@POPONONPOSRQPOPONONPOSRQ
+Prélude cis-Moll (Rachmaninow).mid|FEDCBBAA@BHGRQRQQYXWVUTSRQRQQYXWVUTS
+Pusteblume.mid|87665?>=<;:9PONMLKJIHGFENMLKJIHGFEDC
+Radetzky-Marsch.mid|;:9:987@?>=<SRQPONMLWVUTSRQPONMLWVUT
+Rameau - Tambourin.mid|;:987A@?>=<;RQPONYXWVUTSRQPONYXWVUTS
+Regen am Fenster.mid|87654332<;:9PONMLKKJTSRQPONMLKKJTSRQ
+Regen auf Kassette.mid|;:9:98A@?>=<QPONMLONUTSRQPONMLONUTSR
+Ringel, Ringel, Reihe.mid|=HGFEDCBA@?>GRQPONMLKJIHGRQPONMLKJIH
+Rio Grande.mid|6A@?>=<;:987LKJIHGRQPONMLKJIHGRQPONM
+Roadtrip mit Dackel.mid|;:987654?>=<PONONMLKTSRQPONONMLKTSRQ
+Rolling Home.mid|432=<;:98765KJIHGFFEONMLKJIHGFFEONML
+Rondeau (Purcell).mid|=<;:988765?>UTSRQPONNMWVUTSRQPONNMWV
+Row, Row, Row Your Boat.mid|4?>=<;:98765@KJIHGFEDCBA@KJIHGFEDCBA
+Sakura (Kirschblüten).mid|?JIHGFEDCBA@WVUTSR]\[ZYXWVUTSR]\[ZYX
+Sandalen im Dezember.mid|=<;:987654?>SRQPOPOPWVUTSRQPOPOPWVUT
+Santy Anna.mid|=<;:987654?>IHGRQPONMLKJIHGRQPONMLKJ
+Sarabande (Händel).mid|88BA@?>=<;:9NMLKJIJIRQPONMLKJIJIRQPO
+Satie - Gnossienne 1.mid|;:9876A@?>=<QPONMLWVUTSRQPONMLWVUTSR
+Satie - Gnossienne 3.mid|:987687?>=<;PONONWVUTSRQPONONWVUTSRQ
+Satie - Gymnopédie 1.mid|GFEDCBA@?>IHRQP[ZYXWVUTSRQP[ZYXWVUTS
+Satie - Gymnopédie 2.mid|HGFEDCBAA@JITUT\[ZYXWVUUTUT\[ZYXWVUU
+Satie - Gymnopédie 3.mid|GFEDCBA@?>=<S\[ZYXWVWVUTS\[ZYXWVWVUT
+Scarborough Fair (alte Fassung).mid|65487=<;:987NMLKJIHGRQPONMLKJIHGRQPO
+Schaf im Galopp.mid|;:98765@?>=<QPONMLKJKJSRQPONMLKJKJSR
+Schlaf, Kindlein, schlaf.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Schnee auf dem Watt.mid|;:987676?>=<SRQPONONNMUTSRQPONONNMUT
+Schneeflöckchen, Weißröckchen.mid|332<;:987654IHGFEDCBA@?>IHGFEDCBA@?>
+Schumann - Jugendalbum 01, Melodie.mid|;:987656?>=<;DCBA@?>=<;:;DCBA@?>=<;:
+Schumann - Jugendalbum 02, Soldatenmarsch.mid|898A@?>=<;:9DCBMLKJIHGFEDCBMLKJIHGFE
+Schumann - Jugendalbum 03, Trällerliedchen.mid|;:9DCBA@?>=<EDCBABAJIHGFEDCBABAJIHGF
+Schumann - Jugendalbum 05, Stückchen.mid|;:9876543232EDCBA@?>A@GFEDCBA@?>A@GF
+Schumann - Jugendalbum 06, Armes Waisenkind.mid|98765@?>=<;:EDCBA@?@IHGFEDCBA@?@IHGF
+Schumann - Jugendalbum 08, Wilder Reiter.mid|88765?>=<;:9@CBA@GFEDCBA@CBA@GFEDCBA
+Schumann - Jugendalbum 10, Fröhlicher Landmann.mid|@?>=<;:9878A@KJIHGFEDCBA@KJIHGFEDCBA
+Schumann - Jugendalbum 11, Sizilianisch.mid|98765?>=<;:9DCBA@?>>HGFEDCBA@?>>HGFE
+Schumann - Jugendalbum 12, Knecht Ruprecht.mid|HONMLKJIHGFEPPRQPUTSRQPOPPRQPUTSRQPO
+Schumann - Jugendalbum 16, Erster Verlust.mid|FEDCBA@?>==<GFEDCKJIHGHGGFEDCKJIHGHG
+Schumann - Träumerei.mid|GFEDCBCBA@?HQPONMLONMLSRQPONMLONMLSR
+Schumann - Von fremden Ländern und Menschen.mid|;:9DCBA@?>=<PONMLKJIJIIHPONMLKJIJIIH
+Schwanensee (Thema).mid|>=<;:99876@?UTSRQPONMLWVUTSRQPONMLWV
+Schweden - Volkstanz Nr. 1.mid|:988765?>=<;FEDONMLKJIHGFEDONMLKJIHG
+Schweden - Volkstanz Nr. 3.mid|;:9876543>=<DDCBAKJIHGFEDDCBAKJIHGFE
+Siebensprung.mid|=<;:987654?>UTSRQPONMLWVUTSRQPONMLWV
+Skye Boat Song.mid|654?>=<;:987KJIHGFEDONMLKJIHGFEDONML
+Sloop John B.mid|432=<;:98765LKJIHGFEPONMLKJIHGFEPONM
+Smallwood - Die Glockenblume.mid|;:9:9BA@?>=<EONMLKJIIHGFEONMLKJIIHGF
+Solvejgs Lied (Peer Gynt).mid|98765@?>=<;:PONMLKJIIHRQPONMLKJIIHRQ
+Sommernacht.mid|>=<;:9:9BA@?TSRQRQRQXWVUTSRQRQRQXWVU
+Sonntag, kurz nach zehn.mid|121:98765432?HGFEDCBA@A@?HGFEDCBA@A@
+Spanish Ladies.mid|65454=<;:987NMLKJIHGHGPONMLKJIHGHGPO
+Startmenü.mid|=<;:98766565UTSRQPRQYXWVUTSRQPRQYXWV
+Stille Nacht.mid|687?>=<;:987EMLKJIHGFEDCBKJIHGFEDCBA
+Streabbog - Karussell-Walzer.mid|6?>=<;:98765@KJIHGFEDCBA@KJIHGFEDCBA
+Ständchen (Schubert).mid|;:987:A@?>=<PONMLKKJJIMQPONMLKKJJIMQ
+Summ, summ, summ.mid|/:9876543210GFEDCBA@?>=<GFEDCBA@?>=<
+Swing Low, Sweet Chariot.mid|4?>=<;:98765LKJIHGRQPONMLKJIHGRQPONM
+Süßer die Glocken nie klingen.mid|;:98765@?>=<GONMLKJIKJIHGONMLKJIKJIH
+Taler, Taler, du musst wandern.mid|1<;:98765432;FEDCBA@?>=<;FEDCBA@?>=<
+Tarantella Napoletana.mid|87654?>=<;:9NMLKJKJIRQPONMLKJKJIRQPO
+Tauchgang bei den Quallen.mid|?>=<;:9887A@SRQPONMLMLMTSRQPONMLMLMT
+Te Deum, Prélude (Charpentier).mid|=<;:987654?>UTSRQPONMLWVUTSRQPONMLWV
+Teestunde.mid|87654?>=<;:9NMLKJIHGFEDCNMLKJIHGFEDC
+The Entertainer (leichter gesetzt).mid|;:9:CBA@?>=<RQPOONONVUTSRQPOONONVUTS
+The Irish Washerwoman (Jig).mid|=<;<;:98A@?>UTSRQPONYXWVUTSRQPONYXWV
+The Red Flag.mid|6A@?>=<;:987LKJIHGHGPONMLKJIHGHGPONM
+There Is Power in a Union.mid|2<;:98765443IHGFEDONMLKJIHGFEDONMLKJ
+This Old Man.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Tom’s Gone to Hilo.mid|2=<;:9876543IHGGFEFEMLKJIHGGFEFEMLKJ
+Tschaikowski - Altfranzösisches Lied.mid|765@?>=<;:98CBALKJIHGFEDCBALKJIHGFED
+Tschaikowski - Begräbnis der Puppe.mid|;:987654?>=<GFEDCBA@?CIHGFEDCBA@?CIH
+Tschaikowski - Der Bauer spielt Harmonika.mid|7654?>=<;:98CBA@?>IHGFEDCBA@?>IHGFED
+Tschaikowski - Der Leierkastenmann singt.mid|DCBA@?>=<;FEDCDLKJIHHGFEDCDLKJIHHGFE
+Tschaikowski - Deutsches Liedchen.mid|>=<;:987BA@?JIHGPONMLKJKJIHGPONMLKJK
+Tschaikowski - Die Hexe.mid|NMLKJIHGHGFEWVUTSRQPPQYXWVUTSRQPPQYX
+Tschaikowski - Die kranke Puppe.mid|GFEDCBA@?>@HGIHONMLKKJIHGIHONMLKKJIH
+Tschaikowski - Die neue Puppe.mid|;:9876A@?>=<EDCBA@DIHGFFEDCBA@DIHGFF
+Tschaikowski - In der Kirche.mid|GFEDCBA@CBDCPONMLWVUTSRQPONMLWVUTSRQ
+Tschaikowski - Italienisches Liedchen.mid|BA@?>=<;<;:9MLKJIHGFEDONMLKJIHGFEDON
+Tschaikowski - Kamarinskaja.mid|?>=<;:9876A@IHGRQPONMLKJIHGRQPONMLKJ
+Tschaikowski - Lied der Lerche.mid|BA@KJIHGFEDCWVUTSRQRRQYXWVUTSRQRRQYX
+Tschaikowski - Mama.mid|;:9CBA@?>=<;FEEMLKJIHGFEFEEMLKJIHGFE
+Tschaikowski - Marsch der Holzsoldaten.mid|:98765432=<;DCBA@?>=<;FEDCBA@?>=<;FE
+Tschaikowski - Mazurka.mid|98787@?>=<;:DCBMLKJIHGFEDCBMLKJIHGFE
+Tschaikowski - Morgengebet.mid|DCBA@?>=>=<;MLKJIHGFQPONMLKJIHGFQPON
+Tschaikowski - Märchen der Kinderfrau.mid|;FEDCBA@?>=<IONMLKJIHGFFIONMLKJIHGFF
+Tschaikowski - Neapolitanisches Liedchen.mid|9876A@?>=<;:CBA@JIHGFEDDCBA@JIHGFEDD
+Tschaikowski - Polka.mid|GFEDCBA@?>@HSRQPONMLKMLTSRQPONMLKMLT
+Tschaikowski - Russisches Lied.mid|432=<;:98765@?>GFEDCBA@A@?>GFEDCBA@A
+Tschaikowski - Steckenpferdreiten.mid|BFEDCBA@?>=<PONMLKJIHGIHPONMLKJIHGIH
+Tschaikowski - Süße Träumerei.mid|:998767?>=<;DDCBA@?>HGFEDDCBA@?>HGFE
+Tschaikowski - Walzer.mid|;:98776@?>=<ENMLKJIHGFEFENMLKJIHGFEF
+Tschaikowski - Wintermorgen.mid|GFEDCBA@?>AHIIIONMLKJIHGIIIONMLKJIHG
+Umweg mit Absicht.mid|98765432=<;:PONMLNVUTSRQPONMLNVUTSRQ
+Ungarischer Tanz Nr. 5 (Brahms).mid|?>=<;DCBA@?>TSRQPPONMLMLTSRQPPONMLML
+Vem kan segla förutan vind.mid|;:987BA@?>=<QPONMNMLKJSRQPONMNMLKJSR
+Verfolgungsjagd überm Deich.mid|;:987676?>=<SRQ\[ZYXWVUTSRQ\[ZYXWVUT
+Viel zu viel E.mid|=<;:;DCBA@?>TSRQPRRYXWVUTSRQPRRYXWVU
+Wald der schiefen Bäume.mid|=<;FEDCBA@?>UTSRQPONMLKVUTSRQPONMLKV
+Walzer a-Moll (Chopin).mid|?>=<;:998BA@UTSRQRQPPOWVUTSRQRQPPOWV
+Warschawjanka.mid|?>=<;:987654KJIHGRQPONMLKJIHGRQPONML
+We Wish You a Merry Christmas.mid|8:9A@?>=<;:9GKJIHGFEFEDCGKJIHGFEFEDC
+Weißt du, wie viel Sternlein stehen.mid|6543210/:987@KJIHGFEDCBA@KJIHGFEDCBA
+Wendeltreppe.mid|=<;:98:9A@?>SSRQPOQPWVUTSSRQPOQPWVUT
+Wenn der Wind dreht.mid|=<;:9:987@?>UTSRQ\[ZYXWVUTSRQ\[ZYXWV
+Wettrennen gegen Onno.mid|=<;:9877A@?>STSRRQYXWVUTSTSRRQYXWVUT
+When the Saints Go Marching In.mid|/:9876543210;FEDCBA@?>=<;FEDCBA@?>=<
+Windstärke Zehn.mid|DCBA@?>=<;FENMLKJITSRQPONMLKJITSRQPO
+Winter ade.mid|9DCBA@?>=<;:EPONMLKJIHGFEPONMLKJIHGF
+Yankee Doodle.mid|=>=DCBA@?>=<KJIHGFEDMLMLKJIHGFEDMLML
+Zauberschule, erster Tag.mid|98798@?>=<;:PONMLKKJTSRQPONMLKKJTSRQ
+Zehntausend Stare.mid|=<;DCBA@?>>=QPONMNONOTSRQPONMNONOTSR
+Zugvögel (Etüde für den Daumen).mid|=>=FEDCBA@?>SRQPOPONONUTSRQPOPONONUT
+Zum Tanze, da geht ein Mädel.mid|432=<;:98765KJIHGFEDDCMLKJIHGFEDDCML
+Zwei Schwalben (Etüde in Terzen).mid|;:9878A@?>=<QPONMLMLMLKRQPONMLMLMLKR
+Zählen bis zum Donner.mid|;:987676?>=<SRQPONMLWVUTSRQPONMLWVUT

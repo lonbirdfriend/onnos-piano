@@ -1,0 +1,909 @@
+# Englische Namen und Texte zu daten/kram/*.txt, daten/weg/*.txt, daten/zimmer.txt und daten/regung.txt
+# Je Zeile, mit Tab getrennt: Kennung, Name, Farbe deutsch=Colour|…, sagt, ruf. Leere Felder am Ende fehlen.
+# Feld 5 (ruf): der Text aus der Zeile ruf|… oder die gemalten Texte aus den Zeilen t|…|Text, in der Reihenfolge der Datei,
+# getrennt durch „ ¦ “. Keine Kennung hat beides. Leere Zeichentexte (t|…| ohne Text, nur w1-sielhafen) werden nicht mitgezählt.
+# Tag und Nacht malen denselben Text zweimal, darum kommen manche Teile doppelt vor.
+# Leerer Name = nicht übersetzen: Bei sw-* ist der Name eine Liste von Kennungen (Rundweg.cs), in regung.txt nur ein Platzhalter.
+# Gebaut von arbeit/neu/kram/werkzeug/bau.py aus glossar.txt und teil-*.txt. Bitte dort ändern.
+# kram/00-grund.txt
+tapete-friesenblau	Frisian Blue	Blau=Blue
+diele-eiche	Oak Boards	Eiche=Oak
+teetisch	Tea Table	Holz=Wood
+stoevchen	Teapot on Warmer	Rose=Rose
+fenster-deich	Window on the Sea Wall	Weiß=White
+ofen	Tiled Stove	Grün=Green
+teppich-rund	Round Rag Rug	Rot=Red
+hut-bommel	Bobble Hat	Rot=Red|Grün=Green|Lila=Purple	The bobble is not decoration. It is ballast.
+brille-rund	Reading Glasses	Gold=Gold|Schwarz=Black|Rot=Red	Now I can see the wrong notes as well.
+pulli-norweger	Nordic Jumper	Blau=Blue|Rot=Red	It itches. But with such good manners.
+umhang-kaeptn	Storm Cape	Marine=Navy|Weinrot=Wine Red	It billows without any wind. One simply has to practise.
+stiefel-gummi	Wellies	Gelb=Yellow|Rot=Red|Blau=Blue	The mudflats may proceed.
+tuch-punkte	Spotty Scarf	Blau=Blue|Pink=Hot Pink|Grün=Green
+bart-kaeptn	Captain’s Beard	Weiß=White|Braun=Brown|Rot=Red	I grew it overnight. It seemed the least I could do.
+freund-krabbe	Kea the Crab	Rot=Red|Blau=Blue	This is Kea. She walks sideways, but she means it straight.
+draussen-strand	Beach on Juist
+# kram/20-automat.txt
+spielautomat	Arcade Machine	Petrol=Teal|Himbeere=Raspberry|Nachtblau=Midnight Blue		ONNO
+# kram/a1-huete-kueste.txt
+a1-elbsegler	Sailor’s Cap	Marine=Navy|Rot=Red|Grau=Grey	The feather is one of mine. It was the cheapest quote.
+a1-suedwester	Filthy-Weather Sou’wester	Gelb=Yellow|Rot=Red|Petrol=Teal	Rain? That is merely the sea, delivered from above.
+a1-strohhut	Nibbled Straw Hat	Rot=Red|Blau=Blue|Mint=Mint	The sheep did that. It described the brim as a little dry.
+a1-baecker	Pretzel Baker’s Hat	Creme=Cream|Himmel=Sky|Rosa=Pink	Up at four in the morning. For a gull, that is a lie-in.
+a1-koch	Chef’s Hat, One Star	Weiß=White|Vanille=Vanilla|Flieder=Lilac	Today’s special is fish. So, I regret to say, is tomorrow’s.
+a1-post	Gull Mail Cap	Blau=Blue|Grün=Green|Pflaume=Plum	Express means I only land twice on the way.
+a1-bauhelm	Hard Hat, Direct Hit	Gelb=Yellow|Orange=Orange|Blau=Blue|Rosa=Pink	The splodge was a relative. The hat has already paid for itself.
+a1-imker	Beekeeper with Guest	Natur=Natural|Salbei=Sage|Honig=Honey	The bee lives here. I am merely the lodger.
+a1-leuchtturm	Lighthouse Keeper’s Cap	Marine=Navy|Rot=Red|Grün=Green	Should I ever get lost, I shall at least be easy to find.
+a1-gaertner	Gardener’s Hat, Growing	Moos=Moss|Terrakotta=Terracotta|Lavendel=Lavender	I stood in the rain for one moment. Now I am a parent.
+a1-zirkus	Ringmaster’s Surprise	Rot=Red|Lila=Purple|Türkis=Turquoise	The rabbit is on the permanent staff. I am the temp.
+a1-detektiv	Master Detective’s Hat	Tweed=Tweed|Heide=Heather|Moos=Moss	Case closed. The fish roll was me.
+a1-basken	Artist’s Beret	Rot=Red|Senf=Mustard|Blau=Blue|Rosa=Pink	I only paint the sea. It has never once complained.
+a1-doktor	Doctor of Fish Studies	Schwarzblau=Blue-Black|Bordeaux=Burgundy|Grün=Green	My thesis: On the Necessity of the Bread Roll.
+# kram/a10-weihnachten.txt
+a10-geweih	Antlers with Fairy Lights	Zimt=Cinnamon|Rosa=Pink|Tanne=Fir	I do not pull sleighs. I am prepared to light their way.
+a10-mantel	The Boss’s Own Coat	Rot=Red|Tannengrün=Fir Green|Nachtblau=Midnight Blue	Presents are round the back. The back is closed.
+a10-rauschebart	Big Beard, Blow-Dried	Schnee=Snow|Lametta=Tinsel|Lebkuchen=Gingerbread	Three hours in curlers. We shall not speak of it.
+a10-elfenmuetze	Elf Hat, Ears Attached	Grün=Green|Beere=Berry|Rot=Red	The ears are sewn on. To the hat, I hasten to add.
+a10-tannenhut	O Christmas Hat	Tanne=Fir|Schneetanne=Snowy Fir|Rosa=Pink	How lovely are thy brims.
+a10-pulli	Aunt Greta’s Jumper	Rot=Red|Grün=Green|Lila=Purple	She knitted it herself. One can tell from quite some distance.
+a10-lichterhals	Wearable Fairy Lights	Bunt=Colourful|Honig=Honey|Bonbon=Candy	If I must be in the way, I can at least be visible.
+a10-schwein	Fiete the Lucky Pig	Rosa=Pink|Pfirsich=Peach|Marzipan=Marzipan	Fiete brings good luck. He takes the pudding with him.
+a10-kleehut	Four-Leaf Hat	Mitternacht=Midnight|Rosenholz=Rosewood|Flieder=Lilac	Found, not picked. It was growing on the hat at the time.
+a10-zylinder	Chimney Sweep’s Topper	Ruß=Soot|Pflaume=Plum|Taubenblau=Dove Blue	Touch me for good luck. The black fingers are included.
+a10-konfettibrille	Confetti Specs	Party=Party|Mitternacht=Midnight|Limette=Lime	I celebrate early. By midnight I shall be asleep.
+a10-tannenbaum	Tree in Peak Condition	Klassisch=Classic|Schneeblau=Snow Blue|Bunt=Colourful	There were twelve gingerbread fish yesterday. This one is the witness.
+a10-adventskranz	Wreath, Four Candles	Rot=Red|Creme=Cream|Beere=Berry	I have been on the fourth candle since November. It’s the biscuits.
+a10-schwibbogen	Candle Arch, Coastal Style	Eiche=Oak|Weiß=White|Nachtblau=Midnight Blue	The arch is an old mountain custom. The sheep is our contribution.
+a10-geschenke	Presents, Wobbly	Festlich=Festive|Eisblau=Ice Blue|Lila=Purple	I only shook them. Once per side.	Onno
+a10-sternenfenster	Window with Bright Star	Weiß=White|Holz=Wood|Blau=Blue	The big star hangs indoors. Nobody dusts the others.
+# kram/a2-huete-verrueckt.txt
+a2-teekanne	Teapot in a Cosy	Rose=Rose|Senf=Mustard|Salbei=Sage|Pflaume=Plum	Kindly do not make me nod. I am freshly brewed.
+a2-nest	Nest, Occupied	Wollrot=Wool Red|Wollblau=Wool Blue|Wollgrün=Wool Green	The little ones may stay until they know their scales.
+a2-propeller	Propeller Cap, Becalmed	Bunt=Colourful|Beere=Berry|Watt=Mudflat	I do have wings. This is the spare.
+a2-leuchtturm	Sea Wall, Sheep Included	Rot-Weiß=Red-White|Gelb-Rot=Yellow-Red|Blau-Weiß=Blue-White	The sheep does the mowing. I do the standing still.
+a2-krabbe	Crab in a Bobble Hat	Rot=Red|Orange=Orange|Blaukrabbe=Blue Crab	She was sitting there first. I arrived underneath.
+a2-fischbroetchen	Fish Roll to Go	Matjes=Soused Herring|Lachs=Salmon|Bismarck=Rollmop	I am guarding it from gulls. Personally.
+a2-gugelhupf	Granny’s Ring Cake	Puderzucker=Icing Sugar|Schoko=Chocolate|Himbeer=Raspberry|Zitrone=Lemon	My head needs another ten minutes to cool.
+a2-blumentopf	Flowerpot in Macramé	Margerite=Daisy|Mohn=Poppy|Dahlie=Dahlia	Water only in dry spells. So, never.
+a2-sahne	Cream with a Kluntje	Sahne=Whipped Cream|Rosenwolke=Rose Cloud|Karamell=Caramel	One does not stir. There are rules, even up here.
+a2-eimer	Bucket, Used Once	Zink=Zinc|Rot=Red|Türkis=Turquoise|Gelb=Yellow	From the inside, everything sounds like opera.
+a2-katze	Hat, Purring	Rot getigert=Ginger Tabby|Grau getigert=Grey Tabby|Dunkel=Dark|Creme=Cream	I have been standing here for hours. One does not wake a cat.	z ¦ Z
+a2-klavier	Emergency Piano	Kirsch=Cherry|Nachtblau=Midnight Blue|Mint=Mint|Honig=Honey	You practise down there. I shall supervise from above.
+a2-regenwolke	Private Rain Cloud	Grau=Grey|Gewitter=Thunder|Rosa=Pink	Others check the forecast. I bring my own.
+a2-papierschiff	Paper Boat, Overhead	Zeitung=Newspaper|Brief=Letter|Flugblatt=Leaflet|Luftpost=Airmail	Folded, never ironed. It sails regardless.
+# kram/a3-brillen-baerte.txt
+a3-herzbrille	Smitten Heart Glasses	Rot=Red|Pink=Hot Pink|Lila=Purple|Mint=Mint	Everything looks rosy. Even the weather, which is suspicious.
+a3-taucherbrille	Diving Mask with Lodger	Gelb=Yellow|Türkis=Turquoise|Koralle=Coral	The fish was already in there. He pays his rent on time.
+a3-skibrille	Ski Goggles, Sea Wall View	Pink=Hot Pink|Himmelblau=Sky Blue|Lila=Purple	They reflect the highest peak in the area. That is the sea wall.
+a3-monokel	Porthole Monocle	Messing=Brass|Kupfer=Copper|Silber=Silver	Distinguished, and watertight to four metres.
+a3-sternbrille	Superstar Glasses	Gold=Gold|Pink=Hot Pink|Türkis=Turquoise|Lila=Purple	No photographs, please. Well. From the left, then.
+a3-pilotenbrille	Aviators, Cleared to Land	Gold=Gold|Silber=Silver|Rosé=Blush	I could already fly. Now I can do it with a certain air.
+a3-nerdbrille	Specs with Sticky Tape	Schwarz=Black|Schildpatt=Tortoiseshell|Rot=Red|Petrol=Teal	According to my calculations, it is time for tea.
+a3-dreidbrille	Cinema 3D Glasses	Weiß=White|Sonnengelb=Sunny Yellow|Nachtblau=Midnight Blue	Onno in 3D. I was told I lacked depth.
+a3-schlafmaske	Sleep Mask, Half Awake	Lavendel=Lavender|Rosa=Pink|Nachtblau=Midnight Blue|Mint=Mint	I am awake. Officially. The rest of me will follow.	Z ¦ z
+a3-zwirbelbart	Sunday Best Moustache	Braun=Brown|Schwarz=Black|Rot=Red|Silber=Silver	Three hours of twirling every morning. Then I need a sit-down.
+a3-muschelbart	Wavy Beard with Flotsam	Seegrün=Sea Green|Weiß=White|Rotblond=Strawberry Blond|Tiefblau=Deep Blue	I let it grow. For about three tides.
+a3-rose	Rose for the Judges	Rot=Red|Rosa=Pink|Gelb=Yellow|Lila=Purple	A tango? How kind. I can offer you a brisk paddle.
+a3-blasenpfeife	Bubble Pipe	Rot=Red|Türkis=Turquoise|Lila=Purple	The sheep is in there of its own free will.
+a3-mundharmonika	Harmonica on a Stand	Rot=Red|Blau=Blue|Grün=Green	It leaves both wings free. For applause. My own.
+a3-fischgraete	Fishbone from Lunch	Weiß=White|Mint=Mint|Rosa=Pink	All that remains of a very pleasant afternoon.
+a3-lakritzschnecke	Liquorice Wheel	Lakritz=Liquorice|Erdbeer=Strawberry|Apfel=Apple|Kirsch-Cola=Cherry Cola	One should not play with food. Unless it unrolls.
+# kram/a4-oberteile.txt
+a4-friesennerz	Yellow Oilskin	Gelb=Yellow|Petrol=Teal|Koralle=Coral	There is no bad weather. There are only visitors.
+a4-hoodie	Fishbone Hoodie	Salbei=Sage|Flieder=Lilac|Nacht=Night|Rosa=Pink	The hood is for conversations I would rather not have.
+a4-latzhose	Dungarees and Stripes	Jeans=Denim|Senf=Mustard|Rost=Rust|Moos=Moss	One pocket, for biscuits. I need no other tools.
+a4-karohemd	Log-Fire Shirt	Ziegel=Brick|Tanne=Fir|Heide=Heather|Butter=Butter	I have never chopped a log. I now look as though I might.
+a4-lederjacke	Sea Wall Rebel Jacket	Cognac=Tan|Schwarz=Black|Bordeaux=Burgundy|Petrol=Teal	I have no motorbike. I merely look as if it were round the corner.
+a4-strickjacke	Granny’s Cable Cardi	Hafer=Oat|Beere=Berry|Moos=Moss|Taubenblau=Dove Blue	Smells of granny, stove and east wind. In that order.
+a4-fischerhemd	Trawlerman’s Shirt	Blau=Blue|Rot=Red|Schiefer=Slate	Straight off the trawler. The trawler has yet to notice.
+a4-smoking	Concert Tailcoat	Mitternacht=Midnight|Pflaume=Plum|Flaschengrün=Bottle Green|Elfenbein=Ivory	I do not bow. I nod. Twice, if they insist.
+a4-bluemchenkleid	Flowery Frock	Kornblume=Cornflower|Mohn=Poppy|Lavendel=Lavender|Minze=Mint	It twirls when one twirls. I have checked eight times.
+a4-tutu	Dignified Tutu	Rosé=Blush|Schwanensee=Swan Lake|Mitternacht=Midnight|Pistazie=Pistachio	Swan Lake. The swan was unwell, so they asked me.
+a4-weste	Waistcoat and Watch	Tweed=Tweed|Smaragd=Emerald|Pflaume=Plum|Rauchblau=Smoky Blue	The watch runs slow. So do I. We are perfectly on time.
+a4-schuerze	Tea Room Apron	Leinen=Linen|Friesenblau=Frisian Blue|Salbei=Sage|Terrakotta=Terracotta	Kluntje, then tea, then cream. Anyone who stirs will be shown out.
+a4-regenbogen	Rainbow Jumper	Creme=Cream|Marine=Navy|Flieder=Lilac|Himmel=Sky	The forecast says showers. The jumper begs to differ.
+a4-schlafanzug	Counting-Sheep Pyjamas	Himmelblau=Sky Blue|Mondnacht=Moonlit Night|Rosenholz=Rosewood|Pfefferminz=Peppermint	I count them nightly. One is always missing. It knows why.
+# kram/a5-hals-schuhe.txt
+a5-strickschal	Granny’s Endless Scarf	Senf=Mustard|Beere=Berry|Meer=Sea|Moos=Moss	Granny only stopped because the wool did.
+a5-fliege	Director’s Bow Tie	Rot=Red|Türkis=Turquoise|Lila=Purple|Senf=Mustard	Crooked? Certainly not. The room is crooked.
+a5-krawatte	Herring Necktie	Rot=Red|Blau=Blue|Petrol=Teal	For important appointments. Tea, for instance.
+a5-perlen	Pearls from the Mud	Perlmutt=Mother-of-Pearl|Rosé=Blush|Meergrün=Sea Green|Bunt=Colourful	I did ask the oysters. Politely.
+a5-blumenkette	Sea Wall Meadow Garland	Bunt=Colourful|Lagune=Lagoon|Abendrot=Sunset	A bumblebee lives in it. We have agreed not to discuss the rent.
+a5-muschelkette	Shell Necklace	Strand=Beach|Lagune=Lagoon|Flieder=Lilac	Hold it to your ear and you can hear me talking.
+a5-rueschen	His Grace’s Ruff	Schnee=Snow|Rosé=Blush|Mint=Mint|Flieder=Lilac	I can no longer see my feet. I receive reports.
+a5-gloeckchen	Jingle Collar	Rot=Red|Tanne=Fir|Nacht=Night	Sneaking is suspended until the New Year.
+a5-medaille	Medal for Standing Still	Blau=Blue|Rot=Red|Grün=Green|Lila=Purple	I won by nine hours. The runner-up blinked.
+a5-turnschuhe	Speedy Star Trainers	Rot=Red|Blau=Blue|Pink=Hot Pink|Grün=Green	I am precisely as slow as before. It just looks faster.
+a5-holzschuhe	Clogs with a Tulip	Gelb=Yellow|Blau=Blue|Natur=Natural|Rot=Red	You can hear me coming. You can also hear me staying.
+a5-pantoffeln	Bobble Slippers	Himbeer=Raspberry|Karamell=Caramel|Eisblau=Ice Blue|Lila=Purple	Official uniform from five o’clock onwards.
+a5-tanzschuhe	Pirouette Shoes	Rosa=Pink|Rubin=Ruby|Mitternacht=Midnight|Gold=Gold	The hardest part of a pirouette is the end of it.
+a5-wanderschuhe	Sea Wall Hikers	Braun=Brown|Oliv=Olive|Beere=Berry	Whatever is stuck to the sole counts as scenery.
+a5-flossen	Flippers, Size Vast	Türkis=Turquoise|Koralle=Coral|Gelb=Yellow|Lila=Purple	Impractical on land. Also at sea, as it happens. I float.
+a5-ringelsocken	Stripy Socks	Rot=Red|Bonbon=Candy|Wald=Forest|Lakritz=Liquorice	They were once a pair. So the story goes.
+a5-rollschuhe	Disco Roller Skates	Weiß=White|Türkis=Turquoise|Lila=Purple	Braking is on page two of the manual. I am on page one.
+# kram/a6-ruecken.txt
+a6-schulrucksack	School Bag with Star	Petrol=Teal|Beere=Berry|Blau=Blue	One pencil, three crumbs and some homework of historical interest.
+a6-heldenumhang	Captain Plink’s Cape	Himbeer=Raspberry|Nachtblau=Midnight Blue|Violett=Violet	My power: I hear every wrong note. Including the neighbours’.
+a6-schmetterling	Butterfly Wings	Himmel=Sky|Rosa=Pink|Mandarine=Tangerine	I was rather impressive as a caterpillar, too.
+a6-gitarre	Travelling Guitar	Honig=Honey|Kirsche=Cherry|Türkis=Turquoise	I cannot play it. I carry it as though I could.
+a6-luftballons	Five Balloons	Bunt=Colourful|Bonbon=Candy|Abend=Evening	A sixth and I take off. The limp one is having a Monday.
+a6-drachen	Scruffy the Kite	Rot=Red|Grün=Green|Lila=Purple	He is heading east. I have declined to join him.
+a6-angel	Rod with Old Boot	Blau=Blue|Gelb=Yellow|Mint=Mint	Size five, left foot. I am going back for the right one tomorrow.
+a6-schwimmring	Elke the Rubber Ring	Gelb=Yellow|Rosa=Pink|Mint=Mint	I can swim. Elke cannot. That is why I bring her.
+a6-teekiepe	Teapot Backpack	Rose=Rose|Blau=Blue|Grün=Green	I never leave the house without a pot. Or, ideally, at all.
+a6-akkordeon	Squeezebox	Rot=Red|Türkis=Turquoise|Aubergine=Aubergine	It wheezes. So do I, after stairs.
+a6-marienkaefer	Ladybird Wings	Rot=Red|Sonne=Sunshine|Pink=Hot Pink	Seven spots. I have been asked to see someone about them.
+a6-rakete	Rocket Pack	Rot=Red|Blau=Blue|Grün=Green	Range: as far as the biscuit tin. I have no further ambitions.
+# kram/a7-freunde.txt
+a7-schaf	Swantje the Sheep	Natur=Natural|Hellbraun=Light Brown|Silbergrau=Silver Grey	Swantje always stays until I have finished playing. The gate is shut.
+a7-heuler	Heiko the Seal Pup	Silber=Silver|Sand=Sand|Blaugrau=Blue-Grey	Heiko is not crying. He is rehearsing an opera.
+a7-wattwurm	Wubke the Lugworm	Rosa=Pink|Pflaume=Plum|Ocker=Ochre	The sculpture beside her is her own work. Entirely digested.
+a7-einsiedler	Eilert the Hermit Crab	Rose=Rose|Blau=Blue|Mint=Mint	The shell was poky. He has moved into a teacup.
+a7-hund	Tammo the Farm Dog	Schwarzweiß=Black and White|Rotbraun=Red-Brown|Goldblond=Golden Blond	Tammo guards everything. Sheep, biscuits, me.
+a7-katze	Theda the Ship’s Cat	Orange=Orange|Grau=Grey|Schildpatt=Tortoiseshell	Theda purrs a perfect concert A. According to Theda.
+a7-igel	Ihno the Hedgehog	Herbst=Autumn|Hell=Light|Schiefer=Slate	Ihno collects apples on his back. It keeps his paws free for biscuits.
+a7-austernfischer	Okko Oystercatcher	Rot=Red|Orange=Orange	Okko is fond of mussels. The mussels have asked for some space.
+a7-frosch	Fokko and His Guitar	Grün=Green|Teichblau=Pond Blue|Moos=Moss	Fokko knows three chords. The fourth is a croak.
+a7-schnecke	Stientje the Snail	Rot=Red|Blau=Blue|Grün=Green	Stientje never moves house. She brings the lighthouse along.
+# kram/a8-moebel.txt
+a8-ohrensessel	Chair with Big Ears	Petrol=Teal|Himbeere=Raspberry|Senf=Mustard	It hears everything. It repeats nothing.
+a8-friesenbank	Frisian Bench for Three	Blau=Blue|Grün=Green|Natur=Natural	For three people. Or for one gull, lengthways.
+a8-buecherregal	Shelf of Tall Tales	Nussbaum=Walnut|Weiß=White|Nachtblau=Midnight Blue	I have read them all. The spines, that is.
+a8-klavier	Piano with a Sea View	Mahagoni=Mahogany|Schwarzblau=Blue-Black|Meergrün=Sea Green	Someone still has to practise. I have no fingers, as you know.
+a8-standuhr	Auntie Tick-Tock	Kirsche=Cherry|Friesenblau=Frisian Blue|Salbei=Sage	It is stopped at teatime. We saw no reason to mend it.
+a8-geschirrschrank	Sunday Best China Cabinet	Kiefer=Pine|Weiß=White|Friesengrün=Frisian Green	The good china. Eyes, yes. Wings, no.
+a8-stehlampe	Miss Fringe, Lamp	Rose=Rose|Senf=Mustard|Petrol=Teal	Pull the fish for light. Do not bite it. Never mind how I know.
+a8-schaukelstuhl	To-and-Fro Rocking Chair	Eiche=Oak|Weiß=White|Tanne=Fir	Movement without travel. At last, a sport for me.
+a8-haengematte	Shore Leave Hammock	Rot=Red|Lagune=Lagoon|Beere=Berry	A swell, for those who prefer the floor to stay put.
+a8-strandkorb	Indoor Beach Chair	Blau=Blue|Rot=Red|Minze=Mint	The sand is included. It came with the feathers.	7
+a8-kuechenherd	Granny’s Range	Creme=Cream|Himmelblau=Sky Blue|Kirschrot=Cherry Red	Tea on top, cake below. Technology need go no further.
+a8-truhe	Chest with a Lodger	Blau=Blue|Moos=Moss|Eiche=Oak	I leave biscuits at night. By morning: crumbs, and a note. “More.”
+a8-zitronenbaum	Zita the Lemon Tree	Delfter Topf=Delft Pot|Roter Topf=Red Pot|Limette=Lime	One lemon per pot. Zita keeps count.
+# kram/a9-draussen.txt
+a9-hafen	Harbour with Trawlers	Klarer Morgen=Clear Morning|Abendrot=Sunset	It smells of shrimp here. I call that home. And lunch.
+a9-leuchtturm	Lighthouse Island	Goldene Stunde=Golden Hour|Rosa Dämmerung=Pink Dusk|Gelber Riese=Yellow Giant	It flashes all night long. I have never liked to mention it.
+a9-watt	Mudflats at Low Tide	Perlmutt=Mother-of-Pearl|Silbertag=Silver Day|Pfirsichabend=Peach Evening	The sea has just popped out. It does this twice a day.
+a9-tulpen	Tulips and a Mill	Bunt=Colourful|Rosenrot=Rose Red|Zitrone und Lila=Lemon and Purple	I set out to count them all. At eleven, tea arrived.
+a9-dorfplatz	Village Green, Tea Room	Sommertag=Summer’s Day|Goldener Herbst=Golden Autumn	There is a swan on the steeple. A bird in management, at last.	Tea Room ¦ Tea Room ¦ Tea Room
+# kram/b1-musik.txt
+b1-rockmaehne	Mane, Unbrushed Since 1987	Kupfer=Copper|Rabenblau=Raven Blue|Blond=Blond|Kirsche=Cherry	Headbanging is no trouble. Finding my head afterwards is.
+b1-egitarre	Guitar That Goes to 11	Signalrot=Signal Red|Türkis=Turquoise|Violett=Violet|Sonne=Sunshine	The knobs go up to eleven. The neighbours go up to nine.
+b1-maestrohaar	Maestro’s Storm Hair	Silber=Silver|Kastanie=Chestnut|Tinte=Ink	That was not the wind. That was Beethoven, third movement.
+b1-samtjackett	Dress Rehearsal Velvet	Bordeaux=Burgundy|Nachtblau=Midnight Blue|Tannengrün=Fir Green	Every note sits perfectly. The rest of me may stand.
+b1-taktstock	Baton with a Flourish	Klassisch=Classic|Rosenholz=Rosewood|Mondsilber=Moon Silver	Everyone is waiting for my cue. So am I.
+b1-kopfhoerer	Cat-Ear Headphones	Pink=Hot Pink|Eisblau=Ice Blue|Flieder=Lilac|Mint=Mint	The cat has not been told. Let us keep it that way.
+b1-ledbrille	Glasses with Bass Meter	Neon=Neon|Orange=Orange|Eis=Ice	They show how loud it is. And how little I mind.
+b1-plattenspieler	Record Player to Go	Türkis=Turquoise|Koralle=Coral|Lila=Purple	It goes round beautifully. The record, I mean. I waddle.
+b1-jazzhut	Jazz Hat, Off-Key	Nachtblau=Midnight Blue|Kamel=Camel|Aubergine=Aubergine|Creme=Cream	One wears it slightly crooked. The notes, too.
+b1-saxofon	Saxophone with Lodger	Gold=Gold|Kupferrosé=Copper Blush|Silber=Silver	The herring lives in there. He pays in bubbles.
+b1-iro	Sugar-Water Punk Crest	Pink=Hot Pink|Giftgrün=Acid Green|Blau=Blue|Orange=Orange	It holds in a force twelve. Only the wasps are a nuisance.
+b1-kutte	Sea Wall Punk Waistcoat	Jeans=Denim|Schwarz=Black|Moos=Moss	Against everything. Except tea. And biscuits.	MOIN
+b1-nietenband	Studs with a Tea Bag	Schwarz=Black|Rot=Red|Lila=Purple	Dangerous. But only for three minutes, then it’s brewed.
+b1-popzopf	Ponytail with Encore	Bonbon=Candy|Honig=Honey|Lagune=Lagoon|Schoko=Chocolate	I am not waving. That is the ponytail.
+b1-glitzerjacke	Lighthouse Sequin Jacket	Pink=Hot Pink|Türkis=Turquoise|Violett=Violet|Gold=Gold	Should the lights go out, I shall remain perfectly visible.
+b1-plateau	Platform Boots, Occupied	Pink=Hot Pink|Lila=Purple|Gold=Gold	Two goldfish, two flats. Both with a sea view.
+# kram/b10-berufe.txt
+b10-astrohelm	Space Helmet with Biscuit	Orange=Orange|Türkis=Turquoise|Himbeer=Raspberry|Gelb=Yellow	The biscuit is floating. I only let go of it for a second.
+b10-astroanzug	Spacesuit, Ready to Go	Orange=Orange|Türkis=Turquoise|Himbeer=Raspberry|Gelb=Yellow	The light means all is well. Or the opposite. It’s in the manual.
+b10-mondstiefel	Moon Boots, Dusty	Orange=Orange|Türkis=Turquoise|Himbeer=Raspberry|Gelb=Yellow	One small step for me. I had not planned on a second.
+b10-dutt	Bun with Spare Pencil	Kastanie=Chestnut|Rotblond=Strawberry Blond|Nachtblau=Midnight Blue|Tinte=Ink	I have lost the pencil. I would make a note of it, but there we are.
+b10-kittel	Bubbling Lab Coat	Petrol=Teal|Beere=Berry|Senf=Mustard	It is meant to bubble. It is when it stops that one should leave.
+b10-laborbrille	Flip-Lens Glasses	Messing=Brass|Kupfer=Copper|Silber=Silver	With the lens I see more. One does not always want to.
+b10-gaertnerschuerze	Apron with a Mole	Moos=Moss|Lavendel=Lavender|Terrakotta=Terracotta	The mole is on the permanent staff. I just carry him about.
+b10-giesskanne	Thirsty Watering Can	Zink=Zinc|Mint=Mint|Rot=Red|Blau=Blue	Meant for watering flowers. These ones have moved in instead.
+b10-baeckerjacke	Bakehouse Jacket	Blau=Blue|Himbeere=Raspberry|Pistazie=Pistachio	The flour is from today. The layer underneath is also from today.
+b10-backofen	Wearable Bread Oven	Creme=Cream|Salbei=Sage|Himmelblau=Sky Blue|Rot=Red	Gull at the front, rolls at the back. Kindly queue at the back.
+b10-trenchcoat	Trench Coat, Case No. 7	Sand=Sand|Schiefer=Slate|Oliv=Olive|Pflaume=Plum	Someone has eaten the fish roll. I am investigating myself.
+b10-lupe	Magnifier for Big Cases	Messing=Brass|Silber=Silver|Kupfer=Copper	I can see you. In rather more detail than either of us expected.
+b10-kupferhelm	Copper Diving Helmet	Kupfer=Copper|Messing=Brass|Patina=Verdigris	Inside one hears the sea. Or possibly lunch.
+b10-taucheranzug	Patched Diving Suit	Segeltuch=Sailcloth|Seegrün=Sea Green|Marine=Navy	The patch is watertight. Mostly. Especially on land.
+b10-warnweste	Hi-Vis Tea Break Vest	Orange=Orange|Gelb=Yellow|Pink=Hot Pink|Grün=Green	I am not building anything. I am securing the tea break.
+b10-leiter	Ladder with Paint Pot	Blau=Blue|Pink=Hot Pink|Grün=Green|Gelb=Yellow	After you. I have wings.
+# kram/b2-ostern-fruehling.txt
+b2-hasenhut	Part-Time Easter Bunny	Zimt=Cinnamon|Schnee=Snow|Grau=Grey|Flieder=Lilac	These ears pick up every wrong note. Even tomorrow’s.
+b2-eierschale	Half an Egg, Fully Let	Braun=Brown|Weiß=White|Türkis=Turquoise|Rosa=Pink	Hatched this morning, and already has views on my rhythm.
+b2-karottenkette	Emergency Carrot Chain	Karotte=Carrot|Lila Möhre=Purple Carrot|Pastinake=Parsnip	One has been nibbled. There is a single suspect, with long ears.
+b2-osterkorb	Basket of Painted Eggs	Weide=Willow|Weiß=White|Mint=Mint	I have hidden twelve eggs. And, regrettably, the list.
+b2-hasenpfoten	Bunny Paw Slippers	Zimt=Cinnamon|Schnee=Snow|Grau=Grey|Flieder=Lilac	The left one is called Hinnerk. So is the right. It avoids arguments.
+b2-kueken	Freshly Hatched	Gelb=Yellow|Zartrosa=Pale Pink|Mint=Mint	I have hatched once before. This time there is a zip.
+b2-osterlamm	Crumb the Easter Lamb	Butter=Butter|Schoko=Chocolate|Zitrone=Lemon	This is Crumb. Sponge cake. Kindly cuddle over a plate.
+b2-osterstrauch	Easter Twigs in a Teapot	Blau=Blue|Rosa=Pink|Grün=Green	Eggs grow on bushes. I believe that settles biology.
+b2-ostereier	Three Eggs and a Look	Eiche=Oak|Weiß=White|Blau=Blue	The middle one is a self-portrait. The look took me two days.
+b2-tulpenhut	Tulip at Half Mast	Rot=Red|Gelb=Yellow|Pink=Hot Pink|Lila=Purple	Tulips like to be kept cool. There is a draught up here.
+b2-bienenfluegel	Bumble Wings with Sting	Honig=Honey|Hummel=Bumblebee|Rosa=Pink	I cannot buzz. I grumble, which is close enough.
+b2-regencape	Filthy-Weather Cape	Gelb=Yellow|Koralle=Coral|Petrol=Teal	This is not rain. This is air with something in it.
+b2-blumenstiefel	Wellies with Flower Bed	Himmel=Sky|Grün=Green|Rosa=Pink	There is still soil inside. It has to be. They would wilt.
+b2-falterbrille	Flutter-By Glasses	Orange=Orange|Blau=Blue|Pink=Hot Pink	Everything is fluttering. For once it is not me.
+b2-pusteblume	Dandelion Clock, Loaded	Weiß=White|Morgenrot=Dawn|Abendgold=Evening Gold	Do not sneeze. Do not sneeze. Do not snee
+b2-nistkasten	Nest Box, First Tenant	Rot=Red|Blau=Blue|Grün=Green	Wren, quiet, no pets. Sings only before six. In the morning.	Wren
+# kram/b3-halloween-herbst.txt
+b3-kuerbishut	Pumpkin, Newly Let	Orange=Orange|Hokkaido=Red Squash|Gespenstergrau=Ghost Grey	It smells of soup in here. I am not complaining.
+b3-fledermaus	Wings for Night Shifts	Nacht=Night|Pflaume=Plum|Moor=Moorland	I already had two wings. Now I have a spare pair.
+b3-vampir	Count Tea’s Cape	Klassisch=Classic|Lila=Purple|Tannengrün=Fir Green	Count Tea does not bite. He steeps, for three to five minutes.
+b3-bettlaken	Bedsheet Ghost	Himmelblau=Sky Blue|Flieder=Lilac|Omas Senfgelb=Granny’s Mustard	Boo. The sheet came up short, but the thought was there.
+b3-spinnenbrille	Glasses with Sina Spider	Lila=Purple|Orange=Orange|Giftgrün=Acid Green	Sina cleans the lenses herself. With thread, unfortunately.
+b3-mumie	Mummy, Two Rolls	Leinen=Linen|Mint=Mint|Rosa=Pink	Not a scratch on me. I like to be prepared.
+b3-monsterpuschen	Slippers Grr and Brr	Blau=Blue|Lila=Purple|Moosgrün=Moss Green	That growl is not the slippers. That is my stomach.
+b3-kuerbislicht	Pumpkin, Family Nose	Orange=Orange|Tiefrot=Deep Red|Weißer Kürbis=White Pumpkin	I carved it myself. Any resemblance is a coincidence.
+b3-gesche	Gesche the Ghost	Nebelweiß=Mist White|Mint=Mint|Flieder=Lilac	With Gesche one can always see if there is room for more tea.
+b3-blaetterkranz	Woodland Wreath	Oktober=October|Weinlaub=Vine Leaf|Später Sommer=Late Summer	Oak, maple, beech. Gathered by me, sneezed on by me.
+b3-kastanienkette	Conker Chap on a Chain	Kastanie=Chestnut|Hell=Light|Dunkel=Dark	The little one is called Tammo. He is rather attached to me.
+b3-eichhoernchen	Eske the Squirrel	Fuchsrot=Fox Red|Schwarzbraun=Black-Brown|Silbergrau=Silver Grey	Eske is looking for her last nut. Since October. I say nothing.
+b3-drachen	Kite, Has Met a Tree	Rot=Red|Türkis=Turquoise|Beere=Berry	He now knows every tree on the island by name.
+b3-poncho	Force 8 Wool Poncho	Rost=Rust|Senf=Mustard|Moos=Moss	From force nine upwards, I am a tent.
+b3-pilzhut	Mushroom, with Passenger	Fliegenpilz=Toadstool|Steinpilz=Penny Bun|Blauer Träumer=Blue Dreamer	Please do not pick it. I am attached.
+b3-laubhaufen	Leaf Pile, Occupied	Bunt=Colourful|Goldbraun=Golden Brown|Weinrot=Wine Red	I have raked three times. He still lives there.
+# kram/b4-sommer.txt
+b4-sonnenhut	Seaside Floppy Hat	Koralle=Coral|Himmel=Sky|Sonnengelb=Sunny Yellow	Shade for me, my beak and a good part of the coast.
+b4-eishut	Ice Cream, Upside Down	Erdbeere=Strawberry|Minze=Mint|Blaubeere=Blueberry	I usually have to steal ice cream. This one came willingly.
+b4-schnorchel	Snorkel, Leaking	Neongelb=Neon Yellow|Türkis=Turquoise|Pink=Hot Pink	I do not dive. I merely stand somewhere deep.
+b4-badeanzug	Stripy Swimsuit from 1905	Kirsch=Cherry|Petrol=Teal|Himbeer=Raspberry	The badge is called Herring. One earns it by floating.
+b4-hawaiihemd	After-Work Hawaiian	Türkis=Turquoise|Tomate=Tomato|Nachtblau=Midnight Blue|Pistazie=Pistachio	Officially, I am at the office.
+b4-handtuch	Beach Towel with an O	Koralle=Coral|Meer=Sea|Limette=Lime	That deckchair is now taken.
+b4-latschen	Sandals with Socks	Blau=Blue|Pink=Hot Pink|Gelb=Yellow	The hole is the ventilation. Fitted as standard.
+b4-surfbrett	Surfboard with Passenger	Sonnenuntergang=Sundown|Lagune=Lagoon|Beere=Berry	For waves of nought centimetres and above.
+b4-melonenbrille	Bite-Size Glasses	Wassermelone=Watermelon|Zitrone=Lemon|Blutorange=Blood Orange	I tried them once. Now there is a draught in one eye.
+b4-sonnencreme	Sun Cream with Parasol	Koralle=Coral|Türkis=Turquoise|Sonnengelb=Sunny Yellow	Sun protection factor: parasol.
+b4-sandburg	Sea View Sandcastle	Rot=Red|Türkis=Turquoise|Gelb=Yellow	Front row to the water. Until high tide, then rather closer.
+b4-planschbecken	Paddling Pool, Occupied	Bunt=Colourful|Beere=Berry|Limette=Lime	Menno the seal is looking for the deep end. I say nothing.
+b4-quietscheente	Enno the Rubber Duck	Gelb=Yellow|Himmel=Sky|Rosa=Pink	Enno knows only one word. He does deliver it well.
+b4-flamingo	Ingo the Flamingo	Rosa=Pink|Koralle=Coral|Flieder=Lilac	Ingo is puffed up. Not only in character.
+b4-limostand	Help-Yourself Lemonade	Zitrone=Lemon|Erdbeere=Strawberry|Himmel=Sky	One glass is one Kluntje. For gulls, two.	FIZZ ¦ 1 glass = 1 Kluntje
+b4-sonnenschirm	Fringed Parasol	Koralle=Coral|Petrol=Teal|Himbeer=Raspberry	There is rarely sun indoors. But one never knows.
+# kram/b5-karneval-valentin-martini.txt
+b5-lockenkopf	Kaboom Curls	Bunt=Colourful|Bonbon=Candy|Limone=Citron	Fresh from the hairdresser. He laughed. I paid.
+b5-nase	Clown Nose, Honks	Rot=Red|Blau=Blue|Pink=Hot Pink	Please do not press. Oh, very well. Once.
+b5-narrenkappe	Jester’s Cap with Bells	Klassisch=Classic|Königsnarr=Royal Fool|Meer=Sea	They hear me coming. Then they hide the cake.
+b5-konfettiumhang	Confetti Cape	Lila=Purple|Türkis=Turquoise|Rot=Red	The confetti will never come out. Nor shall I.
+b5-riesenfliege	Giant Bow Tie, Flower	Gelb=Yellow|Türkis=Turquoise|Pink=Hot Pink	The flower squirts. I am merely not saying when.
+b5-clownsschuhe	Enormous Shoes	Rot-Gelb=Red-Yellow|Blau-Orange=Blue-Orange|Grün-Pink=Green-Pink	Size fifty-eight. The left one has gone on ahead.
+b5-berliner	Bodo the Doughnut	Himbeer=Raspberry|Pflaume=Plum|Aprikose=Apricot	Bodo has a soft centre. It drips.
+b5-herzhut	Heart Hat, Direct Hit	Rot=Red|Rosa=Pink|Lila=Purple	The arrow is meant to be there. We are still looking for the archer.
+b5-amor	Cupid’s Temp Wings	Weiß=White|Rosa=Pink|Himmel=Sky	I always hit someone. Rarely the one I had in mind.
+b5-rosenkette	Thornless Rose Chain	Rot=Red|Rosa=Pink|Aprikose=Apricot	No thorns. The first one had them.
+b5-brieftaube	Talea the Love Pigeon	Taubenblau=Dove Blue|Weiß=White|Rosé=Blush	Talea delivers love letters. Sadly, she reads them aloud.
+b5-ruebe	Grinning Turnip Lantern	Steckrübe=Swede|Runkel=Mangel-Wurzel|Zuckerrübe=Sugar Beet	Until yesterday this was a stew.
+b5-laternenhut	Lantern Hat, Bright Idea	Rot=Red|Blau=Blue|Grün=Green	A light has finally gone on up there.
+b5-wollcape	November Wool Cape	Senf=Mustard|Beere=Berry|Tanne=Fir	Two pockets. Both for sweets.
+b5-maus	Mientje Sings Along	Grau=Grey|Haselnuss=Hazelnut|Weiß=White	Mientje knows every verse. And every front door.
+b5-vogellaterne	Bird Lanterns, Hands-Free	Möwe=Gull|Kanari=Canary|Rosa=Pink	The song has birds in it. I take that personally.
+# kram/b6-winter.txt
+b6-ohrenschuetzer	Plush Earmuffs	Rosa=Pink|Mint=Mint|Marine=Navy	Good against wind. And scales, but that stays between us.
+b6-pudelmuetze	Actual Poodle Hat	Creme=Cream|Rosa=Pink|Schoko=Chocolate	It was sold as a poodle hat. I assumed that was a figure of speech.
+b6-klappmuetze	Flap-Eared Hat	Karo=Check|Tanne=Fir|Blau=Blue	Flaps down, gull warm.
+b6-skibrille	Glacier Mirrors	Abendrot=Sunset|Eisblau=Ice Blue|Pistengrün=Piste Green	I only wear them up. The price tag must last a few more days.
+b6-eiszapfenbart	Icicle Beard	Eis=Ice|Polarlicht=Northern Lights|Fliederfrost=Lilac Frost	Please do not touch. In March I shall have a chin again.
+b6-serienschal	Box Set Scarf	Bunt=Colourful|Beere=Berry|Wald=Forest	Granny knits while she watches. It ends when series nine does.
+b6-faeustlinge	Three-Pack of Mittens	Rot=Red|Himmel=Sky|Senf=Mustard	Left, right, beak. Somebody was thinking for once.
+b6-daunenjacke	Big Down Jacket	Orange=Orange|Petrol=Teal|Flieder=Lilac	Genuine down. I would rather not ask whose.
+b6-schlittschuhe	Wobbly Ice Skates	Weiß=White|Rot=Red|Nachtblau=Midnight Blue	I can stop. The barrier generally helps.
+b6-schlitten	Just-in-Case Sledge	Holz=Wood|Blau=Blue|Grün=Green	The sea wall is seven metres high. One must be prepared.
+b6-schneewolke	Personal Snow Cloud	Grau=Grey|Rosa=Pink|Gewitter=Thunder	It followed me from the baker’s. In the end I tied a string to it.
+b6-schneemann	Eike the Snowman	Klassisch=Classic|Senf=Mustard|Beere=Berry	Eike takes his tea cold. He has his reasons.
+b6-pinguin	Pit, Exchange Student	Rot=Red|Türkis=Turquoise|Gelb=Yellow	Pit is from the South Pole. He finds it draughty here.
+b6-waermflasche	Woolly Hot-Water Bottle	Creme=Cream|Rosa=Pink|Hellblau=Light Blue	A sheep that never wanders off and is always warm.
+b6-holzstapel	Firewood with Hedgehog	Buche=Beech|Birke=Birch|Kirsche=Cherry	The middle shelf is taken until March.
+b6-schneekugel	Snow Globe with Lodger	Eiche=Oak|Weinrot=Wine Red|Marine=Navy	No shaking. Somebody lives in there.
+# kram/b7-klein-wand.txt
+b7-teetasse	Teacup, Cream Cloud	Rose=Rose|Blau=Blue|Nacht=Night	Kluntje, tea, a little cloud of cream. A poem in three lines.
+b7-buddelschiff	Ship in a Bottle	Rot=Red|Blau=Blue|Grün=Green	How did it get in? Backwards. It grumbled for three days.
+b7-kerze	Lighthouse Candle	Rot=Red|Blau=Blue|Grün=Green	Visible for six sea miles. Or as far as the sofa.
+b7-radio	Radio with Fork Aerial	Kirsche=Cherry|Mint=Mint|Marine=Navy	With a fork it picks up half the coast. With a spoon, only soup.
+b7-kaktus	Kuddel the Cactus	Blau=Blue|Terra=Terracotta|Creme=Cream	Kuddel feels the cold. I knitted that with his own needles.
+b7-buecher	Books About Tea	Bunt=Colourful|Beere=Berry	Volume one was gripping. In volume two it brews.	TEA 1 ¦ TEA 2 ¦ MUD?
+b7-goldfisch	Cap’n Gerd, Goldfish	Orange=Orange|Rot=Red|Gelb=Yellow	He has gone in circles for years. More punctual than the ferry.
+b7-kuchen	Cake, Nearly Complete	Erdbeer=Strawberry|Schoko=Chocolate|Zitrone=Lemon	That slice was already missing. The cream on my beak is unrelated.
+b7-grammophon	Gramophone with Sock	Messing=Brass|Rosé=Blush|Türkis=Turquoise	The sock is the volume control. For quieter, add another sock.
+b7-metronom	Metronome Tiddly-Tock	Kirsche=Cherry|Mint=Mint|Marine=Navy	It is always right. That is why it has no friends. Except me.
+b7-rettungsring	Moin Lifebelt	Rot=Red|Blau=Blue|Orange=Orange	Chiefly rescues the wall from being empty.	M ¦ O ¦ I ¦ N ¦ T ¦ E ¦ A
+b7-kuckucksuhr	Clock, Cuckoo Resigned	Holz=Wood|Friesenblau=Frisian Blue|Grün=Green	The cuckoo handed in his notice. Cousin Hinnerk only says “Moin”.	Cuckoo!
+b7-oma	Granny Gull, Very Stern	Gold=Gold|Silber=Silver|Rosen=Roses	Granny watches you wherever you stand. Sit up straight, she says.	GRAN
+b7-wandteller	Wall Plate with a Crack	Blau=Blue|Grün=Green|Rot=Red	The crack came with the top C. I did say something beforehand.
+b7-steuerrad	Ship’s Wheel for Sofas	Eiche=Oak|Marine=Navy|Mint=Mint	Port is tea, starboard is cake. I steer in circles.	T ¦ C
+b7-girlande	Washing Line Bunting	Bunt=Colourful|Zart=Soft|Hafen=Harbour	Festive and dry in a single operation.
+b7-krugbrett	Jug Shelf with Lodger	Eiche=Oak|Weiß=White|Blau=Blue	Tjark the crab lives in the middle jug. He pays in crumbs.
+b7-barometer	Honest Barometer	Mahagoni=Mahogany|Marine=Navy|Mint=Mint	It never shows sunshine. It would hate to raise your hopes.	DAMP
+# kram/b8-raum.txt
+b8-delft	Well-Fed Delft Tiles	Delfter Blau=Delft Blue|Mangan=Manganese|Seegrün=Sea Green	The one on tile three merely looks like me.
+b8-streifen	Nearly Upright Stripes	Rosa=Pink|Salbei=Sage|Sonne=Sunshine|Hafenblau=Harbour Blue	I hung it myself. I noticed nothing.
+b8-blumen	Flowers, Partly Eaten	Butterblume=Buttercup|Klatschmohn=Poppy|Kornblume=Cornflower	The flowers used to reach the floor. The sheep used to be outside.
+b8-wolken	Clouds on the Line	Himmel=Sky|Abendrot=Sunset|Minze=Mint	Freshly washed. They only need to rain themselves dry.
+b8-astloecher	Panelling with a View	Kiefer=Pine|Birke=Birch|Kalkblau=Chalk Blue	Those are knots in the wood. They do that by themselves.
+b8-muscheln	Shells, Nearly All Real	Lagune=Lagoon|Sandbank=Sandbank|Tiefsee=Deep Sea	One of them does not murmur. It smells.
+b8-sternbild	The Great Trolley	Mitternacht=Midnight|Beere=Berry|Polarnacht=Polar Night	To move that one you need a pound coin.
+b8-noten	The Whole Note	Notenblatt=Sheet Music|Schiefer=Slate|Rosé=Blush	Half notes weigh half as much.
+b8-eisstiele	Floor on a Stick	Erdbeer=Strawberry|Waldmeister=Woodruff|Heidelbeer=Bilberry	Three summers of ice lollies. For the floor. Purely for the floor.
+b8-schach	Chessboard, Opponent	Klassisch=Classic|Weinrot=Wine Red|Moos=Moss	Black to move. From below.
+b8-terrakotta	Tiles, Stepped On Early	Terrakotta=Terracotta|Sandstein=Sandstone|Schiefer=Slate	They were still wet. We do not talk about it.
+b8-fischgraet	Genuine Herringbone	Eiche=Oak|Nussbaum=Walnut|Hell gekalkt=Pale Limed	Herringbone, asked the floor man. I nodded. I was hungry.
+b8-strand	Beach with a Reservation	Nordsee=North Sea|Abendsand=Evening Sand|Vulkan=Volcano	That towel has been there since six this morning. It is mine.	RESERVED
+b8-koralle	Coral Carpet, Unoccupied	Koralle=Coral|Lagune=Lagoon|Flieder=Lilac	There is no flatfish there. She told me so herself.
+b8-baer	Bernd the Bearskin	Eisbär=Polar Bear|Braunbär=Brown Bear|Honigbär=Honey Bear	That is not a fur. That is Bernd. Bernd lives here.
+b8-spiegelei	Fried Egg, Size XXL	Spiegelei=Sunny Side Up|Vom Fernseher=By the Telly	One tends to stop at the yolk. Not entirely by choice.
+b8-angeleint	Flying Carpet, Tame	Bordeaux=Burgundy|Smaragd=Emerald|Nachtblau=Midnight Blue	Now that it is on a lead, it hardly gets past the corner shop.
+b8-laeufer	Runner for Fast Runs	Rote Schuhe=Red Shoes|Blaue Schuhe=Blue Shoes|Grüne Schuhe=Green Shoes	It practises scales. Mostly in the hall.
+b8-unterkehrt	All Tidied Up	Petrol=Teal|Pflaume=Plum|Moos=Moss	The room is done. Kindly do not lift anything.
+b8-puzzle	17 of 18 Pieces	Meer=Sea|Abend=Evening|Wiese=Meadow	The vacuum cleaner has the last piece. It denies everything.
+# kram/b9-draussen.txt
+b9-buehne	Big Stage, Small Bird	Sommerkonzert=Summer Concert|Pflaume=Plum|Himbeere=Raspberry	Tonight, a work in three movements. Moin. Moin moin. Goodbye.
+b9-dachterrasse	Roof Terrace, Washing Out	Klarer Morgen=Clear Morning|Abendrot=Sunset|Minzfrisch=Minty Fresh	From here I can see every chip in town. Also those with mayonnaise.
+b9-bergsee	Mountain Lake, No Tides	Mittagssonne=Midday Sun|Alpenglühen=Alpenglow|Goldener Herbst=Golden Autumn	A lovely lake. But I have been waiting three hours for low tide.	Sea 900 km ¦ Cake 90 m ¦ Sea 900 km ¦ Cake 90 m
+b9-laternenraum	Top of the Lighthouse	Klare Sicht=Clear View|Abendwache=Evening Watch|Seeluft=Sea Air	One hundred and ninety-seven steps. I flew. It still dragged on.
+b9-taucherglocke	Sea Bed with Diving Bell	Lagune=Lagoon|Tiefblau=Deep Blue|Algengrün=Seaweed Green	I have been holding my breath since breakfast. It is going well.
+# kram/c1-maerchen.txt
+c1-zauberhut	Kinked Wizard’s Hat	Mitternacht=Midnight|Pflaume=Plum|Tannengrün=Fir Green	That was meant to be a star. I mumbled.
+c1-zauberrobe	Star Chart Robe	Mitternacht=Midnight|Pflaume=Plum|Tannengrün=Fir Green	The sleeves are for magic. And for biscuits.
+c1-einhorn	Unicorn, At Least Half	Zuckerwatte=Candyfloss|Sonnenaufgang=Sunrise|Nordlicht=Northern Lights	I could not harm a soul with it. It does hold bread rolls, though.
+c1-einhornschweif	Three-Flavour Tail	Zuckerwatte=Candyfloss|Sonnenaufgang=Sunrise|Nordlicht=Northern Lights	Three flavours of tail. They were out of vanilla.
+c1-einhornhufe	Hooves, Newly Polished	Zuckerwatte=Candyfloss|Sonnenaufgang=Sunrise|Nordlicht=Northern Lights	They make such a satisfying clatter on the floorboards.
+c1-drachenkapuze	Lukewarm Dragon Hood	Moos=Moss|Glut=Ember|Lagune=Lagoon	I cannot breathe fire. I can blow on tea.
+c1-drachenanzug	Scales, Warm to Touch	Moos=Moss|Glut=Ember|Lagune=Lagoon	One scale is a replacement. It hardly shows.
+c1-drachenfluegel	Dragon Wings on Trial	Moos=Moss|Glut=Ember|Lagune=Lagoon	Gliding, yes. Landing is under review.
+c1-feenfluegel	Fairy Wings, Humming	Morgentau=Morning Dew|Flieder=Lilac|Apfelblüte=Apple Blossom	I could already fly. Now there is glitter.
+c1-feenstab	Out-of-Wishes Wand	Gold=Gold|Mond=Moon|Koralle=Coral	You have three wishes. I suggest tea, tea and biscuits.
+c1-nixenschwanz	Dry-Land Mermaid Tail	Lagune=Lagoon|Koralle=Coral|Tiefsee=Deep Sea	Elegant in the water. On land it is more of a hop.
+c1-nixenhaar	Mermaid Hair, Flotsam	Koralle=Coral|Seegrün=Sea Green|Violett=Violet	I wear it down. The tide does the combing.
+c1-krone	Emergency Kluntje Crown	Gold=Gold|Silber=Silver|Roségold=Rose Gold	The pale jewel is a Kluntje. One never knows.
+c1-hermelin	Inherited Royal Cloak	Purpur=Imperial Purple|Königsblau=Royal Blue|Smaragd=Emerald	It trails along the floor. That saves sweeping.
+c1-elfenkapuze	Hat with Listening Ears	Sommerwald=Summer Wood|Goldherbst=Autumn Gold|Farnblau=Fern Blue	With these on I can hear the tea brewing.
+c1-elfenwams	Fresh Leaf Doublet	Sommerwald=Summer Wood|Goldherbst=Autumn Gold|Farnblau=Fern Blue	One leaf is already autumn. It was always rather keen.
+# kram/c10-huete-elegant.txt
+c10-glocke	Velvet Cloche from 1926	Bordeaux=Burgundy|Tannengrün=Fir Green|Pflaume=Plum|Kakao=Cocoa	Cloche means bell. I have checked. It does not ring.
+c10-feder	Feather Hat, Tail Wind	Mitternacht=Midnight|Kirsche=Cherry|Moos=Moss|Flieder=Lilac	The feather is borrowed. I would rather not say from whom.
+c10-schleife	Bow, Ironed Twice	Himbeer=Raspberry|Eisblau=Ice Blue|Schwarztee=Black Tea|Butter=Butter	I am a gift. I have been saying so for years.
+c10-zoepfe	Two Plaits, One Mind	Kastanie=Chestnut|Honig=Honey|Schwarztee=Black Tea|Rosé=Blush	The wind did the plaiting. I did the bows.
+c10-locken	Corkscrew Mane	Karamell=Caramel|Schwarztee=Black Tea|Kupfer=Copper|Mitternacht=Midnight	This is humidity. It costs nothing.
+c10-dutt	Topknot, Oil on Hair	Kastanie=Chestnut|Schwarztee=Black Tea|Honig=Honey|Salbei=Sage	Nothing here was painted. I combed it, and art occurred.
+c10-turban	After-Bath Towel Turban	Minze=Mint|Rosa=Pink|Himmel=Sky|Senf=Mustard	Two hours in the bath. The sea was too wet for me.
+c10-diadem	Genuine Kluntje Tiara	Gold=Gold|Silber=Silver|Roségold=Rose Gold	Twelve carats. Dissolves completely in tea.
+c10-fascinator	Teatime Fascinator	Friesenblau=Frisian Blue|Rosenrot=Rose Red|Teegrün=Tea Green	I only had two cups. I am wearing the third.
+c10-zylinder	Layer Cake Top Hat	Schokolade=Chocolate|Zuckerguss=Icing|Himbeerguss=Raspberry Icing	Fourteen layers. I expect to reach the brim by Easter.
+c10-haarnetz	Hairnet with Catch	Kupfer=Copper|Schwarztee=Black Tea|Honig=Honey|Pflaume=Plum	I had asked for pearls. The herring was included.
+c10-kopftuch	Convertible Headscarf	Kirsche=Cherry|Seegrün=Sea Green|Sonne=Sunshine|Tinte=Ink	Roof down. It is a bicycle.
+c10-pilot	Force 9 Flying Cap	Cognac=Tan|Espresso=Espresso|Weinrot=Wine Red|Petrol=Teal	I can fly without it. The cap is for dignity.
+c10-charleston	Water Wave with Pearls	Kupfer=Copper|Schwarztee=Black Tea|Honig=Honey|Pflaume=Plum	A genuine water wave. At low tide I have no hair at all.
+c10-flechtkranz	Sea Wall Daisy Plait	Honig=Honey|Kastanie=Chestnut|Kupfer=Copper|Schwarztee=Black Tea	Daisies. The sheep has been informed.
+# kram/c2-geschichte.txt
+c2-wikingerhelm	Helmet, Herring Horns	Kupferzopf=Copper Plait|Goldzopf=Gold Plait|Bronze=Bronze	Horns are not historically accurate. On herrings, history is silent.
+c2-wikingerrock	Land-Ahoy Fur Collar	Petrol=Teal|Beere=Berry|Moos=Moss	I discovered Baltrum. The people living there were most surprised.
+c2-dreispitz	Tea Pirate’s Tricorne	Mitternacht=Midnight|Bordeaux=Burgundy|Petrol=Teal	We plunder only Kluntjes. And, now and then, the good cream.
+c2-piratenrock	Cap’n’s Coat with Map	Rot=Red|Petrol=Teal|Pflaume=Plum	X marks the larder. I require no other treasure.
+c2-ritterhelm	Ring-Pull Knight’s Helm	Silber=Silver|Messing=Brass|Nachtstahl=Night Steel	Pull the ring to open. I learnt that from a herring tin.
+c2-wappenrock	Tabard of the Teapot	Blau=Blue|Rot=Red|Grün=Green	Our motto: let it brew. Then speak.
+c2-lorbeer	Laurels with a Caterpillar	Grün=Green|Gold=Gold|Silberblau=Silver Blue	Quintus is eating my laurels. From left to right.
+c2-toga	Toga, Formerly a Curtain	Purpur=Imperial Purple|Meer=Sea|Terrakotta=Terracotta	This is statesmanship. The curtain rings were already on it.
+c2-peruecke	Wig in C Major	Silberflieder=Silver Lilac|Honigpuder=Honey Powder|Rosenpuder=Rose Powder|Meerschaum=Sea Foam	There are still three notes in here from the previous owner.
+c2-hofrock	Court Coat with Blot	Königsblau=Royal Blue|Purpur=Imperial Purple|Smaragd=Emerald	The blot was meant to be a trill. I play it anyway.
+c2-bubikopf	Bob with Own Feather	Lack=Lacquer|Kastanie=Chestnut|Weizen=Wheat|Kirsche=Cherry	The feather is mine. Home-grown.
+c2-fransenkleid	Lighthouse Flapper Dress	Smaragd=Emerald|Nachtblau=Midnight Blue|Rubin=Ruby|Schwarzgold=Black Gold	The fringe already knows the dance. I shall catch up.
+c2-palme	Palm Tree Ponytail	Gelbblond=Yellow Blond|Erdbeer=Strawberry|Violett=Violet|Braun=Brown	Guaranteed to hold until 1989. After that you are on your own.
+c2-aerobic	One-and-Two Leotard	Neonpink=Neon Pink|Türkis=Turquoise|Zitrone=Lemon	And one, and two. On three we stop for tea.
+c2-blumenkind	Flower Child, Bumblebee	Haselnuss=Hazelnut|Honigblond=Honey Blond|Rostrot=Rust Red	The bumblebee is meditating, she says. I can hear her snoring.	z ¦ z
+c2-batikhemd	Fringed Tie-Dye Waistcoat	Sonnenuntergang=Sundown|Meeresleuchten=Sea Glow|Wiese=Meadow	It used to be white. Then came freedom, and Granny’s red sock.
+# kram/c3-tiere.txt
+c3-schaf-kopf	Sheep, Knits Its Own	Natur=Natural|Schwarz=Black|Rosé=Blush	There is enough left for a scarf. After that it gets draughty.
+c3-schaf-maeher	Sheep, Half Mown	Natur=Natural|Schwarz=Black|Rosé=Blush	The barber was closed. The neighbour was not.
+c3-robbe-kopf	Seal with a Seal	Seehund=Seal|Sand=Sand|Dämmerung=Dusk	Nobody move. He is just nodding off.
+c3-robbe-socken	Seal in Stripy Socks	Seehund=Seal|Sand=Sand|Dämmerung=Dusk	The water is four degrees. Bare feet are for tourists.
+c3-krabbe-kopf	Short-Sighted Crab	Rot=Red|Blau=Blue|Koralle=Coral	I can now see round corners. In focus.
+c3-krabbe-scheren	Crab with Craft Scissors	Rot=Red|Blau=Blue|Koralle=Coral	I am just making myself a colleague.
+c3-biene-kopf	Bee, Dripping	Honig=Honey|Hummel=Bumblebee|Wildbiene=Wild Bee	It is only honey. For the most part.
+c3-biene-strichcode	Bee, On Offer	Honig=Honey|Hummel=Bumblebee|Wildbiene=Wild Bee	At the till I count as honey.	4 012345
+c3-kuh-kopf	Cow with Croissants	Schwarzbunt=Black Pied|Rotbunt=Red Pied|Lakritz=Liquorice	They suit me. One of them, sadly, had to go.
+c3-kuh-zapfhahn	Cow with a Tap	Schwarzbunt=Black Pied|Rotbunt=Red Pied|Lakritz=Liquorice	Cream comes out of the tap. As it does everywhere, surely.
+c3-loewe-maehne	Lion Before Going Out	Savanne=Savannah|Nacht=Night|Erdbeer=Strawberry	The king does not receive visitors before ten.
+c3-loewe-knoten	Lion, Knot in Tail	Savanne=Savannah|Nacht=Night|Erdbeer=Strawberry	The knot is to remind me of something. It does not say what.
+c3-hai-spange	Shark with Braces	Riff=Reef|Lagune=Lagoon|Flieder=Lilac	Two more years, says the dentist. Then I bite.
+c3-hai-fluegel	Shark, Non-Swimmer	Riff=Reef|Lagune=Lagoon|Flieder=Lilac	The deep end is for after the badge.
+c3-papagei-klammer	Parrot, Not Talking	Ara=Macaw|Amazone=Parrot Green|Hyazinth=Hyacinth	He knows where the biscuits are. That is all you will get.
+c3-papagei-pirat	Parrot, Shoulder Pirate	Ara=Macaw|Amazone=Parrot Green|Hyazinth=Hyacinth	He repeats everything I say.
+# kram/c4-streetwear.txt
+c4-beanie	Not-Fussed Beanie	Butter=Butter|Kobalt=Cobalt|Kirsche=Cherry|Salbei=Sage	There is room at the top. For thoughts, should any arrive.
+c4-buckethat	Klara Cow Bucket Hat	Schoko=Chocolate|Rosa=Pink|Himmel=Sky|Salbei=Sage	Klara has lent me her pattern. She wants it back by Monday.
+c4-cap	Ketchup-and-Mayo Cap	Kirsche=Cherry|Tanne=Fir|Flieder=Lilac|Kobalt=Cobalt	The peak keeps sun off me. And gulls off the chips.
+c4-kopftuch	Home-Crocheted Headscarf	Butter=Butter|Rosa=Pink|Salbei=Sage|Himmel=Sky	It took fourteen episodes. By then I knew who did it.
+c4-sonnenbrille	Too-Cool Sunglasses	Schoko=Chocolate|Kirsche=Cherry|Flieder=Lilac|Minze=Mint	I can see next to nothing. But everyone can see me.
+c4-perlenketten	Moin Bead Necklace	Bonbon=Candy|Sommer=Summer|Meer=Sea|Beere=Berry	Threaded by wing. Three beads have been missing since Tuesday.	M ¦ O ¦ I ¦ N
+c4-kopfhoerer-hals	Headphones at Rest	Creme=Cream|Flieder=Lilac|Minze=Mint|Kirsche=Cherry	Round the neck means: I can hear you. I am just not answering.
+c4-hoodie-xxl	Two-Gull Hoodie	Flieder=Lilac|Kirsche=Cherry|Moos=Moss|Himmel=Sky	I fit into it twice. The other one is coming later.
+c4-collegejacke	College Jacket with O	Tanne=Fir|Kirsche=Cherry|Kobalt=Cobalt|Rosa=Pink	O for Onno. Or for nought mistakes. It depends on the day.
+c4-jeansjacke	Well-Badged Denim Jacket	Hellblau=Light Blue|Dunkel=Dark|Rosé=Blush|Creme=Cream	Every badge has a story. Most of them are short.	NO
+c4-batikshirt	Whirlpool Tie-Dye Shirt	Sorbet=Sorbet|Lagune=Lagoon|Beere=Berry|Wiese=Meadow	Do not look too long. I have already lost a fish that way.
+c4-cardigan	Flower Meadow Cardigan	Salbei=Sage|Butter=Butter|Rosa=Pink|Kakao=Cocoa	I am not giving it back. I do not even know whose it is.
+c4-pullunder	Top-of-the-Class Tank Top	Tanne=Fir|Marine=Navy|Karamell=Caramel|Flieder=Lilac	I did not revise. But it does not show.
+c4-plateausneaker	Two-Storey Trainers	Creme=Cream|Flieder=Lilac|Himmel=Sky|Kirsche=Cherry	The mudflats look quite different from up here.
+c4-karosneaker	Checkmate High-Tops	Kirsche=Cherry|Kobalt=Cobalt|Salbei=Sage|Schoko=Chocolate	Left moves first. Right is still thinking.
+c4-umhaengetasche	Bag with Crumb Pocket	Karamell=Caramel|Salbei=Sage|Kirsche=Cherry|Kobalt=Cobalt	Phone, keys, half a bread roll. Everything, in short.
+c4-minirucksack	Mini Backpack with Frog	Rosa=Pink|Butter=Butter|Kobalt=Cobalt|Schoko=Chocolate	It holds exactly one biscuit. The frog has already got it.
+c4-kofferradio	Sea Wall Boom Box	Koralle=Coral|Lagune=Lagoon|Flieder=Lilac|Butter=Butter	The aerial is one of mine. Reception only in a west wind.
+# kram/c5-sport.txt
+c5-stirnband	Headband and Storm Quiff	Retro=Retro|Pink=Hot Pink|Minze=Mint	I do not perspire. I thaw.
+c5-reithelm	Riding Hat, Show Plait	Samtblau=Velvet Blue|Beere=Berry|Tanne=Fir	The plait is quite real. Do not ask whose.
+c5-badekappe	Flowery Bathing Cap	Koralle=Coral|Türkis=Turquoise|Flieder=Lilac	Watertight. Except at the top, the bottom and the sides.
+c5-schwimmbrille	Goggles with Nose Clip	Gelb=Yellow|Pink=Hot Pink|Blau=Blue	The clip fits. I can only ever smell fish anyway.
+c5-trikot	Tea-Sponsored Kit	Rotweiß=Red and White|Meer=Sea|Pink=Hot Pink	Half a number, half the effort. After the break I am tea.	1 ¦ 2
+c5-tenniskleid	Tea-Break Tennis Dress	Weiß=White|Rosé=Blush|Himmel=Sky	Fifteen-love. To the wind.
+c5-tanzkleid	Cha-Cha-Cha Frills	Rubin=Ruby|Türkis=Turquoise|Violett=Violet	Two steps forward, one into the tea room.
+c5-kraber	Ditch Scoop with a Find	Gummirot=Rubber Red|Pockholz=Ironwood|Seegrün=Sea Green	The road-bowling ball was in the ditch. It generally is.
+c5-skateboard	Skateboard with a Sail	Abendrot=Sunset|Polarnacht=Polar Night|Zuckerwatte=Candyfloss	I do not ride. I allow the wind to push me.
+c5-tennistasche	Tennis Bag, One Catch	Grün=Green|Beere=Berry|Marine=Navy	The ball is stuck. That counts as caught.
+c5-stollenschuhe	Boots, Turf Included	Neon=Neon|Pink=Hot Pink|Orange=Orange	The grass is part of it. It wanted to come along.
+c5-reitstiefel	Riding Boots, Horseshoe	Kastanie=Chestnut|Lack=Lacquer|Honig=Honey	The horseshoe brings luck. The horse would like it back.
+c5-yogakuh	Klara Cow as a Tree	Lila=Purple|Türkis=Turquoise|Koralle=Coral	This is Klara. She is doing the tree. The tree is doing nothing.
+c5-pony	Peerke the Stubborn Pony	Fuchs=Fox|Schecke=Piebald|Maus=Mouse	This is Peerke. He jumps anything that is lying flat. Sometimes.
+c5-bollerwagen	Road-Bowling Handcart	Buche=Beech|Friesenblau=Frisian Blue|Grün=Green	The tea comes in the cart. The ball rolls by itself.	Heave ho!
+c5-pokal	Trophy, Used as a Teacup	Gold=Gold|Silber=Silver|Roségold=Rose Gold	First place. It holds exactly three cups.	1 ¦ TEA
+# kram/c6-freunde2.txt
+c6-tasse	Trientje Teacup	Rose=Rose|Blau=Blue|Mint=Mint	Three cups is the custom here. Trientje is the fourth, and walks.
+c6-papagei	Poppo the Parrot	Rot=Red|Grün=Green|Türkis=Turquoise	Poppo knows exactly one word. Round here that is plenty.	Moin
+c6-schildkroete	Geert the Tortoise	Moos=Moss|Petrol=Teal|Pflaume=Plum	Geert popped out for bread before Easter. With a tail wind he’ll make it.
+c6-kannengeist	Kunna the Pot Ghost	Nebel=Mist|Mondmint=Moon Mint|Flieder=Lilac	Kunna only haunts at teatime. So, continuously.
+c6-maus	Menno’s Squeezebox	Rot=Red|Blau=Blue|Grün=Green	Menno knows only one tune. It has no ending.
+c6-lamm	Luntje the Lamb	Gelb=Yellow|Rot=Red|Blau=Blue	It is not raining. Not yet, says Luntje.
+c6-oktopus	Okka the Octopus	Koralle=Coral|Violett=Violet|Türkis=Turquoise	Okka plays duets. Alone. With one arm free for the tea.
+c6-roboter	Reemt the Robot	Teedose=Tea Tin|Rot=Red|Blech=Tin	Reemt runs on tea. Without tea, nothing here runs.	TEA
+c6-ente	Elske the Duck	Weiß=White|Braun=Brown|Graublau=Grey-Blue	Elske likes water. Just not on her feet.
+c6-fuchs	Folkert the Fox	Rot=Red|Silber=Silver|Sand=Sand	His granny is knitting the scarf. She simply will not stop.
+# kram/c7-moebel2.txt
+c7-hocker	Stool for Short Legs	Samtrot=Velvet Red|Petrol=Teal|Flieder=Lilac	The ladder is purely decorative. According to the ladder.
+c7-fluegel	Grand Piano, Flightless	Nachtblau=Midnight Blue|Kirsche=Cherry|Elfenbein=Ivory	At last, a grand after my own heart. It cannot sing either.
+c7-schlagzeug	Drums with a Pan Lid	Feuerrot=Fire Red|Türkis=Turquoise|Violett=Violet	The lid is now missing from the kitchen. The soup has been told.	BOOM
+c7-mikro	Mike with a Sore Throat	Silber=Silver|Gold=Gold|Kupfer=Copper	One, two. One, ahem. One.
+c7-verstaerker	Amplifier, Force Twelve	Tomate=Tomato|Seegras=Seagrass|Nachtblau=Midnight Blue	It is set to three. At four we lost the cake.	STORM ¦ quiet
+c7-gitarre	Guitar with Clothes Peg	Fichte=Spruce|Meerblau=Sea Blue|Kirsche=Cherry	The peg raises the pitch. And nothing blows away.
+c7-notenstaender	Music Stand, Migrating	Nussbaum=Walnut|Weiß=White|Tannengrün=Fir Green	The top C is on its way south.
+c7-plattenspieler	Turntable with a Guest	Nussbaum=Walnut|Mint=Mint|Himbeere=Raspberry	The snail wished to experience 33 revolutions. A minute.
+c7-discokugelfisch	Disco Pufferfish	Silber=Silver|Gold=Gold|Lila=Purple	He puffs up as soon as there is music. Artists.
+c7-lichterkette	Fairy Lights with a Pear	Bunt=Colourful|Warm=Warm|Bonbon=Candy	One of them is a pear. It gives no light, but it tastes nice.
+c7-sitzwal	Walburga the Beanbag	Walblau=Whale Blue|Rosé=Blush|Moosgrün=Moss Green	Only goodwill holds the bottom together. And that is made of yarn.
+c7-buehne	Stage with Stage Fright	Rot=Red|Smaragd=Emerald|Pflaume=Plum	Someone is behind the curtain. I recognise the feet.
+c7-poster	Racket by the Sea Poster	Abendrot=Sunset|Minze=Mint|Flieder=Lilac	That was me. There was an encore because the door had jammed.	RACKET ¦ BY THE SEA ¦ Entry: one fish roll
+c7-lavalampe	Bubble Lamp, Jellyfish	Orange=Orange|Pink=Hot Pink|Grün=Green	Now and then it looks back.
+# kram/c8-draussen.txt
+c8-mond	Moon with a Tide Office	Flieder und Senf=Lilac and Mustard|Rosa und Tanne=Pink and Fir|Silber und Koralle=Silver and Coral	So this is where low tide is made. Somebody has to pull the lever.	Home ¦ EBB 1 ¦ TIDE OFFICE ¦ HIGH ¦ LOW ¦ Mon to Fri, ¦ twice daily ¦ Home ¦ EBB 1 ¦ TIDE OFFICE ¦ HIGH ¦ LOW ¦ Mon to Fri, ¦ twice daily
+c8-wald	Wood with a Light Switch	Tanne und Rosa=Fir and Pink|Oliv und Flieder=Olive and Lilac|Petrol und Senf=Teal and Mustard	That switch on the tree is for the glow-worms. I am not touching it.	Glow-worms ¦ Glow-worms
+c8-baumhaus	Tree House at 4 Metres	Sommergrün und Koralle=Summer Green and Coral|Herbst und Petrol=Autumn and Teal|Kirschblüte und Tanne=Cherry Blossom and Fir	Four metres above sea level. The air is getting thin.	Highest point ¦ in the county: ¦ 4 metres ¦ Highest point ¦ in the county: ¦ 4 metres
+c8-jahrmarkt	Funfair with a Big Wheel	Flieder und Senf=Lilac and Mustard|Tanne und Rosa=Fir and Pink|Petrol und Koralle=Teal and Coral	I can fly by myself. But here one gets a seat.	Big Wheel ¦ Fog: half price ¦ Tea Bag Tossing ¦ Big Wheel ¦ Fog: half price ¦ Tea Bag Tossing
+c8-winterdorf	Winter Village, Canal	Tanne und Senf=Fir and Mustard|Flieder und Koralle=Lilac and Coral|Rosa und Petrol=Pink and Teal	The canal is closed. The tea room is open. All is well.	Tea Room ¦ Ice holds ¦ (gulls) ¦ Tea Room ¦ Ice holds ¦ (gulls)
+# kram/c9-essen.txt
+c9-tortenhut	Cake, One Slice Short	Erdbeer=Strawberry|Zitrone=Lemon|Flieder=Lilac|Mint=Mint	I can explain the missing slice. I would simply prefer not to.
+c9-donut	Doughnut, Rescue Size	Erdbeer=Strawberry|Schoko=Chocolate|Blaubeer=Blueberry|Pistazie=Pistachio	It does not float. It has saved many an afternoon.
+c9-brezelkette	Pretzel Chain, Salted	Ofenfrisch=Oven-Fresh|Schoko=Chocolate|Hell=Light	Jewellery with a best-before date. Tuesday.
+c9-waffelumhang	Waffle Cape and Cream	Erdbeersoße=Strawberry Sauce|Schokosoße=Chocolate Sauce|Kakaowaffel=Cocoa Waffle|Blaubeere=Blueberry	It crunches at every step. Sneaking is out of the question.
+c9-erdbeerhut	Strawberry, Grade Onno	Reif=Ripe|Weiße=White|Rosé=Blush	Please do not pick me. I am not quite ready.
+c9-zuckerwatte	Backcombed Candyfloss	Rosa=Pink|Himmelblau=Sky Blue|Flieder=Lilac|Pfirsich=Peach	Ten minutes of drizzle and I am perfectly flat again.
+c9-teebeutel	Three-Minute Earrings	Assam=Assam|Kamille=Camomile|Hagebutte=Rosehip|Pfefferminz=Peppermint	Strong on the left, mild on the right. It depends who is talking.
+c9-pfannkuchen	Pancakes, Fully Stacked	Ahorn=Maple|Kirsche=Cherry|Kakao=Cocoa	Warm on top. I ask nothing more of a hat.
+c9-keksbrille	Biscuit Glasses, Nibbled	Schokostück=Choc Chip|Doppelschoko=Double Choc|Zuckerguss=Icing	Prescription: two biscuits. By noon, one.
+c9-muffin	Momme the Offended Muffin	Blaubeere=Blueberry|Schoko=Chocolate|Himbeere=Raspberry	This is Momme. I only tried him once. He is keeping count.
+c9-kuchensofa	Sofa, Two Slices of Cake	Erdbeer=Strawberry|Schoko=Chocolate|Pistazie=Pistachio|Blaubeer=Blueberry	Each time one gets up, a little is missing. Of the sofa.
+c9-kluntjedose	Kluntje Tin, Half Full	Friesenblau=Frisian Blue|Rote Rose=Red Rose|Brauner Kandis=Brown Sugar	Half full. Who did that? It was me.
+c9-servierwagen	Tea Trolley, Fully Loaded	Messing=Brass|Mint=Mint|Nussbaum=Walnut	It rolls to the table. I roll after it.
+c9-maus	Meta, Very Full Mouse	Grau=Grey|Zimt=Cinnamon|Creme=Cream	This is Meta. She guards the cake. From the inside.
+c9-windbeutel	Cream Puffs, Size Five	Vanille=Vanilla|Schoko=Chocolate|Himbeere=Raspberry	One sinks in mud. One also sinks in cream. It is just nicer.
+c9-teewaermer	Tea Cosy, Gull Size	Rosenrot=Rose Red|Petrol=Teal|Flieder=Lilac|Senf=Mustard	Leave me to brew for three minutes. Then you may speak to me.
+# kram/d1-oberteile2.txt
+d1-abendkleid	Sea Glow Evening Gown	Mitternacht=Midnight|Tanne=Fir|Pflaume=Plum|Flieder=Lilac	It only glows when I move. So, for the most part, not.
+d1-dufflecoat	Foghorn Duffel Coat	Senf=Mustard|Tanne=Fir|Kobalt=Cobalt|Rost=Rust	Four toggles. By the time the last is done up, it is spring.
+d1-bademantel	Low Tide Spa Robe	Flieder=Lilac|Rosa=Pink|Lagune=Lagoon|Creme=Cream	Low Tide Spa. The pool is empty twice a day.
+d1-overall	Shipyard Seven Overalls	Rosa=Pink|Tanne=Fir|Senf=Mustard|Himmel=Sky	Shipyard Seven. One to six have already sunk.	7
+d1-festweste	Peewit Holm Waistcoat	Tanne=Fir|Flieder=Lilac|Kirsche=Cherry|Nacht=Night	The national dress of Peewit Holm. Nobody lives there, so it is as new.
+d1-hausmantel	Heron at Eight Robe	Nacht=Night|Tanne=Fir|Flieder=Lilac|Koralle=Coral	Silk. The heron never moves. Nor do I. We get on splendidly.
+d1-marienkaefer	Seven Spot Dress	Rot=Red|Senf=Mustard|Rosa=Pink|Flieder=Lilac	Seven spots. At eight they take away one’s wings.
+d1-pullunder	One-Diamond Tank Top	Flieder=Lilac|Tanne=Fir|Senf=Mustard|Schoko=Chocolate	There used to be twelve diamonds. This one won.
+d1-klarsicht	See-Through Raincoat	Himmel=Sky|Rosa=Pink|Limette=Lime|Flieder=Lilac	Now everyone can see what I am carrying. A fish roll.
+d1-zebra	Zebra Crossing Jumper	Tinte=Ink|Rosa=Pink|Kobalt=Cobalt|Tanne=Fir	Traffic must now stop for me. That includes the bus.
+d1-klavierpulli	Octave Nought Jumper	Kirsche=Cherry|Flieder=Lilac|Tanne=Fir|Senf=Mustard	It makes no sound. But I am now always at the piano.
+d1-galaxie	Flying Saucer Galaxy Tee	Weltall=Outer Space|Lagune=Lagoon|Beere=Berry|Nordlicht=Northern Lights	The third planet from the left is a saucer. I went and checked.
+d1-strickkleid	Knit Dress, Nearly Done	Rosa=Pink|Senf=Mustard|Salbei=Sage|Flieder=Lilac	Please do not pull that thread. Thank you. The thread is the dress.
+d1-cordjacke	Sunset Corduroy Jacket	Karamell=Caramel|Tanne=Fir|Flieder=Lilac|Beere=Berry	The grooves are for the rain. It simply runs off.
+d1-patchwork	Odds and Ends Jacket	Bunt=Colourful|Meer=Sea|Beere=Berry|Wiese=Meadow	Every patch used to be something. This one was a pot holder.
+d1-wendeweste	Flip-Sequin Waistcoat	Flieder=Lilac|Tanne=Fir|Kobalt=Cobalt|Silber=Silver	One stroke, and it changes its expression. I do not.
+# kram/d10-ostfriesland.txt
+d10-treckpott	Teapot with Drip Catcher	Rood Roos=Red Rose|Blau Dresmer=Dresmer Blue|Rosé=Blush	The tea is brewing. I am brewing too. Mostly over the weather.
+d10-teebuechse	Top Secret Tea Caddy	Flaschengrün=Bottle Green|Friesenblau=Frisian Blue|Weinrot=Wine Red	Only the sheep knows the blend. It is saying nothing.
+d10-kluntjezange	Two-Handed Sugar Tongs	Rubin=Ruby|Smaragd=Emerald|Nachtblau=Midnight Blue	The Kluntje will not put up a fight. But one never knows.
+d10-krabbenbroetchen	Shrimp Roll, Paid For	Weizen=Wheat|Roggen=Rye	I am a gull with a receipt. Kindly make way.	PAID
+d10-vereinsbanner	Tea Society Banner	Weinrot=Wine Red|Friesenblau=Frisian Blue|Tannengrün=Fir Green	The Society has one aim. It is achieved daily, at three.	Tea Society ¦ Achtern Diek ¦ since half two
+d10-schafkissen	Warden Dorte Cushion	Samtrot=Velvet Red|Petrol=Teal|Schwarzes Schaf=Black Sheep	Dorte is on duty. Please lean quietly.
+d10-bosselkugel	Berend, Bowling Ball	Rot=Red|Pockholz=Ironwood|Blau=Blue	Berend only rolls downhill. So, around here, never.
+d10-torfmuttje	Peat Barge, Piggyback	Rostsegel=Rust Sail|Friesenblau=Frisian Blue|Teerose=Tea Rose	The drawbridge was up. So I walked.
+d10-klinkerkamin	Fireplace for Wet Socks	Klinkerrot=Brick Red|Torfbraun=Peat Brown|Dünensand=Dune Sand	The fireplace is brick. The socks are an oversight.
+d10-watthose	Mudwalking Trousers, Used	Nachtblau=Midnight Blue|Moosgrün=Moss Green|Bordeaux=Burgundy	Clean up to the knee. On me, the knee is rather high.
+d10-gulfhof	Farmhouse, Fully Let	Klinkerrot=Brick Red|Reetdach=Thatch|Winterabend=Winter Evening	The family lives at the front, the hay at the back. I live underneath.
+d10-strandgutkette	Tideline Necklace	Tampen natur=Natural Rope|Netzblau=Net Blue|Netzorange=Net Orange	One of a kind. The other flip-flop is still at sea.
+d10-rosenweste	Tea Rose Waistcoat, Pin	Nachtsamt=Night Velvet|Weinrot=Wine Red|Tanne=Fir|Kornblume=Cornflower	The button was lost at sea. The pin is standing in for it.
+d10-kardinaltonne	North Cardinal Buoy	Frisch gestrichen=Fresh Paint|Drei Winter alt=Three Winters Old	The mark means: please pass to the north. The biscuits are to the south.
+d10-sahnedeich	Cocoa, Cream Sea Wall	Rood Roos=Red Rose|Blau Dresmer=Dresmer Blue|Zartrosa=Pale Pink	The sea wall has passed inspection. In a storm, please do not stir.
+d10-gruenkohlbart	Frosted Kale Beard	Grünkohl=Kale|Rotkohlneid=Red Cabbage	Before the first frost I was clean-shaven.
+# kram/d2-ruecken-hals2.txt
+d2-libelle	Dragonfly Wings, Patched	Teich=Pond|Abendrot=Sunset|Flieder=Lilac	Second-hand. One previous owner, who met a cyclist.
+d2-notenumhang	Sheet Music Cape	Papier=Paper|Nachtblau=Midnight Blue|Rosé=Blush	In a headwind I play from the sheet. In a tailwind it plays me.
+d2-schildkroete	Shell with a View	Moos=Moss|Koralle=Coral|Lagune=Lagoon	Rent excludes heating. The balcony arrives in spring.
+d2-zeppelin	Airship on a Lead	Rot=Red|Minze=Mint|Sonne=Sunshine	He needs to go out twice a day. I just hold the string.
+d2-schaukelpferd	Portable Rocking Horse	Schimmel=Dapple Grey|Fuchs=Fox|Rosa=Pink	Nought to sixty in never. On the other hand, no mucking out.
+d2-sternschnuppe	Shooting Star, Landed	Gold=Gold|Eis=Ice|Regenbogen=Rainbow	You may make a wish. I am having the fish roll.
+d2-pfauenrad	Peacock Tail with a Gap	Pfau=Peacock|Beere=Berry|Schnee=Snow	One feather is missing. I am told it is being worn elsewhere.
+d2-windrad	Personal Wind Turbine	Bunt=Colourful|Beere=Berry|Frisch=Fresh	Enough for one light bulb. Or one cup of tea a week.
+d2-waescheleine	Travelling Washing Line	Rot=Red|Senf=Mustard|Lila=Purple	Dries in flight. So does the herring.
+d2-federboa	Big Stage Feather Boa	Pink=Hot Pink|Türkis=Turquoise|Sonne=Sunshine|Pflaume=Plum	The feathers are not mine. I have counted.
+d2-muschelkragen	High and Low Tide Collar	Koralle=Coral|Lagune=Lagoon|Flieder=Lilac	Put your ear to it and you can hear me sigh.
+d2-karabiner	The Caretaker’s Keys	Blau=Blue|Pink=Hot Pink|Grün=Green	One of them is for the piano. The others are for the jingle.
+d2-kassette	Tangled Cassette Tape	Mint=Mint|Gelb=Yellow|Rosa=Pink	Side A: surf. Side B: surf, backwards.
+d2-klavierschal	Piano Key Scarf, Tuned	Klassik=Classic|Nachtclub=Nightclub|Meer=Sea	Please do not practise on my neck. It tickles.
+d2-bernstein	Amber with a Midge	Honig=Honey|Cognac=Tan|Grün=Green	The midge is 40 million years old. It no longer bites. As a rule.
+d2-laetzchen	Bib for Discerning Gulls	Blau=Blue|Rosa=Pink|Gelb=Yellow	To be tied on before the fish roll. Afterwards is too late.
+d2-wimpelkette	Bunting with a Snack	Bunt=Colourful|Eis=Ice|Wald=Forest	One of the flags is pizza. Hunger can strike at any time.
+d2-fernglas	People-Watching Glasses	Petrol=Teal|Rot=Red|Lila=Purple	People-watching is like birdwatching, but with more chips.
+# kram/d3-schuhe-brillen2.txt
+d3-clownschuhe	Clown Shoes with Tongues	Rot=Red|Blau=Blue|Grün=Green	The left one talks too much. The right one interrupts.
+d3-glitzerstiefel	Disco Ball Boots	Silber=Silver|Pink=Hot Pink|Gold=Gold|Nachtblau=Midnight Blue	Glitter never comes off. That is not a warning. That is a plan.
+d3-hasenschuhe	Bunny Shoes, One Carrot	Schnee=Snow|Haselnuss=Hazelnut|Mausgrau=Mouse Grey|Rosa=Pink	The back one is after the front one’s carrot. It has been days.
+d3-cowboystiefel	Fish Wrangler’s Boots	Cognac=Tan|Rot=Red|Türkis=Turquoise|Nachtlila=Night Purple	The spur is a starfish. He volunteered.
+d3-blockabsatz	Block Heels with Drawer	Kirsche=Cherry|Senf=Mustard|Petrol=Teal|Flieder=Lilac	There is a Kluntje drawer in the heel. Sensible shoes at last.
+d3-wollsocken	Granny’s Thickest Socks	Natur=Natural|Moos=Moss|Beere=Berry|Graublau=Grey-Blue	The toe needs fresh air. Granny knitted it that way.
+d3-ballettschuhe	Ballet Shoes in Tutus	Rosé=Blush|Schwan=Swan|Mitternacht=Midnight|Pfirsich=Peach	The feet can do Swan Lake. The rest of me is the lake.
+d3-fluegelschuhe	Shoes with Spare Wings	Gold=Gold|Rosé=Blush|Himmelblau=Sky Blue	I have two wings already. But one likes to have a spare.
+d3-leuchtschuhe	Light-Up Shoes, Charging	Neongrün=Neon Green|Pink=Hot Pink|Türkis=Turquoise|Orange=Orange	Fully charged. The shoes, that is.
+d3-blumenbrille	Summer Meadow Glasses	Mohn=Poppy|Kornblume=Cornflower|Pink=Hot Pink|Margerite=Daisy	A bee has been following me since. Her name is Bente. She means it.
+d3-klavierbrille	One-Octave Glasses	Klassisch=Classic|Flieder=Lilac|Koralle=Coral|Minze=Mint	I play the easy pieces with my eyebrows.
+d3-schwimmbrille	Goggles, Shark at Back	Blau=Blue|Gelb=Yellow|Pink=Hot Pink	From behind I am thought dangerous. From the front, I am Onno.
+d3-dampfbrille	Steam-Powered Goggles	Messing=Brass|Kupfer=Copper|Silber=Silver	They run on tea. Everything that runs, runs on tea.
+d3-regenbogenbrille	Rainbow and Showers	Kräftig=Bold|Pastell=Pastel|Abendrot=Sunset	Showers on the left, bright on the right. Summer, in other words.
+d3-eulenbrille	Tu-Whit Tu-Whoo Specs	Waldkauz=Tawny Owl|Schnee=Snow|Dämmerung=Dusk|Tanne=Fir	Owls are thought wise. So are gulls, but we do not go on about it.
+d3-mondbrille	Sleep Tight Moon Specs	Mondgelb=Moon Yellow|Silber=Silver|Rosenmond=Rose Moon|Blauer Mond=Blue Moon	Half moon left, full moon right. I am therefore asleep twice.
+d3-lorgnon	Lorgnette with Staff	Gold=Gold|Rosé=Blush|Smaragd=Emerald	Hold it myself? I have Konrad for that. He is a crab.
+# kram/d4-moebel-skurril.txt
+d4-bootsbett	Bed with a Draught	Hafenblau=Harbour Blue|Koralle=Coral|Seegrün=Sea Green	It never sinks. I do, every evening, at once.	z ¦ Z
+d4-aquarium	Aquarium, One Channel	Teak=Teak|Minze=Mint|Pflaume=Plum	Here is the news: water, everywhere. And now the weather: wet.	NEWS: WET
+d4-teekamin	Teapot Fireplace	Rosenweiß=Rose White|Delft=Delft|Teeblau=Tea Blue	It draws beautifully. After three minutes it turns bitter.
+d4-muschelsessel	Disputed Shell Chair	Rosé=Blush|Türkis=Turquoise|Flieder=Lilac	The crab says it was his. I asked him to try it for size.	MINE!
+d4-telefonzelle	Phone Box, Engaged	Signalrot=Signal Red|Petrol=Teal|Sonne=Sunshine	Since Tuesday. All she says is baa. So does the other end.	ENGAGED
+d4-kaugummi	Gumball Machine, Staring	Kirschrot=Cherry Red|Himmelblau=Sky Blue|Minze=Mint	One of the gumballs is looking back. That one is not strawberry.
+d4-leuchtturm	Indoor Lighthouse	Rot=Red|Blau=Blue|Grün=Green	So that I do not run aground on the tea table at night.
+d4-schatzkiste	Supervised Treasure	Eiche=Oak|Seeblau=Sea Blue|Moos=Moss	There is gold in it, too. But the octopus only counts Kluntjes.
+d4-ballonlampe	Balloon Lamp with a Mole	Abendrot=Sunset|Himmel=Sky|Beere=Berry	He cannot see a thing. But he says the view is marvellous.
+d4-bullauge	Porthole with Onlooker	Messing=Brass|Kupfer=Copper|Seegrün=Sea Green	We are on the first floor. I have stopped asking.	Do not knock
+d4-pinguin	Frostje the Fridge	Marine=Navy|Eisblau=Ice Blue|Pistazie=Pistachio	He works at four degrees and wears a scarf. I say nothing.	Fish: gone ¦ sgd. O.
+d4-kaktus	Prickly Coat Stand	Terrakotta=Terracotta|Blau=Blue|Creme=Cream	He takes every coat. He returns them with holes.	Coats ¦ here!
+d4-schaukel	Swing on Wiebke the Cloud	Rosenrot=Rose Red|Sonnengelb=Sunny Yellow|Wolkenblau=Cloud Blue	It hangs from a cloud. The engineer had to sit down.
+d4-wecker	Alarm Clock on the Run	Tomate=Tomato|Petrol=Teal|Flieder=Lilac	He meant to ring at six. We had a conversation.
+# kram/d5-draussen.txt
+d5-nordlicht	Hand-Knitted Aurora	Smaragd und Flieder=Emerald and Lilac|Rosa und Gold=Pink and Gold|Eisblau und Mint=Ice Blue and Mint	She’s been knitting it since November. A scarf, she says. Not for whom.
+d5-regengasse	Rainy Lane in a Sou’wester	Ölzeuggelb=Oilskin Yellow|Signalrot=Signal Red|Seegrün=Sea Green	The house on the left has not had a cold since 1911.	Brollies & Tea ¦ Brollies & Tea ¦ Brollies & Tea ¦ Brollies & Tea
+d5-bauernhof	Farm, Nest Taken	Apfelblüte=Apple Blossom|Kirschweiß=Cherry White|Fliederhof=Lilac Farm	The stork only went away for the winter. That’s news enough round here.
+d5-kanalcafe	Canal Café, Whale Parked	Koralle und Wal=Coral and Whale|Senf und Flieder=Mustard and Lilac|Tanne und Rosa=Fir and Pink	He only came in for a quick coffee. That was in March.	P ¦ 2 hrs ¦ P ¦ 2 hrs ¦ Quayside Café ¦ Quayside Café
+d5-sternwarte	Observatory, Observed	Kupfer und Flieder=Copper and Lilac|Koralle und Nacht=Coral and Night|Senf und Pflaume=Mustard and Plum	We have watched the moon since 1897. Lately it has been taking notes.
+# kram/d6-saison-raum.txt
+d6-eiersessel	Soft-Boiled Armchair	Himmelblau=Sky Blue|Rhabarber=Rhubarb|Wiese=Meadow	Four and a half minutes. After that it is too hard to sit in.
+d6-hase-abkuerzung	Hare, Short Cut	Haselbraun=Hazel|Lavendel=Lavender|Schiefer=Slate	He felt that going round was rather far.
+d6-tulpenstiefel	Welly, Planted	Friesengelb=Frisian Yellow|Türkis=Turquoise|Tomate=Tomato	It had a hole. In a boot, that’s damage. In a flowerpot, it’s drainage.
+d6-eis-gelandet	Dropped Ice Cream Lamp	Erdbeere=Strawberry|Pistazie=Pistachio|Heidelbeere=Bilberry	The five-second rule. For gulls, it is five days.
+d6-bullauge	Lifebelt, Half Full	Signalrot=Signal Red|Seegrün=Sea Green|Sonnengelb=Sunny Yellow	Or half empty. It rather depends who is sitting in it.
+d6-schirm	Umbrella, Misunderstood	Kürbis=Pumpkin|Pflaume=Plum|Moos=Moss	Dry outside, raining underneath. The workmanship is faultless.
+d6-gespenst	Ghost, Freshly Laundered	Klassisch=Classic|Nachtlila=Night Purple|Minze=Mint	A boil wash. It has not spoken to me since.
+d6-netz	Web, Hand-Knitted	Kürbiswolle=Pumpkin Wool|Rosa Wolle=Pink Wool|Giftgrün=Acid Green	Knit two, purl two, eight legs. It does drag on.
+d6-handschuhsessel	Mitten Chair, Just One	Winterrot=Winter Red|Fjordblau=Fjord Blue|Tanne=Fir	The other one is lost. It is always the other one.
+d6-thermometer	Thermometer, Feeling Cold	Eisblau=Ice Blue|Lila Nase=Purple Nose|Tannengrün=Fir Green	It only shows that it would rather stop now.	10 ¦ 0 ¦ −10 ¦ −20
+d6-tassen	Two Cups, One Handle	Rot und Creme=Red and Cream|Beere und Himmel=Berry and Sky|Tinte und Rosa=Ink and Pink	One drinks at the same time or not at all.
+d6-kommode	Incognito Chest of Drawers	Mintgrün=Mint Green|Flieder=Lilac|Senf=Mustard	Chest of drawers? There is only Mr Schubert here.
+d6-uhr	Clock, Up Too Late	Mitternacht=Midnight|Himbeere=Raspberry|Petrol=Teal	Five past twelve and already quite finished.
+d6-osterdeich	Sea Wall, Freshly Dyed	Bunt=Colourful|Pfirsich=Peach	They were out of eggs. The bunny took whatever was round.
+d6-fehnkanal	Canal, Ducks Have Priority	Goldener Oktober=Golden October|Pflaumenherbst=Plum Autumn	The bridge goes up for every duck. I am told I can fly.
+d6-lichterkutter	Trawler, Fully Lit	Rot und Tanne=Red and Fir|Petrol und Beere=Teal and Berry	Too windy here for a Christmas tree. A mast and a net do very well.	FEST ¦ FEST
+# kram/d7-weltall.txt
+d7-alienfuehler	Feelers, One Asleep	Grün=Green|Pink=Hot Pink|Türkis=Turquoise	One keeps watch, one sleeps. Much like an office.
+d7-planetenhut	Planet with Ring Line	Orange=Orange|Türkis=Turquoise|Lila=Purple	The sheep has a season ticket.
+d7-leuchtanzug	Glow Suit, Mains-Powered	Türkis=Turquoise|Pink=Hot Pink|Gelb=Yellow	It reaches exactly as far as the socket in the hall.
+d7-roboterkopf	Robot Head with Toaster	Mint=Mint|Silber=Silver|Rosa=Pink	Artificial intelligence. And toast, at eight.
+d7-sternenumhang	Star Cape with a Hole	Nacht=Night|Beere=Berry|Petrol=Teal	One star has gone out. He is waiting downstairs.
+d7-mondstiefel	Moon Boots, Landed	Silber=Silver|Eisblau=Ice Blue|Rosa=Pink	One flag per foot. One must be fair.
+d7-ledbrille	LED Glasses, Low Battery	Türkis=Turquoise|Pink=Hot Pink|Grün=Green	Feelings on the left, battery on the right.
+d7-hologrammfliege	Hologram Bow Tie, Jerky	Türkis=Turquoise|Lila=Purple|Gold=Gold	It sits perfectly. It merely does not exist.
+d7-jetpack	Jet Pack with a Snail	Rot=Red|Türkis=Turquoise|Gelb=Yellow	She wanted to be fast, just once.
+d7-ufke	Ufke, Bound for Mars	Grün=Green|Blau=Blue|Lila=Purple	Ufke was off to Mars. He took a wrong turning at Norddeich.	NORDDEICH ¦ MARS
+d7-raketenlampe	Rocket Lamp with a Fish	Rot=Red|Türkis=Turquoise|Lila=Purple	Lift-off is at nine. Then the lights go out.
+d7-planetenmobile	Mobile, Mostly Planets	Bunt=Colourful|Pastell=Pastel|Kräftig=Bold	The second from the right is not a planet. It is for later.
+d7-teleskop	Telescope, Being Watched	Messing=Brass|Rot=Red|Petrol=Teal	Someone is looking back. I waved.
+d7-teebeutel	Astronaut’s Tea	Orange=Orange|Türkis=Turquoise|Himbeer=Raspberry	Up here, up is only a word.
+# kram/d8-garten.txt
+d8-sonnenblume	Sunflower with a Guest	Sonnengelb=Sunny Yellow|Abendrot=Sunset|Zitrone=Lemon	It turns towards the sun. I turn towards the fish roll.
+d8-vogelhaus	Desirable Hillside Home	Friesenrot=Frisian Red|Himmelblau=Sky Blue|Flieder=Lilac	Let to a wren. The rent is one song, at five in the morning.
+d8-efeukranz	Ivy, Since Yesterday	Efeugrün=Ivy Green|Herbst=Autumn|Silberblau=Silver Blue	I stood still for slightly too long.
+d8-blattumhang	Leaf Cape with a Hole	Sommer=Summer|Herbst=Autumn|Kirschblatt=Cherry Leaf	It rustles at every step. My career as a spy is over.
+d8-bienenkorb	Beehive, Fully Staffed	Stroh=Straw|Lindgrün=Lime Tree|Rosé=Blush	Forty thousand employees. All of them out on calls.
+d8-daisybrille	Daisy Oracle Glasses	Weiß=White|Rosé=Blush|Himmelblau=Sky Blue|Flieder=Lilac	One petal is missing. The result I shall keep to myself.
+d8-giesskanne	Can, Privately Occupied	Himmelblau=Sky Blue|Zink=Zinc|Tomate=Tomato	There will be no more watering. The frog has moved in.
+d8-zwerg	Wubbo the Night Gnome	Ölzeug=Oilskin|Möhre=Carrot|Pflaume=Plum	By day he just stands about. By night a biscuit goes missing.
+d8-vogeltraenke	Sparrows’ Lido	Sandstein=Sandstone|Schiefer=Slate|Terrakotta=Terracotta	Swim only when the flag is up. The flag is a tea bag.
+d8-bank	Mudproof Garden Bench	Himmelblau=Sky Blue|Salbei=Sage|Koralle=Coral	The bench is not leaving. But it could.	MUD ¦ z ¦ z ¦ Z
+d8-rosenbogen	Rose Arch, Upstairs Let	Rosenrot=Rose Red|Aprikose=Apricot|Weiß=White	Hinnerk lives up there. He came with it. Nothing could be done.
+d8-hochbeet	Raised Bed with Cellar	Lärche=Larch|Moosgrün=Moss Green|Taubenblau=Dove Blue	Wilko the worm lives below. The chandelier is a carrot.
+d8-rasen	Roll-Out Lawn, Half Done	Wiesengrün=Meadow Green|Heidelila=Heather Purple|Goldgras=Golden Grass	It is mown on Mondays. Since April.
+d8-maulwurf	Wiard the Mole	Samtblau=Velvet Blue|Schoko=Chocolate|Beere=Berry	Wiard sees nothing and knows everything. From below.
+d8-luftpost	Butterfly Tea Post	Sommerbunt=Summer Mix|Abendrot=Sunset|Minze=Mint	Seven butterflies, one tea. They have never spilt a drop. I have.
+d8-schrebergarten	Garden, Giant Pumpkin	Goldherbst=Autumn Gold	Nine hundred kilos. At night there is a light on in it. I do not ask.	1
+# kram/d9-schaetze.txt
+d9-bernstein	Amber Crown, Well Brewed	Honig=Honey|Kirsch=Cherry|Moosgrün=Moss Green	There is a tea bag in the big stone. Forty million years. It’s strong.
+d9-himmelsmantel	Night Sky, Daytime Patch	Mitternacht=Midnight|Polarlicht=Northern Lights|Abendrot=Sunset	It had a hole. They were out of black, so I took some morning.
+d9-phoenix	Fire-Safe Phoenix Wings	Glut=Ember|Petrolflamme=Teal Flame|Beere=Berry	Lovely and warm at the back. The extinguisher is regulations.
+d9-goldanker	Grand Anchor, Some Seaweed	Gold=Gold|Roségold=Rose Gold|Mondsilber=Moon Silver	Dropped, hauled up, put on. One of us is now at anchor.
+d9-lichtschuhe	Light Shoes, 60 Watts	Warmweiß=Warm White|Mondschein=Moonlight|Flieder=Lilac	Light at the front, bird at the back. Barefoot in a power cut.
+d9-admiral	Admiral of the Bathtub	Petrol=Teal|Koralle=Coral|Flieder=Lilac	In command of seven seas and one bathtub. I see to the plug myself.
+d9-perlenhelm	Pearl Helmet with a Lid	Koralle=Coral|Petrol=Teal|Lavendel=Lavender	The pearl lives upstairs. I am only the ground floor.
+d9-goldklavier	Wind-Up Golden Piano	Petrol=Teal|Koralle=Coral|Roségold=Rose Gold	Three turns and it plays. It does not count as practice. I asked.
+d9-thron	Throne with a View	Koralle=Coral|Petrol=Teal|Pflaume=Plum	One reigns rather well from up here. The tea comes by lift.
+d9-kronleuchter	Six-Cup Chandelier	Friesisch=Frisian|Koralle=Coral|Petrol=Teal	One pot, six cups, no switch. Last one up blows it out.
+d9-himmelswal	Antje the Whale, on a Lead	Petrol=Teal|Koralle=Coral|Abendviolett=Evening Violet	Antje weighs nothing. Rare in a whale, and awkward in a wind.
+d9-himmelbett	Heavenly Bed, Literally	Koralle=Coral|Flieder=Lilac|Petrol=Teal	It comes with its own sky. It clouds over at about three.
+d9-seerosen	Roll-Out Lily Pond	Petrol=Teal|Nachtblau=Midnight Blue|Abendrot=Sunset	Please roll it up after bathing. Count the fish first.
+d9-fensterbrille	South-Facing Glasses	Petrol=Teal|Koralle=Coral|Pflaume=Plum	Shutters open at dawn, closed at dusk. Watering in between.
+# kram/e1-jugendzimmer.txt
+e1-hochbett	Loft Bed with a View	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Sleep up here, and pretend to be tidying down there.
+e1-bett	Bed, Squeaks Along	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	It only squeaks once. After that it knows you.
+e1-schreibtisch	Desk, Almost Clear	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	It will be tidied as soon as the drawer shuts again.
+e1-drehstuhl	Swivel Chair, Never Dizzy	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Three turns to the left, and the answer is usually right.
+e1-sitzsack	Flop the Beanbag	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Anyone can get in. Getting out is a matter for suppertime.
+e1-kleiderschrank	Wardrobe, It Does Shut	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Please do not open it too quickly. Winter is on the top shelf.
+e1-kommode	Odd-Sock Drawers	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Four drawers. One has pairs in it, but nobody knows which.
+e1-nachttisch	Bedside Table, One Secret	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	The secret drawer is at the back. Do not tell a soul.
+e1-spiegel	Kindly Mirror	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	It always shows your good side. Mine is the left.
+e1-kleiderstange	Clothes Rail, All New	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	They are only out here until the wardrobe shuts again.
+e1-wuerfelregal	Nine-Cube Shelf	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Nine cubes: eight for odds and ends, and one for bits and bobs.
+e1-schminktisch	Limelight Dressing Table	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	Twelve bulbs. So that even a yawn looks its best.
+e1-lichtervorhang	Fairy Lights and Photos	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	In eight of the nine pictures I had just flown off.
+e1-pinnwand	Crowded Pinboard	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	There is something important at the bottom left. From the year before last.	MOIN ¦ TEA!
+e1-wandregal	Shelf with Hanging Plant	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	The plant just hangs about. So do I, but by choice.
+e1-leuchtschrift	Neon Moin Sign	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	It glows even when it is strictly speaking bedtime.
+e1-fenster	Window with Curtains	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	For looking out. Looking in costs one biscuit.
+e1-klapprechner	Laptop, No Lap	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	It has never once sat on a lap. Nor computed anything.
+e1-kopfhoerer	Headphones on a Stand	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	I have no ears to speak of. It does look smart, though.
+e1-tischlampe	Moon Globe Night Light	Vollmond=Full Moon|Blaumond=Blue Moon|Rosenmond=Rose Moon	It does the moon’s job when the clouds are in again.
+e1-wolkenteppich	Cloud for Standing On	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	As soft as a real one. Only drier.
+# kram/e10-einzelstuecke.txt
+e10-schiefregal	Shelf, No Spirit Level	Kiefer=Pine|Blau=Blue|Weiß=White	The house is crooked. The shelf is the only straight thing in it.
+e10-dreibeintisch	Table with a Spare Leg	Eiche=Oak|Hell=Light|Dunkel=Dark	The fourth leg is volumes one to seven. Gripping stuff.
+e10-schafhocker	Sheep as Footstool	Weiß=White|Hafer=Oat|Grau=Grey	Full-time: sea wall. Part-time: feet.
+e10-schirmstaender	Welly Umbrella Stand	Gelb=Yellow|Grün=Green|Rot=Red	The left one is out on the sea wall. It has been since March.
+e10-friesennerz	Coat Stand with Oilskin	Gelb=Yellow|Grün=Green|Blau=Blue	Always at the ready. In sunshine it looks reproachful.
+e10-ebbeflut	High and Low Tide Dial	Messing=Brass|Weiß=White|Kupfer=Copper	LOW means the sea is out. HIGH means the beach is.	LOW ¦ HIGH ¦ GOING ¦ COMING
+e10-besteckhirsch	Trophy, All Cutlery	Silber=Silver|Gold=Gold|Kupfer=Copper	I bagged it myself. In the kitchen drawer, second from the top.	PRONGHORN
+e10-windglas	Force 3 Wind, Pickled	Blau=Blue|Rot=Red|Grün=Green	For days when there is none. Do not open before evening.	WIND 3
+e10-sonne	Sunset to Go	Abendrot=Sunset|Rosa=Pink|Gold=Gold	For when it is merely Monday again out there.
+# kram/e2-teekueche.txt
+e2-spuele	Sink with a Swell	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Whoever comes may wash up. Whoever stays may dry.
+e2-herd	Cooker with Five Dials	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Four rings, five dials. Nobody has ever tried the last one.
+e2-unterschrank	Cupboard, Tea Reserves	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Enough for three weeks of storm, or one Sunday.	TEA ¦ TEA ¦ TEA?
+e2-kuehlschrank	Fridge That Hums Along	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	It hums a low B flat. One can play along.	FROST
+e2-oberschrank	Wall Cupboard, Staying Up	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	It has been up there for years. I walk round it all the same.
+e2-tisch	Table with Oilcloth	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Oilcloth forgives everything. Except cold tea.
+e2-stuhl	Kitchen Chair, Unattached	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	It goes with the table. And with anyone who sits down.
+e2-barhocker	Bar Stool with a Vantage	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	From up here one can see all the mudflats. The floor, I mean.
+e2-insel	Island, No Ferry Needed	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	My favourite island. One can get there in any weather.
+e2-eckbank	Kitchen Bench with News	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	This is where the important things are discussed. And cake.
+e2-topfleiste	Musical Pan Rail	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Small pan: a G. Large pan: the neighbours.
+e2-gewuerze	Spices, Mostly Cinnamon	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Salt, pepper, cinnamon, more cinnamon.
+e2-uhr	Kitchen Clock, Teatime	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Every number says tea. It is most reliable.
+e2-wasserkocher	Kettle, Sings Before Tea	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	It usually hits the C. In a west wind, C sharp.
+e2-toaster	Long-Distance Toaster	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	The record so far: the top of the fridge.
+e2-obst	Fruit Bowl, Mostly Real	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	The pear is real. I could not vouch for the others.
+e2-laeufer	Crumb-Catcher Runner	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	It catches everything. It does not ask what.
+# kram/e3-bad.txt
+e3-wanne	Bathtub on Four Feet	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	It has four feet. So far it has not used them.
+e3-waschtisch	Washbasin, Two Drips	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	The tap drips in time. In eighth notes, when nobody listens.
+e3-spiegel	Steamed-Up Mirror	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Somebody has drawn a heart on it. It may have been me.
+e3-klo	Smallest Room, Good Echo	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	The best acoustics in the house. I practise my long notes here.
+e3-dusche	Shower with Rain Radar	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	It forecasts the water: cold at first, then a scream.
+e3-waschmaschine	Porthole Washing Machine	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	It can certainly spin. It has no sense of rhythm.	0:59
+e3-regal	Bathroom Shelf, Towels	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Rolled up, they look like a holiday. They are also dry.
+e3-waeschekorb	Laundry Basket, Filling Up	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Low tide in there was last Tuesday.
+e3-paravent	Screen with Reeds	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	One changes behind it. Or changes back.
+e3-handtuchhalter	Towel Rail, Three Hooks	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Mine is the one with the stain. They all have a stain.
+e3-ente	Rubber Duck, Baritone	Gelb=Yellow|Mint=Mint|Rosa=Pink	She sounds deeper than she looks.
+e3-becher	Mug with Two Toothbrushes	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	One of them is mine. I have no teeth. It is a long story.
+e3-matte	Bath Mat, Nearly Dry	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Whoever stands on it has showered, or wishes to be thought so.
+# kram/e4-musikzimmer.txt
+e4-harfe	Harp, Tuned by the Wind	Gold=Gold|Ahorn=Maple|Weiß=White	With the window open it plays by itself. Mostly in minor.
+e4-fluegel	Quite Ordinary Grand	Schwarz=Black|Weiß=White|Mahagoni=Mahogany	It is simply a grand piano. I was surprised as well.
+e4-klavierhocker	Piano Stool, Goes Higher	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	It turns without music, too. But silently.
+e4-notenstaender	Music Stand, Mostly Stands	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	It folds out. It folds up. It folds.
+e4-cello	Cello, Likes to Hum	Fichte=Spruce|Kirsche=Cherry|Nussbaum=Walnut	You can feel the low B flat in bare feet. Also in shoes.
+e4-keyboard	Keyboard, Not Guilty	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	If it sounds wrong, somebody wobbled.
+e4-bandecke	Band Corner for One Gull	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	The band is me. The applause is a switch.	CRATE
+e4-plattenregal	Record Shelf, Side B	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	Everybody knows side A.
+e4-xylofon	Xylophone with a Gap	Bunt=Colourful|Meer=Sea|Beeren=Berries	The C has gone to sea. It will be back shortly.
+e4-trommeln	Three Drums, Two Hands	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	For the third one I use my beak.
+e4-saxofon	Saxophone on a Stand	Messing=Brass|Silber=Silver|Kupfer=Copper	It holds up well. The long notes especially.
+e4-aufnahme	Quiet Please Lamp	Rot=Red|Grün=Green|Bernstein=Amber	It is on when someone is practising. Or when I am asleep.	QUIET PLEASE
+e4-platten	Records on the Wall	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	One cannot hear them while they are hanging. A pity.
+e4-ukulele	Ukulele on Holiday	Fichte=Spruce|Kirsche=Cherry|Nussbaum=Walnut	She just hangs about. She may. She is small.
+e4-kofferspieler	Suitcase Record Player	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	Take it anywhere. Within reach of a socket.
+e4-notenstapel	Music Pile, Top Practised	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	The top one I have practised. Below that it gets historical.
+e4-tastenlaeufer	Runner in C Major	Klassisch=Classic|Meer=Sea|Beere=Berry	You may step on it. Do try to step on the right ones.
+e4-notenteppich	Rug with Accidentals	Nachtblau=Midnight Blue|Weinrot=Wine Red|Tannengrün=Fir Green	One sharp, one flat. Together they come out quite natural.
+# kram/e5-kajuete.txt
+e5-koje	Seaworthy Bunk	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	It does not rock. I do my own rocking.
+e5-kartentisch	Chart Table, Course: Cake	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	All lines lead to the bakery. Navigation is a craft.
+e5-kapitaensstuhl	Captain’s Chair, Turns	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	At force eight it turns round. After the cake.
+e5-fass	Barrel Table, Mostly Empty	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	It once held herring. One only notices in an east wind.	EMPTY
+e5-globus	Globe with Frisia on It	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	The rest of the world is on it, too. Slightly smaller.	HERE
+e5-bootsregal	Boat Shelf, Upended	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	It cannot sink any more. It is already standing on end.
+e5-heckfenster	Stern Window with Wake	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	One can always see where one has just been.
+e5-glocke	Ship’s Bell, Wide Awake	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	Eight bells means change of watch. Or cake.	MOIN
+e5-seekarte	Sea Chart with Tea Stain	Alt=Old|Nacht=Night|Rosé=Blush	The island at the top right is the stain. Lovely there.	MUD & BEYOND
+e5-knoten	Knot Board, One Holds	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	The one at the bottom left is not a knot. That is deliberate.
+e5-laterne	Windproof Anchor Lamp	Messing=Brass|Signalrot=Signal Red|Marine=Navy	It burns in all weathers. Also indoors, where there are none.
+e5-kompass	Tea-Seeking Compass	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	It does know north. It simply finds it dull.
+e5-tauteppich	Rope, Neatly Coiled	Hanf=Hemp|Marine=Navy|Rot=Red	Eighty metres in a single coil. Please do not pull.
+# kram/e6-wintergarten.txt
+e6-korbsessel	Wicker Chair, Creaks	Natur=Natural|Weiß=White|Dunkel=Dark	It creaks when someone sits in it. Or at night, when no one does.
+e6-korbsofa	South-Facing Wicker Sofa	Natur=Natural|Weiß=White|Dunkel=Dark	Whoever sits first gets the sun. It is usually me.
+e6-korbtisch	Wicker Table, Lemonade	Natur=Natural|Weiß=White|Dunkel=Dark	Three straws, one glass. Those are the house rules.
+e6-monstera	Monstera, Moving Out Soon	Natur=Natural|Weiß=White|Dunkel=Dark	She needs a bigger room. I overheard her.
+e6-palme	Palm with Wanderlust	Natur=Natural|Weiß=White|Dunkel=Dark	She always gazes south. I gaze at the shrimp.
+e6-blumentreppe	Three-Storey Plant Stand	Natur=Natural|Weiß=White|Dunkel=Dark	Shade lives on the ground floor. The show-offs are at the top.
+e6-anlehnhaus	Greenhouse for Two	Natur=Natural|Weiß=White|Dunkel=Dark	For two tomatoes. They get on very well.
+e6-haengeampel	Hanging Plant, Macramé	Natur=Natural|Weiß=White|Dunkel=Dark	My knot is holding it. Since yesterday. Please tread softly.
+e6-glasfront	Garden Window Wall	Natur=Natural|Weiß=White|Dunkel=Dark	The lawn will be mown when the sheep find the time.
+e6-botanik	Plant Prints, Guesswork	Natur=Natural|Weiß=White|Dunkel=Dark	Fern on the left, cress on the right. Or the other way round.
+e6-kakteen	Three Cacti in One Bed	Natur=Natural|Weiß=White|Dunkel=Dark	The middle one snores. You can tell by the spines.
+e6-orchidee	Slightly Offended Orchid	Natur=Natural|Weiß=White|Dunkel=Dark	If I water her, she sulks. If I do not, she also sulks.
+e6-juteteppich	Jute Rug, Tickles	Natur=Natural|Grau=Grey|Rost=Rust	It tickles. The next grade up is cockle shells.
+# kram/e7-werkstatt.txt
+e7-werkbank	Workbench, Work Ongoing	Rot=Red|Blau=Blue|Grün=Green	This will be a bird house. Or a shelf. Or firewood.
+e7-werkzeugwagen	Tool Trolley, Loud	Rot=Red|Blau=Blue|Grün=Green	You hear it before you need it.	MINE
+e7-leiter	Ladder, Four Rungs Brave	Rot=Red|Blau=Blue|Grün=Green	Once at the top, please do not wave.
+e7-staffelei	Easel with Self-Portrait	Rot=Red|Blau=Blue|Grün=Green	That is me, seen from the inside. Very modern.
+e7-naehmaschine	Straight-Ahead Sewing	Rot=Red|Blau=Blue|Grün=Green	It sews straight lines. Curves only in good weather.
+e7-fahrrad	Bike with a Headwind	Rot=Red|Blau=Blue|Grün=Green	There is no headwind in here. I still never arrive.
+e7-lochwand	Tool Wall with Outlines	Rot=Red|Blau=Blue|Grün=Green	The hammer is missing. Its outline is keeping watch.
+e7-werkzeugkasten	Toolbox, All Present	Rot=Red|Blau=Blue|Grün=Green	All present means I counted once.
+# kram/e8-wohnzimmer.txt
+e8-sofa	Sofa for Long Sundays	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	Front right is my place. So is the back.
+e8-zweisitzer	Two-Seater, Close Friends	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	Two seats. One and a half, with popcorn.
+e8-sessel	Armchair, Has Missed You	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	It still remembers the shape of yesterday.
+e8-pouf	Polite Footstool	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	My feet are orange. It has never said a word.
+e8-couchtisch	Mug-Proof Coffee Table	Eiche=Oak|Nussbaum=Walnut|Weiß=White	It has borne everything. Including responsibility.
+e8-beistelltisch	Side Table, On Your Side	Eiche=Oak|Nussbaum=Walnut|Weiß=White	It can do nothing else. But that it does very well.
+e8-buecherwand	Book Wall with a Ladder	Eiche=Oak|Nussbaum=Walnut|Weiß=White	The ladder is for the good books. And for me.
+e8-leiterregal	Ladder Shelf, Leaning	Eiche=Oak|Nussbaum=Walnut|Weiß=White	It only wants something to lean on. Do we not all.
+e8-sideboard	Discreet Sideboard	Eiche=Oak|Nussbaum=Walnut|Weiß=White	It knows who had the last biscuits. It is saying nothing.
+e8-esstisch	Dining Table for Nine	Eiche=Oak|Nussbaum=Walnut|Weiß=White	It seats nine. We were once eleven. We managed.
+e8-holzstuhl	Chair, Cannot Be Tipped	Eiche=Oak|Nussbaum=Walnut|Weiß=White	Tipping is impossible. I have tested this at length.
+e8-bogenlampe	Arc Lamp, Reads Along	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	It reads over your shoulder. And turns the page too soon.
+e8-dreibeinlampe	Tripod Lamp, Very Stable	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	Three legs. One more than me, and it will go on about it.
+e8-tischleuchte	Halo Table Lamp	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	It puts a ring of light on the ceiling. Art, free of charge.
+e8-leseschein	Reading Tent	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	Admission only with a book. Or with biscuits.
+e8-bilderwand	Picture Wall, Almost Level	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	The middle one is straight. The rest are following the house.
+e8-vorhang	Window with Long Curtains	Petrol=Teal|Senf=Mustard|Himbeere=Raspberry|Nebel=Mist	Drawn, it is a cinema. Open, it is rain. Both are good.
+# kram/e9-teppiche-waende.txt
+e9-salon	Drawing Room Rug, Aurich	Rot=Red|Blau=Blue|Grün=Green	Very old, very grand. The stain is mine, and also old.
+e9-streifen	Swimming Trunks Rug	Marine=Navy|Mint=Mint|Flieder=Lilac|Rost=Rust	It looks like my swimming trunks. That is no coincidence.
+e9-hochflor	Shaggy Rug, Eats Biscuits	Creme=Cream|Grau=Grey|Rosé=Blush|Moos=Moss	What falls in is his. Biscuits, pencils, one Tuesday.
+e9-kreise	Soap Bubble Rug	Bunt=Colourful|Nacht=Night|Beere=Berry	No poking. I shall say this only once.
+e9-stern	Star from Norderney	Sand=Sand|Nachtblau=Midnight Blue|Salbei=Sage	It always points home. One just has to put it down properly.
+e9-punkte	Polka Dots, Counted	Flieder=Lilac|Mint=Mint|Himmel=Sky|Koralle=Coral	4,318 dots. Or 4,317. One of them could be a fly.
+e9-kueche	Checks with Wood Panel	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Butter=Butter	Wood below, checks above. Jam in between.
+e9-kacheln	Bath Tiles with a Wave	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	The wave is painted on. The wall is wet regardless.
+e9-kajuete	Cabin Wall, Oiled	Mahagoni=Mahogany|Teak=Teak|Möwenweiß=Gull White	It smells of oil, rope and the merest hint of herring.
+e9-farn	Fern Wallpaper, Grows Back	Hell=Light|Dunkel=Dark|Terrakotta=Terracotta	I have to trim it every fortnight.
+e9-notenzeilen	Unfinished Music Wallpaper	Creme=Cream|Nachtblau=Midnight Blue|Weinrot=Wine Red	It stops in the middle of a bar. I had run out of ideas.
+e9-hell	Birch Boards, Fresh	Birke=Birch|Weiß geölt=White Oiled|Grau=Grey	Kindly wipe your feet. Easy for me to say. I fly in.
+e9-karo	Chequered Kitchen Tiles	Meerblau=Sea Blue|Salbei=Sage|Klinker=Brick|Schwarz=Black	Step only on the light ones. There is water below.
+e9-bad	Non-Slip Bathroom Tiles	Seegrün=Sea Green|Rosé=Blush|Tiefblau=Deep Blue|Sand=Sand	Tested for slipping. By me. I went over twice.
+e9-deck	Ship’s Deck, Scrubbed	Teak=Teak|Grau=Grey|Mahagoni=Mahogany	Scrubbed every morning. By whom, history does not record.
+# weg/g1-leute.txt
+g1-post	Postwoman and Dachshund	Petrol=Teal|Kirsche=Cherry|Nachtblau=Midnight Blue	He used to bark. Now he sorts.
+g1-oma	Granny on a Tea Run	Mohn=Poppy|Friesenblau=Frisian Blue|Moos=Moss	We are out of tea. For another ten minutes.
+g1-bauer	Farmer with Piglet	Rot=Red|Grün=Green|Blau=Blue	He can walk. He would rather not.
+g1-skate	Skater in Headphones	Koralle=Coral|Lila=Purple|Türkis=Turquoise	I am practising piano. In my head.
+# weg/g2-leute.txt
+g2-wattfuehrer	Harm the Mud Guide	Blau=Blue|Rot=Red	Shoes? In the mud since 1987.
+g2-drachenjunge	Boy with a Kite	Rot=Red|Gelb=Yellow|Türkis=Turquoise	I am not holding it. It is holding me.
+g2-joggerin	Jogger with Dachshund	Koralle=Coral|Mint=Mint|Violett=Violet	Five kilometres for me. Forty for him.
+g2-kartentourist	Tourist with a Map	Gelb=Yellow|Rot=Red|Grün=Green	According to my map, these are the Alps.
+# weg/g3-tiere.txt
+g3-enten	Three Ducks, One Scarf	Rot=Red|Senf=Mustard|Beere=Berry	Geese? We are ducks, thank you.
+g3-krabbe	Crab with a Deadline	Rot=Red|Orange=Orange|Blau=Blue	No time! Low tide is at six.
+g3-dackel	Delivery Dachshund	Blau=Blue|Grün=Green|Rosa=Pink	Not mine. I am only dropping them off.
+g3-radschaf	Sheep on a Tour	Mint=Mint|Rot=Red|Blau=Blue	The bell is broken. Baaa will do.
+# weg/g4-musik.txt
+g4-akkordeon	Hinnerk and His Squeezebox	Blau=Blue|Rot=Red|Petrol=Teal	I know two songs. This is both of them.
+g4-kuh	Cow with a Tuba	Schwarzbunt=Black Pied|Rotbunt=Red Pied|Graubunt=Grey Pied	It sounds muffled. There is hay in it.
+g4-kontrabass	Lady with Double Bass	Pflaume=Plum|Tanne=Fir|Nachtblau=Midnight Blue	The recorder was already taken.
+g4-igel	Triangle Hedgehog	Rot=Red|Blau=Blue|Senf=Mustard	Sixty-two more bars’ rest. Then it’s me.
+# weg/g5-winter.txt
+g5-schneemann	Snowman, Lost His Nose	Rot=Red|Blau=Blue|Grün=Green	I just follow my nose.
+g5-laternenkind	Child with Gull Lantern	Rot=Red|Grün=Green|Lila=Purple	My lantern is you. Granny says: hen.
+g5-osterhase	Late Easter Bunny	Blau=Blue|Grün=Green|Lila=Purple	Eleven months off, and then this.
+g5-wichtel	Elf with a Present	Rot=Red|Grün=Green|Blau=Blue	It is a book. I have said too much.
+# weg/g6-robbert.txt
+robbert	Robbert the Seal	Senf=Mustard|Weinrot=Wine Red|Petrol=Teal	A room, perhaps? Sea view, if you jump.
+# weg/h1-himmel.txt
+h1-teekanne	Flying Teapot	Rot=Red|Blau=Blue|Grün=Green
+h1-doppeldecker	Hen in a Biplane	Rot=Red|Türkis=Turquoise|Blau=Blue
+h1-moewen	Gulls, Nearly All Correct	Rot=Red|Grün=Green
+h1-zeppelin	Airship in Stripy Jumper	Marine=Navy|Rot=Red|Grün=Green
+h1-kiste	Sheep, Airborne by Mistake	Bunt=Colourful|Beeren=Berries
+# weg/h2-himmel.txt
+h2-ufo	Flying Saucer	Rose=Rose|Blau=Blue|Flieder=Lilac	A saucer. With sugar. They come in peace. They only want tea.
+h2-gans	Goose with a Navigator	Rot=Red|Senf=Mustard|Mint=Mint	She flies by map. The mouse is holding it upside down.
+h2-drache	Kite, Gone Astray	Grün=Green|Rot=Red|Lila=Purple	Somebody’s string appears to have snapped.
+h2-schlitten	Hoof & Runner Parcels	Rot=Red|Grün=Green|Blau=Blue	And if you are out, they leave it next door. With the sheep.
+# weg/h3-ballons.txt
+h3-ballons	Runaway Balloons	Bunt=Colourful|Bonbon=Candy
+# weg/m1-meer.txt
+m1-wal	Whale with Bath Duck	Blau=Blue|Petrol=Teal
+m1-container	Piano Delivery	Rot=Red|Grün=Green|Blau=Blue
+m1-segler	Sailing Sheep in Tow	Rot=Red|Türkis=Turquoise|Gelb=Yellow
+m1-kutter	Trawler with Fan Club	Grün=Green|Blau=Blue|Rot=Red
+m1-schlange	Sea Serpent, Chilly	Grün=Green|Lila=Purple|Blau=Blue
+# weg/s0-tor.txt
+sw-tor		Standard=Standard
+# weg/s1-bauten.txt
+sw-schuppen		Standard=Standard
+sw-turmfuss		Standard=Standard
+sw-klinkerhaus		Standard=Standard
+sw-theater		Standard=Standard
+sw-scheune		Standard=Standard
+# weg/s2-natur.txt
+sw-eiche		Standard=Standard
+sw-hecke		Standard=Standard
+sw-duene		Standard=Standard
+sw-fels		Standard=Standard
+sw-osterweide		Standard=Standard
+# weg/s3-besonderes.txt
+sw-siel		Standard=Standard
+sw-tauchturm		Standard=Standard
+sw-rakete		Standard=Standard
+sw-schneetanne		Standard=Standard
+sw-sternturm		Standard=Standard
+# weg/v1-verbindungen.txt
+vb-duenen	Dunes
+vb-waeldchen	Little Wood
+vb-bruecke	Brook Bridge
+vb-zaun	Pasture Fence
+vb-teich	Pond with Jetty
+vb-muehle	Little Mill
+vb-allee	Lantern Lane
+vb-heu	Hay Meadow			This way ¦ Or that
+# weg/w1-hafen.txt
+w1-sielhafen	Little Shrimping	Standard=Standard		KRA 8 ¦ MOIN FISH ¦ 2.50 ¦ 3.00
+w1-faehre	Ferry Due Shortly	Standard=Standard		The island
+# weg/w2-strand.txt
+w2-strand	Great Sandheap	Standard=Standard		7 ¦ 8
+w2-watt	Lost Welly Spa	Standard=Standard
+# weg/w3-dorf.txt
+w3-dorfstrasse	Great Littleton	Standard=Standard
+w3-marktplatz	Market Chinwag	Standard=Standard		Tea! ¦ Coffee: ¦ oh dear
+# weg/w4-hof.txt
+w4-gulfhof	Mooton-in-Marsh	Standard=Standard
+w4-kleingarten	Peckish Allotments	Standard=Standard
+# weg/w5-moor.txt
+w5-fehn	Muddling-on-Fen	Standard=Standard
+w5-bahnhof	Much Delay Halt	Standard=Standard		MUCH DELAY
+# weg/w6-fest.txt
+w6-pavillon	Baaton-on-Sea	Standard=Standard		Moonsheep ¦ Sonata
+w6-jahrmarkt	Great Whirligig	Standard=Standard
+# weg/w7-seltsam.txt
+w7-teetasse	Saucerham	Friesenrose=Frisian Rose	Pleasant view. Tea lukewarm. And the cream cloud is bleating.
+w7-sternwarte	Upper Gazing	Mint=Mint	They seek alien life here. It has been in the hammock since Tuesday.
+# zimmer.txt
+zimmer-1	Attic	Holz=Wood
+zimmer-2	Lighthouse Room	Kalk=Limewash
+zimmer-3	Boathouse	Teerholz=Tarred Timber
+# regung.txt
+w1-sielhafen.kutter
+w1-faehre.fahrrad
+w2-strand.schaf				Baa.
+w2-watt.seehund				Oorp.
+w3-dorfstrasse.kirche
+w3-dorfstrasse.laterne
+w3-marktplatz.uhr
+w4-gulfhof.kuh				Moo.
+w5-fehn.enten				Quack.
+w5-bahnhof.lok
+w6-pavillon.reiher
+w6-jahrmarkt.karussell
+w7-teetasse.tasse
+w7-sternwarte.feuer

@@ -1,0 +1,9 @@
+# Schleifen: Das letzte Bild ist der Nachbar des ersten. Name|Akt[:s]+Akt[:s]…|von|bis|Bilder je s|Stücke|Angaben
+onno-laeuft|bummel|0|2.6736|25||
+onno-steht|steh|0|5.4636|20|tuch-punkte|
+onno-winkt|wink+steh|0|3.2|25||
+onno-tanzt|tanz|0|5.6|25|b1-kopfhoerer,a5-turnschuhe,a4-regenbogen|
+onno-huepft|hops+steh|0|2.6|25|d8-sonnenblume,a4-bluemchenkleid|rein
+onno-trinkt-tee|tee|1|4.4|20|pulli-norweger,hut-bommel|
+onno-schlaeft|schlaf|3|7.488|18|a4-schlafanzug,a5-pantoffeln,hut-bommel|
+onno-kommt-vorbei|einflug+wink+verbeug+abflug|.55|7.1|25|c10-pilot,a5-strickschal|blende=.18 weite=340 weg=.85

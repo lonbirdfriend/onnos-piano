@@ -1,0 +1,55 @@
+﻿What others contributed to Onno’s Piano
+
+Thank you to everyone who shares their work freely. The full licence texts are in the folder “lizenzen”.
+
+The program itself
+Onno’s Piano is licensed under the GNU Affero General Public License 3.0, agpl-3.0.txt. Source code: {projekt}
+
+Libraries (folder “motor”)
+This program uses FluidSynth 2.6.4 and libsndfile 1.2.2 (including mpg123 and LAME), licensed under the GNU Lesser General Public License 2.1. The licence text is in the “lizenzen” folder and the source code is available next to the program download: {quellen}
+You may modify these libraries and replace them in the “motor” folder. They are unmodified.
+  FluidSynth 2.6.4    LGPL 2.1, lgpl-2.1.txt. Copyright (C) Peter Hanappe, David Henningsson, Tom Moebert and others
+                      https://github.com/FluidSynth/fluidsynth/releases/tag/v2.6.4
+  libsndfile 1.2.2    LGPL 2.1, lgpl-2.1.txt. Copyright (C) Erik de Castro Lopo and others
+                      https://github.com/libsndfile/libsndfile/releases/tag/1.2.2
+                      It contains:
+                      mpg123, LGPL 2.1, https://www.mpg123.de
+                      LAME 3.100, LGPL, https://lame.sourceforge.io
+                      FLAC 1.4.2, Ogg, Vorbis 1.3.7, Opus 1.4, BSD, Xiph.txt, https://xiph.org
+  SDL 3               zlib, SDL3.txt, https://github.com/libsdl-org/SDL
+
+Sounds (folder “klaenge”)
+  Grand piano         YDP Grand Piano by Zenph Studios and FreePats, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Drum kit            MuldjordKit by Lars Muldjord and FreePats, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  GeneralUser GS      by S. Christian Collins, its own free licence, GeneralUser-GS.txt
+  All others          FreePats, VCSL, Meta and others, CC0. Details for each sound in “lizenzen\klaenge”
+  Modified            All sound files were reduced in size for Onno’s Piano: recordings packed as FLAC or Ogg Vorbis (SF3 instead of
+                      SF2, studio sounds instead of WAV), a few up to 0.2 dB quieter. Grand piano, upright,
+                      clarinet and GeneralUser GS are bit-exact.
+Studio sounds and patterns: Studio-Klaenge.txt (in German). Almost everything was computed by us or is CC0.
+  Drum patterns in the pack “Lucky finds”: Groove MIDI Dataset, Google LLC, CC BY 4.0, modified
+
+For your own recordings
+If you publish music that uses the grand piano, the drum kit or patterns from “Lucky finds”, please credit whichever of them you used:
+  Sounds: YDP Grand Piano (Zenph Studios / FreePats, CC BY 3.0), MuldjordKit (Lars Muldjord / FreePats, CC BY 4.0). Patterns: Groove MIDI Dataset (Google LLC, CC BY 4.0, modified).
+No other sound needs a credit. For the supplied pieces, see the details in “Lieder-Quellen.txt” and “Mutopia-Quellen.txt”. Some pieces from the Mutopia Project have been edited so that they play straight through once: mostly without repeats, first and second endings cleaned up, da capo written out. The entry for each piece says so (“bearbeitet”).
+
+Web version in the browser
+It runs on the .NET runtime, MIT, dotnet.txt, https://github.com/dotnet/runtime. Copyright (c) .NET Foundation and Contributors. FluidSynth, libsndfile and SDL are not part of it, the sound comes from our own code.
+
+Songs and lyrics
+Almost all scores are in the public domain, CC0 or our own settings. These wish to be credited:
+  Schweden - Volkstanz Nr. 1 and Nr. 3: typeset by Erik Sjölund, Mutopia Project, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
+  Chopin - Nocturne Es-Dur op. 9 Nr. 2: The Fryderyk Chopin Institute, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, modified
+Details for each piece: Lieder-Quellen.txt, Mutopia-Quellen.txt and Liedtexte.txt (in German)
+
+Icons
+Icons made by Lorc, Delapouite, Caro Asercion, Skoll, Zajkonur and Carl Olsen. Available on https://game-icons.net. CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Modified: background removed, colours and size changed.
+Phosphor Icons, MIT, Phosphor.txt, https://phosphoricons.com. Modified: stored as shapes only.
+
+Fonts
+Outfit, SIL Open Font License 1.1, Outfit.txt, https://github.com/Outfitio/Outfit-Fonts
+Bravura by Steinberg, SIL Open Font License 1.1, Bravura.txt, https://github.com/steinbergmedia/bravura
+
+Trade marks
+Cakewalk and Roland are trade marks of their owners. Onno’s Piano is not a Roland product and is not connected with Roland.

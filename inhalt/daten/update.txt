@@ -1,0 +1,4 @@
+# Woher neue Fassungen kommen. Ohne Eintrag sucht das Programm nicht im Internet.
+# quelle = Besitzer/Projekt bei GitHub, schluessel = öffentlicher Schlüssel für die Unterschrift
+quelle=
+schluessel=

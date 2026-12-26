@@ -1,0 +1,363 @@
+{
+ "keyboard": {
+  "titel": "Which cable fits my keyboard?",
+  "beschreibung": "Four sockets, four answers. How to connect your keyboard to a computer and to Onno’s Piano.",
+  "h1": "Have a look round the back.",
+  "vor": "Nearly everything depends on the socket at the back. Turn the keyboard round and pick the picture that matches.",
+  "buchsen": true,
+  "bloecke": [
+   {
+    "h": "In this order",
+    "l": [
+     "Switch the keyboard off and connect the cable, keyboard end first, then the computer.",
+     "Switch the keyboard on.",
+     "Open Onno’s Piano. In the browser, allow the page to use MIDI devices when it asks.",
+     "Press a key. If it lights up on screen, that was all there was to it."
+    ]
+   },
+   {
+    "h": "Nothing happens",
+    "l": [
+     "Is the keyboard switched on? It sounds silly. It is also the usual reason.",
+     "Try another USB cable. Some charging cables have no data wires in them.",
+     "Plug straight into the computer rather than a hub.",
+     "With round MIDI plugs, the one marked “IN” goes to “OUT” on the keyboard. Swapping them does no harm, so try it.",
+     "Some older keyboards have a “Generic” or “USB Driver” setting in their menus. Choose “Generic”."
+    ]
+   },
+   {
+    "h": "The keys light up but there is no sound",
+    "p": [
+     "Then the cable is fine. The sound comes from the computer, so check the Windows volume, and whether Windows has the right speakers or headphones selected. The program uses whatever Windows uses."
+    ]
+   },
+   {
+    "h": "Which keyboards work",
+    "p": [
+     "Any that show up in Windows as a MIDI device. The program recognises it by itself. Often it knows straight away how many keys there are, otherwise it notices while you play. If the number is wrong, two key presses put it right.",
+     "We haven’t tested every model. So far we have tried it with: {geraete}. If yours refuses, tell us in the program, under “Report a problem”."
+    ]
+   },
+   {
+    "h": "No keyboard at all",
+    "p": [
+     "Mouse and computer keyboard will do for a first try. For learning, a real one is nicer. It needn’t be expensive: second-hand, with USB and five octaves, will last you a good while."
+    ]
+   }
+  ]
+ },
+ "impressum": {
+  "titel": "Legal notice",
+  "h1": "Legal notice",
+  "entwurf": true,
+  "bloecke": [
+   {
+    "h": "Provider, as required by German law (§ 5 DDG)",
+    "adresse": [
+     "{?impressum.name|Full name or company}",
+     "{?impressum.strasse|Street address, no PO box}",
+     "{?impressum.ort|Postcode and town}",
+     "{impressum.land}"
+    ]
+   },
+   {
+    "h": "Contact",
+    "adresse": [
+     "Email: {?impressum.email|email address}",
+     "{?impressum.zweiter_weg|a second quick way to get in touch, such as a phone number or form}"
+    ]
+   },
+   {
+    "h": "VAT",
+    "p": [
+     "{?impressum.ustid|VAT ID, if there is one. Otherwise delete this section.}"
+    ],
+    "wenn": "impressum.ustid"
+   },
+   {
+    "h": "Responsible for content under § 18 (2) MStV",
+    "p": [
+     "{?impressum.name|Name and address as above}"
+    ]
+   }
+  ]
+ },
+ "datenschutz": {
+  "titel": "Privacy",
+  "h1": "Privacy",
+  "entwurf": true,
+  "vor": "In short: no cookies, no adverts, nothing from other people’s servers. Without an account, everything stays on your device.",
+  "bloecke": [
+   {
+    "h": "Who is responsible",
+    "adresse": [
+     "{?impressum.name|Name}",
+     "{?impressum.strasse|Street}, {?impressum.ort|Town}",
+     "{?impressum.email|email address}"
+    ]
+   },
+   {
+    "h": "When you visit this site",
+    "p": [
+     "Opening any web page sends the server a few details: IP address, time, page requested, browser. Without the IP address the server would not know where to send the page.",
+     "The site is hosted by {?hoster|name and address of the host}. These details stay in the server log for {?log_tage|number} days and are then deleted. The legal basis is Art. 6 (1) (f) GDPR, our interest in running a safe and working site. We have a contract with the host under Art. 28 GDPR. {?avv|Sign the contract, then confirm this sentence}"
+    ]
+   },
+   {
+    "h": "Short addresses in adverts and posts",
+    "p": [
+     "Our adverts use addresses such as “/w/gull/”. We only count how often such an address is opened, not by whom. Nothing is stored in your browser for this."
+    ]
+   },
+   {
+    "h": "The Windows program",
+    "p": [
+     "Progress, recordings and settings are kept on your computer. There is no usage tracking. Only if you sign in is your progress kept online as well.",
+     "The program works without the internet. Only the update check goes online, and you can switch that off. When it does, GitHub (GitHub Inc., USA) sees your IP address. {?update_weg|Check the update address and the legal basis for the transfer}"
+    ]
+   },
+   {
+    "h": "Download",
+    "p": [
+     "Downloading the file involves the same details as visiting the site. {?download_hoster|If the file is hosted elsewhere, name the provider}"
+    ]
+   },
+   {
+    "h": "Playing in the browser",
+    "p": [
+     "Without an account, everything stays in your browser: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
+     "The browser asks separately before it lets us near a microphone or a connected keyboard, and only once you want to use one. Whatever you record stays on the device until you publish a song yourself."
+    ]
+   },
+   {
+    "h": "Account and progress",
+    "p": [
+     "An account is optional. If you create one, we store your email address, player name, sign-in method (email, Google or Apple) and your progress, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
+     "Database and sign-in are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use either of those.",
+     "If you are under 16, please ask your parents first."
+    ]
+   },
+   {
+    "h": "Published songs",
+    "p": [
+     "If you publish a song, everybody can see the song, its title and your player name. The player name is put together from a list, and your real name appears nowhere. You can take the song down whenever you like. Stars are counted per account, and only the total is shown.",
+     "To stop anyone pushing a song up the list by playing it on repeat, we work out a check number from the IP address. It is only valid for one day and is then deleted. We don’t store the IP address itself. The same goes for reporting a song without an account."
+    ]
+   },
+   {
+    "h": "Report a problem",
+    "p": [
+     "Whatever you write through “Report a problem” becomes a publicly readable entry in the project on GitHub (GitHub Inc., USA), so please leave out anything personal. Before it goes, you see exactly what will be sent.",
+     "A picture of the screen is only included if you attach one. It is not public. We look at it and delete it after 30 days."
+    ]
+   },
+   {
+    "h": "Counting visits",
+    "wenn": "zaehlung",
+    "p": [
+     "We count visits with {?zaehlung|name of the counter}, without cookies and without recognising you again. It notes the page opened, where the visit came from, country and type of device, summed up as numbers."
+    ]
+   },
+   {
+    "h": "Buy me a coffee",
+    "p": [
+     "The link leads to another company’s site. They only learn that you exist if you click it. Their own privacy notice applies there."
+    ]
+   },
+   {
+    "h": "Our pages on Facebook and Instagram",
+    "p": [
+     "For visits there, we share responsibility with Meta Platforms Ireland Ltd. Meta only shows us summarised figures. {?meta|Add the page addresses and a link to the agreement with Meta}"
+    ]
+   },
+   {
+    "h": "Your rights",
+    "p": [
+     "You can ask what we hold about you, have it corrected or deleted, restrict or object to its use, and take your data with you. An email is enough. You can complain to any data protection authority. Ours is {?aufsicht|name of the authority}."
+    ]
+   },
+   {
+    "p": [
+     "Last updated: {stand}"
+    ]
+   }
+  ]
+ },
+ "lizenzen": {
+  "titel": "Licences and sources",
+  "h1": "Borrowed feathers",
+  "vor": "The program and this site were built with AI. Some of the sounds, fonts and libraries come from other people. It would be very quiet here without them.",
+  "bloecke": [
+   {
+    "h": "Our own source code",
+    "wenn": "repo",
+    "p": [
+     "Onno’s Piano is open source. The [source code]({repo}) is on GitHub, and the terms are in the file called LICENSE."
+    ]
+   },
+   {
+    "h": "Sounds",
+    "l": [
+     "Grand piano: YDP Grand Piano, Zenph Studios / FreePats, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)",
+     "Drums: MuldjordKit, Lars Muldjord / FreePats, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+     "Drum patterns: Groove MIDI Dataset, Google LLC, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified",
+     "Other sounds: GeneralUser GS by S. Christian Collins; FreePats, VCSL and others (CC0)"
+    ],
+    "p": [
+     "For this site, single notes were recorded from these, shortened and saved as MP3."
+    ]
+   },
+   {
+    "h": "Icons",
+    "p": [
+     "Icons made by Lorc, Delapouite, Caro Asercion, Skoll, Zajkonur and Carl Olsen. Available on [game-icons.net](https://game-icons.net). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Modified: background removed, colours and size changed.",
+     "Other icons in the program: Phosphor Icons (MIT licence)."
+    ]
+   },
+   {
+    "h": "Fonts",
+    "p": [
+     "Outfit and the music font Bravura, both under the SIL Open Font License 1.1. This site uses Outfit with a reduced set of characters. The musical symbols are built in as drawings."
+    ]
+   },
+   {
+    "h": "Libraries",
+    "p": [
+     "This program uses FluidSynth 2.6.4 and libsndfile 1.2.2 (including mpg123 and LAME), licensed under the GNU Lesser General Public License 2.1. The licence text is in the “lizenzen” folder and the source code is available next to the program download. You may modify these libraries and replace them in the “motor” folder.",
+     "Also SDL 3 (zlib licence) and FLAC, Ogg, Vorbis and Opus (BSD licence).",
+     "In the browser, Onno’s Piano runs on the [.NET](https://github.com/dotnet/runtime) runtime (MIT licence, copyright .NET Foundation and Contributors). The sound there comes from our own code, without FluidSynth."
+    ]
+   },
+   {
+    "h": "Songs",
+    "p": [
+     "The tunes are traditional, in the public domain or written for the program. Some scores come from the [Mutopia Project](https://www.mutopiaproject.org) and the PDMX dataset (CC0). Details for each piece are in the program.",
+     "Two Swedish folk dances: typeset by Erik Sjölund, Mutopia Project, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). Chopin, Nocturne op. 9 no. 2: [The Fryderyk Chopin Institute](https://chopinscores.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified."
+    ]
+   },
+   {
+    "h": "Trade marks",
+    "p": [
+     "Windows is a trade mark of Microsoft, Roland a trade mark of Roland Corporation. Onno knows neither of them well."
+    ]
+   }
+  ]
+ },
+ "entwurf": "Draft. The parts marked in yellow are still missing, and a lawyer should look this over before it goes live.",
+ "zurueck": "Back to the planet",
+ "onno_wort": {
+  "keyboard": "I’ll hold the other end.",
+  "impressum": "This bit is serious.",
+  "datenschutz": "I saw nothing.",
+  "lizenzen": "The hat is mine, though.",
+  "fragen": "Do ask. I know anyway.",
+  "regeln": "I didn’t make the rules. I merely enforce them."
+ },
+ "fragen": {
+  "titel": "Questions and answers",
+  "beschreibung": "Is Onno’s Piano free? Do I need a keyboard or an account? Does it run on a Mac, a tablet or a phone? Short answers.",
+  "h1": "Questions. Including the ones nobody asks out loud.",
+  "fragen": [
+   {
+    "f": "Do I need a keyboard?",
+    "a": "To try it out, a mouse and your computer keyboard will do. It gets properly enjoyable with a music keyboard that has a USB or MIDI socket. The program recognises any MIDI keyboard by itself. We haven’t tested every model, there are too many. It needn’t be an expensive one. The one in the cupboard is fine."
+   },
+   {
+    "f": "I can’t read music. Is that a problem?",
+    "a": "No. Stage 1 begins with sitting down. Notes arrive in stage 2, one at a time. If you’d rather, you can play from falling bars and lit keys, and leave the notes for later."
+   },
+   {
+    "f": "What age is it for?",
+    "a": "Children who can read, and everybody after that. The gull talks to all of them the same way."
+   },
+   {
+    "f": "Is it really free?",
+    "a": "Yes. There’s nothing to buy and nothing to unlock, now or later. If it makes you happy, you can [buy Onno a cup of tea]({kaffee_adresse}), but you needn’t."
+   },
+   {
+    "f": "Do I need an account?",
+    "a": "No. Open it and play. An account is only worth having if you’d like your progress on more than one device, or if you want to publish songs of your own. A new account takes over everything you’ve played so far, Kluntjes included."
+   },
+   {
+    "f": "Are there adverts or a subscription?",
+    "a": "Neither. Practice earns Kluntjes, and Kluntjes buy hats for a gull. You can’t buy any with real money."
+   },
+   {
+    "f": "Does it run on a Mac, a tablet or a phone?",
+    "a": "In the browser, yes, best on a computer or a tablet held sideways. Chrome, Edge and Firefox can talk to a keyboard on a cable. If you’d rather install something, there’s a version for Windows {windows}."
+   },
+   {
+    "f": "Does it replace piano lessons?",
+    "a": "No. A teacher can see your hands. Onno can only see whether there’s any tea left. Between lessons, though, he’s quite useful."
+   },
+   {
+    "f": "Are my favourite hits in it?",
+    "a": "Not current ones, those belong to other people. There are folk tunes, sea shanties, classics, blues and pieces of its own. You can add any MIDI files you have."
+   },
+   {
+    "f": "Why does Windows warn me when I install it?",
+    "a": "Because the program is new and not many people have it yet. Click “More info”, then “Run anyway”. Or play in the browser, where nobody warns you about anything."
+   },
+   {
+    "f": "Who’s behind it?",
+    "a": "It’s a small private project. The program and this website were built with AI. Where the sounds, songs and pictures come from is listed on the licences page."
+   },
+   {
+    "f": "Does the gull ever stop talking?",
+    "a": "Yes. You decide how much Onno says. You can also send him on holiday. He won’t write."
+   }
+  ],
+  "bloecke": []
+ },
+ "regeln": {
+  "titel": "Board rules",
+  "beschreibung": "What goes on the studio board and what does not. Short enough to actually read.",
+  "h1": "Board rules",
+  "vor": "This is where people show what they have built in the studio. A few things keep it pleasant.",
+  "bloecke": [
+   {
+    "h": "Welcome",
+    "l": [
+     "Songs you built yourself in the studio.",
+     "Songs that build on somebody else’s. The board will say whose it was.",
+     "Old folk tunes and classical music. Those have belonged to everyone for ages."
+    ]
+   },
+   {
+    "h": "Not welcome",
+    "l": [
+     "Rebuilt chart hits. You may have placed every note yourself, but the tune is still someone else’s.",
+     "Titles that insult, threaten or embarrass anybody.",
+     "Real names, addresses, phone numbers, schools, links.",
+     "Advertising, and the same song in twenty versions."
+    ]
+   },
+   {
+    "h": "What happens to your song",
+    "p": [
+     "Everyone can listen to it and build on a copy. By showing it you allow them to use and change it for as long as it stays on this board. It is still yours.",
+     "You can take it down whenever you like. Copies other people have already made stay with them."
+    ]
+   },
+   {
+    "h": "If something is not right",
+    "p": [
+     "There is a “Report” button under every song. You don’t need an account for it. If several people report the same song, it disappears by itself until somebody has had a look.",
+     "Anything that breaks the rules is taken down. Anyone who keeps at it can no longer show songs. Their progress is not affected.",
+     "If you think we got it wrong, or your rights are involved, write to {?impressum.email|email address}. A person reads it, and answers too."
+    ]
+   },
+   {
+    "h": "If you are under 16",
+    "p": [
+     "Ask your parents first. Playing and building work without an account. You only need one to show a song."
+    ]
+   },
+   {
+    "p": [
+     "Last updated: {stand}"
+    ]
+   }
+  ]
+ }
+}

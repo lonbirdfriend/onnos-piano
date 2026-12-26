@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{s}}" class="bilder">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{titel}}</title>
+<meta name="description" content="{{beschreibung}}">
+<link rel="canonical" href="{{dom}}{{kanon}}">
+<link rel="alternate" hreflang="de" href="{{dom}}{{adresse['de'][seite]}}"><link rel="alternate" hreflang="en" href="{{dom}}{{adresse['en'][seite]}}"><link rel="alternate" hreflang="x-default" href="{{dom}}{{adresse['en'][seite]}}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{{t.marke}}"><meta property="og:locale" content="{{'de_DE' if s == 'de' else 'en_GB'}}"><meta property="og:locale:alternate" content="{{'en_GB' if s == 'de' else 'de_DE'}}">
+<meta property="og:title" content="{{titel}}"><meta property="og:description" content="{{beschreibung}}"><meta property="og:url" content="{{dom}}{{kanon}}">
+<meta property="og:image" content="{{dom}}bild/teilen-{{s}}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{{t.teilen_alt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="{{farbe}}">
+<link rel="icon" href="{{wurzel}}bild/favicon.ico" sizes="32x32"><link rel="icon" href="{{wurzel}}bild/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{{wurzel}}bild/icon-180.png"><link rel="manifest" href="{{wurzel}}{{'site' if s == 'de' else 'site-en'}}.webmanifest">
+<link rel="preload" href="{{wurzel}}schrift/outfit-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{wurzel}}stil/seite.css?{{marke['stil/seite.css']}}">

@@ -1,0 +1,34 @@
+﻿Lizenzbedingungen für Onnos Klavier
+
+Anbieter: {anbieter}, {anschrift}, {kontakt}
+Diese Bedingungen gelten für das Windows-Programm „Onnos Klavier“, auf Englisch „Onno’s Piano“, Fassung {fassung}.
+
+1. Benutzen
+Sie dürfen das Programm kostenlos installieren und unbegrenzt benutzen, zu Hause, im Unterricht und in der Schule.
+Alles im Programm ist kostenlos und quelloffen. Wer das Projekt freiwillig unterstützt, bekommt dafür keine zusätzlichen Inhalte oder Rechte.
+
+2. Kluntjes
+Kluntjes sind Spielgeld. Es gibt sie nur fürs Üben und Spielen, nie für Geld.
+
+3. Weitergeben und verändern
+Das Programm steht unter der GNU Affero General Public License, Version 3 (AGPL-3.0). Sie dürfen es benutzen, untersuchen, verändern und weitergeben. Wer es weitergibt oder verändert im Netz anbietet, muss den Quelltext unter derselben Lizenz dazugeben. Verbindlich ist der englische Text der Lizenz: https://www.gnu.org/licenses/agpl-3.0.html
+Neue Fassungen und den Weg zum Quelltext gibt es hier: {webseite}
+
+4. Ihre Musik gehört Ihnen
+Was Sie mit dem Programm spielen, aufnehmen und zusammenbauen, gehört Ihnen. Sie dürfen es veröffentlichen und verkaufen, auch mit den mitgelieferten Klängen und Bausteinen darin. Wir verlangen dafür nichts.
+Einige wenige Klänge und Schlagzeugmuster gehören anderen, die genannt werden möchten. Welche das sind und ein fertiger Satz dafür stehen in „Fremdteile.txt“.
+Rechte an fremden Stücken, die Sie selbst laden, müssen Sie selbst klären.
+
+5. Fremde Bestandteile
+Bibliotheken, Klänge, Noten, Schriften und Symbole Dritter stehen unter eigenen Lizenzen (Ordner „lizenzen“). Diese gehen diesen Bedingungen vor. Nichts in diesen Bedingungen schränkt Rechte ein, die Ihnen jene Lizenzen geben.
+Die Bibliotheken FluidSynth und libsndfile stehen unter der GNU Lesser General Public License 2.1. Sie dürfen sie ändern und im Ordner „motor“ gegen eine eigene, passende Fassung austauschen.
+
+6. Aktualisierungen
+Neue Fassungen beheben Fehler und bringen Neues. Spielstand und eigene Songs bleiben dabei erhalten.
+
+7. Gewährleistung und Haftung
+Ihre gesetzlichen Rechte bei Mängeln bleiben unberührt.
+Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Schäden an Leben, Körper und Gesundheit, nach dem Produkthaftungsgesetz und soweit wir etwas garantiert oder arglistig verschwiegen haben. Bei einfacher Fahrlässigkeit haften wir nur, wenn wir eine wesentliche Pflicht verletzen, also eine, auf deren Einhaltung Sie sich verlassen dürfen, und nur für den typischen, vorhersehbaren Schaden.
+
+8. Recht
+Es gilt deutsches Recht. Wohnen Sie in einem anderen Land, behalten Sie den Schutz, den Ihnen das zwingende Verbraucherrecht dort gibt.

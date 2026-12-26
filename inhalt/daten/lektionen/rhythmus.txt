@@ -1,0 +1,201 @@
+# Rhythmus, verteilt auf die Stufen 2 bis 8. Jeder Rhythmus kommt erst auf einer Taste (mit Klick), dann in einer Melodie (das Stück wartet, den Puls hält man selbst).
+# Melodien: Bruder Jakob (Volksweise, 18. Jahrhundert), An die Freude (Beethoven, 1824), When the Saints Go Marching In (überliefertes Spiritual). Alles gemeinfrei. Alles andere sind eigene Stücke für dieses Programm.
+
+lektion|r-puls|2|Klick an, Klick aus|Der Puls wohnt in dir, nicht im Gerät
+schritt|rhythmus|Das Klicken kommt vom Metronom. Das ist stur und hat leider immer recht. Wipp mit dem Fuß und drück auf jeden Klick eine Taste. Triffst du genau, verschwindet der Klick fast unter deinem Ton.
+bpm|72
+werte|1 1 1 1 1 1 1 1 1 1 1 1 4
+schritt|rhythmus|Jetzt schweigst du ab und zu, und der Klick läuft weiter. Dein Fuß wippt einfach durch. Dann bist du pünktlich wieder da, ganz ohne Schreck.
+bpm|72
+werte|1 1 1 1 1 1 -2 1 1 1 1 1 1 -2 1 1 -2 4
+schritt|stueck|Und nun ohne Klick. Das Stück wartet auf dich, es meckert also nicht, wenn du trödelst. Darum bist du jetzt das Metronom: Zähl laut eins, zwei, drei, vier, immer gleich schnell.
+bpm|84
+r|c4(1) e(3) d(2) e(3) | f(4) e(3) d(2):2 | e(3) g(5) f(4) e(3) | d(2):4
+r|c4(1) e(3) d(2) e(3) | f(4) e(3) d(2):2 | e(3) d(2) c(1) d(2) | c(1):4
+schritt|stueck|Dieselbe Melodie mit links. Bei den Liedern findest du oben den Knopf „Metronom“, zum An- und Ausschalten. Spiel erst mit Klick, dann ohne. Merkst du kaum einen Unterschied, sitzt der Puls.
+bpm|84
+l|c3(5) e(3) d(4) e(3) | f(2) e(3) d(4):2 | e(3) g(1) f(2) e(3) | d(4):4
+l|c3(5) e(3) d(4) e(3) | f(2) e(3) d(4):2 | e(3) d(4) c(5) d(4) | c(5):4
+
+lektion|r-halten|2|Lang heißt lang|Jeder Ton hat auch ein Ende
+schritt|rhythmus|Drücken ist nur der Anfang. Halt die Taste unten und zähl mit: die Ganze bis vier, die Halbe bis zwei, die Viertel nur eins. Erst wenn die nächste Note dran ist, geht der Finger hoch.
+bpm|72
+werte|4 2 2 4 1 1 2 4
+schritt|stueck|Lässt du zu früh los, geht der Melodie die Luft aus. Also liegen lassen, bis der nächste Ton kommt. Beim langen ersten C darfst du in Ruhe zuhören, wie es leiser wird.
+bpm|80
+r|c4(1):4 | e(3):2 g(5):2 | f(4):4 | e(3):2 d(2):2
+r|c4(1) d(2) e(3):2 | g(5):2 f(4):2 | e(3):2 d(2):2 | c(1):4
+schritt|stueck|Jetzt zählt das Loslassen genauso viel wie das Drücken. Die Halbe endet auf der Drei, die Halbe mit Punkt auf der Vier. Genau da geht der Finger hoch, und es ist still. Klingt sofort ordentlicher.
+bpm|80
+r|e4(3):2 -:2 | g(5):2 -:2 | f(4) e(3) d(2):2 | c(1):2 -:2
+r|e4(3):3 - | g(5):3 - | f(4) e(3) d(2):2 | c(1):4
+
+lektion|r-pause|3|Stille mit Absicht|Pausen spielt man mit
+schritt|rhythmus|Eine Pause ist kein Loch, in das man fällt. Zähl sie laut mit und heb den Finger genau auf ihrem Schlag. Achtung, manchmal fehlt ausgerechnet die Eins.
+bpm|88
+werte|1 1 -1 1 1 -1 1 -1 -1 1 1 1 -1 1 -1 1 1 1 1 -1 4
+schritt|stueck|Jemand schleicht nachts zum Kühlschrank und bleibt auf der Treppe immer wieder stehen. In den Pausen ist deine Hand locker in der Luft, nur der Fuß wippt weiter.
+bpm|96
+r|c4(1) - e(3) - | g(5) g(5) -:2 | f(4) - d(2) - | e(3) e(3) -:2
+r|c4(1) - e(3) - | g(5) g(5) - g(5) | f(4) e(3) d(2) - | c(1) -:3
+schritt|stueck|Der Daumen zieht aufs G. In Takt 5 und 6 fehlt die Eins, in Takt 8 ist gar nichts. Halt das aus und zähl bis vier, denn alle warten jetzt auf dich. Dann machst du den Deckel drauf.
+bpm|100
+vz|1
+r|g4(1):.5 a(2):.5 h(3) - h(3) | c5(4):.5 h4(3):.5 a(2) -:2 | g4(1):.5 a(2):.5 h(3) - d5(5) | c5(4) a4(2) -:2
+r|- h4(3) h(3) - | - c5(4) c5(4) - | h4(3) a(2) g(1) - | -:4 | d5(5) g4(1) -:2
+
+lektion|r-haende|4|Links tickt, rechts redet|Die linke Hand wird zum Metronom
+schritt|rhythmus|Erst der Rhythmus für rechts. Zähl laut „eins und zwei und drei und vier und“: Viertel liegen auf den Zahlen, zu jeder Achtel gehört genau eine Silbe.
+bpm|76
+werte|1 .5 .5 1 1 .5 .5 1 .5 .5 1 .5 .5 .5 .5 1 1 2 2
+schritt|stueck|Derselbe Rhythmus auf dem G, und links tickt dazu das C in Vierteln. Jedes Ticken fällt mit einem Ton rechts zusammen oder in einen langen hinein. Die zweite Achtel ist immer allein unterwegs.
+bpm|66
+r|g4(3) g:.5 g:.5 g g | g:.5 g:.5 g g:.5 g:.5 g | g:.5 g:.5 g:.5 g:.5 g g | g:2 g:2
+l|c3(5) c c c | c c c c | c c c c | c c c c
+schritt|stueck|Jetzt redet rechts wirklich. Links bleibt leise und stur, auch in Takt 4, wo rechts fast nichts passiert. Genau da merkst du, wie gut dein Metronom aus Fleisch und Blut schon läuft.
+bpm|72
+r|c4(1) e(3):.5 d(2):.5 e(3) g(5) | f(4):.5 e(3):.5 d(2) f(4):.5 e(3):.5 d(2) | e(3):.5 f(4):.5 g(5):.5 f(4):.5 e(3) c(1) | d(2):2 g(5):2
+r|c4(1) e(3):.5 d(2):.5 e(3) g(5) | f(4):.5 e(3):.5 d(2) f(4):.5 e(3):.5 d(2) | e(3):.5 d(2):.5 c(1):.5 d(2):.5 e(3) d(2) | c(1):4
+l|c3(5) c c c | g3(1) g g g | c3(5) c c c | g3(1) g g g
+l|c3(5) c c c | g3(1) g g g | c3(5) c g3(1) g | c3(5):4
+
+lektion|r-walzer|4|Marsch oder Walzer?|Vier Schläge laufen, drei drehen sich
+schritt|rhythmus|Vier Schläge sind ein Marsch. Die Eins stampft etwas lauter als der Rest, dann wissen alle Füße, wo es losgeht.
+bpm|100
+werte|1 1 1 1 1 1 2 1 1 1 1 4
+schritt|rhythmus|Drei Schläge drehen sich. Wenn du dazu gehst, landet die laute Eins jedes Mal auf dem anderen Fuß. Zähl „eins, zwei, drei“ und lehn dich ein bisschen in die Eins hinein.
+takt|3/4
+bpm|112
+werte|2 1 2 1 1 1 1 3 2 1 2 1 1 1 1 3
+schritt|stueck|Bruder Jakob marschiert, immer schön geradeaus. In Takt 7 nimmst du für das C den zweiten Finger, dann kommt der Daumen bequem ans tiefe G.
+bpm|100
+r|c4(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g4(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g4(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c4(2) g3(1) c4(2):2 | c4(2) g3(1) c4(2):2
+l|c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):2 g2(4):2 | c3(1):4 | c3(1):4
+schritt|stueck|Derselbe Bruder Jakob, dieselben Töne, aber im Dreiertakt. Jetzt tanzt er im Nachthemd durchs Kloster. Links liegt in jedem Takt nur ein Ton, genau auf der Eins.
+takt|3/4
+bpm|126
+r|c4(1):2 d(2) | e(3):2 c(1) | c(1):2 d(2) | e(3):2 c(1) | e(3):2 f(4) | g(5):3 | e(3):2 f(4) | g(5):3
+r|g4(4) a(5) g(4) | f(3) e(2) c(1) | g4(4) a(5) g(4) | f(3) e(2) c(1) | c4(2):2 g3(1) | c4(2):3 | c4(2):2 g3(1) | c4(2):3
+l|c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3
+l|c3(1):3 | g2(4):3 | c3(1):3 | g2(4):3 | c3(1):3 | c3(1):3 | c3(1):3 | c3(1):3
+
+lektion|r-punkt|5|Ein Punkt mit Folgen|Lang, kurz, und Beethoven freut sich
+schritt|rhythmus|Zähl durchgehend „eins und zwei und“. Erst drückst du jede Silbe. Danach bleibt der erste Ton über „eins und zwei“ liegen, und nur das letzte „und“ bekommt die kurze Note. Das ist die punktierte Viertel mit Achtel.
+bpm|72
+werte|.5 .5 .5 .5 2 1.5 .5 2 .5 .5 .5 .5 2 1.5 .5 2 1.5 .5 1.5 .5 4
+schritt|stueck|Beethoven macht es genauso: drei Takte lauter Viertel, und erst am Ende der Zeile kommt der Punkt. Zähl in Takt 4 und 8 im Kopf „eins und zwei und“, dann landet die Achtel von allein richtig.
+bpm|92
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | e(3):1.5 d(2):.5 d(2):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+schritt|stueck|Mit Mittelteil und linker Hand. In Takt 4 und 8 kommt der zweite Ton links erst auf der Drei, direkt nach der kurzen Achtel rechts. In Takt 12 greift der Daumen bis zum tiefen G.
+bpm|96
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | e(3):1.5 d(2):.5 d(2):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+r|d4(2) d(2) e(3) c(1) | d(2) e(3):.5 f(4):.5 e(3) c(1) | d(3) e(4):.5 f(5):.5 e(4) d(3) | c(2) d(3) g3(1):2
+r|e4(3) e(3) f(4) g(5) | g(5) f(4) e(3) d(2) | c(1) c(1) d(2) e(3) | d(2):1.5 c(1):.5 c(1):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | c3(1):2 g2(4):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | g2(4):2 c3(1):2
+l|g2(4):2 c3(1):2 | g2(4):2 c3(1):2 | g2(4):4 | c3(1):2 g2(4):2
+l|c3(1):4 | c3(1):2 g2(4):2 | c3(1):4 | g2(4):2 c3(1):2
+
+lektion|r-auftakt|5|Anlauf nehmen|Manche Lieder starten vor der Eins
+schritt|rhythmus|Viele Lieder fangen nicht auf der Eins an, sie nehmen Anlauf. Das heißt Auftakt. Hier sind es drei Töne auf zwei, drei und vier, und der lange Ton landet auf der Eins. Die darf dann auch kräftiger sein.
+bpm|104
+werte|-1 1 1 1 4 -1 1 1 1 4 -1 1 1 1 2 2 2 2 4
+schritt|stueck|When the Saints Go Marching In. Der erste Takt ist kürzer, denn da steht nur der Anlauf. Denk vorher eine stille Eins, dann stimmt der Einstieg. Danach nimmt fast jede Zeile neuen Anlauf.
+bpm|120
+r|c4(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):2 e(3):2 | c(1):2 e(3):2 | d(2):4
+r|- e4(3) e(3) d(2) | c(1):3 c(1) | e(3):2 g(5) g(5) | f(4):4 | -:2 e(3) f(4) | g(5):2 e(3):2 | c(1):2 d(2):2 | c(1):4
+schritt|stueck|Und mit Band, also mit deiner linken Hand. Im Anlauf hat sie noch frei und steigt genau auf der Eins ein. Wenn das zusammen landet, marschiert das halbe Dorf mit.
+bpm|126
+r|c4(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):4 | - c(1) e(3) f(4) | g(5):2 e(3):2 | c(1):2 e(3):2 | d(2):4
+r|- e4(3) e(3) d(2) | c(1):3 c(1) | e(3):2 g(5) g(5) | f(4):4 | -:2 e(3) f(4) | g(5):2 e(3):2 | c(1):2 d(2):2 | c(1):4
+l|-:3 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | c3+g3:4 | g2+d3:4
+l|g2+d3:4 | c3+g3:4 | c3+g3:4 | f2+c3:4 | f2+c3:4 | c3+g3:4 | g2+d3:4 | c3+g3:4
+
+lektion|r-sechzehntel|6|Vier auf einen Schlag|Sechzehntel, aber bitte ohne Hetze
+schritt|rhythmus|Vier Sechzehntel passen in einen Schlag. Sprich dazu: „Tee“ für die Viertel, „Klunt-je“ für zwei Achtel, „Krab-ben-bröt-chen“ für vier Sechzehntel. In jeder Gruppe sind die Silben gleich lang, sonst fällt was vom Brötchen.
+bpm|56
+werte|1 .5 .5 .25 .25 .25 .25 1 .25 .25 .25 .25 1 .5 .5 1 .25 .25 .25 .25 .25 .25 .25 .25 2
+schritt|stueck|Jetzt mit Tönen. Noten mit zwei Balken sind die Sechzehntel, die Hand bleibt liegen. Nimm dein Tempo von den vier schnellen Tönen, nicht von den langen. So muss keiner rennen.
+bpm|50
+r|c4(1):.25 d(2):.25 e(3):.25 f(4):.25 g(5) g(5):.25 f(4):.25 e(3):.25 d(2):.25 e(3) | d(2):.25 e(3):.25 f(4):.25 e(3):.25 d(2) e(3):.25 d(2):.25 c(1):.25 d(2):.25 e(3)
+r|c4(1):.25 d(2):.25 e(3):.25 f(4):.25 g(5) g(5):.25 f(4):.25 e(3):.25 d(2):.25 e(3) | d(2):.25 e(3):.25 f(4):.25 d(2):.25 e(3) c(1):2
+schritt|rhythmus|Kleben die ersten beiden zusammen, heißt es „Fisch-bröt-chen“: eine Achtel, zwei Sechzehntel. Dreh es um, dann ruft die Möwe „Kek-se her“: zwei Sechzehntel, eine Achtel.
+bpm|60
+werte|.5 .25 .25 .5 .25 .25 1 1 .25 .25 .5 .25 .25 .5 1 1 .5 .25 .25 1 .25 .25 .5 1 4
+schritt|stueck|Ein Galopp am Strand, der Daumen liegt auf dem A. „Fisch-bröt-chen“ steckt in Takt 1 bis 3 je zweimal, „Kek-se her“ macht in Takt 4 den Schluss. Ross und Reiter bleiben dabei ganz locker im Handgelenk.
+bpm|60
+r|a4(1):.5 a:.25 a:.25 c5(3):.5 c:.25 c:.25 e(5):.5 d(4):.5 c(3) | h4(2):.5 h:.25 h:.25 d5(4):.5 d:.25 d:.25 c(3):.5 h4(2):.5 a(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+schritt|stueck|Der ganze Ausritt. Links klappern die Hufe in Vierteln, nur mit A und E. Setz rechts immer den ersten Ton jeder Gruppe genau auf den Huf, dann galoppiert der Rest von selbst hinterher.
+bpm|66
+r|a4(1):.5 a:.25 a:.25 c5(3):.5 c:.25 c:.25 e(5):.5 d(4):.5 c(3) | h4(2):.5 h:.25 h:.25 d5(4):.5 d:.25 d:.25 c(3):.5 h4(2):.5 a(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+r|e5(5):.5 e:.25 e:.25 d(4):.5 d:.25 d:.25 c(3):.5 c:.25 c:.25 h4(2) | c5(3):.25 d(4):.25 e(5):.5 d(4):.25 c(3):.25 h4(2):.5 c5(3) a4(1)
+r|a4(1):.5 h(2):.25 c5(3):.25 d(4):.5 c(3):.25 d(4):.25 e(5) e(5) | d5(4):.25 c(3):.25 h4(2):.5 h(2):.25 c5(3):.25 h4(2):.5 a(1):2
+l|a2(5) e3(1) a2(5) e3(1) | e3(1) e3(1) a2(5) a2(5) | a2(5) e3(1) a2(5) a2(5) | e3(1) e3(1) a2(5):2
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) a2(5) | a2(5) e3(1) a2(5) a2(5) | e3(1) e3(1) a2(5):2
+
+lektion|r-synkope|7|Vordrängeln erlaubt|Synkopen warten nicht auf den Schlag
+schritt|rhythmus|Kurz, lang, kurz: Der lange Ton fängt auf „und“ an und liegt über dem nächsten Schlag. Dein Fuß bleibt stur auf eins, zwei, drei, vier. Erst der Streit zwischen Fuß und Finger macht den Schwung.
+bpm|80
+werte|.5 1 .5 2 .5 1 .5 1 1 1 .5 1 .5 1 4
+schritt|rhythmus|Popsongs ziehen gern die Eins vor. Der Ton kommt schon auf „vier und“ und bleibt mit einem Bogen über den Taktstrich liegen. Auf der Eins hörst du nur den Klick. Nicht noch einmal drücken.
+bpm|80
+werte|1 1 1 .5 2.5 2 1 1 1 .5 2.5 2 1 1 1 .5 4.5
+schritt|stueck|Jetzt eine Melodie aus lauter Kurz-lang-kurz. Betone den langen Ton ein bisschen, obwohl er zwischen den Schlägen sitzt. Oder gerade deshalb.
+bpm|84
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | c(1):.5 e(3) c(1):.5 e(3) c(1) | d(2):.5 e(3) d(2):.5 c(1):2
+schritt|stueck|Links läuft der Fuß als Bass mit, vier Viertel in jedem Takt. Rechts drängelt sich dazwischen. Üb die ersten zwei Schläge so lange, bis es rollt, denn der Rest ist fast dasselbe.
+bpm|88
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | c(1):.5 e(3) c(1):.5 e(3) c(1) | f(4):.5 f(4) e(3):.5 c(1):2
+r|e4(3):.5 g(5) e(3):.5 d(2) c(1) | d(2):.5 g(5) f(4):.5 d(2):2 | f(4):.5 e(3) d(2):.5 c(1) d(2) | c(1):4
+l|c3(1) c c c | g2(4) g g g | a2(3) a a a | f2(5) f f f
+l|c3(1) c c c | g2(4) g g g | f2(5) f g(4) g | c3(1):4
+
+lektion|r-swing|7|Die Achtel hinken|Swing ist Schlendern mit Absicht
+schritt|rhythmus|Du kennst die Triole. Kleb ihre ersten beiden Töne zusammen, dann bleibt lang, kurz, lang, kurz. Das ist Swing. So läuft eine Möwe, die ein Fischbrötchen hat und es niemandem sagen will.
+bpm|84
+werte|1 .6667 .3333 1 .6667 .3333 .6667 .3333 .6667 .3333 2 1 .6667 .3333 .6667 .3333 1 4
+schritt|stueck|Eine Melodie zum Schlendern, mit C, D, E, G und A. In Swingnoten stehen oft ganz normale Achtel, und nur obendrüber steht „Swing“. Hier siehst du genau, was gemeint ist. Der kurze Ton gehört schon zum nächsten.
+bpm|88
+r|c4(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 c(1) d(2):2 | c(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 e(3) c(1):2
+schritt|stueck|Links geht der Bass spazieren, ganz gerade in Vierteln, rechts hinkt. In Takt 5 und 6 lässt du am Ende einen Schlag frei. Da könnte jemand schnipsen. Du zum Beispiel, wenn du eine dritte Hand findest.
+bpm|96
+r|c4(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 c(1) d(2):2 | c(1):.6667 d(2):.3333 e(3) g(4):.6667 a(5):.3333 g(4) | e(3):.6667 d(2):.3333 e(3) c(1):2
+r|a4(5) a:.6667 g(4):.3333 a(5) - | g(4) g:.6667 e(3):.3333 g(4) - | d(2):.6667 e(3):.3333 g(4) e(3):.6667 d(2):.3333 d(2) | c(1):4
+l|c3(5) e(3) g(1) e(3) | g2(5) h(3) d3(1) h2(3) | c3(5) e(3) g(1) e(3) | g2(5) h(3) c3(2):2
+l|f2(5) a(3) c3(1) a2(3) | c3(5) e(3) g(1) e(3) | g2(5) h(3) d3(1) h2(3) | c3(2):4
+
+lektion|r-sechsdrei|8|Zweimal drei, dreimal zwei|Sechs Achtel, zwei Welten
+schritt|rhythmus|Sechs Achtel im Dreivierteltakt sind drei Zweiergruppen. Zähl „eins und zwei und drei und“ und gib den Zahlen etwas Gewicht. Merk dir das Gefühl, gleich kippt es.
+takt|3/4
+bpm|84
+werte|.5 .5 .5 .5 .5 .5 1 1 1 .5 .5 .5 .5 .5 .5 3
+schritt|stueck|Wieder sechs Achtel, aber im 6/8-Takt sind es zwei Dreiergruppen. Betone die Eins und die Vier, dann schaukelt es. Gleich viele Töne, gleich schnell, und trotzdem ein anderer Tanz.
+takt|6/8
+bpm|84
+r|g4(3):.5 g:.5 g:.5 g:.5 g:.5 g:.5 | g:1.5 g:1.5 | g:.5 g:.5 g:.5 g:.5 g:.5 g:.5 | g:3
+schritt|stueck|Eine kleine Melodie im 6/8-Takt, der Daumen liegt auf dem A. Links kommen nur die zwei großen Schläge. Lehn dich darauf wie auf eine Schaukel.
+takt|6/8
+bpm|92
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3):1.5 a4(1):1.5 | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4):1.5 h4(2):1.5
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3):1.5 e(5):1.5 | d(4):.5 c(3):.5 h4(2):.5 h(2):1.5 | a(1):3
+l|a2(5):1.5 e3(1):1.5 | a2(5):1.5 e3(1):1.5 | g2(5):1.5 d3(1):1.5 | g2(5):1.5 d3(1):1.5
+l|a2(5):1.5 e3(1):1.5 | a2(5):1.5 e3(1):1.5 | e2(5):1.5 h2(1):1.5 | a2(5):3
+schritt|stueck|Fast dieselben Töne im Dreivierteltakt. Links zählt jetzt drei Viertel, und aus der Schaukel wird ein Karussell. Die Achtel rechts sind so schnell wie eben, nur das Gewicht liegt woanders.
+takt|3/4
+bpm|92
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) h4(2) a(1) | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4) c(3) h4(2)
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) d(4) e(5) | d(4):.5 c(3):.5 h4(2) h(2) | a(1):3
+l|a2(5) e3(1) e(1) | a2(5) e3(1) e(1) | g2(5) d3(1) d(1) | g2(5) d3(1) d(1)
+l|a2(5) e3(1) e(1) | a2(5) e3(1) e(1) | e2(5) h2(1) h(1) | a2(5):3
+schritt|stueck|Jetzt wechseln sie sich ab: ein Takt mit zwei großen Schlägen, ein Takt mit drei Vierteln. Zähl „eins, zwei, eins, zwei, drei“. Spanische Tänze machen das gern, und die Füße merken es vor dem Kopf.
+takt|6/8
+bpm|100
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) h4(2) a(1) | h(2):.5 c5(3):.5 d(4):.5 e(5):.5 d(4):.5 c(3):.5 | d(4) c(3) h4(2)
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 c(3):.5 h4(2):.5 | c5(3) d(4) e(5) | d(4):.5 c(3):.5 h4(2):.5 c5(3):.5 h4(2):.5 h(2):.5 | a(1):3
+l|a2(5):1.5 e3(1):1.5 | a2(5) e3(1) e(1) | g2(5):1.5 d3(1):1.5 | g2(5) d3(1) d(1)
+l|a2(5):1.5 e3(1):1.5 | a2(5) e3(1) e(1) | e2(5):1.5 h2(1):1.5 | a2(5):3

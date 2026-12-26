@@ -1,0 +1,246 @@
+paket|Trance|sunrise|#4B55E8|136|Heimweh|Erst dauert es ewig, dann willst du nicht weg.
+
+# Familie Deichlauf: gerader Beat, wird von Baustein zu Baustein voller
+beat|Deichlauf leise|Disco-Maschine
+  36:X...X...X...X...
+  46:..x...x...x...x.
+beat|Deichlauf|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....o.......o.......o.......o...
+  46:..o...o...o...o...o...o...o...ox
+  42:x..xx.xxx..xx.xxx..xx.xxx..xx.xx
+  37:.......x...............x..x.....
+beat|Deichlauf voll|Disco-Maschine
+  36:X...X...X...X...X...X...X...X.x.
+  39:....X.......X.......X.......X..x
+  46:..X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  70:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxx
+beat|Deichlauf Refrain|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.X.
+  39:....X.......X.......X.......X.......X.......X.......X.......X.xx
+  38:....o.......o.......o.......o.......o.......o.......o.......oxoX
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  51:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.
+# Familie Nachtfähre: gleiches Tempo, aber mit Rollen in den Lücken
+beat|Nachtfähre leise|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  37:......x....x..........x....x..x.
+  42:..x...x...x...x...x...x...x...x.
+beat|Nachtfähre|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X...
+  38:....o.......o.......o.......o...
+  42:xoXoxoXoxoXoxoXoxoXoxoXoxoXoxoXx
+  37:.......x..x............x..x..x..
+beat|Nachtfähre voll|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X..xX...X...X...X...X...X...X...X.xX
+  38:....X..x....X..x....X..x....X.x.....X..x....X..x....X..x....X.xo
+  39:....o.......o.......o.......o.......o.......o.......o.......o...
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  54:..x...xx..x...xx..x...xx..x...xx..x...xx..x...xx..x...xx..x...xx
+# Einzelgänger
+beat|Nur der Herzschlag|Disco-Maschine
+  36:X...X...X...X...X...X...X...X..x
+  44:....x.......x.......x.......x...
+beat|Auf Zehenspitzen|Disco-Maschine
+  42:x.o.x.o.x.o.x.oxx.o.x.o.x.o.xxox
+  39:............x...............x..x
+  70:..x...x...x...x...x...x...x...x.
+beat|Halbe Kraft voraus|Roboter-Schlagzeug
+  36:X.........x.....X..X......X.....
+  38:........X...............X.....x.
+  42:x.x.o.x.x.x.o.xxx.x.o.x.x.x.oxxx
+beat|Gebrochene Welle|Roboter-Schlagzeug
+  36:X.....X...X.....X..X......X..x..X.....X...X..x..X..X..x...X.X...
+  38:....X..x.x..X.......X..x.x..X..x....X..x.x..X.......X..x.x.oX.xX
+  42:o.x.o.x.o.x.o.x.o.x.o.x.o.x.o...o.x.o.x.o.x.o.x.o.x.o.x.o.x.o...
+  46:..............................o...............................o.
+beat|Galopp auf Sand|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  42:..xx..xx..xx..xx..xx..xx..xx..xx
+  44:..o...o...o...o...o...o...o...o.
+  56:.......x..x............x..x...x.
+  39:............o...............o...
+beat|Kopf im Nebel|Roboter-Schlagzeug
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...
+  45:...x..x............x..x.....x......x..x............x..x.x.......
+  41:...........x..x...............xo...........x..x...........x..oxo
+  42:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  37:......................x...............................x..x......
+beat|Dach geht auf|Rock-Schlagzeug
+  49:X...............................X...............................
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.X.X.X.
+  38:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  51:x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.x.X.
+  54:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+
+perk|Sandkörner|Disco-Maschine
+  70:XxoxXxoXxXoxXxoXXxoxXxoXxXoxoXoXXxoxXxoXxXoxXxoXXoXxoXxoXoXoXXXX
+perk|Zwischenrufe vom Hut|Disco-Maschine
+  46:..X...X...X...X...X...X...X...Xx
+perk|Klatschen vom Steg|Disco-Maschine
+  39:....X.......X.......X.......X..x....X.......X.......X.......X.xX
+  54:....x.......x.......x.......x.......x.......x.......x.......x...
+perk|Silberregen|Rock-Schlagzeug
+  51:X.xxX.xxX.xxX.xxX.xxX.xxX.xxX.xX
+  53:..............x...........x...x.
+perk|Holzperlen|Pop-Schlagzeug
+  76:X..x..x...x..x..X..x..x...x.x.x.
+  77:......x......x.x......x........x
+perk|Gezeitentrommel|Roboter-Schlagzeug
+  48:X..x............X..x............X..x............X..x..x.........
+  45:......X..x............X..x..x.........X..x..............x..x....
+  41:...........X..x...............Xo...........X..x..............oXX
+perk|Bongo im Halbschlaf|Pop-Schlagzeug
+  60:..x..X....x..x....x..X..x..x....
+  61:.......o...............o.....o.x
+perk|Tamburin auf Kurs|Pop-Schlagzeug
+  54:..Xx..Xx..Xx.xXx..Xx..Xx..XxxxXx
+perk|Drei im Vierer|Roboter-Schlagzeug
+  42:X..x..X..x..X..x..X..x..X..x..X.
+  75:...x.....x.....x.....x.....x....
+
+fill|Kurzer Wirbel|Disco-Maschine
+  36:X...X...X.......
+  38:x.x.x.x.oooooXXX
+  46:..x...x.........
+  41:............x.xX
+fill|Vier Takte Geduld|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...X.X.X.X.X.X.X.X.XXXXXXXX........
+  38:x...x...x...x...x.x.x.x.x.x.x.x.o.o.o.o.oxoxoxoxooooooooXXXXXXXX
+  46:..x...x...x...x...x...x...x...x.................................
+fill|Der Boden ist weg|Disco-Maschine
+  36:X...X...X...X...................
+  42:..x...x...x...x.xxxxxxxxooooXXXX
+  39:....o.......o...................
+fill|Einmal Luft holen|Disco-Maschine
+  36:X...X...........
+  39:....X.......X.XX
+  42:..x...x.........
+fill|Welle bricht|Roboter-Schlagzeug
+  36:X...X...X...X...
+  50:XxXx............
+  48:....XxXx........
+  45:........XxXx....
+  41:............XXXX
+fill|Klatschtreppe|Disco-Maschine
+  36:X...X...X...X...X...X...X.......
+  39:o...o...o.o.o.o.o.o.ooo.ooXXXXXX
+fill|Kurz gestolpert|Roboter-Schlagzeug
+  36:X..X..X..X..X...
+  38:..x..x..x..xX.XX
+  46:..............o.
+fill|Einschlag und Ruhe|Rock-Schlagzeug
+  49:X...............
+  36:X...............
+  41:X...o...x.......
+
+# Familie Rollfeld: der Bass füllt, was die Bassdrum frei lässt
+bass|Rollfeld ruhig|Synth-Bass
+  .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 C2-1! C2-1? .-2 G2-1! G2-1?
+bass|Rollfeld|Synth-Bass
+  .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 G2-1? G2-1!
+bass|Rollfeld Oktave|Synth-Bass
+  .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 G2-1! C2-1? .-1 E2-1 G2-1! C3-1 .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 C2-1 C3-1! C2-1? .-1 E2-1 C3-1! E2-1? .-1 G2-1 C3-1! G2-1? .-1 B2-1 C3-1! G2-1
+bass|Rollfeld Refrain|Synth-Bass
+  .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 G2-1! G2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 C2-1! C2-1 C3-1! .-1 E2-1! E2-1 G2-1! .-1 G2-1! B2-1 G2-1!
+bass|Unterströmung|Synth-Bass
+  C2-10! .-2 C2-4? C2-14! .-2 C2-10! .-2 E2-4? C2-8! G2-6 .-2
+bass|Gegenstrom|Synth-Bass
+  .-1 C2-2! C2-1 .-1 C2-2! C2-1? .-1 C2-2! C2-1 .-1 G2-1 C2-2!
+bass|Sauerampfer|Videospiel
+  .-1 C3-1! C3-1? C4-1! .-1 C3-1 E3-1! C3-1? .-1 G3-1! C3-1? C4-1 .-1 B3-1! G3-1 C3-1? .-1 C3-1! C3-1? G3-1! .-1 C3-1 C4-1! C3-1? .-1 E3-1! C3-1? G3-1 .-1 C4-1! B3-1 G3-1? .-1 C3-1! C3-1? C4-1! .-1 C3-1 E3-1! C3-1? .-1 G3-1! C3-1? D4-1 .-1 C4-1! G3-1 C3-1? .-1 E3-1! C3-1? G3-1! .-1 C3-1 B3-1! C3-1? .-1 C4-1! B3-1? G3-1 E3-2! D3-1 C3-1?
+bass|Drei Schritte weiter|Synth-Bass
+  .-1 C2-1! C2-1 .-1 C2-1! C2-1 .-1 C2-1! C2-1 .-1 C2-1! C2-1 .-1 G2-1! G2-1 .-1
+bass|Wanderweg|Synth-Bass
+  .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 E2-1 E2-1? E2-1! .-1 E2-1 E2-1? E2-1! .-1 G2-1 G2-1? G2-1! .-1 G2-1 G2-1? G2-1! .-1 E2-1 E2-1? E2-1! .-1 D2-1 D2-1? D2-1! .-1 C2-1 C2-1? C2-1! .-1 C2-1 C2-1? C2-1! .-1 G2-1 G2-1? G2-1! .-1 G2-1 G2-1? G2-1! .-1 E2-1 E2-1? E2-1! .-1 E2-1 E2-1? E2-1! .-1 G2-1 G2-1? G2-1! .-1 B2-1 B2-1? G2-1!
+bass|Zwei Wellen|E-Bass
+  .-2 C2-4! .-2 C2-3 .-1 G1-3! .-1 .-2 C2-4! .-2 E2-3 .-1 D2-3! .-1
+bass|Kaum noch da|Synth-Bass
+  .-2 C2-2 .-6 C2-2? .-4 .-2 C2-2? .-6 C2-1? .-1 G2-2? .-2
+bass|Festgemacht|Synth-Bass
+  .-2 C2-1! C2-1 .-2 G2-1! G2-1 C2-8!
+
+# Familie Weite: Fläche in drei Stufen
+akkorde|Weite leise|Himmelschor
+  C4+G4+C5-16? C4+G4+D5-16? C4+G4+E5-16? C4+G4+D5-8? C4+G4+C5-8?
+akkorde|Weite|Streichorchester
+  C4+E4+G4+C5-16? C4+E4+G4+D5-8? C4+E4+G4+C5-8? C4+G4+C5+E5-16? C4+G4+C5+E5-8? C4+G4+B4+D5-8?
+akkorde|Weite Refrain|Synth-Bläser
+  C4+G4+C5-3 C4+G4+C5-3? C4+G4+C5-4 .-2 C4+G4+C5-2? G4+C5+E5-2 G4+C5+E5-3 G4+C5+E5-3? G4+C5+E5-4 .-2 G4+B4+D5-4 C4+G4+C5-3 C4+G4+C5-3? G4+C5+E5-4 .-2 G4+C5+E5-2? C5+E5+G5-2 G4+C5+E5-6 G4+C5+E5-2? G4+B4+D5-6 .-2
+# Anschläge
+akkorde|Lichtschranke|Synth-Bläser
+  C4+G4+C5-1! .-1 C4+G4+C5-1 C4+G4+C5-1? .-1 C4+G4+C5-1! .-1 C4+G4+C5-1? C4+G4+C5-1! .-1 C4+G4+C5-1 C4+G4+C5-1? .-1 C4+G4+C5-1! C4+G4+C5-1 .-1
+akkorde|Hinter dem Schlag|Weltraum
+  .-2 E4+G4+C5-1! .-3 E4+G4+C5-1! .-3 E4+G4+C5-1! .-1 E4+G4+C5-1? .-1 E4+G4+C5-1! .-1 .-2 E4+G4+C5-1! .-3 E4+G4+C5-1! .-2 G4+C5+E5-1? G4+C5+E5-1! .-3 G4+B4+D5-2!
+akkorde|Ruf über das Watt|80er E-Piano
+  E4+G4+B4+D5-1! .-2 E4+G4+B4+D5-1 .-2 E4+G4+B4+D5-1? .-2 E4+G4+B4+D5-1? .-6 .-16
+akkorde|Atemzug|Himmelschor
+  C4+G4-2? E4+C5-4 .-2 C4+G4-2? E4+D5-2 E4+C5-2 .-2
+# Zupfmuster in Sechzehnteln
+akkorde|Perlenschnur|Kristallhöhle
+  C5-1! G4-1 E4-1? G4-1 D5-1! G4-1 E4-1? G4-1 E5-1! G4-1 E4-1? G4-1 D5-1! G4-1 C5-1 G4-1?
+akkorde|Lichterfäden|Videospiel
+  C4-1! G4-1 C5-1 E5-1? C4-1! G4-1 C5-1 E5-1? C4-1! G4-1 D5-1 G5-1? C4-1! G4-1 D5-1 G5-1? C4-1! G4-1 C5-1 E5-1? C4-1! G4-1 C5-1 E5-1? E4-1! G4-1 D5-1 C5-1? G5-1! E5-1 D5-1 G4-1? C4-1! G4-1 E5-1 C5-1? C4-1! G4-1 E5-1 C5-1? C4-1! G4-1 G5-1 D5-1? C4-1! G4-1 G5-1 D5-1? C4-1! E4-1 G4-1 C5-1? E4-1! G4-1 C5-1 E5-1? G4-1! C5-1 E5-1 G5-1? D5-1! B4-1 G4-1 D4-1?
+akkorde|Dreierkette|Weltraum
+  C5-1! G4-1? E4-1 C5-1! G4-1? E4-1 C5-1! G4-1? E4-1 C5-1! G4-1? E4-1 C5-1! G4-1? E4-1 G4-1 E5-1! C5-1? G4-1 E5-1! C5-1? G4-1 E5-1! C5-1? G4-1 E5-1! C5-1? G4-1 E5-1! C5-1? G4-1 D5-1
+akkorde|Gezupfter Morgen|Gezupfte Geigen
+  C4-1! .-1 G4-1 C5-1 .-1 G4-1! E4-1? .-1 C5-1! .-1 G4-1 E5-1 .-1 D5-1! C5-1? G4-1?
+akkorde|Klavier am Fenster|Flügel
+  C3-2! G3-2? C4-2 E4-2? G4-2! E4-2? C4-2 G3-2? C3-2! G3-2? D4-2 E4-2? C5-2! G4-2? E4-2 D4-2? C3-2! G3-2? C4-2 G4-2? E5-2! C5-2? G4-2 C4-2? C3-2! G3-2? E4-2 G4-2? D5-4! C5-2? G4-2?
+akkorde|Echo vom Leuchtturm|Kristallhöhle
+  C5+E5-1! .-2 C5+E5-1 .-2 C5+E5-1? .-1 G4+D5-1! .-2 G4+D5-1 .-2 G4+D5-1? .-1
+akkorde|Bis Sonnenaufgang|Synth-Bläser
+  C3+G3+E4+G4-14 .-2
+
+# Stimmung F G Em Am. Frage liegt auf Takt 1-2, Antwort auf Takt 3-4
+melodie|Leuchtfeuer Frage|Synth-Bläser
+  A4-3! C5-3 E5-2 G5-4! E5-2 D5-2 D5-3! E5-3 G5-2 A5-6! .-2
+melodie|Leuchtfeuer Antwort|Synth-Bläser
+  G5-3! E5-3 D5-2 E5-4! D5-2 G4-2 A4-3! C5-3 D5-2 E5-6! .-2
+melodie|Leuchtfeuer Refrain|Synth-Bläser
+  C6-3! A5-3 G5-2 A5-4! G5-2 E5-2 D5-3! E5-3 G5-2 A5-4! G5-4 G5-3! A5-3 G5-2 E5-4! D5-2 E5-2 C5-2 D5-2 E5-4! A5-6! .-2
+melodie|Weit draußen Frage|Himmelschor
+  E5-12! D5-2 C5-2 D5-10 G4-4? .-2
+melodie|Weit draußen Antwort|Himmelschor
+  G5-10! E5-4 .-2 A5-6! G5-2 E5-6 .-2
+melodie|Sternbild|Weltraum
+  A4-1! E5-1 .-1 A4-1? D5-1! .-1 A4-1? C5-1 E5-1! .-1 A4-1? G5-1 .-1 E5-1! D5-1 C5-1 G4-1! D5-1 .-1 G4-1? E5-1! .-1 G4-1? D5-1 G5-1! .-1 G4-1? A5-1 .-1 G5-1! E5-1 D5-1 G4-1! E5-1 .-1 G4-1? D5-1! .-1 G4-1? E5-1 G5-1! .-1 G4-1? E5-1 .-1 D5-1! E5-1 G5-1 A4-1! E5-1 .-1 A4-1? G5-1! .-1 A4-1? E5-1 A5-2! .-2 G5-1! E5-1 .-2
+melodie|Funkspruch|Videospiel
+  .-2 A5-1! A5-1? .-2 E5-1! .-1 .-2 G5-1! .-1 C5-2 .-2 .-2 G5-1! G5-1? .-2 D5-1! .-1 .-2 E5-1! .-1 G5-2 .-2 .-2 G5-1! G5-1? .-2 E5-1! .-1 .-2 D5-1! .-1 E5-2 .-2 .-2 A5-1! A5-1? .-2 C6-1! .-1 A5-2! .-6
+melodie|Morgenrot|Flügel
+  .-4 C5-2 E5-2 A5-6! G5-2 E5-2 D5-6 .-8 .-4 G4-2? D5-2 E5-6! G5-2 A5-3! G5-1 E5-6 .-6
+melodie|Höhenangst|Synth-Bläser
+  A4-2! .-1 A4-1 C5-2! .-1 A4-1 E5-2! .-2 C5-2 .-2 D5-2! .-1 D5-1 G5-2! .-1 D5-1 A5-2! .-2 G5-2 .-2 E5-2! .-1 E5-1 G5-2! .-1 E5-1 A5-2! .-2 G5-2 .-2 A5-2! .-1 A5-1 C6-2! .-1 A5-1 E6-4! .-4
+melodie|Kreisverkehr|Kristallhöhle
+  E5-1! A5-1 D5-1? E5-1! A5-1 D5-1? E5-1! A5-1 D5-1? E5-1! A5-1 D5-1? E5-1! A5-1 D5-1? E5-1 D5-1! G5-1 E5-1? D5-1! G5-1 E5-1? D5-1! G5-1 E5-1? D5-1! G5-1 E5-1? D5-1! G5-1 E5-1? .-1
+melodie|Wind von vorn|Panflöte
+  A5-4! G5-1? A5-1 G5-2 E5-4 .-4 G5-4! E5-1? G5-1 E5-2 D5-4 .-4
+melodie|Rückenwind|Panflöte
+  E5-2 G5-4! D5-2 E5-3 .-5 C5-2 D5-2 E5-4! A4-5 .-3
+melodie|Nachtschwimmer|Weltraum
+  C5-6! .-2 A4-2 C5-2 D5-4! .-4 D5-2 E5-2 G5-4! .-4 E5-6! .-2 D5-2 E5-2 G5-4! .-4 E5-2 D5-2 A4-6! .-2
+melodie|Licht aus, Sterne an|Synth-Bläser
+  A4-2! C5-2 D5-2 E5-10!
+
+effekt|Zwei Takte Fahrtwind|anlauf-rauschen.wav
+effekt|Startbahn frei|anlauf-saege.wav|8
+effekt|Tor geht auf|anlauf-akkorde.wav|8
+effekt|Rückwärts zum Mond|rueckwaertsakkord.wav
+effekt|Becken von hinten|rueckwaertsbecken.wav
+effekt|Freier Fall|abfahrt.wav
+effekt|Donner unter Deck|tiefschlag.wav
+effekt|Halle ohne Ende|hallenklatscher.wav
+effekt|Wolke aus Sägezähnen|akkordstich.wav
+effekt|Gischt|rauschbecken.wav
+effekt|Aah mit Aussetzern|torchor.wav|4
+effekt|Ooh vom anderen Ufer|ooh.wav
+effekt|Silben im Wind|silben.wav|4
+effekt|Sternschauer|glitzer.wav
+effekt|Zapfenstreich|laser.wav
+effekt|Einmal hin und zurück|windfahrt.wav
+
+# aufbau: 1|Weite leise|8; 1|Klavier am Fenster|8; 1|Auf Zehenspitzen|4; 5|Nur der Herzschlag|4; 5|Morgenrot|4; 7|Zwei Takte Fahrtwind|2; 9|Deichlauf|6; 9|Gischt|2; 9|Rollfeld ruhig|8; 9|Perlenschnur|8; 9|Leuchtfeuer Frage|2; 11|Leuchtfeuer Antwort|2; 13|Leuchtfeuer Frage|2; 13|Sandkörner|2; 15|Leuchtfeuer Antwort|2; 15|Der Boden ist weg|2; 17|Auf Zehenspitzen|4; 17|Weite|8; 17|Unterströmung|4; 17|Weit draußen Frage|2; 17|Donner unter Deck|2; 19|Weit draußen Antwort|2; 21|Vier Takte Geduld|4; 21|Lichterfäden|4; 21|Weit draußen Frage|2; 23|Weit draußen Antwort|2; 23|Startbahn frei|2; 25|Deichlauf Refrain|7; 25|Donner unter Deck|2; 25|Rollfeld Refrain|8; 25|Weite Refrain|8; 25|Lichterfäden|8; 25|Leuchtfeuer Refrain|8; 32|Welle bricht|1; 33|Dach geht auf|7; 33|Gischt|2; 33|Rollfeld Oktave|8; 33|Weite|8; 33|Perlenschnur|8; 33|Leuchtfeuer Refrain|4; 37|Höhenangst|4; 40|Kurzer Wirbel|1; 41|Einschlag und Ruhe|1; 41|Festgemacht|1; 41|Bis Sonnenaufgang|1; 41|Licht aus, Sterne an|1

@@ -1,0 +1,91 @@
+# Keyboard: Einrichtung, Anzeige, Ausschnitt und Oktaven (GeraetSeite.cs, Tastatur.cs, dazu Stellen in Fenster.cs, Huhn.cs, Rennen.cs)
+Dein Keyboard: Tasten zählen, Anschlag einstellen, Knöpfe	Your keyboard: count the keys, set the touch, see the buttons
+{0} Instrumente. Klick eins an und leg los, am Keyboard, mit der Maus oder auf der Computertastatur.	{0} instruments. Click one and off you go, on your keyboard, with the mouse or on the computer keyboard.
+Das Keyboard ist weg. Steck es wieder an, dann geht es hier weiter.	The keyboard has gone. Plug it back in and we’ll carry on from here.
+{0} ist verbunden, vermutlich mit {1} Tasten. Spiel einfach los.	{0} is connected, probably with {1} keys. Just start playing.
+Nachzählen	Count them
+Verbunden, los geht’s!	Connected, off we go!
+Dein Keyboard hat mehr Tasten als gedacht. Der Bildschirm zeigt jetzt {0}.	Your keyboard has more keys than we thought. The screen now shows {0}.
+Von dir gezählt.	Counted by you.
+Das Programm kennt dieses Modell.	The program knows this model.
+Das Keyboard hat es selbst gemeldet.	The keyboard said so itself.
+Beim Spielen gelernt. Kommen höhere oder tiefere Tasten dazu, wächst der Bildschirm mit.	Learned while you played. If higher or lower keys turn up, the screen grows with them.
+Aus dem Namen geschlossen. Stimmt es nicht, zähl kurz nach.	Worked out from the name. If that’s wrong, take a moment to count.
+Das ist angenommen. Spiel einfach los: Hat es mehr Tasten, wächst der Bildschirm mit. Hat es weniger, zähl kurz nach.	That’s an assumption. Just start playing: if it has more keys, the screen will grow. If it has fewer, take a moment to count.
+Dazu spielt gerade {0}. Der Bildschirm zeigt, was beide zusammen erreichen.	{0} is playing along. The screen shows what the two can reach together.
+Bluetooth: Windows reicht Keyboards ohne Kabel meist nicht an Programme wie dieses weiter. Mit dem USB-Kabel klappt es.	Bluetooth: Windows usually doesn’t pass wireless keyboards on to programs like this one. Use the USB cable instead.
+# Einrichtung
+Kein Keyboard da?	No keyboard?
+Ausprobieren geht mit Maus und Computertastatur. Zum Üben lohnt sich ein Keyboard, ein einfaches genügt. Darauf kommt es an:	You can try things out with the mouse and the computer keyboard. For practising, a real one is worth it, and a simple one will do. What to look for:
+Hast du schon eins? Schalt es ein und steck das USB-Kabel an. Das Programm merkt es von allein.	Got one already? Switch it on and plug in the USB cable. The program will notice by itself.
+Erst mal ohne Keyboard	Carry on without one
+USB-Anschluss	A USB port
+Oft steht „USB-MIDI“ oder „USB to Host“ dabei. Auch viele Digitalpianos haben ihn.	Often marked “USB-MIDI” or “USB to Host”. Many digital pianos have one too.
+49 Tasten oder mehr	49 keys or more
+Dann haben beide Hände Platz. 61 sind bequemer, 88 sind wie am Klavier. Mit 25 geht es nur einhändig gut.	Room for both hands. 61 is more comfortable, 88 is like a piano. 25 only really works with one hand.
+Anschlagdynamisch	Touch-sensitive keys
+Fest gedrückt klingt laut, sanft gedrückt klingt leise. Steht manchmal als „Velocity“ in der Beschreibung.	Press hard and it’s loud, press gently and it’s soft. Sometimes listed as “velocity-sensitive”.
+Das Keyboard ist belegt	The keyboard is in use
+„{0}“ ist angesteckt, aber ein anderes Programm benutzt es gerade. Schließ andere Musikprogramme und Browser-Seiten mit Klavier, dann ist es nach ein paar Sekunden frei.	“{0}” is plugged in, but another program is using it. Close other music programs and any piano pages in your browser, and it will be free in a few seconds.
+Hier geht es dann von allein weiter.	Then this will carry on by itself.
+Wie viele Tasten hat es?	How many keys does it have?
+{0} ist verbunden. Zweimal drücken, dann weiß das Programm Bescheid.	{0} is connected. Two presses and we know all we need.
+{1} Geräte sind verbunden. Drück einfach auf dem, das du spielen willst.	{1} devices are connected. Just use the one you want to play.
+Drück die tiefste Taste, ganz links.	Press the lowest key, far left.
+Und jetzt die höchste, ganz rechts.	And now the highest, far right.
+Oder such die Zahl aus:	Or pick the number:
+Das waren erst ein paar Tasten. Drück die allerletzte ganz rechts.	That was only a few keys along. Press the very last one on the right.
+{0} Tasten wären ungewöhnlich. Hast du wirklich die beiden äußersten erwischt?	{0} keys would be unusual. Were those really the two outermost ones?
+{0} Tasten, alles klar!	{0} keys. Splendid!
+Der Bildschirm zeigt ab jetzt genau dein Keyboard. Der Punkt ist das mittlere C.	From now on the screen shows exactly your keyboard. The dot is middle C.
+Nochmal zählen	Count again
+# Anschlag und Doppelklang
+Anschlag§keyboard	Touch
+Spiel ein paar Töne. Musst du fest drücken, damit es laut wird, nimm „Leicht“. Ist alles gleich laut, nimm „Schwer“.	Play a few notes. If you have to press hard to be heard, choose “Light”. If everything is equally loud, choose “Heavy”.
+Leicht§anschlag	Light
+Normal§anschlag	Normal
+Schwer§anschlag	Heavy
+Klingt es doppelt? Dann spielt dein Klavier selbst mit. Dreh dort die Lautstärke herunter oder stell „Local Off“ ein.	Hearing double? Your piano is playing along. Turn its volume down or set it to “Local Off”.
+Klingt es doppelt? Dann spielt das Keyboard selbst mit. Dreh dort die Lautstärke herunter oder stell „Local Off“ ein.	Hearing double? The keyboard is playing along. Turn its volume down or set it to “Local Off”.
+# Seite „Dein Keyboard“
+{0} ist verbunden, mit {1} Tasten.	{0} is connected, with {1} keys.
+{0} ist verbunden, vermutlich mit {1} Tasten.	{0} is connected, probably with {1} keys.
+Welches möchtest du spielen?	Which one would you like to play?
+Alle zusammen	All of them
+Schalt das Keyboard ein.	Switch the keyboard on.
+Steck das USB-Kabel direkt an den Computer, nicht über einen Verteiler.	Plug the USB cable straight into the computer, not into a hub.
+Tasten neu zählen	Count the keys again
+Tasten zählen	Count the keys
+Falls dein Keyboard das hat	If your keyboard has it
+Haltepedal	Sustain pedal
+Kommt etwas an, leuchtet der Punkt auf.	When something arrives, the dot lights up.
+Hebel oder Räder	Lever or wheels
+Oktavtaste	Octave button
+Der Bildschirm wandert mit, sobald du danach spielst.	The screen follows as soon as you play again.
+Programm + / −	Program + / −
+Durch die Instrumente blättern	Browse the instruments
+Lautstärkeregler	Volume control
+Wenn das Keyboard ihn über USB meldet.	If the keyboard reports it over USB.
+Aufnehmen oder Song starten	Record or start a song
+Stopp	Stop
+Tasten {0} bis {1}	Keys {0} to {1}
+Die Leertaste startet Aufnahme oder Song. Die Maus spielt auf der Klaviatur unten.	The space bar starts a recording or a song. The mouse plays the keys at the bottom.
+Lust auf ein Keyboard?	Fancy a keyboard?
+# A-500S
+Diese Seite passt zum Cakewalk/Roland A-500S. Onnos Klavier ist kein Produkt von Roland.	This page is for the Cakewalk/Roland A-500S. Onno’s Piano is not a Roland product.
+# Oktaven und Ausschnitt
+Ausschnitt	View
+Für dieses Lied klingen deine Tasten eine Oktave höher.	For this song your keys sound an octave higher.
+Für dieses Lied klingen deine Tasten eine Oktave tiefer.	For this song your keys sound an octave lower.
+Für dieses Lied klingen deine Tasten {0} Oktaven höher.	For this song your keys sound {0} octaves higher.
+Für dieses Lied klingen deine Tasten {0} Oktaven tiefer.	For this song your keys sound {0} octaves lower.
+Dein Keyboard spielt in einer anderen Oktave. Drück seine Oktavtaste, bis es passt.	Your keyboard is playing in a different octave. Press its octave button until it fits.
+Richtige Taste, aber eine andere Oktave. Der Punkt zeigt das mittlere C.	Right key, but a different octave. The dot marks middle C.
+Dein Keyboard schickt immer dieselbe Lautstärke. Laut und leise geht damit leider nicht.	Your keyboard always sends the same loudness. Loud and soft won’t work with it, sadly.
+Auf der Computertastatur klingt alles gleich laut. Laut und leise geht mit einem Keyboard.	The computer keyboard has only one loudness. Loud and soft needs a real keyboard.
+Braucht mehr als deine {0} Tasten. Was nicht passt, spielt das Programm.	Needs more than your {0} keys. The program plays whatever doesn’t fit.
+Mit beiden Händen braucht es mehr als deine {0} Tasten. Rechts allein passt.	With both hands it needs more than your {0} keys. The right hand alone fits.
+# Spiele
+Je fester du die Taste anschlägst, desto höher fliegt der Schuss. Nachladen: Hebel zur Seite, Pedal oder Leertaste.	The harder you hit the key, the higher the shot flies. To reload: lever sideways, pedal or space bar.
+Die Pfeiltasten gehen auch.	The arrow keys work too.
+Leertaste oder Pedal: Nachladen!	Space bar or pedal: reload!

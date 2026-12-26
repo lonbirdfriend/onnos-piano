@@ -1,0 +1,266 @@
+paket|Glitzerpop|ph-shooting-star-fill|#E88BFF|116|Sonnig|Geht nie wieder raus: Glitzer und Refrain.
+
+# Familie Konfetti: vier auf dem Boden, von leise bis Refrain
+beat|Konfetti leise|Disco-Maschine
+  36:X...X...X...X...
+  70:..x...x...x...x.
+beat|Konfetti|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...
+  39:....X.......X.......X.......X...
+  42:..o...o...o...o...o...o...o...ox
+beat|Konfetti voll|Disco-Maschine
+  36:X...X...X...X..xX...X...X...X...
+  39:....X.......X.......X.......X..o
+  46:..o...o...o...o...o...o...o...o.
+  42:x..xx..xx..xx..xx..xx..xx..xx..x
+  54:....o.......o.......o.......o...
+beat|Konfetti Refrain|Disco-Maschine
+  49:X...............................................................
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.X.
+  39:....X.......X.......X.......X.......X.......X.......X.......X.XX
+  38:....o.......o.......o.......o.......o.......o.......o.......o...
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  70:xxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxox
+
+# Familie Turnschuh: hüpft neben dem Schlag
+beat|Turnschuh leise|Hip-Hop-Maschine
+  36:X.....X...X.....
+  37:....x.......x...
+  42:x.x.x.x.x.x.x.x.
+beat|Turnschuh|Hip-Hop-Maschine
+  36:X..x..X...X.....X..x..X...X..X..
+  39:....X.......X.......X.......X...
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.xx
+beat|Turnschuh voll|Hip-Hop-Maschine
+  36:X..X..X...X.....X..X..X...X..X..X..X..X...X.....X..X..X...X..X..
+  39:....X.......X.......X.......X.......X.......X.......X.......X.oX
+  38:....o..x....o.x.....o..x....o..x....o..x....o.x.....o..x....o...
+  42:x.xxx.x.x.xxx.x.x.xxx.x.xxx.x...x.xxx.x.x.xxx.x.x.xxx.x.xxx.x...
+  46:..............................o...............................o.
+
+# Familie Badezimmer: halbes Tempo, viel Platz
+beat|Badezimmerspiegel|Hip-Hop-Maschine
+  36:X.........X.....X......X..X.....
+  39:........X...............X.......
+  42:x...x..xx...x...x...x..xx...xxxx
+beat|Spiegel beschlagen|Hip-Hop-Maschine
+  36:X.....x...X...X.X.........X..X..X.....x...X...X.X..X......X.X.X.
+  39:........X...............X...............X...............X......x
+  37:......x....x..........x......x.x......x....x..........x..x......
+  42:x.x.xxx.x.x.x.xxx.x.x.x.x.xxxxxxx.x.xxx.x.x.x.xxx.x.x.x.x.xxx...
+  46:..............................................................o.
+
+# Einzelstücke
+beat|Hände und Füße|Pop-Schlagzeug
+  36:X.X.....X.X.....X.X.....X.X...x.
+  39:....X.......X.......X.......X...
+beat|Zimmerdisco|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.x.
+  38:....X.......X..x....X.......X.......X.......X..x....X.......X.xx
+  46:..X...X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.
+  42:xx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.x
+  56:..........................o..o........................o..o..o.o.
+beat|Zwei links, zwei recht|Hip-Hop-Maschine
+  36:X.........X.....X......x..X.....
+  39:....X.......X.......X.......X...
+  70:..xx..xx..xx..xx..xx..xx..xx..xx
+  46:......o...............o.......o.
+  37:.......x..x....x.......x..x.....
+beat|Kissenschlacht|Roboter-Schlagzeug
+  36:X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X..X..X.X.X.X.X.
+  38:....X.......X.......X.......X.......X.......X.......X...X...XXXX
+  39:....X.......X.......X.......X.......X.......X.......X.......X...
+  42:x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.
+beat|Sprung ins Bett|Disco-Maschine
+  36:X...X...X...X...X...X...X...X...X...X...X...X...X...X...X.......
+  39:....X.......X.......X.......X.x.....X.......X.......X...X.X.XXXX
+  42:..x...x...x...x...x...x...x...x.x.x.x.x.x.x.x.x.xxxxxxxxxxxx....
+  51:x...x...x...x...x...x...x...x...x...x...x...x...................
+beat|Schrank voller Schuhe|Disco-Maschine
+  36:X..xX...X..xX...X..xX...X.x.X...X..xX...X..xX...X..xX..xX.X.X...
+  39:....X..x....X.......X..x....X..x....X..x....X.......X..x....X.XX
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.
+  70:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  64:......x..o............x..o............x..o............x..o..x.o.
+
+# Kleinkram
+perk|Schnipsgruppe|Hip-Hop-Maschine
+  37:....X.......X.......X.......X.x.
+  75:..........x...............x..x..
+perk|Zuckerstreusel|Disco-Maschine
+  70:XxoxxxoxXxoxxxox
+  82:....x.......x...
+perk|Doppelt klatscht mehr|Disco-Maschine
+  39:....X.......X.X.....X..x....X.X.
+perk|Schellen im Ärmel|Pop-Schlagzeug
+  54:x.xxX.xxx.xxX.xxx.xxX.xxx.xxX.oo
+perk|Glasperlen|Disco-Maschine
+  81:X.....x.....x...X.....x...x.....
+  80:..x.x...x.x...x...x.x...x...x.x.
+perk|Bongo im Handtuch|Pop-Schlagzeug
+  60:x..xX...x..xX...x..xX...x.x.X...
+  61:......o.......oo......o.....x.oo
+perk|Kuhglocke mit Schleife|Roboter-Schlagzeug
+  56:X..x..x...x.X...X..x..x...x...x.
+perk|Perlenkette reißt|Disco-Maschine
+  76:X.x.x..x..x...x.x..x....x.......
+  77:.x...x..x...x....x...x......x...
+perk|Stampfer im Flur|Pop-Schlagzeug
+  41:X.X.....X.X.....X.X.....X.X.....
+  39:....X.......X.......X.......X...
+  69:..x...x...x...x...x...x...x...x.
+
+# Füller
+fill|Alle Hände hoch|Disco-Maschine
+  39:X...X...X.X.XXXX
+  36:X...X...X...X...
+fill|Luft holen|Disco-Maschine
+  36:X...............
+  39:............X...
+fill|Klatscher auf Treppe|Disco-Maschine
+  36:X...X...X...X...X...X...........
+  39:x...x...x.x.x.x.xxxxxxxxooooXXXX
+  42:..x...x...x...x.................
+fill|Kugel rollt weg|Roboter-Schlagzeug
+  50:X..x............
+  48:....X..x........
+  45:........X.x.....
+  41:............X.XX
+  36:X...X...X...X...
+fill|Glitzer im Teppich|Disco-Maschine
+  36:X.....X.........
+  70:xxxxxxxxoooooooo
+  39:....X.....X.X.XX
+fill|Stolpern mit Stil|Hip-Hop-Maschine
+  36:X..X..X.........
+  39:...x..x..X..X.X.
+  42:x.xx.xx.xxxx....
+fill|Trommel sagt Bescheid|Pop-Schlagzeug
+  38:x.x.x.xxo.o.ooXX
+  36:X...X...X...X...
+  43:............X.X.
+fill|Schluss mit lustig|Disco-Maschine
+  49:X...............
+  36:X...............
+  39:X...............
+
+# Familie Geleebär: Bass, über C geschrieben
+bass|Geleebär ruhig|Synth-Bass
+  C2-6! .-2 C2-2 .-2 G1-2 .-2
+bass|Geleebär|Synth-Bass
+  C2-3! C2-3 C2-2! .-2 C2-2 E2-2 G2-2
+bass|Geleebär hüpft|Synth-Bass
+  .-2 C2-2! .-2 C2-2! .-2 C2-2! .-2 C2-1! G2-1
+bass|Geleebär Refrain|Synth-Bass
+  C2-2! C3-1 C2-1? .-1 C2-1 C3-2! C2-2! C3-1 C2-1? G2-2 C3-2! C2-2! C3-1 C2-1? .-1 C2-1 C3-2! C2-2! E2-2 G2-2! B2-2 C2-2! C3-1 C2-1? .-1 C2-1 C3-2! C2-2! C3-1 C2-1? G2-2 C3-2! C2-2! C3-1 C2-1? .-1 C2-1 C3-2! D3-2! C3-2 G2-2! E2-2
+
+# Andere Bässe
+bass|Tiefe Schublade|Synth-Bass
+  C2-12! .-4 C2-8! .-2 G1-2 .-2 B1-2
+bass|Barfuß auf Fliesen|E-Bass
+  C2-2! .-1 C2-1? .-2 E2-2 .-2 D2-2 C2-2! .-2
+bass|Taschenlampenbass|Synth-Bass
+  C2-1! .-1 C2-1 C2-1! .-1 C2-1 C2-1! .-1 C2-1 C2-1! .-1 C2-1 E2-1! .-1 G2-1 .-1
+bass|Schnürsenkel offen|Synth-Bass
+  C2-3! .-1 G2-2 .-1 C3-1! .-2 B2-1 G2-1 .-2 E2-2 C2-3! .-1 G2-2 .-1 C3-1! .-2 D3-1 C3-1 G2-2! .-2 C2-3! .-1 G2-2 .-1 C3-1! .-2 B2-1 G2-1 .-2 E2-2 C2-2! D2-1 E2-1 .-1 G2-2! .-1 C3-2! B2-1 G2-1 E2-2 .-2
+bass|Drei zu eins|Synth-Bass
+  C2-3! C2-3 C2-3 C2-3! C2-2 G1-2 C2-3! C2-3 C2-3 E2-3! D2-2 C2-2 C2-3! C2-3 C2-3 C2-3! C2-2 G1-2 C2-3! D2-3 E2-3 G2-3! E2-2 D2-2
+bass|Kaffeemaschine|E-Bass
+  C2-1! C2-1? C2-1 C2-1? C2-1! C2-1? C2-1 C2-1? E2-1! E2-1? E2-1 E2-1? D2-1! D2-1? C2-1 B1-1?
+bass|Rutschsocken|Klavier
+  C2-4! .-2 C2-1? C2-1 E2-4! .-2 D2-2 C2-4! .-2 C2-1? C2-1 G2-4! E2-2 .-2
+bass|Bass geht nach Hause|Synth-Bass
+  C2-2! .-2 G2-2 .-2 C2-6! .-2
+
+# Familie Zuckerwatte: breite Synthflächen und Anschläge
+akkorde|Zuckerwatte Fläche|Himmelschor
+  C4+G4+C5+E5-16? C4+E4+G4+C5-16? C4+E4+G4+B4-16? C4+E4+G4+C5-14? .-2
+akkorde|Zuckerwatte|Synth-Bläser
+  E4+G4-3 E4+G4-3 G4+C5-2 .-2 E4+G4-2? G4+C5-2 .-2
+akkorde|Zuckerwatte Refrain|Synth-Bläser
+  C4+G4-3! E4+C5-3 G4+C5-2! E4+G4-2? C4+G4-2 E4+C5-4! C4+G4-3! E4+C5-3 G4+C5-2! E4+G4-2? G4+D5-2 G4+C5-4! C4+G4-3! E4+C5-3 G4+C5-2! E4+G4-2? C4+G4-2 E4+C5-4! G4+C5-3! G4+D5-3 G4+E5-2! .-2 G4+D5-2 G4+C5-2! .-2
+akkorde|Pumpende Wolke|Synth-Bläser
+  .-1 C4+G4+C5-3 .-1 C4+G4+C5-3 .-1 C4+G4+C5-3 .-1 C4+G4+C5-3
+
+# Zupfer
+akkorde|Zahnspange|Gezupfte Geigen
+  C4-1! .-1 G4-1 C5-1? .-1 G4-1 E4-1! .-1 C5-1 .-1 G4-1! E4-1? .-1 G4-1 C5-1! .-1
+akkorde|Kettenkarussell|Kristallhöhle
+  C5-1! G4-1? E4-1 C5-1! G4-1? E4-1 C5-1! G4-1? E5-1! C5-1? G4-1 E5-1! C5-1? G4-1 E5-1! C5-1?
+akkorde|Hopsende Harfe|Harfe
+  C3-2! G3-1 C4-1 E4-2! .-1 G4-1 .-1 C5-1! G4-1 E4-1 C4-2 G3-2? C3-2! G3-1 C4-1 E4-2! .-1 G4-1 .-1 D5-1! C5-1 G4-1 E4-2 C4-2? C3-2! G3-1 C4-1 E4-2! .-1 G4-1 .-1 E5-1! C5-1 G4-1 E4-2 C4-2? C3-1! G3-1 C4-1 E4-1 G4-1! C5-1 E5-1 G5-1 E5-2! C5-2 G4-4?
+akkorde|Gitarre im Pyjama|Gitarre
+  C3-1! .-1 G3-1 E4-1 .-1 C4-1 G4-1! .-1 C3-1 G3-1? E4-1 .-1 C4-1! G3-1? E4-1 .-1
+akkorde|Kleingeld klimpert|Glockenspiel
+  .-2 C5-1! .-2 E5-1 .-2 G5-1! .-2 E5-1 .-1 D5-1? C5-1 .-1 .-2 C5-1! .-2 E5-1 .-2 G5-1! .-2 C6-1! .-1 G5-1? E5-1 .-1
+
+# Tasten und Saiten
+akkorde|Klavier mit Lipgloss|Flügel
+  C3+C4+E4+G4-3! C4+E4+G4-3 E4+G4+C5-4! C3+E4+G4-2 C4+E4+G4-4?
+akkorde|Klavier im Kopfstand|Klavier
+  G4+C5+E5-2! C4-1? G4+C5-1 E4-2 G4+C5+E5-2! C4-1? G4-1 G4+C5+E5-2! E4+G4-2 C4-2? G4+C5+E5-2! C4-1? G4+C5-1 E4-2 G4+C5+E5-2! C4-1? G4-1 G4+C5+D5-2! E4+G4-2 C4-2? G4+C5+E5-2! C4-1? G4+C5-1 E4-2 G4+C5+E5-2! C4-1? G4-1 G4+C5+E5-2! E4+G4-2 C4-2? C5+E5+G5-3! G4+C5+E5-3 E4+G4+C5-2! .-2 G4+C5+E5-4! .-2
+akkorde|Geigen auf Zehen|Streichorchester
+  .-4 C5+E5+G5-1! .-1 C5+E5+G5-1? .-3 G4+C5+E5-1! .-1 G4+C5+E5-1 .-3 .-4 C5+E5+G5-1! .-1 C5+E5+G5-1? .-1 G4+C5+E5-4? C5+E5+G5-2! .-2 .-4 C5+E5+G5-1! .-1 C5+E5+G5-1? .-3 G4+C5+E5-1! .-1 G4+C5+E5-1 .-3 G4+C5-4? C5+E5-4? E5+G5-4 C5+E5+G5-2! .-2
+akkorde|Samtiger Dienstag|80er E-Piano
+  C3+G3+E4+B4-6 .-2 E4+G4+B4-2? .-1 D4+G4+B4-1 .-4 C3+G3+E4+B4-6 .-2 E4+G4+D5-2? .-2 E4+G4+C5-3? .-1 C3+G3+E4+B4-6 .-2 E4+G4+B4-2? .-1 D4+G4+B4-1 .-4 C3+G3+E4+C5-4 E4+G4+D5-4 E4+G4+B4-6? .-2
+akkorde|Vorhang zu|Flügel
+  C3+G3+C4+E4+G4-14! .-2
+
+# Melodien über C G Am F. Paar: Kaugummi Frage / Antwort. Refrain samt zweiter Stimme
+melodie|Kaugummi Frage|Kristallhöhle
+  E5-2! E5-1 G5-3 E5-2 D5-2 C5-2 .-4 D5-2! D5-1 G5-3 D5-2 E5-2 D5-2 .-4
+melodie|Kaugummi Antwort|Kristallhöhle
+  E5-2! E5-1 A5-3 G5-2 E5-2 C5-2 .-4 C5-2! C5-1 D5-3 C5-2 A4-4! .-4
+melodie|Kaugummi Refrain|Synth-Bläser
+  G5-3! G5-3 E5-2 G5-2 A5-2 G5-4! D5-3! D5-3 E5-2 G5-4! .-4 A5-3! A5-3 G5-2 E5-2 G5-2 A5-4! C6-3! A5-3 G5-2 A5-6! .-2
+melodie|Kaugummi zu zweit|Chor
+  E5-3! E5-3 C5-2 E5-2 E5-2 E5-4! G4-3! G4-3 B4-2 D5-4! .-4 E5-3! E5-3 E5-2 C5-2 E5-2 E5-4! A5-3! F5-3 C5-2 F5-6! .-2
+
+# Paar: Wimpernschlag links / rechts
+melodie|Wimpernschlag links|Glockenspiel
+  .-2 G5-1! .-1 E5-1 .-1 C6-2! .-2 G5-1 E5-1 G5-2 .-2 .-2 G5-1! .-1 D5-1 .-1 D6-2! .-2 G5-1 D5-1 E5-2 .-2
+melodie|Wimpernschlag rechts|Glockenspiel
+  .-2 A5-1! .-1 E5-1 .-1 C6-2! .-2 A5-1 E5-1 A5-2 .-2 .-2 A5-1! .-1 C6-1 .-1 D6-2! .-2 C6-4! .-2
+
+# Zum Mitsingen und Angeben
+melodie|Alle nochmal|Chor
+  C5-2! C5-2 D5-2 E5-4! .-6 D5-2! D5-2 E5-2 D5-4! .-6 E5-2! E5-2 G5-2 A5-4! .-6 G5-2! E5-2 D5-2 C5-6! .-4
+melodie|Drei Töne Angeberei|Synth-Bläser
+  G5-1! A5-1 C6-4! .-2 G5-1 A5-1 E5-4! .-2 G5-1! A5-1 D6-4! .-2 C6-1 A5-1 G5-4! .-2 G5-1! A5-1 E6-4! .-2 D6-1 C6-1 A5-4! .-2 C6-1! D6-1 C6-2! A5-2 .-2 G5-1 A5-1 C6-4! .-2
+melodie|Erste Reihe|Weltraum
+  C6-4! G5-2 E5-2 .-2 G5-2 A5-2 C6-2 D6-4! C6-2 G5-6! .-4 E6-4! D6-2 C6-2 .-2 A5-2 C6-2 D6-2 C6-2! D6-2 C6-2 A5-6! .-4
+
+# Einzelstücke
+melodie|Fensterplatz|Flügel
+  E5-4 G5-4! .-2 E5-2 D5-2 C5-2 D5-6! E5-2 G4-4 .-4 C5-4 E5-4! .-2 C5-2 D5-2 E5-2 C5-6! A4-2 A4-4? .-4
+melodie|Kichererbse|Kalimba
+  C5-1! E5-1 .-1 G5-1 .-1 E5-1 A5-1! .-1 G5-1 E5-1 .-1 D5-1 C5-2 .-2 D5-1! E5-1 .-1 G5-1 .-1 D5-1 A5-1! .-1 G5-1 D5-1 .-1 E5-1 D5-2 .-2
+melodie|Luftballon ohne Leine|Querflöte
+  .-4 E5-2? G5-2? C6-6? G5-2? D6-6? C6-2? G5-4? .-4 .-4 E5-2? A5-2? C6-6? E6-2? D6-2? C6-2? A5-8? .-4
+melodie|Geheimes Tagebuch|80er E-Piano
+  E4-3 G4-3 C5-2! .-2 G4-2 E4-4? D4-3 G4-3 D5-2! .-2 B4-2? G4-4 E4-3 A4-3 C5-2! .-2 A4-2 E4-4? C4-3 A4-3 C5-2! .-2 A4-6
+melodie|Zuckerschock|Videospiel
+  G5-1! E5-1 G5-1 C6-1! .-1 G5-1 E5-1 G5-1 A5-1! E5-1 A5-1 C6-1! .-1 A5-1 G5-2 G5-1! D5-1 G5-1 D6-1! .-1 G5-1 D5-1 G5-1 C6-1! A5-1 G5-1 E5-1 D5-2! .-2 A5-1! E5-1 A5-1 C6-1! .-1 A5-1 E5-1 A5-1 E6-1! C6-1 A5-1 G5-1 .-1 A5-1 C6-2 A5-1! C5-1 A5-1 D6-1! .-1 C6-1 A5-1 G5-1 A5-1! G5-1 E5-1 D5-1 C5-2! .-2
+melodie|Taxi nach Hause|Saxophon
+  G4-2 A4-2 C5-4! .-2 E5-4! D5-2 D5-2 C5-2 D5-6! .-6 A4-2 C5-2 E5-4! .-2 G5-4! E5-2 D5-1 E5-1 D5-2 C5-2 A4-6! .-4
+melodie|Letztes Selfie|Kristallhöhle
+  E5-2! G5-2 C6-4! G5-2 C6-6!
+
+effekt|Glitzer nimmt Anlauf|glitzeranlauf.wav
+effekt|Zerhacktes Oh-ah|silben-eins.wav|4
+effekt|Zerhacktes Ju-hi|silben-zwei.wav|4
+effekt|Zerhackter Chor|silben-drei.wav|4
+effekt|Kleines Uuh|uh.wav
+effekt|Aah läuft hinterher|aah-echo.wav
+effekt|Eh, eh, eh, Moment|stotter-eh.wav|4
+effekt|Stimme auf Leiter|stimme-hoch.wav
+effekt|Einatmen, falsch rum|stimme-rueck.wav
+effekt|Puderzucker|puderzucker.wav
+effekt|Funkenflug|funkenflug.wav
+effekt|Turnhalle klatscht|saalklatscher.wav
+effekt|Haarspray, zu viel|spruehdose.wav
+effekt|Wumms mit Watte|wattewumms.wav
+effekt|Schulterpolster-Akkord|superstich.wav
+effekt|Rolltreppe abwärts|talfahrt.wav
+
+# aufbau: 1|Samtiger Dienstag|8; 1|Fensterplatz|4; 1|Kleines Uuh|1; 3|Schnipsgruppe|6; 4|Glitzer nimmt Anlauf|1; 5|Konfetti leise|3; 5|Geleebär ruhig|4; 5|Kaugummi Frage|2; 7|Kaugummi Antwort|2; 8|Luft holen|1; 9|Turnschuh|6; 9|Barfuß auf Fliesen|8; 9|Klavier mit Lipgloss|8; 9|Kichererbse|4; 9|Zuckerstreusel|6; 13|Zahnspange|4; 13|Wimpernschlag links|2; 15|Wimpernschlag rechts|2; 15|Klatscher auf Treppe|2; 16|Stimme auf Leiter|1; 17|Konfetti Refrain|7; 17|Geleebär Refrain|8; 17|Zuckerwatte Refrain|8; 17|Kaugummi Refrain|8; 17|Wumms mit Watte|1; 21|Kettenkarussell|4; 20|Zerhacktes Oh-ah|1; 24|Alle Hände hoch|1; 24|Rolltreppe abwärts|1; 25|Badezimmerspiegel|4; 25|Tiefe Schublade|6; 25|Zuckerwatte Fläche|8; 25|Alle nochmal|8; 28|Zerhacktes Ju-hi|1; 29|Hände und Füße|2; 31|Klatscher auf Treppe|2; 31|Taschenlampenbass|2; 32|Glitzer nimmt Anlauf|1; 33|Konfetti Refrain|7; 33|Geleebär Refrain|8; 33|Zuckerwatte Refrain|8; 33|Kaugummi Refrain|8; 33|Kaugummi zu zweit|8; 33|Kettenkarussell|8; 33|Schellen im Ärmel|7; 33|Wumms mit Watte|1; 36|Zerhacktes Oh-ah|1; 40|Kugel rollt weg|1; 41|Schluss mit lustig|1; 41|Bass geht nach Hause|1; 41|Vorhang zu|1; 41|Letztes Selfie|1; 41|Puderzucker|1

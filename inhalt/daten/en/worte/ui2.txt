@@ -1,0 +1,546 @@
+# Studio, Klangwerkstatt und Looper
+# --- Knöpfe und kurze Wörter ---
+Abspielen	Play
+Anhalten	Stop
+Anhören	Listen
+Stopp	Stop
+Fertig	Done
+Lädt	Loading
+Speichern	Save
+Öffnen	Open
+Neu	New
+Leeren	Clear
+Suchen	Search
+Alles	Everything
+Zurück	Back
+Zurückholen	Bring it back
+Bearbeiten	Edit
+Zeigen	Show
+Behalten	Keep
+Nochmal	Again
+Noch einmal	Once more
+Nein	No
+An	On
+Aus	Off
+Laut	Volume
+Hall	Reverb
+Echo	Echo
+Schweben	Float
+Taucher	Diver
+Stumm	Muted
+Solo	Solo
+Takt	Bar
+Takte	bars
+Takte lang	bars long
+1 Takt	1 bar
+Spur	Track
+Spur {0}	Track {0}
+Tempo {0}	Tempo {0}
+Tiefer	Lower
+Höher	Higher
+Gleich	Get ready
+Aufnehmen	Record
+Einspielen	Play it yourself
+Metronom	Metronome
+Melodie	Melody
+Töne	Notes
+Tonleiter	Scale
+Beispiele	Examples
+{0} %	{0}%
+# --- Kopfzeile und Fußleiste vom Studio ---
+Geht auch mit der Leertaste	The space bar works too
+Zum Anfang	To the start
+Rückgängig	Undo
+Wiederherstellen	Redo
+Mehr vom Song sehen	See more of the song
+Näher ran	Closer
+Neuer, leerer Song	New, empty song
+Als Musikdatei	Export audio
+Als Musikdatei speichern, zum Anhören und Verschicken	Save as an audio file, to listen to or send to someone
+Drück auf Abspielen. Dann schieb die Bausteine herum.	Press Play. Then push the blocks around.
+Der Song läuft im Kreis	The song goes round in a loop
+Der Song hört am Ende auf	The song stops at the end
+Takt {0} von {1}	Bar {0} of {1}
+# --- Stimmung ---
+Eigene Harmonie	My harmony
+Die Stimmung legt die Akkorde fest. Alle fertigen Bausteine richten sich danach.	The mood sets the chords. All the ready-made blocks follow it.
+Welche Stimmung?	Which mood?
+Bass, Akkorde und Melodien aus dem Kasten spielen dann diese Akkorde. Einzelne Takte änderst du mit einem Klick auf den Akkord über den Spuren.	Bass, chords and melodies from the box will then play these chords. To change a single bar, click its chord above the tracks.
+Mehr zu diesem Takt	More for this bar
+Sonnig	Sunny
+Nachdenklich	Thoughtful
+Fröhlich	Cheerful
+Heimweh	Homesick
+Feierlich	Stately
+Geheimnisvoll	Mysterious
+# --- Der gewählte Baustein ---
+Verdoppeln (Strg+D)	Duplicate (Ctrl+D)
+Töne ändern	Edit notes
+Löschen (Entf)	Delete (Del)
+Hier ist kein Platz mehr für eine Kopie.	There’s no room here for a copy.
+Dieser Baustein ist zu lang für das Raster.	This block is too long for the grid.
+Auf den Spuren ist kein Platz mehr.	There’s no room left on the tracks.
+# --- Selber machen ---
+Bausteine	Blocks
+Selber machen	Make my own
+Klatschen, singen, Quatsch reden: Die Klangwerkstatt macht ein Instrument daraus	Clap, sing, talk nonsense: the sound workshop turns it into an instrument
+Spiel am Keyboard, das Studio rückt es in den Takt	Play on the keyboard and the studio nudges it into time
+Beat bauen	Build a beat
+Schlagzeug zum Antippen	Drums to tap in
+Melodie tippen	Tap a melody
+Töne ins Raster setzen	Put notes into the grid
+Meine Klänge	My sounds
+Auf die Tasten legen	Put it on the keys
+In der Klangwerkstatt ändern	Change it in the sound workshop
+In acht Schnipsel schneiden	Cut into eight slices
+In den Papierkorb	Move to the Recycle Bin
+{0} liegt auf den Tasten. Spiel los!	{0} is on the keys. Off you go!
+Dateien holen	Get files
+Meine Bausteine	My blocks
+Aus dem Looper	From the looper
+Alle zusammen übernehmen	Take them all
+Nimm im Looper etwas auf, dann liegt hier jede Spur als Baustein.	Record something in the looper, and each track turns up here as a block.
+Der Song ist schon voll.	The song is already full.
+Dein Loop liegt jetzt im Song.	Your loop is in the song now.
+# --- Regler einer Spur ---
+Zurück zu den Bausteinen	Back to the blocks
+Instrument aussuchen	Choose instrument
+Anderes Instrument für die ganze Spur	Another instrument for the whole track
+Wie laut die Spur ist	How loud the track is
+Wie in einer großen Kirche	Like being in a big church
+Jeder Ton kommt ein paar Mal wieder	Every note comes back a few times
+Klingt breit und verträumt	Sounds wide and dreamy
+Als wäre die Spur unter Wasser	As if the track were under water
+Nur diese Spur hören	Hear only this track
+Spur weg	Remove track
+Welches Schlagzeug?	Which drum kit?
+Welches Instrument?	Which instrument?
+Wie im Baustein	As in the block
+# --- Selbst einspielen ---
+Es zählt vier Schläge vor. Aufgenommen wird ab der Stelle, an der der Strich steht. Der Song spielt dazu.	It counts you in for four beats. Recording starts where the line is, and the song plays along.
+Da war kein Ton. Versuch es gleich noch einmal.	There wasn’t a single note. Do have another go.
+Im Kasten. {0} Ton, sauber im Takt.	Got it. {0} note, neatly in time.
+Im Kasten. {0} Töne, sauber im Takt.	Got it. {0} notes, neatly in time.
+# --- Raster ---
+Becken	Cymbal
+Hi-Hat offen	Hi-hat open
+Hi-Hat zu	Hi-hat closed
+Klatschen	Clap
+Tom hoch	High tom
+Tom tief	Low tom
+Snare	Snare
+Bassdrum	Bass drum
+Bassdrum 2	Bass drum 2
+Rand	Rim
+Tom ganz tief	Lowest tom
+Hi-Hat Fuß	Pedal hi-hat
+Tom Mitte	Mid tom
+Tom Mitte 2	Mid tom 2
+Tom ganz hoch	Highest tom
+Ride	Ride
+Schellen	Tambourine
+Kuhglocke	Cowbell
+Conga hoch	High conga
+Conga tief	Low conga
+Rassel	Shaker
+Holz hoch	High wood
+Holz tief	Low wood
+Trommel {0}	Drum {0}
+Schnipsel {0}	Slice {0}
+Mein Beat	My beat
+Meine Melodie	My melody
+Meine Antwort	My answer
+In den Song	Into the song
+Alle {0} ändern	Change all {0}
+Erst Schläge antippen	Tap some beats first
+Erst Töne antippen	Tap some notes first
+# --- Eigene Klänge ---
+Musik und Klänge	Music and sounds
+Welche Dateien?	Which files?
+Acht Schnipsel, ab dem mittleren C auf den weißen Tasten.	Eight slices, on the white keys from middle C upwards.
+{0} steckt noch in diesem Song. Nimm ihn da erst raus.	{0} is still in this song. Take it out first.
+{0} liegt im Papierkorb von Windows.	{0} is in the Windows Recycle Bin.
+Das Löschen ging nicht.	That couldn’t be deleted.
+{0} (Schnipsel)	{0} (slices)
+{0} zerschnippelt	{0}, sliced
+{0} (meins)	{0} (mine)
+Loop: {0}	Loop: {0}
+Loop: Beat {0}	Loop: {0} beat
+Klang	Sound
+Klang§name	Sound
+# --- Neu, Speichern, Öffnen ---
+Mein Song	My song
+Nicht gespeichert	Not saved
+Moin, Studio	Moin, studio
+Neuer Song. Der alte ist noch da:	New song. The old one is still here:
+Wie heißt dein Song?	What’s your song called?
+Leg erst einen Baustein auf eine Spur.	Put a block on a track first.
+Gespeichert als {0}.	Saved as {0}.
+Speichern ging nicht. {0}	Couldn’t save. {0}
+Der Song ließ sich nicht öffnen. {0}	The song wouldn’t open. {0}
+Die Datei ist beschädigt.	The file is damaged.
+Deine Songs	Your songs
+Hier ist noch nichts. Speicher einen Song, dann findest du ihn hier wieder.	Nothing here yet. Save a song and this is where you’ll find it.
+Beispielsong	Example song
+Zum Anhören, Auseinandernehmen und Umbauen.	To listen to, take apart and rebuild.
+Wie soll die Musikdatei heißen?	What should the audio file be called?
+Musikdatei machen	Make audio file
+Einen Moment, dein Song wird gerechnet.	One moment, your song is being put together.
+Das ging nicht. {0}	That didn’t work. {0}
+{0} ist fertig.	{0} is ready.
+# --- Pakete und Suche ---
+Beats	Beats
+Percussion	Percussion
+Füller	Fills
+Bass	Bass
+Akkorde	Chords
+Melodien	Melodies
+Effekte	Effects
+Nichts gefunden.\nVersuch es kürzer.	Nothing found.\nTry something shorter.
+Passt zu {0}	Goes with {0}
+Lieblinge	Favourites
+Zuletzt benutzt	Recently used
+Noch keine Lieblinge.\nTipp bei einem Baustein auf den Stern.	No favourites yet.\nTap the star on a block.
+Zieh Klänge von deinem\nComputer hierher.	Drag sounds from your\ncomputer over here.
+Der Ordner ist leer.	The folder is empty.
+Davon hat dieses Paket keine.	This pack has none of those.
+Wieder klein	Small again
+Großer Kasten mit allem	Big box with everything
+Überrasch mich	Surprise me
+Überrasch mich: baut aus diesem Paket einen ganzen Song	Surprise me: builds a whole song from this pack
+Anderer Stil	Change style
+Gleicher Song, anderer Stil	Same song, different style
+Musik und Klänge vom Computer holen. Du kannst sie auch einfach hierher ziehen.	Get music and sounds from the computer. You can also just drag them here.
+Anderes Paket aussuchen	Choose another pack
+Von deinem Computer	From your computer
+Mit Stern markiert	Marked with a star
+Alle Pakete	All packs
+{0} Bausteine	{0} blocks
+Dein Ordner	Your folder
+Zum Tanzen	For dancing
+Dicke Bässe	Big bass
+Pop und Band	Pop and bands
+Sonne§pakete	Sunshine
+Ruhig und groß	Calm and grand
+Küste und Quatsch	Coast and nonsense
+Knaller für zwischendurch	Bangers for odd moments
+Klein und fein, von Anfang an dabei	Small but mighty, here from the start
+Leg erst ein paar fertige Bausteine in den Song.	Put a few ready-made blocks into the song first.
+Welcher Stil soll es sein?	Which style would you like?
+Such dir ein Paket aus	Choose a pack
+Dein Song behält seinen Aufbau, die Bausteine kommen aus dem neuen Paket. Mit Rückgängig ist alles wieder da.	Your song keeps its shape; the blocks come from the new pack. Undo brings everything back.
+Alles in einem Paket passt zusammen. Mischen geht trotzdem.	Everything in a pack goes together. Mixing is fine too.
+Jetzt klingt er nach {0}.	Now it sounds like {0}.
+Bitte sehr, ein Song.	There you are, one song.
+Frisch gewürfelt.	Freshly rolled.
+Der ist neu. Jetzt du.	Brand new. Over to you.
+Alten zurück	Back to the old one
+Dieser Klang ist weg.	This sound has gone.
+Kein Liebling mehr	Remove from favourites
+Liebling	Add to favourites
+Zum Paket {0}	Go to {0}
+Als Loop im Tempo laufen? So viele Takte:	Loop it in time? This many bars:
+Klingt nach {0} Takt.	Sounds like {0} bar.
+Klingt nach {0} Takten.	Sounds like {0} bars.
+Er läuft jetzt so, wie er ist.	It now plays just as it is.
+Er läuft jetzt mit: {0} Takt im Tempo vom Song.	It now plays along: {0} bar at the song’s tempo.
+Er läuft jetzt mit: {0} Takte im Tempo vom Song.	It now plays along: {0} bars at the song’s tempo.
+Hinten an den Song hängen	Add to the end of the song
+Zieh einen Baustein hierher	Drag a block here
+Verläufe ausblenden	Hide volume curves
+Lautstärkeverläufe zeichnen	Draw volume curves
+Klick in eine Spur und zieh den Punkt nach unten: Da wird es leiser.	Click in a track and drag the dot down: that’s where it gets quieter.
+# --- Dateien vom Computer ---
+Lass los, dann gehört es dir	Let go and it’s yours
+WAV, MP3, M4A und WMA, einzeln oder als ganzer Ordner	WAV, MP3, M4A and WMA, one by one or as a whole folder
+Einen Moment, ich hole noch die vorigen.	One moment, I’m still fetching the last lot.
+Ich hole deine Klänge.	Fetching your sounds.
+Das hat nicht geklappt	That didn’t work out
+Ein Klang ist da	One sound has arrived
+{0} Klänge sind da	{0} sounds have arrived
+Die hier mussten draußen bleiben:	These had to stay outside:
+und {0} weitere	and {0} more
+{0} sind da. {1}	Arrived: {0}. {1}
+{0} ist da und läuft im Takt mit.	{0} is here and keeps time.
+{0} ist da.	{0} is here.
+{0} Klänge sind da, {1} davon laufen im Takt mit.	{0} sounds have arrived, {1} of them keeping time.
+{0} Klänge sind da.	{0} sounds have arrived.
+Der Klang „{0}“ fehlt und bleibt stumm. Leg ihn wieder in „{1}“.	The sound “{0}” is missing and stays silent. Put it back into “{1}”.
+{0} Klänge fehlen und bleiben stumm: {1} und andere.	{0} sounds are missing and stay silent: {1} and others.
+{0} Klänge fehlen und bleiben stumm: {1}.	{0} sounds are missing and stay silent: {1}.
+{0}: In dem Ordner sind keine Klänge.	{0}: there are no sounds in that folder.
+{0}: Der Ordner lässt sich nicht lesen.	{0}: that folder can’t be read.
+Es waren mehr als {0} Dateien, der Rest blieb draußen.	There were more than {0} files. The rest had to stay outside.
+Das ist keine Klangdatei. WAV, MP3, M4A und WMA gehen.	That isn’t a sound file. WAV, MP3, M4A and WMA all work.
+Die Datei ist weg.	The file has gone.
+Darin ist nichts zu hören.	There’s nothing to hear in it.
+Windows lässt mich da nicht ran.	Windows won’t let me near it.
+Die Datei ist zu groß.	The file is too big.
+Das ist keine WAV-Datei.	That isn’t a WAV file.
+Diese Sorte WAV-Datei kann ich nicht lesen.	I can’t read this kind of WAV file.
+In der Datei ist kein Ton.	There’s no sound in the file.
+Die Datei ist riesig. Bis {0} Sekunden Musik passen rein.	The file is enormous. Up to {0} seconds of music will fit.
+Die Datei ist leer.	The file is empty.
+Der Klang ist {0} Sekunden lang. Bis {1} Sekunden passen rein.	The sound is {0} seconds long. Up to {1} seconds will fit.
+Der Klang ist {0} Minuten lang. Bis {1} Sekunden passen rein.	The sound is {0} minutes long. Up to {1} seconds will fit.
+Der Klang ist zu lang. Bis {0} Sekunden passen rein.	The sound is too long. Up to {0} seconds will fit.
+Dieses Windows kann solche Dateien nicht lesen. Eine WAV-Datei geht immer.	This version of Windows can’t read such files. A WAV file always works.
+Das dauert zu lange.	That’s taking too long.
+Die Datei ist kaputt oder keine Musik.	The file is broken or isn’t music.
+Diese Sorte kennt Windows nicht. Eine WAV-Datei geht immer.	Windows doesn’t know this kind. A WAV file always works.
+Die Datei ist kaputt.	The file is broken.
+# --- Mikrofon ---
+Mikrofon {0}	Microphone {0}
+Im Selbsttest bleibt das Mikrofon aus.	The microphone stays off during the self-test.
+Ich finde kein Mikrofon. Steck eins an oder nimm ein Headset.	I can’t find a microphone. Plug one in or use a headset.
+Das Mikrofon wird gerade von einem anderen Programm benutzt.	Another program is using the microphone at the moment.
+Das Mikrofon lässt sich nicht einschalten. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	The microphone won’t switch on. Check in the Windows settings under Privacy, Microphone, that it’s allowed.
+Das Mikrofon antwortet nicht.	The microphone isn’t answering.
+# --- Klangwerkstatt ---
+Klangwerkstatt	Sound workshop
+Mein Klang	My sound
+Der Klang ließ sich nicht öffnen. {0}	The sound wouldn’t open. {0}
+Aufhübschen	Spruce up
+Nimmt Rauschen, Brummen und Rumpeln weg und macht alles gleichmäßig laut	Takes out hiss, hum and rumble and evens out the volume
+Mikrofon von Windows	Windows microphone
+Klick nimmt das nächste Mikrofon	Click for the next microphone
+Mit einem anderen Namen wird es ein zweiter Klang	With another name it becomes a second sound
+Kommt zu „Meine Klänge“ und auf die Tasten	Goes to “My sounds” and onto the keys
+Behalten und gleich als Baustein in den Song legen	Keep it and put it straight into the song as a block
+Deine Aufnahmen bleiben auf diesem Computer, im Ordner „{0}“. Das Original heben wir immer auf.	Your recordings stay on this computer, in the folder “{0}”. We always keep the original.
+Drück auf „Aufnehmen“ und sag, sing oder klopf etwas. Bis zu {0} Sekunden.	Press “Record” and say, sing or tap something. Up to {0} seconds.
+Nachher	After
+Vorher	Before
+Klick auf eine Kachel, du hörst es sofort. Bis zu drei passen übereinander.	Click a tile and hear it straight away. You can stack up to three.
+Links natürlich, rechts Roboter-Pop	Natural on the left, robot pop on the right
+Wie viel davon	How much of it
+Höchstens drei auf einmal, darum ist „{0}“ jetzt raus.	Three at most, so “{0}” is out now.
+Aufgehübscht: Rauschen gemindert, gleichmäßig laut, Stille weg. Such dir einen Effekt aus.	Spruced up: less hiss, even volume, silence trimmed. Now choose an effect.
+Unverändert, nur die Stille vorn und hinten ist weg.	Unchanged. Only the silence at either end has gone.
+Das war sehr kurz. Lass die Aufnahme ein bisschen länger laufen.	That was very short. Let the recording run a little longer.
+Es kam gar nichts an. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	Nothing came through at all. Check in the Windows settings under Privacy, Microphone, that it’s allowed.
+Das war zu leise. Geh näher ans Mikrofon und versuch es noch einmal.	That was too quiet. Move closer to the microphone and try again.
+Ich höre zu. Kurz still sein am Anfang hilft gegen das Rauschen.	I’m listening. A quiet moment at the start helps against hiss.
+Das ist zu laut. Geh etwas weiter weg vom Mikrofon.	That’s too loud. Move back from the microphone a little.
+Ich höre dich kaum. Geh näher ans Mikrofon.	I can hardly hear you. Move closer to the microphone.
+Gut so. Drück auf „Fertig“, wenn du so weit bist.	Just right. Press “Done” when you’re ready.
+Einen Moment, ich räume den Klang auf.	One moment, I’m tidying up the sound.
+Einen Moment, ich rechne noch.	One moment, I’m still working on it.
+{0} liegt im Song und auf den Tasten.	{0} is in the song and on the keys.
+{0} liegt jetzt auf den Tasten und im Kasten.	{0} is now on the keys and in the box.
+Das war sehr laut und hat ein bisschen gekratzt. Geh beim nächsten Mal etwas weiter weg.	That was very loud and crackled a little. Stand a bit further back next time.
+Das war sehr leise. Ich habe es lauter gemacht, näher am Mikrofon klingt es noch besser.	That was very quiet. I’ve turned it up, but closer to the microphone sounds better still.
+Hier rauscht es ziemlich. An einem ruhigeren Platz klingt es klarer.	There’s quite a bit of hiss here. A quieter spot will sound clearer.
+Ein Brummen habe ich gleich mit weggenommen.	There was a hum. I’ve taken it out while I was at it.
+Rückwärts	Backwards
+Von hinten nach vorn	From back to front
+Quietschstimme	Squeaky voice
+Klein, hoch und aufgedreht	Small, high and wound up
+Riesenstimme	Giant voice
+Tief wie aus einem großen Bauch	Deep, as if from a very big tummy
+Möwe	Seagull
+Jede Silbe wird ein Kreischen. Onno ist beeindruckt	Every syllable becomes a squawk. Onno is impressed
+Sing mir das nach	Sing it back
+Sprich einen Satz, das Studio singt ihn	Say a sentence and the studio sings it
+Autotune	Autotune
+Zieht jeden Ton auf die Tonleiter. Ganz rechts klingt es nach Roboter-Pop	Pulls every note onto the scale. All the way right sounds like robot pop
+Chor	Choir
+Zwei Stimmen singen passend mit	Two voices sing along in harmony
+Roboter	Robot
+Alles auf einem Ton	All on one note
+Flüstern	Whisper
+Nur noch Luft	Nothing but air
+Stottern	Stutter
+Hakt im Takt vom Song	Sticks in time with the song
+Kaputt	Broken
+Wie ein überforderter Lautsprecher	Like a loudspeaker out of its depth
+Telefon	Telephone
+Dünn und nah	Thin and close
+Altes Radio	Old radio
+Mit Knistern und Leiern	With crackle and wobble
+Unterwasser	Underwater
+Dumpf, mit Blasen	Muffled, with bubbles
+Schwebend	Floating
+Weich und weit weg	Soft and far away
+Ruft im Takt vom Song zurück	Calls back in time with the song
+Leuchtturm	Lighthouse
+Hall wie im Treppenhaus vom Leuchtturm	Echoes like a lighthouse stairwell
+Ohne alles	Plain
+Alle Effekte wieder weg	All effects off again
+Welle	Wave
+Hüpfer	Hop
+Treppe	Stairs
+Seemann	Sailor
+# --- Tonart, „Passt immer“, Frage und Antwort ---
+Immer schön	Always lovely
+Fünftonleiter	Five-note scale
+Nur fünf Töne, und keiner stört.	Only five notes, and none of them gets in the way.
+Alle passenden	All that fit
+Alle Töne, die zum Song gehören.	All the notes that belong to the song.
+Blues	Blues
+Bluesleiter	Blues scale
+Die blaue Taste ist die Blue Note. Spiel sie kurz und geh gleich weiter.	The blue key is the blue note. Play it briefly and move straight on.
+harmonisch Moll	Harmonic minor
+Ein Ton ist anders als sonst. Das klingt nach Wüste und Nebel.	One note is different. It sounds of deserts and mist.
+{0}-Moll, harmonisch	{0} harmonic minor
+{0}-Pentatonik	{0} pentatonic
+{0}-Bluesleiter	{0} blues scale
+{0}-Dur	{0} major
+{0}-Moll	{0} minor
+{0}, keine Vorzeichen	{0}, no sharps or flats
+{0}, ein b	{0}, one flat
+{0}, ein Kreuz	{0}, one sharp
+{0}, {1} b	{0}, {1} flats
+{0}, {1} Kreuze	{0}, {1} sharps
+zwei	two
+drei	three
+vier	four
+fünf	five
+sechs	six
+So wie immer	Same as always
+Ein kleines bisschen höher	A tiny bit higher
+Etwas höher	A little higher
+Viel höher	A lot higher
+Ein kleines bisschen tiefer	A tiny bit lower
+Etwas tiefer	A little lower
+Viel tiefer	A lot lower
+höher	higher
+tiefer	lower
+Wenn du magst: alles höher oder tiefer	If you like: everything higher or lower
+Der ganze Song rutscht mit. Praktisch, wenn du dazu singst.	The whole song shifts along. Handy if you’re singing to it.
+Erst die Aufnahme fertig machen.	Finish the recording first.
+Passt immer	Always in key
+Spiel zum Song mit. Die passenden Tasten leuchten, und falsche Töne gibt es nicht.	Play along with the song. The keys that fit light up, and there are no wrong notes.
+Zurück zu den Bausteinen, die Tasten leuchten weiter	Back to the blocks, the keys stay lit
+Tasten wieder ganz normal	Keys back to normal
+{0} hat keine Tonleiter. Hier passt sowieso alles.	{0}: no scale here, so everything fits.
+Falsche Töne rutschen	Nudge wrong notes
+Aus: Die Tasten leuchten nur, und du spielst, was du willst	Off: the keys only light up, and you play what you like
+Frage und Antwort	Call and Response
+Onno spielt zwei Takte vor, dann bist du dran	Onno plays two bars, then it’s your turn
+Oh, das war hübsch!	Oh, that was lovely!
+Das merk ich mir.	I shall remember that one.
+Klingt nach Meer.	Sounds like the sea.
+Da wippen mir die Federn.	My feathers are tapping along.
+Schön! Und jetzt nochmal?	Splendid! Once more?
+Leg erst ein paar Bausteine hin, dann spielt Onno dazu.	Put down a few blocks first, then Onno will join in.
+Pst, war da was?	Hm, did I miss something?
+Liegt im Song.	It’s in the song.
+Gleich geht es los	Starting in a moment
+Hör erst einmal zu, Onno fängt an.	Just listen first, Onno begins.
+Willst du deine Antwort behalten?	Would you like to keep your answer?
+Magst du noch eine Runde?	Fancy another round?
+Onno spielt vor	Onno’s turn
+Jetzt du!	Your turn!
+Die Tasten zeigen, was er spielt.	The keys show what he’s playing.
+Spiel es nach oder denk dir etwas aus.	Play it back or make something up.
+Pause	Pause
+Pause§angehalten	Paused
+# --- Looper ---
+Läuft im Kreis! Spiel jetzt etwas dazu.	It’s looping! Now play something over it.
+Spur {0} ist drin.	Track {0} is in.
+Da war noch kein Ton. Drück noch einmal auf Aufnehmen und spiel los.	There wasn’t a note yet. Press Record again and start playing.
+Alle sechs Spuren sind voll. Lösch eine, dann geht es weiter.	All six tracks are full. Delete one, then you can carry on.
+Spiel los! Die Aufnahme beginnt mit deinem ersten Ton.	Off you go! Recording starts with your first note.
+Spur {0} nimmt auf.	Track {0} is recording.
+Aufnahme verworfen.	Recording thrown away.
+{0} Spuren sind gelöscht.	{0} tracks deleted.
+{0} ist gelöscht.	{0} deleted.
+Der Loop ist gelöscht.	The loop is deleted.
+Spiel etwas ein und drück noch einmal: Dann läuft es im Kreis. Geht auch mit der Leertaste.	Play something and press again: then it goes round in a loop. The space bar works too.
+Letzte Spur wegnehmen	Remove the last track
+Letzte Spur weg	Undo last track
+Zum Looper	To the looper
+Kein Beat	No beat
+Beat	Beat
+Pop	Pop
+Rock	Rock
+Disco	Disco
+Hip-Hop	Hip-hop
+Reggaeton	Reggaeton
+Samba	Samba
+Klick	Click
+Alles löschen	Delete everything
+Takt-Hilfe	Timing help
+Rückt deine Töne genau auf den Beat. Wirkt, wenn ein Beat läuft.	Nudges your notes exactly onto the beat. Works while a beat is running.
+Anderes Instrument aussuchen	Choose another instrument
+nimmt auf	recording
+Wieder anmachen	Unmute
+Stumm schalten	Mute
+Spur löschen	Delete track
+Such dir einen Beat aus, wenn du magst.	Pick a beat, if you like.
+Drück auf Aufnehmen und spiel etwas ein.	Press Record and play something.
+Drück noch einmal: Es läuft im Kreis. Nimm ein anderes Instrument und spiel dazu.	Press again: it goes round in a loop. Take another instrument and play along.
+Noch Platz für {0} Spur.	Room for {0} more track.
+Noch Platz für {0} Spuren.	Room for {0} more tracks.
+Spiel los!	Off you go!
+Loop anhalten	Stop loop
+Loop abspielen	Play loop
+Voll	Full
+Neue Spur	New track
+Nimm erst etwas auf, dann kannst du es speichern.	Record something first, then you can save it.
+Wie heißt dein Loop?	What’s your loop called?
+Deine Loops	Your loops
+Hier ist noch nichts. Speicher einen Loop, dann findest du ihn hier wieder.	Nothing here yet. Save a loop and this is where you’ll find it.
+Der Loop ließ sich nicht öffnen. {0}	The loop wouldn’t open. {0}
+# --- Eingebaute Bausteine und Schlagzeuge (StudioKasten.cs) ---
+Küste	Coast
+Traum	Dream
+Videospiel	Video game
+Extras	Extras
+Pop-Schlagzeug	Pop drum kit
+Rock-Schlagzeug	Rock drum kit
+Hip-Hop-Maschine	Hip-hop machine
+Disco-Maschine	Disco machine
+Roboter-Schlagzeug	Robot drum kit
+Besen-Schlagzeug	Brush drum kit
+Orchester-Schlagzeug	Orchestra drum kit
+Pop-Beat	Pop beat
+Refrain-Beat	Chorus beat
+Pop-Bass	Pop bass
+Klavier-Akkorde	Piano chords
+Zupfgitarre	Picked guitar
+Ohrwurm	Earworm
+Refrain	Chorus
+Kopfnicker	Head nodder
+Späti-Beat	Corner shop
+Tiefer Wumms	Deep thump
+Samt-Akkorde	Velvet chords
+Zupfmuster	Plucked line
+Nachtfahrt	Night drive
+Flötenhaken	Flute hook
+Tanzfläche	Dance floor
+Glitzer	Glitter
+Hüpf-Bass	Bouncy bass
+Geigenstöße	Violin stabs
+Funk-Gitarre	Funk guitar
+Diskokugel	Disco ball
+Raketenlauf	Rocket run
+Deich-Stampfer	Sea wall stomp
+Kutter-Marsch	Trawler march
+Dicke Tuba	Fat tuba
+Quetschkommode	Squeezebox
+Schunkel-Akkorde	Swaying chords
+Moin-Lied	Moin song
+Möwentanz	Gull dance
+Wattwandern	Mudflat walk
+Sommerregen	Summer rain
+Cello-Boden	Cello floor
+Harfenwelle	Harp wave
+Wolkenteppich	Cloud carpet
+Sternschnuppe	Shooting star
+Schlaflied	Lullaby
+Pixel-Beat	Pixel beat
+Level zwei	Level two
+Sprung-Bass	Jumping bass
+Turbo-Akkorde	Turbo chords
+Raumstation	Space station
+Extraleben	Extra life
+Endgegner	Final boss
+Trommelwirbel	Drum roll
+Beckenschlag	Cymbal crash
+Alle klatschen	Everybody clap
+Paukenschlag	Timpani hit
+Zaubertreppe	Magic stairs
+Orchester-Knall	Orchestra hit
+Große Glocke	Big bell

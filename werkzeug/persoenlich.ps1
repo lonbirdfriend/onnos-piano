@@ -1,0 +1,19 @@
+﻿# Macht aus dem fertigen Programmordner (erst bauen.ps1, dann packen.ps1) eine persönliche Fassung zum Verschenken.
+# Aufruf: persoenlich.ps1 -Name Mia -Silben Mi-a -Programm "Mias Klavier" -Ziel C:\Pfad\Mias Klavier     Der Zielordner darf noch nicht da sein.
+param([Parameter(Mandatory)][string]$Name, [Parameter(Mandatory)][string]$Programm, [Parameter(Mandatory)][string]$Ziel, [string]$Silben = $Name, [string]$Ordner = ($Programm -replace '[^\w-]', ''))
+$ErrorActionPreference = 'Stop'; $quelle = Join-Path (Split-Path $PSScriptRoot) 'ausgabe\programm'; $utf8 = New-Object Text.UTF8Encoding $false; $bom = New-Object Text.UTF8Encoding $true
+if (-not (Test-Path "$quelle\Klavier.exe")) { throw 'Erst bauen.ps1 und packen.ps1 ausführen.' }; if (Test-Path $Ziel) { throw "Den Ordner gibt es schon: $Ziel" }
+Copy-Item -Recurse $quelle $Ziel
+function Tausche([string]$datei, [string[]]$paare) { $f = Join-Path $Ziel $datei; $b = [IO.File]::ReadAllBytes($f); $mitBom = $b.Length -gt 2 -and $b[0] -eq 239 -and $b[1] -eq 187; $t = [IO.File]::ReadAllText($f); for ($i = 0; $i -lt $paare.Length; $i += 2) { if (-not $t.Contains($paare[$i])) { throw "Nicht gefunden in ${datei}: $($paare[$i])" }; $t = $t.Replace($paare[$i], $paare[$i + 1]) }; [IO.File]::WriteAllText($f, $t, $(if ($mitBom) { $bom } else { $utf8 })) }
+Rename-Item "$Ziel\Klavier.exe" "$Programm.exe"; Rename-Item "$Ziel\Lieder\3 Extra\Für dich.mid" "Für $Name.mid"; Rename-Item "$Ziel\Lieder\3 Extra" "3 Extra für $Name"
+[IO.File]::WriteAllText("$Ziel\daten\name.txt", "programm=$Programm`nperson=$Name`nordner=$Ordner`nsilben=$Silben`n", $utf8)
+Tausche 'daten\lieder.txt' @('Für dich.mid|', "Für $Name.mid|"); Tausche 'daten\wissen.txt' @("`nFür dich|", "`nFür $Name|"); Tausche 'lizenzen\Lieder-Quellen.txt' @('Onnos Klavier', $Programm, "`nFür dich:", "`nFür ${Name}:")
+$lies = [IO.File]::ReadAllText("$Ziel\LIESMICH.txt"); $r1 = [regex]'(?s)1\. "Onnos-Klavier-Setup\.exe" starten\..*?(?=\r?\n2\. )'; $r4 = '"Onnos Klavier" doppelklicken, im Ordner heißt die Datei "Klavier.exe".'; if (-not $r1.IsMatch($lies) -or -not $lies.Contains($r4)) { throw 'LIESMICH hat einen anderen Aufbau als erwartet.' }
+$lies = $r1.Replace($lies, "1. Den ganzen Ordner ""$Programm"" auf den Computer kopieren (etwa 190 MB), nicht nur die einzelne Datei.", 1).Replace($r4, """$Programm"" doppelklicken.").Replace('ONNOS KLAVIER', $Programm.ToUpper()).Replace('Onnos Klavier', $Programm); [IO.File]::WriteAllText("$Ziel\LIESMICH.txt", $lies, $bom)
+# Der Titel steht auch in der MIDI-Datei selbst: Bytes 18 bis 21 Länge der Spur, Byte 25 Länge des Titels, danach der Titel
+$mid = "$Ziel\Lieder\3 Extra für $Name\Für $Name.mid"; $b = [IO.File]::ReadAllBytes($mid); $n = $utf8.GetBytes("Für $Name"); if ($b[23] -ne 255 -or $b[24] -ne 3 -or $utf8.GetString($b, 26, $b[25]).Trim() -ne 'Für dich') { throw 'Das Stück „Für dich“ hat einen anderen Aufbau als erwartet.' }
+$lang = $b[18] * 16777216 + $b[19] * 65536 + $b[20] * 256 + $b[21] - $b[25] + $n.Length; $kopf = $b[0..25]; $rest = $b[(26 + $b[25])..($b.Length - 1)]; $kopf[18] = $lang -shr 24; $kopf[19] = $lang -shr 16 -band 255; $kopf[20] = $lang -shr 8 -band 255; $kopf[21] = $lang -band 255; $kopf[25] = $n.Length; [IO.File]::WriteAllBytes($mid, [byte[]]($kopf + $n + $rest))
+New-Item -ItemType Directory -Force "$Ziel\Lieder\Eigene Songs" | Out-Null
+# Die Liste neu schreiben: Eine neue Fassung ersetzt danach die persönlich gemachten Textdateien, sichert aber alles, was jemand selbst geändert hat
+$zeilen = Get-ChildItem $Ziel -Recurse -File | Where-Object { $_.Name -ne 'dateien.txt' -and $_.FullName -notlike "$Ziel\klaenge\*" } | Sort-Object FullName | ForEach-Object { (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash + '|' + $_.FullName.Substring($Ziel.TrimEnd('\').Length + 1).Replace('\', '/') }
+[IO.File]::WriteAllText("$Ziel\daten\dateien.txt", ($zeilen -join "`n") + "`n", $utf8)

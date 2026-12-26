@@ -1,0 +1,125 @@
+# Üben, Oktopusse, Effekte mit Kurve und eigene Töne im Studio
+Zu früh	Too early
+Zu spät	Too late
+Steigt an	Rises
+Klingt ab	Fades
+Berg	Hill
+Tal	Valley
+Erst zum Schluss	Only at the end
+Immer gleich	Stays the same
+Unter Wasser	Under water
+Klingt dumpf und taucht dann auf, oder umgekehrt	Sounds muffled, then surfaces. Or the other way round
+Ausdünnen	Thin out
+Der Bass geht weg, bis nur noch die Höhen da sind	The bass leaves until only the treble is left
+Wobble	Wobble
+Macht im Takt auf und zu, wie ein Wah-Wah	Opens and closes in time, like a wah-wah
+Zerhacken	Chop
+An, aus, an, aus, genau im Takt	On, off, on, off, exactly in time
+Ein kleines Stück kommt immer wieder	One small piece keeps coming back
+Band-Stopp	Tape stop
+Wird langsam und tief, als zieht einer den Stecker	Goes slow and deep, as if someone had pulled the plug
+Hochziehen	Pitch rise
+Die Tonhöhe steigt, bis zu einer Oktave	The pitch climbs, up to an octave
+Leiern	Warble
+Eiert wie eine alte Kassette	Wavers like an old cassette
+Wandern	Wander
+Läuft von links nach rechts und zurück	Strolls from left to right and back
+Pumpen	Pump
+Macht auf jedem Schlag Platz für die Bassdrum	Makes room for the bass drum on every beat
+Hallwolke	Reverb cloud
+Verschwindet in einem riesigen Raum	Disappears into an enormous room
+Echofahne	Echo trail
+Die letzten Töne kommen immer wieder und werden leiser	The last notes keep coming back, more quietly each time
+Leiser	Quieter
+Wo die Kurve oben ist, wird es leise	Where the curve is high, the sound is low
+2 Takte	2 bars
+{0} bis {1}	{0} to {1}
+Mehr als {0} passen nicht auf einen Baustein.	One block won’t hold more than {0}.
+Fertig (Esc)	Done (Esc)
+Effekt aussuchen	Choose an effect
+Effekt	Effect
+Stärke	Strength
+Wie schnell, immer im Takt	How fast, always in time
+Den ganzen Baustein zeigen	Show the whole block
+Diesen Effekt wegnehmen	Take this effect off
+Der Balken oben sagt, wo er wirkt. In die Kurve klicken setzt einen Punkt, ein Rechtsklick nimmt ihn weg.	The bar at the top shows where it works. Click the curve to add a point, right-click a point to remove it.
+Der Balken oben sagt, wo er wirkt. Das helle Stück kommt immer wieder.	The bar at the top shows where it works. The bright piece keeps coming back.
+Dein Loop macht Pause. Unten in der Leiste geht er weiter.	Your loop is taking a break. Carry on with it in the bar below.
+Der Daumen wandert unter der Hand durch	The thumb passes under the hand
+Finger {0} steigt über den Daumen	Finger {0} steps over the thumb
+Gleiche Taste, anderer Finger	Same key, different finger
+Oktave: Daumen und kleiner Finger	Octave: thumb and little finger
+Sprung: Schau schon auf die neue Taste	Leap: look at the new key before you go
+Griff: Alle Finger drücken zusammen	Chord: all fingers press together
+Schwarze Taste: Die Hand rutscht ein Stück nach vorn	Black key: the hand slides forward a little
+Links: {0}	Left: {0}
+Rechts: {0}	Right: {0}
+Arm 1 ist dein Daumen, Arm 5 dein kleiner Finger	Arm 1 is your thumb, arm 5 your little finger
+Finger rund, als läge ein Ball in der Hand	Fingers curved, as if holding a ball
+Handgelenk so hoch wie die Knöchel, Schultern locker	Wrist level with the knuckles, shoulders loose
+Mit den Kuppen drücken, nicht mit den Nägeln	Press with the fingertips, not the nails
+Der Daumen drückt mit der Seite seiner Kuppe	The thumb presses with the side of its tip
+Schwarze Tasten sind für die langen Finger	Black keys are for the long fingers
+Oktopus	Octopus
+Klick hinein, und da ist ein Ton	Click in here and there’s a note
+Klick erst einen Ton an. Mit Strg ziehst du einen Rahmen um mehrere.	Click a note first. Hold Ctrl and drag to draw a frame around several.
+Noch nichts kopiert. Klick einen Ton an und drück Strg+C.	Nothing copied yet. Click a note and press Ctrl+C.
+Das waren Töne, hier sind Trommeln.	Those were notes. These are drums.
+Das waren Trommeln, hier sind Töne.	Those were drums. These are notes.
+Dahinter ist der Baustein zu Ende. Zieh ihn im Song länger, dann passt mehr hinein.	The block ends there. Make it longer in the song and more will fit.
+Effekte und Kurven	Effects and curves
+Effekte für alle	Effects for all
+Dazuspielen	Play along on top
+Ausschneiden	Cut
+Strg+X	Ctrl+X
+Noch nichts kopiert. Klick einen Baustein an und drück Strg+C.	Nothing copied yet. Click a block and press Ctrl+C.
+{0} Effekt mit Kurve	{0} effect with a curve
+{0} Effekte mit Kurve	{0} effects with a curve
+Stottern, Band-Stopp, Wobble und mehr. Du bestimmst, wo es losgeht.	Stutter, tape stop, wobble and more. You decide where it starts.
+Zumachen (Esc)	Close (Esc)
+Nur die Töne zeigen, die zum Song passen	Show only the notes that fit the song
+Auch die Töne dazwischen zeigen	Show the notes in between as well
+Der Baustein läuft im Kreis, und was du spielst, kommt dazu	The block goes round and round, and whatever you play is added
+Rückt jeden Ton auf das nächste Sechzehntel	Moves every note to the nearest sixteenth
+Im Takt	In time
+Klickt mit, solange du dazuspielst	Clicks along while you play
+Alle {0}	All {0}
+Alle {0} gleichen	All {0} the same
+Diesen Baustein gibt es {0}-mal im Song. Mit Haken ändern sich alle, ohne nur dieser.	This block appears {0} times in the song. Ticked, they all change. Unticked, only this one does.
+Jede Runde	Every round
+In jeder Runde	In every round
+Das Muster wiederholt sich in diesem Baustein. Mit Haken gilt eine Änderung für jede Wiederholung, ohne nur für die eine Stelle.	The pattern repeats in this block. Ticked, a change applies to every repeat. Unticked, only to that one spot.
+Anschlag§noten	Touch
+Klick hinein, um ihn umzubenennen	Click to rename it
+{0} Ton	{0} note
+{0} Töne	{0} notes
+Alle auswählen	Select all
+leise	soft
+mittel	medium
+laut	loud
+Der Klang von diesem Baustein fehlt gerade.	The sound for this block is missing at the moment.
+Runde {0}, spiel los!	Round {0}, off you go!
+Runde {0}, {1}	Round {0}, {1}
+Mach erst fertig, dann kannst du das Instrument wechseln.	Finish this first, then you can change the instrument.
+Da war kein Ton. Der Baustein ist wie vorher.	There was no note. The block is as it was.
+{0} Ton ist dazugekommen. Strg+Z nimmt ihn wieder heraus.	{0} note added. Ctrl+Z takes it out again.
+{0} Töne sind dazugekommen. Strg+Z nimmt sie wieder heraus.	{0} notes added. Ctrl+Z takes them out again.
+Töne ändern (Doppelklick)	Edit notes (double-click)
+Klick erst einen Baustein im Song an.	Click a block in the song first.
+Klick den Baustein mit der rechten Maustaste an. Dann kannst du ihn höher oder tiefer machen, verdoppeln oder etwas dazuspielen.	Right-click the block. Then you can move it up or down, duplicate it or play something on top.
+Einzählen: {0}	Count-in: {0}
+Drück auf „{0}“. Dann wird eingezählt, und du spielst im Takt mit.	Press “{0}”. There’s a count-in, then you play along in time.
+Gesucht ist {0}. Die Taste leuchtet.	Looking for {0}. The key is lit.
+Gesucht sind {0} und {1}. Die Tasten leuchten.	Looking for {0} and {1}. The keys are lit.
+Noch nicht. Warte, bis die Taste hell leuchtet.	Not yet. Wait until the key lights up brightly.
+Noch nicht. Warte, bis der Balken unten ankommt.	Not yet. Wait until the bar reaches the bottom.
+Noch nicht. Der Ton kommt gleich.	Not yet. The note is on its way.
+Das sind Viertelnoten, jede dauert einen Schlag. Drück eine beliebige Taste, dann wird ein Takt eingezählt. Danach drückst du auf jeden Schlag einmal. Welche Taste du nimmst, ist egal.	These are quarter notes (crotchets), and each one lasts one beat. Press any key and you’ll be counted in for one bar. Then press once on every beat. Which key you use doesn’t matter.
+Drück irgendeine Taste, dann wird eingezählt. Danach spielst du genau im Takt, die Taste ist egal.	Press any key for the count-in. Then play exactly in time. Which key doesn’t matter.
+Nimm nur die schwarzen Tasten. Sie leuchten jetzt.	Only the black keys, please. They’re lit now.
+Nimm nur die gelben Tasten.	Only the yellow keys, please.
+{0} gehört nicht dazu. Drück die Tasten, die leuchten.	{0} isn’t part of it. Press the keys that are lit.
+Das war {0}. Gesucht ist {1}, die Tasten leuchten jetzt.	That was {0}. You’re after {1}, and the keys are lit now.
+Der Name stimmt, aber es ist die falsche Oktave. Die richtige Taste leuchtet.	Right name, wrong octave. The correct key is lit.
+Das war {0}. Gesucht ist {1}, die Taste leuchtet.	That was {0}. You’re after {1}, and the key is lit.
+Die Taste leuchtet.	The key is lit.

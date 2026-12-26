@@ -1,0 +1,230 @@
+# Lessons for the first year: notes beyond the five-note position (n-), good practice (u-), signs in the music (z-), sharps and flats (v-), sustain pedal (p-)
+# All pieces were written for this program. daten/lernweg.txt decides where a lesson sits in the learning path.
+# zeichen|p 1:1, auf 1:3 2:4 (hairpin opens), ab ..., bogen from to, halte place, fermate place, wdh bar bar, ped from to. Place = bar:beat, counted in quarter notes. ohne|namen hides the note names.
+
+lektion|n-weiter|3|Up past G|A, B and C: three more notes
+schritt|noten|Above G it carries on the same way: A in a space, B on the middle line, C in a space again. The middle line is your new anchor. Think B for bullseye.
+ziel|67 69 71 72
+anzahl|8
+schritt|stueck|Put your thumb on F and your little finger is already waiting on C. Everything happens around the middle line. Read the direction again: up, down, step or jump.
+bpm|84
+r|f4(1) a(3) g(2) a(3) | h(4) c5(5) a4(3):2 | g(2) h(4) a(3) h(4) | c5(5):4
+r|c5(5) h4(4) c5(5) a4(3) | h(4) a(3) g(2):2 | f(1) g(2) a(3) h(4) | c5(5):4
+schritt|stueck|Now with a move. You start on middle C, and during the rest in bar 2 your thumb shifts up to F. Use the rest to look at the next note, and your hand will be there in time.
+bpm|88
+r|c4(1) d(2) e(3) g(5) | e(3):2 -:2 | f4(1) g(2) a(3) c5(5) | a4(3):2 -:2
+r|g4(2) a(3) h(4) g(2) | c5(5):2 a4(3):2 | g(2) a(3) h(4):2 | c5(5):4
+
+lektion|n-hoch|3|Up to the ledger line|When five lines aren’t enough
+schritt|noten|A new anchor: high F is on the top line, and G perches just above it. For A the stave runs out of lines, so it gets one of its own, a very short one. That’s called a ledger line.
+ziel|74 76 77 79 81
+anzahl|9
+schritt|stueck|Thumb on high D, little finger on the A with the ledger line. Don’t count every note up from the bottom. Count from the F on the top line instead. It’s much quicker.
+bpm|84
+r|d5(1) f(3) e(2) f(3) | g(4) a(5) f(3):2 | e(2) g(4) f(3) e(2) | d(1):4
+r|a5(5) g(4) a(5) f(3) | g(4) f(3) e(2):2 | f(3) a(5) g(4) e(2) | d(1):4
+schritt|stueck|A gull takes off, just a little way at first, then higher. After bar 4 your thumb moves from A to D. The last note is the highest: let it hang up there in the wind.
+takt|3/4
+bpm|96
+r|a4(1) h(2) c5(3) | e(5):2 d(4) | c(3) h4(2) a(1) | h(2):3
+r|d5(1) e(2) f(3) | a(5):2 g(4) | f(3) e(2) d(1) | a(5):3
+
+lektion|n-mitte|3|Between the staves|All around middle C
+schritt|noten|Left hand, going up: A is on the top line, B sits just above it, and middle C gets a ledger line again, this time on top. And low B? Second line from the bottom.
+ziel|47 55 57 59 60
+anzahl|9
+schritt|stueck|Now the right hand climbs down. B hangs below middle C’s ledger line, and A even needs two little lines. Your thumb is on A. Expect a touch of fog in the sound.
+bpm|80
+r|a3(1) c4(3) h3(2) c4(3) | d(4) e(5) c(3):2 | h3(2) d4(4) c(3) h3(2) | a(1):4
+r|e4(5) d(4) e(5) c(3) | d(4) c(3) h3(2):2 | c4(3) e(5) d(4) h3(2) | a(1):4
+schritt|stueck|Recognise it? First the right hand calls C, B, A, then the left answers on exactly the same keys. On the two staves it looks quite different, but it sounds the same. Clear the keys quickly after your call.
+bpm|80
+r|c4(3) h3(2) a(1):2 | -:4 | e4(5) d(4) c(3):2 | -:4 | c4(3) h3(2) a(1) h(2) | a(1):4
+l|-:4 | c4(1) h3(2) a(3):2 | -:4 | c4(1) h3(2) g(4):2 | -:4 | a2+e3:4
+
+lektion|n-tief|4|Below deck|Low notes for the left hand
+schritt|noten|The left hand has an anchor down low, too: low G is on the bottom line. Above it come A, B and C, and F hangs below. E gets a ledger line, like a plank under its feet.
+ziel|40 41 43 45 47 48
+anzahl|10
+schritt|stueck|Left hand alone, very low: little finger on the E with the ledger line, thumb on B. This is how it sounds when something big swims under your boat. It’s friendly, though. I think.
+bpm|76
+l|e2(5) g(3) a(2):2 | h(1) a(2) g(3):2 | a(2) g(3) f(4) g(3) | e(5):4
+schritt|stueck|Now the left hand carries the whole tune. Thumb on C, little finger on low F. The right hand stays in C position, so your eyes are free to read along down below.
+bpm|76
+r|e4(3):2 g(5):2 | f(4) e(3) d(2):2 | e(3):2 c(1):2 | d(2):4 | e(3):2 g(5):2 | f(4) e(3) d(2):2 | e(3) c(1) d(2):2 | c(1):4
+l|c3(1) h2(2) a(3) g(4) | f(5):2 g(4):2 | a(3) g(4) f(5):2 | g(4):4 | c3(1) h2(2) a(3) g(4) | f(5):2 g(4):2 | a(3):2 g(4):2 | c3(1):4
+
+lektion|u-klein|2|One bite at a time|How to practise and stay cheerful
+schritt|stueck|Nobody learns a whole piece well in one go. Take two bars and play them three times. That’s what the “Again” button is for. Only move on once it feels boring.
+bpm|76
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2
+schritt|stueck|The next bite, again just two bars. If you stumble, it was too fast, and that’s all it was. Slow and right beats quick and wrong, because your fingers remember both.
+bpm|76
+r|f4(4) d(2) e(3) c(1) | d(2):4
+schritt|stueck|Now the seam. Nearly everyone trips exactly where two bites meet, because nobody ever practises that spot. You do. So: the end of the first bite and the start of the second.
+bpm|76
+r|e4(3) g(5) e(3):2 | f(4) d(2) e(3) c(1)
+schritt|stueck|And now the lot. You know three quarters of it already, only the ending is new. That’s how to learn any song: bite, bite, seam, everything. Ten minutes a day is plenty.
+bpm|84
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | f(4) d(2) e(3) c(1) | d(2):4
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | f(4) d(2) e(3) d(2) | c(1):4
+
+lektion|u-haende|4|One at a time, then together|Right, left, slowly, together
+schritt|stueck|Two hands means two jobs, so split them up. Right hand first, until you can think about something else while you play. Biscuits, for example.
+bpm|80
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+r|d4(2) e(3) f(4):2 | e(3) f(4) g(5):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+schritt|stueck|Now just the left. It looks easy, so people skip it, and then it takes its revenge. Hum the right-hand tune as you play, so the two of them can get acquainted.
+bpm|80
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+l|g3(1):2 d(4):2 | c(5):2 e(3):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+schritt|stueck|Together, but only four bars and at a snail’s pace. Say out loud whose turn it is: both, right, both, right. If you get stuck, play just those two notes until your hands agree.
+bpm|56
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+schritt|stueck|And now all of it. If it falls apart, it’s not the end of the world: go back a step, either slower or one hand at a time. People who play in concert halls do exactly the same.
+bpm|76
+r|g4(5) e(3) f(4) d(2) | e(3) c(1) d(2):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+r|d4(2) e(3) f(4):2 | e(3) f(4) g(5):2 | g(5) e(3) f(4) d(2) | e(3) d(2) c(1):2
+l|c3(5):2 g(1):2 | c(5):2 g(1):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+l|g3(1):2 d(4):2 | c(5):2 e(3):2 | c(5):2 g(1):2 | g(1):2 c(5):2
+
+lektion|u-schwer|5|The nasty bit first|Don’t always start at the start
+schritt|stueck|If you always start at the beginning, you get very good at beginnings. Try it the other way: find the hardest bar and start there. Here it’s bar 7, where the thumb ducks under to C after B.
+bpm|56
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1)
+schritt|stueck|Now add the neighbours: one bar before, one bar after. That way your hand knows where it’s coming from and where it’s going. The long D gives your thumb time to move to G.
+bpm|66
+r|f4(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+schritt|stueck|The same three bars, now with the left hand. The run stays as calm as before. If it gets bumpy, blame the left hand and practise it on its own for a moment.
+bpm|60
+r|f4(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+l|f3(2):2 g(1):2 | g(1):2 c(5):2 | g(1):2 c(5):2
+schritt|stueck|Now from the top, and suddenly you’re looking forward to bar 7. In songs, the “Practise section” button at the top right will help you: it repeats exactly the bars that annoy you.
+bpm|76
+r|e4(3) g(5) e(3) c(1) | d(2) e(3) d(2):2 | e(3) g(5) e(3) c(1) | d(2):4
+r|e4(3) g(5) e(3) c(1) | f(4) e(3) d(2):2 | g(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 c(1) | e(3) d(2) c(1):2
+l|c3(5):4 | g(1):4 | c(5):4 | g(1):4
+l|c3(5):4 | f(2):2 g(1):2 | g(1):2 c(5):2 | g(1):2 c(5):2
+
+lektion|z-bogen|3|Two curves, two jobs|Slurs and ties
+schritt|stueck|A curved line over or under different notes is a slur: play everything inside it legato, as if in one breath. Where it ends, lift your hand for a moment. It’s the comma of music.
+bpm|84
+r|e4(3) d(2) c(1) d(2) | e(3) g(5) e(3):2 | f(4) e(3) d(2) e(3) | d(2):4
+r|e4(3) d(2) c(1) d(2) | e(3) g(5) e(3):2 | f(4) d(2) e(3) d(2) | c(1):4
+zeichen|bogen 1 2:3, bogen 3 4, bogen 5 6:3, bogen 7 8
+schritt|stueck|If the curve joins two notes that are the same, it’s a tie. Don’t press the second one again, just keep holding and counting. That’s how a note can last beyond the bar line.
+bpm|80
+r|c4(1) d(2) e(3):2 | e(3) f(4) e(3) d(2) | e(3) f(4) g(5):2 | g(5):2 f(4) e(3)
+r|d4(2) e(3) f(4):2 | f(4) e(3) d(2) c(1) | e(3):2 d(2):2 | c(1):4
+zeichen|halte 1:3, halte 3:3, halte 5:3
+schritt|stueck|Now both kinds are mixed up. Of all these curves, only one is a tie. Can you find it before you start playing? Hint: look for the same note twice in a row.
+takt|3/4
+bpm|92
+r|e4(3) f(4) g(5) | e(3):2 d(2) | c(1) d(2) e(3) | d(2):3
+r|d4(2):2 e(3) | f(4) e(3) d(2) | e(3):2 d(2) | c(1):3
+zeichen|bogen 1 2:3, halte 4, bogen 6 8
+
+lektion|z-pf|3|Two letters: p and f|Italian for soft and loud
+schritt|stueck|f stands for forte, which means loud. p stands for piano, which means soft. The letter sits below the notes and counts until a new one comes. The piano’s full name really is pianoforte: soft-loud.
+bpm|92
+r|c4(1) e(3) g(5):2 | f(4) d(2) c(1):2 | c(1) e(3) g(5):2 | f(4) d(2) c(1):2
+r|d4(2) f(4) e(3) g(5) | f(4) e(3) d(2):2 | c(1) e(3) g(5):2 | d(2):2 c(1):2
+zeichen|f 1, p 3, f 5, p 7
+schritt|stueck|There are more levels: pp is a whisper, mf is medium loud, ff is very loud. Here somebody creeps through the house and makes you jump. Press “Listen” to hear the differences first.
+bpm|100
+r|c4(1) - d(2) - | e(3) - f(4) - | c(1) - d(2) - | e(3) - f(4) -
+r|e4(3) f(4) e(3) f(4) | e(3) d(2) e(3) f(4) | g(5):4 | c(1):4
+zeichen|pp 1, p 3, mf 5, ff 7, p 8
+
+lektion|z-gabel|3|Hairpins without hair|Slowly louder, slowly softer
+schritt|lauter|You already know the crescendo. On paper it looks like a long hairpin: soft at the point, loud at the open end. Open it with five notes.
+ziel|60 62 64 65 67
+finger|1 2 3 4 5
+schritt|stueck|When the hairpin opens, you get louder. When it closes, you get softer: a decrescendo, or diminuendo. The letters show where you start and where you land. In between is a ramp, not a jump.
+bpm|84
+r|c4(1) d(2) e(3) f(4) | g(5):2 e(3):2 | g(5) f(4) e(3) d(2) | c(1):4
+r|e4(3) f(4) e(3) f(4) | g(5):2 f(4):2 | e(3) d(2) c(1) d(2) | c(1):4
+zeichen|p 1, auf 1 2, f 2, ab 3 4, p 4, auf 5 6, mf 6, ab 7 8, pp 8
+schritt|stueck|A wave: it comes in, breaks and runs back. Feel free to overdo the hairpins a little. What feels like too much to you is usually just right for everyone else.
+takt|3/4
+bpm|104
+r|a4(1) h(2) c5(3) | d(4):2 c(3) | d(4) e(5) d(4) | e(5):3
+r|e5(5) d(4) c(3) | d(4) c(3) h4(2) | c5(3) h4(2) c5(3) | a4(1):3
+zeichen|p 1, auf 1 4, f 4, ab 5 8, p 8
+
+lektion|z-wieder|4|Once more, please!|Repeat signs and the fermata
+schritt|stueck|Two dots before the thick line: that’s a repeat sign. From there you jump back to the beginning and play it all again, softer the second time here. The program jumps with you.
+bpm|92
+r|c4(1) e(3) d(2) f(4) | e(3) g(5) e(3):2 | d(2) f(4) e(3) d(2) | c(1):4
+zeichen|wdh 1 4
+schritt|stueck|If the dots are to the right of the thick line, the repeat starts there. So you don’t go right back to the beginning, only as far as that sign. Here bars 3 and 4 come round twice.
+bpm|84
+r|g4(5) f(4) e(3) d(2) | e(3):2 c(1):2 | e(3) e(3) f(4) g(5) | f(4) d(2) e(3):2 | g(5) f(4) e(3) d(2) | d(2):2 c(1):2
+l|c3(5):4 | c(5):4 | c(5):4 | g(1):2 c(5):2 | c(5):4 | g(1):2 c(5):2
+zeichen|wdh 3 4
+schritt|stueck|The dot under the little roof is a fermata, or pause. Time stands still: hold the note longer than written, for as long as you like. Everyone waits for you. Do enjoy it.
+bpm|88
+r|g4(5) e(3) g(5) e(3) | f(4):4 | f(4) d(2) f(4) d(2) | e(3):4
+r|c4(1) d(2) e(3) f(4) | g(5):4 | e(3) d(2) c(1) d(2) | c(1):4
+l|c3(5):4 | g(1):4 | g(1):4 | c(5):4 | c(5):4 | e(3):4 | g(1):4 | c(5):4
+zeichen|mf 1, auf 5 6, f 6, fermate 6, p 7, fermate 8
+
+lektion|v-dauer|4|How long does a sharp last?|Until the bar line, then it’s over
+schritt|stueck|A sharp in front of a note lasts until the next bar line, even if it isn’t written again. So in bar 1 you play F♯ twice. By bar 2 all is forgotten, and F is just F again.
+bpm|80
+r|d4(1) fis(3) a(5) fis(3) | d(1) f(3) a(5) f(3) | e(2) g(4) f(3) e(2) | d(1):4
+r|d4(1) fis(3) a(5):2 | g(4) fis(3) g(4) fis(3) | f(3) e(2) f(3) e(2) | d(1):4
+schritt|stueck|To end it sooner, in the same bar, there’s the natural sign, a crooked little box with two tails. From there on it’s the white key again. Here the tune slides down one key at a time.
+bpm|69
+r|d4(1) fis(4) f(3) e(2) | d(1):2 a(5):2 | a(5) gis(4) g(3) f(2) | e(1):4
+r|d4(1) fis(4) f(3) e(2) | d(1):2 a(5):2 | g(4) f(3) e(2) cis(1) | d(2):4
+l|d3+a3:4 | d3+a3:4 | a2+e3:4 | a2+e3:4 | d3+a3:4 | d3+a3:4 | a2+e3:4 | d3+a3:4
+schritt|stueck|Sharps and flats at the very start last for the whole piece. Here the flat turns every B into B♭. Only in bar 3 does a natural cancel it, giving you a plain B. In bar 5 you’re back to B♭.
+bpm|80
+vz|-1
+r|f4(1) a(3) c5(5) b4(4) | a(3):2 c5(5):2 | c(5) h4(4) c5(5) h4(4) | c5(5):4
+r|b4(4) a(3) g(2) b(4) | a(3):2 f(1):2 | g(2) b(4) a(3) g(2) | f(1):4
+l|f3+c4:4 | f3+c4:4 | g3+d4:4 | e3+c4:4 | e3+c4:4 | f3+c4:4 | e3+c4:4 | f3+a3:4
+
+lektion|v-tonart|5|What key is this?|Two tricks for sharps and flats
+schritt|egal|The sharps or flats at the start tell you the key of a piece. The trick with sharps: go from the last one to the very next note on the right. One sharp, that’s F♯. Which major key is it? Play that note.
+ziel|67
+schritt|egal|That’s it, G major. Now there are two sharps: first F♯, then C♯. Only the last one counts. And again, the next note to the right.
+ziel|62
+schritt|egal|D major, correct. Flats work differently: one flat is F major, just remember that. From two flats on, the last but one gives the name. Here you have B♭ and E♭. Which key is it?
+ziel|70
+schritt|stueck|It was B♭ major. But careful: one sharp can also mean E minor. Look at the last note, that’s usually home. Bars 1 to 4 end on G, so that’s major. After that it ends on E: minor.
+bpm|84
+vz|1
+r|g4(1) h(3) d5(5) h4(3) | c5(4) a4(2) h(3):2 | a(2) c5(4) h4(3) a(2) | g(1):4
+r|e4(1) g(3) h(5) g(3) | a(4) fis(2) g(3):2 | fis(2) a(4) g(3) fis(2) | e(1):4
+l|g2+d3:4 | d3+a3:2 g2+d3:2 | d3+a3:4 | g2+d3:4 | e3+h3:4 | h2+fis3:2 e3+h3:2 | h2+fis3:4 | e3+h3:4
+
+lektion|p-klang|5|Sustain pedal|The foot holds, the hand is free
+schritt|folge|A sustain pedal keeps notes ringing after your fingers have gone. Many keyboards have a socket for one at the back. No pedal? Fingers can do it: play the four notes and keep every key down.
+ziel|48 55 60 64
+finger|5 1 1 3
+schritt|stueck|“Ped.” means foot down, and down it stays as long as the line goes on. Press “Listen” to hear it. Without a pedal, just keep the right-hand keys down until the bar is over. It sounds nearly the same.
+bpm|66
+r|- g4(5) e(3) c(1) | - a(5) f(3) c(1) | - g(5) d(2) h3(1) | - g4(5) e(3) c(1)
+r|- g4(5) e(3) c(1) | - a(5) f(3) c(1) | - g(5) d(2) h3(1) | c4+e+g:4
+l|c3+g3:4 | c3+a3:4 | h2+g3:4 | c3+g3:4 | c3+g3:4 | c3+a3:4 | h2+g3:4 | c3+g3:4
+zeichen|ped 1 1:4.8, ped 2 2:4.8, ped 3 3:4.8, ped 4 4:4.8, ped 5 5:4.8, ped 6 6:4.8, ped 7 7:4.8, ped 8 8:4.8
+
+lektion|p-wechsel|6|Changing the pedal|First the key, then the foot
+schritt|legato|When you change the pedal, two sounds meet for a tiny moment. Fingers are the best way to learn it: only let go of the old bass note once the new one is sounding.
+ziel|48 45 41 43 48
+finger|1 3 5 4 1
+schritt|stueck|The little notch in the line means: foot up and straight down again as soon as the new chord sounds. So: key, up, down. Without a pedal, leave your fingers down until the last moment.
+bpm|60
+r|c4+e+g:4 | c4+e+a:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4
+l|c3(1):4 | a2(3):4 | f2(5):4 | g2(4):4 | c3(1):4
+zeichen|ped 1 2, ped 2 3, ped 3 4, ped 4 5, ped 5 5:4.8
+schritt|stueck|Now it really floats: the left hand ripples, the right hand sings, and the pedal changes with every chord, twice in bar 7. Without a pedal, hold the low left note with your little finger. That works, too.
+bpm|76
+r|e5(5):3 d(4) | c(3):2 h4(2) c5(3) | a4(1):3 c5(3) | h4(2):4
+r|e5(5):3 d(4) | c(3):2 a4(1):2 | c5(3) a4(1) h(2) d5(4) | c(3):4
+l|c3(5) g(2) c4(1) g3(2) | a2(5) e3(2) a(1) e(2) | f2(5) c3(2) f(1) c(2) | g2(5) d3(2) g(1) d(2)
+l|c3(5) g(2) c4(1) g3(2) | a2(5) e3(2) a(1) e(2) | f2(5) c3(1) g2(5) d3(1) | c3(5) g(2) c4(1):2
+zeichen|p 1, ped 1 2, ped 2 3, ped 3 4, ped 4 5, ped 5 6, ped 6 7, ped 7 7:3, ped 7:3 8, ped 8 8:4.8

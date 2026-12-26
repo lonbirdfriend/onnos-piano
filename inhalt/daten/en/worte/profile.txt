@@ -1,0 +1,55 @@
+# Mehrere Spielstände (Profile.cs, WerSpielt.cs) und der Überblick für Eltern
+# Beim Start und unter dem Fragezeichen
+Wer spielt?	Who’s playing?
+Spielstand {0}	Player {0}
+Moin, {0}! Einen Moment.	Moin, {0}! One moment.
+{0} spielt. Klick zum Wechseln.	{0} is playing. Click to switch.
+spielt gerade	playing now
+Neuer Spielstand	New player
+Name und Bild ändern	Change name and picture
+Spielt hier noch jemand? Dann bekommt jeder einen eigenen Spielstand, mit eigenen Sternen, Kluntjes, Zimmern und Songs.	Does anyone else play here? Then everyone gets a place of their own, with their own stars, Kluntjes, rooms and songs.
+Der Spielstand lässt sich gerade nicht sichern. Versuch es gleich noch einmal.	Your progress can’t be saved right now. Try again in a moment.
+Wie heißt du?	What’s your name?
+Und wem gehört der Spielstand, der schon da ist?	And who does the progress so far belong to?
+Anlegen	Create
+Das ließ sich nicht speichern. Ist die Festplatte voll?	That couldn’t be saved. Is the disk full?
+# Für Erwachsene
+Überblick	Overview
+Minuten am Klavier, die letzten 14 Tage	Minutes at the piano, last 14 days
+In dieser Zeit wurde noch nichts gemessen.	Nothing recorded in this period yet.
+Zusammen {1} an {0} Tag.	{1} in total, on {0} day.
+Zusammen {1} an {0} Tagen.	{1} in total, on {0} days.
+Gezählt wird, solange wirklich gespielt wird, in Liedern, Übungen und frei. Längere Pausen und die Spielekiste zählen nicht mit.	Only actual playing counts: songs, exercises and free playing. Longer breaks and the arcade are left out.
+Ein Punkt heißt: An dem Tag wurde geübt, die Dauer wurde aber nicht gemessen.	A dot means there was practice that day, but the time wasn’t recorded.
+Lektionen	Lessons
+Noch kein Übungstag.	No practice days yet.
+{0} Tag in Folge	{0} day in a row
+{0} Tage in Folge	{0} days in a row
+längste Serie {0}, geübt an insgesamt {1}	longest streak {0}, practised on {1} in total
+{0} Tag	{0} day
+{0} Tage	{0} days
+{0} Tagen	{0} days
+{0} von {1} geschafft	{0} of {1} completed
+am weitesten vorn: „{0}“	furthest so far: “{0}”
+Noch kein Lied bis zum Ende gespielt.	No song played to the end yet.
+{0} Lied bis zum Ende gespielt	{0} song played to the end
+{0} Lieder bis zum Ende gespielt	{0} songs played to the end
+Hier steht jeweils das beste Ergebnis, zuletzt Geübtes zuerst.	The best result for each is shown here, most recently practised first.
+Mitspielen {0} %	Play along {0}%
+Üben {0} %	Practise {0}%
+Alle {0} Lieder zeigen	Show all {0} songs
+{0} Minute	{0} minute
+{0} Minuten	{0} minutes
+{0} Stunde	{0} hour
+{0} Stunden	{0} hours
+{0} Std. {1} Min.	{0} hr {1} min
+Das alles bleibt auf diesem Computer. Nichts davon wird verschickt.	All of this stays on this computer. None of it is sent anywhere.
+# Löschen
+Spielstände anlegen und umbenennen	Add and rename players
+Spielstand für ein weiteres Kind	Add another child
+„{0}“ ist gerade offen. Löschen geht erst, wenn jemand anderes spielt.	“{0}” is open right now. It can only be deleted while someone else is playing.
+Spielstand löschen	Delete player
+„{0}“ wirklich löschen?	Really delete “{0}”?
+Sterne, Lektionen, Kluntjes, Zimmer, Loops, Songs und aufgenommene Klänge kommen in den Papierkorb von Windows. Von dort lassen sie sich zurückholen, bis er geleert wird.	Stars, lessons, Kluntjes, rooms, loops, songs and recorded sounds go to the Windows Recycle Bin. They can be restored from there until it is emptied.
+„{0}“ liegt im Papierkorb von Windows.	“{0}” is in the Windows Recycle Bin.
+Das Löschen hat nicht geklappt. Es ist noch alles da.	Deleting didn’t work. Everything is still there.

@@ -1,0 +1,11 @@
+// Packt die ttf-Auszüge als WOFF2 (ohne glyf-Umformung, Brotli aus node)
+import fs from 'fs'; import zlib from 'zlib'; import path from 'path';
+const O = path.resolve(import.meta.dirname, '../schrift'), TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca', 'prep', 'CFF ', 'VORG', 'EBDT', 'EBLC', 'gasp', 'hdmx', 'kern', 'LTSH', 'PCLT', 'VDMX', 'vhea', 'vmtx', 'BASE', 'GDEF', 'GPOS', 'GSUB'];
+const b128 = n => { const a = [n & 127]; while (n >>= 7) a.unshift(n & 127 | 128); return a; };
+for (const f of fs.readdirSync(O).filter(x => x.endsWith('.ttf'))) { const t = fs.readFileSync(path.join(O, f)), n = t.readUInt16BE(4), v = [], daten = [];
+  let l = []; for (let i = 0; i < n; i++) { const p = 12 + 16 * i; l.push({ tag: t.toString('latin1', p, p + 4), a: t.readUInt32BE(p + 8), n: t.readUInt32BE(p + 12) }); }
+  l.sort((a, b) => a.tag < b.tag ? -1 : 1); const g = l.find(x => x.tag === 'glyf'), lo = l.find(x => x.tag === 'loca'); l = l.filter(x => x !== lo); l.splice(l.indexOf(g) + 1, 0, lo);
+  for (const x of l) { const k = TAGS.indexOf(x.tag), um = x.tag === 'glyf' || x.tag === 'loca' ? 3 << 6 : 0; v.push((k < 0 ? 63 : k) | um); if (k < 0) v.push(...Buffer.from(x.tag, 'latin1')); v.push(...b128(x.n)); const d = Buffer.from(t.subarray(x.a, x.a + x.n)); if (x.tag === 'head') d.writeUInt16BE(d.readUInt16BE(16) | 1 << 11, 16); daten.push(d); }
+  const br = zlib.brotliCompressSync(Buffer.concat(daten), { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 11, [zlib.constants.BROTLI_PARAM_MODE]: zlib.constants.BROTLI_MODE_FONT } }), dir = Buffer.from(v), kopf = Buffer.alloc(48); let lang = 48 + dir.length + br.length; lang += (4 - lang % 4) % 4;
+  kopf.write('wOF2', 0, 'latin1'); kopf.writeUInt32BE(0x00010000, 4); kopf.writeUInt32BE(lang, 8); kopf.writeUInt16BE(n, 12); kopf.writeUInt32BE(12 + 16 * n + daten.reduce((s, d) => s + d.length + (4 - d.length % 4) % 4, 0), 16); kopf.writeUInt32BE(br.length, 20); kopf.writeUInt16BE(1, 24);
+  const aus = Buffer.concat([kopf, dir, br]), z = Buffer.alloc(lang); aus.copy(z); fs.writeFileSync(path.join(O, f.replace('.ttf', '.woff2')), z); fs.unlinkSync(path.join(O, f)); console.log(f, lang); }

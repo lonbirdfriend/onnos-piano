@@ -1,0 +1,4 @@
+# Spaziergänge zu zwölf Sekunden: Name|Wetter|Angaben für --strecke (an=Kleidung, weg=Orte, ab=Halt+Breiten, gast= und oben= mit @Sekunde)
+spaziergang-tag||an=a1-strohhut,a4-latzhose weg=w2-strand,w1-sielhafen,w1-faehre ab=1+-0.4 gast=g3-dackel@4 oben=h1-moewen@1
+spaziergang-abend|abend|an=pulli-norweger weg=w3-dorfstrasse,w3-marktplatz,w4-gulfhof ab=1+-0.4 gast=g1-oma@5
+spaziergang-winter|winter|an=b6-daunenjacke,b6-klappmuetze,a5-strickschal weg=w4-gulfhof,w3-marktplatz,w3-dorfstrasse ab=1+-0.4 gast=g5-schneemann@4

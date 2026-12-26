@@ -1,0 +1,335 @@
+# Teestube: Onnos Zimmer, Laden, Schrank, Einrichten, Suche, Stimmen und was Onno beim Klicken sagt
+# Namen, Farben und Aufschriften der Gegenstände stehen in namen/kram.txt, Liedtitel in lieder.txt,
+# Beschriftungen rund um die Witze in witze.txt
+
+# ---------- Reiter und Knöpfe ----------
+Serie	Streak
+Laden	Shop
+Schrank	Wardrobe
+Einrichten	Decorate
+Tee	Tea
+Schnacken	Chat
+Tanzen	Dance
+Spazieren gehen	Go for a walk
+Spielen	Play
+Stimme an	Voice on
+Stimme aus	Voice off
+Klick, und Onno schnattert nur noch in Sprechblasen.	Click, and Onno will confine himself to speech bubbles.
+Klick, und Onno schnattert wieder laut.	Click, and Onno will chatter out loud again.
+
+# ---------- Zimmer ----------
+Teestube	Tea Room
+Dachboden	Attic
+Leuchtturm	Lighthouse
+Bootshaus	Boathouse
+Draußen	Outside
+in der Teestube	in the Tea Room
+auf dem Dachboden	in the attic
+im Leuchtturm	in the lighthouse
+im Bootshaus	in the boathouse
+Zinsen? Hab ich mal probiert. Musste rechnen. Nie wieder.	Interest? I tried it once. There was arithmetic. Never again.
+Du zahlst, wann du willst. Ich bin Seehund, ich hab Zeit.	Pay whenever you like. I’m a seal. My diary is empty.
+Ein Zimmer ist auch nur ein Eisloch mit Tapete.	A room is merely a hole in the ice with wallpaper.
+Beste Lage. Man sieht das Meer, und das Meer sieht zurück.	Prime location. You can see the sea, and the sea can see you.
+Vertrag? Handschlag. Na gut, Flossenschlag.	Contract? A handshake will do. Well. A flipper.
+Ich nehme Kluntjes, Heringe und Komplimente. Ach nee, nur Kluntjes.	I accept Kluntjes, herring and compliments. On reflection, just Kluntjes.
+Der Vormieter ist ausgezogen. War eine Krabbe. Sehr ordentlich.	The last tenant has moved out. A crab. Very tidy.
+Andere Makler tragen Krawatte. Ich trage Speck. Ist wärmer.	Other agents wear a tie. I wear blubber. It’s warmer.
+Robbert Robbe: noch {0} Kluntjes offen	Robbert the seal: {0} Kluntjes to go
+Robbert Robbe: „{0}“	Robbert the seal: “{0}”
+„{0}“	“{0}”
+Alles, {0}	All of it, {0}
+Noch ein Zimmer: {0}	Another room: {0}
+Gleich einziehen, {0} Kluntjes nach und nach abbezahlen. Keine Zinsen, keine Eile.	Move in now and pay off {0} Kluntjes bit by bit. No interest, no hurry.
+Auf Kredit nehmen	Take it on credit
+Vier Zimmer, null Schulden	Four rooms, no debts
+Robbert Robbe: „Mehr hab ich nicht. Höchstens noch ein Eisloch.“	Robbert the seal: “That’s all I have. Unless you’d care for a hole in the ice.”
+
+# ---------- Laden ----------
+Du hast heute geübt: Tagesdose öffnen	You’ve practised today: open the daily tin
+{0} Kluntjes aus der Tagesdose.	{0} Kluntjes from the daily tin.
+Der Laden wird gerade eingeräumt.	The shelves are still being stocked.
+Deine Favoriten sind da	Your favourites are in
+Du hast ihnen ein Herz gegeben, und heute liegen sie im Laden.	You gave them a heart, and today they’re in the shop.
+Immer da	Always in stock
+Eine Spielekiste für die Teestube. Das erste Spiel ist schon drin.	An arcade machine for the Tea Room. The first game is included.
+Gibt es nur in dieser Zeit.	Only at this time of year.
+Diese Woche	This week
+Ein Zimmer mehr	One more room
+Robbert Robbe vermittelt. Fast seriös.	Arranged by Robbert the seal. Almost respectable.
+Hast du	Yours
+Neue Stimmen für Onno	New voices for Onno
+Erst anhören, dann kaufen. Wechseln geht jederzeit im Schrank.	Listen first, then buy. You can switch in the wardrobe at any time.
+Kluntjes gibt es für Lieder, Lektionen und Übungen. Sterne bringen mehr, und Neues bringt mehr als immer dasselbe.	You earn Kluntjes with songs, lessons and exercises. Stars earn more, and something new earns more than the same old thing.
+Alles zurück	Put it all back
+Zur Probe: {0}	Trying out: {0}
+Zur Probe: {0} und {1}	Trying out: {0} and {1}
+Zur Probe: {0} Teile	Trying out: {0} items
+Zusammen	Total
+{0} und {1}	{0} and {1}
+Neujahr	New Year
+Winterzeit	Wintertime
+Valentinstag	Valentine’s Day
+Karneval	Carnival
+Ostern	Easter
+Frühling	Spring
+Sommer	Summer
+Herbst	Autumn
+Halloween	Halloween
+Kipkapkögel	Lantern Night
+Advent	Advent
+Weihnachten	Christmas
+
+# ---------- Farbtag ----------
+Farbtag	Colour Day
+Mittwochs und samstags steht hier der Farbtopf. Dann gibt es alles, was du hast, auch in Grün, Lila oder Blau.	On Wednesdays and Saturdays the dye pot is out. Then everything you own also comes in green, purple or blue.
+Heute ist Farbtag	Today is Colour Day
+Sobald du etwas gekauft hast, kann Onno es umfärben.	Once you’ve bought something, Onno can dye it.
+Such etwas aus, das du schon hast. Onno rührt den Farbtopf um.	Pick something you already own. Onno will stir the dye pot.
+Rot	Red
+Orange	Orange
+Gelb	Yellow
+Grün	Green
+Türkis	Turquoise
+Blau	Blue
+Lila	Purple
+Rosa	Pink
+
+# ---------- Ein Teil aus der Nähe ----------
+Hut	Hat
+Brille	Glasses
+Bart und Schnabel	Beard and beak
+Für den Hals	For the neck
+Oberteil	Top
+Für den Rücken	For the back
+Schuhe	Shoes
+Freund	Friend
+Möbel	Furniture
+Kleinkram	Oddments
+Für die Wand	For the wall
+Teppich	Rug
+Tapete	Wallpaper
+Fußboden	Floor
+Umgebung	Scenery
+Zum Zimmer	To the room
+Zum Laden	To the shop
+Nächstes Teil	Next item
+Voriges Teil	Previous item
+{0} von {1}	{0} of {1}
+An Onno	On Onno
+Nur das Teil	Just the item
+Drehen	Turn
+{0}. So sieht es links bei Onno aus.	{0}. On the left you can see how it suits Onno.
+{0}. Links steht es schon zur Probe.	{0}. It’s already on trial on the left.
+Diese Farbe nehmen	Use this colour
+Gehört dir	It’s yours
+Es fehlen {0}	Short by {0}
+Färben	Dye
+Kaufen	Buy
+Ausziehen	Take off
+Wegstellen	Put away
+Anprobieren	Try on
+Ausprobieren	Try out
+
+# ---------- Schrank ----------
+Hüte	Hats
+Brillen	Glasses
+Bärte	Beards
+Hals	Neckwear
+Oberteile	Tops
+Rücken	On the back
+Freunde	Friends
+Stimme	Voice
+Onnos Stimme	Onno’s voice
+Mehr Stimmen im Laden	More voices in the shop
+1 Treffer	1 match
+{0} Treffer	{0} matches
+Über 60 Treffer	Over 60 matches
+aus allen Fächern	from every compartment
+Gerade nichts an	Nothing on at the moment
+An: {0}	Wearing: {0}
+{0}: {1}	{0}: {1}
+Überrasch mich	Surprise me
+Alles ausziehen	Take it all off
+Hier ist noch nichts. Im Laden liegt jeden Tag etwas anderes.	Nothing here yet. The shop has something different every day.
+Mütze	Cap
+Südwester	Sou’wester
+Sonnenbrille	Sunglasses
+Krone	Crown
+Blumenkranz	Flower Crown
+Hexenhut	Witch’s Hat
+Kopfhörer	Headphones
+Rote Mütze	Santa Hat
+Hatte er schon immer	He’s always had it
+3 Tage in Folge	3 days in a row
+7 Tage in Folge	7 days in a row
+30 Tage in Folge	30 days in a row
+Spiel das Lied „{0}“	Play the song “{0}”
+Drei Sterne im Gehörtraining	Three stars in ear training
+Gibt es im Dezember	Appears in December
+
+# ---------- Einrichten ----------
+Wand	Wall
+Teppiche	Rugs
+Zieh etwas ins Zimmer oder klick es an. Auch Onno lässt sich verschieben.	Drag something into the room or click it. Onno can be moved too, under protest.
+Wo soll Onno stehen?	Where should Onno stand?
+Klick, und es ist umgeräumt.	One click and it’s done.
+Am Deich	By the sea wall
+Alles weggeräumt. Es gehört dir natürlich noch.	All cleared away. It’s still yours, of course.
+Rückgängig	Undo
+{0}, steht auch hier, wird getauscht	{0}, also in this room, will be swapped
+{0}, {1}, wird getauscht	{0}, {1}, will be swapped
+Eine neue Farbe anrühren lassen	Have a new colour mixed
+Spiegeln	Flip
+Nach vorn	Bring forward
+Nach hinten	Send back
+Kleiner	Smaller
+Größer	Larger
+{0} %	{0}%
+Wegräumen	Put away
+Kommt in die Truhe und gehört dir weiter. Geht auch mit Entf	Goes into the chest and stays yours. The Delete key works too
+Rückgängig (Strg+Z)	Undo (Ctrl+Z)
+Wiederholen (Strg+Y)	Redo (Ctrl+Y)
+Einrasten an Kanten und Mitten. Mit gedrückter Alt-Taste geht es kurz ohne	Snap to edges and centres. Hold Alt to do without for a moment
+Foto vom Zimmer machen	Take a photo of the room
+Alles weg	Clear all
+Räumt alle Möbel aus diesem Zimmer in die Truhe	Puts all the furniture from this room into the chest
+Foto gemacht. Es liegt bei deinen Bildern.	Photo taken. It’s in your Pictures folder.
+Zeigen	Show
+Das Foto ließ sich nicht speichern.	The photo could not be saved.
+
+# ---------- Rechte Maustaste ----------
+Üben	Practise
+Mitspielen	Play along
+Nur anhören	Just listen
+Kein Favorit mehr	Remove from favourites
+Zu den Favoriten	Add to favourites
+Im Ordner zeigen	Show in folder
+Genauer ansehen	Take a closer look
+Im Zimmer zeigen	Show in the room
+Ins Zimmer stellen	Put in the room
+Aussuchen	Choose
+Anziehen	Put on
+Nächste Farbe	Next colour
+Alles wegräumen	Put everything away
+Neu färben	Dye it
+Entf	Del
+Strg+Z	Ctrl+Z
+
+# ---------- Suche. Die langen Wortreihen sieht niemand, sie sind nur zum Finden da ----------
+Im Laden suchen	Search the shop
+Im Schrank suchen	Search the wardrobe
+In deinen Sachen suchen	Search your things
+Suche leeren	Clear search
+Nicht mehr oben zeigen	Stop showing at the top
+Als Favorit merken: steht dann oben	Save as a favourite: moves to the top
+Alle Farben zeigen	Show all colours
+Gemerkt. Liegt es im Laden, steht es ganz oben.	Noted. When it’s in the shop, it will be right at the top.
+Gemerkt. Favoriten stehen ab jetzt oben.	Noted. Favourites now come first.
+Hut Hüte Mütze Kopf	hat hats cap head
+Brille Brillen Augen	glasses spectacles goggles eyes
+Bart Bärte Schnabel	beard beards moustache beak
+Hals Schal Kette	neck neckwear scarf necklace
+Oberteil Oberteile Jacke Pullover	top tops jacket jumper sweater
+Rücken Rucksack Flügel	back backpack rucksack wings
+Schuhe Schuh Füße	shoes shoe boots feet
+Freund Freunde Tier	friend friends animal pet
+Kleinkram Deko	oddments knick-knacks ornament
+Wand Bild	wall picture
+Teppich Teppiche	rug rugs carpet
+Tapete Tapeten	wallpaper wallpapers
+Fußboden Boden Diele	floor floorboards flooring
+Draußen Umgebung Aussicht	outside outdoors scenery view
+Und noch {0}. Tipp ein bisschen mehr, dann wird es genauer.	And {0} more. Type a little more to narrow it down.
+Nichts gefunden	Nothing found
+{0} gibt es nichts zu „{1}“. Probier ein kürzeres Wort, zum Beispiel „Hut“ oder „rot“.	{0} there’s nothing for “{1}”. Try a shorter word, such as “hat” or “red”.
+Im Laden	In the shop
+Im Schrank	In the wardrobe
+In deinen Sachen	Among your things
+Heute im Laden	In the shop today
+Zum Umfärben	Ready to dye
+Das hast du schon. Heute gibt es dafür den Farbtopf.	You already own these. The dye pot is out today.
+Kommt ein andermal	Some other day
+Gib ihm ein Herz, dann liegt es ganz oben, sobald es im Laden ist.	Give it a heart and it will be right at the top once it’s in the shop.
+nicht heute	not today
+
+# ---------- Serie ----------
+Tag in Folge	day in a row
+Tage in Folge	days in a row
+Heute ist geschafft.	That’s today done.
+Spiel heute, dann werden es {0}.	Play today to make it {0}.
+Spiel heute, dann geht es los.	Play today to get started.
+Nächstes Ziel: {0} Tage. Dafür gibt es	Next goal: {0} days. Reward:
+Rekord	Best
+Tag insgesamt	day in total
+Tage insgesamt	days in total
+{0} von 2	{0} of 2
+Rettungsringe	Lifebelts
+Verpasst du einen Tag, wirft Onno einen Rettungsring, und die Serie hält. Nach sieben Tagen gibt es einen neuen. Es zählt jede Übung, jedes Lied und auch eine Weile freies Spielen.	If you miss a day, Onno throws you a lifebelt and the streak holds. After seven days you get a new one. Every exercise and every song counts, and so does simply playing for a while.
+MDMDFSS	MTWTFSS
+Wie viel darf Onno reden?	How much may Onno talk?
+Quasselstrippe	Chatterbox
+Nur Hallo	Just hello
+Urlaub	On holiday
+Stimme: {0}	Voice: {0}
+Ein Tag geübt. Hier geht’s zu Onno.	One day of practice. This way to Onno.
+{0} Tage in Folge. Hier geht’s zu Onno.	{0} days in a row. This way to Onno.
+Heute noch nicht geübt. Hier geht’s zu Onno.	No practice yet today. This way to Onno.
+Heute üben	Practise today
+
+# ---------- Onno redet ----------
+Später	Later
+Onnos Klavier	Onno’s Piano
+
+# ---------- Stimmen ----------
+Anhören	Listen
+Ist an	In use
+Nehmen	Use this
+Onno, gemütlich	Onno, at ease
+Seine normale Stimme. Weich und tief.	His usual voice. Soft and low.
+Moin. So red ich, wenn ich gut geschlafen hab.	Moin. This is me after a decent night’s sleep.
+Alte Möwe	Old gull
+Etwas knarzig, wie früher.	A little creaky, as in the old days.
+So klang ich vor dem ersten Tee.	This is me before the first cup of tea.
+Brummbär	Grumbly bear
+Waldhorn. Ganz tief und rund.	French horn. Very low and round.
+Ich bin jetzt ein Bär. Ein sehr kleiner.	I am a bear now. A very small one.
+Opa Harm	Grandpa Harold
+Fagott. Erzählt gern von früher.	Bassoon. Likes to talk about the old days.
+Früher war mehr Watt. Und weniger Handy.	There used to be more mud. And fewer telephones.
+Regentropfen	Raindrops
+Kalimba. Tropft und plätschert.	Kalimba. Drips and trickles.
+Plitsch, platsch. Endlich Schietwetter.	Drip, drop. Proper weather at last.
+Holzschuh	Wooden clog
+Marimba. Klappert freundlich.	Marimba. Clatters amiably.
+Klapper, klapper. Ich trag die Schuhe im Hals.	Clip, clop. I keep the shoes in my throat.
+Teelöffel	Teaspoon
+Vibrafon. Klingt nach Teetasse.	Vibraphone. Sounds like a teacup.
+Dreimal rühren ist Ostfriesenrecht.	Three cups is the minimum. I don’t make the rules.
+Muschel	Seashell
+Okarina. Da hört man das Meer.	Ocarina. You can hear the sea in it.
+Halt mich ans Ohr. Rauscht es?	Hold me to your ear. Any sea?
+Shantychor	Shanty choir
+Alle auf einmal. Fast gleichzeitig.	All of them at once. Very nearly together.
+Wir sind viele. Und alle haben Hunger.	There are many of us. Nobody has had lunch.
+Quetschkommode	Squeezebox
+Bandoneon. Ein bisschen wehmütig.	Bandoneon. A touch wistful.
+Paris? Nee. Pewsum.	Paris? No. Behind the fish shop.
+Kellerbass	Cellar bass
+Kontrabass, gezupft. Lässig.	Double bass, plucked. Unhurried.
+Jazz. Da ist jeder Fehler Absicht.	Jazz. Every mistake is intentional.
+Himmelsharfe	Heavenly harp
+Harfe. Benimmt sich trotzdem daneben.	Harp. Misbehaves regardless.
+Ich bin ein Engel. Frag nicht nach.	I am an angel. Please don’t look into it.
+
+# ---------- Klanggruppen ----------
+Lieder	Songs
+Klaviere	Pianos
+Orgeln und Akkordeon	Organs and accordion
+Zum Träumen	For dreaming
+Gitarren und Bass	Guitars and bass
+Geigen und Chor	Strings and choir
+Zum Pusten	Wind & brass
+Trommeln	Drums
+Verrückt und elektronisch	Weird and electronic
+Meine Klänge	My sounds

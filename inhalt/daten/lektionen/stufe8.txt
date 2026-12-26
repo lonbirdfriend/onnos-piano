@@ -1,0 +1,267 @@
+# Stufe 8: Konzertreif
+# Melodien an lesbaren Noten geprüft, alles gemeinfrei:
+# Bruder Jakob (Volksgut); Trumpet Voluntary (Jeremiah Clarke, gest. 1707), ABC-Noten „Trumpet Voluntary“ und „The Temple“ (Playford 1701) auf abcnotation.com, Sammlung colinhume.com;
+# Sonate C-Dur KV 545 (Mozart), Takt 1 bis 4; Habanera aus Carmen (Bizet, gest. 1875, nach Iradier, gest. 1865), 8notes.com/scores/458.asp und en.wikipedia.org/wiki/Habanera_(aria), Melodie leicht vereinfacht;
+# In der Halle des Bergkönigs (Grieg, gest. 1907), en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King, von h-Moll nach a-Moll versetzt; Mein Hut, der hat drei Ecken (Volksgut), Notenblatt des Bayerischen Musikrats.
+# „Flut am Abend“ und „Leuchtfeuer“ sind eigene Stücke für dieses Programm, ebenso alle Begleitungen außer bei Mozart.
+
+lektion|s8-fingerpedal|8|Pedal ohne Pedal|Die Finger lassen den Klang stehen
+schritt|akkord|Ein Klavierpedal hält Töne fest. Deine Finger können das auch. Drück mit links C, G und H nacheinander und lass alle drei liegen, bis sie zusammen klingen. Das E, das dem Cmaj7 noch fehlt, bringt im Stück die rechte Hand mit.
+ziel|48 55 59
+finger|5 2 1
+name|Cmaj7
+schritt|akkord|Dasselbe von F aus, hier kommt das fehlende A später von rechts. Erst wenn alles klingt, zieht die Hand um. Je später du loslässt, desto kleiner wird das Loch zwischen den Akkorden.
+ziel|41 48 52
+finger|5 2 1
+name|Fmaj7
+schritt|legato|Rechts wird gebunden: Jeder Ton wartet, bis der nächste da ist. So beginnt gleich die Melodie.
+ziel|76 74 72 71 67
+finger|5 4 3 2 1
+schritt|stueck|Flut am Abend. Links bleiben in jedem Takt alle drei Tasten liegen, auch wenn in den Noten nur Viertel stehen. Dann schwimmt der Klang, als hättest du ein Pedal unter dem Fuß.
+takt|3/4
+bpm|84
+r|e5(5):2 d(4) | c(3) h4(2) g(1) | a(2):2 c5(4) | h4(3):3
+r|e5(5):2 d(4) | c(3) h4(2) g(1) | a(2) c5(4) d(5) | h4(3):2 g(1)
+r|g4(1) h(2) e5(5) | d(4):2 c(3) | h4(2):2 d5(4) | c(3):3
+l|f2(5) c3(2) e(1) | c3(5) g(2) h(1) | f2(5) c3(2) e(1) | c3(5) g(2) h(1)
+l|f2(5) c3(2) e(1) | a2(5) e3(2) g(1) | d3(5) a(2) c4(1) | g2(5) d3(2) f(1)
+l|c3(5) g(2) h(1) | d3(5) a(2) c4(1) | g2(5) d3(2) f(1) | c3(5) g(2) c4(1)
+
+lektion|s8-kanon|8|Zwei Hände, zwei Köpfe|Ein Kanon mit dir selbst
+schritt|stueck|Bruder Jakob kennst du. Heute lernt ihn die linke Hand, und zwar so gut, dass sie dich nicht mehr braucht. Spiel ihn, bis du dabei an etwas anderes denken kannst.
+bpm|92
+l|c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5) | e(3) f(2) g(1):2 | e(3) f(2) g(1):2
+l|g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2
+schritt|stueck|Jetzt die Stelle, an der es knifflig wird: Rechts ist schon zwei Takte weiter. Hör nicht auf beide Hände gleich stark. Folge einer und lass die andere einfach laufen.
+bpm|66
+r|e5(3) f(4) g(5):2 | e(3) f(4) g(5):2 | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1)
+l|c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5) | e(3) f(2) g(1):2 | e(3) f(2) g(1):2
+schritt|stueck|Der ganze Kanon. Rechts fängt an, links kommt zwei Takte später dazu und bleibt bis zum Schluss hinterher. Beide Hände singen dasselbe, nur versetzt. Am Ende läuten zwei Glocken.
+bpm|76
+r|c5(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+r|c5(1) d(2) e(3) c(1) | c(1) d(2) e(3) c(1) | e(3) f(4) g(5):2 | e(3) f(4) g(5):2
+r|g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | g(4):.5 a(5):.5 g(4):.5 f(3):.5 e(2) c(1) | c(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+r|c5(4) g4(1) c5(4):2 | c(4) g4(1) c5(4):2
+l|-:4 | -:4 | c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5)
+l|e(3) f(2) g(1):2 | e(3) f(2) g(1):2 | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5)
+l|c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2 | c3(5) d(4) e(3) c(5) | c(5) d(4) e(3) c(5)
+l|e(3) f(2) g(1):2 | e(3) f(2) g(1):2 | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5) | g(2):.5 a(1):.5 g(2):.5 f(3):.5 e(4) c(5)
+l|c(1) g2(4) c3(1):2 | c(1) g2(4) c3(1):2
+
+lektion|s8-ddur|8|D-Dur strahlt|Zwei Kreuze für die Trompeten
+schritt|folge|D-Dur hat zwei schwarze Tasten: Fis und Cis. Die Finger gehen wie in C-Dur, nach dem Fis wandert der Daumen unten durch aufs G.
+ziel|62 64 66 67 69 71 73 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Mit links auch: Nach dem Daumen auf dem A steigt Finger 3 hinüber aufs H, Finger 2 nimmt das Cis.
+ziel|50 52 54 55 57 59 61 62
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|Ein Festmarsch von Jeremiah Clarke, über 300 Jahre alt und auf vielen Hochzeiten zu hören. Barocktrompeten spielten am liebsten in D-Dur. Der Daumen wartet auf dem A, der Rest liegt schon richtig.
+bpm|100
+vz|2
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+schritt|stueck|Der Marsch mit Mittelteil. Links schreitet erst in Halben, ruht dann auf Quinten und geht beim zweiten Mal in Vierteln los. Spiel stolz, nicht schnell. Da zieht jemand in eine Kirche ein, der muss keinen Bus kriegen.
+bpm|96
+vz|2
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+r|a4(3) fis(1):.5 g(2):.5 a(3) d5(5) | a4(3) fis(1):.5 g(2):.5 a(3) d5(5) | a4(1) d5(2):.5 e(3):.5 fis(5) d(3) | cis(2):1.5 h4(1):.5 a(2):2
+r|e5(4) cis(2):.5 d(3):.5 e(4) fis(5) | e(4) cis(2):.5 d(3):.5 e(4) fis(5) | e(4) d(3):.5 cis(2):.5 h4(1):1.5 a(2):.5 | a(1):4
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2) e(3) fis(4) e(3):.5 d(2):.5 | e(3) a4(1) a a
+r|d5(2):2 e(3):2 | fis(4):1.5 g(5):.5 fis(4) e(3) | d(2):.5 e(3):.5 d(2):.5 e(3):.5 e:1.5 d(2):.5 | d:4
+l|d3(1):2 a2(4):2 | d3(1):2 a2(4):2 | h2(3):2 d3(1):2 | a2(4):4
+l|d3(1):2 a2(4):2 | d3(1):2 a2(4):2 | g2(5):2 a(4):2 | d3(1):4
+l|d3+a3(1):2 d+a(1):2 | d3+a3(1):2 d+a(1):2 | d3+a3(1):4 | a2+e3(1):4
+l|a2+e3(1):3 d3+a3(1) | a2+e3(1):3 d3+a3(1) | a2+e3(1):2 e2+h2(1):2 | a2+e3(1):4
+l|d3(2) h2(4) cis3(3) a2(5) | d3(2) e(1) d(2) cis(3) | h2(4) cis3(3) d(2) e(1) | a2(5) h(4) cis3(3) a2(5)
+l|d3(2) h2(4) cis3(3) a2(5) | d3(1) cis(2) h2(3) a(4) | g(5):2 a(4):2 | d3(1):4
+
+lektion|s8-triller|8|Der Triller|Der Festmarsch geht weiter, mit Glanz
+schritt|stueck|Ein Triller ist ein schneller Wechsel zwischen zwei Nachbartönen. Erst langsam, dann doppelt so schnell, dann noch einmal. Die Finger bleiben dicht über den Tasten, das Handgelenk bleibt weich.
+bpm|60
+vz|2
+r|e5(2) fis(3) e fis | e5(2):.5 fis5(3):.5 e5:.5 fis5:.5 e5:.5 fis5:.5 e5:.5 fis5:.5 | e5(2):.25 fis5(3):.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 e5:.25 fis5:.25 | d5(1):4
+schritt|stueck|Zu Clarkes Zeit fing ein Triller meist mit dem oberen Ton an. Er reibt sich kurz und fällt dann nach unten. Zum Schluss kommt ein kleiner Schwung von unten: D, E, und du landest auf dem Fis.
+bpm|60
+vz|2
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):4 | d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):4
+schritt|stueck|Der neue Mittelteil, erst nur rechts. Jetzt trillern A und Gis, die Finger machen dasselbe wie eben. Nach Takt 4 springt der Daumen vom tiefen D hinauf zum Fis. Üb den Sprung ein paarmal stumm: erst schaut das Auge hin, dann kommt die Hand.
+bpm|66
+vz|2
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) d(1) d(4) a4(1) | d5(5) a4(3) fis(2) d(1)
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) e(1):.5 d(2):.5 d(1):.5 e(2):.5 fis(3):.5 g(4):.5 | e(2):4
+schritt|stueck|Der Festmarsch aus der letzten Lektion geht weiter: vier Takte Marsch mit Trillern, der neue Mittelteil, dann der Marsch zum Schluss. Links liegt ruhig wie eine Orgel, nur die Fanfare in Takt 8 spielen beide Hände. Lieber langsam und gleichmäßig als schnell.
+bpm|76
+vz|2
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):1.5 g(4):.5 fis(3) e(2) | d(1):.5 e(2):.5 d(1):.5 e(2):.5 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.5 | d:4
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) d(1) d(4) a4(1) | d5(5) a4(3) fis(2) d(1)
+r|fis5(1):2 a5(3):.25 gis5(2):.25 a5:.25 gis5:.25 a5:.25 gis5:.25 fis5(1):.25 gis(2):.25 | a5(4):1.5 h(5):.5 a(4) g(3) | fis(2) e(1):.5 d(2):.5 d(1):.5 e(2):.5 fis(3):.5 g(4):.5 | e(2):4
+r|d5(1):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | fis5(3):1.5 g(4):.5 fis(3) e(2) | d(1):.5 e(2):.5 d(1):.5 e(2):.5 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.5 | d:4
+l|d3+a3(1):2 a2+e3(1):2 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2 | d3+a3(1):4
+l|d3+a3(1):2 h2+e3(1):2 | a2+e3(1):4 | d3+a3(1):4 | d3(1) a2(2) fis(3) d(5)
+l|d3+a3(1):2 h2+e3(1):2 | a2+e3(1):4 | d3+a3(1):2 g2+d3(1):2 | a2+e3(1):4
+l|d3+a3(1):2 a2+e3(1):2 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2 | d3+a3(1):4
+
+lektion|s8-alberti|8|Mozarts Motor|Der Alberti-Bass läuft von allein
+schritt|stueck|Mozart nannte diese Sonate eine kleine für Anfänger. Links greifst du zuerst ganze Akkorde. So lernt die Hand die Wege, bevor sie rennen muss. Beide Hände wohnen hier oben, darum steht links im Violinschlüssel.
+bpm|66
+l|c4+e+g(1):4 | d4+f+g(1):2 c4+e+g(1):2 | c4+f+a(1):2 c4+e+g(1):2 | h3+d4+g(1):2 c4+e+g(1):2
+schritt|stueck|Dieselben Griffe, aufgefächert: unten, oben, Mitte, oben. Den Alberti-Bass kennst du aus Stufe 7. Neu ist, dass er nur summt. Der Daumen kommt ständig dran, also spielt er am leisesten.
+bpm|84
+l|c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | d4(5):.5 g4(1):.5 f4(2):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4(5):.5 a4(1):.5 f4(2):.5 a4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | h3(5):.5 g4(1):.5 d4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+schritt|stueck|Die Melodie. Drei Töne steigen auf, und schon weiß jeder, wer das geschrieben hat. Die Pausen sind Absicht: Da holt sie Luft.
+bpm|84
+r|c5(1):2 e(3) g(5) | h4(1):1.5 c5(2):.25 d(3):.25 c(2) -:1 | a5(3):2 g(2) c6(5) | g5(3) f(2):.5 e(1):.25 f(2):.25 e(1) -:1
+schritt|stueck|Beides zusammen, so wie Mozart es 1788 aufgeschrieben hat, nur ohne Triller auf dem F. Wer mag, setzt ihn wieder ein. Den Schlussakkord haben wir angehängt, denn eigentlich geht es noch lange weiter.
+bpm|92
+r|c5(1):2 e(3) g(5) | h4(1):1.5 c5(2):.25 d(3):.25 c(2) -:1 | a5(3):2 g(2) c6(5) | g5(3) f(2):.5 e(1):.25 f(2):.25 e(1) -:1
+r|e5+g5+c6(5):4
+l|c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | d4(5):.5 g4(1):.5 f4(2):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4(5):.5 a4(1):.5 f4(2):.5 a4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5 | h3(5):.5 g4(1):.5 d4(3):.5 g4(1):.5 c4(5):.5 g4(1):.5 e4(3):.5 g4(1):.5
+l|c4+e+g(1):4
+
+lektion|s8-chromatik|8|Alle zwölf Töne|Die chromatische Leiter
+schritt|folge|Chromatisch heißt: keine Taste auslassen, weiß wie schwarz. Finger 3 nimmt alle schwarzen, der Daumen die weißen. Nur wo zwei weiße nebeneinanderliegen, hilft Finger 2.
+ziel|60 61 62 63 64 65 66 67 68 69 70 71 72
+finger|1 3 1 3 1 2 3 1 3 1 3 1 2
+schritt|folge|Abwärts klingt es, als würde jemand langsam vom Sofa rutschen. Halt die Hand klein und nah an den schwarzen Tasten.
+ziel|72 71 70 69 68 67 66 65 64 63 62 61 60
+finger|2 1 3 1 3 1 3 2 1 3 1 3 1
+schritt|stueck|Carmen betritt die Bühne und rutscht genau diese Leiter hinunter, vom hohen D bis zum G ohne eine einzige Lücke. Mehr braucht Bizet nicht für eine der berühmtesten Melodien der Oper.
+takt|2/4
+bpm|58
+vz|-1
+r|-:1 d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1)
+schritt|stueck|Dazu der Habanera-Bass: lang, kurz, dann zwei gleiche. Er bleibt stur, egal was oben passiert. Rechts darf ein bisschen trödeln, links nicht. Das zweite Mal gern leiser, dann hören alle genauer hin.
+takt|2/4
+bpm|54
+vz|-1
+r|-:1 d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1) d5(5):.5 cis(4):.5 | c5(3):.5 c:.25 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 gis(3):.5 g(1):.5 | f(3) g(4):.5 f(3):.5
+r|e(2):.5 -:.5 d5(5):.5 cis(4):.5 | c5(3):.75 c:.25 h4(1):.5 b(3):.5 | a4(1):.75 a:.25 g(3):.5 f(2):.5 | e(1) f(3):.5 e(2):.5
+r|d(1):2
+l|-:2 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5
+l|a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5
+l|d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5 | d3(5):.75 a3(1):.25 f3(3):.5 a3(1):.5
+l|a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5 | a2(5):.75 g3(1):.25 e3(2):.5 g3(1):.5
+l|d3+a3(1):2
+
+lektion|s8-tempo|8|Schneller werden|Der Bergkönig wacht auf
+schritt|stueck|Schnell wird man langsam. Das ist Griegs Bergkönig, hier in a-Moll und noch im Halbschlaf. Spiel so ruhig, dass kein Ton danebengeht. Was die Finger jetzt lernen, können sie später im Galopp.
+bpm|60
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+schritt|stueck|Ein alter Übetrick: Mach die Achtel absichtlich humpelig, lang und kurz im Wechsel. Der kurze Ton zwingt den Finger, schon vorher bereit zu sein. Danach fühlt sich das glatte Tempo leicht an.
+bpm|63
+r|a4(1):.75 h(2):.25 c5(3):.75 d(4):.25 e(5):.75 c(3):.25 e(5) | dis5(4):.75 h4(1):.25 dis5(4) d(4):.75 b4(2):.25 d5(4)
+r|a4(1):.75 h(2):.25 c5(1):.75 d(2):.25 e(3):.75 c(1):.25 e(3):.75 a(5):.25 | g5(4):.75 e(2):.25 c(1):.75 e(2):.25 g(4) -:1
+schritt|stueck|Links stampfen die Trolle dazu, immer kleiner Finger und Daumen. In Takt 5 springt die Melodie nach oben und der Bass nach unten, die Pause davor gehört dem Sprung. Dreh das Tempo erst höher, wenn es zweimal klappt, und dann nur ein kleines Stück.
+bpm|76
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(5):.5 gis(3):.5 h(5) | e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(4) -:1
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) -:1
+l|e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) -:1
+schritt|stueck|Jetzt rennt alles. Fang leise an und werd mit jeder Zeile lauter. Geht es schief, war es ein Tick zu schnell, sonst nichts. Dann eine Stufe zurück. Die Schläge am Ende sind von uns, der Schreck gehört dir.
+bpm|112
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(5):.5 gis(3):.5 h(5) | e5(1):.5 fis(2):.5 gis(3):.5 a(4):.5 h(5):.5 gis(3):.5 h(5) | c6(5):.5 gis5(3):.5 c6(5) h5(4) -:1
+r|a4(1):.5 h(2):.5 c5(3):.5 d(4):.5 e(5):.5 c(3):.5 e(5) | dis5(4):.5 h4(1):.5 dis5(4) d(4):.5 b4(2):.5 d5(4) | a4(1):.5 h(2):.5 c5(1):.5 d(2):.5 e(3):.5 c(1):.5 e(3):.5 a(5):.5 | g5(4):.5 e(2):.5 c(1):.5 e(2):.5 g(4) -:1
+r|a4+c5+e5(5) -:1 a4+c5+e5(5) -:1 | a4(1):4
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) -:1
+l|e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) h(1) | e2(5) h(1) e(5) -:1
+l|a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | a2(5) e3(1) a2(5) e3(1) | c3(5) g(1) c(5) g(1)
+l|a2+e3(1) -:1 a2+e3(1) -:1 | a2(5):4
+
+lektion|t-ddur|8|Sprint mit Rückenwind|So wird eine Tonleiter schnell
+schritt|stueck|Die D-Dur-Leiter kennst du, jetzt kriegt sie Tempo. Dafür humpelt sie erst, wie der Bergkönig: lang und kurz, dann kurz und lang. So ist jeder Finger einmal schnell und hat danach Zeit zum Lockerlassen.
+bpm|60
+vz|2
+r|d4(1):.75 e(2):.25 fis(3):.75 g(1):.25 a(2):.75 h(3):.25 cis5(4):.75 d(5):.25 | cis(4):.75 h4(3):.25 a(2):.75 g(1):.25 fis(3):.75 e(2):.25 d(1)
+r|d4(1):.25 e(2):.75 fis(3):.25 g(1):.75 a(2):.25 h(3):.75 cis5(4):.25 d(5):.75 | cis(4):.25 h4(3):.75 a(2):.25 g(1):.75 fis(3):.25 e(2):.75 d(1)
+schritt|stueck|Jetzt Sprints: vier schnelle Töne, dann stehen bleiben und den Arm schwer werden lassen. Zieht es im Unterarm oder tut etwas weh, ist das Training vorbei.
+bpm|60
+vz|2
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2) a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4) | d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1) g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1)
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+schritt|stueck|Aus den Sprints wird ein Matrosentanz mit ruhigen Vierteln links. In Takt 5 springt der Daumen eine Oktave höher, und am Schluss rennt die Leiter in einem Zug ins Ziel.
+bpm|69
+vz|2
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.5 a(2):.5 h(3):.5 a(2):.25 g(1):.25 fis(3) | e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.5 h(3):.5 a(2):.25 g(1):.25 fis(3):.25 e(2):.25 fis(3):.5 e(2):.5
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+r|d5(1):.5 fis(3):.5 a(5):.5 fis(3):.5 g(4):.25 fis(3):.25 e(2):.25 d(1):.25 e(2) | e5(2):.5 g(4):.5 fis(3):.25 g(4):.25 fis(3):.25 e(2):.25 d(1) fis(3)
+r|d5(1):.5 fis(3):.5 a(5):.5 fis(3):.5 g(4):.25 fis(3):.25 e(2):.25 d(1):.25 e(2) | g5(4):.25 fis(3):.25 e(2):.25 d(1):.25 cis(3):.25 h4(2):.25 a(1):.25 h(2):.25 cis5(3):.5 e(5):.5 a4(1)
+r|d4(1):.25 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):.25 cis(4):.25 h4(3):.25 a(2):.25 g(1):.25 fis(3) | g(1):.25 fis(3):.25 e(2):.25 fis(3):.25 g(1):.5 e(2):.5 d(1):2
+r|d4(1):.5 e(2):.25 fis(3):.25 g(1):.25 a(2):.25 h(3):.25 cis5(4):.25 d(5):2
+l|d3(5) a(1) d(5) a(1) | a2(4) g(5) a(4) e3(1) | d3(5) a(1) e(2) d(3) | a2(5) a(5) d3(2):2
+l|d3(5) fis(3) g(2) a(1) | a2(5) cis3(3) d(2) a2(5) | d3(5) fis(3) g(2) a(1) | e3(1) a2(5) e3(1) a2(5)
+l|d3(5) a(1) e(2) d(3) | a2(5) a(5) d3(2):2 | d3(1) a2(2) d2(5):2
+
+lektion|s8-auswendig|8|Auswendig|Noten weg, Lied bleibt
+schritt|stueck|Mein Hut, der hat drei Ecken. Spiel die erste Hälfte und such dir Merkpunkte: Wo springt es? Wo ist Pause? Welcher Ton ist der höchste? Wer das weiß, muss sich keine einzelnen Töne merken.
+takt|3/4
+bpm|126
+r|-:2 g4(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(2) | f(3):2 g(4) | a(5):2 g(4) | e(2):3
+schritt|rhythmus|Jetzt steht nur noch der Rhythmus da, die Töne spielst du aus dem Kopf. Los geht es mit dem G. Geprüft wird hier nur der Takt, ob die Töne stimmen, sagt dir allein dein Ohr. Bleibst du hängen, steig beim nächsten Merkpunkt wieder ein.
+takt|3/4
+bpm|112
+werte|-2 1 2 1 2 1 1 2 -2 1 2 1 2 1 3
+schritt|stueck|Das ganze Lied, jetzt mit der linken Hand dazu. Die zweite Hälfte ist fast die erste, nur der Schluss klettert hinauf zum C. Du musst dir also bloß eine Hälfte merken und eine Abzweigung.
+takt|3/4
+bpm|120
+r|-:2 g4(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(2) | f(3):2 g(4) | a(5):2 g(4) | e(2):2 -:1
+r|-:2 g(3) | c5(5):2 g4(3) | f(2):2 e(1) | f(3) d(1):2
+r|-:2 e(3) | f(1):2 g(2) | a(3):2 h(4) | c5(5):3
+l|-:3 | c3(5) e+g(1):2 | c3(5) e+g(1):2 | h2(5) d3+f(1):2
+l|g2(5) h+f3(1):2 | h2(5) d3+f(1):2 | g2(5) h+f3(1):2 | c3(5) e+g(1):2
+l|c3(5):3 | c3(5) e+g(1):2 | c3(5) e+g(1):2 | h2(5) d3+f(1):2
+l|g2(5) h+f3(1):2 | h2(5) d3+f(1):2 | g2(5) h+f3(1):2 | c3+e+g(1):3
+schritt|rhythmus|Zum Schluss das ganze Lied aus dem Kopf, nur rechts und wie beim Singen: Bei „Hut“ bleibst du still und denkst den Ton nur. Erst der allerletzte Hut wird wieder gespielt. Wer das schafft, hat das Lied wirklich im Kopf.
+takt|3/4
+bpm|108
+werte|-2 1 -2 1 2 1 1 2 -2 1 2 1 2 1 -3 -2 1 2 1 2 1 1 2 -2 1 2 1 2 1 3
+
+lektion|s8-vorspiel|8|Dein Vorspielstück|Leuchtfeuer, in drei Teilen
+schritt|stueck|Leuchtfeuer, erster Teil: ein ruhiger Abend in D-Dur. Links bleiben die Tasten liegen, wie beim Pedal ohne Pedal. Oben singt es, unten glimmt es.
+bpm|80
+vz|2
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(3) d(2) | e5(3):1.5 fis(4):.5 e(3):2 | d(2):4
+l|d3(5) fis(3) a(1):2 | cis3(5) e(3) a(1):2 | h2(5) d3(3) fis(1):2 | g2(5) h(3) d3(1):2
+l|fis2(5) a(4) d3(1):2 | g2(5) h(3) d3(1):2 | a2(5) cis3(3) e(1):2 | d3(5) fis(3) a(1):2
+schritt|stueck|Zweiter Teil: Wind kommt auf. Links läuft der Alberti-Bass, ab Takt 5 rutscht rechts die chromatische Leiter hinunter. Werd dabei leiser. Der Triller am Ende macht die Tür zum Anfang wieder auf.
+bpm|80
+vz|2
+r|h4(1) cis5(2) d(3) fis(5) | fis(5):1.5 e(4):.5 cis(2):2 | h4(1) cis5(2) d(3) h4(1) | g5(5):2 e(2):2
+r|fis5(3) f(2) e(1) dis(3) | d(1) cis(3) c(2) h4(1) | ais4(3):2 a(1):2 | a:2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25
+l|h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 | h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5 h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5) cis3(3) e(2) g(1) | a2+g3(1):4
+schritt|stueck|Dritter Teil: Die Melodie vom Anfang kommt zurück, links fließen dieselben Griffe jetzt in Achteln: unten, Mitte, oben, Mitte. Hier übst du nur die letzten sechs Takte mit Triller und Schluss. Lass den Schlussakkord klingen, bis er von allein geht.
+bpm|80
+vz|2
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(2) d(1) | e5(2):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | d5(1):4
+r|a4(1) d5(2) fis(4):2 | fis4+a4+d5(5):4
+l|fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 | a2+e3(1):4 | d3(5) fis(3) a(1):2
+l|d2(5) a(2) d3(1):2 | d2+d3(1):4
+schritt|stueck|Jetzt alles, von vorn bis hinten. Hol vorher Luft und hör den ersten Takt im Kopf. Geht etwas daneben, spiel weiter, das merkt fast niemand. Danach Hände in den Schoß, kurz warten, verbeugen. Du bist konzertreif.
+bpm|84
+vz|2
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(3) d(2) | e5(3):1.5 fis(4):.5 e(3):2 | d(2):4
+r|h4(1) cis5(2) d(3) fis(5) | fis(5):1.5 e(4):.5 cis(2):2 | h4(1) cis5(2) d(3) h4(1) | g5(5):2 e(2):2
+r|fis5(3) f(2) e(1) dis(3) | d(1) cis(3) c(2) h4(1) | ais4(3):2 a(1):2 | a:2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25
+r|fis5(4):2 e(3) d(2) | e(3):3 a4(1) | d5(4):2 cis(3) h4(2) | h:3 a(1)
+r|a(1) d5(2) fis(4):2 | g(5) fis(4) e(2) d(1) | e5(2):2 fis5(3):.25 e5(2):.25 fis5:.25 e5:.25 fis5:.25 e5:.25 d5(1):.25 e(2):.25 | d5(1):4
+r|a4(1) d5(2) fis(4):2 | fis4+a4+d5(5):4
+l|d3(5) fis(3) a(1):2 | cis3(5) e(3) a(1):2 | h2(5) d3(3) fis(1):2 | g2(5) h(3) d3(1):2
+l|fis2(5) a(4) d3(1):2 | g2(5) h(3) d3(1):2 | a2(5) cis3(3) e(1):2 | d3(5) fis(3) a(1):2
+l|h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 ais2(4):.5 fis3(1):.5 cis3(3):.5 fis3(1):.5 | h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 h2(5):.5 fis3(1):.5 d3(3):.5 fis3(1):.5 | h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5 h2(5):.5 g3(1):.5 e3(2):.5 g3(1):.5
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 | a2(5) cis3(3) e(2) g(1) | a2+g3(1):4
+l|d3(5):.5 fis3(3):.5 a3(1):.5 fis3(3):.5 d3(5):.5 fis3(3):.5 a3(1):.5 fis3(3):.5 | cis3(5):.5 e3(3):.5 a3(1):.5 e3(3):.5 cis3(5):.5 e3(3):.5 a3(1):.5 e3(3):.5 | h2(5):.5 d3(3):.5 fis3(1):.5 d3(3):.5 h2(5):.5 d3(3):.5 fis3(1):.5 d3(3):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5
+l|fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 fis2(5):.5 a2(4):.5 d3(1):.5 a2(4):.5 | g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 g2(5):.5 h2(3):.5 d3(1):.5 h2(3):.5 | a2+e3(1):4 | d3(5) fis(3) a(1):2
+l|d2(5) a(2) d3(1):2 | d2+d3(1):4

@@ -1,0 +1,4 @@
+# Meldungen, wenn eine Klangdatei fehlt oder beschädigt ist
+Die Klangdatei „{0}“ fehlt oder ist beschädigt. Installiere {1} einfach noch einmal, deine Songs und dein Spielstand bleiben.	The sound file “{0}” is missing or damaged. Just install {1} again. Your songs and your progress are safe.
+Im Ordner „klaenge“ fehlen die Klänge. Installiere {0} einfach noch einmal, deine Songs und dein Spielstand bleiben.	The sounds are missing from the “klaenge” folder. Just install {0} again. Your songs and your progress are safe.
+Es fehlen Klänge ({0}). Installiere {1} einfach noch einmal, deine Songs und dein Spielstand bleiben.	Some sounds are missing ({0}). Just install {1} again. Your songs and your progress are safe.

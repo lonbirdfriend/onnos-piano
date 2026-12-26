@@ -1,0 +1,296 @@
+# Titel, so wie das Programm sie zeigt (ohne die Nummer im Dateinamen), und der Satz darunter
+Vier Spuren reichen	Four tracks will do
+Vier Spuren, vier Akkorde: So einfach darf ein Song sein. Bau ihn ruhig nach.	Four tracks, four chords: a song can be that simple. Go on, rebuild it yourself.
+Der Keller hat Licht	The cellar has lights
+Anlauf, Bruch, Knall: wie man Spannung aufbaut und im richtigen Moment loslässt.	Run-up, break, bang: how to build tension and let go at just the right moment.
+Regen, Kakao, Sofa	Rain, cocoa, sofa
+Wenig Spuren, viel Luft: Pausen sind auch Musik. Beat und Klavier dürfen ein bisschen schludern.	Few tracks, plenty of air: rests are music too. The beat and the piano may slouch a little.
+Kutter mit Blaulicht	Trawler with blue lights
+Ein Shanty geht tanzen. Hör auf Frage und Antwort: Einer ruft, die Mannschaft will Fisch.	A shanty goes dancing. Listen for call and response: one voice calls, the crew wants fish.
+Nachbarn sind gewarnt	Neighbours, be warned
+Eine ganze Band: Gitarren links und rechts, Bass und Schlagzeug in der Mitte. Mit Solo zum Selbermachen.	A whole band: guitars left and right, bass and drums in the middle. With a solo to make your own.
+Der Bus ist weg	Missed the bus
+Der Beat rennt, die Akkorde haben Zeit. In der Mitte läuft alles halb so schnell, ohne dass du das Tempo änderst.	The beat runs, the chords take their time. In the middle it all goes half as fast, without touching the tempo.
+Mütze vergessen	Forgot my hat
+Glöckchen, Geige und kalte Ohren: wie zwei Melodien nebeneinander Platz haben.	Little bells, violin and cold ears: how two melodies find room side by side.
+Tankstelle bei Nacht	Petrol station at night
+Lange Flächen tragen alles. Sie wachsen langsam mit der Lautstärkekurve, statt einfach anzufangen.	Long pads carry it all. They swell slowly along the volume curve instead of simply starting.
+Alles in einen Topf	All in one pot
+Acht Pakete in einem Song: Was dieselben Akkorde spielt, verträgt sich. Sogar der Dudelsack.	Eight packs in one song: whatever plays the same chords gets along. Even the bagpipes.
+Onno klopft an	Onno knocks
+Aus Geräuschen wird ein Schlagzeug: Stiefel, Tasse, Planke. Eine Glocke kann sogar Melodie.	Noises become a drum kit: boot, cup, plank. One bell can even manage the melody.
+Nicken reicht	Just nod along
+Der Beat bleibt fast gleich. Spannend wird er, weil ab und zu jemand kurz fehlt, sogar der Beat selbst.	The beat hardly changes. It stays interesting because now and then somebody drops out, even the beat itself.
+Geduld am Anleger	Patience on the pier
+Alle vier Takte kommt eine Spur dazu. Wer so lange wartet, darf am Ende auch richtig jubeln.	Every four bars another track joins in. After a wait like that, you may cheer properly at the end.
+Turnbeutel im Takt	Gym bag groove
+Strophe klein, Refrain groß. Der Refrain kommt dreimal und bringt jedes Mal neue Leute mit.	Small verse, big chorus. The chorus comes three times and brings new friends each time.
+Barfuß zum Briefkasten	Barefoot to the postbox
+Gitarre, Marimba und Bass treten sich nicht auf die Füße: Jeder spielt da, wo die anderen Luft lassen.	Guitar, marimba and bass never tread on each other’s toes: each one plays where the others leave room.
+Akku bei drei Prozent	Battery at three per cent
+Ein Akkord muss nicht auf einmal kommen. Hier flitzen seine Töne hintereinander her und bleiben trotzdem einer.	A chord needn’t arrive all at once. Here its notes dash along one after another and still make one chord.
+Onkel Hinnerk tanzt	Uncle Hinnerk dances
+Der Bass geht zu Fuß, Schritt für Schritt. Später macht er Pause, und plötzlich hängt alles in der Luft.	The bass goes on foot, step by step. Later it takes a break, and suddenly everything hangs in the air.
+Popcorn ist alle	Out of popcorn
+Dieselbe kleine Melodie als Spieluhr, als Cello und mit allen Bläsern. So erkennt man die Heldin im Dunkeln.	The same little tune on music box, on cello and with all the brass. That’s how you spot a heroine in the dark.
+Heute nichts vor	No plans today
+Kein Schlagzeug, keine Eile. Lange Töne und viel Hall halten den Song zusammen, und niemand zählt mit.	No drums, no hurry. Long notes and lots of reverb hold the song together, and nobody is counting.
+Zwei Takte lang haben die Akkorde drei Töne, danach einen mehr. Nur dieser eine Ton, und alles wird weich.	For two bars the chords have three notes, then one more. Just that one note, and everything goes soft.
+Ohrwurm mit Glitzer	Earworm with glitter
+Ein Ohrwurm ist kurz: viermal derselbe Rhythmus, nur die Töne rutschen mit. Spiel ihn ruhig am Klavier nach.	An earworm is short: the same rhythm four times, only the notes slide along. Do try it on the piano.
+Fünf Finger, ein Feuer	Five fingers, one fire
+Fünf Töne reichen für die Melodie, von C bis G. Leg fünf Finger hin, dann muss die Hand nicht mehr umziehen.	Five notes are enough for the melody, from C to G. Put five fingers down and your hand never has to move house.
+Kran mit Schluckauf	Crane with hiccups
+Der große Bass bleibt fast immer auf einem Ton und wechselt nur den Klang. Auch so kann man was erzählen.	The big bass stays on one note nearly all the time and only changes its sound. You can tell a story that way too.
+Sieben Möwen, ein Fischbrötchen	Seven gulls, one fish roll
+Sieben Schläge pro Takt, einer je Möwe. Der Beat wird zerhackt und kommt doch immer heil zurück.	Seven beats to the bar, one for each gull. The beat gets chopped up and still always comes back in one piece.
+Klönschnack unter Baggern	Diggers having a natter
+Nach dem Anlauf redet immer nur ein Bass, dann antwortet der nächste. Ausreden lassen macht Musik dicker.	In the drop only one bass talks at a time, then the next one answers. Letting others finish makes music fatter.
+# Der Song ganz am Anfang
+Moin, Studio	Moin, studio
+# Namen der Spuren in den Beispielen
+Melodie	Melody
+Beat	Beat
+Kleinkram	Oddments
+Zweite Stimme	Second voice
+Fläche	Pad
+Tiefe	Depth
+Schellen	Tambourine
+Perlen	Beads
+Kontrabass	Double bass
+Klatscher	Claps
+Hörner	Horns
+Gäste	Guests
+E-Piano	E-piano
+Celli	Cellos
+Baustelle	Roadworks
+Zupfen	Plucking
+Wärme	Warmth
+Wolken	Clouds
+Winterwetter	Winter weather
+Wind und Donner	Wind and thunder
+Vom Dach	Off the roof
+Verkehr	Traffic
+Tropfen	Drops
+Tritt	Kick
+Tasten	Keys
+Streusel	Sprinkles
+Stiefel und Planke	Boot and plank
+Stiche	Stabs
+Stich	Stab
+Schnipsen und Seufzen	Snaps and sighs
+Schnipsel	Snippets
+Ruck	Tug
+Rennt	Runs
+Regen	Rain
+Rassel	Shaker
+Quetsche	Squeezebox
+Quatsch	Nonsense
+Plattenteller	Turntable
+Orgel	Organ
+Oben	Up top
+Nebel	Fog
+Motor	Engine
+Marimba	Marimba
+Mannschaft	Crew
+Löffel und Topf	Spoon and pot
+Leitmelodie	Lead melody
+Leinwand	Big screen
+Leadgitarre	Lead guitar
+Käptn	Captain
+Kran	Crane
+Krach	Racket
+Knall und Rausch	Bang and noise
+Knall und Horn	Bang and horn
+Kleinzeug	Small stuff
+Klampfe	Old guitar
+Kiste	Box
+Karussell	Carousel
+Kapelle	Band
+Ju	Yoo
+Insel	Island
+Hey und Zack	Hey and zap
+Heldin	Heroine
+Held	Hero
+Glitzerkanone	Glitter cannon
+Glas und Harfe	Glass and harp
+Gitarre rechts	Guitar right
+Gitarre links	Guitar left
+Gezupft	Plucked
+Gestrichen	Bowed
+Gesang	Vocals
+Geklapper	Clatter
+Fünf Finger	Five fingers
+Fundsachen	Found things
+Fundament	Foundation
+Freund	Friend
+Flimmern	Flicker
+Eis	Ice
+Eh und Oh	Eh and oh
+Dreieck	Triangle
+Draußen	Outside
+Dose	Tin
+Dicke Snare	Fat snare
+Chor und Geigen	Choir and violins
+Break	Break
+Bläser	Brass
+Blitz und Dunst	Flash and haze
+Beat drunter	Beat below
+Bagger	Digger
+Anschlag	Hit
+Am Feuer	By the fire
+Am Deich	By the sea wall
+Allerhand	All sorts
+# Selbst gemachte Bausteine in den Beispielen (stehen auf den Blöcken im Zeitstrahl)
+Selbst ausgedacht	Made it up myself
+Treppe zum Licht	Stairs to light
+Kakao wird kalt	Cocoa’s going cold
+Wer hat den Fisch?	Who’s got the fish?
+Fisch! Fisch!	Fish! Fish!
+Solo im Treppenhaus	Stairwell solo
+Hinterherlaufen	Running after it
+Dann eben laufen	Walk it, then
+Ohren sind kalt	Ears are cold
+Säule vier, bitte	Pump four, please
+Kaffee zum Mitnehmen	Coffee to take away
+Einmal umrühren	Give it a stir
+Matschstapfen	Mud stomping
+Matsch im Galopp	Galloping mud
+Tassenrand	Rim of a cup
+Teeservice	Tea set
+Glocke mit Talent	Talented bell
+Planke quietscht	Squeaky plank
+Onno übt Trompete	Onno on trumpet
+Nur mal kurz	Just quickly
+Geigen noch höher	Violins, higher
+Heldin als Spieluhr	Music box heroine
+Heldin im Cello	Cello heroine
+Heldin mit allen	Heroine with all
+Nichts gemacht, müde	Did nothing, tired
+Nur drei Töne	Three notes
+Ohrwurm am Klavier	Earworm on piano
+Ohrwurm mit Strom	Electric earworm
+Ohrwurm biegt ab	Earworm turns off
+Ohrwurm zu zweit	Earworm for two
+Fünf Finger zurück	Five fingers back
+Alle fünf Finger	All five fingers
+Alle fünf zurück	All five back
+Daneben brummen	Hum alongside
+Möwensturzflug 53	Gull nosedive 53
+Möwensturzflug 71	Gull nosedive 71
+Snare schlägt mit	Snare hits too
+Letzte Snare	Last snare
+Tritt schlägt mit	Kick hits too
+Letzter Tritt	Last kick
+Zwei Finger	Two fingers
+Geigen oben 7	Violins up 7
+Geigen oben 8	Violins up 8
+Ruf der Möwe	Gull’s call
+Geigen ganz oben 14	Violins on top 14
+Geigen ganz oben 15	Violins on top 15
+Geigen ganz oben 19	Violins on top 19
+Geigen ganz oben 20	Violins on top 20
+Geigen breit	Violins, wide
+Geigen schlagen	Violins hit
+Alle rutschen aus	Everyone slips
+Eine Geige fragt	One violin asks
+Eine Geige rennt 14	One violin runs 14
+Eine Geige rennt 15	One violin runs 15
+Eine Geige rennt 19	One violin runs 19
+Eine Geige rennt 20	One violin runs 20
+Eine Geige breit	One violin, wide
+Cello wacht auf	Cello wakes up
+Cello antwortet 3	Cello replies 3
+Cello antwortet 4	Cello replies 4
+Cello hält dagegen 5	Cello objects 5
+Cello hält dagegen 6	Cello objects 6
+Cello hält fest 7	Cello holds on 7
+Cello hält fest 8	Cello holds on 8
+Cello knurrt 9	Cello growls 9
+Cello knurrt 10	Cello growls 10
+Cello singt allein 11	Cello sings alone 11
+Cello singt allein 12	Cello sings alone 12
+Cello zählt an	Cello counts in
+Cello rennt mit 14	Cello runs along 14
+Cello rennt mit 15	Cello runs along 15
+Cello rennt mit 19	Cello runs along 19
+Cello rennt mit 20	Cello runs along 20
+Cello breit	Cello, wide
+Cello rutscht mit	Cello slips too
+Fläche zieht auf 3	Pad rolls in 3
+Fläche zieht auf 4	Pad rolls in 4
+Fläche 5	Pad 5
+Fläche 6	Pad 6
+Fläche 7	Pad 7
+Fläche 8	Pad 8
+Fläche fern 12	Distant pad 12
+Fläche breit 14	Wide pad 14
+Fläche breit 15	Wide pad 15
+Fläche breit 19	Wide pad 19
+Fläche breit 20	Wide pad 20
+Fläche breit	Wide pad
+Snarewirbel 19	Snare roll 19
+Snarewirbel 57	Snare roll 57
+Snarewirbel 75	Snare roll 75
+Becken 16	Cymbal 16
+Becken 24	Cymbal 24
+Becken 32	Cymbal 32
+Becken 52	Cymbal 52
+Becken 56	Cymbal 56
+Becken 68	Cymbal 68
+Becken 70	Cymbal 70
+Becken 72	Cymbal 72
+Becken 76	Cymbal 76
+Becken 80	Cymbal 80
+Becken 81	Cymbal 81
+Becken 83	Cymbal 83
+Grundton 4	Root 4
+Grundton e	Root E
+Pauken rollen	Timpani roll
+Pauken 16	Timpani 16
+Pauken 24	Timpani 24
+Pauken 52	Timpani 52
+Pauken 68	Timpani 68
+Pauken 72	Timpani 72
+Pauken 76	Timpani 76
+Pauken Schluss	Timpani finish
+Unterströmung 5	Undertow 5
+Unterströmung 6	Undertow 6
+Unterströmung 7	Undertow 7
+Unterströmung 8	Undertow 8
+Unterströmung hüpft 9	Undertow hops 9
+Unterströmung hüpft 10	Undertow hops 10
+Unterströmung zieht 14	Undertow pulls 14
+Unterströmung zieht 15	Undertow pulls 15
+Unterströmung zieht 19	Undertow pulls 19
+Unterströmung zieht 20	Undertow pulls 20
+Unterströmung breit	Undertow, wide
+Unterströmung schlägt	Undertow hits
+Unterströmung liegt	Undertow rests
+Baggerbeat	Digger beat
+Baggerbeat voll	Digger beat full
+Triolenbeat	Triplet beat
+Snare geht spazieren	Snare goes walking
+Snare geht schneller	Snare walks faster
+Snare rennt los	Snare runs off
+Alle Mann stopp	Everybody stop
+Snare vom Dach	Rooftop snare
+Snare vom Dach, eilig	Rooftop snare, fast
+Ju, erster Versuch	Yoo, first try
+Ju, zerhackt	Yoo, chopped
+Ju fragt nach	Yoo asks again
+Ju will auch mal	Yoo wants a go
+Ju rast	Yoo races
+Ju, hat es eilig	Yoo, in a hurry
+Ju bis zum Schluss	Yoo to the end
+Eh, dazwischen	Eh, in between
+Eh, Moment	Eh, hang on
+Oh, wie schön	Oh, how lovely
+Oh, holt Luft	Oh, breathes in
+Oh, noch eins	Oh, one more
+Schöne Aussicht	Lovely view
+Schöne Aussicht zwei	Lovely view two
+Steigt und steigt	Up and up
+Hui, höher	Whee, higher
+Aussicht mit Bagger	View with digger
+Aussicht, Kurzfassung	View, short version

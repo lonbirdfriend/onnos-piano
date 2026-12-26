@@ -1,0 +1,230 @@
+# Stufe 7: Band und Akkorde
+# Aura Lee: Melodie George R. Poulton, 1861, gemeinfrei (geprüft an den Noten in en.wikipedia.org/wiki/Aura_Lea). Alle anderen Stücke sind für dieses Programm geschrieben.
+
+lektion|s7-leadsheet|7|Das Leadsheet|Buchstaben werden Akkorde
+schritt|akkord|Bands lesen oft nur eine Melodie und darüber Buchstaben. Der Buchstabe sagt dir den untersten Ton. Dann immer eine weiße Taste auslassen und die nächste greifen. Probier es mit links bei Dm. Das kleine m heißt Moll.
+ziel|50 53 57
+finger|5 3 1
+name|Dm
+schritt|akkord|Gleiche Regel, eine weiße Taste weiter rechts: Vom E aus auslassen, greifen, auslassen, greifen. Die Form der Hand bleibt, du schiebst sie nur. Em klingt nachdenklich, aber nicht so schwer wie Dm. Achtung: Englische Blätter schreiben B für H und Bb für B.
+ziel|52 55 59
+finger|5 3 1
+name|Em
+schritt|stueck|Erst nur vier Takte Melodie. Auf dem Leadsheet stünde über jedem Takt ein Buchstabe: C über dem ersten, Em über dem zweiten, dann F, dann G. Am Ende bleibt es offen, da will noch etwas kommen.
+bpm|92
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+schritt|stueck|Links kommen die Buchstaben dazu, immer mit 5, 3, 1. Takt 1 bis 4: C, Em, F, G. Takt 5 bis 8: C, Em, Dm und G, C. Takt 7 hat zwei Akkorde. Schau beim Dm schon nach unten zum G, dann kommst du ohne Hetze an.
+bpm|80
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(5) f(3) d(1) f(3) | e(2):4
+l|c3(5) e(3) g(1):2 | e3+g+h:4 | f3+a+c4:4 | g3+h+d4:4
+l|c3(5) e(3) g(1):2 | e3+g+h:4 | d3+f+a:2 g2+h+d3:2 | c3+e+g:4
+schritt|stueck|Wie du begleitest, steht nirgends. Das entscheidest du. Hier hüpft der Bass mit Finger 5, die Finger 3 und 1 antworten. Die Buchstaben sind dieselben: C, Em, F, G, dann C, Em, Dm und G, C.
+bpm|92
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(5) f(3) d(1) f(3) | e(2):4
+l|c3(5) e+g c(5) e+g | e3(5) g+h e(5) g+h | f3(5) a+c4 f3(5) a+c4 | g3(5) h+d4 g3(5) h+d4
+l|c3(5) e+g c(5) e+g | e3(5) g+h e(5) g+h | d3(5) f+a g2(5) h+d3 | c3+e+g:4
+
+lektion|s7-brechen|7|Akkorde brechen|Links bricht, rechts singt
+schritt|folge|Diesmal bricht nur die linke Hand. Sie nimmt Grundton, Quinte und Oktave, erst von A, dann von F. Ohne den mittleren Ton klingt es weit und offen. Die Hand bleibt gespreizt, aber locker, und zieht einfach um.
+ziel|45 52 57 52 41 48 53 48
+finger|5 2 1 2 5 2 1 2
+schritt|stueck|Erste Art: hoch und zurück, wie Wellen, die ans Ufer schwappen. Darüber singt rechts eine ruhige Melodie. Die Akkorde heißen Am, F, C und G. Links leise, rechts darf man hören.
+bpm|88
+r|c5(3):3 d(4) | c5(3) a4(1):3 | g4(1) c5(3) e(5):2 | d5(4):4
+l|a2(5) e3(2) a3(1) e3(2) | f2(5) c3(2) f3(1) c3(2) | c3(5) g3(2) c4(1) g3(2) | g2(5) d3(2) g3(1) d3(2)
+schritt|stueck|Zweite Art: unten, oben, Mitte, oben. Das heißt Alberti-Bass, Mozart hat ihn geliebt. Dieselben drei Töne, nur anders sortiert, und schon wird es unruhig. Akkorde: Am, F, G, Am.
+bpm|69
+r|c5(3):3 d(4) | c5(3) a4(1):3 | h4(2) d5(4) c(3) h4(2) | a4(1):4
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2:.5 a3:.5 e3:.5 a3:.5 | f2(5):.5 f3(1):.5 c3(2):.5 f3(1):.5 f2:.5 f3:.5 c3:.5 f3:.5 | g2(5):.5 g3(1):.5 d3(2):.5 g3(1):.5 g2:.5 g3:.5 d3:.5 g3:.5 | a2+e3+a3:4
+schritt|stueck|Jetzt ein ganzes Stück. Erst die dritte Art: unten der Bass, oben zwei Töne als Nachschlag. Ab Takt 5 rollen wieder die Wellen, doppelt so schnell. Die Melodie bleibt oben und lässt sich nicht hetzen.
+bpm|72
+r|c5(3):3 d(4) | c5(3) a4(1):3 | g4(1) c5(3) e(5):2 | d5(4):4
+r|c5(3):3 d(4) | c5(3) a4(1):3 | h4(2) d5(4) c(3) h4(2) | a4(1):4
+l|a2(5) e3+a3 a2(5) e3+a3 | f2(5) c3+f3 f2(5) c3+f3 | c3(5) g3+c4 c3(5) g3+c4 | g2(5) d3+g3 g2(5) d3+g3
+l|a2(5):.5 e3(2):.5 a3(1):.5 e3(2):.5 a2:.5 e3:.5 a3:.5 e3:.5 | f2(5):.5 c3(2):.5 f3(1):.5 c3(2):.5 f2:.5 c3:.5 f3:.5 c3:.5 | g2(5):.5 d3(2):.5 g3(1):.5 d3(2):.5 g2:.5 d3:.5 g3:.5 d3:.5 | a2(5) e3(2) a(1):2
+
+lektion|s7-basslauf|7|Der Basslauf|Spazieren statt springen
+schritt|folge|Von C nach F muss der Bass nicht springen. Er kann auch zu Fuß gehen: C, H, A, G, F. Jeder Schritt zieht zum nächsten, und du hörst schon vorher, wohin es geht. Mit links, Finger für Finger.
+ziel|48 47 45 43 41
+finger|1 2 3 4 5
+schritt|folge|Und von G wieder hoch nach C. Vier Töne, dann bist du zu Hause.
+ziel|43 45 47 48
+finger|4 3 2 1
+schritt|stueck|Rechts bleiben die Akkorde liegen, links geht spazieren. Der Bass führt jetzt die Band.
+bpm|88
+r|c4+e+g:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4 | c4+e+g:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4
+l|c3(1) h2(2) a(3) g(4) | f2(5):2 f:2 | g2(4):2 a(3) h(2) | c3(1):4 | c3(1) h2(2) a(3) g(4) | f2(5):2 f:2 | g2(4):2 a(3) h(2) | c3(1):4
+schritt|stueck|Aura Lee, ein Lied von 1861. Elvis hat daraus „Love Me Tender“ gemacht. Liegt oben ein langer Ton, bekommt er einen zweiten dazu, und unten läuft der Bass weiter: D, C, H, A nach G, und C, H, A, G zurück nach C.
+bpm|92
+r|g4(1):1.5 c5(4):.5 h4(3) c5(4) | d5(5) a4(2) f4+d5(5):2 | c5(4) h4(3) a(2) h(3) | e4+c5(5):4
+r|g4(1):1.5 c5(4):.5 h4(3) c5(4) | d5(5) a4(2) f4+d5(5):2 | c5(4) h4(3) a(2) h(3) | e4+c5(5):4
+l|c3(2):4 | d3(1) c(2) h2(3) a(4) | g2(5):2 g:2 | c3(1) h2(2) a(3) g(4)
+l|c3(2):4 | d3(1) c(2) h2(3) a(4) | g2(5):2 a(4) h(3) | c3(1):4
+
+lektion|s7-sus|7|Sus-Akkorde|Ein Ton hängt in der Luft
+schritt|akkord|Beim Sus-Akkord fehlt der mittlere Ton, der über Dur oder Moll entscheidet. Hier sitzt F an der Stelle von E. Sus kommt von suspended, also aufgehängt. Lass ihn kurz klingen: Er will weiter.
+ziel|60 65 67
+finger|1 4 5
+name|Csus4
+schritt|akkord|Ein Finger rückt vom F aufs E, und alles entspannt sich. Diese kleine Bewegung steckt in unzähligen Gitarrensongs.
+ziel|60 64 67
+finger|1 3 5
+name|C
+schritt|akkord|Es geht auch von unten: D statt E. Das klingt weit und offen, wie der Strand bei Ebbe. Danach darf wieder das E kommen, muss aber nicht.
+ziel|60 62 67
+finger|1 2 5
+name|Csus2
+schritt|stueck|Erst Ton für Ton, dann als Griff. Finger 1 und 5 bleiben auf C und G liegen, in der Mitte wechseln sich 4, 3 und 2 ab. Es bewegt sich also immer nur ein Finger.
+bpm|84
+r|c4(1) f(4) g(5):2 | c4(1) e(3) g(5):2 | c4+f+g:2 c+e+g(3):2 | c4+e+g:4
+r|c4(1) d(2) g(5):2 | c4(1) e(3) g(5):2 | c4+f+g c+e+g(3) c+d+g c+e+g(3) | c4+e+g:4
+l|c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4
+schritt|stueck|Jetzt über C, G, Am und F. Jeder Akkord schwebt erst und landet dann. Die Zahl über dem gelandeten Akkord zeigt den Finger, der gewandert ist. Ab Takt 5 greifst du alles auf einmal.
+bpm|84
+r|c4(1):.5 f(4):.5 g(5) c+e+g(3):2 | c4(1):.5 d(2):.5 g(5) h3+d4+g(1):2 | d4(1):.5 e(2):.5 a(5) c+e+a(1):2 | c4(1):.5 f(3):.5 g(4) c+f+a(5):2
+r|c4+f+g:1.5 c+e+g(3):.5 c+e+g:2 | c4+d+g:1.5 h3+d4+g(1):.5 h3+d4+g:2 | c4+f+a:2 c+d+g h3+d4+g(1) | c4+f+g:2 c+e+g(3):2
+l|c3:4 | g2:4 | a2:4 | f2:4 | c3:4 | g2:4 | f2:2 g:2 | c3:4
+
+lektion|s7-septakkorde|7|Vier Töne im Akkord|Septakkorde klingen nach Café
+schritt|akkord|Greif C-Dur und setz oben noch einen drauf: eine weiße Taste auslassen, dann das H. Das H reibt sich ganz leicht am C, und genau das klingt so weich. Der Name ist Cmaj7, gesprochen „C major sieben“.
+ziel|60 64 67 71
+finger|1 2 3 5
+name|Cmaj7
+schritt|akkord|Dasselbe Prinzip auf dem D. Mit vier Tönen wird Moll wärmer und weniger traurig.
+ziel|62 65 69 72
+finger|1 2 3 5
+name|Dm7
+schritt|akkord|G7 kennst du schon. So gedreht liegt er direkt neben Dm7: D und F bleiben liegen, nur die beiden oberen Finger rücken eine weiße Taste nach links.
+ziel|62 65 67 71
+finger|1 2 3 5
+name|G7
+schritt|stueck|Dm7, G7, Cmaj7: Dieser Weg nach Hause steckt in sehr vielen Jazzstücken. Jeder Akkord kommt erst Ton für Ton, dann als Griff. Alle drei gehen mit 1, 2, 3 und 5.
+bpm|72
+r|d4(1):.5 f(2):.5 a(3):.5 c5(5):.5 d4+f+a+c5:2 | d4(1):.5 f(2):.5 g(3):.5 h(5):.5 d4+f+g+h:2 | c4(1):.5 e(2):.5 g(3):.5 h(5):.5 c4+e+g+h:2 | c4+e+g+h:4
+l|d3(1):4 | g2(5):4 | c3(2):4 | c3:4
+schritt|akkord|Fehlt noch Am7. Lass Cmaj7 liegen und zieh nur das H herunter aufs A. Jetzt liegen G und A direkt nebeneinander, darum nimmst du 1, 2, 4 und 5. Das A im Bass kommt gleich von links.
+ziel|60 64 67 69
+finger|1 2 4 5
+name|Am7
+schritt|stueck|Dm7, G7, Cmaj7, Am7: So wird ein Kreis daraus. In den ersten vier Takten legst du jeden Akkord Ton für Ton hin. Danach greifst du, und der zweite Griff kommt etwas früher als erwartet. Das gibt Schwung.
+bpm|80
+r|d4(1):.5 f(2):.5 a(3):.5 c5(5):.5 d4+f+a+c5:2 | d4(1):.5 f(2):.5 g(3):.5 h(5):.5 d4+f+g+h:2 | c4(1):.5 e(2):.5 g(3):.5 h(5):.5 c4+e+g+h:2 | c4(1):.5 e(2):.5 g(4):.5 a(5):.5 c4+e+g+a:2
+r|d4+f+a+c5:1.5 d4+f+a+c5:2.5 | d4+f+g+h:1.5 d4+f+g+h:2.5 | c4+e+g+h:1.5 c4+e+g+h:2.5 | c4+e+g+h:4
+l|d3(5):2 a(1):2 | g2(5):2 d3(1):2 | c3(5):2 g(1):2 | a2(5):2 e3(1):2 | d3(5):2 a(1):2 | g2(5):2 d3(1):2 | c3(5):2 g(1):2 | c3(5):4
+
+lektion|s7-offbeat|7|Offbeat|Zwischen den Schlägen wohnt der Reggae
+schritt|rhythmus|Zähl laut „eins und zwei und“. Nach dem ersten Ton drückst du immer nur auf „und“. Das kribbelt ein bisschen, und genau davon lebt der Groove. Erst der letzte Ton landet wieder auf der Eins.
+bpm|72
+werte|1 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 4
+schritt|stueck|Nun Akkorde aufs „und“, ganz kurz angetippt. Dein Fuß wippt in den Pausen.
+bpm|76
+r|-:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | -:.5 d4+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | c4+e+a:4
+schritt|stueck|Der Bass spielt auf den Schlag, rechts antwortet dazwischen. Am, Dm, G, C, dann F, G und Am.
+bpm|76
+r|-:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | -:.5 d4+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5
+r|-:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | -:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | c4+e+a:4
+l|a2(5):2 a e3(1) | d3(5):2 d a(1) | g2(5):2 g d3(1) | c3(5):2 c g(1)
+l|f2(5):2 f c3(1) | g2(5):2 g d3(1) | a2(5):2 a e3(1) | a2(5):4
+
+lektion|s7-boogie|7|Boogie-Bass|Links rollt, rechts macht Quatsch
+schritt|folge|Der Boogie-Bass ist ein gebrochener Akkord mit einem Ton extra: C, E, G und dann das A. Dieses A bringt ihn ins Rollen. Spiel das Muster zweimal mit links.
+ziel|48 52 55 57 48 52 55 57
+finger|5 3 2 1 5 3 2 1
+schritt|folge|Von F und von G aus geht es genauso, die Hand zieht einfach um. Bei G landet der Daumen auf dem E. Mehr brauchst du für einen ganzen Boogie nicht.
+ziel|41 45 48 50 43 47 50 52
+finger|5 3 2 1 5 3 2 1
+schritt|stueck|Nur links, immer weiter wie eine Dampflok. Erst ruhig, danach drehst du oben das Tempo hoch.
+bpm|104
+l|c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5):4
+schritt|stueck|Zwölf Takte Blues mit frechem Es. Es und Dis sind dieselbe Taste mit zwei Namen. Danach unter „Mit Band spielen“ den Blues starten und selbst erfinden!
+bpm|112
+r|es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3 | es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3
+r|a4(5):1.5 g(4):.5 es(2) c(1) | c4(1):4 | es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3
+r|g4(4):1.5 a(5):.5 g(4):2 | f4(3):1.5 g(4):.5 f(3):2 | es4(2):.5 e(3):.5 g(4) e(3) c(1) | c4(1):4
+l|c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1)
+l|f2(5) a(3) c3(2) d(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5):4
+
+lektion|e-blues|7|Die Blues-Leiter|Schimpfen mit sechs Tönen
+schritt|folge|Sechs Töne: C, Es, F, Fis, G und B, dann wieder C. Das Fis in der Mitte ist auch eine Blue Note. Es steht genau zwischen F und G und will sich nicht entscheiden. Nach dem Fis wandert der Daumen unten durch.
+ziel|60 63 65 66 67 70 72
+finger|1 2 3 4 1 3 4
+schritt|folge|Das Fis ist die Würze. Bleib nicht darauf sitzen, rutsch darüber: einmal hinauf zum G, einmal hinunter bis zum C.
+ziel|63 65 66 67 67 66 65 63 60
+finger|2 3 4 5 5 4 3 2 1
+schritt|stueck|Im Blues sagt man alles zweimal, dann kommt die Pointe. Das hier ist dein erster Satz: „Der Bus ist weg, und ich steh hier.“ Danach schimpft das Klavier allein weiter.
+bpm|88
+r|-:3.5 g4(1):.5 | c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):2 | -:4
+schritt|stueck|Zwölf Takte, links wippen 2 und 1 über dem kleinen Finger. Zeile drei: „Der nächste kommt um kurz nach vier.“ Lass die Achtel ruhig ein bisschen humpeln, lang und kurz. Am Ende bleibt das B im Akkord. Aufgelöst wird nichts, der Bus fehlt ja noch.
+bpm|100
+r|-:3.5 g4(1):.5 | c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):2 | -:3.5 g(1):.5
+r|c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 c5(4):.5 b4(3):.5 c5(4):.5 g4(1):2 | -:3.5 g(1):.5
+r|b4(3):1.5 g(1):.5 b(3):1.5 g(1):.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):.5 fis(4):.5 f(3):.5 es(2):.5 | c(1) - c4+e+b:1.5
+l|-:4 | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a
+l|f2+c3(2) f2+c3 f2+d3(1) f2+d3 | f2+c3(2) f2+c3 f2+d3(1) f2+d3 | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a
+l|g2+d3(2) g2+d3 g2+e3(1) g2+e3 | f2+c3(2) f2+c3 f2+d3(1) f2+d3 | c3+g(2) c+g c+a(1) c+a | c3+g(2) - c3+g(2):1.5
+schritt|rhythmus|Jetzt schimpfst du, mit C, Es, F, Fis, G und B. Kurz etwas sagen, Luft holen, weiterschimpfen. Danach unter „Mit Band spielen“ den Blues starten: Da leuchten genau diese Töne gelb, und die Pausen füllt die Band.
+bpm|88
+werte|-.5 .5 .5 .5 2 -.5 .5 .5 .5 2 -.5 .5 .5 .5 .5 .5 .5 .5 4
+
+lektion|s7-tonart|7|Ein Song zieht um|Dieselbe Folge, neu in G
+schritt|stueck|Hier wohnt der Song noch in C-Dur, mit C, G, Am und F. Merk dir, wie er klingt. Gleich zieht er um, denn Bands verschieben einen Song, wenn er für die Stimme zu hoch oder zu tief liegt.
+bpm|88
+r|g4(5):1.5 f(4):.5 e(3):2 | d(2):1.5 e(3):.5 d(2):2 | e(3) e d(2) c(1) | c(1):3 -:1
+l|c3+e+g:4 | h2+d3+g:4 | c3+e+a:4 | c3+f+a:4
+schritt|akkord|In G-Dur heißt dieselbe Folge G, D, Em, C. Die Abstände bleiben gleich, nur der Anfang ist ein anderer. Neu ist D-Dur, und in der Mitte sitzt das Fis.
+ziel|62 66 69
+finger|1 3 5
+name|D
+schritt|stueck|Links übt den Umzug allein: G, D, Em, C. Beim D rutscht das G zum Fis hinunter. Das Kreuz am Zeilenanfang gilt für jedes F, darum steht vor der Note keins mehr.
+bpm|84
+vz|1
+l|g3(5) h(3) d4(1):2 | fis3(5) a(3) d4(1):2 | g3(5) h(3) e4(1):2 | g3(5) c4(2) e(1):2 | g3+h+d4:4
+schritt|stueck|Derselbe Song in G-Dur, und diesmal bis zum Schluss. Rechts machen die Finger genau das Gleiche wie in C. In Takt 7 kommen C und D kurz nacheinander, dann bist du in G zu Hause.
+bpm|88
+vz|1
+r|d5(5):1.5 c(4):.5 h4(3):2 | a(2):1.5 h(3):.5 a(2):2 | h(3) h a(2) g(1) | g(1):3 -:1
+r|d5(5):1.5 c(4):.5 h4(3):2 | a(2) h(3) c5(4) a4(2) | c5(4):2 a4(2):2 | g(1):4
+l|g3+h+d4:4 | fis3+a+d4:4 | g3+h+e4:4 | g3+c4+e:4 | g3+h+d4:4 | fis3+a+d4:4 | g3+c4+e:2 fis3+a+d4:2 | g3+h+d4:4
+
+lektion|e-loop|7|Du bist die ganze Band|Schichten für den Looper
+schritt|stueck|Ein Loop klingt gut, wenn jede Spur ihren eigenen Platz hat. Spur 1 ist der Bass, er wohnt unten auf der Eins. Die Akkorde heißen G, D, Em und C. Lass die Lücke auf der Drei wirklich frei.
+bpm|96
+vz|1
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c
+schritt|stueck|Spur 2 sind die Akkorde, kurz und nur auf Zwei und Vier. Da schlägt auch die Snare, die kleine Trommel. Von Griff zu Griff rutscht kein Finger weiter als einen Schritt.
+bpm|96
+vz|1
+r|- d4+g+h - d+g+h | - d4+fis+a - d+fis+a | - e4+g+h - e+g+h | - e4+g+c5 - e4+g+c5
+schritt|stueck|Spur 3 wohnt ganz oben und sagt nur selten etwas. Ein paar Glockentöne reichen. Der letzte Ton hängt in der Luft, damit der Kreis sich weiterdrehen will.
+bpm|96
+vz|1
+r|-:2 g5(1):.5 a(2):.5 h(3) | a(2):2 -:2 | -:2 g5(1):.5 a(2):.5 h(3) | c6(4):2 -:2
+schritt|stueck|So passt es zusammen: erst Bass und Akkorde, dann kommt der Anfang vom Refrain „Bleib noch“ dazu. Er läuft über dieselben vier Akkorde, darum kannst du ihn später auch über deinen Loop singen.
+bpm|96
+vz|1
+r|- d4+g+h - d+g+h | - d4+fis+a - d+fis+a | - e4+g+h - e+g+h | - e4+g+c5 - e4+g+c5
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2 | d4+g+h:4
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c | g2+d3:4
+schritt|rhythmus|Klopf den Bass noch mal auf einer Taste. Danach im Looper: Beat wählen, „Aufnehmen“ drücken, vier Takte Bass spielen, „Fertig“ drücken. Akkorde und Glocken kommen genauso dazu.
+bpm|96
+werte|1.5 .5 -1 1 1.5 .5 -1 1 1.5 .5 -1 1 1.5 .5 -1 1
+
+lektion|s7-melodie|7|Deine eigene Melodie|Vier Akkorde, deine Töne
+schritt|folge|Mit C, D, E, G und A kannst du über C, G, Am und F frei spielen. Es gibt keinen schlimmen Ton, höchstens einen, der weiter will. Geh einmal hoch und wieder runter.
+ziel|60 62 64 67 69 67 64 62 60
+finger|1 2 3 4 5 4 3 2 1
+schritt|stueck|So kann das klingen: eine kleine Idee, die mit winzigen Änderungen wiederkommt. Das bleibt im Ohr.
+bpm|84
+r|e4(3):.5 g(4):.5 g e(3):2 | e(3):.5 g(4):.5 g d(2):2 | e(3):.5 g(4):.5 a(5) e(3):2 | a(5) g(4) c(1):2
+r|e4(3):.5 g(4):.5 g e(3):2 | e(3):.5 g(4):.5 g d(2):2 | a(5) g(4) e(3) d(2) | c(1):4
+l|c3+e+g:4 | h2+d3+g:4 | c3+e+a:4 | c3+f+a:4 | c3+e+g:4 | h2+d3+g:4 | c3+f+a:2 h2+d3+g:2 | c3+e+g:4
+schritt|rhythmus|Jetzt du: Der Rhythmus steht da, die Töne suchst du aus. Nimm C, D, E, G, A und hör am Ende auf C auf.
+bpm|76
+werte|.5 .5 1 2 .5 .5 1 2 .5 .5 1 2 1 1 2
+schritt|rhythmus|Frage und Antwort: Die erste Hälfte endet auf D oder G und bleibt offen, die zweite landet auf C. Lass dieses C ausklingen, es ist dein Schluss. Wenn du weitermachen willst: Unter „Mit Band spielen“ läuft bei Pop genau C, G, Am, F im Kreis.
+bpm|76
+werte|.5 .5 1 2 .5 .5 1 2 .5 .5 .5 .5 1 1 4 .5 .5 1 2 .5 .5 1 2 1 1 1 1 4

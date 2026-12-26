@@ -1,0 +1,308 @@
+# Scales and blues, spread over Levels 3 to 8 (ids start with k-). They are collected under Learn, “Scales and Blues”.
+# All tunes and riffs were written for this program.
+# frei: with “band|style chords ...” the band plays in a loop (styles as under “Play with the band”), otherwise “anzahl” counts the notes. ziel holds the notes that light up yellow.
+# Note names and chords in the fields namen, name, band, r and l stay in German spelling (H, B, Cis, Es). The program shows them in English by itself.
+
+lektion|k-fuenfdur|3|Nothing sounds wrong|Five notes that get along
+schritt|folge|Five notes: C, D, E, G, A. F stays outside, finger 4 simply steps over it. These five get along in any order. Press “Listen” to hear them, then play them yourself.
+ziel|60 62 64 67 69 67 64 60
+finger|1 2 3 4 5 4 3 1
+schritt|frei|Now roll the dice. Twelve notes, yellow keys only, in any order you like. You can’t do anything wrong here. Really, you can’t.
+ziel|60 62 64 67 69
+anzahl|12
+schritt|stueck|The five notes turn into a tune. Your fingers stay where they are. Notice the endings: on C it feels finished, on D not yet.
+bpm|88
+r|e4(3) g(4) a(5):2 | g(4) e(3) d(2):2 | c(1) d(2) e(3) g(4) | d(2):4
+r|e(3) g(4) a(5):2 | g(4) e(3) d(2):2 | c(1) e(3) d(2) e(3) | c(1):4
+schritt|frei|And now with a band. Press Start and play whatever comes to mind on the yellow keys. Feel free to leave gaps, the band plays on. When you have had enough, press “Next”.
+ziel|60 62 64 67 69
+band|Pop
+
+lektion|k-bauplan|4|The plan for major|Works from any key
+schritt|folge|A scale has big steps and small steps. From C to D there is a black key in between: that is a tone (whole step). Between E and F, and between B and C, there is nothing: those are semitones (half steps). Hear how close they sound.
+ziel|60 62 64 65 71 72
+schritt|egal|The plan for major: tone, tone, semitone, tone, tone, tone, semitone. Now you build from D. One tone up, and you are on E. Another tone, so skip exactly one key again, whatever its colour. Where do you land?
+ziel|66
+schritt|egal|F♯, exactly. Now comes the semitone: the very next key, nothing in between. Which one is it?
+ziel|67
+schritt|folge|This works from anywhere, from A as well. Nobody picks the black keys, the plan asks for them. Here they are C♯, F♯ and G♯. That is A major, played with the C major fingering.
+ziel|69 71 73 74 76 78 80 81
+finger|1 2 3 1 2 3 4 5
+namen|A H Cis D E Fis Gis A
+schritt|stueck|Five notes from your new scale are enough for a tune. There are three sharps at the front, but you only need one: finger 3 sits on C♯ the whole time.
+bpm|84
+vz|3
+r|a4(1):.5 h(2):.5 cis5(3) e(5) cis(3) | d(4) h4(2) cis5(3):2 | cis(3):.5 d(4):.5 e(5) d(4) cis(3) | h4(2):4
+r|a4(1):.5 h(2):.5 cis5(3) e(5) cis(3) | d(4):.5 cis(3):.5 h4(2) cis5(3):2 | e(5) d(4) cis(3) h4(2) | a(1):4
+l|a2+e3:4 | e2+h2:2 a2+e3:2 | a2+e3:4 | e2+h2:4
+l|a2+e3:4 | e2+h2:2 a2+e3:2 | a2+e3:2 e2+h2:2 | a2+e3:4
+
+lektion|k-durmoll|4|One note changes it all|One tune, two moods
+schritt|folge|Five notes in major. Listen to the E in the middle, it switches the light on.
+ziel|60 62 64 65 67 64 62 60
+finger|1 2 3 4 5 3 2 1
+schritt|folge|Now only finger 3 slips a little to the left, to E♭. Everything else stays as it was. Click, minor.
+ziel|60 62 63 65 67 63 62 60
+finger|1 2 3 4 5 3 2 1
+schritt|stueck|First day of the holidays, all in major. Remember the tune, you will meet it again in a moment.
+bpm|96
+r|e4(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) f(4) e(3):2 | e(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) e(3) c(1):2
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+schritt|stueck|Last day of the holidays. The same tune, but now there are three flats at the front, and they turn every E into E♭. Nothing else has changed, and yet it is raining.
+bpm|76
+vz|-3
+r|es4(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) f(4) es(3):2 | es(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) es(3) c(1):2
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+schritt|stueck|And now April weather: sun first, then rain, and in bar 7 the sky clears. A flat in front of a note means minor, and it lasts until the bar line. No flat, and the sun is back.
+bpm|88
+r|e4(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) f(4) e(3):2 | es(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) f(4) es(3):2
+r|es(3) f(4) g(5):2 | f(4) es(3) d(2):2 | e(3) f(4) g(5) d(2) | c(1):4
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+l|c3+g:4 | f2+c3:2 g2+d3:2 | c3+g:2 g2+d3:2 | c3+g:4
+
+lektion|k-fuenfmoll|5|Five notes, darker|Same keys, new home
+schritt|folge|A, C, D, E, G: the five notes from “Nothing sounds wrong”. But this time you live on A, and at once it sounds minor. After D, the thumb tucks under to E.
+ziel|69 72 74 76 79 81
+finger|1 2 3 1 2 3
+schritt|folge|And back. After the thumb on E, finger 3 crosses over to D.
+ziel|81 79 76 74 72 69
+finger|3 2 1 3 2 1
+schritt|stueck|A street lamp, a wet pavement, nobody about. The right hand needs no more than these five notes.
+bpm|80
+r|a4(1):.5 c5(2):.5 d(3) e(1) d(3) | c(2):.5 d(3):.5 c(2) a4(1):2 | a(1):.5 c5(2):.5 d(3) e(1) g(2) | e(1):4
+r|a5(3) g(2) e(1) g(2) | e(1) d(3) c(2):2 | d(3):.5 c(2):.5 a4(1) c5(2) d(3) | a4(1):4
+l|a2+e3:4 | a2+e3:4 | a2+e3:2 c3+g3:2 | a2+e3:4
+l|a2+e3:4 | c3+g3:2 f2+c3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+schritt|frei|Press Start, the band plays a slow ballad. Begin with a single long note and hear what the band makes of it. Two good notes are better than twenty fast ones.
+ziel|69 72 74 76 79
+band|Ballade
+
+lektion|k-dmoll|5|D minor, the thinker|One B♭, lots of heart
+schritt|folge|D minor borrows its B♭ from F major. They share a key signature, only home is somewhere else. After F, the thumb tucks under to G, and finger 3 takes B♭.
+ziel|62 64 65 67 69 70 72 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|On the way down it gets a little sadder still. Take your time on B♭, it leans on A.
+ziel|74 72 70 69 67 65 64 62
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|Fog over the sea wall. The left hand holds only fifths. In the right, the scale runs down first and then up to B♭.
+bpm|76
+vz|-1
+r|a4(5):1.5 g(4):.5 f(3) e(2) | f(3):1.5 e(2):.5 d(1):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) b(3) | a(2):4
+r|b(3) a(2) g(1) b(3) | a(2):1.5 g(1):.5 f(3):2 | e(2) f(3) g(4) e(2) | d(1):4
+l|d3+a3:4 | b2+f3:2 d3+a3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+l|g2+d3:4 | d3+a3:4 | a2+e3:4 | d3+a3:4
+schritt|frei|Now it’s your turn to brood, with all seven notes. Press Start. You can rest on D, F and A, while E and B♭ would like to move on. Stop wherever you like it, and press “Next”.
+ziel|62 64 65 67 69 70 72
+band|Ballade Dm B F C
+
+lektion|k-bdur|6|B♭ major’s day out|This time finger 2 starts
+schritt|folge|B♭ major has two black keys: B♭ and E♭. The thumb doesn’t like standing there, so finger 2 starts. The thumb takes C and, after E♭, F. As long as it’s white.
+ziel|58 60 62 63 65 67 69 70
+finger|2 1 2 3 1 2 3 4
+schritt|folge|On the way back, finger 3 crosses over the thumb to E♭, and right at the bottom finger 2 collects B♭.
+ziel|70 69 67 65 63 62 60 58
+finger|4 3 2 1 3 2 1 2
+schritt|stueck|Wind bands love B♭ major, because trumpets and clarinets are at home in it. Here they come round the corner, still at walking pace.
+bpm|88
+vz|-2
+r|f4(1) f(1):.5 g(2):.5 a(3) b(4) | a(3):.5 g(2):.5 f(1) es(3):2 | d(2) es(3) f(1) d(2) | c(1):3 -
+r|f(1) f(1):.5 g(2):.5 a(3) b(4) | g(2):.5 a(3):.5 b(4) g(2):2 | f(1) es(3) d(2) c(1) | b3(2):4
+l|b2+f3:4 | f2+c3:4 | b2+f3:4 | f2+c3:4
+l|b2+f3:4 | es3+b3:4 | f2+c3:4 | b2+f3:4
+schritt|stueck|Now the left hand is the tuba, always little finger, thumb. At the end the whole scale marches up once.
+bpm|108
+vz|-2
+r|f4(1) f(1):.5 g(2):.5 a(3) b(4) | a(3):.5 g(2):.5 f(1) es(3):2 | d(2) es(3) f(1) d(2) | c(1):3 -
+r|f(1) f(1):.5 g(2):.5 a(3) b(4) | g(2):.5 a(3):.5 b(4) g(2):2 | f(1) es(3) d(2) c(1) | b3(2):3 -
+r|b3(2):.5 c4(1):.5 d(2):.5 es(3):.5 f(1):.5 g(2):.5 a(3) | b(4):4
+l|b2(5) f3(1) b2(5) f3(1) | f2(5) c3(1) f2(5) c3(1) | b2(5) f3(1) b2(5) f3(1) | f2(5) c3(1) f2(5) c3(1)
+l|b2(5) f3(1) b2(5) f3(1) | es3(5) b3(1) es3(5) b3(1) | f2(5) c3(1) f2(5) c3(1) | b2(5) f3(1) b2(5):2
+l|b2(5) f3(1) f2(5) c3(1) | b2+f3:4
+
+lektion|k-bluenote|6|The blue note|Two notes have a row
+schritt|akkord|Press E♭ and E together. Sounds broken? It should. E♭ belongs to minor, E to major, and neither will give in. The blues is made of this quarrel.
+ziel|63 64
+finger|2 3
+name|Ouch
+schritt|folge|One after the other, the same quarrel suddenly sounds cool. Finger 2 just flicks E♭, finger 3 catches E straight away. An E♭ like this is called a blue note.
+ziel|63 64 67 63 64 60
+finger|2 3 5 2 3 1
+schritt|stueck|E♭ is the grace note and lasts only the blink of an eye, then E stays. Don’t think of two notes. Think of one that slides up from below.
+bpm|72
+r|es4(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | es(2):.25 e(3):.75 c(1) es(2):.25 e(3):.75 g(5) | c(1):3 -
+schritt|stueck|The left hand plays C first, then F, then G. Over F, just let the E♭ stay, it fits in quite peacefully. Then start the blues under “Play with the band” and smuggle in an E♭ everywhere.
+bpm|84
+r|es4(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | f(4) es(3) c(1):2 | f(4):.5 es(3):.5 f(4) es(3):2
+r|es(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | g(5) f(4) es(3) d(1) | es(2):.25 e(3):.75 c(1):3
+l|c3+g:4 | c3+g:4 | f2+c3:4 | f2+c3:4
+l|c3+g:4 | c3+g:4 | g2+d3:4 | c3+g:4
+
+lektion|k-vampir|6|Vampire at the keys|A rather creepy gap
+schritt|folge|Take D minor and push the C up to C♯. Now there is a gap between B♭ and C♯, wider than a tone. It sounds just like a castle at night. This scale is called the harmonic minor.
+ziel|62 64 65 67 69 70 73 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|The same notes, but now you live on A. The castle is no longer in the fog, it is out in the desert, and there is a market next door.
+ziel|69 70 73 74 73 70 69
+finger|1 2 3 4 3 2 1
+schritt|stueck|The vampire sits down at the piano. He has plenty of time. He is 400, after all. Let the C♯ in bar 4 wait a long while before you go on.
+bpm|84
+vz|-1
+r|a4(2) b(3):.5 a(2):.5 g(1) f(3) | e(2) f(3):.5 e(2):.5 d(1):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) b(3) | cis5(4):2 a4(2):2
+r|d5(5) cis(4):.5 b4(3):.5 a(2) b(3) | a(2):.5 g(1):.5 f(3) e(2):2 | a(1) b(2) cis5(3) e(5) | d(4):4
+l|d3+a3:4 | a2+e3:2 d3+a3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+l|d3+a3:2 g2+d3:2 | d3+a3:2 a2+e3:2 | a2+e3:4 | d3+a3:4
+schritt|frei|Press Start and do some haunting yourself. B♭ and C♯, one right after the other: that is the whole trick. After that, C♯ wants to go home to D.
+ziel|62 64 65 67 69 70 73
+band|Ballade Dm Gm A Dm
+
+lektion|k-dorisch|6|Dorian smells of the sea|Minor, but with a tailwind
+schritt|folge|From D to D, white keys only. This is almost D minor, except that there is a B where B♭ would be. The scale is called Dorian. Many old sea songs sound like this.
+ziel|62 64 65 67 69 71 72 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Hear the difference: first with B♭, which hangs its head. Then with B, which sets sail.
+ziel|69 70 69 62 69 71 69 62
+finger|4 5 4 1 4 5 4 1
+schritt|stueck|A song for hauling ropes, freshly invented. In 6/8 time it sways by itself: pull on one, breathe on four.
+takt|6/8
+bpm|84
+r|d4(1):1 e(2):.5 f(3):1 g(1):.5 | a(2):1 h(3):.5 a(2):1.5 | g(1):1 a(2):.5 g(1):.5 f(3):.5 e(2):.5 | e(2):3
+r|d(1):1 e(2):.5 f(3):1 g(1):.5 | a(2):1 h(3):.5 c5(4):1.5 | h4(3):1 a(2):.5 g(1):1 e(2):.5 | d(1):3
+l|d3+a3:3 | g2+d3:3 | c3+g3:3 | a2+e3:3
+l|d3+a3:3 | a2+e3:3 | g2+d3:1.5 c3+g3:1.5 | d3+a3:3
+schritt|frei|The band only swaps between Dm and G, to and fro like the swell. And G has that B in it. Press Start and take the helm.
+ziel|62 64 65 67 69 71 72
+band|Pop Dm G Dm G
+
+lektion|k-mixo|7|Major in shades|Mixolydian, the rock scale
+schritt|folge|G major has an F♯ that politely wants to go home. Play F instead, one key to the left. Still bright, but much cooler. The scale is called Mixolydian, and rock bands live on it.
+ziel|67 69 71 72 74 76 77 79
+finger|1 2 3 1 2 3 4 5
+schritt|stueck|A riff is a short figure that keeps coming back. This one just dips below G and fetches the F. The thumb stays there the whole time.
+bpm|96
+r|g4(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) a(3):.5 g(2):.5 a(3) c5(5) | c(5) h4(4):.5 a(3):.5 g(2) a(3) | g(2):3 -
+schritt|stueck|The left hand is the guitar: G, F, C, G, in straight quarter notes (crotchets). Feel free to stand up.
+bpm|116
+r|g4(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) a(3):.5 g(2):.5 a(3) c5(5) | c(5) h4(4):.5 a(3):.5 g(2) a(3) | g(2):3 -
+r|g(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) c5(5) a4(3) f(1) | g(2):.5 a(3):.5 c5(5) h4(4) a(3) | g(2):4
+l|g2+d3 g2+d3 g2+d3 g2+d3 | f2+c3 f2+c3 f2+c3 f2+c3 | c3+g3 c3+g3 c3+g3 c3+g3 | g2+d3 g2+d3 g2+d3:2
+l|g2+d3 g2+d3 g2+d3 g2+d3 | f2+c3 f2+c3 f2+c3 f2+c3 | c3+g3 c3+g3 c3+g3 c3+g3 | g2+d3:4
+schritt|frei|Full band! Press Start, pick two or three notes and repeat them until they sound as if you meant it. Only then try the next ones. That is how riffs are born.
+ziel|67 69 71 72 74 76 77
+band|Rock G F C G
+
+lektion|k-gmoll|7|G minor dances alone|The minor sister of B♭ major
+schritt|folge|Every major scale has a minor sister with the same notes: its relative minor. She lives three keys to the left, black ones included. From B♭ you land on G. So: G minor, with B♭ and E♭.
+ziel|67 69 70 72 74 75 77 79
+finger|1 2 3 1 2 3 4 5
+schritt|folge|For the ending, minor likes to borrow a note: F♯ comes instead of F and pulls home to G. You know the trick from A minor and its G♯.
+ziel|67 69 70 72 74 75 78 79
+finger|1 2 3 1 2 3 4 5
+namen|G A B C D Es Fis G
+schritt|stueck|A waltz for an empty ballroom. The left hand holds its ground with fifths. In bar 11, F♯ comes to visit, so finger 2 crosses over the thumb.
+takt|3/4
+bpm|108
+vz|-2
+r|d5(5):2 c(4) | b4(3) a(2) g(1) | a(2):2 b(3) | a(2):3
+r|c5(3) d(4) es(5) | d(4) c(3) b4(2) | c5(3) b4(2) a(1) | g(2):3
+r|g(1) b(3) d5(5) | c(4):2 b4(3) | a(2) g(1) fis(2) | g(1) a(2) b(3)
+r|es5(5) d(4) c(3) | b4(2):2 a(1) | g(3) fis(2) a(4) | g(3):3
+l|g2+d3:3 | g2+d3:3 | d3+a3:3 | d3+a3:3
+l|c3+g3:3 | g2+d3:3 | d3+a3:3 | g2+d3:3
+l|g2+d3:3 | c3+g3:3 | d3+a3:3 | g2+d3:3
+l|c3+g3:3 | g2+d3:3 | d3+a3:3 | g2+d3:3
+schritt|stueck|Now it turns: one low note in the left hand, then two chords above it. The first beat carries the weight, the other two are only steps.
+takt|3/4
+bpm|126
+vz|-2
+r|d5(5):2 c(4) | b4(3) a(2) g(1) | a(2):2 b(3) | a(2):3
+r|c5(3) d(4) es(5) | d(4) c(3) b4(2) | c5(3) b4(2) a(1) | g(2):3
+r|g(1) b(3) d5(5) | c(4):2 b4(3) | a(2) g(1) fis(2) | g(1) a(2) b(3)
+r|es5(5) d(4) c(3) | b4(2):2 a(1) | g(3) fis(2) a(4) | g(3):3
+l|g2(5) b2+d3 b2+d3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | a2(5) d3+fis3 d3+fis3
+l|c3(5) es3+g3 es3+g3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | g2(5) b2+d3 b2+d3
+l|g2(5) b2+d3 b2+d3 | c3(5) es3+g3 es3+g3 | a2(5) d3+fis3 d3+fis3 | g2(5) b2+d3 b2+d3
+l|c3(5) es3+g3 es3+g3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | g2+d3:3
+
+lektion|k-bluesa|7|The blues moves to A|Six notes, new address
+schritt|folge|You can build the blues scale anywhere. On A it goes A, C, D, E♭, E, G. That is your dark five-note scale with E♭ slipped in. After E♭, the thumb tucks under to E.
+ziel|69 72 74 75 76 79 81
+finger|1 2 3 4 1 2 3
+schritt|folge|And back: after the thumb on E, finger 4 crosses over to E♭. It may smudge a little there.
+ziel|81 79 76 75 74 72 69
+finger|3 2 1 4 3 2 1
+schritt|stueck|Monday morning, and the cocoa has run out. The right hand moans, the left holds its fifth and keeps its thoughts to itself. Let the eighth notes (quavers) limp, long and short.
+bpm|84
+r|a4(1):.5 c5(2):.5 d(3) es(4):.5 d(3):.5 c(2) | a4(1):3 - | a(1):.5 c5(2):.5 d(3) es(4):.5 e(1):.5 g(2) | e(1):3 -
+r|a5(3) g(2):.5 e(1):.5 es(4):.5 d(3):.5 c(2) | a4(1):2 c5(2):2 | d(3):.5 es(4):.5 d(3):.5 c(2):.5 a4(1) c5(2) | a4(1):4
+l|a2+e3:4 | a2+e3:4 | a2+e3:4 | a2+e3:4
+l|a2+e3:4 | d3+a3:4 | d3+a3:2 e2+h2:2 | a2+e3:4
+schritt|frei|Twelve bars of blues in A, and the band is awake. Press Start and complain. Only touch E♭ in passing. You can have a rest on A.
+ziel|69 72 74 75 76 79
+band|Blues A7 A7 A7 A7 D7 D7 A7 A7 E7 D7 A7 E7
+
+lektion|k-bluesfrage|7|Question and answer|A chat in twelve bars
+schritt|stueck|Back to C. A question stops up high, on G. The answer comes home to C. There is a rest in between, and it matters, or you would both be talking at once.
+bpm|88
+r|c4(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+schritt|akkord|Two notes in the left hand are enough for a whole chord: E and B♭. That is C7: C major with a B♭ on top, minus the notes everyone imagines anyway.
+ziel|52 58
+finger|4 1
+name|C7
+schritt|akkord|Slide both fingers one key to the left, to E♭ and A. There you have F7.
+ziel|51 57
+finger|4 1
+name|F7
+schritt|akkord|And from the first shape, one key to the right, to F and B: G7. Three chords, and your hand has hardly moved.
+ziel|53 59
+finger|4 1
+name|G7
+schritt|stueck|Twelve bars. The question comes twice, then the punchline. Whenever the right hand breathes, the left chips in: “Quite. Quite.”
+bpm|96
+r|c4(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+r|c(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+r|b4(3):.5 c5(4):.5 b4(3) g(1):2 | f(3) es(2):.5 f(3):.5 es(2) c(1) | c(1):.5 es(2):.5 f(3):.5 fis(4):.5 g(5) es(2) | c(1):4
+l|e3+b:4 | -:2 e3+b:.5 -:.5 e3+b | e3+b:4 | -:2 e3+b:.5 -:.5 e3+b
+l|es3+a:4 | -:2 es3+a:.5 -:.5 es3+a | e3+b:4 | -:2 e3+b:.5 -:.5 e3+b
+l|f3+h:4 | es3+a:4 | e3+b:4 | e3+b:4
+schritt|frei|Now you lead the conversation. Two bars of question, two bars of answer, and real silence in between. Press Start. Later you will find the band under “Play with the band”. It is called Blues.
+ziel|60 63 65 66 67 70
+band|Blues
+
+lektion|k-ganzton|8|The dream scale|Every step the same
+schritt|folge|Between two notes there is always exactly one key, never more, never less. No note is home, so everything floats. In films, this is how the dream begins. The thumb takes C and then E as well.
+ziel|60 62 64 66 68 70 72
+finger|1 2 1 2 3 4 5
+schritt|frei|The whole-tone scale has only six notes, and each one fits all the others. Sixteen notes, high and low, with both hands. If you have a pedal, hold it down.
+ziel|60 62 64 66 68 70
+anzahl|16
+schritt|stueck|In dreams you can fly. On the right the notes rise like soap bubbles, on the left a chord quietly slides up and down. Nothing is resolved at the end. You simply wake up.
+bpm|66
+r|c4(1):.5 d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c5(5) | b4(4) gis(3) fis(2):2 | d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c5(5):.5 b4(4) | gis(3) fis(2) e(1):2
+r|c5(1):.5 d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c6(5) | b5(4) gis(3) fis(2):2 | fis(4) e(3) d(2) c(1) | c(1):4
+l|c3+e:4 | d3+fis:4 | e3+gis:4 | c3+e:4
+l|c3+e:4 | d3+fis:4 | e3+gis:4 | c3+e:4
+zeichen|p 1, ped 1 3, ped 3 5, ped 5 7, ped 7 8:5
+
+lektion|k-blueslauf|8|The bass goes for a walk|Left walks, right grumbles
+schritt|folge|The left hand takes a walk: C, E, G, A, then up to B♭ and back the same way. For B♭, finger 2 crosses over the thumb.
+ziel|48 52 55 57 58 57 55 52
+finger|5 3 2 1 2 1 2 3
+schritt|folge|From F it is the same round, just one door down. At the top, E♭ is waiting this time.
+ziel|41 45 48 50 51 50 48 45
+finger|5 3 2 1 2 1 2 3
+schritt|stueck|Twelve bars, left hand only, one step per beat. Don’t run and don’t stand still. Once you can think about something else while you play, the right hand may join in.
+bpm|100
+l|c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3) | c(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|f2(5) a(3) c3(2) d(1) | es(2) d(1) c(2) a2(3) | c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c(5) e(3) g(2) e(3) | c(5):4
+schritt|stueck|The right hand only ever grumbles for one bar, then lets the bass walk on alone. If it gets too much, turn the tempo down. Don’t let the bass drag.
+bpm|92
+r|es4(2):.5 e(3):.5 g(5) c(1):2 | -:4 | es(2):.5 e(3):.5 g(5) e(3) c(1) | -:4
+r|es(2):.5 f(3):.5 fis(4):.5 f(3):.5 es(2) c(1) | -:4 | es(2):.5 e(3):.5 g(5) c(1):2 | -:2 g(1) b(3)
+r|c5(4):.5 b4(3):.5 g(1):2 - | f(3):.5 es(2):.5 c(1):2 - | es(2):.5 e(3):.5 g(5) es(2):.5 e(3):.5 c(1) | c4+e+b:4
+l|c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3) | c(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|f2(5) a(3) c3(2) d(1) | es(2) d(1) c(2) a2(3) | c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c(5) e(3) g(2) e(3) | c(5):4
+schritt|frei|With the band, the bass player takes over, so your left hand has time off. Or it just walks along. Press Start. The blues band lives under “Play with the band”, and you can call on it whenever you like.
+ziel|60 63 65 66 67 70
+band|Blues

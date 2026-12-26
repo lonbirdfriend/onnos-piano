@@ -1,0 +1,17 @@
+@font-face{font-family:Outfit;src:url(../schrift/outfit-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Outfit;src:url(../schrift/outfit-semibold.woff2) format("woff2");font-weight:500 700;font-display:swap}
+html,body{margin:0;height:100%;background:#0B1420;overflow:hidden;overscroll-behavior:none;color:#F3F6F8;font:400 18px/1.45 Outfit,"Segoe UI",sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+/* Auf Telefonen mit Kerbe bleibt links und rechts Platz */
+#c{position:fixed;left:env(safe-area-inset-left);top:env(safe-area-inset-top);width:calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right));height:calc(100dvh - env(safe-area-inset-top));touch-action:none;outline:0;opacity:0;transition:opacity .35s}.da #c{opacity:1}
+#f{position:fixed;display:none;opacity:0;border:0;padding:0;resize:none;font-size:16px;pointer-events:none}
+#laden{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;padding:20px;background:#0B1420;transition:opacity .35s,visibility .35s}.da #laden{opacity:0;visibility:hidden}
+#laden img{height:min(30vh,190px);width:auto}#laden p{margin:0;max-width:34ch;min-height:1.45em;color:#9DB0C1}
+.tasten{display:flex;gap:4px;height:92px}.tasten i{width:26px;border-radius:0 0 7px 7px;background:#1E3042;transform-origin:50% 0;transition:background .2s,transform .2s}.tasten i.an{background:var(--f);transform:scaleY(1.04)}
+.tasten i:nth-child(1){--f:#FF7A59}.tasten i:nth-child(2){--f:#FFC857}.tasten i:nth-child(3){--f:#6FD08C}.tasten i:nth-child(4){--f:#5CC8D7}.tasten i:nth-child(5){--f:#7C9CFF}.tasten i:nth-child(6){--f:#B79CFF}.tasten i:nth-child(7){--f:#FF8FD0}.tasten i:nth-child(8){--f:#F3F6F8}
+#tat:empty{display:none}#laden button,#drehen button,#zu{font:600 17px/1.2 Outfit,"Segoe UI",sans-serif;color:#0F1D2E;background:#FF7A59;border:0;border-radius:99px;padding:14px 24px;min-height:48px;cursor:pointer}#laden button:focus-visible,#drehen button:focus-visible,#zu:focus-visible{outline:3px solid #F3F6F8;outline-offset:3px}#tat{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}#tat .leise{background:#1E3042;color:#F3F6F8}
+#drehen{position:fixed;inset:0;background:#0B1420F2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px}#drehen[hidden]{display:none}#drehen p{margin:0;max-width:26ch;font-size:20px}
+#tafel{border:0;padding:0;margin:auto;width:min(1240px,calc(100vw - 32px));height:min(920px,calc(100dvh - 32px));max-width:none;max-height:none;background:#0B1420;color:#F3F6F8;border-radius:24px;box-shadow:0 24px 80px #000A;overflow:hidden;-webkit-user-select:text;user-select:text}#tafel::backdrop{background:#060C14B3}
+#ort{height:100%;overflow:auto;overscroll-behavior:contain}#zu{position:absolute;right:14px;top:14px;z-index:5;width:46px;height:46px;min-height:0;padding:0;display:grid;place-items:center;background:#1E3042;color:#F3F6F8}
+#tafel .ok-seite{padding-top:26px}#tafel .ok-boardkopf{padding-right:62px}
+@media (max-width:700px),(max-height:520px){#tafel{width:100vw;height:100dvh;border-radius:0}#zu{right:8px;top:8px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

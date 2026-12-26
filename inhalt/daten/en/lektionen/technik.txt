@@ -1,0 +1,195 @@
+# Finger technique, spread over levels 3 to 8 (t-ddur is in stufe8.txt so that the recital piece stays at the end). One movement per lesson, from slow to steady to cheeky.
+# All riffs and pieces were written for this program.
+
+lektion|t-klopfen|3|Knock, knock|Three fingers, one key
+schritt|folge|One key, three fingers: 3, 2, 1. Each one brushes quickly over G and makes way for the next, as if you were sweeping crumbs off a table. Then it’s A’s turn, and B’s.
+ziel|67 67 67 69 69 69 71 71 71
+finger|3 2 1 3 2 1 3 2 1
+schritt|stueck|Now it becomes a knock: short, short, long. Keep your wrist soft, and if anything hurts, stop at once.
+bpm|66
+r|g4(3):.5 g(2):.5 g(1) h(3):.5 h(2):.5 h(1) | d5(3):.5 d(2):.5 d(1) c(3):.5 c(2):.5 c(1) | a4(3):.5 a(2):.5 a(1) h(3):.5 h(2):.5 h(1) | a(3):.5 a(2):.5 a(1) g(2):2
+schritt|stueck|If you knock, you surely have something to say: after every knock comes a long note. This time your own ears judge whether all three taps are equally loud.
+bpm|80
+r|g4(3):.5 g(2):.5 g(1) h(3):2 | a(3):.5 a(2):.5 a(1) c5(3):2 | h4(3):.5 h(2):.5 h(1) d5(3):2 | c5(3) h4(2) a(1):2
+r|g4(3):.5 g(2):.5 g(1) h(3):2 | a(3):.5 a(2):.5 a(1) c5(3):2 | h4(3):.5 h(2):.5 h(1) d5(3) h4(1) | a(2):2 g(1):2
+schritt|stueck|And now a cheeky one: three, three, one, but a bit slower. Keep every tap equally short and it sounds like real wood. The left hand waits and only knocks back from inside at the very end.
+bpm|72
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 h(2)
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 c5(3)
+r|e5(3):.5 e(2):.5 e(1):.5 c(3):.5 c(2):.5 c(1):.5 e(3) | d5(3):.5 d(2):.5 d(1):.5 h4(3):.5 h(2):.5 h(1):.5 d5(3)
+r|c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 c5(3) | h4(3):.5 h(2):.5 h(1):.5 a(3):.5 a(2):.5 a(1):.5 h(2)
+r|g4(3):.5 g(2):.5 g(1):.5 h(3):.5 h(2):.5 h(1):.5 d5(3) | c5(3):.5 c(2):.5 c(1):.5 a4(3):.5 a(2):.5 a(1):.5 g(2) | g(3):.5 g(2):.5 g(1) -:2
+l|-:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:4 | -:2 g2(3):.5 g(2):.5 g(1)
+
+lektion|t-links|4|Muscles for the left|The arm helps the little finger
+schritt|lauter|The left hand doesn’t win by pushing: let your arm get a little heavier with each note. The columns show how loud you are, and the last one should be the tallest.
+ziel|52 50 48 47 45
+finger|1 2 3 4 5
+schritt|stueck|A riff is a short run of notes that keeps coming back. This one lives in the cellar, slowly at first. Your little finger drops into A with the arm, then everything is loose again at once. Hold the long notes right to the end and they’ll growl nicely.
+bpm|69
+l|a2(5):2 c3(3) d(2) | e(1):2 d(2) c(3) | a2(5):2 c3(3) h2(4) | a(5):4
+schritt|stueck|Now it keeps going and turns round at the end. This time you judge for yourself whether the low A really is the strongest.
+bpm|84
+l|a2(5) a(5) c3(3) d(2) | e(1):2 d(2) c(3) | a2(5) a(5) c3(3) d(2) | e(1) c(3) d(2):2
+l|a2(5) a(5) c3(3) d(2) | e(1):2 d(2) c(3) | d(2) c(3) h2(4) c3(3) | a2(5):4
+schritt|stueck|The left asks, the right gives cheeky answers from above. Don’t give up the boss’s chair: the left stays louder.
+bpm|96
+l|a2(5) a(5) c3(3) d(2) | e(1) -:3 | a2(5) a(5) c3(3) d(2) | e(1) -:3 | d3(2) d(2) c(3) d(2) | e(1) -:3 | d3(2) c(3) h2(4) c3(3) | a2(5) -:3
+l|a2(5) a(5) c3(3) d(2) | e(1) -:3 | a2(5) a(5) c3(3) d(2) | e(1) -:3 | d3(2) d(2) c(3) d(2) | e(1) -:3 | d3(2) c(3) h2(4) c3(3) | a2(5):2 a(5):2
+r|-:4 | -:1 e5(5):.5 d(4):.5 c(3) d(4) | -:4 | -:1 c5(3):.5 d(4):.5 e(5):2 | -:4 | -:1 e5(5):.5 d(4):.5 c(3) h4(2) | -:4 | -:1 a4(1) a(1) -
+r|-:4 | -:1 e5(5):.5 d(4):.5 c(3) d(4) | -:4 | -:1 c5(3):.5 d(4):.5 e(5):2 | -:4 | -:1 e5(5):.5 d(4):.5 c(3) h4(2) | -:4 | -:2 a4(1):2
+
+lektion|t-daumen|4|The thumb goes under|Passing below without being heard
+schritt|folge|Practise just the hinge: finger 3 stands on F, and the thumb slips underneath to G. Your elbow hangs quietly, only the thumb is on the move.
+ziel|65 67 65 67 65 67 69 67 65 67
+finger|3 1 3 1 3 1 2 1 3 1
+schritt|legato|Now with a run-up, from D to A and back. The program listens for gaps, so hold each note until the next one sounds.
+ziel|62 64 65 67 69 67 65 64 62
+finger|1 2 3 1 2 1 3 2 1
+schritt|stueck|It turns into a sea shanty that didn’t exist until now. Play it so slowly that your thumb never has to rush. G sounds best when it arrives as softly as the F before it.
+bpm|72
+r|d4(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) a(2) | g(1):.5 f(3):.5 e(2):.5 d(1):.5 e(2):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) c5(4) | h4(3) g(1) a(2):2
+schritt|stueck|The whole shanty with left-hand fifths. From the last bar but one the right hand runs up eight notes in a row, and that’s exactly what you trained your thumb for.
+bpm|88
+r|d4(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) a(2) | g(1):.5 f(3):.5 e(2):.5 d(1):.5 e(2):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) c5(4) | h4(3) g(1) a(2):2
+r|a4(2):.5 h(3):.5 c5(4):.5 h4(3):.5 a(2) g(1) | f(3) g(1):.5 f(3):.5 e(2) c(1) | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) g(1) | f(3):.5 e(2):.5 d(1) d(1):2
+r|a4(2):.5 h(3):.5 c5(4):.5 h4(3):.5 a(2) g(1) | f(3) g(1):.5 f(3):.5 e(2) c(1) | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2):.5 h(3):.5 c5(4) | d5(5):4
+l|d3+a3(1):4 | c3+g3(1):4 | d3+a3(1):2 a2+e3(1):2 | g2+d3(1):2 a2+e3(1):2
+l|a2+e3(1):4 | d3+a3(1):2 c3+g3(1):2 | d3+a3(1):4 | d3+a3(1):4
+l|a2+e3(1):4 | d3+a3(1):2 c3+g3(1):2 | d3+a3(1):4 | d3+a3(1):4
+
+lektion|t-spruenge|4|Long jump|Look first, then land
+schritt|folge|The left hand jumps from low G to the next G and back, then does the same from A. Always look at the landing spot while the old note is still sounding.
+ziel|43 55 43 55 45 57 45 57 43
+finger|5 1 5 1 5 1 5 1 5
+schritt|folge|Now the sandpit gets longer: first to G, then to B, then all the way to D. Your arm flies in a flat curve and your thumb lands softly, so nothing bangs at the top.
+ziel|43 55 43 59 43 62 43 62 45 62 45 62 43
+finger|5 1 5 1 5 1 5 1 5 1 5 1 5
+schritt|stueck|Now two fingers land together at the top, 2 and 1. Give the low note some weight and just dab the upper ones, and it will hop along by itself.
+bpm|63
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+schritt|stueck|And there’s your polka. The right hand stays in one position, so your eyes can watch the left.
+bpm|72
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | h(3) h(3) c5(4) d(5) | a4(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2) c5(4) h4(3) a(2) | g(1):2 g(1):2
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1)
+l|g2(5) h3+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | a2(5) c4+d4(1) a2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+schritt|stueck|Now every other bass note jumps lower still, right down to a very low D. If you miss, laugh and jump on, because in the end all that matters is that there was dancing.
+bpm|84
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | h(3):.5 c5(4):.5 h4(3) c5(4) d(5) | a4(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2):.5 h(3):.5 c5(4) h4(3) a(2) | g(1):4
+r|c5(4) c(4) h4(3):2 | a(2) a(2) d5(5):2 | c5(4) c(4) h4(3) g(1) | a(2):4
+r|d5(5):2 h4(3):2 | c5(4) h4(3) a(2):2 | a(2):.5 h(3):.5 c5(4) h4(3) a(2) | g(1) g(1) g(1) -
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1)
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) h3+d4(1) g2(5):2
+l|a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) g2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1)
+l|g2(5) h3+d4(1) d2(5) h3+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | a2(5) c4+d4(1) d2(5) c4+d4(1) | g2(5) d2(5) g2(5) -
+
+lektion|t-gdur|5|G major sets off|Finger 4 reaches for F♯
+schritt|folge|G major works just like C major, except that F♯ is waiting shortly before the finish. Finger 4 stretches forward a little to the black key, without twisting your hand.
+ziel|67 69 71 72 74 76 78 79
+finger|1 2 3 1 2 3 4 5
+schritt|stueck|Just the top end, as a little riff. Let the F♯ shine a bit, it wants to climb to G. That’s exactly what makes it sound so bright.
+bpm|76
+vz|1
+r|d5(2):.5 e(3):.5 fis(4) g(5) fis(4) | e(3):.5 fis(4):.5 g(5) d(2):2 | d5(2):.5 e(3):.5 fis(4) g(5) fis(4) | e(3) fis(4) g(5):2
+schritt|stueck|Now the song sets off, from right down low to beyond F♯. The left hand only holds fifths, so you have time up top.
+bpm|88
+vz|1
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):1.5 e(3):.5 | fis(4) g(5) d(2):2 | e(3):.5 fis(4):.5 g(5) fis(4) e(3) | d(2):3 -
+r|g5(5):.5 fis(4):.5 e(3):.5 d(2):.5 c(1):1.5 h4(3):.5 | a(2) h(3) c5(1) d(2) | e(3) d(2):.5 c(1):.5 h4(3) a(2) | g(1):3 -
+l|g2+d3(1):4 | d3+a3(1):4 | c3+g3(1):4 | g2+d3(1):4 | e3+h3(1):2 a2+e3(1):2 | d3+a3(1):4 | c3+g3(1):2 d3+a3(1):2 | g2+d3(1):4
+schritt|stueck|Now the left hand is the engine, in steady quarter notes, always little finger, thumb. Right at the end the scale whizzes all the way up, and finger 4 catches F♯ in passing.
+bpm|92
+vz|1
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):1.5 e(3):.5 | fis(4) g(5) d(2):2 | e(3):.5 fis(4):.5 g(5) fis(4) e(3) | d(2):3 -
+r|g5(5):.5 fis(4):.5 e(3):.5 d(2):.5 c(1):1.5 h4(3):.5 | a(2) h(3) c5(1) d(2) | e(3) d(2):.5 c(1):.5 h4(3) a(2) | g(1):3 -
+r|g4(1):.5 a(2):.5 h(3):.5 c5(1):.5 d(2):.5 e(3):.5 fis(4) | g5(5):4
+l|g2(5) d3(1) g2(5) d3(1) | d3(5) a(1) d(5) a(1) | c3(5) g(1) c(5) g(1) | g2(5) d3(1) g2(5) d3(1)
+l|e3(5) h(1) a2(5) e3(1) | d3(5) a(1) d(5) a(1) | c3(5) g(1) d(5) a(1) | g2(5) d3(1) g2(5):2
+l|g2+d3(1):2 d3+a3(1):2 | g2+d3(1):4
+
+lektion|t-fdur|5|Dance in F|The thumb waits for finger 4
+schritt|folge|In F major the black key B♭ is waiting, and the thumb doesn’t care to go there. So it passes under one note later here: only after finger 4.
+ziel|65 67 69 70 72 74 76 77
+finger|1 2 3 4 1 2 3 4
+schritt|folge|On the way back finger 4 climbs over the thumb onto B♭. Do look the first time, after that it finds its own way.
+ziel|77 76 74 72 70 69 67 65
+finger|4 3 2 1 4 3 2 1
+schritt|stueck|Slow and sunny, right hand only. Let each long note ring out and play the eighth notes (quavers) a little lighter, and it will start to sway by itself.
+bpm|76
+vz|-1
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) c(1) | d(2) c(1) b4(4):2 | a(3):.5 b(4):.5 c5(1) a4(3) f(1) | g(2):4
+schritt|stueck|The left hand adds a rhythm from the Caribbean: long, long, short. In bars 9 and 10 the whole scale sweeps up and back down.
+bpm|100
+vz|-1
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) c(1) | d(2) c(1) b4(4):2 | a(3):.5 b(4):.5 c5(1) a4(3) f(1) | g(2):3 -
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1) d(2) | e(3):.5 f(4):.5 e(3) d(2) c(1) | b4(4):.5 a(3):.5 g(2) a(3) g(2) | f(1):3 -
+r|f4(1):.5 g(2):.5 a(3):.5 b(4):.5 c5(1):.5 d(2):.5 e(3):.5 f(4):.5 | e(3):.5 d(2):.5 c(1):.5 b4(4):.5 a(3):.5 g(2):.5 a(3):.5 g(2):.5 | f(1) c5(5) a4(3) f(1) | f(1) -:3
+l|f2(5):1.5 c3(1):1.5 f2(5) | b2(5):1.5 f3(1):1.5 b2(5) | f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5)
+l|f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5) | c(5):1.5 g(1):1.5 c(5) | f2(5):1.5 c3(1):1.5 f2(5)
+l|f2(5):1.5 c3(1):1.5 f2(5) | c3(5):1.5 g(1):1.5 c(5) | f2(5):1.5 c3(1):1.5 f2(5) | f2(5) -:3
+
+lektion|t-emoll|6|On tiptoe|The E minor scale goes creeping
+schritt|folge|E minor has just one F♯, right under finger 2. Slide your whole hand a little further into the keys, and no finger has to stretch.
+ziel|64 66 67 69 71 72 74 76
+finger|1 2 3 1 2 3 4 5
+schritt|leiser|Down the same stairs, softer on every step, so that nobody wakes up below. The columns show whether you’re really creeping.
+ziel|76 74 72 71 69 67 66 64
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|The burglar feels his way in the dark. Keep your fingers close to the keys and it will be quiet. Play the rests as well, because that’s when he holds his breath.
+bpm|80
+vz|1
+r|e4(1):.5 fis(2):.5 g(3) -:.5 g(3):.5 a(1) | h(2):1.5 a(1):.5 g(3):.5 fis(2):.5 e(1) | e(1):.5 fis(2):.5 g(3):.5 a(1):.5 h(2) d5(4) | h4(2):3 -
+schritt|stueck|Now the left-hand bass creeps along, always 5, 2, 1, 2. In bar 11 the burglar bolts down the whole staircase in the right hand. Stay soft all the same.
+bpm|100
+vz|1
+r|-:4 | -:4 | e4(1):.5 fis(2):.5 g(3) -:.5 g(3):.5 a(1) | h(2):1.5 a(1):.5 g(3):.5 fis(2):.5 e(1)
+r|e4(1):.5 fis(2):.5 g(3):.5 a(1):.5 h(2) d5(4) | h4(2):3 - | c5(3) h4(2):.5 a(1):.5 c5(3) e(5) | d(4):.5 c(3):.5 h4(2) h(2) a(1)
+r|a4(1):.5 g(3):.5 fis(2) g(3) fis(2) | e(1):3 - | e5(5):.5 d(4):.5 c(3):.5 h4(2):.5 a(1):.5 g(3):.5 fis(2):.5 g(3):.5 | e4(1) - e5(5) -
+l|e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2)
+l|e2(5) h(2) d3(1) h2(2) | e2(5) h(2) d3(1) h2(2) | a2(5) e3(2) g(1) e(2) | e2(5) h(2) d3(1) h2(2)
+l|h2(5) fis3(2) a(1) fis(2) | e2(5) h(2) d3(1) h2(2) | a2(5) e3(2) h2(5) fis3(2) | e2(5) - e2(5) -
+
+lektion|t-doppel|6|Belt and braces|Two keys, one blow
+schritt|akkord|Just the root and the fifth, nothing in between: that’s how rock guitars do it, and they call it a power chord. The root is the note that names the chord, here A. Let your arm drop into both keys at once instead of pushing with your fingers.
+ziel|45 52
+finger|5 1
+name|A5
+schritt|stueck|Your hand keeps its shape like a coat hanger, and your arm moves it along. If both notes arrive exactly together, it sounds like one single, very fat string.
+bpm|72
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+schritt|stueck|The right hand takes fourths, always with 1 and 4. Listen closely: if it rattles, one finger is late.
+bpm|80
+r|a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4):2 | g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):3 | c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4) g4+c5(4) e4+a4(4):2
+schritt|stueck|Both hands, full stage. First the left asks and the right throws things in, then from bar 9 they strike together.
+bpm|104
+r|-:4 | - a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4) | -:4 | - g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):2
+r|-:4 | - a4+d5(4):.5 a4+d5(4):.5 g4+c5(4) e4+a4(4) | -:4 | - g4+c5(4):.5 g4+c5(4):.5 a4+d5(4):2
+r|c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4):1.5 a4+d5(4):.5 g4+c5(4):2 | c5+f5(4):1.5 c5+f5(4):.5 h4+e5(4):2 | a4+d5(4):.5 a4+d5(4):.5 a4+d5(4) h4+e5(4):2
+r|e4+a4(4) e4+a4(4):.5 e4+a4(4):.5 g4+c5(4) a4+d5(4) | e4+a4(4):4 | e4+a4(4) e4+a4(4):.5 e4+a4(4):.5 g4+c5(4) a4+d5(4) | e4+a4(4) - e4+a4(4) -
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | c3+g3(1):2 d3+a3(1):2
+l|f2+c3(1):2 e2+h2(1):2 | d3+a3(1):2 c3+g3(1):2 | f2+c3(1):2 e2+h2(1):2 | d3+a3(1):2 e3+h3(1):2
+l|a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1):4 | a2+e3(1) a2+e3(1):.5 a2+e3(1):.5 c3+g3(1) d3+a3(1) | a2+e3(1) - a2+e3(1) -
+
+lektion|t-rollen|7|The hand goes travelling|One chord across two octaves
+schritt|folge|You know broken chords, but there your hand kept its place for each chord. The journey is new: one hand rolls across two octaves, and your arm carries it to the right until your thumb arrives on the next C all by itself.
+ziel|60 64 67 72 76 79 84 79 76 72 67 64 60
+finger|1 2 3 1 2 3 5 3 2 1 3 2 1
+schritt|legato|Now fully legato across the join from G to C. Keep G down until your arm is there, and place your thumb very lightly. Then nobody can hear where the hand moves house.
+ziel|60 64 67 72 67 64 60
+finger|1 2 3 1 3 2 1
+schritt|stueck|Up on C, down on A minor, then the same with F and G. Your wrist sways like a boat at its mooring and has a short rest at the top.
+bpm|72
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+schritt|stueck|Add a bass and it’s film music, just as the credits roll. Listen out for your thumb: can you tell where it plays? It’s loveliest when it all sounds like one long movement.
+bpm|92
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | a5(5):.5 e(3):.5 c(2):.5 a4(1):.5 e(3):.5 c(2):.5 a3(1)
+r|d4(1):.5 f(2):.5 a(3):.5 d5(1):.5 f(2):.5 a(3):.5 f(2) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|f3(1):.5 a(2):.5 c4(3):.5 f(1):.5 a(2):.5 c5(3):.5 f(5) | g(5):.5 d(3):.5 h4(2):.5 g(1):.5 d(3):.5 h3(2):.5 g(1)
+r|c4(1):.5 e(2):.5 g(3):.5 c5(1):.5 e(2):.5 g(3):.5 c6(5) | c6(5):4
+l|c3(1):4 | a2(3):4 | f2(5):4 | g2(4):4 | c3(1):4 | a2(3):4 | d3(1):4 | g2(5):4 | f2(5):4 | g2(4):4 | c3(1):4 | c2(5):4

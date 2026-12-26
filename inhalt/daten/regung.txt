@@ -1,0 +1,363 @@
+# Was auf einen Klick reagiert. Aufbau: ding|Kennung des Möbels|platz|Name|0, danach
+#   zeichnen wie in den Kram-Dateien (f l e r v t g ebene): kommt im zweiten Zustand dazu, die Farben 1 bis n sind die des Möbels
+#   still|puls dreh  im zweiten Zustand fehlen diese Bewegungen, also Flammen und Lichtkegel
+#   ohne|#FFD36B     im zweiten Zustand fehlen alle Teile, deren Farbe so anfängt
+#   kurz             die Zeichnung erscheint nur für einen Augenblick
+#   ruf|x y|Text     kleine Sprechblase
+#   spiel|Art|Werte  wipp x y Grad, dreh x y, ruettel Weite, huepf Höhe, dampf x y, noten x y, blasen x y Breite Höhe, ringe x y Radius, flocken x y Radius, funken x y Weite, kugel x y Radius
+#   ton|Klangnummer Lautheit Länge Pause|Töne   und   schlag|Trommel Lautheit [Verzögerung in ms]
+# Stellen an den Orten am Weg heißen Ort.Name, Platz ort, mit stelle|x y Breite Höhe
+
+# ---------- Feuer ----------
+ding|ofen|boden|x|0
+still|puls
+schlag|77 34
+ding|d10-klinkerkamin|boden|x|0
+still|puls
+schlag|77 34
+ding|d4-teekamin|boden|x|0
+still|puls schweb
+schlag|77 34
+ding|b7-kerze|klein|x|0
+still|puls
+ohne|#FFD36B
+schlag|70 26
+
+# ---------- Lampen ----------
+ding|a8-stehlampe|boden|x|0
+schlag|37 38
+f|#FFE08A@.13|M-86 -272 L86 -272 L150 -4 L-150 -4 Z
+e|#FFE08A@0.045|0 -345 160 130
+e|#FFE08A@0.045|0 -345 145.829 118.486
+e|#FFE08A@0.045|0 -345 131.657 106.971
+e|#FFE08A@0.045|0 -345 117.486 95.4571
+e|#FFE08A@0.045|0 -345 103.314 83.9429
+e|#FFE08A@0.045|0 -345 89.1429 72.4286
+e|#FFE08A@0.045|0 -345 74.9714 60.9143
+e|#FFE08A@0.045|0 -345 60.8 49.4
+f|#FFEFB4@.42|M-44 -402 L44 -402 C52 -350 66 -316 88 -292 L-88 -292 C-66 -316 -52 -350 -44 -402 Z
+ding|c7-lichterkette|wand|x|0
+still|puls
+schlag|37 34
+ding|c7-lavalampe|klein|x|0
+still|puls
+schlag|37 34
+f|#1B1430@.34|M-20 -126 L20 -126 C28 -100 40 -84 40 -62 C40 -46 32 -36 30 -34 L-30 -34 C-32 -36 -40 -46 -40 -62 C-40 -84 -28 -100 -20 -126 Z
+ding|d4-leuchtturm|boden|x|0
+still|dreh puls
+ohne|#FFDE7A
+schlag|37 40
+ding|e1-leuchtschrift|wand|x|0
+still|puls
+schlag|37 34
+r|#22304E@.68|-136 -62 274 118 12
+ding|e1-tischlampe|klein|x|0
+schlag|37 34
+e|#FFE9A8@0.05|0 -46 92 92
+e|#FFE9A8@0.05|0 -46 83.8514 83.8514
+e|#FFE9A8@0.05|0 -46 75.7029 75.7029
+e|#FFE9A8@0.05|0 -46 67.5543 67.5543
+e|#FFE9A8@0.05|0 -46 59.4057 59.4057
+e|#FFE9A8@0.05|0 -46 51.2571 51.2571
+e|#FFE9A8@0.05|0 -46 43.1086 43.1086
+e|#FFE9A8@0.05|0 -46 34.96 34.96
+e|#FFFBEA@.5|-1 -47 34 34
+ding|e8-bogenlampe|boden|x|0
+schlag|37 38
+f|#FFE08A@.16|M60 -294 L166 -294 L240 -4 L-10 -4 Z
+e|#FFE08A@0.04|113 -292 110 60
+e|#FFE08A@0.04|113 -292 98.6333 53.8
+e|#FFE08A@0.04|113 -292 87.2667 47.6
+e|#FFE08A@0.04|113 -292 75.9 41.4
+e|#FFE08A@0.04|113 -292 64.5333 35.2
+e|#FFE08A@0.04|113 -292 53.1667 29
+e|#FFE08A@0.04|113 -292 41.8 22.8
+e|#FFF6D6|113 -297 50 6
+ding|e8-dreibeinlampe|boden|x|0
+schlag|37 38
+f|#FFE08A@.13|M-62 -224 L62 -224 L124 -4 L-124 -4 Z
+e|#FFE08A@0.045|0 -270 150 120
+e|#FFE08A@0.045|0 -270 136.714 109.371
+e|#FFE08A@0.045|0 -270 123.429 98.7429
+e|#FFE08A@0.045|0 -270 110.143 88.1143
+e|#FFE08A@0.045|0 -270 96.8571 77.4857
+e|#FFE08A@0.045|0 -270 83.5714 66.8571
+e|#FFE08A@0.045|0 -270 70.2857 56.2286
+e|#FFE08A@0.045|0 -270 57 45.6
+f|#FFE9A8@.5|M-44 -312 L44 -312 L62 -232 L-62 -232 Z
+ding|e8-tischleuchte|klein|x|0
+schlag|37 34
+e|#FFE08A@0.045|0 -74 92 80
+e|#FFE08A@0.045|0 -74 83.8514 72.9143
+e|#FFE08A@0.045|0 -74 75.7029 65.8286
+e|#FFE08A@0.045|0 -74 67.5543 58.7429
+e|#FFE08A@0.045|0 -74 59.4057 51.6571
+e|#FFE08A@0.045|0 -74 51.2571 44.5714
+e|#FFE08A@0.045|0 -74 43.1086 37.4857
+e|#FFE08A@0.045|0 -74 34.96 30.4
+f|#FFE9A8@.5|M-20 -98 L28 -98 L36 -56 L-36 -56 Z
+
+# ---------- Türen und Deckel ----------
+ding|a8-geschirrschrank|boden|x|0
+schlag|77 36
+r|#4A2E1C|-134 -116 122 92 3
+r|#4A2E1C|12 -116 122 92 3
+r|#7A5230|-134 -72 122 6
+r|#7A5230|12 -72 122 6
+r|#F4F0E4|-122 -104 26 32 4
+r|#2F5FA0|-122 -94 26 8
+r|#D8483C|-88 -96 22 24 4
+r|#F1D9A0|-60 -100 30 28 3
+r|#C9A24A|-60 -86 30 5
+e|#F4F0E4|-94 -32 26 7
+e|#2F5FA0|-94 -36 26 6
+e|#F4F0E4|-94 -40 26 6
+r|#6FA08A|-54 -62 26 36 4
+r|#E7F0EA|-50 -52 18 12 2
+r|#C98B4E|24 -102 44 30 3
+f|#F0CE8A|M24 -102 C30 -112 62 -112 68 -102 Z
+e|#D8483C|92 -82 10 10
+e|#E9A23B|110 -82 10 10
+e|#D8483C|101 -92 9 9
+r|#5C7FA6|26 -64 20 38 4
+r|#D8A13F|52 -58 20 32 4
+r|#5C7FA6|78 -64 20 38 4
+f|1-|M-134 -118 L-172 -108 L-172 -14 L-134 -22 Z
+f|1--@.7|M-140 -108 L-166 -100 L-166 -24 L-140 -30 Z
+f|1-|M134 -118 L172 -108 L172 -14 L134 -22 Z
+f|1--@.7|M140 -108 L166 -100 L166 -24 L140 -30 Z
+ding|a8-truhe|boden|x|0
+schlag|77 40
+ton|11 40 .09 .01|72 76 79 84
+f|1--|M-138 -118 L-148 -236 C-146 -270 146 -270 148 -236 L138 -118 Z
+f|#141E2C|M-126 -118 L-134 -230 C-130 -252 130 -252 134 -230 L126 -118 Z
+f|1-|M-120 -120 L-126 -224 C-122 -240 122 -240 126 -224 L120 -120 Z
+f|2|M-108 -120 L-116 -232 L-92 -238 L-86 -120 Z
+f|2|M108 -120 L116 -232 L92 -238 L86 -120 Z
+r|#141E2C|-128 -134 256 22 3
+f|#C9A24A|M-112 -112 C-104 -138 -84 -140 -74 -128 C-64 -146 -36 -146 -28 -130 C-12 -146 14 -146 26 -130 C38 -144 62 -146 74 -128 C86 -138 104 -136 112 -112 Z
+e|#F6D064|-84 -124 11 9
+e|#F6D064|-46 -132 12 10
+e|#F6D064|52 -130 12 10
+e|#F6D064|86 -122 11 9
+f|#F4F8FA|M-22 -112 L-14 -140 L8 -146 L24 -134 L22 -112 Z
+f|#CFE0EA|M8 -146 L24 -134 L22 -112 L6 -112 Z
+e|#0F1722|62 -152 26 18
+e|#FFE27A|53 -154 7 8
+e|#FFE27A|73 -154 7 8
+e|#0F1722|55 -154 2.6 4.4
+e|#0F1722|75 -154 2.6 4.4
+ding|d4-pinguin|boden|x|0
+schlag|77 36
+r|#F2FAFB|-80 -114 156 74 6
+r|#CFE3E8|-80 -114 156 10 4
+r|#A9C6CE|-78 -76 152 4
+f|#6FB0BF|M-62 -90 C-50 -102 -28 -100 -18 -90 L-6 -98 L-6 -80 L-18 -88 C-28 -78 -50 -78 -62 -90 Z
+e|#1B2733|-50 -92 2.4 2.4
+r|#F6EFE2|12 -100 20 24 3
+r|#2F6FA8|12 -92 20 8
+r|#D8483C|42 -96 24 20 3
+f|#E9A23B|M-56 -44 L-30 -66 L-10 -44 Z
+r|#F6EFE2|8 -66 20 22 3
+e|#8CC05E|50 -54 13 11
+f|#E3E9EC|M-82 -115 L-138 -104 L-138 -26 L-82 -38 Z
+f|#C3CFD5|M-90 -104 L-130 -96 L-130 -36 L-90 -46 Z
+ding|e1-kleiderschrank|boden|x|0
+schlag|77 36
+r|#4B3A52|-126 -426 116 394 3
+r|#6A5673|-126 -426 116 10
+l|#C9B27A|5|M-124 -388 L-12 -388
+f|#D8483C|M-112 -372 L-100 -384 L-88 -384 L-78 -372 L-82 -260 L-110 -260 Z
+f|#F6F1E6|M-82 -372 L-72 -384 L-60 -384 L-50 -372 L-54 -240 L-80 -240 Z
+l|#2F5F96|7|M-80 -350 L-53 -350 M-80 -326 L-53 -326 M-80 -302 L-54 -302 M-80 -278 L-54 -278 M-80 -254 L-55 -254
+f|#F2B84E|M-52 -372 L-42 -384 L-30 -384 L-18 -372 L-16 -224 L-54 -224 Z
+r|#8A7594|-126 -190 116 7
+r|#5FB39B|-116 -214 46 24 4
+r|#D8483C|-112 -232 38 18 4
+e|#F6F1E6|-40 -204 18 14
+r|#3A2C40|-126 -110 116 7
+f|#C98B4E|M-112 -110 L-112 -138 L-94 -138 L-92 -122 L-76 -120 L-74 -110 Z
+f|#C98B4E|M-64 -110 L-64 -138 L-46 -138 L-44 -122 L-28 -120 L-26 -110 Z
+r|#D6AE7C|-114 -84 60 46 4
+r|#B98F5E|-114 -68 60 6
+f|1-|M-126 -428 L-186 -404 L-186 -8 L-126 -30 Z
+f|1--@.6|M-134 -414 L-178 -396 L-178 -26 L-134 -42 Z
+ding|e2-kuehlschrank|boden|x|0
+schlag|77 36
+r|#F2FAFB|-78 -262 156 246 8
+r|#CFE3E8|-78 -262 156 12 4
+r|#FFFFFF|-24 -262 48 8 4
+r|#A9C6CE|-76 -196 152 5
+r|#A9C6CE|-76 -134 152 5
+r|#A9C6CE|-76 -76 152 5
+r|#F6EFE2|-62 -240 26 44 4
+r|#5C9BD1|-62 -222 26 12
+r|#8CC05E|-24 -232 20 36 5
+r|#F2C14E|8 -218 54 22 4
+e|#E9A23B|20 -207 4 4
+e|#E9A23B|44 -210 5 5
+e|#D8483C|-52 -146 12 12
+e|#D8483C|-28 -146 12 12
+f|#FBE3B4|M6 -134 L6 -156 C20 -170 50 -170 64 -156 L64 -134 Z
+f|#D8483C|M6 -156 C20 -170 50 -170 64 -156 L64 -150 L6 -150 Z
+f|#6FB0BF|M-60 -92 C-46 -106 -20 -104 -8 -92 L8 -102 L8 -80 L-8 -90 C-20 -78 -46 -78 -60 -92 Z
+e|#1B2733|-46 -94 2.6 2.6
+r|#C98B4E|26 -104 36 28 4
+r|#D7E8EC|-68 -66 136 46 5
+e|#E9843B|-44 -44 14 12
+e|#8CC05E|-14 -42 16 14
+e|#E9843B|18 -44 14 12
+e|#8CC05E|46 -42 15 13
+f|1-|M-84 -266 L-148 -248 L-148 6 L-84 -10 Z
+f|#E3EEF1|M-92 -252 L-140 -238 L-140 -8 L-92 -22 Z
+r|#F6EFE2|-130 -120 22 34 3
+r|#F2C14E|-130 -70 26 30 3
+ding|e8-vorhang|wand|x|0
+schlag|70 30
+f|1-|M-206 -202 L4 -202 L4 236 L-206 236 Z
+f|1-|M-4 -202 L206 -202 L206 236 L-4 236 Z
+f|1|M-206 -202 L-184 -202 L-184 236 L-206 236 Z M-166 -202 L-142 -202 L-142 236 L-166 236 Z M-124 -202 L-100 -202 L-100 236 L-124 236 Z M-82 -202 L-58 -202 L-58 236 L-82 236 Z M-40 -202 L-16 -202 L-16 236 L-40 236 Z
+f|1|M206 -202 L184 -202 L184 236 L206 236 Z M166 -202 L142 -202 L142 236 L166 236 Z M124 -202 L100 -202 L100 236 L124 236 Z M82 -202 L58 -202 L58 236 L82 236 Z M40 -202 L16 -202 L16 236 L40 236 Z
+l|1--|3|M0 -202 L0 236
+r|#E0B050|-206 214 412 4
+l|#8A5A36|10|M-216 -211 L216 -211
+
+# ---------- Musik ----------
+ding|b7-radio|klein|x|0
+spiel|noten|20 -110
+ton|24 42 .16 .03|67 71 74 79 76 74
+ding|b7-grammophon|klein|x|0
+spiel|noten|46 -120
+ton|3 40 .17 .03|64 67 72 71 67 64
+ding|c7-plattenspieler|boden|x|0
+spiel|noten|120 -356
+ton|4 42 .18 .03|57 60 64 67 64 60
+ding|a8-klavier|boden|x|0
+spiel|noten|110 -400
+ton|0 46 .16 .02|60 64 67 72 76
+ding|c7-fluegel|boden|x|0
+spiel|noten|-150 -240
+ton|0 46 .2 .02|55 62 67 71 74
+ding|c7-gitarre|boden|x|0
+spiel|noten|40 -170
+ton|24 46 .1 .01|52 59 64 68 71 76
+ding|e4-xylofon|boden|x|0
+spiel|noten|0 -190
+ton|13 50 .1 .02|72 76 79 84 79 84
+
+# ---------- Uhren und Glocken ----------
+ding|a8-standuhr|boden|x|0
+spiel|ringe|0 -408 60
+ton|14 48 .5 .12|55 55
+ding|b7-kuckucksuhr|wand|x|0
+spiel|huepf|7
+ton|78 46 .2 .1|79 76 79 76
+ruf|122 -64|Kuckuck!
+ding|d4-wecker|klein|x|0
+spiel|ruettel|5
+spiel|huepf|10
+schlag|80 40
+schlag|80 40 140
+schlag|80 40 280
+schlag|80 40 420
+ding|e5-glocke|wand|x|0
+spiel|ruettel|4
+spiel|ringe|0 0 64
+ton|14 50 .6 .05|72 72
+
+# ---------- Was dampft, blubbert und wackelt ----------
+ding|stoevchen|klein|x|0
+spiel|dampf|-54 -80
+ton|78 24 .22 .02|84 86
+ding|a8-kuechenherd|boden|x|0
+spiel|dampf|18 -250
+spiel|dampf|-34 -248
+schlag|70 26
+ding|e2-wasserkocher|klein|x|0
+spiel|ruettel|2
+spiel|dampf|58 -66
+ton|78 34 .3 .01|91 93 95
+ding|d4-aquarium|boden|x|0
+spiel|blasen|-14 -130 130 150
+ton|115 24 .05 .06|72 76 79 74 81
+ding|e3-wanne|boden|x|0
+spiel|blasen|0 -190 230 110
+ton|115 24 .05 .06|76 79 74 81
+ding|b6-schneekugel|klein|x|0
+spiel|flocken|0 -80 44
+ton|10 34 .1 .02|84 88 91 96
+ding|a8-schaukelstuhl|boden|x|0
+spiel|wipp|0 0 6
+schlag|77 20
+ding|e5-globus|boden|x|0
+kurz
+spiel|kugel|0 -148 72
+schlag|70 24
+f|#8E4A30|M-96 -153 L96 -153 L88 -134 L-88 -134 Z
+f|#73391F|M-94 -140 L94 -140 L88 -134 L-88 -134 Z
+
+# ---------- Unterwegs ----------
+ding|w1-sielhafen.kutter|ort|x|0
+stelle|620 470 330 130
+spiel|dampf|700 470
+ton|58 44 .5 .06|38 38
+ding|w1-faehre.fahrrad|ort|x|0
+stelle|830 500 150 110
+spiel|ringe|922 518 26
+ton|9 42 .07 .03|88 88 88
+ding|w2-strand.schaf|ort|x|0
+stelle|262 400 150 180
+ruf|350 420|Mäh.
+ton|109 40 .07 .01|58 57 58 57
+ding|w2-watt.seehund|ort|x|0
+stelle|20 510 200 70
+ruf|176 510|Uuup.
+ton|57 38 .16 .02|46 51
+ding|w3-dorfstrasse.kirche|ort|x|0
+stelle|650 270 120 290
+spiel|ringe|722 344 40
+ton|14 46 .6 .1|60 55
+ding|w3-dorfstrasse.laterne|ort|x|0
+stelle|350 400 56 210
+schlag|37 34
+e|#FFE08A@0.06|377 424 84 84
+e|#FFE08A@0.06|377 424 75.32 75.32
+e|#FFE08A@0.06|377 424 66.64 66.64
+e|#FFE08A@0.06|377 424 57.96 57.96
+e|#FFE08A@0.06|377 424 49.28 49.28
+e|#FFE08A@0.06|377 424 40.6 40.6
+e|#FFE08A@0.06|377 424 31.92 31.92
+e|#FFF3C8|377 424 9 12
+ding|w3-marktplatz.uhr|ort|x|0
+stelle|455 250 100 100
+spiel|ringe|505 307 40
+ton|14 44 .4 .08|67 67 67
+ding|w4-gulfhof.kuh|ort|x|0
+stelle|750 440 200 150
+ruf|880 440|Muh.
+ton|58 40 .3 .02|45 43
+ding|w5-fehn.enten|ort|x|0
+stelle|210 540 140 80
+ruf|250 560|Quak.
+ton|68 36 .09 .05|62 60
+ding|w5-bahnhof.lok|ort|x|0
+stelle|80 440 320 170
+spiel|dampf|106 430
+ton|78 42 .3 .05|81 86
+ding|w6-pavillon.reiher|ort|x|0
+stelle|120 380 250 180
+spiel|noten|376 460
+ton|0 46 .15 .02|60 63 67 70 72 75
+ding|w6-jahrmarkt.karussell|ort|x|0
+stelle|680 380 250 180
+spiel|noten|800 300
+ton|19 32 .12 .02|67 72 76 72 67 72 76
+ding|w7-teetasse.tasse|ort|x|0
+stelle|190 330 200 200
+spiel|dampf|290 316
+schlag|81 24
+ding|w7-sternwarte.feuer|ort|x|0
+stelle|600 500 100 100
+spiel|funken|649 545 90
+schlag|75 26
+schlag|75 22 160

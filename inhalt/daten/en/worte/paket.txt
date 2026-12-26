@@ -1,0 +1,7 @@
+# Texte zum Paket: Seite „Für Erwachsene“, Abschnitt „Über das Programm“
+Lizenzbedingungen	Licence terms
+Datenschutz im Einzelnen	Privacy in detail
+Sicherheit	Security
+Fremde Bestandteile	Third-party components
+Anleitung öffnen	Open the guide
+Das Programm, seine Zeichnungen und viele Texte sind mit Hilfe von KI entstanden. Was hineinkommt und was nicht, hat ein Mensch entschieden.	The program, its drawings and much of its text were made with the help of AI. What went in and what did not was decided by a human.

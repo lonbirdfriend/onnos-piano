@@ -1,0 +1,12 @@
+# Zweiter Stand der Durchsicht
+# Üben
+Für Tonleitern gibt es keine Kluntjes.	Scales don’t earn Kluntjes.
+# Liedtext
+Speicherst du leer, kommt der mitgelieferte Text zurück.	Save it empty and the original lyrics come back.
+# Looper
+Die Spur mit {0} ist gelöscht.	The {0} track has been deleted.
+# Laden
+Heute noch, und beim nächsten Mal wieder.	Today, and again next time round.
+Noch {0} Tage, und beim nächsten Mal wieder.	{0} more days, and again next time round.
+# Start
+Der Ordner mit dem Programm liegt zu tief, deshalb gehen manche Seiten nicht auf. Schließ das Programm und leg den ganzen Ordner zum Beispiel direkt unter „Dokumente“.	The program’s folder is buried too deep, so some pages won’t open. Close the program and move the whole folder somewhere shallower, such as straight into Documents.

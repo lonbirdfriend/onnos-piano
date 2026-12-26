@@ -1,0 +1,15 @@
+# Vorschlag für die Wortliste: Onno’s Observations statt Ostfriesenwitze (Laden.cs, Teestube.cs, Onno.cs)
+Schlechte Ostfriesenwitze	Poor Observations
+Vor denen hat Oma immer gewarnt.	Grandmother did warn us about these.
+Okaye Ostfriesenwitze	Adequate Observations
+Drei von vier Schafen haben gelächelt.	Three sheep in four raised no objection.
+“Gute” Ostfriesenwitze	“Good” Observations
+Behauptet Onno. Ohne Gewähr.	So Onno claims. We accept no liability.
+Witzpakete	Onno’s Observations
+Für die Teestube. Umtausch ausgeschlossen.	For the Tea Room. No refunds, no regrets.
+Witz	Observation
+Gleich einen!	Go on, then!
+Noch einen!	Another!
+Reicht	That’ll do
+Weiß ich nicht	No idea
+Kenn ich!	Heard it!

@@ -1,0 +1,10 @@
+# Reihenfolge des Lernwegs: Stufe|Kennungen der Lektionen, durch Leerzeichen getrennt. Die Texte stehen in daten/lektionen und im Programm.
+# Kennungen nie ändern, daran hängt der gespeicherte Fortschritt. Was hier fehlt, kommt ans Ende seiner Stufe. Das Konzert schließt Stufe 5 immer ab.
+1|haltung tasten puls impro rechts x-echo x-lieblingstoene
+2|links r-puls schritt violin x-frage bass pausen x-keller r-halten x-ebbe u-klein
+3|artikulation z-bogen dynamik z-pf achtel n-weiter quinten glage r-pause n-hoch k-fuenfdur z-gabel x-leuchtturm n-mitte x-gehoer t-klopfen x-moewe
+4|wechsel zusammen u-haende z-wieder r-haende n-tief r-walzer leiter t-daumen k-bauplan akkorde t-links spannung moll k-durmoll v-dauer x-walzer x-entchen
+5|umkehrung pop muster k-fuenfmoll r-punkt punkte r-auftakt e-motiv e-gespraech e-klau t-gdur t-fdur v-tonart k-dmoll u-schwer p-klang x-regen x-einton t-spruenge konzert
+6|s6-atmen s6-vorne p-wechsel r-sechzehntel e-refrain k-bdur e-zwillinge s6-terzen t-doppel s6-sechsachtel k-bluenote s6-zweistimmen s6-amoll t-emoll k-vampir e-bienchen s6-triolen k-dorisch s6-arpeggien s6-stimmung
+7|r-synkope r-swing s7-leadsheet s7-brechen k-mixo s7-basslauf s7-sus s7-septakkorde k-gmoll s7-offbeat s7-boogie e-blues k-bluesa s7-tonart e-loop k-bluesfrage s7-melodie t-rollen
+8|r-sechsdrei e-vorspiel s8-fingerpedal s8-kanon k-ganzton s8-ddur s8-triller k-blueslauf s8-alberti s8-chromatik s8-tempo t-ddur s8-auswendig s8-vorspiel

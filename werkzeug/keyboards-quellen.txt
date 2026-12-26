@@ -1,0 +1,17 @@
+# Belege zu inhalt/daten/keyboards.txt (wird nicht ausgeliefert). Tastenzahl nachgelesen am 24.12.2026.
+# Belegt ist die Zahl der Tasten. Der tiefste Ton ist die übliche Grundstellung dieser Größe, nicht einzeln belegt. Wie Windows das Gerät nennt, steht nirgends sicher: Steht das Modell nicht im Namen, greift die Zeile einfach nicht.
+P-121 73, P-125 88, P-145 88	usa.yamaha.com, P-Series, Specs
+NP-12 61, NP-32 76	usa.yamaha.com, Piaggero NP-32/12, Specs
+NP-15 61, NP-35 76	europe.yamaha.com, Portable Keyboards NP-35
+FP-10 88, FP-90X 88	roland.com, Produktseiten
+RD-2000 88	roland.com/global/products/rd-2000/specifications
+A-300PRO 32, A-500PRO 49, A-800PRO 61	Roland, Bedienungsanleitung A-PRO; roland.com A-300PRO und A-800PRO
+CN27 88, CN37 88, CA49 88	kawaius.com, Specs
+PX-S1100 88, CT-S1 61, CT-S1-76 76	casio.com, Produktseiten
+nanoKEY2 25	korg.com, nanoKEY2, Specifications
+MiniLab 3 25, KeyStep 32, KeyStep 37 37, KeyStep Pro 37	arturia.com, Produktseiten
+MPK mini plus 37, LPK25 25	akaipro.com, Produktseiten
+MPK225 25, MPK249 49, MPK261 61	MPK249: akaipro.com/mpk249; MPK225 und MPK261: Bericht zur Vorstellung, synthtopia.com 25.09.2014 (Suchergebnis vom 25.12.2026, keine Herstellerseite gefunden)
+Keystation Mini 32 32	m-audio.com, Produktseite
+Auskunft 00 20 29 34..40 01	Novation, Launchkey MK3 Programmer’s Reference Guide v1, Device Inquiry message
+Auskunft 00 20 29 7A 00	Novation, Launchkey MK2 Programmer’s Reference Guide, Universal device Inquiry

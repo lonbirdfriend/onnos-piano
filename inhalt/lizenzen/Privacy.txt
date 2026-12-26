@@ -1,0 +1,40 @@
+﻿Privacy in Onno’s Piano
+
+Controller: {anbieter}, {anschrift}, {kontakt}
+
+In short
+No account needed, no advertising, no usage statistics. The program works without the internet.
+{nur suche}
+Only the search for new versions goes online, and you can turn it off.
+{ende}
+{nur ohnesuche}
+This version never connects to the internet by itself.
+{ende}
+
+What is stored on this computer
+- Progress, settings and chosen language: %APPDATA%\OnnosKlavier
+- Your own songs, loops, lyrics and sounds: in the program folder
+- Photos of Onno’s room, if you take any: in your Pictures folder
+- Working files for your own sounds: in the folder for temporary files
+We never see any of it. When you uninstall the program, you can have your progress and your own songs deleted too. Photos stay until you delete them yourself.
+
+Microphone
+It is on only while you record a sound of your own in the Studio, for no more than 15 seconds at a time. The recording stays on this computer.
+
+{nur suche}
+Search for new versions
+At most once a day the program asks GitHub whether there is a new version and downloads it if so. Like any website, GitHub then sees the IP address, the time and the address requested. The program sends no names, no progress and no other details. We do not receive any IP addresses.
+Provider: GitHub, Inc., USA. Privacy statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+Purpose and legal basis: distributing current and secure versions, Art. 6(1)(f) GDPR.
+To turn it off: in the program under “For grown-ups”, section “Privacy”.
+{ende}
+{nur store}
+New versions
+They come through the Microsoft Store. Microsoft’s privacy statement applies.
+{ende}
+
+Links
+“For grown-ups” has buttons that open a website or your email program. Only when you click one does the privacy policy of that site apply. If you write to us, we use your details only to reply.
+
+Your rights
+You have the right to access, rectification, erasure, restriction, data portability and objection, and you may complain to a data protection authority. To use these rights, write to {kontakt}.

@@ -1,0 +1,10 @@
+﻿Sicherheitslücke gefunden?
+
+Bitte schreiben Sie an {kontakt}, Betreff „Sicherheit“. Hilfreich sind die Fassung (hier {fassung}), was passiert und wie man es nachstellt. Bitte veröffentlichen Sie nichts, bevor es eine neue Fassung gibt.
+
+So ist das Programm abgesichert
+- Es läuft ohne Administratorrechte.
+{nur suche}
+- Neue Fassungen lädt es nur über https und spielt sie nur mit gültiger Unterschrift ein. Startet eine neue Fassung nicht, stellt es die alte wieder her.
+{ende}
+- Die Bausteine von anderen stehen mit ihrer Fassung in „Fremdteile.txt“.

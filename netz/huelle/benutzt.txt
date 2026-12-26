@@ -1,0 +1,252 @@
+Microsoft.Win32.CommonDialog x1: ShowDialog(Window)
+Microsoft.Win32.FileDialog x7: FileNames Filter RestoreDirectory Title
+Microsoft.Win32.OpenFileDialog x2: Multiselect ctor()
+System.Printing.PageOrientation x2: Portrait
+System.Printing.PrintTicket x2: PageOrientation
+System.Printing.PrintingCanceledException x1: 
+System.Windows.Application x9: Current DispatcherUnhandledException MainWindow Run() Run(Window) SessionEnding Shutdown() Shutdown(int) ShutdownMode ctor()
+System.Windows.Clipboard x2: GetText()
+System.Windows.Controls.Border x0: Background BorderBrush BorderThickness CornerRadius OnRender(DrawingContext) Padding ctor()
+System.Windows.Controls.Button x7: ctor()
+System.Windows.Controls.Canvas x7: SetLeft(UIElement,double) SetTop(UIElement,double) ctor()
+System.Windows.Controls.CheckBox x7: ctor()
+System.Windows.Controls.ColumnDefinition x9: MaxWidth MinWidth Width ctor()
+System.Windows.Controls.ColumnDefinitionCollection x4: Add(ColumnDefinition) Clear() Count this[]
+System.Windows.Controls.ContentControl x2: Content ctor()
+System.Windows.Controls.Control x2: Background BorderBrush BorderThickness FontFamily FontFamilyProperty FontSize FontWeight Foreground HorizontalContentAlignment Padding VerticalContentAlignment
+System.Windows.Controls.Decorator x9: Child
+System.Windows.Controls.Dock x4: Bottom Left Right Top
+System.Windows.Controls.DockPanel x5: LastChildFill SetDock(UIElement,Dock) ctor()
+System.Windows.Controls.Grid x7: ColumnDefinitions RowDefinitions SetColumn(UIElement,int) SetColumnSpan(UIElement,int) SetRow(UIElement,int) SetRowSpan(UIElement,int) ctor()
+System.Windows.Controls.Image x4: Source ctor()
+System.Windows.Controls.Orientation x6: Horizontal Vertical op_Equality(Orientation,Orientation)
+System.Windows.Controls.Panel x5: Background Children SetZIndex(UIElement,int)
+System.Windows.Controls.PanningMode x2: VerticalOnly
+System.Windows.Controls.Primitives.ButtonBase x9: Click ClickEvent
+System.Windows.Controls.Primitives.LayoutInformation x2: GetLayoutClip(FrameworkElement)
+System.Windows.Controls.Primitives.PlacementMode x2: RelativePoint
+System.Windows.Controls.Primitives.Popup x4: AllowsTransparency Child HorizontalOffset IsOpen Placement PlacementTarget StaysOpen VerticalOffset ctor()
+System.Windows.Controls.Primitives.RangeBase x4: Maximum Minimum Value ValueChanged
+System.Windows.Controls.Primitives.TextBoxBase x5: AcceptsReturn CaretBrush IsReadOnly SelectAll() SelectionBrush TextChanged VerticalScrollBarVisibility
+System.Windows.Controls.Primitives.ToggleButton x3: IsChecked
+System.Windows.Controls.Primitives.UniformGrid x4: Columns Rows ctor()
+System.Windows.Controls.PrintDialog x8: PrintDocument(DocumentPaginator,string) PrintTicket PrintableAreaHeight PrintableAreaWidth ShowDialog() ctor()
+System.Windows.Controls.ProgressBar x3: IsIndeterminate ctor()
+System.Windows.Controls.RowDefinition x5: Height MinHeight ctor()
+System.Windows.Controls.RowDefinitionCollection x3: Add(RowDefinition) Clear() Count this[]
+System.Windows.Controls.ScrollBarVisibility x8: Auto
+System.Windows.Controls.ScrollChangedEventArgs x1: VerticalChange
+System.Windows.Controls.ScrollChangedEventHandler x1: 
+System.Windows.Controls.ScrollViewer x3: PanningMode ScrollChanged ScrollChangedEvent ScrollToEnd() ScrollToTop() ScrollToVerticalOffset(double) ScrollableHeight VerticalOffset VerticalScrollBarVisibility ViewportHeight ctor()
+System.Windows.Controls.Slider x9: ctor()
+System.Windows.Controls.StackPanel x3: Orientation ctor()
+System.Windows.Controls.StretchDirection x0: DownOnly
+System.Windows.Controls.TextBlock x5: FontFamily FontSize FontSizeProperty FontWeight Foreground ForegroundProperty Inlines LineHeight LineStackingStrategy Text TextAlignment TextTrimming TextWrapping ctor()
+System.Windows.Controls.TextBox x3: CaretIndex MaxLength Select(int,int) SelectedText Text TextAlignment TextWrapping ctor()
+System.Windows.Controls.ToolTip x5: ctor()
+System.Windows.Controls.UIElementCollection x0: Add(UIElement) Clear() Contains(UIElement) Count Insert(int,UIElement) Remove(UIElement) RemoveAt(int) RemoveRange(int,int) this[]
+System.Windows.Controls.Viewbox x0: Child Stretch StretchDirection ctor()
+System.Windows.Controls.WrapPanel x9: ctor()
+System.Windows.CornerRadius x2: TopLeft ctor(double) ctor(double,double,double,double)
+System.Windows.Data.Binding x9: Source ctor(string)
+System.Windows.DataFormats x8: FileDrop
+System.Windows.DependencyObject x8: SetValue(DependencyProperty,object)
+System.Windows.Documents.DocumentPage x5: Missing ctor(Visual,Size,Rect,Rect)
+System.Windows.Documents.DocumentPaginator x1: 
+System.Windows.Documents.IDocumentPaginatorSource x1: 
+System.Windows.Documents.Run x7: Text ctor() ctor(string)
+System.Windows.Documents.TextElement x4: Foreground
+System.Windows.Documents.TextElementCollection<TextElementType> x8: Add(TextElementType)
+System.Windows.DragDropEffects x8: Copy None
+System.Windows.DragEventArgs x9: Data Effects GetPosition(IInputElement)
+System.Windows.DragEventHandler x2: 
+System.Windows.FlowDirection x0: LeftToRight
+System.Windows.FontStretches x2: Normal
+System.Windows.FontStyles x2: Normal
+System.Windows.FontWeight x1: 
+System.Windows.FontWeights x2: Bold Medium Normal SemiBold
+System.Windows.FrameworkElement x2: ActualHeight ActualWidth BringIntoView() Cursor DataContext FocusVisualStyle Height HorizontalAlignment IsLoaded Loaded Margin MarginProperty MaxHeight MaxWidth MinHeight MinWidth OnRenderSizeChanged(SizeChangedInfo) Parent Resources SetBinding(DependencyProperty,BindingBase) SizeChanged Tag ToolTip ToolTipOpening Unloaded UseLayoutRounding VerticalAlignment Width
+System.Windows.Freezable x8: CanFreeze Freeze()
+System.Windows.GridLength x8: Auto ctor(double) ctor(double,GridUnitType)
+System.Windows.GridUnitType x2: Star
+System.Windows.HorizontalAlignment x1: Center Left Right Stretch op_Equality(HorizontalAlignment,HorizontalAlignment)
+System.Windows.IDataObject x4: GetData(string) GetDataPresent(string)
+System.Windows.IInputElement x2: 
+System.Windows.Input.Cursors x0: Arrow Cross Hand IBeam None SizeAll SizeWE
+System.Windows.Input.InputEventArgs x1: Timestamp
+System.Windows.Input.InputManager x6: Current PreProcessInput
+System.Windows.Input.Key x0: A Apps C D D1 Delete Down Enter Escape F10 F5 G I Left LeftAlt M N None O P Right RightAlt S Space System T Tab Up V W X Y Z op_Equality(Key,Key) op_Inequality(Key,Key)
+System.Windows.Input.KeyEventArgs x2: IsRepeat Key SystemKey ctor(KeyboardDevice,PresentationSource,int,Key)
+System.Windows.Input.KeyInterop x2: VirtualKeyFromKey(Key)
+System.Windows.Input.Keyboard x8: ClearFocus() Focus(IInputElement) FocusedElement IsKeyDown(Key) KeyDownEvent Modifiers PreviewKeyDownEvent PrimaryDevice
+System.Windows.Input.ModifierKeys x1: Alt Control None Shift op_BitwiseAnd(ModifierKeys,ModifierKeys) op_BitwiseOr(ModifierKeys,ModifierKeys) op_Equality(ModifierKeys,ModifierKeys) op_Inequality(ModifierKeys,ModifierKeys)
+System.Windows.Input.Mouse x6: Captured GetPosition(IInputElement) LeftButton PreviewMouseDownEvent PrimaryDevice
+System.Windows.Input.MouseButton x0: Left
+System.Windows.Input.MouseButtonEventArgs x0: ClickCount ctor(MouseDevice,int,MouseButton)
+System.Windows.Input.MouseButtonEventHandler x1: 
+System.Windows.Input.MouseButtonState x2: Pressed Released op_Equality(MouseButtonState,MouseButtonState) op_Inequality(MouseButtonState,MouseButtonState)
+System.Windows.Input.MouseEventArgs x8: GetPosition(IInputElement) LeftButton StylusDevice
+System.Windows.Input.MouseWheelEventArgs x7: Delta ctor(MouseDevice,int,int)
+System.Windows.Input.NotifyInputEventArgs x1: StagingItem
+System.Windows.Input.PreProcessInputEventArgs x2: Cancel()
+System.Windows.Input.StagingAreaInputItem x1: Input
+System.Windows.Input.Stylus x2: SetIsPressAndHoldEnabled(DependencyObject,bool)
+System.Windows.Input.Tablet x2: TabletDevices
+System.Windows.Input.TabletDevice x2: Type
+System.Windows.Input.TabletDeviceType x3: Touch op_Equality(TabletDeviceType,TabletDeviceType)
+System.Windows.Input.TextCompositionEventArgs x1: Text
+System.Windows.Input.TouchDevice x4: Id
+System.Windows.Input.TouchEventArgs x1: GetTouchPoint(IInputElement) TouchDevice
+System.Windows.Input.TouchPoint x2: Position
+System.Windows.Int32Rect x2: ctor(int,int,int,int)
+System.Windows.Interop.HwndSource x7: AddHook(HwndSourceHook) Disposed RootVisual ctor(HwndSourceParameters)
+System.Windows.Interop.HwndSourceParameters x7: ParentWindow PositionX PositionY WindowStyle ctor(string,int,int)
+System.Windows.Interop.RenderMode x1: Default SoftwareOnly op_Equality(RenderMode,RenderMode)
+System.Windows.Interop.WindowInteropHelper x3: Handle ctor(Window)
+System.Windows.LineStackingStrategy x4: BlockLineHeight
+System.Windows.LogicalTreeHelper x0: GetChildren(DependencyObject) GetParent(DependencyObject)
+System.Windows.Markup.XamlReader x2: Parse(string)
+System.Windows.Media.Animation.Animatable x3: BeginAnimation(DependencyProperty,AnimationTimeline) HasAnimatedProperties
+System.Windows.Media.Animation.ColorAnimation x2: ctor(Color,Duration)
+System.Windows.Media.Animation.CubicEase x2: ctor()
+System.Windows.Media.Animation.DiscreteDoubleKeyFrame x2: ctor(double,KeyTime)
+System.Windows.Media.Animation.DoubleAnimation x0: EasingFunction ctor(double,Duration) ctor(double,double,Duration)
+System.Windows.Media.Animation.DoubleAnimationUsingKeyFrames x2: KeyFrames ctor()
+System.Windows.Media.Animation.DoubleKeyFrameCollection x9: Add(DoubleKeyFrame)
+System.Windows.Media.Animation.EasingDoubleKeyFrame x2: ctor(double,KeyTime,IEasingFunction)
+System.Windows.Media.Animation.EasingFunctionBase x3: EasingMode
+System.Windows.Media.Animation.EasingMode x6: EaseInOut EaseOut
+System.Windows.Media.Animation.ElasticEase x3: Oscillations ctor()
+System.Windows.Media.Animation.KeySpline x2: ctor(double,double,double,double)
+System.Windows.Media.Animation.KeyTime x8: FromTimeSpan(TimeSpan)
+System.Windows.Media.Animation.LinearDoubleKeyFrame x2: ctor(double,KeyTime)
+System.Windows.Media.Animation.RepeatBehavior x6: Forever
+System.Windows.Media.Animation.SineEase x6: ctor()
+System.Windows.Media.Animation.SplineDoubleKeyFrame x2: ctor(double,KeyTime,KeySpline)
+System.Windows.Media.Animation.Timeline x1: AutoReverse BeginTime Completed Duration RepeatBehavior SetDesiredFrameRate(Timeline,int?)
+System.Windows.Media.ArcSegment x4: Point
+System.Windows.Media.BezierSegment x8: Point1 Point2 Point3
+System.Windows.Media.BitmapCache x1: RenderAtScale ctor(double)
+System.Windows.Media.BitmapScalingMode x8: HighQuality Linear NearestNeighbor
+System.Windows.Media.Brush x9: 
+System.Windows.Media.BrushConverter x0: ctor()
+System.Windows.Media.BrushMappingMode x6: Absolute
+System.Windows.Media.Brushes x4: Black Magenta Transparent White
+System.Windows.Media.Color x0: A B FromArgb(byte,byte,byte,byte) FromRgb(byte,byte,byte) G R op_Equality(Color,Color)
+System.Windows.Media.ColorConverter x2: ConvertFromString(string)
+System.Windows.Media.Colors x8: Black Blue Red White
+System.Windows.Media.CombinedGeometry x2: ctor(GeometryCombineMode,Geometry,Geometry)
+System.Windows.Media.CompositionTarget x1: Rendering TransformToDevice
+System.Windows.Media.ContainerVisual x0: Children Clip ContentBounds Offset Opacity ctor()
+System.Windows.Media.DashStyle x2: ctor(IEnumerable<double>,double)
+System.Windows.Media.Drawing x1: Bounds
+System.Windows.Media.DrawingCollection x5: Add(Drawing) Count this[]
+System.Windows.Media.DrawingContext x5: Close() DrawDrawing(Drawing) DrawEllipse(Brush,Pen,Point,double,double) DrawGeometry(Brush,Pen,Geometry) DrawImage(ImageSource,Rect) DrawLine(Pen,Point,Point) DrawRectangle(Brush,Pen,Rect) DrawRoundedRectangle(Brush,Pen,Rect,double,double) DrawText(FormattedText,Point) Pop() PushClip(Geometry) PushOpacity(double) PushTransform(Transform)
+System.Windows.Media.DrawingGroup x9: Children ClipGeometry Opacity OpacityMask Open() Transform ctor()
+System.Windows.Media.DrawingVisual x7: Drawing RenderOpen() ctor()
+System.Windows.Media.EllipseGeometry x0: ctor(Point,double,double) ctor(Rect)
+System.Windows.Media.FillRule x4: EvenOdd Nonzero
+System.Windows.Media.FontFamily x9: ctor(Uri,string) ctor(string)
+System.Windows.Media.FormattedText x1: Height MaxLineCount MaxTextWidth TextAlignment Trimming Width WidthIncludingTrailingWhitespace ctor(string,CultureInfo,FlowDirection,Typeface,double,Brush)
+System.Windows.Media.GeneralTransform x0: Transform(Point) TransformBounds(Rect)
+System.Windows.Media.Geometry x6: Bounds Clone() Combine(Geometry,Geometry,GeometryCombineMode,Transform,double,ToleranceType) Empty GetFlattenedPathGeometry(double,ToleranceType) GetWidenedPathGeometry(Pen) GetWidenedPathGeometry(Pen,double,ToleranceType) IsEmpty() Parse(string) Transform
+System.Windows.Media.GeometryCollection x7: Add(Geometry)
+System.Windows.Media.GeometryCombineMode x2: Exclude Intersect Union
+System.Windows.Media.GeometryDrawing x2: Brush Geometry Pen ctor(Brush,Pen,Geometry)
+System.Windows.Media.GeometryGroup x1: Children FillRule ctor()
+System.Windows.Media.GeometryHitTestParameters x2: ctor(Geometry)
+System.Windows.Media.GlyphRunDrawing x6: GlyphRun ctor(Brush,GlyphRun)
+System.Windows.Media.GlyphTypeface x6: AdvanceWidths CharacterToGlyphMap GetGlyphOutline(ushort,double,double) ctor(Uri)
+System.Windows.Media.GradientBrush x4: GradientStops MappingMode
+System.Windows.Media.GradientStop x2: Color
+System.Windows.Media.GradientStopCollection x2: this[]
+System.Windows.Media.HitTestResult x5: 
+System.Windows.Media.HitTestResultBehavior x2: Stop
+System.Windows.Media.ImageBrush x3: ctor(ImageSource)
+System.Windows.Media.ImageDrawing x2: ctor(ImageSource,Rect)
+System.Windows.Media.ImageSource x9: 
+System.Windows.Media.Imaging.BitmapEncoder x0: Frames Save(Stream)
+System.Windows.Media.Imaging.BitmapFrame x0: Create(BitmapSource)
+System.Windows.Media.Imaging.BitmapSource x6: CopyPixels(Array,int,int) CopyPixels(Int32Rect,Array,int,int) Create(int,int,double,double,PixelFormat,BitmapPalette,Array,int) PixelHeight PixelWidth
+System.Windows.Media.Imaging.PngBitmapEncoder x5: ctor()
+System.Windows.Media.Imaging.RenderTargetBitmap x1: Render(Visual) ctor(int,int,double,double,PixelFormat)
+System.Windows.Media.Imaging.WriteableBitmap x3: ctor(BitmapSource)
+System.Windows.Media.LineSegment x7: Point
+System.Windows.Media.LinearGradientBrush x5: Clone() EndPoint StartPoint ctor(Color,Color,Point,Point) ctor(Color,Color,double)
+System.Windows.Media.Matrix x3: Append(Matrix) Identity M11 M12 M21 M22 Rotate(double) RotateAt(double,double,double) Scale(double,double) ScaleAt(double,double,double,double) Transform(Point) Translate(double,double) ctor(double,double,double,double,double,double) op_Multiply(Matrix,Matrix)
+System.Windows.Media.MatrixTransform x9: ctor(Matrix) ctor(double,double,double,double,double,double)
+System.Windows.Media.PathFigure x8: Segments StartPoint
+System.Windows.Media.PathFigureCollection x1: Count
+System.Windows.Media.PathGeometry x1: CreateFromGeometry(Geometry) Figures FillRule IsEmpty()
+System.Windows.Media.PathSegment x2: 
+System.Windows.Media.Pen x3: Brush Clone() DashStyle EndLineCap LineJoin StartLineCap Thickness ctor(Brush,double)
+System.Windows.Media.PenLineCap x2: Round
+System.Windows.Media.PenLineJoin x2: Round
+System.Windows.Media.PixelFormats x6: Bgr32 Pbgra32
+System.Windows.Media.PointCollection x6: ctor(IEnumerable<Point>)
+System.Windows.Media.PointHitTestParameters x4: HitPoint
+System.Windows.Media.PointHitTestResult x4: ctor(Visual,Point)
+System.Windows.Media.PolyBezierSegment x4: Points
+System.Windows.Media.PolyLineSegment x7: Points
+System.Windows.Media.PolyQuadraticBezierSegment x4: Points
+System.Windows.Media.QuadraticBezierSegment x6: Point1 Point2
+System.Windows.Media.RadialGradientBrush x8: RadiusX RadiusY ctor(Color,Color)
+System.Windows.Media.RectangleGeometry x6: ctor(Rect) ctor(Rect,double,double)
+System.Windows.Media.RenderCapability x6: Tier
+System.Windows.Media.RenderOptions x6: ProcessRenderMode SetBitmapScalingMode(DependencyObject,BitmapScalingMode)
+System.Windows.Media.RenderingEventArgs x6: RenderingTime
+System.Windows.Media.RotateTransform x9: AngleProperty Value ctor() ctor(double) ctor(double,double,double)
+System.Windows.Media.ScaleTransform x3: ScaleXProperty ScaleYProperty ctor(double,double) ctor(double,double,double,double)
+System.Windows.Media.SolidColorBrush x2: Color ColorProperty ctor(Color)
+System.Windows.Media.StreamGeometry x7: FillRule Open() ctor()
+System.Windows.Media.StreamGeometryContext x0: ArcTo(Point,Size,double,bool,SweepDirection,bool,bool) BeginFigure(Point,bool,bool) BezierTo(Point,Point,Point,bool,bool) LineTo(Point,bool,bool) PolyLineTo(IList<Point>,bool,bool) QuadraticBezierTo(Point,Point,bool,bool)
+System.Windows.Media.Stretch x0: Fill Uniform
+System.Windows.Media.SweepDirection x2: Clockwise
+System.Windows.Media.TextFormattingMode x4: Ideal
+System.Windows.Media.TextOptions x4: SetTextFormattingMode(DependencyObject,TextFormattingMode)
+System.Windows.Media.TileBrush x4: Stretch TileMode Viewport ViewportUnits
+System.Windows.Media.TileMode x2: FlipXY
+System.Windows.Media.ToleranceType x4: Absolute
+System.Windows.Media.Transform x4: Identity Value
+System.Windows.Media.TransformCollection x2: Add(Transform)
+System.Windows.Media.TransformGroup x6: Children ctor()
+System.Windows.Media.TranslateTransform x2: X XProperty Y YProperty ctor() ctor(double,double)
+System.Windows.Media.Typeface x6: ctor(FontFamily,FontStyle,FontWeight,FontStretch) ctor(string)
+System.Windows.Media.Visual x3: AddVisualChild(Visual) IsAncestorOf(DependencyObject) IsDescendantOf(DependencyObject) PointToScreen(Point) TransformToAncestor(Visual)
+System.Windows.Media.VisualCollection x2: Add(Visual) Clear() Count
+System.Windows.Media.VisualTreeHelper x8: GetChild(DependencyObject,int) GetChildrenCount(DependencyObject) GetParent(DependencyObject) HitTest(Visual,HitTestFilterCallback,HitTestResultCallback,HitTestParameters) HitTest(Visual,Point)
+System.Windows.MessageBox x8: Show(Window,string,string,MessageBoxButton,MessageBoxImage) Show(string,string)
+System.Windows.MessageBoxButton x4: YesNo
+System.Windows.MessageBoxImage x4: Warning
+System.Windows.MessageBoxResult x6: Yes op_Equality(MessageBoxResult,MessageBoxResult)
+System.Windows.Point x7: X Y ctor() ctor(double,double) op_Equality(Point,Point) op_Inequality(Point,Point) op_Subtraction(Point,Point)
+System.Windows.PresentationSource x6: CompositionTarget FromVisual(Visual) RootVisual
+System.Windows.Rect x3: Bottom Contains(Point) Contains(Rect) Empty Height Inflate(double,double) Intersect(Rect) Intersect(Rect,Rect) IntersectsWith(Rect) IsEmpty Left Offset(double,double) Parse(string) Right Top TopLeft Transform(Rect,Matrix) Union(Rect) Union(Rect,Rect) Width X Y ctor() ctor(Point,Point) ctor(Point,Size) ctor(Size) ctor(double,double,double,double) op_Equality(Rect,Rect) op_Inequality(Rect,Rect)
+System.Windows.ResizeMode x6: NoResize
+System.Windows.ResourceDictionary x2: 
+System.Windows.RoutedEventArgs x1: Handled OriginalSource RoutedEvent ctor(RoutedEvent)
+System.Windows.Shapes.Path x8: Data ctor()
+System.Windows.Shapes.Shape x0: Fill FillProperty Stretch Stroke StrokeThickness
+System.Windows.ShutdownMode x2: OnExplicitShutdown
+System.Windows.Size x2: Height Width ctor() ctor(double,double) op_Equality(Size,Size) op_Inequality(Size,Size)
+System.Windows.SizeChangedEventArgs x1: 
+System.Windows.SizeChangedInfo x2: 
+System.Windows.SizeToContent x2: WidthAndHeight
+System.Windows.SystemParameters x6: PrimaryScreenHeight PrimaryScreenWidth VirtualScreenHeight VirtualScreenLeft VirtualScreenTop VirtualScreenWidth
+System.Windows.TextAlignment x9: Center Left Right
+System.Windows.TextTrimming x4: CharacterEllipsis None
+System.Windows.TextWrapping x2: NoWrap Wrap
+System.Windows.Thickness x9: Bottom Left Right Top ctor() ctor(double) ctor(double,double,double,double)
+System.Windows.Threading.Dispatcher x7: BeginInvoke(Delegate,DispatcherPriority,object[]) BeginInvoke(Delegate,object[]) BeginInvoke(DispatcherPriority,Delegate) CurrentDispatcher Invoke(Action,DispatcherPriority) InvokeShutdown() Run()
+System.Windows.Threading.DispatcherObject x2: Dispatcher
+System.Windows.Threading.DispatcherPriority x6: Background ContextIdle Input Loaded Render Send
+System.Windows.Threading.DispatcherTimer x1: Interval IsEnabled Start() Stop() Tick ctor() ctor(DispatcherPriority)
+System.Windows.Threading.DispatcherUnhandledExceptionEventArgs x5: Exception Handled
+System.Windows.UIElement x5: AddHandler(RoutedEvent,Delegate) AllowDrop Arrange(Rect) BeginAnimation(DependencyProperty,AnimationTimeline) CacheMode CaptureMouse() CaptureTouch(TouchDevice) Clip ClipToBounds DesiredSize DragEnter DragLeave DragOver Drop Effect Focus() Focusable GotKeyboardFocus InvalidateMeasure() InvalidateVisual() IsEnabled IsHitTestVisible IsManipulationEnabled IsMouseCaptureWithin IsMouseCaptured IsMouseOver IsVisible KeyDown LayoutUpdated LostKeyboardFocus Measure(Size) MouseDown MouseEnter MouseLeave MouseLeftButtonDown MouseLeftButtonDownEvent MouseLeftButtonUp MouseLeftButtonUpEvent MouseMove MouseWheel MouseWheelEvent OnLostMouseCapture(MouseEventArgs) OnMouseLeftButtonDown(MouseButtonEventArgs) OnMouseLeftButtonUp(MouseButtonEventArgs) OnMouseMove(MouseEventArgs) OnMouseRightButtonDown(MouseButtonEventArgs) OnPreviewKeyDown(KeyEventArgs) Opacity OpacityProperty PreviewKeyDown PreviewKeyUp PreviewMouseDown PreviewMouseLeftButtonDown PreviewMouseLeftButtonUp PreviewMouseLeftButtonUpEvent PreviewMouseMove PreviewMouseRightButtonDown PreviewMouseUp PreviewMouseWheel PreviewTextInput RaiseEvent(RoutedEventArgs) ReleaseMouseCapture() ReleaseTouchCapture(TouchDevice) RenderSize RenderTransform RenderTransformOrigin TranslatePoint(Point,UIElement) UpdateLayout() Visibility
+System.Windows.Vector x7: Length LengthSquared X Y ctor(double,double)
+System.Windows.VerticalAlignment x9: Bottom Center Stretch Top op_Equality(VerticalAlignment,VerticalAlignment)
+System.Windows.Visibility x1: Collapsed Hidden Visible op_Equality(Visibility,Visibility) op_Inequality(Visibility,Visibility)
+System.Windows.Window x0: Activate() Close() Closed Closing ContentRendered Deactivated GetWindow(DependencyObject) Icon IsActive Left OnClosing(CancelEventArgs) OnDeactivated(EventArgs) ResizeMode Show() ShowActivated ShowInTaskbar SizeToContent SourceInitialized StateChanged Title Top Topmost WindowStartupLocation WindowState WindowStyle ctor()
+System.Windows.WindowStartupLocation x6: CenterScreen Manual
+System.Windows.WindowState x9: Maximized Minimized Normal op_Equality(WindowState,WindowState) op_Inequality(WindowState,WindowState)
+System.Windows.WindowStyle x6: None

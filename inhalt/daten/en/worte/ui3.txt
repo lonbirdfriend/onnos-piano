@@ -1,0 +1,630 @@
+# Lernen, Spieler, Songs, Singen, Notenblatt, Auswertung, Feinheiten im Studio, Titelbild
+# Aufbau: Deutsch, Tabulator, Englisch. „Wort§zusatz“ trennt gleiche deutsche Wörter mit verschiedener Bedeutung.
+# Tonnamen nie ohne Zusatz eintragen: B und H setzt der Code um (Ton.Zeig)
+
+# --- Titelbild
+Klick oder drück eine Taste	Click or press any key
+Moin!	Moin!
+Moin, {0}!	Moin, {0}!
+Kumm rin, denn kannst rutkieken.	Do come in. The view’s better from here.
+Nich lang schnacken, Tasten drücken.	Less chat, more keys.
+Wat mutt, dat mutt.	What must be, must be. Scales, for instance.
+Immer suutje, dat löppt.	“Suutje”, as we say up north. Gently does it.
+Allens in Botter?	“All in butter?” That’s how we ask if you’re well.
+Schietwetter is Klaverwetter.	Dreadful weather. Perfect for the piano.
+Tee is al trocken? Denn man to.	The tea is poured. Shall we?
+Hier weiht 'n frische Bries Musik.	Breezy today, with a good chance of music.
+
+# --- Lernweg: Stufen
+Dein Lernweg	Your learning path
+{0} Stufen, {1} kurze Lektionen. Fang einfach vorn an.	{0} levels, {1} short lessons. Just start at the beginning.
+Fünf	Five
+Sechs	Six
+Sieben	Seven
+Acht	Eight
+Alle {0} Lektionen geschafft!	All {0} lessons done!
+{0} von {1} Lektionen geschafft.	{0} of {1} lessons done.
+Stufe {0}: {1}	Level {0}: {1}
+Ankommen	Settling in
+Erste Noten	First notes
+Klingt nach Musik	Sounds like music
+Zwei Hände	Two hands
+Eigene Songs	Your own songs
+Mehr Ausdruck	More expression
+Band und Akkorde	Band and chords
+Konzertreif	Ready for the stage
+
+# --- Feste Lektionen
+Weiter im Kreis, ganz ruhig.	Keep going round, nice and calm.
+Gut sitzen	Sitting well
+Locker ist alles	Relaxed is the whole trick
+Setz dich so hin, dass deine Unterarme etwa waagerecht sind, Füße auf dem Boden, Schultern locker. Die Hand ist rund, als läge ein Ball darin. Spiel fünfmal das C, ganz entspannt.	Sit so that your forearms are roughly level, feet on the floor, shoulders loose. Keep your hand round, as if it were holding a ball. Play C five times, nice and relaxed.
+Jeder Finger hat eine Nummer: Der Daumen ist 1, der kleine Finger ist 5. Weck sie alle einmal auf.	Every finger has a number: the thumb is 1, the little finger is 5. Wake them all up, one by one.
+Die Tasten finden	Finding the keys
+Wo ist das C?	Where is C?
+Schau auf die schwarzen Tasten: Sie kommen in Zweier- und Dreiergruppen. Das C liegt immer links neben einer Zweiergruppe. Drück irgendein C.	Look at the black keys: they come in groups of two and three. C is always just to the left of a group of two. Press any C.
+Das F liegt immer links neben einer Dreiergruppe. Drück irgendein F.	F is always just to the left of a group of three. Press any F.
+Die weißen Tasten heißen C D E F G A H, dann geht es wieder mit C los. Spiel sie der Reihe nach.	The white keys are called C D E F G A B, then it starts again with C. Play them in order.
+Der Puls	The beat
+Mitwippen erlaubt	Foot-tapping permitted
+Das sind Viertelnoten, jede dauert einen Schlag. Drück eine beliebige Taste im Takt. Vorher wird eingezählt.	These are quarter notes (crotchets), and each one lasts one beat. Press any key you like, in time. You’ll be counted in first.
+Halbe Noten haben einen hohlen Kopf und dauern zwei Schläge. Ganze Noten ohne Hals dauern vier. Vier Schläge sind hier ein Takt, danach kommt ein senkrechter Strich.	Half notes (minims) have a hollow head and last two beats. Whole notes (semibreves) have no stem and last four. Here, four beats make a bar, and each bar ends with an upright line.
+Einfach drauflos	Just have a go
+Schwarz klingt immer gut	Black keys always sound good
+Spiel nur auf den schwarzen Tasten, in beliebiger Reihenfolge. Da klingt nichts falsch. Spiel zwölf Töne.	Play only the black keys, in any order you like. Nothing can sound wrong there. Play twelve notes.
+Rechte Hand	Right hand
+Fünf Finger, fünf Tasten	Five fingers, five keys
+Leg die rechte Hand locker auf C D E F G.	Rest your right hand loosely on C D E F G.
+Und wieder zurück.	And back again.
+Jetzt mit Sprüngen.	Now with a few skips.
+Deine erste Melodie: Mary hat ein kleines Lamm.	Your first tune: Mary Had a Little Lamb.
+Linke Hand	Left hand
+Alles gespiegelt	Everything in the mirror
+Links liegt der kleine Finger (5) auf dem C und der Daumen (1) auf dem G.	In the left hand, the little finger (5) sits on C and the thumb (1) on G.
+Zurück und mit Sprüngen.	Back again, with a few skips.
+Dieselbe Melodie wie eben, jetzt mit links.	The same tune as before, now with the left hand.
+Schritt und Sprung	Steps and skips
+Noten sind eine Treppe	Notes are a staircase
+Von einer Linie in den nächsten Zwischenraum ist es ein Schritt, also die Nachbartaste. Lies die Richtung, nicht jeden Namen.	From a line to the next space is one step, which means the key next door. Read the direction, not every single name.
+Von Linie zu Linie ist es ein Sprung über eine Taste hinweg.	From line to line is a skip: you jump over one key.
+Der Violinschlüssel	The treble clef
+Zwei Anker: C und G	Two anchors: C and G
+Der Violinschlüssel kringelt sich um die zweite Linie von unten. Dort wohnt das G. Das mittlere C hat eine eigene kleine Linie unter dem Notensystem.	The treble clef curls around the second line from the bottom. That is where G lives. Middle C has a little line of its own below the stave.
+Zähl von deinen Ankern aus: Das F liegt direkt unter dem G, das D direkt über dem C.	Count from your anchors: F is just below G, and D is just above C.
+Der Bassschlüssel	The bass clef
+Die Noten für links	Notes for the left hand
+Zwischen den beiden Punkten des Bassschlüssels liegt die Linie des F. Das C liegt im zweiten Zwischenraum von unten.	The line between the two dots of the bass clef belongs to F. C sits in the second space from the bottom.
+Und wieder von den Ankern aus zählen.	Once more, count from your anchors.
+Pausen und Dreiertakt	Rests and 3/4 time
+Stille gehört dazu	Silence is part of it
+Eine Pause zählst du genauso mit wie eine Note. Hier fehlt immer wieder ein Schlag.	You count a rest just as you count a note. Here, a beat goes missing every now and then. On purpose.
+Im Dreivierteltakt zählst du eins, zwei, drei. Die Eins ist ein bisschen lauter, wie beim Walzer. Die Halbe mit Punkt dauert drei Schläge, sie füllt also den ganzen Takt.	In three-four time you count one, two, three. The one is a little louder, as in a waltz. The dotted half note lasts three beats, so it fills the whole bar.
+Gebunden und kurz	Smooth and short
+Legato und Staccato	Legato and staccato
+Legato: Lass eine Taste erst los, wenn die nächste schon klingt. Wie beim Gehen, ein Fuß ist immer am Boden.	Legato: only let go of a key once the next one is sounding. It’s like walking: one foot is always on the ground.
+Staccato: Tipp die Tasten nur kurz an, als wären sie heiß.	Staccato: just tap the keys, as if they were hot.
+Laut und leise	Loud and soft
+Flüstern und Rufen	Whispering and calling
+Fang ganz leise an und werd mit jedem Ton lauter. Das heißt Crescendo. Am Anschlag liegt’s: langsam drücken klingt leise, schnell drücken klingt laut.	Start very softly and get louder with every note. That’s a crescendo. It’s all in the touch: a slow press sounds soft, a quick one sounds loud.
+Und jetzt umgekehrt, bis es nur noch ein Flüstern ist. Das heißt Decrescendo.	And now the other way round, until it’s only a whisper. That’s a decrescendo.
+Achtelnoten	Eighth notes
+Eins und zwei und	One and two and
+Zwei Achtel passen in einen Schlag. Zähl dazu: eins und zwei und drei und vier und.	Two eighth notes (quavers) fit into one beat. Count along: one and two and three and four and.
+Achtel in einer Melodie.	Eighth notes in a tune.
+Große Sprünge	Big leaps
+Quarte und Quinte	Fourths and fifths
+Zähl beide Töne mit: Von C bis G sind es fünf, das ist eine Quinte, vom Daumen zum kleinen Finger. Von C bis F sind es vier, das ist eine Quarte.	Count both ends: from C to G makes five, so that’s a fifth, thumb to little finger. From C to F makes four, so that’s a fourth.
+Umziehen nach G	Moving to G
+Neue Lage, erstes Kreuz	New position, first sharp
+Der rechte Daumen zieht aufs G. Das Kreuz am Anfang heißt: Aus jedem F wird ein Fis, die schwarze Taste rechts daneben.	The right thumb moves to G. The sharp at the start means that every F becomes F♯, the black key just to its right.
+Und hier kommt das Fis. Rück die Hand dafür ein Stück nach links: Finger 2 nimmt die schwarze Taste.	And here comes F♯. Shift your hand a little to the left for it: finger 2 takes the black key.
+Hände im Wechsel	Hands taking turns
+Wie beim Pingpong	Like table tennis
+Erst rechts, dann links, ohne Lücke dazwischen.	First right, then left, with no gap in between.
+Beide zusammen	Both together
+Links hält, rechts singt	Left holds, right sings
+Links bleibt ein Ton liegen, rechts läuft die Melodie. Nimm dir Zeit, das Stück wartet.	The left hand holds one note while the right plays the tune. Take your time, the piece will wait.
+Jetzt bewegt sich links ein bisschen mehr.	Now the left hand moves a little more.
+Die C-Dur-Tonleiter	The C major scale
+Der Daumen-Trick	The thumb trick
+Acht Töne, fünf Finger: Nach dem E wandert der Daumen unter der Hand hindurch auf das F.	Eight notes, five fingers: after E, the thumb slips under the hand and lands on F.
+Abwärts steigt Finger 3 über den Daumen auf das E.	On the way down, finger 3 climbs over the thumb to E.
+Mit links geht es umgekehrt: Aufwärts steigt Finger 3 über den Daumen auf das A.	The left hand does it the other way round: going up, finger 3 climbs over the thumb to A.
+Akkorde	Chords
+Drei Tasten gleichzeitig	Three keys at once
+Drei Töne gleichzeitig sind ein Akkord. Das ist C-Dur.	Three notes at once make a chord. This is C major.
+G-Dur: gleiche Handform, weiter rechts.	G major: same hand shape, further right.
+a-Moll klingt trauriger.	A minor sounds sadder.
+F-Dur.	F major.
+Spannung und Auflösung	Tension and release
+C und G7	C and G7
+Hier ist alles ruhig.	All is calm here.
+G7 will unbedingt irgendwohin. Hörst du das?	G7 badly wants to be somewhere else. Can you hear it?
+Und zurück nach Hause.	And home again.
+Jetzt dasselbe mit links. Der kleine Finger liegt auf dem C, der Daumen auf dem G.	Now the same with the left hand. The little finger sits on C, the thumb on G.
+G7 mit links: Der kleine Finger rutscht eine Taste nach links aufs H, Finger 2 nimmt das F. Der Daumen bleibt liegen.	G7 with the left hand: the little finger slides one key left to B, and finger 2 takes F. The thumb stays put.
+Links wechseln die Akkorde, rechts spielst du die Melodie.	The left hand changes chords while the right plays the tune.
+Dur, Moll und das B	Major, minor and B♭
+Hell und dunkel	Bright and dark
+C-Dur klingt hell.	C major sounds bright.
+Nur die mittlere Taste rückt nach links auf das Es, schon ist es c-Moll.	Only the middle key moves left, to E♭, and it turns into C minor.
+Ein kleines b schiebt die Note auf die nächste Taste links. In F-Dur wird so aus jedem H ein B, die schwarze Taste daneben.	A flat, the little ♭, moves a note to the next key on the left. In F major it turns every B into B♭, the black key next door.
+Kurze Wege	Short distances
+Akkorde umdrehen	Turning chords over
+C-Dur in Grundstellung: Das C, nach dem der Akkord heißt, liegt ganz unten.	C major in root position: C, the note that gives the chord its name, is at the bottom.
+Das C wandert nach oben: dieselben drei Töne, andere Reihenfolge. Das heißt Umkehrung. C/E bedeutet: C-Dur mit dem E ganz unten.	C moves to the top: the same three notes in a different order. That’s an inversion. C/E means C major with E at the bottom.
+Und noch einmal, jetzt liegt das G unten.	And once more, now with G at the bottom.
+Die Pop-Formel	The pop formula
+Vier Akkorde, unzählige Popsongs	Four chords, countless pop songs
+So liegen die vier Akkorde nah beieinander, die Hand bewegt sich kaum.	This way the four chords sit close together, and your hand hardly has to move.
+Und jetzt im Kreis, zweimal. Sing ruhig etwas darüber.	And now round in a circle, twice. Do sing something over it.
+Begleitmuster	Accompaniment patterns
+Dieselben Akkorde, neue Laune	Same chords, new mood
+Gebrochen: Die drei Töne perlen nacheinander.	Broken chords: the three notes ripple along one after another.
+Punkte und Synkopen	Dots and syncopation
+Der Rhythmus aus dem Radio	The rhythm from the radio
+Ein Punkt macht die Note um die Hälfte länger. Eins, zwei-und.	A dot makes a note half as long again. One, two-and.
+Synkope: Die lange Note kommt zwischen die Schläge. Fast jeder Popsong macht das.	Syncopation: the long note lands between the beats. Almost every pop song does it.
+Dein Konzert	Your recital
+Ein ganzes Lied mit drei Sternen	A whole song with three stars
+Such dir ein Lied aus, das du richtig magst. Üb es in kleinen Abschnitten und spiel es dann mit „Mitspielen“ von vorn bis hinten, auch wenn mal etwas danebengeht. Mit drei Sternen ist dein Konzert geschafft.	Choose a song you really like. Practise it in small sections, then use “Play along” to play it from start to finish, even if the odd note goes astray. Three stars, and your recital is done.
+
+# --- Kurse
+Trainieren	Training
+Noten lesen	Reading notes
+Welche Taste ist das?	Which key is this?
+Fünf Noten rechts|C bis G	Five notes, right hand|C to G
+Fünf Noten links|C bis G im Bassschlüssel	Five notes, left hand|C to G in the bass clef
+Violinschlüssel|Alle Noten bis ganz oben	Treble clef|Every note, right to the top
+Bassschlüssel|Alle Noten bis ganz unten	Bass clef|Every note, right to the bottom
+Beide gemischt|Schau zuerst auf den Schlüssel	Both mixed|Check the clef first
+Kreuz und b|Mit schwarzen Tasten	Sharps and flats|Black keys included
+Vom Blatt spielen	Sight-reading
+Jedes Mal eine neue Melodie	A new tune every time
+Rechte Hand|Nur Schritte	Right hand|Steps only
+Linke Hand|Nur Schritte	Left hand|Steps only
+Hände im Wechsel|Mit Achteln und Sprüngen	Hands taking turns|Eighth notes and skips
+G-Lage|Auch im Dreivierteltakt	G position|Three-four time too
+F-Dur und a-Moll|Mit Punktierten	F major and A minor|With dotted notes
+Beide Hände|Links lange Töne	Both hands|Long notes on the left
+Rhythmus	Rhythm
+Eine Taste reicht	One key is enough
+Viertel und Halbe|Ganz in Ruhe	Quarters and halves|No rush at all
+Pausen|Auch im Dreiertakt	Rests|In 3/4 time as well
+Achtel|Eins und zwei und	Eighths|One and two and
+Punktierte|Lang, kurz	Dotted notes|Long, short
+Synkopen|Wie im Radio	Syncopation|As heard on the radio
+Sechzehntel|Vier auf einen Schlag	Sixteenths|Four to a beat
+Sechsachtel|Es schaukelt	Six-eight|It sways
+Gehör	Ear training
+Hör hin und spiel es nach	Listen, then play it back
+Zwei Töne|Der erste leuchtet	Two notes|The first one lights up
+Drei Töne|C bis G	Three notes|C to G
+Fünf Töne|Eine kleine Melodie	Five notes|A little tune
+Dur oder Moll|Hell oder dunkel?	Major or minor|Bright or dark?
+Lieder raten|Nur der Anfang	Name that tune|Just the opening
+Vom Namen zum Griff	From the name to the keys
+C, F und G|Die drei wichtigsten	C, F and G|The three that matter most
+Mit Moll|Dazu Am, Dm und Em	With minor|Adding Am, Dm and Em
+Noch mehr|Dazu D, A, E und B	Even more|Adding D, A, E and B♭
+Mit Sieben|Vier Töne: C7, D7, E7, G7, A7	With sevenths|Four notes: C7, D7, E7, G7, A7
+Tonleitern	Scales
+Mit Fingersatz, beide Hände	With fingering, both hands
+Tonleitern und Blues	Scales and blues
+Alle Lektionen dazu, frei zu wählen	All the lessons, in any order
+Mit Band spielen	Play with the band
+Die Band begleitet, du spielst frei	The band backs you, you improvise
+Zur Übersicht	Back to overview
+Drei Sterne gibt es ab 90 Prozent.	Three stars from 90 per cent.
+Tonleiter {0}	{0} scale
+Die Zahlen in den Noten sagen dir, welcher Finger dran ist. Erst rechts, dann links, dann zusammen.	The numbers on the notes tell you which finger is up next. First right, then left, then together.
+Band: {0}	Band: {0}
+Die gelben Tasten passen immer. Spiel, was dir einfällt.	The yellow keys always fit. Play whatever comes to mind.
+Die Band läuft im Kreis. Dein Instrument suchst du vorher unter Instrumente aus.	The band goes round in a loop. Choose your instrument beforehand, under Instruments.
+
+# --- Tonleitern
+Fünf Töne	Five notes
+Dur	Major
+Moll	Minor
+Dur§satz	major
+Moll§satz	minor
+Mit eigener Farbe	With a colour of their own
+Blues mit Band	Blues with a band
+Die Band spielt, du schimpfst	The band plays, you grumble
+Rauf und runter§leiter	Up and down
+Jede Leiter zum Üben, auch Moll	Every scale to practise, minor ones too
+Such dir aus, was gut klingt. Wo du anfängst, ist egal.	Pick whatever sounds good. It doesn’t matter where you start.
+C-Dur	C major
+Nur weiße Tasten	White keys only
+G-Dur	G major
+Mit Fis	With F♯
+F-Dur	F major
+Mit B, anderer Fingersatz	With B♭, different fingering
+D-Dur	D major
+Mit Fis und Cis	With F♯ and C♯
+B-Dur	B♭ major
+Mit B und Es, Finger 2 fängt an	With B♭ and E♭, finger 2 starts
+a-Moll	A minor
+Die traurige Schwester von C-Dur	C major’s melancholy sister
+d-Moll	D minor
+Mit B	With B♭
+e-Moll	E minor
+g-Moll	G minor
+Mit B und Es	With B♭ and E♭
+Pop	Pop
+C, G, Am, F	C, G, Am, F
+Ballade	Ballad
+Ruhig und ein bisschen traurig	Quiet and slightly sad
+Rock	Rock
+Laut und geradeaus	Loud and straight ahead
+Blues	Blues
+Zwölf Takte, schwarze Tasten erlaubt	Twelve bars, black keys permitted
+Reggae	Reggae
+Sonne, Strand, viel Platz	Sun, sand, plenty of room
+Weltraum	Outer space
+Schwebend, ohne Schlagzeug	Floating, no drums
+
+# --- Übung für heute
+Noch eine Runde	One more go
+Los geht’s	Let’s go
+Heute geübt. Stark!	Practised today. Splendid!
+Deine Übung für heute	Your practice for today
+Zehn Minuten: aufwärmen, Noten, Rhythmus und eine neue Melodie.	Ten minutes: warm-up, notes, rhythm and a brand-new tune.
+MDMDFSS	MTWTFSS
+Aufwärmen	Warm-up
+Erst rechts, dann links. Ganz locker, das Stück wartet auf dich.	First right, then left. Nice and loose, the piece waits for you.
+Aufgewärmt!	Warmed up!
+Kein einziger falscher Ton.	Not a single wrong note.
+Die Finger sind wach.	The fingers are awake.
+Das war’s für heute!	That’s it for today!
+Morgen sitzt es noch besser, das Gehirn übt im Schlaf weiter. Zum Schluss noch ein Lied?	It will feel easier tomorrow: the brain keeps practising while you sleep. One song to finish?
+Zu den Songs	To the songs
+Weiter ({0} von {1})	Next ({0} of {1})
+Fertig für heute	Done for today
+
+# --- Lektionen und Ergebnisse
+Zurück	Back
+Weiter	Next
+Weiter§pause	Carry on
+Nächste Stufe	Next level
+Nächste Lektion	Next lesson
+Nochmal	Again
+Geschafft!	Done it!
+Das war die letzte aus dieser Sammlung. Jetzt ab zur Band!	That was the last one in this collection. Off to the band!
+Das war der ganze Kurs. Jetzt ab zu den Songs!	That was the whole course. Off to the songs!
+Damit ist Stufe {0} fertig. Weiter mit „{1}“.	That completes level {0}. Next up: “{1}”.
+Als Nächstes: {0}	Next up: {0}
+Fehlerfrei!	Flawless!
+Besser geht’s nicht.	It doesn’t get better than that.
+Fast ohne Patzer.	Hardly a slip.
+Wenn du magst, spiel es noch einmal. Beim zweiten Mal ist es immer leichter.	Play it again if you like. The second time is always easier.
+Im Takt!	In time!
+Noch nicht ganz im Takt	Not quite in time yet
+{0} von {1} auf Anhieb	{0} of {1} first time
+Du kannst Noten lesen!	You can read music!
+Die sitzen bald.	You’ll know them soon.
+Lied aussuchen	Choose a song
+{0} von {1}	{0} of {1}
+Finger {0}	Finger {0}
+Überspringen	Skip
+Vorspielen	Listen
+Da war eine kleine Lücke. Lass die Taste liegen, bis der nächste Ton klingt.	There was a small gap. Keep the key down until the next note sounds.
+Der Ton davor klang noch. Tipp die Taste nur kurz an.	The last note was still ringing. Just tap the key.
+Der Unterschied darf noch größer sein. Trau dich!	The difference can be bigger still. Be bold!
+Das war noch zu lang. Kürzer!	Still too long. Shorter!
+Bereit für die nächste Stufe.	Ready for the next level.
+Mehr Noten gibt es nicht. Wow.	There are no more notes. We checked.
+Deine Wackelnoten kommen ab jetzt öfter dran.	Your wobbly notes will come up more often from now on.
+Drück die passende Taste.	Press the matching key.
+Welche Note ist das?  ({0} von {1})	Which note is this?  ({0} of {1})
+Richtig, das ist {0}.	Correct, that’s {0}.
+Richtiger Name, aber in einer anderen Oktave.	Right name, wrong octave.
+Es ist {0}, die Taste leuchtet.	It’s {0}. The key is lit up.
+Das war {0}. Versuch es nochmal.	That was {0}. Try again.
+Wie ein Uhrwerk.	Like clockwork.
+Du warst meistens ein bisschen spät. Zähl laut mit.	You were mostly a touch late. Count along out loud.
+Du warst meistens ein bisschen früh. Lass dir Zeit.	You were mostly a touch early. Take your time.
+Fast alles saß.	Nearly all of it was spot on.
+Hör dir den Rhythmus erst mit „Vorspielen“ an oder mach ihn langsamer.	Press “Listen” to hear the rhythm first, or slow it down.
+Rhythmus: {0}	Rhythm: {0}
+Drück irgendeine Taste genau im Takt. Vorher wird eingezählt.	Press any key, exactly in time. You’ll be counted in first.
+Fast	Nearly
+Vom Blatt: {0}	Sight-reading: {0}
+Schau dir die Noten erst in Ruhe an. Dann drück Start und spiel durch, auch wenn etwas danebengeht.	Take a quiet look at the notes first. Then press Start and play right through, even if something goes astray.
+Vom Blatt gespielt!	Played at sight!
+Mutig!	Brave!
+Diese Melodie kannte vorher niemand, und du hast sie einfach gespielt.	Nobody had ever heard that tune before, and you simply played it.
+Schau beim Spielen immer eine Note voraus. Nicht stehen bleiben, das ist der ganze Trick.	Always look one note ahead as you play. Don’t stop: that’s the whole trick.
+Du hast Ohren wie ein Luchs.	You have the ears of an owl.
+Sing die Töne leise mit, das hilft sofort.	Hum the notes under your breath. It helps at once.
+Hör zu …	Listen …
+Klingt das hell oder dunkel?	Does that sound bright or dark?
+Welches Lied war das?	Which song was that?
+Jetzt du. Der erste Ton leuchtet.	Your turn. The first note is lit up.
+Nochmal hören	Hear it again
+Hör genau hin  ({0} von {1})	Listen closely  ({0} of {1})
+Richtig: {0}.	Correct: {0}.
+Es war {0}.	It was {0}.
+Der Ton ist höher.	The note is higher.
+Der Ton ist tiefer.	The note is lower.
+Genau so klang es.	Exactly how it sounded.
+Weiter.	Moving on.
+Damit kannst du schon viele Songs begleiten.	That’s enough to accompany a good many songs.
+Merk dir die Form der Hand, nicht jede einzelne Taste.	Remember the shape of your hand, not every single key.
+Greif den Akkord. Welche Taste unten liegt, ist egal.	Play the chord. It doesn’t matter which key is at the bottom.
+Akkorde  ({0} von {1})	Chords  ({0} of {1})
+{0} mit kleiner Septime	{0} with a minor seventh
+Die Tasten leuchten.	The keys are lit up.
+{0} gehört nicht dazu.	{0} isn’t part of it.
+Weiter, da fehlt noch etwas.	Keep going, something’s still missing.
+Sitzt!	Got it!
+
+# --- Spieler
+Alle Songs	All songs
+Start	Start
+Von vorn	From the top
+Pause	Pause
+Üben	Practise
+Mitspielen	Play along
+Anhören	Listen
+Links	Left
+Rechts	Right
+Beide	Both
+Noten	Notes
+Noten§ansicht	Score
+Balken	Bars
+Balken§ansicht	Falling notes
+Tastenlicht	Key lights
+Notennamen	Note names
+Fingersatz	Fingering
+Metronom	Metronome
+Treffer	Hits
+Band	Band
+Lang	Long
+Kurz	Short
+Tempo {0} %	Tempo {0}%
+Blende ein, was dir hilft, und Stück für Stück wieder aus. Am Ende spielst du nur nach Noten.	Show whatever helps, then hide it again bit by bit. In the end you’ll play from the score alone.
+Das Metronom klickt den Takt. Treffer zeigt bei jeder Note, wie genau sie saß.	The metronome clicks the beat. Hits shows how well-timed each note was.
+Ein Stück aus dem Lied so lange wiederholen, bis es sitzt. Klicken wechselt zwischen 4, 8 und 2 Takten und dem ganzen Lied.	Repeat part of the song until it sticks. Click to switch between 4, 8 and 2 bars and the whole song.
+Abschnitt davor	Previous section
+Nächster Abschnitt	Next section
+Abschnitt üben	Practise section
+Takt {0}	Bar {0}
+Takte {0}–{1}	Bars {0}–{1}
+Diese Hand hat hier nichts zu spielen. Wähle die andere Hand.	This hand has nothing to do here. Choose the other one.
+Drück die leuchtende Taste. Das Lied wartet auf dich.	Press the lit key. The song waits for you.
+Spiel die nächste Note. Das Lied wartet auf dich.	Play the next note. The song waits for you.
+Spiel im Takt mit. Vorher wird eingezählt.	Play along in time. You’ll be counted in first.
+Lehn dich zurück und hör zu.	Sit back and listen.
+Fertig.	Done.
+für das Lied	for the song
+15 extra für die ersten drei Sterne	15 extra for your first three stars
+{0} extra, weil du heute geübt hast	{0} extra for practising today
+Geschafft, ohne Fehler.	Done, with no mistakes.
+Geschafft, einmal daneben.	Done, with one slip.
+Geschafft, {0}-mal daneben.	Done, with {0} slips.
+Den dritten Stern gibt es beim Mitspielen.	“Play along” earns the third star.
+Noch eine Runde, dann sitzt es.	One more round and it’s yours.
+{0} von {1} Noten getroffen.	{0} of {1} notes hit.
+Ab Tempo 80 % gibt es den dritten Stern.	The third star needs a tempo of 80% or more.
+Üb die schweren Stellen als Abschnitt, rechts oben.	Practise the tricky bits as a section, top right.
+Noch einmal.	Once more.
+Sauber!	Clean!
+{0}-mal daneben.	{0} slips.
+Noch nicht ganz.	Not quite yet.
+Zweimal sauber, jetzt etwas schneller.	Clean twice, so a little faster now.
+Sitzt! Weiter zum nächsten Abschnitt.	Got it! On to the next section.
+Wir machen es etwas langsamer.	Let’s take it a little slower.
+Sitzt! Probier den Abschnitt jetzt mit „Mitspielen“.	Got it! Now try this section with “Play along”.
+Wiederholungszeichen! Noch einmal ab Takt {0}.	Repeat sign! Back to bar {0}.
+Das Lied lässt sich nicht öffnen. {0}	This song won’t open. {0}
+Das ist keine MIDI-Datei.	That isn’t a MIDI file.
+Dieses Zeitformat wird nicht unterstützt.	This time format isn’t supported.
+Die Datei ist beschädigt.	The file is damaged.
+In der Datei sind keine Noten.	There are no notes in the file.
+In der Datei sind keine Noten zum Mitspielen.	There are no notes to play along with in the file.
+
+# --- Trefferanzeige und Auswertung
+Perfekt	Perfect
+Gut	Good
+Okay	Okay
+Verpasst	Missed
+Daneben	Wrong key
+etwas früh	a bit early
+etwas spät	a bit late
+{0}, {1} in Folge	{0}, {1} in a row
+Läuft. Weiter so.	Going nicely. Carry on.
+Einer fehlte	One was missing
+Einer zu viel	One too many
+Genau im Takt	Right on the beat
+Etwas zu früh	A little too early
+Etwas zu spät	A little too late
+Halt die langen Töne bis zum Ende. {0} von {1} waren zu kurz.	Hold the long notes to the end. {0} of {1} were too short.
+Du bist meistens ein bisschen zu früh dran. Warte auf den Schlag.	You’re mostly a touch early. Wait for the beat.
+Du bist meistens ein bisschen zu spät dran. Schau schon auf die nächste Note.	You’re mostly a touch late. Look ahead to the next note.
+Alle langen Töne bis zum Ende gehalten. Stark!	Every long note held to the end. Splendid!
+Falsche Töne	Wrong notes
+Auf Anhieb	First time
+Erst daneben	Not at first
+Perfekt gespielt!	Played perfectly!
+Richtig gut!	Really good!
+Das wird!	Coming along!
+Aller Anfang quakt.	Everyone starts with a quack.
+{0} von {1} richtig	{0} of {1} correct
+Längste Kette: {0}	Longest run: {0}
+Neuer Bestwert! Vorher {0} %	New best! Previously {0}%
+Letztes Mal: {0} %	Last time: {0}%
+Dein Bestwert: {0} %	Your best: {0}%
+{0} %	{0}%
+Mittendrin angefangen. Von vorn gespielt gibt es Kluntjes dafür.	Started in the middle. Play it from the top to earn Kluntjes.
+Für so ein kurzes Stück gibt es keine Kluntjes.	A piece this short earns no Kluntjes.
+Für dieses Lied hast du heute schon alle Kluntjes bekommen.	You’ve had all of today’s Kluntjes for this song.
+Kluntje	Kluntje
+Kluntjes	Kluntjes
+Du hast jetzt	You now have
+Schön war’s.	That was lovely.
+Noch was!	One more thing!
+Jetzt im Takt mitspielen	Now play along in time
+Takte {0}–{1} üben	Practise bars {0}–{1}
+Anderes Lied	Another song
+Für dieses Lied: {0}	For this song: {0}
+Weißt du eigentlich?	Did you know?
+Weißt du eigentlich schon?	Have you heard?
+Wusstest du das?	Did you know that?
+Übrigens, weißt du was?	By the way, guess what?
+
+# --- Liedtexte
+Text§lied	Lyrics
+Text einfügen	Add lyrics
+Füg den Liedtext ein, dann läuft er beim Spielen mit.	Paste in the lyrics and they’ll run along as you play.
+Liedtext zum Mitsingen ein- und ausblenden	Show or hide the sing-along lyrics
+Text ändern oder im Takt zurechtrücken	Edit the lyrics or adjust their timing
+Abbrechen	Cancel
+Speichern	Save
+Noch kein Text. Die Melodie hat {0} Töne.	No lyrics yet. The tune has {0} notes.
+{0} Silbe für {1} Töne.	{0} syllable for {1} notes.
+{0} Silben für {1} Töne.	{0} syllables for {1} notes.
+Die letzte passt nicht mehr aufs Lied.	The last one no longer fits the song.
+Die letzten {0} passen nicht mehr aufs Lied.	The last {0} no longer fit the song.
+Passt genau.	A perfect fit.
+Der Rest geht auf die nächste Strophe.	The rest goes to the next verse.
+Passt fast genau.	A near-perfect fit.
+Liegt etwas daneben? Tipp den Text einmal im Takt mit.	Does it drift? Tap the lyrics through in time, just once.
+Das Speichern hat nicht geklappt. {0}	Saving didn’t work. {0}
+Der Text läuft jetzt mit.	The lyrics now run along.
+Mittippen	Tap along
+Erst brauche ich einen Text.	I’ll need some lyrics first.
+Speichert und spielt das Lied ab. Du drückst bei jeder Silbe eine Taste, dann sitzt der Text genau.	Saves and plays the song. Press a key on every syllable and the lyrics will fit exactly.
+Silben zeigen	Show syllables
+Setzt die Trennstriche in den Text. So siehst du, ob alles richtig getrennt ist, und kannst es ändern.	Puts the hyphens into the text, so you can see whether everything is split correctly and change it.
+Schreib oder füg den Text hier ein, jede Zeile für sich. Silben trennt das Programm selbst. Stimmt eine nicht, setz Striche: Mö-wen-dreck. Ein _ dahinter hält eine Silbe einen Ton länger.	Type or paste the lyrics here, one line at a time. The program splits the syllables itself. If it gets one wrong, add hyphens: sea-gull-mess. A _ after a syllable holds it for one more note.
+Jede Zeile für sich. Silben trennen: Mö-wen-dreck. Ein _ hält die Silbe länger.	One line at a time. Split syllables: sea-gull-mess. A _ holds one longer.
+Text zu „{0}“	Lyrics for “{0}”
+Drück bei jeder Silbe die Leertaste oder eine Klaviertaste.	Press the space bar or a piano key on every syllable.
+Es kam keine Taste an. Der Text bleibt, wie er war.	No key was pressed. The lyrics stay as they were.
+Fertig, der Text sitzt.	Done. The lyrics fit.
+Der Text ließ sich nicht speichern.	The lyrics couldn’t be saved.
+
+# --- Songs
+Songs	Songs
+Lied suchen	Search songs
+Alle	All
+Favoriten	Favourites
+Weiter üben	Keep practising
+Ordner für eigene MIDI-Dateien öffnen	Open the folder for your own MIDI files
+Suche leeren	Clear search
+Kein Lied gefunden	No song found
+Zu „{0}“ ist nichts dabei. Probier nur einen Teil vom Titel, den Namen des Komponisten oder eine Gruppe wie „Küste“.	Nothing here for “{0}”. Try just part of the title, the composer’s name or a group such as “Coast”.
+Und noch ein Lied. Tipp ein bisschen mehr, dann wird es genauer.	And one more song. Type a little more to narrow it down.
+Und noch {0} Lieder. Tipp ein bisschen mehr, dann wird es genauer.	And {0} more songs. Type a little more to narrow it down.
+Gemerkt. Favoriten stehen beim nächsten Mal ganz oben.	Noted. Favourites will be right at the top next time.
+Für {0}	For {0}
+leicht§lied	easy
+mittel§lied	medium
+schwer§lied	hard
+sehr schwer§lied	very hard
+
+# --- Studio: Feinheiten und rechte Maustaste
+Feinheiten	Fine-tuning
+Nur das anhören	Play just this
+Kopieren	Copy
+Verdoppeln	Duplicate
+Hier teilen	Split here
+Strg+C	Ctrl+C
+Strg+V	Ctrl+V
+Strg+D	Ctrl+D
+Strg+T	Ctrl+T
+Strg+A	Ctrl+A
+Entf	Del
+Doppelklick	Double-click
+Länge	Length
+halb	half
+doppelt	double
+Tonhöhe	Pitch
+Tiefer	Lower
+Höher	Higher
+Schlagzeug tauschen	Swap drums
+Instrument tauschen	Swap instrument
+Töne ändern	Edit notes
+Zu eigenem Baustein machen	Make it my own block
+Löschen	Delete
+{0} Bausteine	{0} blocks
+Feinheiten für alle	Fine-tune them all
+Spur {0}, Takt {1}	Track {0}, bar {1}
+Einfügen	Paste
+Eigener Beat hier	My own beat here
+Eigene Melodie hier	My own tune here
+Etwas aufnehmen	Record something
+Ab hier spielen	Play from here
+Alles auswählen	Select all
+Neue Spur	New track
+Spur {0}	Track {0}
+Regler	Mixer
+Umbenennen	Rename
+Verläufe zeichnen	Draw volume curves
+Verläufe ausblenden	Hide volume curves
+Wieder alle Spuren	All tracks again
+Nur diese Spur	Just this track
+Wieder an	Unmute
+Stumm	Muted
+Stumm§tun	Mute
+Verlauf wegnehmen	Remove volume curve
+Leeren	Clear
+Spur löschen	Delete track
+Umbenennen, verdoppeln und mehr	Rename, duplicate and more
+Wie heißt die Spur?	What’s this track called?
+Fertig	Done
+Mein Song	My song
+Diesen Takt wiederholen	Repeat this bar
+Wiederholung aufheben	Stop repeating
+Leeren Takt einschieben	Insert an empty bar
+Der Song ist schon voll.	The song is already full.
+Takt herausnehmen	Remove this bar
+Akkord in Takt {0}	Chord in bar {0}
+Diese vier Takte bis zum Ende	Repeat these four bars to the end
+Stimmung wählen	Choose a mood
+Verlauf, Spur {0}	Volume curve, track {0}
+Langsam lauter	Slowly louder
+Ab hier ausklingen	Fade out from here
+Wellen	Waves
+Tipp: Die rechte Maustaste kann hier noch viel mehr.	Tip: the right mouse button can do a great deal more here.
+Dahinter liegt schon ein Baustein.	There’s already a block right after it.
+{0} (meins)	{0} (mine)
+Jetzt gehört er dir: Was du an seinen Tönen änderst, ändert nur ihn.	It’s yours now: change its notes and nothing else changes.
+Kopiert. Strg+V legt ihn an den Strich.	Copied. Ctrl+V puts it at the line.
+{0} Bausteine kopiert. Strg+V legt sie an den Strich.	{0} blocks copied. Ctrl+V puts them at the line.
+Hier ist kein Platz dafür.	There’s no room for it here.
+{0} gewählt	{0} selected
+Verdoppeln (Strg+D)	Duplicate (Ctrl+D)
+Löschen (Entf)	Delete (Del)
+Feinheiten: laut, Hall, Echo und mehr	Fine-tuning: volume, reverb, echo and more
+Alles, was geht. Auch mit der rechten Maustaste	Everything it can do. The right mouse button works too
+Weit weg	Far away
+Leise, mit viel Raum drumherum	Quiet, with lots of space around it
+Radio	Radio
+Dünn, wie aus einem kleinen Lautsprecher	Thin, as if from a tiny speaker
+Nebenan	Next door
+Dumpf, wie durch die Wand	Muffled, as if through the wall
+Traum	Dream
+Schwebt und hallt nach	Floats and lingers
+Zurück zu den Bausteinen	Back to the blocks
+Nur diesen Baustein anhören	Play just this block
+Laut	Volume
+Nur dieser Baustein, lauter oder leiser	Just this block, louder or quieter
+Links/rechts	Left/right
+Wo er im Kopfhörer sitzt	Where it sits in your headphones
+Hall	Reverb
+Wie in einer großen Kirche	Like being in a big church
+Dumpf/hell	Dull/bright
+Links dumpf wie durch die Wand, rechts dünn wie aus dem Radio	Left is muffled, as if through a wall; right is thin, as if from a radio
+Weniger	Less
+Mehr	More
+Echo	Echo
+Jeder Ton kommt ein paar Mal wieder	Every note comes back a few times
+Schweben	Float
+Klingt breit und verträumt	Sounds wide and dreamy
+Einblenden	Fade in
+Fängt leise an und wird lauter	Starts quietly and gets louder
+Ausblenden	Fade out
+Wird zum Ende hin leiser	Gets quieter towards the end
+Tonlänge	Note length
+Links kurz und abgehackt, rechts weich gebunden	Left is short and clipped, right is smooth and joined up
+Laune	Human touch
+Nicht jeder Ton genau gleich, wie von Hand gespielt	No two notes quite the same, as if played by hand
+Höhe§ton	Pitch
+Eine Oktave tiefer	An octave lower
+Eine Stufe tiefer	A step lower
+Eine Stufe höher	A step higher
+Eine Oktave höher	An octave higher
+Tempo	Tempo
+Halb oder doppelt so schnell, immer im Takt	Half or double speed, always in time
+Rückwärts	Backwards
+Zurücksetzen	Reset
+Gilt nur für diese Stelle im Song. Alles lässt sich übereinanderlegen.	Only applies at this point in the song. You can layer everything.
+
+# --- Klang
+Der Klangmotor startet nicht.	The sound engine won’t start.
+Es wurde kein Lautsprecher oder Kopfhörer gefunden.	No speakers or headphones were found.
+Klangdatei fehlt: {0}	Sound file missing: {0}
+Instrument fehlt in {0}	Instrument missing in {0}
+Rauf und runter	Up and down

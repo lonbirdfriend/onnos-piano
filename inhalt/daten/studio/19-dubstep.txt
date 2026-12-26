@@ -1,0 +1,270 @@
+paket|Dubstep|goblin-head|#93A4B8|140|Nachdenklich|Halbes Tempo, doppelter Bass. Gläser festhalten.
+
+# Halbes Tempo: Bassdrum auf der Eins, Snare immer auf der Drei
+# Familie Schleppkahn: schwer und gerade, von leise bis Refrain
+beat|Schleppkahn leise|Roboter-Schlagzeug
+  36:X.........x.....
+  38:........X.......
+  42:x...x...x...x...
+beat|Schleppkahn|Roboter-Schlagzeug
+  36:X.........x.....X..x......X.....
+  38:........X...............X.......
+  39:........o...............o.......
+  42:x.x.x.x.x.x.x.x.x.x.x.x.x.x.xxx.
+  37:......x......x........x........x
+beat|Schleppkahn voll|Roboter-Schlagzeug
+  36:X..x......X..x..X..x..x...X.....
+  38:........X...............X......x
+  39:........X...............X.......
+  42:x.xxx..xx.xxx.xxx.xxx..xx.xxxxx.
+  46:.....o...............o.........o
+beat|Schleppkahn Refrain|Roboter-Schlagzeug
+  49:X...............................o...............................
+  36:X..x......X..x..X.....x...X.x...X..x......X..x..X..x..x...X.XX..
+  38:........X...............X......x........X...............X....x.x
+  39:........X...............X...............X...............X.......
+  42:x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.x.xxx.x.x.xxxxxx
+  46:..o...o...o...o...o...o...o...o...o...o...o...o...o...o...o.....
+# Familie Pflasterstein: mehr Stolpern, weniger Marsch
+beat|Pflasterstein leise|Hip-Hop-Maschine
+  36:X......x........
+  39:........X.......
+  42:x..x..x.x..x..x.
+beat|Pflasterstein|Hip-Hop-Maschine
+  36:X......X..X.....X.....X......X..
+  38:........X...............X.......
+  42:x..x..x.x..x..x.x..x..x.x..xx.xx
+  70:....x.......x.......x.......x...
+beat|Pflasterstein voll|Hip-Hop-Maschine
+  36:X......X..X...X...X...X......X.X
+  38:........X...........x...X.....x.
+  39:........X...............X.......
+  42:xx.xx.xxxx.xx.xxxx.xx.xxxx.xxxxx
+  46:..o...............o........o....
+  56:............x...................
+beat|Pflasterstein Refrain|Hip-Hop-Maschine
+  57:X...............................................................
+  36:X......X..X.....X.....X...X..X..X......X..X...X.X..X..X...X..X..
+  38:........X..x............X......x........X..x............X.x.xxXX
+  39:........X...............X...............X...............X.......
+  51:x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.......
+  42:..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx..xx....
+beat|Fast gar nichts|Hip-Hop-Maschine
+  36:X.........................x.....
+  37:........X...............X.......
+beat|Bagger auf Asphalt|Rock-Schlagzeug
+  36:X.X.......X..X..X.X...X...X.....
+  38:........X...............X.......
+  46:o...o...o...o...o...o...o...o...
+  43:.............x.x............x.x.
+beat|Zwei Schritte vor|Disco-Maschine
+  36:X.........X.....X..x......X.....
+  38:....X.......X.......X.......X..x
+  42:x.xx.xx.x.xx.xx.x.xx.xx.x.xx.xxx
+  37:.......x.....x.........x.x......
+beat|Kopf nickt von selbst|Disco-Maschine
+  36:X.....X.....x...X.....X...X.....X.....X.....x...X..X..X...X..X..
+  38:........X...............X...............X...............X.......
+  39:........o...............o.....x.........o...............o...x.x.
+  44:....x.......x.......x.......x.......x.......x.......x.......x...
+  70:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+beat|Doppelt gemoppelt|Roboter-Schlagzeug
+  36:X...X..xX...X...X...X..xX..X..X.
+  38:....X.......X.......X.......X..x
+  40:........o...............o.......
+  42:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  46:..o...o...o...o...o...o...o...o.
+beat|Aus dem Nebenraum|Besen-Schlagzeug
+  36:X.........o.....X......o........
+  38:........X...............X.....x.
+  51:o..x..x.o..x..x.o..x..x.o..x....
+
+perk|Kieselweg|Hip-Hop-Maschine
+  70:x..xx..xx..xx..x
+  69:..x.....x.....x.
+perk|Tropfender Hahn|Roboter-Schlagzeug
+  76:X.....x....x.......X.....x....x.
+  77:...x.........x..x.....x.........
+perk|Hi-Hat mit Schluckauf|Hip-Hop-Maschine
+  42:x...xxxx..x.x...x..xx...xxxxx.x.
+  46:......o......................o..
+perk|Alte Heizung|Roboter-Schlagzeug
+  56:x.....x...x........x......x...x.
+  37:..x..x......x..xx.....x.x....x..
+perk|Taschenlampe|Disco-Maschine
+  54:....x..x....x.......x..x....x.xx
+  75:x.....x.........x.........x.....
+perk|Bongos im Tunnel|Pop-Schlagzeug
+  60:X..x..X......x..X..x..X...x..x..
+  61:....x....xo....x....x....xo.x..o
+perk|Alle klatschen mit|Disco-Maschine
+  39:........X...............X...............X...............X...X.X.
+perk|Stiefel im Kies|Roboter-Schlagzeug
+  41:X.......x.....x.X.......x..x....
+  70:..xx..xx..xx..xx..xx..xx..xx..xx
+
+# Füller. Die ersten drei lassen Luft vor dem Einsatz
+fill|Stille, dann Bumm|Roboter-Schlagzeug
+  36:X.......X.......
+  38:x.x.xxxxX.......
+fill|Einer hustet noch|Hip-Hop-Maschine
+  36:X...............
+  38:X...............
+  37:............x...
+fill|Luft raus|Disco-Maschine
+  38:x...x...x...x...x.x.x.x.xxxx....
+  36:X...X...X...X...X.X.X.X.XXXX....
+  39:........................oooo....
+fill|Snare auf der Rampe|Disco-Maschine
+  38:x...x...x.x.x.x.ooooooooooooXXXX
+  36:X...X...X...X...X...X...X.......
+fill|Umzugskarton|Roboter-Schlagzeug
+  36:X.....X.........
+  50:..Xx............
+  47:....Xx..Xx......
+  43:..........XxX...
+  41:.............XXX
+fill|Schublade klemmt|Hip-Hop-Maschine
+  36:X..X..X.........
+  38:....X...X.xxX.XX
+  42:xxxx..xx..xxxxxx
+fill|Tür auf, Tür zu|Rock-Schlagzeug
+  46:o...x...o...x...
+  36:X.....o.....o...
+  38:........o.x.ooXX
+fill|Feierabendbecken|Rock-Schlagzeug
+  49:X...............
+  57:X...............
+  36:X...............
+  38:X...............
+
+# Bässe, die dem Akkord folgen. Familie Unterdeck
+bass|Unterdeck ruhig|Synth-Bass
+  C2-10! .-2 C2-2? .-2
+bass|Unterdeck|Synth-Bass
+  C2-6! .-2 C2-3 .-1 C2-2? G1-2 C2-6! .-2 E2-2 .-2 G1-4
+bass|Unterdeck voll|Synth-Bass
+  C2-2! C2-1? C2-1 .-1 C3-1! .-2 C2-3! .-1 G1-2 B1-2 C2-2! C2-1? C2-1 .-1 C3-1! .-2 C2-2! E2-2 G2-2 E2-2
+bass|Unterdeck Refrain|Synth-Bass
+  C2-3! C2-1? C2-2 C3-2! .-1 C2-1 C2-2! C3-1 C2-1? G1-2 C2-3! C2-1? C2-2 C3-2! .-1 C2-1 E2-2! G2-2 E2-2 C2-3! C2-1? C2-2 C3-2! .-1 C2-1 C2-2! C3-1 C2-1? G1-2 C2-1! C2-1 C2-1 .-1 C3-1! C3-1 .-2 C2-2! .-2 G1-2 B1-2
+bass|Frosch im Gully|Maultrommel
+  C2-2! C2-2 C2-2? C2-2 C2-3! C2-3 C2-2
+bass|Frosch hat Besuch|Maultrommel
+  C2-1! C2-1 C2-1 C2-1 C3-2! .-2 C2-2! C2-1 C2-1 C3-2 .-2 C2-3! C2-3 C2-2 C3-4! C2-2? C2-2
+bass|Lange Leitung|Synth-Bass
+  C2-16! C2-12 G1-4 C2-16! C2-8 E2-4 G2-4
+bass|Umspannwerk|Weltraum
+  C2-3! .-1 C2-1 C2-1 .-2 C3-2! .-2 G2-1 .-1 C2-2
+bass|Drei, drei, zwei|Videospiel
+  C2-3! C2-3 C2-2 C3-3! C2-3 G2-2
+bass|Kellertür auf|Synth-Bass
+  .-8 C2-1! C2-1? C2-1! .-1 E2-1 G2-1 C3-2!
+bass|Bass mit Bedenkzeit|Synth-Bass
+  C2-2! .-14 .-6 C2-1? C2-1 C2-4! .-4 C2-2! .-14 .-4 G1-2 B1-2 C2-6! .-2
+bass|Punkt und Ende|Synth-Bass
+  C2-2! C2-2 G1-4 C2-8!
+
+# Akkorde. Familie Tiefgrund: Fläche, Rhythmus, Refrain
+akkorde|Tiefgrund Fläche|Himmelschor
+  C4+E4+G4+B4-16? C4+E4+G4+D5-16?
+akkorde|Tiefgrund Rhythmus|Weltraum
+  C4+E4+G4-3! .-3 C4+E4+G4-2? .-2 C4+E4+G4-2 .-4
+akkorde|Tiefgrund Refrain|Synth-Bläser
+  C4+G4+C5-6 C4+E4+G4-2? .-2 C4+G4+C5-2 G4+C5+E5-4? C4+G4+C5-6 C4+E4+G4-2? .-4 G4+C5+E5-2 C4+E4+G4-2?
+akkorde|Echo unter der Brücke|80er E-Piano
+  .-4 C4+E4+G4+B4-2! .-1 C4+E4+G4+B4-1 .-2 C4+E4+G4+B4-1? .-5 .-4 C4+E4+G4+B4-2! .-1 C4+E4+G4+B4-1 .-2 E4+G4+B4+D5-2? .-4
+akkorde|Klavier im Nebel|Flügel
+  C3+G3-2! E4-2 G4-2 E4-2 C5-4 G4-2? E4-2? C3+G3-2! E4-2 G4-2 B4-2 D5-4! B4-2? G4-2?
+akkorde|Streicher ziehen auf|Streichorchester
+  C4+G4+E5-16? C4+G4+E5-16 C4+G4+E5-16 C4+G4+C5+E5-12! .-4
+akkorde|Nervöse Geigen|Gezupfte Geigen
+  C4-1! G4-1? E4-1? G4-1 C5-1! G4-1? E4-1? G4-1 C4-1! G4-1? E4-1? G4-1 E5-1! C5-1? G4-1? E4-1
+akkorde|Schläfrige Harfe|Harfe
+  C3-3! G3-3 E4-2 B4-4! G4-2? E4-2? C3-3! G3-3 E4-2 C5-4! D5-2 G4-2?
+akkorde|Kristalltreppe|Kristallhöhle
+  C5-1! E5-1? G5-1 .-1 B5-1! G5-1? .-2 C5-1! E5-1? G5-1 .-1 D5-2! .-2
+akkorde|Einmal quer drüber|Synth-Bläser
+  .-6 C4+E4+G4-1! C4+E4+G4-1 .-8 .-6 C4+E4+G4-1! C4+E4+G4-1 .-2 G4+C5+E5-4! .-2
+akkorde|Orgel im Fahrstuhl|Rockorgel
+  C4+E4+G4-2! .-2 C4+E4+G4-1 .-1 C4+E4+G4-1? .-3 C4+E4+G4-2! .-4
+akkorde|Glimmende Kohle|Traumwelt
+  C4+G4-8? E4+B4-8 C4+G4-8? E4+D5-8
+akkorde|Alle auf einmal|Synth-Bläser
+  C3+G3+C4+E4+G4-3! .-13
+
+# Melodien über Am F C G. Frage auf Takt 1-2, Antwort auf Takt 3-4
+melodie|Letzter Bus Frage|Kristallhöhle
+  A4-3! C5-3 E5-2 D5-4 .-4 C5-3! A4-3 C5-2 D5-2 .-6
+melodie|Letzter Bus Antwort|Kristallhöhle
+  E5-3! D5-3 C5-2 G4-4 .-4 D5-3! E5-3 D5-2 A4-2 .-6
+melodie|Letzter Bus Refrain|Weltraum
+  E5-4! E5-2 D5-2 E5-4! G5-4 A5-6! G5-2 E5-4 .-4 G5-4! E5-2 D5-2 C5-4 E5-4 D5-6! E5-2 D5-4 .-4
+melodie|Nachbar klopft Frage|Synth-Bläser
+  .-4 A4-1! A4-1 C5-2 .-2 D5-2! C5-2 .-2 .-4 A4-1! A4-1 C5-2 .-2 E5-4! .-2
+melodie|Nachbar klopft zurück|Synth-Bläser
+  .-4 G5-1! E5-1 D5-2 .-2 E5-2! C5-2 .-2 .-4 D5-1! D5-1 C5-2 .-2 A4-4! .-2
+melodie|Spieluhr ohne Kind|Spieluhr
+  E5-2! A5-2 G5-2 E5-2 D5-4 .-4 C5-2! E5-2 D5-2 C5-2 A4-4 .-4 E5-2! G5-2 C6-2 G5-2 E5-4 .-4 D5-2! E5-2 G5-2 D5-2 E5-6! .-2
+melodie|Taschenrechner singt|Videospiel
+  A4-1! .-1 A5-1 .-1 E5-1! .-1 C5-1 D5-1 .-2 E5-1! .-1 G5-1 E5-1 .-2 A4-1! .-1 A5-1 .-1 E5-1! .-1 C5-1 D5-1 .-2 C5-1! .-1 A4-1 G4-1 .-2
+melodie|Fensterplatz|Flügel
+  .-2 E5-2! D5-2 C5-2 A4-8 .-2 C5-2! D5-2 E5-2 C5-8 .-2 G5-2! E5-2 D5-2 E5-8 .-2 D5-2! C5-2 A4-2 G4-4 .-4
+melodie|Geige friert|Geige
+  A4-8! C5-4 D5-4 E5-12! .-4 G5-6! E5-6 D5-4 D5-4 C5-4 D5-6! .-2
+melodie|Funkloch|Klingende Gläser
+  E5-6! .-6 A5-4 .-4 G5-8! .-4
+melodie|Dreimal klingeln|Glockenspiel
+  A5-1! .-2 A5-1 .-2 A5-1 .-1 E5-2! .-6 C6-1! .-2 C6-1 .-2 C6-1 .-1 G5-2! .-6
+melodie|Sprechchor ohne Text|Chor
+  A4-2! .-2 A4-2 .-2 C5-4! D5-4 E5-2! .-2 D5-2 .-2 C5-6! .-2
+melodie|Maulwurf pfeift|Okarina
+  .-2 A4-1! C5-1 D5-2 E5-2! .-2 D5-1 C5-1 A4-4 .-2 A4-1! C5-1 D5-2 G5-2! .-2 E5-1 D5-1 E5-4
+melodie|Letzter macht aus|Weltraum
+  E5-2! D5-2 C5-2 D5-2 A4-8!
+
+effekt|Wackelpudding|wobbel-achtel.wav|4
+effekt|Rüttelplatte|wobbel-sechzehntel.wav|4
+effekt|Trecker in Triolen|wobbel-triolen.wav|4
+effekt|Vier Gänge, kein Öl|wobbel-gaenge.wav|4
+effekt|Gähnender Wal|wobbel-langsam.wav
+effekt|Nilpferd sagt Jo|mund-jo.wav|4
+effekt|Nilpferde im Streit|mund-streit.wav|4
+effekt|Hund unterm Tisch|knurrer.wav
+effekt|Dunkle Brühe|reese.wav
+effekt|Mixer mit Wackler|stotterer.wav|4
+effekt|Garagentor singt|blech.wav|4
+effekt|Känguru im Keller|oktavspringer.wav|4
+effekt|Kurzer Quak|bassquak.wav
+effekt|Bass kippt vom Stuhl|bassdreher.wav
+effekt|Klavier vom Balkon|einschlag.wav
+effekt|Snare mit Anhang|knallsnare.wav
+effekt|Luft holen, Klappe zu|atemloch.wav
+effekt|Da braut sich was|anlauf.wav|8
+effekt|Akkord im Treppenhaus|dubstich.wav
+effekt|Jo-Ei-Oh mit Knoten|silben.wav|4
+effekt|Kleiner Kurzschluss|kurzschluss.wav
+
+# Über Am F C G passen die Bässe auf C in Takt 1 bis 3, im vierten antwortet ein Bass, der mitgeht
+
+# leer
+
+effekt|Bagger knurrt|bagger-knurrt.wav
+effekt|Bagger will heim|bagger-jault.wav
+effekt|Jah-Wau|jah-wau.wav
+effekt|Moin von ganz unten|moin-tief.wav
+effekt|Blechdose hat Meinung|blechdose.wav
+effekt|Rempler von unten|rempler.wav
+effekt|Reißverschluss XXL|reissverschluss.wav
+effekt|Gummiente im Getriebe|gummiente.wav
+effekt|Drei Sägen, ein Brett|saegestich.wav
+effekt|Tacker dreht durch|tacker.wav|2
+effekt|Drei Mann, zwei Stühle|drei-gegen-zwei.wav|4
+effekt|Abfluss lacht zurück|abfluss-lacht.wav|4
+effekt|Rolltreppe rückwärts|rolltreppe.wav|4
+effekt|Halbes Ju|halbes-ju.wav
+effekt|Ein Viertel Eh|viertel-eh.wav
+effekt|Rest vom Oh|rest-vom-oh.wav
+effekt|Trockenes Hä|trockenes-hae.wav
+effekt|Leuchtstab|leuchtstab.wav
+
+# aufbau: 1|Tiefgrund Fläche|8; 1|Klavier im Nebel|8; 1|Letzter Bus Frage|2; 3|Letzter Bus Antwort|2; 5|Schleppkahn leise|4; 5|Letzter Bus Frage|2; 7|Letzter Bus Antwort|2; 9|Schleppkahn|5; 9|Unterdeck ruhig|5; 9|Nervöse Geigen|7; 9|Tropfender Hahn|4; 9|Nachbar klopft Frage|2; 11|Nachbar klopft zurück|2; 13|Streicher ziehen auf|4; 14|Da braut sich was|2; 14|Snare auf der Rampe|2; 16|Luft holen, Klappe zu|1; 17|Klavier vom Balkon|1; 17|Schleppkahn Refrain|7; 17|Kieselweg|8; 17|Einmal quer drüber|8; 17|Wackelpudding|1; 18|Vier Gänge, kein Öl|1; 19|Nilpferd sagt Jo|1; 20|Unterdeck voll|1; 21|Rüttelplatte|1; 22|Trecker in Triolen|1; 23|Känguru im Keller|1; 24|Drei, drei, zwei|1; 24|Umzugskarton|1; 25|Fast gar nichts|2; 25|Echo unter der Brücke|4; 25|Spieluhr ohne Kind|4; 25|Lange Leitung|3; 27|Da braut sich was|2; 27|Luft raus|2; 29|Klavier vom Balkon|1; 29|Pflasterstein Refrain|8; 29|Tiefgrund Refrain|8; 29|Letzter Bus Refrain|8; 29|Alle klatschen mit|8; 29|Nilpferde im Streit|1; 30|Mixer mit Wackler|1; 31|Hund unterm Tisch|1; 32|Unterdeck voll|1; 33|Wackelpudding|1; 34|Garagentor singt|1; 35|Vier Gänge, kein Öl|1; 36|Drei, drei, zwei|1; 37|Feierabendbecken|1; 37|Klavier vom Balkon|1; 37|Alle auf einmal|1; 37|Punkt und Ende|1; 37|Letzter macht aus|1

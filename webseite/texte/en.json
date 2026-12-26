@@ -1,0 +1,135 @@
+{
+ "marke": "Onno’s Piano",
+ "titel": "Learn the piano in your browser, free: Onno’s Piano",
+ "beschreibung": "Learn the piano with a gull: {lektionen} lessons, over {lieder} songs, {instrumente} instruments and a whole studio. Free, in your browser or on Windows. No subscription, no adverts.",
+ "sprung": "Skip to content",
+ "andere_sprache": "Diese Seite auf Deutsch",
+ "andere_kurz": "Deutsch",
+ "andere_mini": "DE",
+ "ton_an": "Sound on",
+ "ton_aus": "Sound off",
+ "teilen_alt": "Onno, a gull in a cap and a striped jersey, strolls across a small planet with a piano keyboard round its middle.",
+ "spielen": "Play in your browser",
+ "windows": "Download for Windows",
+ "titelbild": {
+  "h": [
+   "Learn the piano.",
+   "Mind the",
+   "gull."
+  ],
+  "p": "Piano lessons with a gull who knows better. Free of charge."
+ },
+ "fuenf": {
+  "h": "Play the key that’s lit.",
+  "geschafft": "There. That was a tune.",
+  "weiter": "More of that",
+  "tasten": "Five piano keys"
+ },
+ "kino": {
+  "h": "It waits until you find the right note.",
+  "wahl": "Pictures from the program",
+  "bilder": [
+   [
+    "lied",
+    "Over {lieder} songs to play along with",
+    "A song with falling bars above the keyboard"
+   ],
+   [
+    "lernweg",
+    "{lektionen} short lessons. The first is about sitting down",
+    "The learning path and its lessons"
+   ],
+   [
+    "klaenge",
+    "{instrumente} instruments, some of them sensible",
+    "The choice of instruments"
+   ],
+   [
+    "stube",
+    "Practice earns Kluntjes. Onno spends them at once",
+    "Onno in his parlour with a cup of tea"
+   ]
+  ]
+ },
+ "studio": {
+  "h": [
+   "A whole studio.",
+   "Do make some noise."
+  ],
+  "knopf": "Open the studio",
+  "spuren": "Switch tracks on and off",
+  "liste": [
+   [
+    "beat",
+    "Beat"
+   ],
+   [
+    "bass",
+    "Bass"
+   ],
+   [
+    "ukulele",
+    "Ukulele"
+   ],
+   [
+    "okarina",
+    "Ocarina"
+   ],
+   [
+    "xylophon",
+    "Xylophone"
+   ],
+   [
+    "moewen",
+    "Gulls"
+   ]
+  ]
+ },
+ "abflug": {
+  "h": [
+   "It’s free.",
+   "It’ll stay that way."
+  ],
+  "handy": "There’s a version to install on Windows, too.",
+  "kaffee": "Buy Onno a cup of tea",
+  "repo": "Source code"
+ },
+ "fuss": {
+  "wo": "More pages",
+  "fragen": "Questions",
+  "keyboard": "Cable help",
+  "impressum": "Legal notice",
+  "datenschutz": "Privacy",
+  "lizenzen": "Licences and sources",
+  "satz": "The program and this website were built with AI. This site sets no cookies and loads nothing from other people’s servers.",
+  "board": "Other people’s songs",
+  "melden": "Report a problem",
+  "regeln": "Board rules"
+ },
+ "buchsen": [
+  {
+   "id": "usbb",
+   "n": "Almost square",
+   "h": "USB-B, as on a printer.",
+   "p": "You want a USB cable with one flat plug and one that’s almost square. Shops often call it a printer cable. Switch the keyboard on, plug it in, done."
+  },
+  {
+   "id": "usbc",
+   "n": "Small and flat",
+   "h": "USB-C, Mini or Micro USB.",
+   "p": "The cable has to carry data. Some charging cables carry only power, and then the keyboard stays silent. If in doubt, try another cable."
+  },
+  {
+   "id": "din",
+   "n": "Round, five holes",
+   "h": "MIDI, the old standard.",
+   "p": "You need a USB MIDI interface, which is a cable with a small box in it. Its plug marked “IN” goes into the socket marked “MIDI OUT” on the keyboard. Sounds wrong. Is right."
+  },
+  {
+   "id": "klinke",
+   "n": "Headphones only",
+   "h": "Then the keyboard can’t talk to a computer.",
+   "p": "The headphone socket carries sound and nothing else. Your computer keyboard will do for trying things out. If you’d like more, a simple keyboard with USB MIDI is fine."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+# Level 7: Band and Chords
+# Aura Lee: tune by George R. Poulton, 1861, public domain (checked against the music at en.wikipedia.org/wiki/Aura_Lea). All other pieces were written for this program.
+
+lektion|s7-leadsheet|7|The lead sheet|Letters turn into chords
+schritt|akkord|Bands often read just a tune with letters above it. The letter tells you the lowest note. Then keep skipping one white key and playing the next. Try it with your left hand on Dm. The small m means minor.
+ziel|50 53 57
+finger|5 3 1
+name|Dm
+schritt|akkord|The same rule, one white key to the right: from E, skip, play, skip, play. Your hand keeps its shape, you just slide it over. Em sounds thoughtful, but not as heavy as Dm. Good to know: German music writes H for B, and B for B♭.
+ziel|52 55 59
+finger|5 3 1
+name|Em
+schritt|stueck|Just four bars of melody first. On a lead sheet, each bar would have a letter above it: C over the first, Em over the second, then F, then G. The end stays open, something still wants to follow.
+bpm|92
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+schritt|stueck|The left hand adds the letters, always with 5, 3, 1. Bars 1 to 4: C, Em, F, G. Bars 5 to 8: C, Em, Dm and G, C. Bar 7 has two chords. During Dm, look down to G already, and you will get there without rushing.
+bpm|80
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(5) f(3) d(1) f(3) | e(2):4
+l|c3(5) e(3) g(1):2 | e3+g+h:4 | f3+a+c4:4 | g3+h+d4:4
+l|c3(5) e(3) g(1):2 | e3+g+h:4 | d3+f+a:2 g2+h+d3:2 | c3+e+g:4
+schritt|stueck|Nobody writes down how to accompany. That is up to you. Here the bass hops on finger 5, and fingers 3 and 1 answer. The letters are the same: C, Em, F, G, then C, Em, Dm and G, C.
+bpm|92
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(4) a g(3) f(2) | g(3):4
+r|g4(3):1.5 e(1):.5 g(3):2 | h(5):1.5 g(3):.5 h(5):2 | a(5) f(3) d(1) f(3) | e(2):4
+l|c3(5) e+g c(5) e+g | e3(5) g+h e(5) g+h | f3(5) a+c4 f3(5) a+c4 | g3(5) h+d4 g3(5) h+d4
+l|c3(5) e+g c(5) e+g | e3(5) g+h e(5) g+h | d3(5) f+a g2(5) h+d3 | c3+e+g:4
+
+lektion|s7-brechen|7|Broken chords|Left breaks, right sings
+schritt|folge|This time only the left hand breaks the chord. It takes the root, the fifth and the octave, first from A, then from F. Without the middle note it sounds wide and open. Your hand stays stretched but loose, and simply moves across.
+ziel|45 52 57 52 41 48 53 48
+finger|5 2 1 2 5 2 1 2
+schritt|stueck|First way: up and back, like waves running up the beach. Above it, the right hand sings a calm tune. The chords are Am, F, C and G. Keep the left soft and let the right be heard.
+bpm|88
+r|c5(3):3 d(4) | c5(3) a4(1):3 | g4(1) c5(3) e(5):2 | d5(4):4
+l|a2(5) e3(2) a3(1) e3(2) | f2(5) c3(2) f3(1) c3(2) | c3(5) g3(2) c4(1) g3(2) | g2(5) d3(2) g3(1) d3(2)
+schritt|stueck|Second way: bottom, top, middle, top. This is called Alberti bass, and Mozart loved it. The same three notes in a new order, and at once it gets restless. Chords: Am, F, G, Am.
+bpm|69
+r|c5(3):3 d(4) | c5(3) a4(1):3 | h4(2) d5(4) c(3) h4(2) | a4(1):4
+l|a2(5):.5 a3(1):.5 e3(2):.5 a3(1):.5 a2:.5 a3:.5 e3:.5 a3:.5 | f2(5):.5 f3(1):.5 c3(2):.5 f3(1):.5 f2:.5 f3:.5 c3:.5 f3:.5 | g2(5):.5 g3(1):.5 d3(2):.5 g3(1):.5 g2:.5 g3:.5 d3:.5 g3:.5 | a2+e3+a3:4
+schritt|stueck|Now a whole piece. It starts with the third way: a bass note below, then two notes together above. From bar 5 the waves roll again, twice as fast. The tune stays on top and refuses to be hurried.
+bpm|72
+r|c5(3):3 d(4) | c5(3) a4(1):3 | g4(1) c5(3) e(5):2 | d5(4):4
+r|c5(3):3 d(4) | c5(3) a4(1):3 | h4(2) d5(4) c(3) h4(2) | a4(1):4
+l|a2(5) e3+a3 a2(5) e3+a3 | f2(5) c3+f3 f2(5) c3+f3 | c3(5) g3+c4 c3(5) g3+c4 | g2(5) d3+g3 g2(5) d3+g3
+l|a2(5):.5 e3(2):.5 a3(1):.5 e3(2):.5 a2:.5 e3:.5 a3:.5 e3:.5 | f2(5):.5 c3(2):.5 f3(1):.5 c3(2):.5 f2:.5 c3:.5 f3:.5 c3:.5 | g2(5):.5 d3(2):.5 g3(1):.5 d3(2):.5 g2:.5 d3:.5 g3:.5 d3:.5 | a2(5) e3(2) a(1):2
+
+lektion|s7-basslauf|7|Walking bass|Strolling, not jumping
+schritt|folge|The bass doesn’t have to jump from C to F. It can walk: C, B, A, G, F. Each step pulls towards the next, and you can hear where it is heading. With your left hand, finger by finger.
+ziel|48 47 45 43 41
+finger|1 2 3 4 5
+schritt|folge|And from G back up to C. Four notes, and you are home.
+ziel|43 45 47 48
+finger|4 3 2 1
+schritt|stueck|In the right hand the chords stay put, the left hand goes for a walk. Now the bass leads the band.
+bpm|88
+r|c4+e+g:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4 | c4+e+g:4 | c4+f+a:4 | h3+d4+g:4 | c4+e+g:4
+l|c3(1) h2(2) a(3) g(4) | f2(5):2 f:2 | g2(4):2 a(3) h(2) | c3(1):4 | c3(1) h2(2) a(3) g(4) | f2(5):2 f:2 | g2(4):2 a(3) h(2) | c3(1):4
+schritt|stueck|“Aura Lee”, a song from 1861. Elvis turned it into “Love Me Tender”. When the top has a long note, it gets a second one for company, and the bass walks on below: D, C, B, A to G, and C, B, A, G back to C.
+bpm|92
+r|g4(1):1.5 c5(4):.5 h4(3) c5(4) | d5(5) a4(2) f4+d5(5):2 | c5(4) h4(3) a(2) h(3) | e4+c5(5):4
+r|g4(1):1.5 c5(4):.5 h4(3) c5(4) | d5(5) a4(2) f4+d5(5):2 | c5(4) h4(3) a(2) h(3) | e4+c5(5):4
+l|c3(2):4 | d3(1) c(2) h2(3) a(4) | g2(5):2 g:2 | c3(1) h2(2) a(3) g(4)
+l|c3(2):4 | d3(1) c(2) h2(3) a(4) | g2(5):2 a(4) h(3) | c3(1):4
+
+lektion|s7-sus|7|Sus chords|One note hangs in the air
+schritt|akkord|A sus chord leaves out the middle note, the one that decides between major and minor. Here F sits in the place of E. Sus is short for suspended. Let it hang for a moment: it wants to move on.
+ziel|60 65 67
+finger|1 4 5
+name|Csus4
+schritt|akkord|One finger moves from F to E, and everything relaxes. This tiny step is in countless guitar songs.
+ziel|60 64 67
+finger|1 3 5
+name|C
+schritt|akkord|It works from below too: D instead of E. It sounds wide and open, like the beach at low tide. E may come back afterwards, but it doesn’t have to.
+ziel|60 62 67
+finger|1 2 5
+name|Csus2
+schritt|stueck|First note by note, then as a chord. Fingers 1 and 5 stay on C and G, and 4, 3 and 2 take turns in the middle. So only one finger moves at a time.
+bpm|84
+r|c4(1) f(4) g(5):2 | c4(1) e(3) g(5):2 | c4+f+g:2 c+e+g(3):2 | c4+e+g:4
+r|c4(1) d(2) g(5):2 | c4(1) e(3) g(5):2 | c4+f+g c+e+g(3) c+d+g c+e+g(3) | c4+e+g:4
+l|c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4 | c3:4
+schritt|stueck|Now over C, G, Am and F. Each chord floats first, then lands. The number above the landed chord shows which finger moved. From bar 5 you play each chord all at once.
+bpm|84
+r|c4(1):.5 f(4):.5 g(5) c+e+g(3):2 | c4(1):.5 d(2):.5 g(5) h3+d4+g(1):2 | d4(1):.5 e(2):.5 a(5) c+e+a(1):2 | c4(1):.5 f(3):.5 g(4) c+f+a(5):2
+r|c4+f+g:1.5 c+e+g(3):.5 c+e+g:2 | c4+d+g:1.5 h3+d4+g(1):.5 h3+d4+g:2 | c4+f+a:2 c+d+g h3+d4+g(1) | c4+f+g:2 c+e+g(3):2
+l|c3:4 | g2:4 | a2:4 | f2:4 | c3:4 | g2:4 | f2:2 g:2 | c3:4
+
+lektion|s7-septakkorde|7|Four-note chords|Seventh chords sound like a café
+schritt|akkord|Play C major and add one more on top: skip a white key, then B. The B rubs very gently against C, and that is what sounds so soft. The name is Cmaj7. Say “C major seven”.
+ziel|60 64 67 71
+finger|1 2 3 5
+name|Cmaj7
+schritt|akkord|The same idea on D. With four notes, minor gets warmer and less sad.
+ziel|62 65 69 72
+finger|1 2 3 5
+name|Dm7
+schritt|akkord|You already know G7. Turned this way, it sits right next to Dm7: D and F stay where they are, and only the top two fingers move one white key to the left.
+ziel|62 65 67 71
+finger|1 2 3 5
+name|G7
+schritt|stueck|Dm7, G7, Cmaj7: this way home is in a great many jazz tunes. Each chord comes note by note first, then all at once. All three use 1, 2, 3 and 5.
+bpm|72
+r|d4(1):.5 f(2):.5 a(3):.5 c5(5):.5 d4+f+a+c5:2 | d4(1):.5 f(2):.5 g(3):.5 h(5):.5 d4+f+g+h:2 | c4(1):.5 e(2):.5 g(3):.5 h(5):.5 c4+e+g+h:2 | c4+e+g+h:4
+l|d3(1):4 | g2(5):4 | c3(2):4 | c3:4
+schritt|akkord|Am7 is still missing. Stay on Cmaj7 and just pull B down to A. Now G and A sit side by side, so use 1, 2, 4 and 5. The A in the bass will soon come from the left hand.
+ziel|60 64 67 69
+finger|1 2 4 5
+name|Am7
+schritt|stueck|Dm7, G7, Cmaj7, Am7: now it goes round in a circle. In the first four bars you lay out each chord note by note. After that you play whole chords, and the second one comes a little earlier than expected. That gives it a lift.
+bpm|80
+r|d4(1):.5 f(2):.5 a(3):.5 c5(5):.5 d4+f+a+c5:2 | d4(1):.5 f(2):.5 g(3):.5 h(5):.5 d4+f+g+h:2 | c4(1):.5 e(2):.5 g(3):.5 h(5):.5 c4+e+g+h:2 | c4(1):.5 e(2):.5 g(4):.5 a(5):.5 c4+e+g+a:2
+r|d4+f+a+c5:1.5 d4+f+a+c5:2.5 | d4+f+g+h:1.5 d4+f+g+h:2.5 | c4+e+g+h:1.5 c4+e+g+h:2.5 | c4+e+g+h:4
+l|d3(5):2 a(1):2 | g2(5):2 d3(1):2 | c3(5):2 g(1):2 | a2(5):2 e3(1):2 | d3(5):2 a(1):2 | g2(5):2 d3(1):2 | c3(5):2 g(1):2 | c3(5):4
+
+lektion|s7-offbeat|7|Offbeat|Reggae lives between the beats
+schritt|rhythmus|Count out loud: “one and two and”. After the first note, only ever play on “and”. It tickles a bit, and that is exactly what makes it groove. Only the last note lands on beat one again.
+bpm|72
+werte|1 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 -.5 .5 4
+schritt|stueck|Now chords on the “and”, tapped very short. Your foot bobs in the rests.
+bpm|76
+r|-:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | -:.5 d4+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | c4+e+a:4
+schritt|stueck|The bass plays on the beat, the right hand answers in between. Am, Dm, G, C, then F, G and Am.
+bpm|76
+r|-:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | -:.5 d4+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 -:.5 d+f+a:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5 -:.5 e4+g+c5:.5
+r|-:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 -:.5 f4+a+c5:.5 | -:.5 d4+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 -:.5 d+g+h:.5 | -:.5 c4+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 -:.5 c+e+a:.5 | c4+e+a:4
+l|a2(5):2 a e3(1) | d3(5):2 d a(1) | g2(5):2 g d3(1) | c3(5):2 c g(1)
+l|f2(5):2 f c3(1) | g2(5):2 g d3(1) | a2(5):2 a e3(1) | a2(5):4
+
+lektion|s7-boogie|7|Boogie bass|Left rolls, right fools about
+schritt|folge|A boogie bass is a broken chord with one extra note: C, E, G and then A. That A gets it rolling. Play the pattern twice with your left hand.
+ziel|48 52 55 57 48 52 55 57
+finger|5 3 2 1 5 3 2 1
+schritt|folge|It works the same way from F and from G, your hand just moves house. On G, the thumb lands on E. That is all you need for a whole boogie.
+ziel|41 45 48 50 43 47 50 52
+finger|5 3 2 1 5 3 2 1
+schritt|stueck|Left hand only, on and on like a steam engine. Calm at first, then turn up the tempo at the top.
+bpm|104
+l|c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5):4
+schritt|stueck|Twelve bars of blues with a cheeky E♭. E♭ and D♯ are the same key with two names. Then start the blues under “Play with the band” and make up your own!
+bpm|112
+r|es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3 | es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3
+r|a4(5):1.5 g(4):.5 es(2) c(1) | c4(1):4 | es4(2):.5 e(3):.5 g(4) a(5) g(4) | e(3) c(1):3
+r|g4(4):1.5 a(5):.5 g(4):2 | f4(3):1.5 g(4):.5 f(3):2 | es4(2):.5 e(3):.5 g(4) e(3) c(1) | c4(1):4
+l|c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1)
+l|f2(5) a(3) c3(2) d(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5) e(3) g(2) a(1)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c3(5) e(3) g(2) a(1) | c(5):4
+
+lektion|e-blues|7|The blues scale|Grumbling in six notes
+schritt|folge|Six notes: C, E♭, F, F♯, G and B♭, then C again. The F♯ in the middle is a blue note too. It sits right between F and G and refuses to decide. After F♯, the thumb tucks under.
+ziel|60 63 65 66 67 70 72
+finger|1 2 3 4 1 3 4
+schritt|folge|F♯ is the spice. Don’t sit on it, slide across it: once up to G, once all the way down to C.
+ziel|63 65 66 67 67 66 65 63 60
+finger|2 3 4 5 5 4 3 2 1
+schritt|stueck|In the blues you say everything twice, then comes the punchline. Here is your line: “The bus has gone and I’m still here.” After that, the piano grumbles on by itself.
+bpm|88
+r|-:3.5 g4(1):.5 | c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):2 | -:4
+schritt|stueck|Twelve bars. The left hand rocks 2 and 1 above the little finger. Line three: “The next one comes this time next year.” Let the eighth notes (quavers) limp, long and short. The last chord keeps its B♭. Nothing is resolved. There is still no bus.
+bpm|100
+r|-:3.5 g4(1):.5 | c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):2 | -:3.5 g(1):.5
+r|c5(4):1.5 b4(3):.5 g(1):1.5 g:.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 c5(4):.5 b4(3):.5 c5(4):.5 g4(1):2 | -:3.5 g(1):.5
+r|b4(3):1.5 g(1):.5 b(3):1.5 g(1):.5 | f(3):1.5 es(2):.5 c(1):1.5 -:.5 | -:.5 es(2):.5 f(3):.5 fis(4):.5 g(5):.5 fis(4):.5 f(3):.5 es(2):.5 | c(1) - c4+e+b:1.5
+l|-:4 | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a
+l|f2+c3(2) f2+c3 f2+d3(1) f2+d3 | f2+c3(2) f2+c3 f2+d3(1) f2+d3 | c3+g(2) c+g c+a(1) c+a | c3+g(2) c+g c+a(1) c+a
+l|g2+d3(2) g2+d3 g2+e3(1) g2+e3 | f2+c3(2) f2+c3 f2+d3(1) f2+d3 | c3+g(2) c+g c+a(1) c+a | c3+g(2) - c3+g(2):1.5
+schritt|rhythmus|Now you do the grumbling, with C, E♭, F, F♯, G and B♭. Say something short, breathe, grumble on. Then start the blues under “Play with the band”: exactly these notes light up yellow, and the band fills the gaps.
+bpm|88
+werte|-.5 .5 .5 .5 2 -.5 .5 .5 .5 2 -.5 .5 .5 .5 .5 .5 .5 .5 4
+
+lektion|s7-tonart|7|A song moves house|Same chords, now in G
+schritt|stueck|Here the song still lives in C major, with C, G, Am and F. Remember how it sounds. It is about to move, because bands shift a song when it sits too high or too low for the singer.
+bpm|88
+r|g4(5):1.5 f(4):.5 e(3):2 | d(2):1.5 e(3):.5 d(2):2 | e(3) e d(2) c(1) | c(1):3 -:1
+l|c3+e+g:4 | h2+d3+g:4 | c3+e+a:4 | c3+f+a:4
+schritt|akkord|In G major, the same chords are called G, D, Em, C. The distances stay the same, only the start is different. D major is new, and it has F♯ in the middle.
+ziel|62 66 69
+finger|1 3 5
+name|D
+schritt|stueck|The left hand practises the move alone: G, D, Em, C. For D, the G slips down to F♯. The sharp at the start of the line counts for every F, so there is none in front of the note.
+bpm|84
+vz|1
+l|g3(5) h(3) d4(1):2 | fis3(5) a(3) d4(1):2 | g3(5) h(3) e4(1):2 | g3(5) c4(2) e(1):2 | g3+h+d4:4
+schritt|stueck|The same song in G major, this time to the end. The right-hand fingers do exactly what they did in C. In bar 7, C and D come quickly one after the other, and then you are home in G.
+bpm|88
+vz|1
+r|d5(5):1.5 c(4):.5 h4(3):2 | a(2):1.5 h(3):.5 a(2):2 | h(3) h a(2) g(1) | g(1):3 -:1
+r|d5(5):1.5 c(4):.5 h4(3):2 | a(2) h(3) c5(4) a4(2) | c5(4):2 a4(2):2 | g(1):4
+l|g3+h+d4:4 | fis3+a+d4:4 | g3+h+e4:4 | g3+c4+e:4 | g3+h+d4:4 | fis3+a+d4:4 | g3+c4+e:2 fis3+a+d4:2 | g3+h+d4:4
+
+lektion|e-loop|7|You are the whole band|Layers for the Looper
+schritt|stueck|A loop sounds good when every track has a place of its own. Track 1 is the bass, down low, right on beat one. The chords are G, D, Em and C. Leave the gap on beat three really empty.
+bpm|96
+vz|1
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c
+schritt|stueck|Track 2 is the chords, short and only on two and four. That is where the snare, the small rattly drum, hits too. From chord to chord, no finger moves further than one step.
+bpm|96
+vz|1
+r|- d4+g+h - d+g+h | - d4+fis+a - d+fis+a | - e4+g+h - e+g+h | - e4+g+c5 - e4+g+c5
+schritt|stueck|Track 3 lives right at the top and rarely says a word. A few bell notes are enough. The last one hangs in the air, so the circle wants to keep turning.
+bpm|96
+vz|1
+r|-:2 g5(1):.5 a(2):.5 h(3) | a(2):2 -:2 | -:2 g5(1):.5 a(2):.5 h(3) | c6(4):2 -:2
+schritt|stueck|This is how it fits together: first bass and chords, then the start of the chorus from Level 6 joins in. It runs over the same four chords, so later you can sing it over your loop.
+bpm|96
+vz|1
+r|- d4+g+h - d+g+h | - d4+fis+a - d+fis+a | - e4+g+h - e+g+h | - e4+g+c5 - e4+g+c5
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2 | d4+g+h:4
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c
+l|g2(5):1.5 g:.5 - g | d3(2):1.5 d:.5 - d | e3(1):1.5 e:.5 - e | c3(3):1.5 c:.5 - c | g2+d3:4
+schritt|rhythmus|Tap the bass on one key again. Then go to the Looper: choose a beat, press “Record”, play four bars of bass, press “Done”. Chords and bells are added in the same way.
+bpm|96
+werte|1.5 .5 -1 1 1.5 .5 -1 1 1.5 .5 -1 1 1.5 .5 -1 1
+
+lektion|s7-melodie|7|Your own melody|Four chords, your notes
+schritt|folge|With C, D, E, G and A you can play freely over C, G, Am and F. There are no terrible notes, only some that want to move on. Go up once and back down.
+ziel|60 62 64 67 69 67 64 62 60
+finger|1 2 3 4 5 4 3 2 1
+schritt|stueck|It can sound like this: one small idea that keeps coming back with tiny changes. It sticks in your head.
+bpm|84
+r|e4(3):.5 g(4):.5 g e(3):2 | e(3):.5 g(4):.5 g d(2):2 | e(3):.5 g(4):.5 a(5) e(3):2 | a(5) g(4) c(1):2
+r|e4(3):.5 g(4):.5 g e(3):2 | e(3):.5 g(4):.5 g d(2):2 | a(5) g(4) e(3) d(2) | c(1):4
+l|c3+e+g:4 | h2+d3+g:4 | c3+e+a:4 | c3+f+a:4 | c3+e+g:4 | h2+d3+g:4 | c3+f+a:2 h2+d3+g:2 | c3+e+g:4
+schritt|rhythmus|Your turn. The rhythm is written down, you choose the notes. Use C, D, E, G, A and finish on C.
+bpm|76
+werte|.5 .5 1 2 .5 .5 1 2 .5 .5 1 2 1 1 2
+schritt|rhythmus|Question and answer: the first half ends on D or G and stays open, the second lands on C. Let that C ring, it is your ending. If you want more: under “Play with the band”, Pop goes round and round on C, G, Am, F.
+bpm|76
+werte|.5 .5 1 2 .5 .5 1 2 .5 .5 .5 .5 1 1 4 .5 .5 1 2 .5 .5 1 2 1 1 1 1 4

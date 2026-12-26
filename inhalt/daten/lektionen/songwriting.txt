@@ -1,0 +1,164 @@
+# Eigene Songs schreiben und improvisieren, Stufe 5 bis 8 (e-blues und e-loop stehen in stufe7.txt, damit die Reihenfolge aufbaut)
+# Melodien: Morgen kommt der Weihnachtsmann (französische Volksweise „Ah! vous dirai-je, maman“, 18. Jahrhundert) und Summ, summ, summ (Volksweise), beide gemeinfrei und Ton für Ton mit den schon vorhandenen Liedern des Programms verglichen.
+# Von Jingle Bells (James Lord Pierpont, gest. 1893) wird nur der Rhythmus des Refrains benutzt.
+# „Drei Tassen sind Pflicht“ (Strophe in e-motiv, Refrain in e-refrain, Loop in e-loop, ganzer Song in e-vorspiel) und alles andere: eigene Stücke für dieses Programm.
+
+lektion|e-motiv|5|Ein Motiv reicht|Viermal fast dasselbe
+schritt|folge|Fünf Töne, mehr braucht ein Song am Anfang nicht. Spiel sie zweimal. Beim zweiten Mal landet nur der letzte Ton eine Taste höher, und schon will man wissen, wie es weitergeht.
+ziel|67 67 69 67 62 67 67 69 67 64
+finger|3 3 4 3 1 3 3 4 3 2
+schritt|stueck|Viermal dasselbe Motiv, nur der letzte Ton klettert: D, E, G, A. Sing mit: „Regen kommt von quer, und der Deich ist leer, meine Schuh sind nass, doch wir haben Spaß.“
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+schritt|stueck|Die ganze Strophe mit Quinten links. Zeile fünf bis acht: „Drinnen brennt noch Licht, kalt ist es hier nicht, Kluntje knackt und singt, hör mal, wie das klingt.“ Beim Kluntje rutscht das Motiv eine Taste höher, das hebt die Laune.
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4 | g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+schritt|rhythmus|Jetzt deins. Erfinde ein Motiv aus D, E, G, A und H und spiel es viermal in diesem Rhythmus. Ändern darfst du immer nur den letzten Ton. Geprüft wird der Takt, die Töne gehören dir.
+bpm|80
+werte|.5 .5 .5 .5 2 .5 .5 .5 .5 2 .5 .5 .5 .5 2 .5 .5 .5 .5 2
+
+lektion|e-gespraech|5|Wer hat den Keks?|Links fragt, rechts antwortet
+schritt|folge|Links fragt: „Wo ist mein Keks?“ Das geht nach oben, wie jede Frage. Rechts antwortet: „Weiß ich doch nicht.“ Dieselben Schritte auf den weißen Tasten, nur nach unten. Die Antwort ist die Frage im Spiegel.
+ziel|45 48 50 52 76 72 71 69
+finger|5 3 2 1 5 3 2 1
+schritt|stueck|Im Takt klingt es wie ein Gespräch. Beim zweiten Mal fragt links empörter, der letzte Ton liegt eine Taste höher. Rechts weicht aus und bleibt auf dem C stehen. Verdächtig.
+bpm|88
+r|-:4 | e5(5) c(3):.5 h4(2):.5 a(1):2 | -:4 | d5(4) c(3):.5 h4(2):.5 c5(3):2
+l|a2(5) c3(3):.5 d(2):.5 e(1):2 | -:4 | a2(5) c3(3):.5 d(2):.5 f(1):2 | -:4
+schritt|stueck|Der ganze Streit. Ab Takt 5 fallen sie sich ins Wort, in Takt 7 reden beide gleichzeitig, wie am Küchentisch. In Takt 9 ist es kurz still. Dann hört man es krümeln.
+bpm|92
+r|-:4 | e5(5) c(3):.5 h4(2):.5 a(1):2 | -:4 | d5(4) c(3):.5 h4(2):.5 c5(3):2
+r|-:2 e5(5):.5 c(3):.5 a4(1) | -:2 d5(4):.5 h4(2):.5 h | e5(5) c(3):.5 h4(2):.5 a(1):2 | h4(2) d5(4) c(3):2
+r|-:2 e5(5):.5 e:.5 - | a4+c5:4
+l|a2(5) c3(3):.5 d(2):.5 e(1):2 | -:4 | a2(5) c3(3):.5 d(2):.5 f(1):2 | -:4
+l|a2(5):.5 c3(3):.5 e(1) -:2 | h2(4):.5 d3(2):.5 f(1) -:2 | a2(5) c3(3):.5 d(2):.5 e(1):2 | d3(2) e(1) a2(5):2
+l|-:4 | a2+e3:4
+schritt|rhythmus|Dein eigenes Gespräch: ein Takt links, ein Takt rechts, viermal hin und her. Nimm A, H, C, D und E. Fragen gehen nach oben, Antworten nach unten. Die letzte Antwort landet auf dem A.
+bpm|84
+werte|1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2 1 .5 .5 2
+
+lektion|e-klau|5|Rhythmus klauen|Ein Weihnachtslied im Trenchcoat
+schritt|rhythmus|Spiel das auf einer einzigen Taste. Du erkennst das Lied trotzdem, spätestens in der zweiten Hälfte. So viel steckt allein im Rhythmus.
+bpm|116
+werte|1 1 2 1 1 2 1 1 1.5 .5 4 1 1 1.5 .5 1 1 1 .5 .5 1 1 1 1 2 2
+schritt|stueck|Ja, das war Jingle Bells. Und jetzt derselbe Rhythmus mit fremden Tönen in a-Moll. Aus dem Schlitten wird ein Agent, der nachts durchs Treppenhaus schleicht. Den Rhythmus leihst du dir, die Melodie ist neu.
+bpm|104
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | c5(4) h4(3) a(2) gis(1) | h(3):2 e5(5):2
+schritt|stueck|Links schleicht mit, immer nur auf Eins und Drei. Spiel leise und kurz. In Takt 15 fällt ihm ein, welches Lied er da eigentlich summt: Er landet in Dur. Fall gelöst.
+bpm|112
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | c5(4) h4(3) a(2) gis(1) | h(3):2 e5(5):2
+r|a4(1) a c5(3):2 | a4(1) a d5(4):2 | e5(5) d(4) c(3):1.5 h4(2):.5 | a(1):4
+r|d5(4) d e(5):1.5 d(4):.5 | c(3) c h4(2) a(1):.5 h(2):.5 | cis5(3) cis cis:2 | a4+cis5+e:2 -:2
+l|a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) -
+l|d3(2) - a2(5) - | a2(5) - e3(1) - | d3(2) - e3(1) - | e3(1) - e2(5) -
+l|a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2(5) - e3(1) -
+l|d3(2) - a2(5) - | a2(5) - e3(1) - | a2(5) - e3(1) - | a2+e3:2 -:2
+schritt|rhythmus|Dein Coup: derselbe Rhythmus, deine Töne. Nimm A, H, C, D und E und hör auf dem A auf. Das geht mit jedem Lied. Rhythmen leiht sich jeder, nur Melodie und Text bleiben bei dem, der sie erfunden hat.
+bpm|104
+werte|1 1 2 1 1 2 1 1 1.5 .5 4 1 1 1.5 .5 1 1 1 .5 .5 1 1 1 1 4
+
+lektion|e-refrain|6|Der Refrain muss knallen|Höher, länger, öfter
+schritt|stueck|Vier Takte aus der Strophe von „Ein Motiv reicht“, diesmal mit Hörauftrag: Spiel ganz leise, fast gesprochen, und zähl mit, wie viele Töne in einem Takt stecken. Merk dir die Zahl, gleich kommt der Refrain.
+bpm|84
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+schritt|stueck|Fünf Töne pro Takt waren es. Der Refrain nimmt meist weniger, fängt oben an und hält sie aus: „Bleib noch, der Tee ist noch warm, bleib noch, die Kanne ist voll, bleib noch, drei Tassen sind Pflicht, vorher gehst du mir nicht.“
+bpm|88
+vz|1
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+schritt|stueck|Erst Strophe, dann Refrain. Links bleiben die Quinten in der Strophe liegen und schlagen im Refrain doppelt so oft. Spiel die Strophe leise, dann geht beim ersten „Bleib noch“ die Tür auf.
+bpm|88
+vz|1
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+l|g2+d3:2 g2+d3:2 | d3+a3:2 d3+a3:2 | e3+h3:2 e3+h3:2 | c3+g3:2 c3+g3:2
+l|g2+d3:2 g2+d3:2 | c3+g3:2 c3+g3:2 | d3+a3:2 d3+a3:2 | g2+d3:4
+schritt|rhythmus|Dein Refrain. Such dir zwei Wörter, die man gern dreimal ruft, und leg sie auf die beiden langen Töne am Anfang jeder Zeile, möglichst weit oben. Der letzte Ton ist ein G.
+bpm|84
+werte|2 1.5 .5 1 .5 .5 2 2 1.5 .5 1 .5 .5 2 2 1.5 .5 1 .5 .5 2 1 1 1 .5 .5 4
+
+lektion|e-zwillinge|6|Akkorde tauschen|Gleiche Melodie, anderes Wetter
+schritt|akkord|Jeder Dur-Akkord hat einen Zwilling in Moll. Fang mit C-Dur an, links mit 5, 3 und 1. Achte auf den Daumen, der hat gleich zu tun.
+ziel|48 52 55
+finger|5 3 1
+name|C
+schritt|akkord|Der Daumen rutscht eine Taste weiter aufs A, und die Sonne ist weg. Das ist a-Moll, nur umgedreht: Das C liegt unten, das A oben. Zwei Töne bleiben gleich, darum kann der Zwilling fast immer einspringen. Genauso gehören F und Dm zusammen, G und Em.
+ziel|48 52 57
+finger|5 3 1
+name|Am
+schritt|stueck|Morgen kommt der Weihnachtsmann, mit den üblichen Akkorden. Alles in Ordnung, der Sack ist gepackt.
+bpm|88
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+l|c3+e+g:4 | c3+f+a:2 c+e+g:2 | c3+f+a:2 c+e+g:2 | h2+d3+g:2 c3+e+g:2
+schritt|stueck|Rechts dieselben Tasten, links die Zwillinge: Am statt C, Dm statt F, Em statt G. In Takt 2 springt Em auch mal für C ein. Morgen kommt er vielleicht. Vielleicht steht er aber auch bei Schneeregen am Bahnhof.
+bpm|72
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+l|c3+e+a:4 | d3+f+a:2 h2+e3+g:2 | d3+f+a:2 c+e+a:2 | h2+e3+g:2 c3+e+a:2
+schritt|stueck|Das ganze Lied: erst hell, in Takt 7 und 8 ziehen Wolken auf, ab Takt 9 kommen die Zwillinge. In Takt 12 wird es mit c-Moll richtig finster. Dann rutscht links ein einziger Finger vom Es aufs E, und er kommt doch noch.
+bpm|80
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2
+r|g4(5) g f(4) f | e(3) e d(2):2 | g(5) g f(4) f | e(3) e d(2):2
+r|c4(1) c g(4) g | a(5) a g(4):2 | f(4) f e(3) e | d(2) d c(1):2 | c4+e+g:4
+l|c3+e+g:4 | c3+f+a:2 c+e+g:2 | c3+f+a:2 c+e+g:2 | h2+d3+g:2 c3+e+g:2
+l|c3+e+g:2 c+f+a:2 | c3+e+g:2 h2+d3+g:2 | h2+e3+g:2 d3+f+a:2 | c3+e+a:2 h2+d3+g:2
+l|c3+e+a:4 | d3+f+a:2 h2+e3+g:2 | d3+f+a:2 c+e+a:2 | h2+d3+g:2 c3+es+g:2 | c3+e+g:4
+
+lektion|e-bienchen|6|Schnörkel für die Biene|Nachbartöne machen es fein
+schritt|stueck|Summ, summ, summ, so schlicht wie im Kindergarten. Spiel es einmal glatt durch. Gleich bekommt die Biene einen Frack.
+bpm|84
+r|g4(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2
+schritt|folge|Der Trick heißt Nachbarton: kurz eine Taste nach unten und sofort zurück. Der Ton bleibt, aber er wackelt jetzt hübsch. Einmal um das G, einmal um das F, einmal um das E.
+ziel|67 65 67 65 64 65 64 62 64
+finger|5 4 5 4 3 4 3 2 3
+schritt|stueck|Schnörkel an, die Hand bleibt liegen. Noten mit zwei Balken sind Sechzehntel, vier davon passen in einen Schlag. Auf den langen Tönen brummt die Biene zum Nachbarn nach oben. Mozart hat aus einem Kinderlied so zwölf Variationen gemacht.
+bpm|52
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+schritt|stueck|Erst glatt, ab Takt 7 im Frack. Die Melodie muss man immer noch mitsingen können, die Schnörkel spielst du leiser als die Haupttöne. In Takt 13 hat die Biene genug von uns und fliegt weg.
+bpm|58
+r|g4(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2 | e(3):.5 f(4):.5 g(5):.5 e(3):.5 d(2):.5 e(3):.5 f(4):.5 d(2):.5
+r|e4(3):.5 f(4):.5 g(5):.5 e(3):.5 d(2):.5 e(3):.5 f(4):.5 d(2):.5 | g(5) f(4) e(3):2 | d(2):.5 e(3):.5 f(4):.5 d(2):.5 c(1):2
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+r|e4(3):.5 f(4):.5 g(5):.25 f(4):.25 e(3):.5 d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 | e4(3):.5 f(4):.5 g(5):.25 f(4):.25 e(3):.5 d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5
+r|g4(5):.5 f(4):.25 g(5):.25 f(4):.5 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):.25 f(4):.25 e(3):1 | d(2):.5 e(3):.5 f(4):.25 e(3):.25 d(2):.5 c(1):.25 d(2):.25 c(1):.25 d(2):.25 c(1):1
+r|c4(1):.5 d(2):.5 e(3):.5 f(1):.5 g(2):.5 a(3):.5 h(4):.5 c5(5):.5 | - g5(2) c6(5):2
+l|c3+g3:4 | h2+g3:2 c3+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:4 | h2+g3:2 c3+g3:2
+l|c3+g3:4 | h2+g3:2 c3+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:2 h2+g3:2 | c3+g3:4 | h2+g3:2 c3+g3:2
+l|c3+g3:4 | c3+g3:4
+
+lektion|e-vorspiel|8|Vorhang auf|Vorspiel, Nachspiel, ganzer Song
+schritt|stueck|Ein gutes Vorspiel klaut beim eigenen Song. Das hier ist die letzte Zeile vom Refrain, als Glocken eine Oktave höher. Der vierte Takt bleibt auf dem A offen. In der Stille danach holst du Luft zum Singen.
+bpm|88
+vz|1
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | c6(5) h5(4) a(3) a:.5 h(4):.5 | a(3):2 -:2
+l|d3+a3:4 | g2+d3:4 | c3+g3:4 | d3+a3:4
+schritt|stueck|Das Nachspiel fängt mit einem Schreck an: Der letzte Ton ist das G wie immer, aber links liegt F und C statt G und D. Alle denken, es geht weiter. Dann läuten die Glocken noch einmal, und erst jetzt ist Schluss.
+bpm|80
+vz|1
+r|c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4 | c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | d5+g+h:4
+l|d3(5) a(2) d4(1) a3(2) | f3+c4:4 | d3+a3:4 | c3+g3:4 | g2+d3:4
+schritt|stueck|„Drei Tassen sind Pflicht“, dein ganzer Song: Vorspiel, Strophe, Refrain, Nachspiel. Im Refrain fließt links jetzt Grundton, Quinte, Oktave. Sing mit, wenn keiner da ist. Oder gerade dann, wenn einer da ist.
+bpm|92
+vz|1
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | c6(5) h5(4) a(3) a:.5 h(4):.5 | a(3):2 -:2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 g:2 | g(3):.5 g:.5 a(4):.5 g(3):.5 a(4):2
+r|g4(3):.5 g:.5 a(4):.5 g(3):.5 d(1):2 | g(3):.5 g:.5 a(4):.5 g(3):.5 e(2):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 c5(4):2 | a4(2):.5 a:.5 h(3):.5 a(2):.5 d5(5):2
+r|d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 a:2 | d5(5):2 h4(3):1.5 h:.5 | c5(4) h4(3):.5 a(2):.5 g(1):2
+r|d5(5):2 h4(3):1.5 h:.5 | e5(5) d(4):.5 c(3):.5 e(5):2 | c5(4) h4(3) a(2) a:.5 h(3):.5 | g(1):4
+r|c6(5) h5(4) a(3) a:.5 h(4):.5 | g(2):2 d(1):2 | d5+g+h:4
+l|d3+a3:4 | g2+d3:4 | c3+g3:4 | d3+a3:4
+l|g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4 | g2+d3:4 | e2+h2:4 | c3+g3:4 | d3+a3:4
+l|g2(5) d3(2) g(1) d(2) | d3(5) a(2) d4(1) a3(2) | e3(5) h(2) e4(1) h3(2) | c3(5) g(2) c4(1) g3(2)
+l|g2(5) d3(2) g(1) d(2) | c3(5) g(2) c4(1) g3(2) | d3(5) a(2) d4(1) a3(2) | f3+c4:4
+l|d3+a3:4 | c3+g3:4 | g2+d3:4
+schritt|rhythmus|Zum Schluss ein Vorspiel, das nur dir gehört. Nimm vier Töne aus einem Song, den du magst, am besten aus deinem eigenen, und spiel sie ganz oben. Beim zweiten Mal hörst du auf dem A auf. Danach: Stille. Und los.
+bpm|84
+werte|1 1 1 .5 .5 2 2 1 1 1 .5 .5 2 -2

@@ -1,0 +1,3015 @@
+# Paketnamen und Sätze (Titel der Pakete, Satz darunter)
+Techno	Techno
+Vier Schläge, kaum Licht, und der Boden macht mit.	Four beats, hardly any light, and the floor joins in.
+House	House
+Dachterrasse, Abendsonne, und die Füße wippen von allein.	Roof terrace, evening sun, and feet that tap on their own.
+Drum and Bass	Drum and bass
+Schnelle Trommeln, langsame Wolken. Renn und träum.	Fast drums, slow clouds. Run and dream.
+Trap	Trap
+Tiefer Bass, nervöse Hi-Hats und ganz viel Platz dazwischen.	Deep bass, nervous hi-hats and plenty of room in between.
+Lofi	Lofi
+Regen am Fenster, Kakao auf dem Tisch, Hausaufgaben später.	Rain on the window, cocoa on the table, homework later.
+Synthwave	Synthwave
+Neonlicht, leere Autobahn, und die Sonne bleibt da.	Neon light, empty motorway, and the sun stays put.
+Rock	Rock
+Verstärker an, Nachbarn vorwarnen.	Amp on, neighbours warned.
+Funk	Funk
+Die Eins ist heilig, der Rest ist Verhandlungssache.	The one is sacred. The rest is open to negotiation.
+Reggae	Reggae
+Hier wird nicht gehetzt. Außer beim Ska.	Nobody rushes here. Except in ska.
+Latin	Latin
+Hüfte locker, Clave im Kopf, Limo in der Hand.	Loose hips, clave in your head, lemonade in hand.
+Shanty-Rave	Shanty rave
+Der Kutter hat jetzt Subwoofer. Wat mutt, dat mutt.	The trawler now has subwoofers. Needs must.
+Winter	Winter
+Kakao, Glöckchen und kalte Nasen.	Cocoa, little bells and cold noses.
+Onno	Onno
+Alles, was am Deich quietscht, tutet und nach Matsch klingt.	Everything by the sea wall that squeaks, toots or sounds like mud.
+Fundstücke	Lucky finds
+Holz, Blech, Backen und ein Opa. Alles echt.	Wood, tin, puffed cheeks and a grandad. All real.
+Boom Bap	Boom bap
+Der Kopf nickt. Der Rest bleibt sitzen.	The head nods. The rest stays seated.
+Soul und R&B	Soul and R&B
+Weich wie Omas Sofa, nur mit mehr Bass.	Soft as Granny’s sofa, only with more bass.
+Trance	Trance
+Erst dauert es ewig, dann willst du nicht weg.	Takes for ever, then you don’t want to leave.
+Eurodance	Eurodance
+Vier Akkorde, ein Hey, und die Halle hüpft.	Four chords, one hey, and the whole hall hops.
+Dubstep	Dubstep
+Halbes Tempo, doppelter Bass. Gläser festhalten.	Half the speed, twice the bass. Hold on to your glasses.
+Hardstyle	Hardstyle
+Klopft an, wartet nicht und singt dann laut mit.	Knocks, doesn’t wait, then sings along loudly.
+Afrobeats	Afrobeats
+Der Groove lehnt sich an, die Füße nicht.	The groove leans back. The feet do not.
+Reggaeton	Reggaeton
+Ein Rhythmus, zwölf Ausreden, kein Stillstand.	One rhythm, twelve excuses, no standing still.
+Pixel	Pixel
+Drei Farben, vier Töne, kein Speicherplatz.	Three colours, four notes, no disk space.
+Glitzerpop	Glitter pop
+Geht nie wieder raus: Glitzer und Refrain.	Never comes out again: glitter, and the chorus.
+Swing	Swing
+Der Kontrabass geht spazieren, alle laufen mit.	The double bass goes for a walk. Everyone follows.
+Kino	Cinema
+Popcorn festhalten, die Pauken haben Anlauf.	Hold on to your popcorn, the timpani are coming.
+Traumwolke	Dream cloud
+Hier passiert nichts. Und das sehr gründlich.	Nothing happens here. Very thoroughly.
+Lagerfeuer	Campfire
+Klampfe raus, Marshmallow rein, Rauch im Auge.	Guitar out, marshmallow in, smoke in your eyes.
+Schlagzeuger	Real drummer
+Echt gespielt. Je höher die Zahl, desto voller.	Played by real people. Higher numbers, fuller beats.
+# Die sieben kleinen Stile von Anfang an
+Pop	Pop
+Hip-Hop	Hip-hop
+Disco	Disco
+Küste	Coast
+Traum	Dream
+Videospiel	Video game
+Extras	Extras
+Klein und fein, von Anfang an dabei	Small but mighty, here from the start
+Knaller für zwischendurch	Bangers for odd moments
+# Überschriften in der Paketauswahl
+Zum Tanzen	For dancing
+Dicke Bässe	Big bass
+Pop und Band	Pop and bands
+Sonne§pakete	Sunshine
+Ruhig und groß	Calm and grand
+Küste und Quatsch	Coast and nonsense
+# Arten der Bausteine
+Beats	Beats
+Percussion	Percussion
+Füller	Fills
+Bass	Bass
+Akkorde	Chords
+Melodien	Melodies
+Effekte	Effects
+# Stimmungen
+Sonnig	Sunny
+Nachdenklich	Thoughtful
+Fröhlich	Cheerful
+Heimweh	Homesick
+Feierlich	Stately
+Geheimnisvoll	Mysterious
+# Zeilen im Schlagzeug-Raster
+Becken	Cymbal
+Hi-Hat offen	Hi-hat open
+Hi-Hat zu	Hi-hat closed
+Klatschen	Clap
+Tom hoch	High tom
+Tom tief	Low tom
+Snare	Snare
+Bassdrum	Bass drum
+# Bausteine der sieben kleinen Stile
+Pop-Beat	Pop beat
+Refrain-Beat	Chorus beat
+Pop-Bass	Pop bass
+Klavier-Akkorde	Piano chords
+Zupfgitarre	Picked guitar
+Ohrwurm	Earworm
+Refrain	Chorus
+Kopfnicker	Head nodder
+Späti-Beat	Corner shop
+Tiefer Wumms	Deep thump
+Samt-Akkorde	Velvet chords
+Zupfmuster	Plucked line
+Nachtfahrt	Night drive
+Flötenhaken	Flute hook
+Tanzfläche	Dance floor
+Glitzer	Glitter
+Hüpf-Bass	Bouncy bass
+Geigenstöße	Violin stabs
+Funk-Gitarre	Funk guitar
+Diskokugel	Disco ball
+Raketenlauf	Rocket run
+Deich-Stampfer	Sea wall stomp
+Kutter-Marsch	Trawler march
+Dicke Tuba	Fat tuba
+Quetschkommode	Squeezebox
+Schunkel-Akkorde	Swaying chords
+Moin-Lied	Moin song
+Möwentanz	Gull dance
+Wattwandern	Mudflat walk
+Sommerregen	Summer rain
+Cello-Boden	Cello floor
+Harfenwelle	Harp wave
+Wolkenteppich	Cloud carpet
+Sternschnuppe	Shooting star
+Schlaflied	Lullaby
+Pixel-Beat	Pixel beat
+Level zwei	Level two
+Sprung-Bass	Jumping bass
+Turbo-Akkorde	Turbo chords
+Raumstation	Space station
+Extraleben	Extra life
+Endgegner	Final boss
+Trommelwirbel	Drum roll
+Beckenschlag	Cymbal crash
+Alle klatschen	Everybody clap
+Paukenschlag	Timpani hit
+Zaubertreppe	Magic stairs
+Orchester-Knall	Orchestra hit
+Große Glocke	Big bell
+# Bausteine und Klänge: Techno
+Keller leise	Cellar soft
+Keller	Cellar
+Keller voll	Cellar full
+Keller Refrain	Cellar chorus
+Halle leise	Hangar soft
+Halle	Hangar
+Halle voll	Hangar full
+Kaputter Drucker	Broken printer
+Uhrwerk	Clockwork
+Shaker-Dauerlauf	Shaker marathon
+Blechdose	Tin can
+Tomkarussell	Tom carousel
+Klackerkette	Clacking chain
+Dampfventil	Steam valve
+Luft anhalten	Bated breath
+Snaretreppe	Snare stairs
+Tomrutsche	Tom slide
+Großer Anlauf	Big run-up
+Türknall	Door slam
+Gummiball ruhig	Rubber ball calm
+Gummiball treibend	Rubber ball driving
+Gummiball Refrain	Rubber ball chorus
+Säurebad	Lemon bath
+Tiefgarage	Underground
+Drei gegen vier	Three against four
+Endstation Bass	Bass terminus
+Nebel Fläche	Fog pad
+Nebel Rhythmus	Fog rhythm
+Nebel Refrain	Fog chorus
+Echo im Schacht	Echo in the shaft
+Leuchtröhre	Strip light
+Glaspuls	Glass pulse
+Kolbenmotor	Piston engine
+Flutlicht	Floodlight
+Licht an	Lights on
+Nachtbus Frage	Night bus call
+Nachtbus Antwort	Night bus reply
+Nachtbus Refrain	Night bus chorus
+Blinklicht Frage	Blinker call
+Blinklicht Antwort	Blinker reply
+Dreierschleife	Loop of three
+Morgens um sechs	Six in the morning
+Letzte Bahn	Last train
+Rauschanlauf	Noise run-up
+Sägen-Anlauf	Saw run-up
+Kellerfahrt	Cellar dive
+Tiefschlag	Low blow
+Laserstrahl	Laser beam
+Rückwärtsbecken	Reverse cymbal
+Stahltreffer	Steel hit
+Lagerhallen-Akkord	Warehouse chord
+Säuretropfen	Acid drop
+Zerhacktes Aah	Chopped aah
+Nebelmaschine leise	Fog machine soft
+Nebelmaschine	Fog machine
+Nebelmaschine voll	Fog machine full
+Nebelmaschine Refrain	Fog machine chorus
+Schwerlast leise	Heavy load soft
+Schwerlast	Heavy load
+Schwerlast voll	Heavy load full
+Nur das Nötigste	Bare essentials
+Dreierpendel	Triplet swing
+Hydraulik	Hydraulics
+Ventilator	Desk fan
+Tackerkolonne	Stapler squad
+Werkbank	Workbench
+Kurzschluss	Short circuit
+Fließband stockt	Conveyor jams
+Klatschlawine	Clapalanche
+Pause mit Ansage	Pause with notice
+Förderband	Conveyor
+Kabeltrommel	Cable drum
+Pressluft	Air hose
+Unter der Halle	Under the hall
+Kein Handyempfang	No phone signal
+Grubenlampe Fläche	Miner’s lamp pad
+Grubenlampe Puls	Miner’s lamp pulse
+Sirenenstich	Siren stab
+Rolltreppe	Escalator
+Kirche im Keller	Cellar church
+Dreiklang im Takt	Triad on the beat
+Notausgang Frage	Fire exit call
+Notausgang Antwort	Fire exit reply
+Notausgang Refrain	Fire exit chorus
+Morsezeichen	Morse code
+Neonfisch	Neon fish
+Leere Halle	Empty hall
+Zwei Töne reichen	Two notes will do
+Stromtreppe	Voltage steps
+Aah von hinten	Aah from afar
+Stecker gezogen	Plug pulled
+Sprungfeder	Coil spring
+Blechtor-Akkord	Tin gate chord
+Robo sagt Budabu	Robo says boodaboo
+Knisterkasten	Crackle box
+Dampf ablassen	Let off steam
+Trafohäuschen	Substation
+Scherben im Flur	Glass in the hall
+# Bausteine und Klänge: House
+Dachgarten leise	Roof garden soft
+Dachgarten	Roof garden
+Dachgarten voll	Roof garden full
+Dachgarten Refrain	Roof garden chorus
+Hinterhof leise	Courtyard soft
+Hinterhof	Courtyard
+Hinterhof voll	Courtyard full
+Barfuß im Gras	Barefoot lawn
+Congaluft	Conga breeze
+Eiswürfel	Ice cubes
+Fahrradklingel	Bicycle bell
+Schellenkranz	Tambourine
+Treppengeländer	Banister
+Klatschkreis	Clap circle
+Kurz mal lauschen	Listen a moment
+Stufen rauf	Up the steps
+Bongosturz	Bongo tumble
+Glas fällt um	Glass tips over
+Tür zu	Door shut
+Sofa ruhig	Sofa calm
+Sofa treibend	Sofa driving
+Sofa Refrain	Sofa chorus
+Orgelkeller	Organ cellar
+Hüpfkästchen	Hopscotch
+Lange Leitung	Slow to click
+Haltestelle Bass	Bass stop
+Abendsonne Fläche	Evening sun pad
+Abendsonne Rhythmus	Evening sun rhythm
+Abendsonne Refrain	Evening sun chorus
+Klavier im Flur	Piano in the hall
+Orgelstupser	Organ nudge
+Schrammelecke	Strum corner
+Perlenvorhang	Bead curtain
+Wippe	Seesaw
+Sonne weg	Sun’s gone
+Dachgarten Frage	Roof garden call
+Dachgarten Antwort	Roof garden reply
+Dachgarten Lied	Roof garden tune
+Limonade Frage	Lemonade call
+Limonade Antwort	Lemonade reply
+Fensterputzer	Window cleaner
+Sonnenaufgang	Sunrise
+Feierabend	Clocking off
+Filter auf!	Filter open!
+Rauschfahrt	Noise ride
+Sanfte Abfahrt	Gentle descent
+Sonnen-Aah	Sunny aah
+Ooh-Häppchen	Ooh nibbles
+Hey vom Balkon	Balcony hey
+Orgelstich	Organ stab
+Beckenschweif	Cymbal tail
+Teppichschlag	Carpet beater
+Korken raus	Cork pop
+Balkon leise	Balcony soft
+Balkon	Balcony
+Balkon voll	Balcony full
+Balkon Refrain	Balcony chorus
+Garagentür leise	Garage door soft
+Garagentür	Garage door
+Garagentür voll	Garage door full
+Mitternachtssnack	Midnight snack
+Grillzange	BBQ tongs
+Sonnenschirm	Parasol
+Handtrommelrunde	Hand drum circle
+Stufenklatscher	Stair claps
+Gießkanne	Watering can
+Stühle rücken	Scraping chairs
+Leiter hoch	Up the ladder
+Drei Klatscher	Three claps
+Zwei Takte Vorfreude	Two eager bars
+Wäscheleine	Washing line
+Kühltasche	Cool box
+Oktavensprung	Octave leap
+Langer Atem	Long breath
+Kontrabass im Garten	Garden double bass
+Blaue Stunde Takt	Blue hour pulse
+Blaue Stunde Refrain	Blue hour chorus
+Klavier hämmert	Piano hammers
+Geigen auf Durchzug	Violins in a draught
+Ukulele im Bad	Bathroom ukulele
+Tropfender Hahn	Dripping tap
+Nachbarskatze Frage	Next door’s cat asks
+Nachbarskatze Antwort	Next door’s cat replies
+Nachbarskatze Lied	Next door’s cat sings
+Trompete am Fenster	Trumpet at the window
+Klingelstreich	Knock and run
+Orgel pfeift mit	Whistling organ
+Letzter auf der Party	Last at the party
+Klavierstich	Piano stab
+Geigen rauf	Violins up
+Drei Trompeten	Three trumpets
+Klavier rückwärts	Piano reversed
+Klatschwolke	Clap cloud
+Ba-da-ba	Ba-da-ba
+Wah-Happen	Wah bites
+Meer hinterm Haus	Sea behind the house
+Platte zurück	Record rewind
+Windspiel	Wind chimes
+# Bausteine und Klänge: Drum and Bass
+Sprinter leise	Sprinter soft
+Sprinter	Sprinter
+Sprinter voll	Sprinter full
+Sprinter Refrain	Sprinter chorus
+Stolperkante leise	Trip hazard soft
+Stolperkante	Trip hazard
+Stolperkante voll	Trip hazard full
+Halbe Kraft	Half power
+Regenrinne	Rain gutter
+Rasselbande	Rattle gang
+Bongoflitzer	Bongo dash
+Holzwurm	Woodworm
+Schienenstoß	Clickety-clack
+Weite Kuhglocke	Distant cowbell
+Vollbremsung	Emergency stop
+Trommelfell	Eardrum
+Treppensturz	Stair tumble
+Anlauf zum Sprung	Run-up to the jump
+Bogenlampe	High lob
+Unterwelt ruhig	Netherworld calm
+Unterwelt treibend	Netherworld driving
+Unterwelt Refrain	Netherworld chorus
+Brummkreisel	Humming top
+Kontraständchen	Bass serenade
+Halt und los	Stop and go
+Ausrollen	Coasting
+Wolkenbahn Fläche	Cloud railway pad
+Wolkenbahn Rhythmus	Cloud railway rhythm
+Wolkenbahn Refrain	Cloud railway chorus
+Harfenregen	Harp rain
+Zugfenster	Train window
+Traumteppich	Dream carpet
+Kurzwelle	Short wave
+Streicherwelle	String wave
+Heimkommen	Coming home
+Regentram Frage	Rainy tram call
+Regentram Antwort	Rainy tram reply
+Regentram Refrain	Rainy tram chorus
+Glühwürmchen Frage	Firefly call
+Glühwürmchen Antwort	Firefly reply
+Pfützenspringer	Puddle jumper
+Nebelmorgen	Foggy morning
+Letzter Tropfen	Last drop
+Startbahn	Runway
+Heulboje	Wailing buoy
+Bremsspur	Tyre marks
+Knurrhahn	Gurnard
+Erdrutsch	Landslide
+Becken rückwärts	Cymbal reversed
+Doppellaser	Double laser
+Alarm im Keller	Cellar alarm
+Stolper-Hey	Stumbling hey
+Kleiner Amboss	Small anvil
+Kratzfuß	Foot scrape
+Gegenwind leise	Headwind soft
+Gegenwind	Headwind
+Gegenwind voll	Headwind full
+Gegenwind Refrain	Headwind chorus
+Halbmond leise	Half moon soft
+Halbmond	Half moon
+Halbmond voll	Half moon full
+Vier auf den Boden	Four to the floor
+Kieselsteine	Pebbles
+Dschungel im Topf	Jungle in a pot
+Laternenpfahl	Lamp post
+Tomgalopp	Tom gallop
+Handgepäck	Hand luggage
+Kurz stolpern	Quick stumble
+Beckenrand	Cymbal edge
+Doppelter Salto	Double somersault
+Stille mit Snare	Silence with snare
+Tiefflug	Low flying
+Gummistiefel	Wellies
+Bodennebel	Ground fog
+Quietscheente	Rubber duck
+Spaziergang im Regen	Walk in the rain
+Hochhausdach Fläche	Tower roof pad
+Hochhausdach Schlag	Tower roof hit
+Hochhausdach Refrain	Tower roof chorus
+Sanduhr	Hourglass
+Gitarre in Eile	Guitar in a hurry
+Glöckchen im Tunnel	Tunnel bells
+Papierflieger Frage	Paper plane call
+Papierflieger Antwort	Paper plane reply
+Papierflieger Lied	Paper plane tune
+Funkloch	No signal
+Schlafender Riese	Sleeping giant
+Kaugummi am Schuh	Gum on your shoe
+Wetterhahn	Weathervane
+Keller gähnt	Cellar yawns
+Trommel rückwärts	Drum reversed
+Chor hinterm Berg	Choir over the hill
+Klavier im Nebel	Piano in the fog
+Snare-Salve	Snare volley
+Wackelkontakt	Loose wire
+Düsenjäger	Jet fighter
+Tropfsteinhöhle	Dripstone cave
+Jaa aus dem Off	Offstage yeah
+Reißverschluss	Zip
+Strandläufer	Sandpiper
+Strandläufer mit Krach	Noisy sandpiper
+Priel im Galopp	Galloping creek
+Pommes geklaut	Stolen chips
+Schnabel klappert	Beak clatters
+Kutter kippt	Trawler tips
+Nebelhorn Schluckauf	Foghorn hiccups
+Quallentanz	Jellyfish jig
+Ganze Kombüse	Whole galley
+Taue los	Cast off
+Möwe im Mixer	Gull in the mix
+Drei gegen Sieben	Three against seven
+Alles rückwärts	All reversed
+Hafentreppe hoch	Up the quay steps
+Hafentreppe runter	Down the quay steps
+Doppelt so eilig	Twice the hurry
+Snare an Deck	Snare on deck
+Tritt an Deck	Kick on deck
+Becken an Deck	Cymbal on deck
+Snare tuschelt	Snare whispers
+Gezupft: Zehen nass	Plucked: toes wet
+Gezupft: Knie nass	Plucked: knees wet
+Gezupft: Bauch nass	Plucked: tummy wet
+Gezupft: Alles nass	Plucked: all wet
+Gestrichen: Ausguck	Bowed: lookout
+Gestrichen: Wind	Bowed: wind
+Gestrichen: Welle	Bowed: wave
+Gestrichen: Ufer	Bowed: shore
+Ruck am Tau in a	Rope tug in A minor
+Ruck am Tau in E	Rope tug in E
+Zittern im Wind	Shiver in the wind
+Kellertreppe brummt	Cellar stairs hum
+# Bausteine und Klänge: Trap
+Parkdeck leise	Car park soft
+Parkdeck	Car park
+Parkdeck voll	Car park full
+Parkdeck Refrain	Car park chorus
+Nachtlinie leise	Night line soft
+Nachtlinie	Night line
+Nachtlinie voll	Night line full
+Schluckauf	Hiccups
+Zappelhut	Fidgety hat
+Fingerschnips	Finger snap
+Holzfuchs	Wooden fox
+Dunkle Bongos	Dark bongos
+Kühlschrank	Fridge
+Glasmurmeln	Glass marbles
+Licht aus	Lights out
+Murmelbahn	Marble run
+Tomkeller	Tom cellar
+Aufzug nach oben	Lift going up
+Garagentor	Garage door
+Wummer ruhig	Rumbler calm
+Wummer treibend	Rumbler driving
+Wummer Refrain	Rumbler chorus
+Rutschpartie	Slippery ride
+Zeitlupe	Slow motion
+Klopfzeichen	Knocking code
+Akku leer	Battery flat
+Mondlicht Fläche	Moonlight pad
+Mondlicht Rhythmus	Moonlight rhythm
+Mondlicht Refrain	Moonlight chorus
+Zupfnacht	Night pluck
+Uhrturm	Clock tower
+Flackerlicht	Flicker light
+Kalte Finger	Cold fingers
+Nebelhorn	Foghorn
+Mond weg	Moon’s gone
+Eisblume Frage	Ice flower call
+Eisblume Antwort	Ice flower reply
+Eisblume Refrain	Ice flower chorus
+Straßenkatze Frage	Alley cat asks
+Straßenkatze Antwort	Alley cat replies
+Dominosteine	Dominoes
+Letzte Laterne	Last lantern
+Schlüsselbund	Bunch of keys
+Nebel steigt	Fog rising
+Bassrutscher	Bass slide
+Großer Auftritt	Grand entrance
+Hey von allen	Hey from all
+Flackerstimme	Flicker voice
+Dunkle Glocke	Dark bell
+Zwick-Zwack	Snip-snap
+Tiefes Horn	Deep horn
+Kapuzenwind	Hoodie wind
+Fahrstuhl runter	Lift going down
+Kiosk leise	Kiosk soft
+Kiosk	Kiosk
+Kiosk voll	Kiosk full
+Kiosk Refrain	Kiosk chorus
+Hinterhalt leise	Ambush soft
+Hinterhalt	Ambush
+Hinterhalt voll	Ambush full
+Doppelte Portion	Double helping
+Münzwurf	Coin toss
+Schatten klatscht	Shadow claps
+Tiefe Tonne	Deep barrel
+Fallender Groschen	Penny drops
+Glocke aus Blech	Tin bell
+Drei Türen zu	Three slams
+Rolle vorwärts	Forward roll
+Taschenlampe leer	Torch runs out
+Glas und Donner	Glass and thunder
+Nachbars Anlage	Neighbour’s stereo
+Sirup	Treacle
+Kellertreppe	Cellar stairs
+Dreimal kurz	Three dots
+Grummeln im Bauch	Rumbling tummy
+Rabenflug Fläche	Raven flight pad
+Rabenflug Zupfen	Raven flight pluck
+Rabenflug Refrain	Raven flight chorus
+Cembalo im Nebel	Foggy harpsichord
+Tiefe Streicher	Low strings
+Glocken auf Abstand	Bells at a distance
+Schneefuchs Frage	Arctic fox call
+Schneefuchs Antwort	Arctic fox reply
+Schneefuchs Refrain	Arctic fox chorus
+Klavier bei Nacht	Piano at night
+Drei Blinzler	Three blinks
+Taschendieb	Pickpocket
+Pfeifen im Dunkeln	Whistling in the dark
+Bass steigt aus	Bass gets out
+Bass rückwärts	Bass reversed
+Spieldose kippt	Music box tips
+Chor im Treppenhaus	Stairwell choir
+Hi-Hat-Spirale	Hi-hat spiral
+Sirene weit weg	Far-off siren
+Geisterbahn-Orgel	Ghost train organ
+Flötenfahne	Flute trail
+Schlüssel fallen	Keys dropped
+Schwere Tür	Heavy door
+# Bausteine und Klänge: Lofi
+Fensterbank leise	Window sill soft
+Fensterbank	Window sill
+Fensterbank voll	Window sill full
+Fensterbank Refrain	Window sill chorus
+Pantoffel leise	Slippers soft
+Pantoffel	Slippers
+Pantoffel voll	Slippers full
+Verschlafen	Overslept
+Regentropfen	Raindrops
+Teelöffel	Teaspoon
+Reisdose	Tin of rice
+Bongo unterm Tisch	Bongo under the table
+Streichholz	Matchstick
+Dielenknarzen	Creaky floor
+Umblättern	Page turn
+Stolperschritt	Stumble step
+Kissenschlacht	Pillow fight
+Augen zu	Eyes shut
+Buch zu	Book shut
+Kakao ruhig	Cocoa calm
+Kakao treibend	Cocoa driving
+Kakao Refrain	Cocoa chorus
+Kater auf Samt	Tomcat on velvet
+Kontrabrumm	Double hum
+Fauler Sonntag	Idle Sunday
+Decke drüber	Blanket over
+Plüschsofa Fläche	Plush sofa pad
+Plüschsofa Rhythmus	Plush sofa rhythm
+Plüschsofa Refrain	Plush sofa chorus
+Zerlesenes Buch	Well-thumbed book
+Wohnzimmerjazz	Living room jazz
+Kerzenwachs	Candle wax
+Schallplatte	Old record
+Hängematte	Hammock
+Gute Nacht	Good night
+Papierboot Frage	Paper boat call
+Papierboot Antwort	Paper boat reply
+Papierboot Refrain	Paper boat chorus
+Schneekugel Frage	Snow globe call
+Schneekugel Antwort	Snow globe reply
+Tagtraum	Daydream
+Regenpause	Rain break
+Welt auf leise	World on mute
+Plattenknistern	Vinyl crackle
+Regen am Fenster	Rain on the Window
+Band ab	Tape rolling
+Band steht	Tape stops
+Nadel aufsetzen	Needle down
+Müdes Ooh	Tired ooh
+Seite umblättern	Turning a page
+Schiefe Spieluhr	Wonky music box
+Langsamer Kratzer	Slow scratch
+Teekessel atmet	Kettle breathes
+Kissenschlag	Pillow thump
+Teppichkante leise	Carpet edge soft
+Teppichkante	Carpet edge
+Teppichkante voll	Carpet edge full
+Teppichkante Refrain	Carpet edge chorus
+Dachluke leise	Skylight soft
+Dachluke	Skylight
+Dachluke voll	Skylight full
+Herzklopfen	Heartbeat
+Büroklammer	Paper clip
+Besen in der Ecke	Broom in the corner
+Leises Tamburin	Quiet tambourine
+Congas auf Socken	Congas in socks
+Erbsen im Glas	Peas in a jar
+Nochmal eingenickt	Nodded off again
+Besenrunde	Sweep round
+Drei Stufen runter	Three steps down
+Plattenpause	Record break
+Müder Dackel	Dozy dachshund
+Honigglas	Honey jar
+Hausschuh-Funk	Slipper funk
+Spaziergang zum Bäcker	Walk to the baker’s
+Halb wach	Half awake
+Samstag Fläche	Saturday pad
+Samstag Zupfen	Saturday pluck
+Samstag Refrain	Saturday chorus
+Harfe im Hausflur	Harp in the hallway
+Orgel auf Zehen	Tiptoe organ
+Klavier mit Kaugummi	Chewing-gum piano
+Bäckerduft Frage	Bakery smell call
+Bäckerduft Antwort	Bakery smell reply
+Bäckerduft Refrain	Bakery smell chorus
+Milchschaum	Milk froth
+Gitarre am Fluss	Riverside guitar
+Langsamer Aufzug	Slow lift
+Kopf auf der Bank	Head on the desk
+Löffel in der Tasse	Spoon in the cup
+Bleistift kritzelt	Pencil scribble
+Kassette klackt	Cassette clack
+Kater schnurrt	Tomcat purrs
+Akkord mit Eselsohr	Dog-eared chord
+Pfeifen beim Abwasch	Washing-up whistle
+Küchenuhr	Wall clock
+Großes Gähnen	Big yawn
+Gestern rückwärts	Last night reversed
+Zwei Flageoletts	Two harmonics
+# Bausteine und Klänge: Synthwave
+Küstenstraße leise	Coast road soft
+Küstenstraße	Coast road
+Küstenstraße voll	Coast road full
+Küstenstr. Refrain	Coast road chorus
+Neonregen leise	Neon rain soft
+Neonregen	Neon rain
+Neonregen voll	Neon rain full
+Verfolgungsjagd	Car chase
+Zahnräder	Cogwheels
+Tamburin im Wind	Windy tambourine
+Tomtelefon	Tom phone
+Neonklatscher	Neon claps
+Kuhglockengeist	Cowbell ghost
+Blinkersignal	Indicator
+Große Tomtreppe	Big tom stairs
+Neonblitz	Neon flash
+Zündschlüssel	Ignition key
+Auffahrt	Slip road
+Motor aus	Engine off
+Motor ruhig	Engine calm
+Motor treibend	Engine driving
+Motor Refrain	Engine chorus
+Rücklicht	Tail light
+Mitternachtsrunde	Midnight lap
+Kassettendeck	Cassette deck
+Garage Bass	Garage bass
+Horizont Fläche	Horizon pad
+Horizont Rhythmus	Horizon rhythm
+Horizont Refrain	Horizon chorus
+Lichterkette	Fairy lights
+Sternenradio	Star radio
+Glasfassade	Glass front
+Chor am Strand	Beach choir
+Leitplanke	Guard rail
+Horizont Ende	Horizon end
+Fernlicht Frage	Full beam call
+Fernlicht Antwort	Full beam reply
+Fernlicht Refrain	Full beam chorus
+Münztelefon Frage	Payphone call
+Münztelefon Antwort	Payphone reply
+Rückspiegel	Rear mirror
+Nachthimmel	Night sky
+Abspann	End credits
+Ausfahrt	Turn-off
+Langer Laser	Long laser
+Hallenschlag	Hall hit
+Neon-Schlag	Neon hit
+Neonsurren	Neon hum
+Glasschweif	Glass trail
+Akkord rückwärts	Chord reversed
+Aah im Tunnel	Tunnel aah
+Vorbeigebraust	Whizzed past
+Sternenstaub	Stardust
+Tunnelblick leise	Tunnel vision soft
+Tunnelblick	Tunnel vision
+Tunnelblick voll	Tunnel vision full
+Tunnelblick Refrain	Tunnel vision chorus
+Parkhaus leise	Car park soft
+Parkhaus	Car park
+Parkhaus voll	Car park full
+Ampel springt um	Lights change
+Kassettenklappern	Cassette clatter
+Ferne Trommeln	Distant drums
+Funkelbecken	Sparkle cymbal
+Stadtautobahn	City motorway
+Doppelklatscher	Double claps
+Tom-Pingpong	Tom tennis
+Gegen die Wand	Into the wall
+Schranke geht auf	Barrier lifts
+Stille auf der Spur	Silence in lane one
+Tempomat	Cruising
+Standstreifen	Hard shoulder
+Schlagloch	Pothole
+Beifahrer	Passenger
+Kurve in Zeitlupe	Slow-motion bend
+Wolkenkratzer Fläche	Skyscraper pad
+Wolkenkratzer Takt	Skyscraper pulse
+Wolkenkratzer Refrain	Skyscraper chorus
+Rasterfahrt	Grid ride
+Klavier im Autoradio	Car radio piano
+Streicher auf Zack	Snappy strings
+Leuchtschrift Frage	Neon sign call
+Leuchtschrift Antwort	Neon sign reply
+Leuchtschrift Refrain	Neon sign chorus
+Letzte Ausfahrt	Last exit
+Pixelregen	Pixel rain
+Gitarre am Horizont	Guitar on the horizon
+Zwei Worte zum Mond	Two words to the moon
+Tom-Wasserfall	Tom waterfall
+Sterne zählen	Star count
+Motor springt an	Engine starts
+Neon-Fanfare	Neon fanfare
+Snare rückwärts	Snare reversed
+Roboter summt	Robot hums
+Vorspulen	Fast forward
+Donner überm Meer	Thunder at sea
+Gitarrenheuler	Guitar howler
+# Bausteine und Klänge: Rock
+Garagentakt	Garage beat
+Bassdrum und Mut	Kick and courage
+Geradeaus	Straight on
+Mit Geisternoten	With ghost notes
+Trommelwald	Drum forest
+Großer Refrain	Big chorus
+Wilder Keller	Wild cellar
+Kuhglocke ohne Kuh	Cowbell, no cow
+Hände aus den Taschen	Hands out of pockets
+Stöckchen holen	Fetch the stick
+Einmal drum herum	Once round the drums
+Anlauf nehmen	Take a run-up
+Treppe gefallen	Fell downstairs
+Stecker raus	Plug out
+Achtel, was sonst	Eighths, what else
+Locker bleiben	Stay loose
+Treppenhaus	Stairwell
+Brummbär	Grumbly bear
+Mehr Pause als Bass	More rest than bass
+Große Wellen	Big waves
+Angeber am Bass	Show-off on bass
+Dicke Quinten	Fat fifths
+Handballen	Palm mute
+Einmal und Schluss	Once and done
+Zupfen im Regen	Picking in rain
+Synkopenbrett	Syncopated slab
+Kurz mal hängen	Hang on a bit
+Orgel im Nebel	Foggy organ
+Klavier hat Hunger	Hungry piano
+Lagerfeuer eskaliert	Campfire escalates
+Riff mit Stiefeln	Riff in boots
+Hallo Keller?	Hello cellar?
+Keller sagt nein	Cellar says no
+Herz auf elf	Heart up to 11
+Herz auf zwölf	Heart up to 12
+Alle grölen mit	Everyone bellows
+Tastenfeger	Key sweeper
+Staubige Straße	Dusty road
+Flinke Finger	Nimble fingers
+Pfeif drauf	Just whistle
+Verstärker pfeift	Whistling amp
+Kraftakkord	Power chord
+Saitenrutscher	String slide
+Hand drauf	Hand on the strings
+Volle Turnhalle	Full gym
+Hey aus der Kurve	Hey from the stands
+Jaulhebel	Whammy bar
+Kabel rein	Cable in
+Bühnenboden	Stage floor
+Besen im Proberaum	Rehearsal brushes
+Fahrt zum Baggersee	Trip to the lake
+Zappelbude	Fidget shack
+Rempeln erlaubt	Shoving allowed
+Glocke am Gurt	Bell on a strap
+Schwerer Schrank	Heavy wardrobe
+Ein Bein im Graben	One leg in the ditch
+Alles auf Anschlag	Everything flat out
+Rassel an, Kopf aus	Shaker on, brain off
+Holzkiste mit Gefühl	Crate with feelings
+Blech am Rand	Tin on the rim
+Rums mit Pause	Bang with a gap
+Rolltreppe defekt	Broken escalator
+Zwei Hände, ein Tom	Two hands, one tom
+Zwei Takte Eskalation	Two bars of mayhem
+Letzter Versuch	Last try
+Oben, unten, oben	Up, down, up
+Punkt, Punkt, Komma	Dot, dot, comma
+Bass drückt sich	Bass bunks off
+Sechzehntel-Säge	Sixteenth saw
+Wandert durchs Haus	Wanders the house
+Ein Ton, viel Meinung	One note, strong views
+Quinten im Galopp	Galloping fifths
+Erst mal ausklingen	Let it ring first
+Hammerorgel	Hammer organ
+Lagerfeuer im Mai	Campfire in May
+Geigen mit Lederjacke	Leather jacket violins
+Vorhang aus Strom	Electric curtain
+Aufstehen, bitte	Please rise
+Wer war das?	Who was that?
+Ich nicht	Not me
+Laut nach Hause	Home, loudly
+Leise zurück	Back, quietly
+Säge im Takt	Saw in time
+Ohohoh im Regen	Rainy oh-oh-oh
+Akkord taucht ab	Chord dives
+Stöcke zählen ein	Sticks count in
+Gitarre mit Mund	Talking guitar
+Becken abgewürgt	Choked cymbal
+Tomgewitter	Tom storm
+Oh aus der Menge	Oh from the crowd
+Alles auf einmal	All at once
+Gitarrenregen	Guitar rain
+# Bausteine und Klänge: Funk
+Nackter Backbeat	Bare backbeat
+Einer nach dem andern	One after another
+Halbe Hose	Half mast
+Geisterstunde	Witching hour
+Socken auf Parkett	Socks on parquet
+Schwitzige Disco	Sweaty disco
+Stromkasten	Fuse box
+Ganze Kapelle	Whole band
+Conga-Klatsch	Conga gossip
+Glocke mit Meinung	Opinionated bell
+Schüttelfrost	The shivers
+Tamburin-Tante	Tambourine aunt
+Bongo auf Abwegen	Bongo gone astray
+Knochenbrecher	Bone breaker
+Snare hat das Wort	Snare has the floor
+Tom sagt auch was	Tom speaks up too
+Punkt, aus, Eins	Full stop, then one
+Auf die Eins	On the one
+Fauler Freitag	Lazy Friday
+Daumenkino	Thumb flick
+Kleine Schritte	Small steps
+Gummiband	Rubber band
+Fast schon ein Solo	Almost a solo
+Kratzgitarre	Scratch guitar
+Nur auf zwei und vier	Only on two and four
+Cembalo kann auch	Harpsichord can too
+Samtsessel	Velvet chair
+Bläser um die Ecke	Horns next door
+Orgel hat Schluckauf	Organ has hiccups
+Hörner halten durch	Horns hold on
+Blubberleitung	Bubbling pipe
+Klavier im Türrahmen	Piano in the doorway
+Alle auf die Eins	All on the one
+Großes Maul	Big mouth
+Kleinlaut	Small voice
+Trompete hat Vorfahrt	Trumpet has priority
+Zappelphilipp	Fidgety Phil
+Orgel lästert	Organ gossips
+Ganz in Samt	All in velvet
+Flöte auf Socken	Flute in socks
+Dreckige Saiten	Dirty strings
+Kühlschrankfunk	Fridge funk
+Zugabe, Zugabe	Encore, encore
+Wacka-Wacka	Wacka-Wacka
+Kurzer Kratzer	Short scratch
+Kratzbürste	Wire brush
+Hey, Nachbar!	Hey, neighbour!
+Kurzes Uh	Short ooh
+Orgelrutscher	Organ slide
+Bläserstoß	Horn stab
+Bläser stolpern	Horns stumble
+Schnipsen im Flur	Hallway snaps
+Glitzerfall	Glitter fall
+Treppe runter	Downstairs
+Schleicht um den Block	Prowls round the block
+Pfanne heiß	Hot pan
+Links weiß nichts	Left hand clueless
+Halbzeit im Plüsch	Plush half-time
+Umzug durchs Dorf	Village parade
+Disco mit Staubsauger	Disco with vacuum
+Eins, dann Chaos	One, then chaos
+Volles Blech	Full cymbals
+Klanghölzer im Flur	Claves in the hall
+Trommel mit Bauchweh	Drum with tummy ache
+Klatschen, aber lässig	Clapping, but cool
+Sieben Streiche	Seven pranks
+Zwei zanken sich	Two of them bicker
+Hände fliegen tief	Low-flying hands
+Erst nix, dann alles	Nothing, then lots
+Kaugummi unterm Schuh	Gum under your shoe
+Bass guckt um die Ecke	Peekaboo bass
+Sechzehn kleine Bässe	Sixteen tiny basses
+Oktaven im Aufzug	Octaves in the lift
+Langer Spaziergang	Long walk
+Wah macht die Tür auf	Wah opens the door
+E-Piano mit Hut	E-piano in a hat
+Blech im Stakkato	Staccato brass
+Orgel auf dem Teppich	Organ on the carpet
+Eine Saite reicht	One string will do
+Klavier in Lackschuhen	Piano in shiny shoes
+Streicher auf Rollen	Strings on wheels
+Hast du mal Kleingeld?	Got any change?
+Nee, nur Kekse	Only biscuits
+Drei Bläser, ein Hut	Three horns, one hat
+Bass will singen	Bass wants to sing
+Vibrafon-Verdacht	Suspected vibraphone
+Bä-dap vom Blech	Brass ba-dap
+Bläser schrauben hoch	Horns spiral up
+Daumen auf Saite	Thumb on string
+Plattenteller stoppt	Turntable stops
+Au! Auf Zehen	Ow! My toes
+Doo-ba-dap	Doo-ba-dap
+Kaugummi-Synth	Bubblegum synth
+Wah fällt um	Wah falls over
+Bläser rückwärts	Horns reversed
+Samtakkord	Velvet chord
+Kratzer im Dreieck	Triangle scratch
+# Bausteine und Klänge: Reggae
+Ein Tropfen	One drop
+Halb so eilig	Half the hurry
+Sonnendeck	Sun deck
+Treppensteiger	Stair climber
+Dub im Keller	Cellar dub
+Große Sonne	Big sun
+Skafuß	Ska foot
+Ska mit Rückenwind	Ska with a tailwind
+Herzklopftrommel	Heartbeat drum
+Rassel im Halbschlaf	Half-asleep shaker
+Zwei Glocken, ein Weg	Two bells, one way
+Bongos am Strand	Bongos on the beach
+Ska-Tamburin	Ska tambourine
+Timbales mit Rabatz	Rowdy timbales
+Kurz gestolpert	Brief stumble
+Tomate rollt weg	Runaway tomato
+Ska-Schluckauf	Ska hiccups
+Füße in den Sand	Feet in the sand
+Tiefenentspannt	Deeply relaxed
+Lässt die Eins weg	Skips beat one
+Untergeschoss	Lower floor
+Füße hoch	Feet up
+Barfuß treppab	Barefoot descent
+Ska-Spaziergang	Ska stroll
+Springt übers Handtuch	Hops over the towel
+Schrammel auf und	Strum on the and
+Klavier auf und	Piano on the and
+Blubberorgel	Bubble organ
+Orgel in der Sonne	Organ in the sun
+Ska-Schrammel	Ska strum
+Bläser im Chor	Horns in chorus
+Ukulele im Liegestuhl	Deckchair ukulele
+Blech aus der Tonne	Steel from a barrel
+Sonne weg, Licht aus	Sun gone, lights out
+Post vom Strand	Beach postcard
+Rückantwort	Reply card
+Bläser mit Hut	Horns in hats
+Sax geht nebenher	Sax tags along
+Ska-Fanfare	Ska fanfare
+Krabbe hat Feierabend	Crab clocks off
+Alle im Wasser	Everyone’s in
+Dub-Sirene	Dub siren
+Sirene tiefergelegt	Lowered siren
+Akkord mit Echo	Chord with echo
+Federhall-Tritt	Spring reverb kick
+Boxenwand	Speaker wall
+Hey über den Hof	Hey across the yard
+Gischt mit Echo	Spray with echo
+Laser am Strand	Beach laser
+Lufthorn	Air horn
+Nochmal von vorn	From the top
+Flut kommt	Rising tide
+Auf Zehenspitzen	On tiptoe
+Läuft doch	Ticking over
+Drei, drei, zwei	Three, three, two
+Trommeln am Feuer	Fireside drums
+Dub mit Löchern	Dub with holes
+Moped am Strandweg	Moped by the beach
+Skaschuhe	Ska shoes
+Hochsaison	High season
+Bambus im Wind	Windy bamboo
+Reibe an der Düne	Grater in the dunes
+Kuhglocke im Echo	Echoing cowbell
+Timbales nebenbei	Timbales, by the way
+Eimer kippt um	Bucket tips over
+Leise raus	Slip out
+Schnarre sagt Moin	Snare says Moin
+Pauke ohne Eile	Unhurried timpani
+Geht nur im Kreis	Just going round
+Eins, zwei, weg	One, two, gone
+Schwerer als Sand	Heavier than sand
+Bass hat Rückenwind	Bass with a tailwind
+Drei Takte Geduld	Three patient bars
+Morgens am Steg	Morning jetty
+Zweimal schrammeln	Strum it twice
+Orgel mit Echo	Organ with echo
+Zupfen im Sand	Plucking in sand
+Himmel über Juist	Sky over Juist
+Marimba macht Pause	Marimba on a break
+Klavier am Nachmittag	Afternoon piano
+Banjo auf Abwegen	Banjo gone astray
+Wo ist mein Handtuch?	Where’s my towel?
+Da, wo du sitzt	Under you
+Sonne bis zehn	Sun till ten
+Mundstück und Meer	Mouthpiece and sea
+Gitarre blinzelt	Guitar squints
+Skatepark-Bläser	Skatepark horns
+Zoooom im Keller	Cellar zoooom
+Rimshot verläuft sich	Rimshot gets lost
+Bläser mit Fernweh	Wistful horns
+Band spult vor	Tape winds on
+Blubb und weg	Blub and gone
+Joo aus der Box	Speaker says yo
+Orgel fällt tief	Organ falls far
+Schuss im Nebel	Shot in the fog
+Echo rückwärts	Echo reversed
+Melodika-Seufzer	Melodica sigh
+# Bausteine und Klänge: Latin
+Hüfte warm	Warm hips
+Salsa im Flur	Hallway salsa
+Bossa auf dem Balkon	Balcony bossa
+Samba im Bus	Samba on a bus
+Dicke Hose tanzt	Big trousers dance
+Cha und noch mal Cha	Cha and more cha
+Cumbia ums Eck	Corner cumbia
+Ganz große Fiesta	Very big fiesta
+Clave, bitte	Clave, please
+Conga mit Bauch	Conga with a belly
+Bongo plappert	Chatty bongo
+Kratzgurke	Scrapy gourd
+Agogo macht Agogo	Agogo goes agogo
+Timbales drehen durch	Timbales go wild
+Einmal auf den Tisch	Bang on the table
+Conga-Wasserfall	Conga waterfall
+Pfeffer in die Suppe	Pepper in the soup
+Hut in die Luft	Hats in the air
+Bossa-Bauch	Bossa belly
+Kommt zu früh	Arrives early
+Drei Schritte vor	Three steps forward
+Dicker Mond	Fat moon
+Cumbia-Schaukel	Cumbia swing
+Tanzt auf Achteln	Dances on eighths
+Kleiner Umweg	Small detour
+Klavier hat Hummeln	Fidgety piano
+Montuno für Mutige	Montuno for the bold
+Bossa-Finger	Bossa fingers
+Schrammel mit Sonne	Sunny strum
+Warme Abendluft	Warm evening air
+Blech auf Zuruf	Brass on call
+Ziehharmonika flirtet	Flirty accordion
+Holz tanzt Cumbia	Wood does the cumbia
+Fertig mit Tanzen	Done dancing
+Kommst du tanzen?	Coming to dance?
+Na gut, ein Lied	Fine, one song
+Trompete vom Balkon	Balcony trumpet
+Zweiter Balkon	Second balcony
+Flöte hat Fieber	Feverish flute
+Heimlich im Hof	Courtyard secret
+Saxophon bleibt noch	Sax stays on
+Holzkopf mit Rhythmus	Blockhead with rhythm
+Alle rufen Hey	All shout hey
+Trillerpfeife	Whistle
+Hey auf dem Platz	Hey in the square
+Ei-ei-ei	Ay-ay-ay
+Schellenlauf	Jingle run
+Regenmacher	Rain stick
+Klimperkette	Jingly chain
+Trommelanlauf	Drum run-up
+Ratschgurke	Rasping gourd
+Bläserruf	Horn call
+Papagei	Parrot
+Quietschtrommel	Squeaky drum
+Barfuß auf Fliesen	Barefoot on tiles
+Drei plus drei zwei	Three plus three two
+Songo, so ungefähr	Songo, more or less
+Merengue im Flur	Hallway merengue
+Sambareihe im Hof	Courtyard samba line
+Limettenhaus	Lime house
+Rumba nach dem Essen	Rumba after dinner
+Straße gesperrt	Road closed
+Kürbis aus der Küche	Kitchen gourd
+Tumbao mit Tuba-Bauch	Tuba-bellied tumbao
+Glocke und Gegenrede	Bell and backchat
+Rasselchor	Shaker choir
+Bongos auf Kaffee	Bongos on coffee
+Schulterwurf	Shoulder throw
+Kiste, Kiste, Glocke	Box, box, bell
+Samba-Vollbremsung	Samba, then brakes
+Tumbao mit Pause	Tumbao with a rest
+Bass im Leinenhemd	Bass in a linen shirt
+Zwei Füße, ein Bass	Two feet, one bass
+Rollt übers Pflaster	Rolls over cobbles
+Fährt Schlangenlinien	Weaves along
+Siesta	Siesta
+Klavier im Kreisel	Roundabout piano
+Nylon und Mückenspray	Nylon and bug spray
+Bläser haben Hunger	Hungry horns
+Geigen in Hängematten	Violins in hammocks
+Ukulele klaut Limetten	Ukulele steals limes
+Tonne am Hafen	Harbour barrel
+E-Piano um Mitternacht	Midnight e-piano
+Schuhe aus, los!	Shoes off, go!
+Schuhe an, nein	Shoes on, no
+Der ganze Block singt	The whole block sings
+Akkordeon ohne Eile	Unhurried accordion
+Mango auf der Mauer	Mango on the wall
+Flirt mit zwei Saiten	Two-string flirt
+Ay von nebenan	Next-door ay
+Bläserdach fällt	Horn roof falls
+Timbales-Salve	Timbale volley
+Klavier rutscht aus	Piano slips
+Kiste mit Muscheln	Box of shells
+Laa auf der Treppe	Laa on the stairs
+Gitarre wirbelt	Guitar whirls
+Congas rückwärts	Congas reversed
+Limo zischt	Fizzy pop
+Bass rutscht rein	Bass slides in
+# Bausteine und Klänge: Shanty-Rave
+Ebbe im Club	Low tide club
+Dieselmotor	Diesel engine
+Decksplanken	Deck planks
+Windstärke neun	Force nine
+Kaffee an Land	Coffee ashore
+Polka mit Blaulicht	Blue-light polka
+Deichbruch	Storm surge
+Holzbein	Wooden leg
+Schiffsglocke	Ship’s bell
+Löffel aus der Kombüse	Galley spoons
+Möwe hat Meinung	Opinionated gull
+Kettenrasseln	Rattling chains
+Welle kommt	Wave incoming
+Kiste über Bord	Crate overboard
+Alle an die Reling	All hands to the rail
+Motor stottert	Engine splutters
+Leinen fest	Moored
+Offbeat an Bord	Offbeat on board
+Schiffsschraube	Propeller
+Tuba tanzt mit	Tuba joins in
+Tiefgang	Deep keel
+Seemannsgang	Sailor’s gait
+Oktavhopser	Octave hops
+Schwerer Seegang	Heavy seas
+Quetsche auf Strom	Electric squeezebox
+Blitzlicht	Strobe light
+Horizont	Horizon
+Schunkeln für Profis	Pro-level swaying
+Banjo im Laufrad	Hamster wheel banjo
+Dauerton mit Karo	Drone in tartan
+Maultrommelmotor	Jaw harp engine
+Kutter liegt fest	Trawler at rest
+Käpt'n ruft	Captain calls
+Mannschaft mault	Crew grumbles
+Hoch die Brause	Raise the fizz
+Leuchtturm dreht durch	Lighthouse goes mad
+Reel im Fischladen	Fish shop reel
+Möwe klaut Pommes	Gull steals chips
+Dudelsack will auch	Bagpipes want in
+Sonnenaufgang an Deck	Sunrise on deck
+Alle Segel hoch	All sails up
+Mann über Bord	Man overboard
+Dampfpfeife	Steam whistle
+Hey-Ho der Mannschaft	Crew hey-ho
+Hey mit Schluckauf	Hiccupping hey
+Ankerkette	Anchor chain
+Kanonenschlag	Cannon shot
+Doppelt geglast	Two bells
+Wellenbrecher	Breakwater
+Quetschstich	Squeeze stab
+Welle rückwärts	Wave reversed
+Niedrigwasser	Low water
+Volle Fahrt voraus	Full steam ahead
+Schunkelmaschine	Sway machine
+Stampft übers Deck	Stomps the deck
+Hafenbecken-Breakbeat	Harbour breakbeat
+Trance bis Helgoland	Trance to Heligoland
+Halbe Kraft, viel Bug	Half power, all bow
+Orkan mit Ansage	Hurricane forecast
+Taue am Mast	Mast ropes
+Eimer auf Reisen	Bucket on tour
+Alle Mann klatschen	All hands clap
+Triangel in Seenot	Triangle in distress
+Fässer rollen	Barrels roll
+Zwei Takte Anlauf	Two-bar run-up
+Mast bricht ab	Mast snaps
+Kurze Flaute	Brief lull
+Rollender Diesel	Rolling diesel
+Drei Wellen, ein Tal	Three waves, one dip
+Kontrabass seekrank	Seasick double bass
+Anker hält, Bass nicht	Anchor yes, bass no
+Marsch auf der Mole	Pier march
+Grund in Sicht	Seabed in sight
+Trance im Hafen	Harbour trance
+Akkordeon pumpt	Pumping accordion
+Gitarre an der Pier	Guitar on the pier
+Orgel aus der Koje	Organ from the bunk
+Bugwelle aus Strom	Electric bow wave
+Klavier im Schwimmring	Piano in a rubber ring
+Zupfnetz	Pluck net
+Wer steuert hier?	Who’s steering?
+Der Hund	The dog
+Nordwind im Haar	Northerly hairdo
+Strobo im Motorraum	Engine room strobe
+Pfiff mit Kapuze	Hooded whistle
+Fiedel hat Oberwasser	Fiddle riding high
+Typhon im Takt	Horn in time
+Akkordeon rückwärts	Accordion reversed
+Taucherglocke	Diving bell
+Rave-Orgelstich	Rave organ stab
+Hoo-ruck!	Heave-ho!
+Segel knallt	Sail cracks
+Funkspruch	Radio call
+Bass geht unter	Bass goes under
+# Bausteine und Klänge: Winter
+Erster Schnee	First snow
+Dicke Socken	Thick socks
+Kutschfahrt	Carriage ride
+Schneeflockenfunk	Snowflake funk
+Zinnsoldaten	Tin soldiers
+Eisdisco	Ice disco
+Kaminfeuer	Log fire
+Lichterfest	Lantern fair
+Schellen am Schal	Bells on a scarf
+Eiszapfen tropft	Dripping icicle
+Pferd auf Eis	Horse on ice
+Schnee knirscht	Crunchy snow
+Fäustlinge klatschen	Clapping mittens
+Schnee vom Dach	Snow off the roof
+Pauken im Schnee	Timpani in snow
+Schellen rennen los	Runaway bells
+Ausgerutscht	Slipped
+Licht aus, gute Nacht	Lights out, good night
+Bär im Winterschlaf	Hibernating bear
+Fellstiefel	Furry boots
+Kontrabass im Schal	Bass in a scarf
+Schlitten bergab	Sledge downhill
+Tuba friert	Chilly tuba
+Eisscholle	Ice floe
+Eisdisco-Bass	Ice disco bass
+Schneedecke	Snow blanket
+Kakao mit Sahne	Cocoa with cream
+Eiskristalle	Ice crystals
+Zupfen mit Handschuh	Plucking in gloves
+Kerzenschein	Candlelight
+Harfe taut auf	Harp thaws out
+Klavier am Fenster	Piano by the window
+Aufziehschlitten	Wind-up sledge
+Letzter Glockenschlag	Last chime
+Wer hat Kekse?	Any biscuits?
+Keiner gibt es zu	Nobody admits it
+Sterne von nebenan	Next door’s stars
+Spieluhr friert ein	Frozen music box
+Flöte mit Mütze	Flute in a hat
+Schneeballschlacht	Snowball fight
+Turmbläser	Tower brass
+Fingerabdruck auf Eis	Fingerprint on ice
+Mond mit Schal	Moon in a scarf
+Schlittenglocken	Sleigh bells
+Schneegestöber	Snow flurry
+Glitzerschweif	Glitter trail
+Eiszapfen klirren	Clinking icicles
+Glocke im Tal	Valley bell
+Aah im Schnee	Aah in the snow
+Stiefel im Schnee	Boots in the snow
+Der See singt	The lake sings
+Frost zieht auf	Frost sets in
+Dachlawine	Roof slide
+Kaminknistern	Fire crackle
+Schnee auf Zehen	Snow on tiptoe
+Zuckerstange	Candy cane
+Eislaufbahn um acht	Ice rink at eight
+Winterjacke mit Bass	Winter coat with bass
+Nussknacker-Motor	Nutcracker engine
+Tanz ums Fass	Barrel dance
+Halbschlaf mit Mütze	Dozing in a hat
+Rodelbahn offen	Sledge run open
+Kleine Triangel	Little triangle
+Trommler im Schal	Drummer in a scarf
+Holz vor der Hütte	Logs by the hut
+Schellen im Offbeat	Offbeat bells
+Rodel gegen Baum	Sledge meets tree
+Schneekugel wackelt	Wobbly snow globe
+Drei Stufen, ein Bein	Three steps, one leg
+Pferd biegt ab	Horse turns off
+Pfoten im Pulverschnee	Paws in powder snow
+Bass trägt Fäustlinge	Bass in mittens
+Glühend heißer Tee	Scalding tea
+Stapft durch den Wald	Trudges the woods
+Kufen ziehen Linien	Blades draw lines
+Unter dem Eis	Under the ice
+Glocken über Dächern	Bells over rooftops
+Gitarre am Ofen	Fireside guitar
+Kinderklavier im Flur	Toy piano in the hall
+Nordlicht	Aurora
+Streicher trippeln	Tiptoe strings
+Hüttenorgel	Cabin organ
+E-Piano mit Zimt	Cinnamon e-piano
+Ist der See schon zu?	Lake frozen yet?
+Fast, sagt der Bagger	Nearly, says digger
+Alle auf den Hügel	All up the hill
+Harfe zählt Flocken	Harp counts flakes
+Saxophon im Schneefall	Saxophone in the snow
+Frostige Finger	Frosty fingers
+Schneeball trifft	Snowball hit
+Spieldose läuft aus	Music box runs down
+Uuh um die Ecke	Corner ooh
+Glitzer rückwärts	Glitter reversed
+Schlittschuh bremst	Ice skate brakes
+Pauke rollt an	Timpani rolls in
+Turmuhr hat Zeit	Unhurried clock
+Teelöffel im Kakao	Teaspoon in cocoa
+Streicher zittern	Shivering strings
+Eis bricht, keiner da	Ice cracks, nobody in
+# Bausteine und Klänge: Onno
+Wattläufer	Mudlark
+Schunkelbrise	Swaying breeze
+Fischbrötchen-Stampf	Fish roll stomp
+Sturm im Eimer	Teacup storm
+Muschelkiste	Shell box
+Über die Reling	Over the rail
+Barfuß im Schlick	Barefoot in mud
+Seebeine	Sea legs
+Quetsche auf zwei	Squeezebox on two
+Strandkorb-Ukulele	Beach chair ukulele
+Möwe auf Pfahl	Gull on a post
+Krabbengang	Crab walk
+Tuten und Blasen	Huff and puff
+Feierabend am Kai	Quayside evening
+Möwe ruft	Gull calls
+Möwe lacht	Gull laughs
+Möwen am Kutter	Gulls and trawler
+Wellen am Strand	Waves on the beach
+Steife Brise	Stiff breeze
+Teetasse	Teacup
+Tee auf Kluntje	Tea on Kluntje
+Knarzende Planke	Creaking plank
+Gummistiefel im Matsch	Wellies in mud
+Onno trötet	Onno toots
+Onno trötet Tusch	Onno toots a fanfare
+Onno schleicht an	Onno sneaks up
+Watschelgang	Waddle
+Pommes auf der Flucht	Chips on the run
+Schietwetter-Stampf	Foul weather stomp
+Kutter tuckert	Trawler chugs
+Ebbe, also Pause	Low tide, tea break
+Dreimal um die Boje	Thrice round the buoy
+Deichfest um acht	Village do at eight
+Schnabel auf Blech	Beak on tin
+Krabben klappern	Clattering crabs
+Flossen klatschen	Clapping flippers
+Bimmel am Fahrrad	Bicycle ting
+Einmal ausgerutscht	Slipped once
+Schnabel verhakt	Beak stuck
+Eimer, Eimer, Onno	Bucket, bucket, Onno
+Landung mit Anlauf	Running landing
+Bass mit Schwimmhäuten	Web-footed bass
+Pfeift auf die Eins	Ignores beat one
+Kuttermotor	Boat engine
+Alter Seebär	Old sea dog
+Schlick bis zum Knie	Knee-deep in mud
+Rennt vor der Flut	Outruns the tide
+Quetsche mit Gegenwind	Squeezebox, headwind
+Klampfe am Deich	Sea wall guitar
+Nebel mit Ansage	Fog, as forecast
+Kaffeeklavier	Coffee piano
+Kleckerburg	Drip castle
+Blech im Gegenlicht	Backlit brass
+Banjo sucht Anschluss	Banjo seeks company
+Krieg ich was ab?	Can I have some?
+Is' schon weg	All gone
+Onno für alle	Onno for all
+Onno von unten	Onno from below
+Pfützen auf Moll	Puddles in minor
+Funkel, Matsch, Funkel	Twinkle, mud, twinkle
+Heimflug, endlich	Homeward, at last
+Onno sagt Nö	Onno says nope
+Onno gähnt	Onno yawns
+Onno schimpft	Onno grumbles
+Onno singt vor	Onno auditions
+Onno schnarcht	Onno snores
+Schnabel klopft an	Beak knocks
+Onno klaut Pommes	Onno steals chips
+Bruchlandung	Crash landing
+Onno rückwärts	Onno reversed
+# Bausteine und Klänge: Fundstücke
+Kalypso im Anorak	Calypso in an anorak
+Kalypso, zweiter Gang	Calypso, second gear
+Gute Laune, gefaltet	Good mood, folded
+Bügeln bei Musik	Ironing to music
+Basar um die Ecke	Corner bazaar
+Staubige Stiefel	Dusty boots
+Hufe auf Asphalt	Hooves on tarmac
+Samba im Kleinwagen	Samba in a small car
+Samba zu viert	Samba for four
+Fuß auf der Glocke	Foot on the bell
+Sattel quietscht	Squeaky saddle
+Straßenfest, zu eng	Street party, cramped
+Tanzstunde, Reihe zwei	Dance class, row two
+Kontrabass fehlt	Double bass missing
+Glocke hat Vorfahrt	Bell has priority
+Kuhglocke, gesprächig	Cowbell, chatty
+Klanghölzer, streng	Claves, strict
+Specht am Vormittag	Morning woodpecker
+Rand mit Rückfrage	Rim with a query
+Stock trifft Fell	Stick meets drum
+Timbales im Flur	Hallway timbales
+Zwei gegen den Rand	Two against the rim
+Rumba am Gartentor	Garden gate rumba
+Merengue im Regen	Merengue in the rain
+Bongo ohne Pause	Non-stop bongo
+Fünf Tropfen	Five drops
+Kistenstapel	Stack of boxes
+Stolpern mit Absicht	Deliberate stumble
+Alle tragen mit an	Everyone lifts
+Treppe, dann Licht	Stairs, then light
+Einmal rundherum	Once around
+Blech sagt Ja	Cymbal says yes
+Murmeln im Eimer	Marbles in a bucket
+Bongowirbel	Bongo roll
+Bongo, Hand drauf	Bongo, muted
+Conga, offen	Conga, open
+Conga, tiefergelegt	Conga, lowered
+Wüstentrommel, Rand	Desert drum, rim
+Kistenrand	Box edge
+Kistenbauch	Box belly
+Fell, armlang	Arm-length drum
+Burgtrommel	Castle drum
+Trommel mit Schellen	Drum with jingles
+Trommel hat Hunger	Hungry drum
+Hohler Baum, tief	Hollow tree, low
+Zwei Hirsche, ein Weg	Two stags, one path
+Kuhzähne, gefallen	Cow’s teeth, dropped
+Zwei Bretter	Two planks
+Gurke am Reibebrett	Gourd on a grater
+Reis kommt in Fahrt	Rice picks up speed
+Eisenstangen	Iron bars
+Mistgabel, gestimmt	Pitchfork, tuned
+Schuster schlägt an	Cobbler strikes
+Ritter hat Feierabend	Knight clocks off
+Blechglocken-Klatsch	Tin bell clap
+Triangel hat Einsatz	Triangle’s big moment
+Glöckchen purzeln	Tumbling bells
+Wabbelblech	Wobbly tin
+Anstoßen mit Saft	Cheers, with juice
+Topfdeckel kreiselt	Spinning pan lid
+Becken, gekratzt	Cymbal, scraped
+Anlauf mit Geduld	Patient run-up
+Fanfare fürs Frühstück	Breakfast fanfare
+Posaune ist beleidigt	Trombone is offended
+Gitarre singt lange	Guitar sings on
+Glitzer runter	Glitter down
+Tür fällt zu	Door swings to
+Bordtür auf	Airlock open
+Triebwerk, kalt	Jet engine, cold
+Stimme: Highscore	Voice: high score
+Stimme: You win	Voice: you win
+Stimme: Winner	Voice: winner
+Stimme: Combo	Voice: combo
+Stimme: Round one	Voice: round one
+Stimme: Wrong	Voice: wrong
+Stimme: Three two one	Voice: three two one
+Stimme hopst Treppen	Voice hops upstairs
+Stimme vom Riesen	Giant’s voice
+Stimme der Maus	Mouse’s voice
+Großstadt-Afro	City afrobeat
+Afro im Schritt	Walking afrobeat
+Disco, Doppeltritt	Disco, double kick
+Bahnhofs-Disco	Station disco
+Keller-Breakbeat	Cellar breakbeat
+Funk mit Luft	Airy funk
+Hibbel-Funk	Jittery funk
+Nicken erlaubt	Nodding allowed
+Gehsteigkante	Kerb edge
+Hüfte sagt ja	Hips say yes
+Trommelzug	Drum parade
+Umzug um halb drei	Half past two parade
+Pop ohne Gedöns	No-fuss pop
+Punk im Vorgarten	Front garden punk
+Stadion, leere Ränge	Stadium, empty seats
+Samtpfoten-Soul	Velvet paw soul
+Klappstuhl-Country	Folding chair country
+Rand-Geplauder	Rim chatter
+Conga-Gespräch	Conga chat
+Drei Congas im Zug	Three train congas
+Glockenrand	Bell rim
+Besenkammer	Broom shed
+Snare mit Anhang	Snare with a tail
+Faust auf Fell	Fist meets drum
+Aufstampfen	Foot stamp
+Samba-Stolperer	Samba stumble
+Drei letzte Worte	Three last words
+Höfliches Ende	Polite ending
+Der lange Wumms	The long boom
+Kellerkick	Cellar kick
+Türsteher	Bouncer
+Fester Tritt	Firm kick
+Tritt mit Wut	Angry kick
+Runder Tritt	Round kick
+Holzfuß	Wooden foot
+Riesentrommel	Giant drum
+Bass-Schub	Bass push
+Snare im Schuhkarton	Shoebox snare
+Peitschensnare	Whip snare
+Ehrliche Snare	Honest snare
+Blechsnare	Tin snare
+Gummisnare	Rubber snare
+Schreddersnare	Shredder snare
+Doppelt gemoppelt	Twice over
+Die ganze Reihe	The whole row
+Einer klatscht	Solo clap
+Stromklatscher	Electric clap
+Klatscher im Saal	Ballroom clap
+Schnipser	Finger snap
+Schnipser, hell	Snap, bright
+Schüttel-Ei	Egg shaker
+Große Rassel	Big shaker
+Perlenreibe	Bead scraper
+Schellenring	Jingle ring
+Schellen, aufgeregt	Jingles, excited
+Schlitten verpasst	Missed the sleigh
+Kuhglocke	Cowbell
+Blechglocke	Tin bell
+Holzkopf	Blockhead
+Klanghölzer	Claves
+Kastagnetten	Castanets
+Ratzefatz	In a jiffy
+Klappergestell	Bag of bones
+Knarrender Opa	Creaky grandad
+Hohler Baum	Hollow tree
+Bongo sagt Bescheid	Bongo reports in
+Auf der Kiste	On the box
+Wüstentrommel	Desert drum
+Rahmentrommel	Frame drum
+Knochenarbeit	Bone work
+Amboss	Anvil
+Schrottplatz	Scrapyard
+Kette fällt	Dropped chain
+Volles Becken	Full cymbal
+Platschbecken	Splash cymbal
+Stromzisch	Power hiss
+Essen ist fertig	Dinner’s ready
+Rückwärts, ein Takt	Reversed, one bar
+Rückwärts, halber Takt	Reversed, half a bar
+Rückwärts, kurz	Reversed, short
+Anlauf auf Becken	Cymbal run-up
+Gong rückwärts	Gong reversed
+Trompetenstoß	Trumpet blast
+Dicke Backen	Puffed cheeks
+Bläser fallen um	Horns fall over
+Posaune räumt auf	Trombone tidies up
+Gitarre, Hand drauf	Guitar, muted
+Gitarre träumt	Dreamy guitar
+Gitarrenglöckchen	Guitar chimes
+Gitarre pfeift	Whistling guitar
+Gitarre taucht ab	Guitar dives
+Saitenkratzer	String scratch
+Bass schlägt ein	Bass lands
+Grobian-Bass	Ruffian bass
+Bass mit Mund	Talking bass
+Glasglocke	Glass bell
+Kleine Berghütte	Little alpine hut
+Saiten hoch	Strings up
+Saiten runter	Strings down
+Glitzer hoch	Glitter up
+Wusch	Whoosh
+Dunkler Wusch	Dark whoosh
+Einschlag	Impact
+Langer Einschlag	Long impact
+Glas singt	Glass sings
+Spukflur	Spooky hall
+Brandung	Surf
+Donnerwetter	Thunderstorm
+Alte Platte	Old record
+Roboter stolpert	Robot trips
+Laserchen	Tiny laser
+Extrapunkt	Bonus point
+Weltraumschrott	Space junk
+Kluntjes klingeln	Kluntjes clink
+Spardose	Money box
+Rutschpfeife	Slide whistle
+Bimmelbahn	Little train
+Brummrohr	Hum pipe
+Stimme: Go	Voice: go
+Stimme: Go go go	Voice: go go go
+Stimme: Ready	Voice: ready
+Stimme: Hurry up	Voice: hurry up
+Stimme: Level up	Voice: level up
+Stimme: Power up	Voice: power up
+Stimme: Final round	Voice: final round
+Stimme: Game over	Voice: game over
+Stimme: Glückwunsch	Voice: congratulations
+Stimme zählt ein	Voice counts in
+Stimme stottert	Voice glitch
+Stimme rückwärts	Voice reversed
+# Bausteine und Klänge: Boom Bap
+Bordstein leise	Kerb soft
+Bordstein	Kerb
+Bordstein voll	Kerb full
+Bordstein Refrain	Kerb chorus
+Pfandflasche leise	Empty bottle soft
+Pfandflasche	Empty bottle
+Pfandflasche voll	Empty bottle full
+Hinkefuß	Hobble
+Gestaubt und genickt	Dusted and nodded
+Fahrstuhl steckt fest	Lift’s stuck
+Kopfsteinpflaster	Cobblestones
+Hut tief im Gesicht	Hat pulled low
+Halbes Tempo, bitte	Half speed, please
+Ganzer Block wippt	Whole block bounces
+Eierkarton	Egg box
+Schlüssel in der Hose	Keys in your pocket
+Bongo hat Feierabend	Bongo clocks off
+Besteckschublade	Cutlery drawer
+Kuhglocke im Keller	Cellar cowbell
+Conga vom Nachbarn	Neighbour’s conga
+Klatschverein	Clap club
+Rand statt Mitte	Rim, not middle
+Kabasa kehrt aus	Cabasa sweeps up
+Zwei Stufen auf einmal	Two steps at a time
+Snare verplappert sich	Snare lets it slip
+Luftloch	Air pocket
+Kiste kippt um	Crate tips over
+Beinahe pünktlich	Almost on time
+Deckel zu	Lid shut
+Klatschen und weg	Clap and go
+Tom von unten	Tom from below
+Dachbalken ruhig	Rafter calm
+Dachbalken	Rafter
+Dachbalken Refrain	Rafter chorus
+Läuft im Kreis	Runs in circles
+Schuhgröße 48	Shoe size 13
+Erst denken, dann Bass	Think first, then bass
+Tieflader	Low loader
+Kontra gibt Kontra	Bass talks back
+Aufzug in den Keller	Lift to the cellar
+Drei Töne reichen doch	Three notes will do
+Alle vier Ecken	All four corners
+Kellerlicht Fläche	Cellar light pad
+Kellerlicht Rhythmus	Cellar light rhythm
+Kellerlicht Refrain	Cellar light chorus
+Klavier vom Flohmarkt	Flea market piano
+Platte mit Sprung	Stuck record
+Zupfkarton	Pluck box
+Orgel unterm Dach	Attic organ
+Drei Hörner, ein Wort	Three horns, one word
+Blech um halb drei	Brass at half two
+Geigen im Karton	Boxed violins
+Kalimba in der Küche	Kitchen kalimba
+Chor von nebenan	Choir next door
+Bratsche hat Husten	Viola with a cough
+Gitarre auf der Treppe	Guitar on the stairs
+Licht aus im Keller	Cellar lights out
+Dachrinne Frage	Gutter call
+Dachrinne Antwort	Gutter reply
+Hut ab Frage	Hats off call
+Hut ab Antwort	Hats off reply
+Hut ab Refrain	Hats off chorus
+Saxophon wartet	Sax waits
+Tasten im Dunkeln	Keys in the dark
+Fingerhut	Thimble
+Klavier auf Zehen	Piano on tiptoe
+Klarinette im Hof	Courtyard clarinet
+Panflöte vom Band	Taped pan flute
+Weltschmerz, klein	Weltschmerz, small
+Gitarre redet mit	Guitar chips in
+Letzter Bus, bitte	Last bus, please
+Spieluhr im Rucksack	Music box in a bag
+Knistern im Karton	Crackle in a box
+Zwick und zwack	Pinch and tweak
+Dreimal gekratzt	Scratched thrice
+Ein Takt Nadelquälerei	One bar of needlework
+Kratzer mit Hey	Scratch with hey
+Platte zurückgezogen	Record pulled back
+Hand auf der Platte	Hand on the record
+Bläserstich	Horn stab
+Bläser rutschen aus	Horns slip
+Klavierhieb mit Staub	Dusty piano hit
+Platte in Scheiben	Sliced record
+Geigen rennen hoch	Violins run up
+Akkord fährt rückwärts	Chord in reverse gear
+Dicker Rumms	Fat thump
+Hinterhof ruft Ho	Courtyard shout
+Sprühdose	Spray can
+Kontrabass rutscht ab	Double bass slips
+# Bausteine und Klänge: Soul und R&B
+Samtpfote leise	Velvet paw soft
+Samtpfote	Velvet paw
+Samtpfote voll	Velvet paw full
+Samtpfote Refrain	Velvet paw chorus
+Zimtschnecke leise	Cinnamon bun soft
+Zimtschnecke	Cinnamon bun
+Zimtschnecke voll	Cinnamon bun full
+Schulterzucken	Shrug
+Kniestrümpfe	Knee socks
+Barhocker dreht sich	Spinning bar stool
+Halb eins, Regen	Half twelve, rain
+Limousine aus Pappe	Cardboard limousine
+Schuhe aus, tanzen	Shoes off, dancing
+Das ganze Viertel	Whole neighbourhood
+Knöchel auf Holz	Knuckles on wood
+Shaker im Halbschlaf	Half-asleep shaker
+Congas mit Manieren	Polite congas
+Dreieck sagt Ping	Triangle says ping
+Tamburin am Sonntag	Sunday tambourine
+Bongo unter der Decke	Bongo under a blanket
+Klanghölzer flüstern	Whispering claves
+Kabasa auf Zehen	Tiptoe cabasa
+Klatschen für Müde	Claps for the tired
+Einmal ausatmen	Breathe out
+Treppe auf Socken	Stairs in socks
+Hi-Hat flattert	Fluttering hi-hat
+Kurz Luft holen	Quick breath
+Besen fegt durch	Broom sweeps by
+Letztes Wort: Snare	Last word: snare
+Großer Bogen	Big arc
+Kerze aus	Candle out
+Wärmflasche ruhig	Foot warmer calm
+Wärmflasche	Foot warmer
+Wärmflasche Refrain	Foot warmer chorus
+Bauchgefühl	Gut feeling
+Sofa mit Subwoofer	Sofa with subwoofer
+Schlendern	Sauntering
+Späte Antwort	Late reply
+Knie im Takt	Knees in time
+Gummistiefel aus Samt	Velvet wellies
+Lässt sich bitten	Needs persuading
+Kleiner Spaziergang	Little stroll
+Ton für die Ewigkeit	Note for eternity
+Honigbrot Fläche	Honey toast pad
+Honigbrot Rhythmus	Honey toast rhythm
+Honigbrot Refrain	Honey toast chorus
+Nonen zum Frühstück	Ninths for breakfast
+Chor auf dem Dachboden	Attic choir
+Himmel über der Garage	Sky over the garage
+Geigen in Watte	Cushioned violins
+Perlenkette	Bead necklace
+Gitarre flüstert mit	Guitar whispers too
+Kurz angeschlagen	Briefly struck
+Sonntagsorgel	Sunday organ
+Hörner unter Decken	Horns under blankets
+Harfe zählt Schäfchen	Harp counts sheep
+Fahrstuhl nach oben	Lift going up
+Alles gesagt	All said
+Fensterplatz Frage	Window seat call
+Fensterplatz Antwort	Window seat reply
+Fensterplatz Refrain	Window seat chorus
+Handynummer vergessen	Forgot the number
+Klarinette seufzt	Clarinet sighs
+Chor singt den Kern	Choir gets the point
+Flöte am Balkon	Balcony flute
+Trompete denkt nach	Trumpet ponders
+Glasperlen Frage	Glass bead call
+Glasperlen Antwort	Glass bead reply
+Geige bleibt höflich	Violin stays polite
+Gitarre macht Kringel	Curly guitar
+Zahnpastalächeln	Toothpaste smile
+Summen im Bademantel	Dressing gown hum
+Zugabe im Schlafanzug	Encore in pyjamas
+Einmal geschnipst	Snapped once
+Vier Leute schnipsen	Four people snapping
+Schnipsen im Takt	Snapping in time
+Klatscher im Flur	Hallway clap
+Chor macht Aah	Choir goes aah
+Chor macht Ooh	Choir goes ooh
+Chor holt Schwung	Choir swings up
+Uh-uh aus der Reihe	Uh-uh from the row
+Ooh mit Schlenker	Ooh with a twirl
+Kurzes Yeah	Short yeah
+E-Piano streut Perlen	E-piano sheds pearls
+Akkord auf Samt	Chord on velvet
+Windspiel im Flur	Hallway wind chimes
+Geigen holen aus	Violins wind up
+Hörner, aber höflich	Horns, but polite
+Tiefer Seufzer	Deep sigh
+Harfe geht spazieren	Harp goes for a walk
+# Bausteine und Klänge: Trance
+Deichlauf leise	Leapsheep soft
+Deichlauf	Leapsheep
+Deichlauf voll	Leapsheep full
+Deichlauf Refrain	Leapsheep chorus
+Nachtfähre leise	Night ferry soft
+Nachtfähre	Night ferry
+Nachtfähre voll	Night ferry full
+Nur der Herzschlag	Just the heartbeat
+Halbe Kraft voraus	Half speed ahead
+Gebrochene Welle	Broken wave
+Galopp auf Sand	Gallop on sand
+Kopf im Nebel	Head in the fog
+Dach geht auf	Roof opens
+Sandkörner	Sand grains
+Zwischenrufe vom Hut	Heckling hi-hat
+Klatschen vom Steg	Claps from the jetty
+Silberregen	Silver rain
+Holzperlen	Wooden beads
+Gezeitentrommel	Tidal drum
+Bongo im Halbschlaf	Half-asleep bongo
+Tamburin auf Kurs	Tambourine on course
+Drei im Vierer	Three in a four
+Kurzer Wirbel	Short roll
+Vier Takte Geduld	Four patient bars
+Der Boden ist weg	The floor is gone
+Einmal Luft holen	Take a breath
+Welle bricht	Wave breaks
+Klatschtreppe	Clap stairs
+Einschlag und Ruhe	Impact, then calm
+Rollfeld ruhig	Airfield calm
+Rollfeld	Airfield
+Rollfeld Oktave	Airfield octave
+Rollfeld Refrain	Airfield chorus
+Unterströmung	Undertow
+Gegenstrom	Counterflow
+Sauerampfer	Sour sorrel
+Drei Schritte weiter	Three steps further
+Wanderweg	Footpath
+Zwei Wellen	Two waves
+Kaum noch da	Barely there
+Festgemacht	Moored
+Weite leise	Expanse soft
+Weite	Expanse
+Weite Refrain	Expanse chorus
+Lichtschranke	Light barrier
+Hinter dem Schlag	Behind the beat
+Ruf über das Watt	Call over the flats
+Atemzug	Breath
+Perlenschnur	Bead string
+Lichterfäden	Light threads
+Dreierkette	Triple chain
+Gezupfter Morgen	Plucked morning
+Echo vom Leuchtturm	Lighthouse echo
+Bis Sonnenaufgang	Until sunrise
+Leuchtfeuer Frage	Beacon call
+Leuchtfeuer Antwort	Beacon reply
+Leuchtfeuer Refrain	Beacon chorus
+Weit draußen Frage	Far out call
+Weit draußen Antwort	Far out reply
+Sternbild	Star map
+Morgenrot	Dawn glow
+Höhenangst	Vertigo
+Kreisverkehr	Roundabout
+Wind von vorn	Wind from ahead
+Rückenwind	Tailwind
+Nachtschwimmer	Night swimmer
+Licht aus, Sterne an	Lights off, stars on
+Zwei Takte Fahrtwind	Two breezy bars
+Startbahn frei	Runway clear
+Tor geht auf	Gate opens
+Rückwärts zum Mond	Backwards to the moon
+Becken von hinten	Cymbal in reverse
+Freier Fall	Free fall
+Donner unter Deck	Thunder below deck
+Halle ohne Ende	Endless hall
+Wolke aus Sägezähnen	Sawtooth cloud
+Gischt	Sea spray
+Aah mit Aussetzern	Aah with dropouts
+Ooh vom anderen Ufer	Ooh across the water
+Silben im Wind	Windy syllables
+Sternschauer	Star shower
+Zapfenstreich	Lights out
+Einmal hin und zurück	Return ticket
+# Bausteine und Klänge: Eurodance
+Turnhalle leise	School gym soft
+Turnhalle	School gym
+Turnhalle voll	School gym full
+Turnhalle Refrain	School gym chorus
+Autoscooter leise	Dodgems soft
+Autoscooter	Dodgems
+Autoscooter voll	Dodgems full
+Sportschuh-Quietscher	Squeaky trainers
+Strophe zum Reinrufen	Shout-along verse
+Pferdchen auf Kufen	Pony on skates
+Erst mal nur klatschen	Just claps for now
+Kassette spult vor	Tape fast-forwards
+Letzte Runde, alle	Last lap, everyone
+Bass wartet draußen	Bass waits outside
+Tamburin-Express	Tambourine express
+Klatschchor	Clap choir
+Kuhglocke vom Kiosk	Kiosk cowbell
+Rasseltasche	Rattle bag
+Bongo im Aufzug	Bongo in the lift
+Hut zischt dazwischen	Hi-hat hisses in
+Plastikeimer	Plastic bucket
+Holzkiste mit Takt	Box with rhythm
+Snare rennt vor	Snare runs ahead
+Klatschen bis es kippt	Clap till it tips
+Vier Takte Vorfreude	Four eager bars
+Eimer auf der Treppe	Bucket on the stairs
+Stopp! Weiter!	Stop! Go on!
+Stottermaschine	Stutter machine
+Nur noch die Hände	Only hands left
+Feierabendschlag	Clocking-off hit
+Hüpfburg ruhig	Bouncy fort calm
+Hüpfburg	Bouncy fort
+Hüpfburg treibend	Bouncy fort driving
+Hüpfburg Refrain	Bouncy fort chorus
+Springseil	Skipping
+Gummistiefeltreter	Welly stomper
+Knopfdruck	Button push
+Langer Atem unten	Long low breath
+Nach der Pause	After the break
+Rechenmaschine	Adding machine
+Klavier hüpft	Piano hops
+Klavier hüpft höher	Piano hops higher
+Klavier zählt vor	Piano counts in
+Riesentreffer	Giant hit
+Treffer im Vorbeigehen	Hit in passing
+Sägewerk	Sawmill
+Sägewerk Refrain	Sawmill chorus
+Heimorgel	Home organ
+Chor vom Oberrang	Upper circle choir
+Springbrunnen	Fountain
+Knallbonbons	Party crackers
+Laufband	Treadmill
+Konfetti-Akkord	Confetti chord
+Kaugummi Frage	Bubblegum call
+Kaugummi Antwort	Bubblegum reply
+Kaugummi Refrain	Bubblegum chorus
+Pausengong Frage	Playtime bell call
+Pausengong Antwort	Playtime bell reply
+Alle singen mit	All sing along
+Klavier drängelt	Pushy piano
+Flöte im Neonanzug	Flute in neon suit
+Raketeneis	Rocket lolly
+Geigen ganz oben	Violins on top
+Zwei Finger genügen	Two fingers will do
+Seifenblasen	Soap bubbles
+Tanzkurs Fortgeschr.	Advanced dance class
+Tschüss, bis Montag	Bye, see you Monday
+Hey aus allen Ecken	Hey from all corners
+Einer ruft noch mal	One more shout
+Hey im Takt	Hey in time
+O-o-oh	O-o-oh
+Jäh, genau	Yeah, true
+Silbensalat	Word salad
+Ganzes Orchester, zack	Whole orchestra, zap
+Fünfmal Orchester	Five orchestras
+Klavier fällt hin	Piano falls over
+Klavier rennt hoch	Piano runs up
+Säge mit Schwung	Swinging saw
+Kirmes hupt zurück	Funfair honks back
+Plattenwisch	Record swipe
+Hey unterm Daumen	Hey under a thumb
+Klatschen im Anmarsch	Claps approaching
+Sirene hat Feierabend	Siren clocks off
+# Bausteine und Klänge: Dubstep
+Schleppkahn leise	Barge soft
+Schleppkahn	Barge
+Schleppkahn voll	Barge full
+Schleppkahn Refrain	Barge chorus
+Pflasterstein leise	Paving stone soft
+Pflasterstein	Paving stone
+Pflasterstein voll	Paving stone full
+Pflasterstein Refrain	Paving stone chorus
+Fast gar nichts	Hardly anything
+Bagger auf Asphalt	Digger on tarmac
+Zwei Schritte vor	Two steps forward
+Kopf nickt von selbst	Head nods by itself
+Aus dem Nebenraum	From the next room
+Kieselweg	Gravel path
+Hi-Hat mit Schluckauf	Hiccupping hi-hat
+Alte Heizung	Old radiator
+Taschenlampe	Torch
+Bongos im Tunnel	Tunnel bongos
+Alle klatschen mit	Everyone claps
+Stiefel im Kies	Boots on gravel
+Stille, dann Bumm	Silence, then boom
+Einer hustet noch	Someone coughs
+Luft raus	Deflated
+Snare auf der Rampe	Snare on the ramp
+Umzugskarton	Removal box
+Schublade klemmt	Stuck drawer
+Tür auf, Tür zu	Door open, shut
+Feierabendbecken	Clocking-off cymbal
+Unterdeck ruhig	Lower deck calm
+Unterdeck	Lower deck
+Unterdeck voll	Lower deck full
+Unterdeck Refrain	Lower deck chorus
+Frosch im Gully	Frog in the drain
+Frosch hat Besuch	Frog has visitors
+Umspannwerk	Power station
+Kellertür auf	Open the cellar
+Bass mit Bedenkzeit	Bass thinks it over
+Punkt und Ende	Full stop, end
+Tiefgrund Fläche	Deep ground pad
+Tiefgrund Rhythmus	Deep ground rhythm
+Tiefgrund Refrain	Deep ground chorus
+Echo unter der Brücke	Echo under the bridge
+Streicher ziehen auf	Strings roll in
+Nervöse Geigen	Nervous violins
+Schläfrige Harfe	Sleepy harp
+Kristalltreppe	Crystal stairs
+Einmal quer drüber	Straight across
+Orgel im Fahrstuhl	Organ in the lift
+Glimmende Kohle	Glowing coal
+Alle auf einmal	Everyone at once
+Letzter Bus Frage	Last bus call
+Letzter Bus Antwort	Last bus reply
+Letzter Bus Refrain	Last bus chorus
+Nachbar klopft Frage	Neighbour knocks
+Nachbar klopft zurück	Neighbour knocks back
+Spieluhr ohne Kind	Lonely music box
+Taschenrechner singt	Singing calculator
+Fensterplatz	Window seat
+Geige friert	Violin is cold
+Dreimal klingeln	Ring three times
+Sprechchor ohne Text	Wordless chant
+Maulwurf pfeift	Whistling mole
+Letzter macht aus	Last one, lights out
+Wackelpudding	Wobbly jelly
+Rüttelplatte	Ground shaker
+Trecker in Triolen	Tractor in triplets
+Vier Gänge, kein Öl	Four gears, no oil
+Gähnender Wal	Yawning whale
+Nilpferd sagt Jo	Hippo says yo
+Nilpferde im Streit	Hippos arguing
+Hund unterm Tisch	Dog under the table
+Dunkle Brühe	Dark broth
+Mixer mit Wackler	Wonky blender
+Garagentor singt	Singing garage door
+Känguru im Keller	Cellar kangaroo
+Kurzer Quak	Short croak
+Bass kippt vom Stuhl	Bass falls off a chair
+Klavier vom Balkon	Piano off the balcony
+Luft holen, Klappe zu	Breathe in, mouth shut
+Da braut sich was	Something’s brewing
+Akkord im Treppenhaus	Stairwell chord
+Jo-Ei-Oh mit Knoten	Yo-ay-oh in a knot
+Kleiner Kurzschluss	Small short circuit
+Bagger knurrt	Growling digger
+Bagger will heim	Digger wants home
+Jah-Wau	Yah-wow
+Moin von ganz unten	Moin from way below
+Blechdose hat Meinung	Opinionated tin
+Rempler von unten	Shove from below
+Reißverschluss XXL	Zip, extra large
+Gummiente im Getriebe	Rubber duck in gears
+Drei Sägen, ein Brett	Three saws, one plank
+Tacker dreht durch	Stapler goes wild
+Drei Mann, zwei Stühle	Three men, two chairs
+Abfluss lacht zurück	Drain laughs back
+Rolltreppe rückwärts	Escalator reversed
+Halbes Ju	Half a yoo
+Ein Viertel Eh	A quarter eh
+Rest vom Oh	Rest of an oh
+Trockenes Hä	Dry huh
+Leuchtstab	Glow stick
+# Bausteine und Klänge: Hardstyle
+Ziegelstein leise	Brick soft
+Ziegelstein	Brick
+Ziegelstein voll	Brick full
+Ziegelstein Refrain	Brick chorus
+Dampframme leise	Pile driver soft
+Dampframme	Pile driver
+Dampframme voll	Pile driver full
+Dampframme Refrain	Pile driver chorus
+Blech ohne Boden	Cymbals, no floor
+Handarbeit	Handmade
+Halbes Tempo, ganz	Half speed, fully
+Aufwärmrunde	Warm-up lap
+Seitenwechsel	Switch sides
+Karussell zu schnell	Carousel too fast
+Hosentasche voll	Full pockets
+Klatschkolonne	Clapping crew
+Dosenöffner	Tin opener
+Rohrpost	Tube mail
+Holz auf Holz	Wood on wood
+Tamburin rennt	Tambourine runs
+Glocke am Rad	Bell on a bike
+Anlauf im Treppenhaus	Stairwell run-up
+Kurz Luft	Quick gasp
+Zehn Finger trommeln	Ten fingers drum
+Tomlawine	Tomalanche
+Rums, Pause, Rums	Thud, rest, thud
+Alle Mann rauf	All hands up
+Dreierrutsche	Triple slide
+Tor zu, Licht an	Gate shut, light on
+Gegenwind ruhig	Headwind calm
+Galopp im Flur	Hallway gallop
+Bodenfreiheit	Clearance
+Gummistiefeltanz	Welly dance
+Schräglage	Leaning over
+Tausend Schritte	Thousand steps
+Nur ab und zu	Now and then
+Anker im Beton	Concrete anchor
+Fahnenmast Fläche	Flagpole pad
+Fahnenmast Rhythmus	Flagpole rhythm
+Fahnenmast Refrain	Flagpole chorus
+Pumpe	Pump
+Kirche mit Strom	Church, plugged in
+Klavier vor dem Sturm	Piano before a storm
+Saal wird still	Hall goes quiet
+Leiter am Himmel	Ladder in the sky
+Klimperkasten	Plinky piano
+Harfe hat Eile	Hurried harp
+Glocken über allem	Bells above all
+Ziellinie	Finish line
+Hymne Frage	Anthem call
+Hymne Antwort	Anthem reply
+Hymne Refrain	Anthem chorus
+Hymne am Klavier	Anthem on piano
+Alle Arme hoch	All arms up
+Nur zwei Töne Frage	Just two notes call
+Nur zwei Töne Antwort	Just two notes reply
+Glockenturm mit Takt	Bell tower in time
+Chor im Stadion	Stadium choir
+Flitzebogen	Bow and arrow
+Fanfare vom Balkon	Balcony fanfare
+Stolpernder Laser	Stumbling laser
+Ruhe vor dem Rums	Calm before the thud
+Ende mit Verbeugung	End with a bow
+Rums in vier Teilen	Thud in four parts
+Ein Rums, bitte	One thud, please
+Rums mit Galopp	Galloping thud
+Rums wird ungeduldig	Thud gets impatient
+Rums in Socken	Thud in socks
+Rums und Gegenbass	Thud and counterbass
+Bass drängelt	Pushy bass
+Rums fällt vom Dach	Thud falls off roof
+Staubsauger im Glück	Happy vacuum
+Einmal kurz saugen	Quick vacuum
+Akkord mit Muskeln	Chord with muscles
+Sägewerk im Takt	Sawmill in time
+Turnhalle in Blech	School gym in tin
+Halle singt Oh	Hall sings oh
+Hey zwischen die Eins	Hey between the ones
+Anlauf mit Ansage	Announced run-up
+Treppe zum Dachboden	Stairs to the attic
+Welle von hinten	Wave from behind
+Luft aus dem Reifen	Air out of the tyre
+Rolltor kracht runter	Shutter slams down
+Eimer voll Konfetti	Bucket of confetti
+# Bausteine und Klänge: Afrobeats
+Erst mal ankommen	Settle in first
+Barfuß im Flur	Barefoot hallway
+Flur mit Besuch	Guests in the hall
+Alle im Flur	Full hallway
+Viertel stehen gerade	Upright quarters
+Dachboden mit Aussicht	Attic with a view
+Dachboden bebt	Shaking attic
+Laterne flackert	Flickering lantern
+Laterne läuft mit	Lantern walks along
+Glocke kennt den Weg	Bell knows the way
+Großes Blech	Big cymbal
+Ohne Bassdrum geht's	Fine without a kick
+Rücken an der Wand	Back to the wall
+Reis in der Dose	Rice in a tin
+Dose auf Achteln	Tin on eighths
+Trommel fragt	Drum asks
+Trommel antwortet	Drum answers
+Trommeln unter sich	Drums in private
+Doppelglocke	Double bell
+Zwei Hölzer reichen	Two sticks will do
+Rand und Fell	Rim and drum
+Alle Trommeln am Tisch	All drums at the table
+Triangel hat Zeit	Unhurried triangle
+Rand klappert	Rattling rim
+Kurz mal nichts	Nothing, briefly
+Trommeln räumen auf	Drums tidy up
+Snare nimmt Anlauf	Snare takes a run-up
+Dreimal klopfen	Three knocks
+Punkt mit Becken	Full stop, cymbal
+Liegt in der Matte	Lies in the hammock
+Federt nach	Springs back
+Sprungfeder Refrain	Coil spring chorus
+Kommt nach der Eins	After the one
+Klopft von unten	Knocks from below
+Zwei Pfeiler	Two pillars
+Treppe mit Geländer	Stairs with a banister
+Gummistiefel im Takt	Wellies in time
+Geduld mit Punkt	Dotted patience
+Der lange Weg heim	Long way back
+Bass übt Volleyball	Bass plays volleyball
+Punkt unten drunter	Full stop below
+Warmer Teppich	Warm carpet
+Weiche Wolke	Soft cloud
+Abends um halb acht	Evening, half seven
+Versetzte Tasten	Staggered keys
+Zupfer Nummer eins	Pluck number one
+Zupfer Nummer zwei	Pluck number two
+Marimba dreht Kreise	Circling marimba
+Regen auf Kalimba	Rain on kalimba
+Orgel lehnt am Zaun	Organ leans on a fence
+Bläser mit Ansage	Horns with notice
+Klavier schaukelt	Swaying piano
+Dach im Nieselregen	Drizzly roof
+Goldene Stunde	Golden hour
+Lange Schatten	Long shadows
+Alle Lichter an	Every light on
+Marimba fragt	Marimba asks
+Marimba antwortet	Marimba answers
+Fahrtwind	Breeze
+Zweite Reihe	Second row
+Fahrtwind auf Zehen	Breeze on tiptoe
+Gitarre plaudert	Chatty guitar
+Gitarre widerspricht	Guitar disagrees
+Trompeten im Hof	Courtyard trumpets
+Kalimba zählt nach	Kalimba recounts
+Flöte schaut vorbei	Flute drops in
+Summen beim Abwasch	Washing-up hum
+Einer ruft, alle da	One calls, all reply
+Tasten mit Geduld	Patient keys
+Offenes Fenster	Open window
+Kleiner Schlussdreh	Little final twirl
+Trommel stellt Frage	Drum has a question
+Trommel hat Antwort	Drum has an answer
+Trommel redet viel	Talkative drum
+Holzbass fällt um	Wood bass topples
+Holzbass sagt Moin	Wood bass says Moin
+Marimba rennt hoch	Marimba runs up
+Dose nimmt Fahrt auf	Tin picks up speed
+Perlen am Kürbis	Beads on a gourd
+Bläser winken	Horns wave
+Bläser ziehen hoch	Horns pull up
+Ruf übers Dach	Rooftop call
+Antwort vom Dach	Rooftop reply
+Aah rückwärts	Aah reversed
+Zupfer verläuft sich	Pluck gets lost
+Sack Mehl	Flour sack
+Sonne geht unter	Sun goes down
+# Bausteine und Klänge: Reggaeton
+Hausflur leise	Hallway soft
+Hausflur	Hallway
+Hausflur voll	Hallway full
+Hausflur Refrain	Hallway chorus
+Kiste und Karton	Crate and carton
+Karton mit Deckel	Box with a lid
+Dach vom Karton fliegt	Lid flies off the box
+Tiefgarage nachts	Underground by night
+Tiefgarage mit Echo	Underground with echo
+Kurz vor Mitternacht	Just before midnight
+Kurz nach Mitternacht	Just after midnight
+Snare kommt zu spät	Snare is late
+Eins fehlt heute	No beat one today
+Nur Snare und Mut	Snare and courage
+Handgemacht	Handmade
+Rassel rollt	Rolling shaker
+Dembow auf Holz	Dembow on wood
+Conga hält dagegen	Conga pushes back
+Timbales melden sich	Timbales speak up
+Glocke unterm Tisch	Bell under the table
+Klatschen am Rand	Claps at the edge
+Ratsche mit Manieren	Polite ratchet
+Kleinkram im Regal	Odds and ends
+Bongo erzählt lang	Bongo goes on a bit
+Dembow stolpert	Dembow stumbles
+Loch im Boden	Hole in floor
+Timbales kippen	Timbales tip over
+Vier Schläge Ernst	Four serious beats
+Rolle rückwärts	Backward roll
+Toms im Fahrstuhl	Toms in the lift
+Zwei Takte Treppe	Two bars of stairs
+Punkt im Hausflur	Hallway full stop
+Liegt im Keller	Lies in the cellar
+Bass nickt mit	Bass nods along
+Kellerlicht an	Cellar light on
+Tritt auf die Eins	Steps on the one
+Bass wartet ab	Bass bides time
+Oktave links, rechts	Octave left, right
+Schwerer Vorhang	Heavy curtain
+Holzfuß im Takt	Peg leg in time
+Nimmt die Treppe	Takes the stairs
+Vier Etagen tief	Four floors down
+Bass macht Sprüche	Bass cracks jokes
+Nebel im Hof	Courtyard fog
+Samtvorhang	Velvet drape
+Dunkler Zupfer	Dark pluck
+Zupfer im Dreierpack	Three-pack of plucks
+Dembow in Akkorden	Dembow in chords
+Glocken im Treppenhaus	Stairwell bells
+Orgel im Untergeschoss	Basement organ
+Große Fenster	Big windows
+Blech in kurzen Hosen	Brass in shorts
+Nylon nach Feierabend	After-hours nylon
+Glas auf dem Sims	Glass on the sill
+Harfe hat Schatten	Harp with a shadow
+Tür zu, Licht aus	Door shut, light off
+Nachbar klingelt	Neighbour rings
+Keiner macht auf	Nobody answers
+Alle auf den Hof	Everyone outside
+Hof, zweite Stimme	Yard, second voice
+Leise Glocke	Quiet bell
+Glocke zurück	Bell replies
+Dembow mit Ohrwurm	Catchy dembow
+Schlangenlinie	Wavy line
+Trompete auf dem Dach	Rooftop trumpet
+Chor im Parkhaus	Car park choir
+Gitarre hat Ausgang	Guitar’s night off
+Zerhackter Neonfisch	Chopped neon fish
+Ruf und Schulterzucken	Call and shrug
+Refrain mit Kapuze	Hooded chorus
+Und tschüss, Hausflur	And bye, hallway
+Dunkles Blech	Dark brass
+Blech mal drei	Triple brass
+Blech kippt weg	Brass tips over
+Snare hat es eilig	Snare in a hurry
+Bass taucht ab	Bass dives
+Kellertür fällt zu	Cellar door slams
+Glocke im Tunnel	Tunnel bell
+Glöckchen stolpern	Stumbling bells
+Glocke saugt ein	Bell breathes in
+Oh aus der Ferne	Distant oh
+Aah im Reißwolf	Shredded aah
+Hey im Treppenhaus	Stairwell hey
+Tunnel wird heller	Tunnel brightens
+Platte macht Pause	Record takes a break
+Zupfer im Hinterhof	Courtyard pluck
+Kratzer rückt an	Scratch moves in
+# Bausteine und Klänge: Pixel
+Laufband leise	Treadmill soft
+Laufband voll	Treadmill full
+Laufband Refrain	Treadmill chorus
+Fledermaus leise	Bat soft
+Fledermaus	Bat
+Fledermaus voll	Bat full
+Tauchgang	Dive
+Tauchgang mit Flossen	Dive with flippers
+Eisfläche	Ice sheet
+Pony mit Akku	Battery pony
+Wolkenhüpfer	Cloud hopper
+Zeit wird knapp	Time’s running out
+Dicker Endgegner	Big final boss
+Kästchen klopfen	Tapping boxes
+Sparschwein	Piggy bank
+Tickende Kiste	Ticking crate
+Holzbrücke	Wood bridge
+Nasser Schuh	Wet shoe
+Blech am Morgen	Morning metal
+Eidechsenrassel	Lizard rattle
+Hände im Takt	Hands in time
+Kiste auf	Crate opens
+Tür klemmt	Stuck door
+Treppe hoch	Upstairs
+Pausentaste	Pause button
+Drei Herzen übrig	Three hearts left
+Alles explodiert	Everything explodes
+Zuletzt gespeichert	Last saved
+Dreieck ruhig	Triangle calm
+Dreieck hüpft	Triangle hops
+Dreieck rennt	Triangle runs
+Dreieck Refrain	Triangle chorus
+Ponybass	Pony bass
+Akku fast leer	Battery low
+Kellerspinne	Cellar spider
+Fahrstuhl im Turm	Tower lift
+Zwei Tasten reichen	Two keys will do
+Endgegner im Socken	Final boss in socks
+Stecker im Boden	Plug in the floor
+Krümel leise	Crumb soft
+Krümel	Crumb
+Krümel rückwärts	Crumb reversed
+Krümel Refrain	Crumb chorus
+Krümel im Dreier	Crumb in threes
+Kurzer Dienstweg	Quick shortcut
+Nur dazwischen	Only in between
+Stotterleitung	Stutter line
+Refrain auf Anschlag	Chorus at full tilt
+Schwebende Insel	Floating island
+Speicherpunkt	Save point
+Orgel im Schloss	Castle organ
+Schneekugel	Snow globe
+Abspann mit Haltung	Dignified credits
+Kleiner Held Frage	Little hero call
+Kleiner Held Antwort	Little hero reply
+Kleiner Held Refrain	Little hero chorus
+Held bringt Freund mit	Hero brings a friend
+Kellerlicht Frage	Cellar light call
+Kellerlicht Antwort	Cellar light reply
+Sonne im dritten Level	Sunny level three
+Wolkenlied	Cloud song
+Landkarte falsch rum	Map upside down
+Zappelfinger	Fidget fingers
+Großer Endkampf	Big final battle
+Pokal aus Pappe	Cardboard trophy
+Schatzinsel	Treasure isle
+Drache schnarcht	Snoring dragon
+Echo im Brunnen	Echo in the well
+Noch eine Runde	One more go
+Taler in der Ritze	Coin in the slot
+Kasse voll	Till’s full
+Stufe geschafft	Level cleared
+Kiste in die Luft	Crate goes up
+Rauschen lernt Treppe	Noise learns stairs
+Turbo lädt	Turbo loads
+Vom Rand gefallen	Fell off the edge
+Falsch rum gespult	Wound backwards
+Akkord aus der Dose	Tinned chord
+Aua, Kaktus	Ouch, cactus
+Zauberstab, gebraucht	Second-hand wand
+Steintür mit Rücken	Stone door, bad back
+Automat sagt Ja	Machine says yes
+Herzen alle	Out of hearts
+Reinpusten hilft nicht	Blowing won’t help
+# Bausteine und Klänge: Glitzerpop
+Konfetti leise	Confetti soft
+Konfetti	Confetti
+Konfetti voll	Confetti full
+Konfetti Refrain	Confetti chorus
+Turnschuh leise	Trainer soft
+Turnschuh	Trainer
+Turnschuh voll	Trainer full
+Badezimmerspiegel	Bathroom mirror
+Spiegel beschlagen	Steamed-up mirror
+Hände und Füße	Hands and feet
+Zimmerdisco	Bedroom disco
+Zwei links, zwei recht	Knit two, purl two
+Sprung ins Bett	Jump on the bed
+Schrank voller Schuhe	Wardrobe of shoes
+Schnipsgruppe	Snap squad
+Zuckerstreusel	Sprinkles
+Doppelt klatscht mehr	Two claps are better
+Schellen im Ärmel	Bells up the sleeve
+Glasperlen	Glass beads
+Bongo im Handtuch	Bongo in a towel
+Kuhglocke mit Schleife	Cowbell with a bow
+Perlenkette reißt	Necklace snaps
+Stampfer im Flur	Hallway stomp
+Alle Hände hoch	All hands up
+Luft holen	Breathe in
+Klatscher auf Treppe	Claps on the stairs
+Kugel rollt weg	Ball rolls away
+Glitzer im Teppich	Glitter in the carpet
+Stolpern mit Stil	Stylish stumble
+Trommel sagt Bescheid	Drum lets you know
+Schluss mit lustig	Fun’s over
+Geleebär ruhig	Jelly bear calm
+Geleebär	Jelly bear
+Geleebär hüpft	Jelly bear hops
+Geleebär Refrain	Jelly bear chorus
+Tiefe Schublade	Deep drawer
+Taschenlampenbass	Torch bass
+Schnürsenkel offen	Untied laces
+Drei zu eins	Three to one
+Kaffeemaschine	Coffee machine
+Rutschsocken	Slippy socks
+Bass geht nach Hause	Bass goes home
+Zuckerwatte Fläche	Candyfloss pad
+Zuckerwatte	Candyfloss
+Zuckerwatte Refrain	Candyfloss chorus
+Pumpende Wolke	Pumping cloud
+Zahnspange	Braces
+Kettenkarussell	Swing carousel
+Hopsende Harfe	Hopping harp
+Gitarre im Pyjama	Pyjama guitar
+Kleingeld klimpert	Jingling change
+Klavier mit Lipgloss	Lip gloss piano
+Klavier im Kopfstand	Upside-down piano
+Geigen auf Zehen	Violins on tiptoe
+Samtiger Dienstag	Velvety Tuesday
+Vorhang zu	Curtain down
+Kaugummi zu zweit	Bubblegum for two
+Wimpernschlag links	Left blink
+Wimpernschlag rechts	Right blink
+Alle nochmal	Everyone again
+Drei Töne Angeberei	Three-note show-off
+Erste Reihe	Front row
+Kichererbse	Giggle pea
+Luftballon ohne Leine	Runaway balloon
+Geheimes Tagebuch	Secret diary
+Zuckerschock	Sugar rush
+Taxi nach Hause	Taxi home
+Letztes Selfie	Last selfie
+Glitzer nimmt Anlauf	Glitter takes a run-up
+Zerhacktes Oh-ah	Chopped oh-ah
+Zerhacktes Ju-hi	Chopped yoo-hee
+Zerhackter Chor	Chopped choir
+Kleines Uuh	Little ooh
+Aah läuft hinterher	Aah tags along
+Eh, eh, eh, Moment	Eh, eh, eh, hang on
+Stimme auf Leiter	Voice on a ladder
+Einatmen, falsch rum	Breathe in, backwards
+Puderzucker	Icing sugar
+Funkenflug	Stray sparks
+Turnhalle klatscht	School gym claps
+Haarspray, zu viel	Too much hairspray
+Wumms mit Watte	Padded boom
+Schulterpolster-Akkord	Shoulder pad chord
+Rolltreppe abwärts	Escalator down
+# Bausteine und Klänge: Swing
+Tanztee leise	Tea dance soft
+Tanztee	Tea dance
+Tanztee voll	Tea dance full
+Tanztee Refrain	Tea dance chorus
+Lackschuh leise	Shiny shoe soft
+Lackschuh	Shiny shoe
+Lackschuh voll	Shiny shoe full
+Nur die Besen	Only brushes
+Federboa	Feather boa
+Trommel im Frack	Drum in tails
+Hosenträger	Braces
+Zu spät zum Ball	Late for the ball
+Taktlose Schritte	Offbeat steps
+Straßenparade	Street march
+Stepptanz	Tap dance
+Löffel am Sektglas	Spoon on a glass
+Onkel am Waschbrett	Washboard uncle
+Klatscht auf zwei	Claps on two
+Kastagnette in Eile	Hurried castanet
+Glocke am Revers	Bell on a lapel
+Tamburin im Frack	Tambourine in tails
+Schuhputzer	Shoeshiner
+Bongos mit Fliege	Bow-tie bongos
+Besen raus	Brushes out
+Trommler stolpert	Drummer trips
+Alles anhalten	Stop everything
+Marsch, marsch	Quick march
+Schuhe machen Lärm	Noisy shoes
+Kick macht Pause	Kick takes a break
+Tante am Schlagzeug	Auntie on drums
+Verbeugung	Deep bow
+Bass schlendert	Bass saunters
+Bass geht spazieren	Bass goes for a walk
+Bass nimmt zwei Stufen	Bass takes two steps
+Ausgedehnter Bummel	Extended stroll
+Fahrstuhl mit Musik	Lift with music
+Zwei Beine, ein Bass	Two legs, one bass
+Bass bleibt stehen	Bass stands still
+Gummisohle	Crepe sole
+Bartresen	Bar counter
+Unterm Tanzboden	Below the dance
+Tuba trägt Anzug	Tuba in a suit
+Bass packt ein	Bass packs up
+Nachschlag leise	Afterbeat soft
+Nachschlag	Afterbeat
+Nachschlag Refrain	Afterbeat chorus
+Klavier im Zylinder	Top hat piano
+Hundert Finger	Hundred fingers
+Klavier nickt kurz	Piano nods briefly
+Blech grüßt knapp	Curt brass greeting
+Geigen im Halbdunkel	Half-lit violins
+Orgel im Ballsaal	Ballroom organ
+Banjo rollt ab	Banjo rolls off
+Quetsche am Eingang	Doorway squeezebox
+Klarinetten zu dritt	Clarinets in threes
+Geigen tupfen	Violins dab
+Licht im Ballsaal	Ballroom lights
+Hut fällt vom Haken	Hat falls off its hook
+Klarinette fragt	Clarinet asks
+Klarinette weiß es	Clarinet knows
+Klarinette Refrain	Clarinet chorus
+Dämpfer auf Frage	Muted call
+Dämpfer auf Antwort	Muted reply
+Trompete am Balkon	Trumpet on a balcony
+Sax bestellt Limo	Sax orders lemonade
+Klavier hat Verspätung	Piano running late
+Fingerübung	Finger drill
+Geige tanzt allein	Violin dances alone
+Tablett voller Gläser	Tray of glasses
+Drei Töne reichen	Three notes will do
+Vorbei am Hausmeister	Past the caretaker
+Nachts vorm Café	Night café
+Tusch mit Hut	Hatted fanfare
+Trompete sagt Nöh	Trumpet says nah
+Trompete lacht aus	Trumpet scoffs
+Klarinette hebt ab	Clarinet takes off
+Kapelle, kurz	Band, short
+Kapelle, doppelt	Band, double
+Kapelle rutscht aus	Band slips
+Kapelle holt Luft	Band breathes in
+Besen wischt durch	Brush swishes by
+Platte läuft an	Record starts up
+Platte hat keine Lust	Reluctant record
+Klavier fällt Treppe	Piano falls downstairs
+Dabadu-dap	Dabadu-dap
+Limo geht auf	Lemonade opens
+Tusch rückwärts	Fanfare reversed
+Kratzer im Schellack	Shellac scratch
+Becken erschrickt	Startled cymbal
+# Bausteine und Klänge: Kino
+Riesen, weit weg	Giants, far away
+Riesen	Giants
+Riesen, sehr nah	Giants, very near
+Riesen Refrain	Giants chorus
+Verfolgung leise	Chase soft
+Verfolgung	Chase
+Verfolgung voll	Chase full
+Schwere Stiefel	Heavy boots
+Stadt bei Nacht	City by night
+Wache zieht auf	Guard turns out
+Drei gegen alle	Three against all
+Karawane	Camel train
+Turm mit Zahnrädern	Clockwork tower
+Endkampf	Final battle
+Hölzer im Dunkeln	Sticks in the dark
+Triangel, ganz fern	Triangle, far off
+Sand rieselt	Trickling sand
+Kleine Felle	Small drums
+Becken atmet	Cymbal inhales
+Schwarm von Trommeln	Swarm of drums
+Fell aus der Tiefe	Drum from the deep
+Kastagnette im Saal	Castanet in the hall
+Eisen auf Eisen	Iron on iron
+Paukenwirbel	Timpani roll
+Trommeln rollen an	Drums roll in
+Stille vorm Sturm	Hush before a storm
+Zwei harte Schläge	Two hard hits
+Pauken im Gespräch	Timpani in talks
+Trommeln fallen um	Drums fall over
+Wache rennt los	Guard sets off
+Schlusspunkt	Full stop
+Celli flüstern	Cellos whisper
+Celli in Achteln	Cellos in eighths
+Celli rennen	Cellos run
+Dunkler Boden	Dark floor
+Bläser aus der Tiefe	Horns from the deep
+Pauken treten auf	Enter the timpani
+Orgel im Fundament	Foundation organ
+U-Boot im Keller	Cellar submarine
+Schatten geht mit	Shadow tags along
+Abstieg ins Verlies	Down to the dungeon
+Grummeln im Boden	Rumbling floor
+Boden bleibt liegen	Floor stays put
+Geigen holen Luft	Violins breathe in
+Geigen in Achteln	Violins in eighths
+Geigen Refrain	Violin chorus
+Geigen zittern	Violins tremble
+Hörner halten Wache	Horns keep watch
+Hörner rufen zurück	Horns call back
+Chor im Nebel	Foggy choir
+Chor Refrain	Choir chorus
+Kreise aus Glas	Circles of glass
+Harfe rinnt	Harp trickles
+Leerer Saal	Empty hall
+Himmel reißt auf	Sky clears
+Spion im Lüftungsrohr	Spy in the air duct
+Orgel im Dom	Minster organ
+Abspann läuft	Credits roll
+Heldin kommt zu spät	Heroine arrives late
+Heldin hat gute Gründe	Heroine has reasons
+Heldin Refrain	Heroine chorus
+Fund auf dem Speicher	Found in the attic
+Schlüssel im Schnee	Key in the snow
+Geige erinnert sich	Violin remembers
+Chor ohne Worte	Wordless choir
+Cello erzählt	Cello’s tale
+Über den Wipfeln	Above the treetops
+Regen am Set	Rain on set
+Fanfare am Tor	Gate fanfare
+Treppe ins Licht	Stairs to the light
+Ruf aus dem Tal	Valley call
+Detektiv auf Socken	Detective in socks
+Saallicht geht an	House lights up
+Einschlag nebenan	Impact next door
+Tiefer Bläserstoß	Low horn stab
+Bläserstoß im Tunnel	Tunnel horn stab
+Spannung steigt	Rising tension
+Trommeln laufen an	Drums start up
+Rückwärtssog	Reverse pull
+Alles stürzt ab	Everything crashes
+Herz klopft lauter	Heart beats louder
+Etwas fliegt vorbei	Something flies past
+Geigen kriechen	Violins creep
+Chor sagt Ah	Choir says ah
+Chor zieht auf	Choir rolls in
+Feenstaub, reichlich	Fairy dust, plenty
+Die Uhr läuft	Clock’s ticking
+Stahl ächzt	Steel groans
+Ferner Donner	Distant thunder
+# Bausteine und Klänge: Traumwolke
+Kissenpuls leise	Pillow pulse soft
+Kissenpuls	Pillow pulse
+Kissenpuls voll	Pillow pulse full
+Kissenpuls Refrain	Pillow pulse chorus
+Niesel auf dem Dach	Drizzle on the roof
+Schlafwandler	Sleepwalker
+Schlafwandler wacher	Sleepwalker, waking
+Trommel hinterm Berg	Drum over the hill
+Drei Schafe laufen mit	Three sheep tag along
+Besen fegt Sterne	Broom sweeps stars
+Ebbe und Flut	Ebb and flow
+Fast ein Beat	Almost a beat
+Muscheln am Faden	Shells on a string
+Triangel wartet ab	Triangle bides time
+Rassel flüstert	Whispering shaker
+Klopfen am Steg	Knock on the jetty
+Bongo im Bademantel	Bongo in a bathrobe
+Tropfen im Eimer	Drops in a bucket
+Schellen von drüben	Bells from over there
+Tango nur geschlurft	Shuffled tango
+Besen holt Schwung	Broom winds up
+Becken atmet ein	Cymbal breathes in
+Pauken weit draußen	Timpani far out
+Kleiner Tomhügel	Little tom hill
+Fast umgekippt	Nearly toppled
+Rassel wird mutig	Shaker gets brave
+Nachttischlampe aus	Bedside lamp off
+Tiefe Ruhe	Deep calm
+Anker im Sand	Anchor in sand
+Kontrabass gähnt	Yawning double bass
+Zwei Töne, fertig	Two notes, done
+Puls unterm Kissen	Pulse under a pillow
+Linke Hand träumt	Left hand dreams
+Pedal mit Hausschuh	Pedal in slippers
+Lange Dünung	Long swell
+Wal dreht sich um	Whale rolls over
+Harfe ganz unten	Harp, way down
+Läuft neben dir her	Walks beside you
+Boden mit Teppich	Carpeted floor
+Erst mal abwarten	Wait and see
+Wattewolke	Cotton cloud
+Luftmatratze	Air bed
+Himmelbett	Four-poster
+Kristallatem	Crystal breath
+Klavier lässt Platz	Piano leaves room
+Klavier im Morgenrock	Dressing gown piano
+Harfe kämmt Wolken	Harp combs clouds
+Harfe zählt Schafe	Harp counts sheep
+Kalimba im Bett	Kalimba in bed
+Gitarre hat frei	Guitar’s day off
+E-Piano im Nebel	Foggy e-piano
+Gläser auf Zuruf	Glasses on call
+Spieluhr geht nach	Slow music box
+Chor hinter der Tür	Choir behind the door
+Akkordeon atmet aus	Accordion breathes out
+Zupfen ohne Schuhe	Plucking, no shoes
+Cello und Geduld	Cello and patience
+Rollo runter	Blind down
+Bist du noch wach?	Are you still awake?
+Jetzt schon	I am now
+Wolke sieben, links	Cloud nine, left
+Wolke sieben, rechts	Cloud nine, right
+Schaf Nummer acht	Sheep number eight
+Schaf Nummer neun	Sheep number nine
+Gläser haben Fernweh	Wistful glasses
+Hang zum Nichtstun	Handpan does nothing
+Brief an den Mond	Letter to the moon
+Mond liest nicht	Moon doesn’t read
+Drei Töne genügen	Three notes suffice
+Harfe lacht leise	Harp laughs softly
+Flöte sucht Decke	Flute seeks blanket
+Summen im Halbschlaf	Half-asleep humming
+Okarina am Fenster	Ocarina at the window
+Redet im Schlaf	Talks in its sleep
+Noch fünf Minuten	Five more minutes
+Eine Welle, bitte	One wave, please
+Kleine Welle hinterher	Little wave behind
+Landregen	Steady rain
+Tropfen im Topf	Drops in a pot
+Windspiel am Balkon	Balcony wind chimes
+Windspiel rückwärts	Wind chimes reversed
+Harfe kippt um	Harp tips over
+Wolke sagt Aah	Cloud says aah
+Wolke sagt Mmh	Cloud says mmm
+Klangschale	Singing bowl
+Klavier andersrum	Piano in reverse
+Gong unter Wasser	Underwater gong
+Wal hat Heimweh	Homesick whale
+Nebel zieht auf	Fog rolls in
+Weich gelandet	Soft landing
+# Bausteine und Klänge: Lagerfeuer
+Stampfkreis leise	Stomp circle soft
+Stampfkreis	Stomp circle
+Stampfkreis voll	Stomp circle full
+Stampfkreis Refrain	Stomp circle chorus
+Feldweg leise	Farm lane soft
+Feldweg	Farm lane
+Feldweg voll	Farm lane full
+Holzkiste	Wooden box
+Trommel auf dem Schoß	Drum on your lap
+Reel mit Gummistiefel	Reel in wellies
+Marsch zum Klohaus	March to the loo
+Glut statt Flamme	Embers, not flames
+Zwei Löffel	Two spoons
+Tamburin am Knie	Knee tambourine
+Klatschen, zu früh	Claps, too early
+Specht am Werk	Busy woodpecker
+Rassel aus Eicheln	Acorn shaker
+Geliehenes Waschbrett	Borrowed washboard
+Topf und Deckel	Pot and lid
+Bongo auf Baumstumpf	Tree stump bongo
+Fingerschnipser	Finger snaps
+Alle Füße	All feet
+Klatschen bis zur Eins	Clap to the one
+Holz fällt vom Stapel	Logs fall off the pile
+Stock auf Stein	Stick on stone
+Tamburin fällt um	Tambourine topples
+Einmal ums Feuer	Once round the fire
+Kurz verschluckt	Brief gulp
+Feuer aus	Fire out
+Stiefel links rechts	Boots left right
+Stiefel laufen los	Boots set off
+Stiefel tanzen	Boots dance
+Eimer mit Besenstiel	Bucket and broomstick
+Kontrabass auf Kies	Double bass on gravel
+Cello im Schlafsack	Cello in sleeping bag
+Tuba trägt Holz	Tuba carries logs
+Hat heute frei	Has the day off
+Daumen allein	Lone thumb
+Treppe zum Hochsitz	Steps to the hide
+Synkope mit Rucksack	Syncopated rucksack
+Brummt im Moos	Hums in the moss
+Feuer glimmt	Fire glows
+Feuer brennt	Fire burns
+Feuer lodert	Fire blazes
+Daumen weiß Bescheid	Thumb knows
+Banjo rollt los	Banjo rolls out
+Banjo hackt Holz	Banjo chops wood
+Quetsche atmet	Squeezebox sighs
+Quetsche tanzt	Squeezebox jigs
+Ukulele im Moos	Mossy ukulele
+Geigen wärmen sich	Violins warm up
+Fiedel brummt mit	Fiddle hums along
+Klavier im Vorzelt	Awning piano
+Gitarre zählt Funken	Guitar counts sparks
+Zupfgeigen im Gras	Grassy pizzicato
+Maultrommel nickt	Jaw harp nods
+Aah aus dem Zelt	Aah from the tent
+Letzter Schrumm	Last strum
+Wer hat das Holz?	Who’s got the logs?
+Ich bestimmt nicht	Not me, surely
+Alle rücken zusammen	Everyone squeezes up
+Hintere Reihe auch	Back row too
+Flöte ums Zelt	Flute by a tent
+Mücke am Ohr	Ear mosquito
+Tanz ums Brennholz	Firewood dance
+Eule fragt	Owl asks
+Fuchs winkt ab	Fox declines
+Pfiff durch die Lücke	Whistle through a gap
+Gitarre erzählt was	Guitar tells a tale
+Saloon ohne Tür	Saloon, no door
+Summen, Mund voll	Humming, mouth full
+Eine Runde noch	One more round
+Ukulele will ans Meer	Ukulele wants the sea
+Knistern, gemütlich	Cosy crackle
+Holz nachgelegt	Another log on
+Funken steigen auf	Sparks rising
+Streichholz an	Match struck
+Alle Mann stampfen	Everyone stomps
+Applaus, na ja	Applause, ish
+Hey ums Feuer	Fireside hey
+Ho aus dem Wald	Hoo from the woods
+Ein Schrumm	One strum
+Schrumm rückwärts	Strum reversed
+Banjo fällt hin	Banjo falls over
+Geige rutscht ab	Violin slips
+Quetsche holt Luft	Squeezebox inhales
+Eule vom Dienst	Owl on duty
+Flasche angepustet	Blown bottle
+Topfdeckel	Pan lid
+# Bausteine und Klänge: Schlagzeuger
+Rock 1: Warmspielen	Rock 1: Warm-up
+Rock 2: Zähe Ecke	Rock 2: Tough corner
+Rock 3: Feierabend	Rock 3: Clocking off
+Rock 4: Zappelfuß	Rock 4: Fidgety foot
+Rock 5: Vier zu vier	Rock 5: Four to four
+Rock 6: Blech offen	Rock 6: Open hats
+Rock 7: Auf der Kuppe	Rock 7: On the bell
+Rock 8: Schiebung	Rock 8: Pushing it
+Rock 9: Voller Einkauf	Rock 9: Full trolley
+Rock 10: Möbelpacker	Rock 10: Removal men
+Funk 1: Klinken putzen	Funk 1: Door to door
+Funk 2: Trockendock	Funk 2: Dry dock
+Funk 3: Zwei Zimmer	Funk 3: Two rooms
+Funk 4: Auf Kante	Funk 4: On edge
+Funk 5: Kein Zufall	Funk 5: No accident
+Funk 6: Gelenkig	Funk 6: Supple
+Funk 7: Geisternoten	Funk 7: Ghost notes
+Funk 8: Kribbeln	Funk 8: Tingles
+Funk 9: Fahrstuhlfuß	Funk 9: Lift foot
+Hip-Hop 1: Halbe Kraft	Hip-hop 1: Half power
+Hip-Hop 2: Kapuze	Hip-hop 2: Hoodie
+Hip-Hop 3: Bordstein	Hip-hop 3: Kerb
+Hip-Hop 4: Nachtbus	Hip-hop 4: Night bus
+Hip-Hop 5: Dachboden	Hip-hop 5: Attic
+Hip-Hop 6: Hinterhof	Hip-hop 6: Courtyard
+Soul 1: Warme Milch	Soul 1: Warm milk
+Soul 2: Sonntagsschuh	Soul 2: Sunday shoe
+Soul 3: Breites Kreuz	Soul 3: Big shoulders
+Soul 4: Tanztee	Soul 4: Tea dance
+Soul 5: Feiner Sand	Soul 5: Fine sand
+Soul 6: Fusseln	Soul 6: Fluff
+Pop 1: Flüstertüte	Pop 1: Megaphone
+Pop 2: Handtuchhalter	Pop 2: Towel rail
+Pop 3: Regenjacke	Pop 3: Raincoat
+Pop 4: Radiowetter	Pop 4: Radio weather
+Afro 1: Langer Atem	Afro 1: Long breath
+Afro 2: Offene Tür	Afro 2: Open door
+Afro 3: Kreisverkehr	Afro 3: Roundabout
+Afro 4: Alle Hände	Afro 4: All hands
+Latin 1: Halbe Drehung	Latin 1: Half turn
+Latin 2: Rand und Band	Latin 2: Rim and riot
+Latin 3: Küchenparty	Latin 3: Kitchen party
+Latin 4: Bergziege	Latin 4: Billy goat
+Parade 1: Straßenecke	Parade 1: Street corner
+Parade 2: Um den Block	Parade 2: Block lap
+Disco 1: Glatte Sohle	Disco 1: Smooth sole
+Disco 2: Kugel dreht	Disco 2: Mirror ball
+Reggae 1: Hängematte	Reggae 1: Hammock
+Reggae 2: Liegestuhl	Reggae 2: Deckchair
+Punk 1: Garagentor	Punk 1: Garage door
+Punk 2: Kurz und laut	Punk 2: Short and loud
+Jazz 1: Krumme Beine	Jazz 1: Wobbly legs
+Jazz 2: Rollkragen	Jazz 2: Polo neck
+Rand: Samba am Zaun	Rim: Samba by a fence
+Holz: Klopf an	Wood: Knock on
+Stäbe: Fast zu spät	Rods: Almost late
+Ride: Kuppe im Takt	Ride: Bell in time
+Ride: Große Schritte	Ride: Big steps
+Ride: Galopp	Ride: Gallop
+Glocke: Frühschicht	Bell: Early shift
+Hi-Hat: Atmet aus	Hi-hat: Breathes out
+Hi-Hat: Macht auf	Hi-hat: Opens up
+Hi-Hat: Halb offen	Hi-hat: Half open
+Hi-Hat: Tanzfläche	Hi-hat: Dance floor
+Rassel: Nebensatz	Shaker: Subclause
+Rassel: Eilpost	Shaker: Express
+Toms: Rollkoffer	Toms: Wheelie case
+Toms: Zwei Etagen	Toms: Two floors
+Congas: Hin und her	Congas: Back and forth
+Congas: Ein Fell	Congas: One drum
+Congas: Treppauf	Congas: Upstairs
+Bongos: Pausenlos	Bongos: Non-stop
+Fill 1: Räuspern	Fill 1: Ahem
+Fill 2: Kurzer Haken	Fill 2: Short hook
+Fill 3: Zwei Felle	Fill 3: Two drums
+Fill 4: Drei Stufen	Fill 4: Three steps
+Fill 5: Nachgereicht	Fill 5: Afterthought
+Fill 6: Blech geht auf	Fill 6: Cymbal opens
+Fill 7: Drei Murmeln	Fill 7: Three marbles
+Fill 8: Quer durch	Fill 8: Right across
+Fill 9: Marschgepäck	Fill 9: Full kit
+Fill 10: Aufgerafft	Fill 10: Pull together
+Fill 11: Zusammen los	Fill 11: All together
+Fill 12: Umweg	Fill 12: Detour
+Fill 13: Schulterblick	Fill 13: Shoulder check
+Fill 14: Hagelschauer	Fill 14: Hailstorm
+Fill 15: Zapfenstreich	Fill 15: Lights out
+Fill 16: Drei und drei	Fill 16: Three by three
+Fill 17: Kellertreppe	Fill 17: Cellar stairs
+Fill 18: Zickzack	Fill 18: Zigzag
+Fill 19: Dampfwalze	Fill 19: Steamroller
+Fill 20: Purzelbaum	Fill 20: Somersault
+Fill 21: Schotterweg	Fill 21: Gravel track
+Fill 22: Klare Ansage	Fill 22: Plain speaking
+Fill 23: Alle Mann	Fill 23: All hands
+Fill 24: Abrissbirne	Fill 24: Demolition
+Bass, nur das Nötige	Bass, bare minimum
+Bass geht mit	Bass tags along
+Bass federt	Bouncy bass
+Bass will auch rocken	Bass wants to rock too
+Bass bleibt im Keller	Bass stays downstairs
+Klavier hält still	Piano holds still
+Orgel im Rücken	Organ at your back
+Gitarre schiebt	Guitar pushes
+E-Piano nickt	E-piano nods
+Zupfen nebenbei	Casual plucking
+Bläser, kurz gefasst	Horns, in brief
+Frage in die Runde	Question for all
+Antwort von hinten	Answer from the back
+Mitsingen erlaubt	Singing allowed
+Bassdrum, trocken	Bass drum, dry
+Bassdrum aus dem Zug	Bass drum from a train
+Bassdrum, Festsaal	Bass drum, ballroom
+Snare, hochgezogen	Snare, pitched up
+Snare, tiefer gelegt	Snare, lowered
+Snare aus Blech	Metal snare
+Snare, volle Kante	Snare, full tilt
+Stock quer	Cross-stick
+Snarewirbel	Snare roll
+Wirbel bis zur Pointe	Roll to the punchline
+Tom, erste Reihe	Tom, front row
+Tom, letzte Reihe	Tom, back row
+Tom für Erwachsene	Tom for grown-ups
+Hi-Hat, eng	Hi-hat, tight
+Hi-Hat, Tür offen	Hi-hat, door open
+Ride, ein Schlag	Ride, one hit
+Crash, zum Merken	Crash, memorable
+Crash im Rückwärtsgang	Crash in reverse gear
+Vier Schläge vorweg	Four beats ahead

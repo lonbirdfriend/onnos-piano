@@ -1,0 +1,362 @@
+Flügel	Schlüssel eines Instruments
+Burgmüller - Etüde 09 - Die Jagd	Lied.cs
+Burgmüller - Etüde 12 - Der Abschied	Lied.cs
+Mozart - Türkischer Marsch	Lied.cs
+Schumann - Jugendalbum 10, Fröhlicher Landmann	Lied.cs
+Schumann - Träumerei	Lied.cs
+Tschaikowski - Altfranzösisches Lied	Lied.cs
+Beethoven - Für Elise	Lied.cs
+fe-mehr	SeiteFein.cs
+Höhe	steht als Höhe§ton in der Liste
+Lieder/	Ordnername
+Lieder/Eigene Songs	SeiteSongs.cs
+Lieder	Ordnername
+Weiter üben|	SeiteSongs.cs
+aeiouäöüyáàâéèêíóôúûå	Singen.cs
+äu	Singen.cs
+^(?:ge|be)(?=irr|imp|inh|urt|url|unr|unt|ur[^e]|ob|or)|(?:id|^f|^s|arm|all|mosch|tourn|gel)e(?=en$|en[^a-zäöüß]*$)|(?:famil|petersil|lin|lil|ser|fer|stud|akt|mater|komöd|präm|geran|ital|span|brasil|bri|per|foli|tragöd|klin|hebr)i(?=e)|(?:mus|jubil|lyz|kolloss|kolos|kolis)e(?=u)|^[nk]a(?=iv)|(?:ego|athe|hero|kaf|koka|moza|prosa|archa)(?:e|o|a)?(?=i[^e])|^(?:mak|zo)o(?=o)	Singen.cs
+^(?:ver|zer|ent|aus|auf|ein|mit|weg|hin|her|vor|ab|an|un|um|los|fort)(?=(?:sch[lrmnw]?|st?r?|spr?|spl|[bpgkfc]l|[bdgkpft]r|kn|gn|zw|qu|ch|pf[lr]?|[bcdfghjklmnpqrstvwxzß])[aeiouäöüy])	Singen.cs
+mit	Singen.cs
+^(?:[’'‘`´][a-zß]{1,2}|[a-z]{1,2}[’'‘`´])[^\p{L}]*$	Singen.cs
+  Töne 	Singen.cs
+ mit falscher Silbenzahl	Singen.cs
+Text	steht als Text§lied in der Liste
+: ziel mit mindestens drei Tönen fehlt	Tonleitern.cs
+: band oder anzahl fehlt	Tonleitern.cs
+ gibt es nicht	Tonleitern.cs
+: namen und ziel verschieden lang	Tonleitern.cs
+ ist nicht die Taste 	Tonleitern.cs
+ Lektionen zu Tonleitern und Blues	Tonleitern.cs
+Alle Töne auf 49 Tasten, ohne Oktavtaste	Tonleitern.cs
+Folge lässt sich vorspielen	Tonleitern.cs
+Beim Spielen geht die Lektion normal weiter	Tonleitern.cs
+g-Moll zeigt Es und Fis	Tonleitern.cs
+Sammlung geöffnet, jede neue Lektion ist drin	Tonleitern.cs
+Lektion aus der Sammlung läuft, danach käme die nächste von dort	Tonleitern.cs
+Esc führt zurück in die Sammlung an dieselbe Stelle	Tonleitern.cs
+Neuer Spielstand fängt vorn an	Tonleitern.cs
+Alles Alte geschafft: Dann sind die neuen dran	Tonleitern.cs
+Wer der Reihe nach geht, kommt an der neuen vorbei	Tonleitern.cs
+Übung: 	Uebungen.cs
+auf	Vortrag.cs
+Schlag gibt es nicht	Vortrag.cs
+keine Note	Vortrag.cs
+kein gleicher Ton danach	Vortrag.cs
+ Lektionen, keine Kennung doppelt	Vortrag.cs
+ fehlt im Lernweg	Vortrag.cs
+Reihenfolge: Puls früh, Punkt vor Punkte, Sprünge am Ende von Stufe 5, Stufe 6 ohne Sechzehntel am Anfang	Vortrag.cs
+wdh 1 2, p 1, auf 1:2 2, f 2, fermate 3	Vortrag.cs
+Wiederholungszeichen springt zurück: 	Vortrag.cs
+ Töne	Vortrag.cs
+Vorspielen wiederholt einmal und bremst bei der Fermate (	Vortrag.cs
+p ist leise, f ist laut, die Gabel liegt dazwischen	Vortrag.cs
+Flügel 
+Lieder
+ gleiche Taste 
+Unbekannter Schalter oder zu wenige Angaben: 
+Das hier ist nur das Werkzeug, kein ganzes Programm.
+Auffällig: 
+Lieder lesbar: 
+kicher:0.5:Mütze
+nies:0.9:Mütze
+nies:1.15:Mütze
+kratz:0.6:Mütze
+putz:0.9:Mütze
+kraul:1.4:Mütze
+guck:0.7:Mütze
+guck:1.6:Mütze
+schuettel:0.25:Mütze
+gaehn:1.1:Mütze
+klapper:0.4:Mütze
+huetchen:0.7:Mütze
+stolper:0.15:Mütze
+stolper:0.4:Mütze
+salto:0.15:Mütze
+salto:0.42:Mütze
+salto:0.55:Mütze
+salto:0.65:Mütze
+salto:0.85:Mütze
+salto:1.05:Mütze
+steh:1:Mütze
+zeig:1:Mütze
+einflug:1.05:Mütze
+einflug:1.33:Mütze
+abflug:0.5:Mütze
+auftauchen:1.2:Mütze
+hops:0.25:Mütze
+hops:0.9:Rote Mütze
+tanz:1.2:Kopfhörer
+schmoll:1.2:Mütze
+schmoll:2.2:Mütze
+tee:1.5:Mütze
+tee:3:Südwester
+schlaf:3:Mütze
+schreck:0.2:Mütze
+wut:0.7:Mütze
+FEHLER  Ausnahme außerhalb der Prüfung: 
+ Prüfungen, 
+alle
+ ist ein Raum
+ ohne Ränder
+ Höhe 
+ kennt keine Art 
+ gibt es nicht
+ ms alle Zeichnungen lesen
+ ms dieselbe noch einmal
+Taste
+aeiouäöüyAEIOUÄÖÜ
+wort:
+Fünfzehn Stück.
+Verstecke: 40 Stück, alle Namen und Texte verschieden
+Versteck 38 bringt ein Fundstück, aber nur eins
+Versteck 11 wartet, bis die Übung vorbei ist
+Ein normal gespieltes Lied löst keins aus (
+ Töne)
+Frei gespielt melden sich die Töne selten: 
+Unbekannte Prüfgruppe 
+PGM CHANGE + VALUE blättert vor: 
+VALUE läuft im Kreis
+VALUE über den Kanal wählt 
+VALUE im Start/Stop-Modus regelt die Lautstärke
+Hohe Taste schiebt die Oktave: 
+Höchster Ton 127 sichtbar
+Oktave folgt der gleichen Taste: 
+ von 
+ Stücken falsch, verschoben in 12 Tönen erkannt: 
+Beim normalen Spielen bleibt die Anzeige stehen (
+ von 4000 daneben)
+Takt-Hilfe legt Töne auf Sechzehntel
+Alle vier Töne sind da
+Vier Spuren auf verschiedenen Kanälen
+STOP hält an, auch den Beat
+STOP startet wieder, Beat ist zurück
+Speichern und Öffnen
+Leere Aufnahme hinterlässt nichts
+ aus der Aufnahme, 
+Höchstens sechs Spuren
+Neue Spur nimmt das neue Instrument
+Wechsel mitten in der Aufnahme beendet sie nicht
+Zweite Spur ist da
+Spur gelöscht, Zurückholen angeboten
+Spur zurückgeholt
+Ganzen Loop zurückgeholt
+spur|Flügel|1|0
+ von 6 sauber abgelehnt
+Seitenwechsel hält den Loop an
+Pedal vor dem ersten Ton ist dabei
+Zu spät gedrückt: 
+ Takt, kein doppelter Schlag (kleinster Abstand 
+Tonausgang neu geöffnet
+Lied wartet
+Falscher Ton gezählt
+Lied durchgespielt: 
+57 von 57
+Ganzes Lied: 
+Anhören läuft bis zum Schluss
+ Lieder gesetzt, 
+ mit langer Fassung, 
+ länger als eine Minute
+Lektion beginnt in der Mitte
+Notentrainer, alle Stufen drei Sterne
+Rhythmus, alle Stufen drei Sterne
+Blattspiel, alle Stufen drei Sterne
+Gehör, alle Stufen drei Sterne
+Akkorde, alle Stufen drei Sterne
+Sechs Bands laufen im Kreis
+Heute geübt
+Zukunft zählt nicht
+ Sprüche, alle mit gültiger Haltung
+ Anlässe haben Sprüche
+Alle Instrumentensprüche passen
+Erkennt Entchen, Elise und Tropfen
+Moin, Wicht! Nee, keine Beleidigung. So heißt bei uns einfach Mädchen.
+Onno redet zu Ende
+Längster Spruch hat 
+Flamme zeigt die Serie
+ Witze, keiner doppelt, längster Teil 
+ Kleidungsstücke in 
+ Möbel, 
+ Hintergründe
+ Tage mit etwas ganz Neuem, 
+ verschiedene Sachen, höchstens 
+hier
+Lieder/Eigene Songs/a.mid
+Startet sie nie, kommt die alte zurück
+Läuft sie, wird aufgeräumt
+Klemmt eine Datei, bleibt alles beim Alten
+Strom weg mittendrin: Nächster Start stellt alles wieder her
+Lieder/3 Extra für mich/Für Test.mid
+Lieder/3 Extra/Für dich.mid
+Lieder/3 Extra/Neu.mid
+Das persönliche Stück liegt nach dem Update nicht doppelt
+Lieder/3 Extra für mich/Neu.mid
+Lieder/3 Extra für mich/Für dich.mid
+Lieder/3 Extra
+Überflüssiges geht, Name und Klänge bleiben
+Pakete schreiben nicht nach draußen
+ hat Text und Tipp
+Zwei Ostfriesen im Flugzeug. „Drei Triebwerke sind ausgefallen, wir kommen drei Stunden später an.“ Und noch ein Satz, damit es eng wird.
+Und eine Zeile darunter
+Sprechblase verdeckt Onno nicht (
+ über 
+Draußen gefunden: 
+Nachzählen fällt auf
+Gruß kommt an
+Wörter aus Tönen
+Nur schwarze Tasten
+Danach ist die See wieder glatt
+Auf die Frage folgt nach 
+ Klicks der nächste Teil
+Klick auf Onno zeigt erst alles, dann den nächsten Teil
+Kunstpausen stehen nicht im Text
+Großansicht 
+Alles zurückgelegt
+Kaufen zieht Kluntjes ab und zieht an
+Ohne Kluntjes kein Kauf
+Onno hat eine Grundstimme, alle anderen kosten etwas oder sind da
+Alle acht Plätze lassen sich anziehen
+Teestube ist eingerichtet
+Möbel bleiben, wo man sie hinstellt
+Truhe nimmt Möbel auf
+Möbel lassen sich vor Onno stellen
+und wieder nach hinten
+Hebel lädt nach
+ endet mit 
+Hühner lassen sich treffen
+Nach dem Spielen zurück in der Teestube
+Titelbild startet mit einer Taste (
+Keine Zusatzprogramme mehr
+:von
+
+ein
+mit=
+mit
+: Den Ordner gibt es nicht
+: wird übersprungen, der Name hat einen Punkt zu viel
+Zwei Dateien mit demselben Kurznamen: 
+Dateiname muss wie 01-techno.txt aussehen
+Datei beginnt mit BOM
+Datei ist nicht UTF-8
+keine Noten darunter
+ hat schwarze Tasten
+: Ton außerhalb vom Instrument, wird um Oktaven verschoben
+Noten ohne Baustein darüber
+die Paketzeile braucht 7 Felder, hat 
+das Symbol „
+“ gibt es nicht
+Farbe wie #RRGGBB schreiben, nicht „
+Tempo muss zwischen 50 und 180 liegen, nicht „
+“ gibt es nicht. Möglich: 
+Paketname leer oder länger als 22 Zeichen
+vor dem ersten Baustein fehlt die Paketzeile
+Name leer oder länger als 22 Zeichen: „
+“ gibt es im Paket schon
+Dateiname nur aus a-z, 0-9 und Bindestrich: 
+die Datei klaenge/
+ ist 
+ braucht ein Schlagzeug, „
+“ ist keins
+ kann kein Schlagzeug nehmen
+keine Paketzeile gefunden
+, üblich sind 
+keine Zeile „# aufbau:“, der Würfel baut selbst
+“ ist nicht Takt|Name|Länge in Takten
+der Aufbau beginnt erst in Takt 
+“ ist nicht wie 36:X...x... geschrieben
+ Zeichen, erlaubt sind 16, 32 oder 64
+kein einziger Schlag
+“ verstehe ich nicht (wie C4+E4+G4-2! oder .-4)
+“ hat keine Länge
+“ ist zu hoch
+ Sechzehntel, erlaubt sind 16, 32 oder 64
+kein einziger Ton
+zu laut   
+zu leise  
+Pop|akkorde|Klavier-Akkorde|Flügel
+Hip-Hop|beat|Späti-Beat|Hip-Hop-Maschine
+Hip-Hop|melodie|Flötenhaken|Panflöte
+Disco|beat|Tanzfläche|Disco-Maschine
+Disco|bass|Hüpf-Bass|Synth-Bass
+Disco|akkorde|Geigenstöße|Streichorchester
+Disco|melodie|Diskokugel|Synth-Bläser
+Küste|beat|Deich-Stampfer|Pop-Schlagzeug
+Küste|beat|Kutter-Marsch|Besen-Schlagzeug
+Küste|bass|Dicke Tuba|Blasorchester
+Küste|akkorde|Quetschkommode|Akkordeon
+Küste|akkorde|Schunkel-Akkorde|Akkordeon
+Küste|melodie|Moin-Lied|Akkordeon
+Küste|melodie|Möwentanz|Geige
+Traum|melodie|Schlaflied|Querflöte
+Videospiel|melodie|Endgegner|Synth-Bläser
+Extras|bass|Große Glocke|Große Glocken
+fe-mehr
+*alle
+alle:
+Eigene Klänge
+Panflöte
+Antwort passt nicht
+zu groß
+Pfad führt hinaus
+Lieder/Eigene Songs/
+Eigene Klänge/
+Lieder/3 Extra/
+/Für dich.mid
+Für *.mid
+Für dich.mid
+Für 
+Für dich
+Eine Gruppe wurde nicht mit /g geschlossen
+Das Ding hat nichts zu zeichnen
+Zeile gehört zu keinem Ding
+ benutzt, aber keine Zeile farben
+ gibt es in der Palette nicht
+: Zeichnung reicht von x 
+, erlaubt ist x 
+: Spruch zu lang (höchstens 110 Zeichen)
+: Preis zwischen 20 und 600
+: id nur aus a-z, 0-9 und Bindestrich
+muenzen:alle
+zimmer:jetzt
+Wie bringt man ein ostfriesisches U-Boot
+Und wie versenkt
+Lahmer Grafikchip wird erkannt, ein guter bleibt
+Rechtsklick auf ein Lied
+Anhören per Rechtsklick
+Rechtsklick im Laden
+Rechtsklick im Schrank
+Draußen gibt es kein Möbelmenü
+Rechtsklick im Zimmer
+nichts zu zeichnen
+uoöaäeüi
+aeiouäöü
+uoaeiöäüy
+Moin! Hab gar nicht auf dich gewartet. Steh hier nur zufällig. Seit gestern.
+ 1 Tage
+ 1 Tag
+Lieder/3 Extra 
+Die Sprache wechselt nach einem Neustart. Der Spielstand wird vorher gesichert.	steht in beiden Sprachen im Code, weil der Hinweis in der gewählten Sprache erscheint
+Das persönliche Stück bleibt beim Update und liegt nicht doppelt	Prüfungsname
+Überflüssiges geht ohne Reste, Name und Klänge bleiben	Prüfungsname
+hutda:Mütze	Speichername
+ übersprungen	Prüfungsname
+übersprungen	Prüfungsname
+“ Schläge passen nicht zur Länge von 	Prüfungsname
+Verstecke stören nicht beim Spielen: 	Prüfungsname
+Lieder/1 Zum Anfangen	Ordner
+Nach dem Lied kam keine Auswertung.	Startprobe
+Der Spielautomat läuft nicht.	Startprobe
+Freude, schöner Götterfunken.mid	Dateiname
+Spielstände	Ordnername
+ wie mittags (	Selbsttest
+Die Meldung sagt, dass die Spur weg ist, nicht das Instrument: 	Selbsttest
+Die Spur mit 	Selbsttest
+UNMÖGLICH 	Selbsttest
+Unmöglich 	Selbsttest
+ Liedern. Längste Rechnung 	Selbsttest
+Aus dem Looper heraus geht der Loop aus, auch zu den Instrumenten: 	Selbsttest
+Von den Instrumenten in den Looper läuft er weiter	Selbsttest
+Fertig. Du kannst zurück ins Programm.	Konto.cs, Seite im Browser, dort gleich in beiden Sprachen
+Das ging nicht. Versuch es im Programm noch einmal.	Konto.cs, ebenso
+A-Za-z0-9ÄÖÜäöüß	Melden.cs, Muster
+([A-Za-z]:[\\/]{1,2}(?:Users|Benutzer|Dokumente und Einstellungen)[\\/]{1,2})[^\\/\n"<>|:]{1,60}	Melden.cs, Muster
+._%+-]{1,64} (?:at|ät) [	Melden.cs, Muster

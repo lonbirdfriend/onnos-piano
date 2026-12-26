@@ -1,0 +1,8 @@
+# Anmelden, Spielstand mitnehmen, Songs der anderen und „Problem melden“ im Windows-Programm. Was hier leer ist, gibt es im Programm nicht, und es läuft dann ganz ohne Netz
+# seite = Adresse der Webseite ohne Pfad, zum Beispiel https://beispiel.de. Muss mit https:// anfangen. „Problem melden“ und „Im Browser spielen“ brauchen nur sie
+# konto_adresse = Adresse des Supabase-Projekts, zum Beispiel https://abc.supabase.co
+# konto_schluessel = der ÖFFENTLICHE Schlüssel dazu (Publishable Key, sb_publishable_…). Einen geheimen Schlüssel (sb_secret_… oder service_role) nimmt das Programm nicht an, er gehört nie in diese Datei
+# Konto und Board erscheinen erst, wenn alle drei Angaben da sind. Woher sie kommen, steht in netz/konto/EINRICHTEN.md
+seite=
+konto_adresse=
+konto_schluessel=

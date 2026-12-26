@@ -1,0 +1,109 @@
+# Online: „Mehr“, Konto, Songs der anderen, Problem melden, Vollbild (Online.cs, OnlineSeiten.cs, MeldenSeite.cs und netz/bruecke/NetzOnline.cs)
+Songs der anderen, Konto, Problem melden	Other people’s songs, account, report a problem
+Vollbild (F11)	Full screen (F11)
+Vollbild verlassen (F11)	Leave full screen (F11)
+Songs der anderen	Other people’s songs
+Anhören, Sterne geben, selbst einen zeigen	Listen, give stars, show one of your own
+Dein Konto	Your account
+Anmelden	Sign in
+Abmelden	Sign out
+Dein Spielstand kommt auf jedes Gerät mit	Your progress follows you to every device
+Freiwillig. Alles geht auch ohne Konto.	Optional. Everything works without an account too.
+Problem melden	Report a problem
+Etwas klemmt? Zwei Sätze reichen	Something stuck? Two sentences will do
+Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos	Optional, through Buy Me a Coffee. Everything here stays free
+Im Browser spielen	Play in the browser
+Dasselbe Programm ohne Installation, auch auf dem Tablet	The same program, nothing to install, tablets included
+Für Windows laden	Download for Windows
+Zum Installieren, läuft auch ohne Internet	Installs properly and works without the internet
+Song den anderen zeigen	Show others your song
+Gerade kein Netz. Dein Spielstand liegt auf diesem Rechner und geht später mit.	No connection right now. Your progress is safe on this computer and will catch up later.
+Bitte melde dich noch einmal an.	Please sign in again.
+Dafür brauchst du ein Konto.	You need an account for this.
+Das Anmelden ging nicht. Fang bitte noch einmal an.	Signing in did not work. Please start again.
+Abgebrochen. Du bist nicht angemeldet.	Cancelled. You are not signed in.
+Der Link gilt nicht mehr. Fang bitte noch einmal an.	That link has expired. Please start again.
+Der Browser ging nicht auf. Versuch es gleich noch einmal.	The browser did not open. Please try again in a moment.
+Dieses Konto darf auf dem Board nichts mehr machen.	This account can no longer do anything on the board.
+Für heute ist es genug. Morgen geht es weiter.	That is enough for today. Come back tomorrow.
+Mehr als sechs Spielstände passen nicht in ein Konto.	An account holds six players at most.
+Das ist zu groß.	That is too big.
+Das ließ sich nicht lesen.	That could not be read.
+An deinen Spielstand komme ich gerade nicht heran. Ich versuche es weiter.	I can’t get at your progress right now. I’ll keep trying.
+Auf diesem Rechner liegt ein Spielstand, der bisher zu einem anderen Konto gehört. Er bleibt, wo er ist, bis du etwas anderes sagst.	Some progress on this computer belongs to a different account. It stays put until you say otherwise.
+Der Song ist noch zu kurz.	The song is still too short.
+Songs mit eigenen Aufnahmen bleiben bei dir. Nimm sie heraus, dann geht es.	Songs with your own recordings stay with you. Take them out and you are good to go.
+Der Titel ist zu kurz.	The title is too short.
+Der Titel ist zu lang, höchstens 40 Zeichen.	The title is too long, 40 characters at most.
+Im Titel gehen nur Buchstaben, Zahlen und einfache Satzzeichen.	Titles can only have letters, numbers and simple punctuation.
+Such dir bitte einen anderen Titel aus.	Please choose another title.
+Such dir erst einen Künstlernamen aus.	Choose an artist name first.
+Stimm bitte erst den Regeln zu.	Please agree to the rules first.
+Das ist ein Song, den es schon gibt. Bau ihn erst um.	This song already exists. Change it first.
+Den Song gibt es auf dem Board schon. Bau ihn erst um.	This song is already on the board. Change it first.
+Das ging gerade nicht. Versuch es gleich noch einmal.	That did not work. Please try again in a moment.
+Gerade kein Netz. Versuch es gleich noch einmal.	No connection right now. Please try again in a moment.
+Im Browser geht es weiter. Such dir dort aus, wie du dich anmeldest. Danach weiß das Programm von selbst Bescheid.	Carry on in the browser and choose how to sign in. The program will notice by itself when you are done.
+Mit einem Konto ist dein Spielstand auf jedem Gerät da, und du kannst deine Songs den anderen zeigen. Ohne Konto geht alles andere genauso. Ein neues Konto übernimmt deine Kluntjes von hier. Hast du schon eins, gelten die von dort.	With an account your progress is on every device, and you can show others your songs. Everything else works just the same without one. A new account takes over the Kluntjes you have here. If you already have one, its own count stands.
+Unter 16? Dann frag bitte erst deine Eltern.	Under 16? Please ask your parents first.
+Im Browser anmelden	Sign in with the browser
+Angemeldet mit {0}	Signed in as {0}
+Diese Adresse sieht niemand außer dir.	Nobody but you can see this address.
+Einen Moment …	One moment …
+Noch nicht abgeglichen.	Not synced yet.
+Zuletzt abgeglichen heute um {0}.	Last synced today at {0}.
+Zuletzt abgeglichen am {0} um {1}.	Last synced on {0} at {1}.
+Jetzt abgleichen	Sync now
+In dieses Konto übernehmen	Move it to this account
+Spielstand	Progress
+Sterne, Lektionen, Kluntjes, Zimmer, Loops und Songs gehen mit. Aufnahmen und eigene Klänge bleiben auf diesem Rechner.	Stars, lessons, Kluntjes, rooms, loops and songs come along. Recordings and your own sounds stay on this computer.
+Künstlername, deine Daten und „Konto löschen“ findest du auf der Webseite. Beim Abmelden bleibt dein Spielstand auf diesem Rechner.	Your artist name, your data and “Delete account” are on the website. If you sign out, your progress stays on this computer.
+Konto auf der Webseite	Account on the website
+Du bist angemeldet. Dein Spielstand kommt jetzt auf jedes Gerät mit.	You are signed in. Your progress now follows you to every device.
+Dein Konto ist abgemeldet. Unter „Mehr“ kannst du dich wieder anmelden.	Your account has been signed out. You can sign in again under “More”.
+Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner, und eine Nutzungsstatistik gibt es nicht. Nur wer sich unter „Mehr“ anmeldet, nimmt Spielstand, Name, Bild, Loops und Songs in sein Konto mit. Aufnahmen und eigene Klänge bleiben auch dann hier.	Progress, recordings, songs and your own sounds stay on this computer, and there are no usage statistics. Only signing in under “More” copies progress, name, picture, loops and songs to an account. Recordings and your own sounds stay here even then.
+Hier ist gerade jemand angemeldet. Darum gleicht das Programm den Spielstand alle paar Minuten mit dem Konto ab. Abmelden geht unter „Mehr“.	Someone is signed in here, so the program syncs progress with the account every few minutes. You can sign out under “More”.
+Hier ist gerade niemand angemeldet. Das Konto ist freiwillig.	Nobody is signed in here. The account is optional.
+„Problem melden“ schickt nur, was dort vor dem Senden aufgezählt wird. Der Text ist danach öffentlich, ein Bild sehen nur wir.	“Report a problem” only sends what it lists before you press Send. The text is public afterwards, a picture is seen only by us.
+Das alles liegt auf diesem Computer und, weil hier jemand angemeldet ist, im Konto. Sonst sieht es niemand.	All of this is on this computer and, because someone is signed in here, in the account. Nobody else can see it.
+Darin steckt eine eigene Aufnahme: {0}. Nimm sie heraus, dann geht es.	It contains a recording of your own: {0}. Take it out and you are good to go.
+Damit andere deinen Song hören können, brauchst du ein Konto.	You need an account so that others can hear your song.
+Song auf dem Board zeigen	Show a song on the board
+Noch einmal versuchen	Try again
+Wie willst du auf dem Board heißen?	What would you like to be called on the board?
+Dein echter Name steht nirgends.	Your real name is not shown anywhere.
+Andere Vorschläge	More ideas
+Titel	Title
+Dein Name dort: {0}	Your name there: {0}
+Alle können ihn hören und eine Kopie weiterbauen. Keine echten Namen, keine Adressen.	Everyone can listen to it and build on a copy. No real names, no addresses.
+Der Song ist von mir, und ich halte mich an die Regeln. Bin ich unter 16, wissen meine Eltern Bescheid.	I made this song and I will follow the rules. If I am under 16, my parents know.
+Dein Song ist auf dem Board.	Your song is on the board.
+Dein Song ist da	Your song is up
+Auf der Webseite siehst du, wie oft er gehört wird, und kannst ihn wieder zurückziehen.	The website shows how often it is played, and you can take it down there.
+Ansehen	Have a look
+Regeln lesen	Read the rules
+„{0}“ ist aus deinem Konto dazugekommen.	“{0}” has arrived from your account.
+von diesem Rechner	from this computer
+Seite „{0}“	page “{0}”
+Fassung {0}	version {0}
+Fenster {0}	window {0}
+dein Text	your text
+das Bild	the picture
+Das hattest du noch nicht gesendet.	You had not sent this yet.
+Mitgeschickt wird:	This will be sent:
+So steht dein Text dann da:	This is how your text will read:
+Bildschirmfoto	Screenshot
+Aus der Zwischenablage	From the clipboard
+In der Zwischenablage ist kein Bild.	There is no picture on the clipboard.
+Das Bild sehen nur wir, nach 30 Tagen ist es gelöscht. Zieh über alles, was niemand sehen soll.	Only we can see the picture, and it is deleted after 30 days. Drag over anything nobody should see.
+Bild weglassen	Leave picture out
+Senden	Send
+Danke, ist angekommen.	Thank you, we got it.
+Schreib bitte kurz, was los ist.	Please say briefly what is wrong.
+Heute kam schon sehr viel an. Dein Text bleibt hier liegen, versuch es morgen noch einmal.	A lot has come in today. Your text stays here, please try again tomorrow.
+Meldungen gehen gerade nicht. Dein Text bleibt hier liegen.	Reports are not working at the moment. Your text stays here.
+Das ging gerade nicht raus. Dein Text bleibt hier liegen, versuch es später noch einmal.	That did not go out. Your text stays here, please try again later.
+Der Text steht danach für alle lesbar im Internet. Bitte keine Namen, Adressen oder Telefonnummern.	Everyone on the internet will be able to read this text. Please leave out names, addresses and phone numbers.
+Was ist los?	What is wrong?
+Spielstand mitnehmen	Take your progress with you
+Freiwillig. Ein neues Konto übernimmt deinen Spielstand und deine {0} Kluntjes.	Optional. A new account takes over your progress and your {0} Kluntjes.

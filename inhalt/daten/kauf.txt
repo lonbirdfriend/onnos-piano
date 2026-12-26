@@ -1,0 +1,14 @@
+# Angaben auf der Seite „Für Erwachsene“. Was leer ist, wird dort nicht gezeigt. Verkauft wird hier nichts, das Programm ist kostenlos und quelloffen
+# kaffee = Adresse bei Buy Me a Coffee für alle, die freiwillig etwas geben möchten. Muss mit https:// anfangen
+# projekt = Adresse des Quelltexts, zum Beispiel https://github.com/besitzer/projekt. Die AGPL verlangt, dass man ihn von der Webfassung aus findet
+# kontakt = E-Mail für Fragen, Fehler und Sicherheitslücken. anbieter = Name, anschrift = Straße, Ort, Land in einer Zeile
+# webseite = Adresse der Webseite. quellen = Seite mit den Quelltexten von FluidSynth, libsndfile, mpg123 und LAME, am besten neben dem Download
+# Diese Datei ist die einzige Stelle für Name, Anschrift, Kontakt und Adressen: packen.ps1 setzt sie auch in LIESMICH, README und die Texte in lizenzen ein
+# Mit _en am Ende (kontakt_en, anschrift_en …) gilt eine Angabe nur auf Englisch
+kaffee=https://buymeacoffee.com/federbox
+projekt=https://github.com/lonbirdfriend/onnos-piano
+kontakt=
+anbieter=
+anschrift=
+webseite=
+quellen=

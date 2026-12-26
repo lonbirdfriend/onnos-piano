@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content">
+<title>Onnos Klavier</title>
+<meta name="description" content="Klavier lernen im Browser, kostenlos.">
+<meta name="theme-color" content="#0B1420">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Onno">
+<link rel="icon" href="../bild/favicon.ico" sizes="32x32"><link rel="icon" href="../bild/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../bild/icon-180.png"><link rel="manifest" href="spielen.webmanifest">
+<link rel="stylesheet" href="../konto/konto.css"><link rel="stylesheet" href="spielen.css">
+<link rel="preload" href="inhalt.gz" as="fetch" crossorigin>
+<script type="module" src="onno.js"></script>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Onnos Klavier"></canvas>
+<textarea id="f" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Eingabe"></textarea>
+<div id="laden" role="status"><img src="../bild/onno-steht.svg" alt="" width="150" height="190"><div class="tasten" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="satz"></p><div id="tat"></div></div>
+<div id="drehen" hidden><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><rect x="20" y="8" width="24" height="42" rx="5" fill="none" stroke="currentColor" stroke-width="4"/><path d="M52 34a20 20 0 0 1-14 22m0 0 2-8m-2 8 8 2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><p></p><button type="button"></button></div>
+<dialog id="tafel"><button id="zu" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg></button><div id="ort"></div></dialog>
+<noscript>Onnos Klavier braucht JavaScript.</noscript>
+</body>
+</html>

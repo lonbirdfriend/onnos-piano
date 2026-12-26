@@ -1,0 +1,7 @@
+@font-face{font-family:Outfit;src:url(/schrift/outfit-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Outfit;src:url(/schrift/outfit-semibold.woff2) format("woff2");font-weight:500 700;font-display:swap}
+html{color-scheme:dark;background:#0B1420;color:#F3F6F8;font:400 16px/1.5 Outfit,"Segoe UI",sans-serif}body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}main{flex:1}
+#kopf{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1240px;width:100%;box-sizing:border-box;margin:0 auto;padding:16px 20px 0}.marke{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-size:19px;min-height:44px}.marke b{font-weight:600}
+#wege{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#wege a{font-weight:600;color:#0F1D2E;background:#FF7A59;text-decoration:none;border-radius:14px;padding:12px 18px;line-height:22px}#wege a.leise{background:none;color:#9DB0C1;padding-inline:8px}#wege a:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid #FFC857;outline-offset:3px;border-radius:8px}#fuss{color:#9DB0C1;font-size:14px;max-width:1240px;width:100%;box-sizing:border-box;margin:0 auto;padding:18px 20px 26px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}#fuss a{color:inherit}
+.stoerung{max-width:640px;margin:12vh auto;padding:0 20px;font-size:19px;text-align:center}

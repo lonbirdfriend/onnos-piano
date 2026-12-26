@@ -1,0 +1,2908 @@
+p:techno:Keller leise|1.09
+p:techno:Keller|1.00
+p:techno:Keller voll|1.00
+p:techno:Keller Refrain|1.00
+p:techno:Halle leise|1.00
+p:techno:Halle|1.00
+p:techno:Halle voll|0.91
+p:techno:Kaputter Drucker|1.00
+p:techno:Nebelmaschine leise|1.09
+p:techno:Nebelmaschine|1.00
+p:techno:Nebelmaschine voll|1.00
+p:techno:Nebelmaschine Refrain|1.00
+p:techno:Schwerlast leise|1.15
+p:techno:Schwerlast|1.00
+p:techno:Schwerlast voll|1.00
+p:techno:Nur das Nötigste|1.00
+p:house:Dachgarten leise|1.05
+p:house:Dachgarten|1.00
+p:house:Dachgarten voll|1.00
+p:house:Dachgarten Refrain|1.00
+p:house:Hinterhof leise|1.10
+p:house:Hinterhof|1.00
+p:house:Hinterhof voll|1.00
+p:house:Barfuß im Gras|1.00
+p:house:Balkon leise|1.09
+p:house:Balkon|1.00
+p:house:Balkon voll|1.00
+p:house:Balkon Refrain|0.97
+p:house:Garagentür leise|1.32
+p:house:Garagentür|1.00
+p:house:Garagentür voll|0.99
+p:house:Mitternachtssnack|1.00
+p:drum-and-bass:Sprinter leise|1.01
+p:drum-and-bass:Sprinter|1.00
+p:drum-and-bass:Sprinter voll|1.00
+p:drum-and-bass:Sprinter Refrain|0.78
+p:drum-and-bass:Stolperkante leise|1.00
+p:drum-and-bass:Stolperkante|0.98
+p:drum-and-bass:Stolperkante voll|0.81
+p:drum-and-bass:Halbe Kraft|1.00
+p:drum-and-bass:Gegenwind leise|1.37
+p:drum-and-bass:Gegenwind|1.00
+p:drum-and-bass:Gegenwind voll|0.80
+p:drum-and-bass:Gegenwind Refrain|0.95
+p:drum-and-bass:Halbmond leise|1.18
+p:drum-and-bass:Halbmond|1.00
+p:drum-and-bass:Halbmond voll|0.79
+p:drum-and-bass:Vier auf den Boden|1.00
+p:trap:Parkdeck leise|1.21
+p:trap:Parkdeck|1.00
+p:trap:Parkdeck voll|1.00
+p:trap:Parkdeck Refrain|1.00
+p:trap:Nachtlinie leise|1.02
+p:trap:Nachtlinie|1.00
+p:trap:Nachtlinie voll|1.00
+p:trap:Schluckauf|1.00
+p:trap:Kiosk leise|1.48
+p:trap:Kiosk|1.00
+p:trap:Kiosk voll|1.00
+p:trap:Kiosk Refrain|1.00
+p:trap:Hinterhalt leise|1.00
+p:trap:Hinterhalt|1.00
+p:trap:Hinterhalt voll|1.00
+p:trap:Doppelte Portion|1.00
+p:lofi:Fensterbank leise|2.00
+p:lofi:Fensterbank|1.28
+p:lofi:Fensterbank voll|1.00
+p:lofi:Fensterbank Refrain|1.00
+p:lofi:Pantoffel leise|1.62
+p:lofi:Pantoffel|1.26
+p:lofi:Pantoffel voll|1.03
+p:lofi:Verschlafen|1.16
+p:lofi:Teppichkante leise|2.42
+p:lofi:Teppichkante|1.36
+p:lofi:Teppichkante voll|1.00
+p:lofi:Teppichkante Refrain|1.01
+p:lofi:Dachluke leise|1.89
+p:lofi:Dachluke|1.38
+p:lofi:Dachluke voll|1.00
+p:lofi:Herzklopfen|1.39
+p:synthwave:Küstenstraße leise|1.19
+p:synthwave:Küstenstraße|1.00
+p:synthwave:Küstenstraße voll|1.00
+p:synthwave:Küstenstr. Refrain|0.92
+p:synthwave:Neonregen leise|1.28
+p:synthwave:Neonregen|1.00
+p:synthwave:Neonregen voll|1.00
+p:synthwave:Verfolgungsjagd|1.00
+p:synthwave:Tunnelblick leise|1.17
+p:synthwave:Tunnelblick|1.00
+p:synthwave:Tunnelblick voll|1.00
+p:synthwave:Tunnelblick Refrain|1.00
+p:synthwave:Parkhaus leise|1.28
+p:synthwave:Parkhaus|1.00
+p:synthwave:Parkhaus voll|1.00
+p:synthwave:Ampel springt um|1.00
+p:rock:Garagentakt|1.00
+p:rock:Bassdrum und Mut|1.00
+p:rock:Geradeaus|1.00
+p:rock:Mit Geisternoten|0.98
+p:rock:Halbe Kraft|1.00
+p:rock:Trommelwald|1.00
+p:rock:Großer Refrain|0.92
+p:rock:Wilder Keller|0.71
+p:rock:Besen im Proberaum|1.30
+p:rock:Fahrt zum Baggersee|0.97
+p:rock:Zappelbude|0.88
+p:rock:Rempeln erlaubt|0.61
+p:rock:Glocke am Gurt|0.87
+p:rock:Schwerer Schrank|0.96
+p:rock:Ein Bein im Graben|0.82
+p:rock:Alles auf Anschlag|0.84
+p:funk:Nackter Backbeat|1.00
+p:funk:Einer nach dem andern|1.00
+p:funk:Halbe Hose|1.00
+p:funk:Geisterstunde|1.00
+p:funk:Socken auf Parkett|1.00
+p:funk:Schwitzige Disco|1.00
+p:funk:Stromkasten|1.00
+p:funk:Ganze Kapelle|1.00
+p:funk:Schleicht um den Block|1.25
+p:funk:Pfanne heiß|1.00
+p:funk:Links weiß nichts|1.00
+p:funk:Halbzeit im Plüsch|1.00
+p:funk:Umzug durchs Dorf|0.78
+p:funk:Disco mit Staubsauger|1.00
+p:funk:Eins, dann Chaos|1.00
+p:funk:Volles Blech|1.00
+p:reggae:Ein Tropfen|1.26
+p:reggae:Halb so eilig|1.23
+p:reggae:Sonnendeck|1.00
+p:reggae:Treppensteiger|1.09
+p:reggae:Dub im Keller|1.35
+p:reggae:Große Sonne|1.00
+p:reggae:Skafuß|1.07
+p:reggae:Ska mit Rückenwind|0.99
+p:reggae:Auf Zehenspitzen|1.37
+p:reggae:Läuft doch|1.00
+p:reggae:Drei, drei, zwei|1.00
+p:reggae:Trommeln am Feuer|1.00
+p:reggae:Dub mit Löchern|1.40
+p:reggae:Moped am Strandweg|1.00
+p:reggae:Skaschuhe|1.00
+p:reggae:Hochsaison|1.00
+p:techno:Uhrwerk|1.12
+p:techno:Shaker-Dauerlauf|1.00
+p:techno:Blechdose|1.00
+p:techno:Tomkarussell|0.46
+p:techno:Klackerkette|1.00
+p:techno:Dampfventil|1.00
+p:techno:Dreierpendel|1.16
+p:techno:Hydraulik|0.74
+p:techno:Ventilator|1.79
+p:techno:Tackerkolonne|0.94
+p:techno:Werkbank|0.60
+p:house:Congaluft|0.62
+p:house:Eiswürfel|1.38
+p:house:Fahrradklingel|1.07
+p:house:Schellenkranz|0.75
+p:house:Treppengeländer|1.00
+p:house:Klatschkreis|0.60
+p:house:Grillzange|1.00
+p:house:Sonnenschirm|1.35
+p:house:Handtrommelrunde|0.85
+p:house:Stufenklatscher|0.52
+p:house:Gießkanne|1.00
+p:drum-and-bass:Regenrinne|1.00
+p:drum-and-bass:Rasselbande|0.67
+p:drum-and-bass:Bongoflitzer|0.72
+p:drum-and-bass:Holzwurm|1.00
+p:drum-and-bass:Schienenstoß|1.00
+p:drum-and-bass:Weite Kuhglocke|1.00
+p:drum-and-bass:Kieselsteine|1.00
+p:drum-and-bass:Dschungel im Topf|0.40
+p:drum-and-bass:Laternenpfahl|1.00
+p:drum-and-bass:Tomgalopp|0.49
+p:drum-and-bass:Handgepäck|0.62
+p:trap:Zappelhut|1.74
+p:trap:Fingerschnips|1.16
+p:trap:Holzfuchs|1.21
+p:trap:Dunkle Bongos|0.83
+p:trap:Kühlschrank|1.15
+p:trap:Glasmurmeln|1.00
+p:trap:Münzwurf|1.06
+p:trap:Schatten klatscht|1.19
+p:trap:Tiefe Tonne|0.60
+p:trap:Fallender Groschen|1.15
+p:trap:Glocke aus Blech|1.00
+p:lofi:Regentropfen|1.54
+p:lofi:Teelöffel|1.00
+p:lofi:Reisdose|1.39
+p:lofi:Bongo unterm Tisch|1.00
+p:lofi:Streichholz|1.00
+p:lofi:Dielenknarzen|1.14
+p:lofi:Büroklammer|1.77
+p:lofi:Besen in der Ecke|1.92
+p:lofi:Leises Tamburin|1.00
+p:lofi:Congas auf Socken|0.66
+p:lofi:Erbsen im Glas|1.63
+p:synthwave:Zahnräder|1.04
+p:synthwave:Tamburin im Wind|0.98
+p:synthwave:Tomtelefon|0.47
+p:synthwave:Neonklatscher|0.76
+p:synthwave:Kuhglockengeist|1.00
+p:synthwave:Blinkersignal|1.00
+p:synthwave:Kassettenklappern|1.00
+p:synthwave:Ferne Trommeln|0.63
+p:synthwave:Funkelbecken|1.00
+p:synthwave:Stadtautobahn|0.96
+p:synthwave:Doppelklatscher|0.81
+p:rock:Schellenkranz|0.81
+p:rock:Kuhglocke ohne Kuh|1.00
+p:rock:Rasselbande|1.38
+p:rock:Hände aus den Taschen|0.89
+p:rock:Stöckchen holen|1.00
+p:rock:Rassel an, Kopf aus|1.00
+p:rock:Holzkiste mit Gefühl|0.79
+p:rock:Blech am Rand|1.00
+p:funk:Conga-Klatsch|0.74
+p:funk:Glocke mit Meinung|1.00
+p:funk:Schüttelfrost|1.00
+p:funk:Tamburin-Tante|1.00
+p:funk:Bongo auf Abwegen|0.82
+p:funk:Klanghölzer im Flur|0.92
+p:funk:Trommel mit Bauchweh|0.77
+p:funk:Klatschen, aber lässig|1.00
+p:reggae:Herzklopftrommel|0.81
+p:reggae:Rassel im Halbschlaf|2.05
+p:reggae:Zwei Glocken, ein Weg|1.00
+p:reggae:Bongos am Strand|1.00
+p:reggae:Ska-Tamburin|1.00
+p:reggae:Bambus im Wind|1.08
+p:reggae:Reibe an der Düne|1.20
+p:reggae:Kuhglocke im Echo|1.01
+p:reggae:Timbales nebenbei|1.00
+p:techno:Luft anhalten|1.00
+p:techno:Snaretreppe|0.91
+p:techno:Tomrutsche|0.80
+p:techno:Großer Anlauf|0.93
+p:techno:Türknall|1.00
+p:techno:Kurzschluss|1.00
+p:techno:Fließband stockt|1.00
+p:techno:Klatschlawine|1.00
+p:techno:Pause mit Ansage|1.00
+p:house:Kurz mal lauschen|1.00
+p:house:Stufen rauf|0.89
+p:house:Bongosturz|1.00
+p:house:Glas fällt um|1.00
+p:house:Tür zu|1.00
+p:house:Stühle rücken|1.00
+p:house:Leiter hoch|0.85
+p:house:Drei Klatscher|1.00
+p:house:Zwei Takte Vorfreude|1.00
+p:drum-and-bass:Vollbremsung|0.81
+p:drum-and-bass:Trommelfell|0.57
+p:drum-and-bass:Treppensturz|0.61
+p:drum-and-bass:Anlauf zum Sprung|0.88
+p:drum-and-bass:Bogenlampe|0.98
+p:drum-and-bass:Kurz stolpern|0.68
+p:drum-and-bass:Beckenrand|0.52
+p:drum-and-bass:Doppelter Salto|0.61
+p:drum-and-bass:Stille mit Snare|0.84
+p:trap:Licht aus|1.28
+p:trap:Murmelbahn|1.00
+p:trap:Tomkeller|0.83
+p:trap:Aufzug nach oben|1.00
+p:trap:Garagentor|1.00
+p:trap:Drei Türen zu|1.00
+p:trap:Rolle vorwärts|1.00
+p:trap:Taschenlampe leer|1.02
+p:trap:Glas und Donner|1.00
+p:lofi:Umblättern|1.39
+p:lofi:Stolperschritt|1.00
+p:lofi:Kissenschlacht|1.00
+p:lofi:Augen zu|1.50
+p:lofi:Buch zu|1.48
+p:lofi:Nochmal eingenickt|1.35
+p:lofi:Besenrunde|1.27
+p:lofi:Drei Stufen runter|1.00
+p:lofi:Plattenpause|1.27
+p:synthwave:Große Tomtreppe|0.79
+p:synthwave:Neonblitz|0.85
+p:synthwave:Zündschlüssel|1.00
+p:synthwave:Auffahrt|0.98
+p:synthwave:Motor aus|1.00
+p:synthwave:Tom-Pingpong|0.94
+p:synthwave:Gegen die Wand|0.62
+p:synthwave:Schranke geht auf|1.00
+p:synthwave:Stille auf der Spur|1.00
+p:rock:Einmal drum herum|0.72
+p:rock:Anlauf nehmen|0.64
+p:rock:Treppe gefallen|0.77
+p:rock:Vollbremsung|0.66
+p:rock:Stecker raus|0.57
+p:rock:Rums mit Pause|0.62
+p:rock:Rolltreppe defekt|0.85
+p:rock:Zwei Hände, ein Tom|0.68
+p:rock:Zwei Takte Eskalation|0.45
+p:rock:Letzter Versuch|0.70
+p:funk:Knochenbrecher|0.87
+p:funk:Snare hat das Wort|0.79
+p:funk:Tom sagt auch was|0.91
+p:funk:Luft anhalten|0.91
+p:funk:Punkt, aus, Eins|1.00
+p:funk:Sieben Streiche|0.81
+p:funk:Zwei zanken sich|0.79
+p:funk:Hände fliegen tief|0.89
+p:funk:Erst nix, dann alles|0.69
+p:reggae:Timbales mit Rabatz|1.00
+p:reggae:Kurz gestolpert|1.00
+p:reggae:Tomate rollt weg|1.00
+p:reggae:Ska-Schluckauf|0.78
+p:reggae:Füße in den Sand|1.00
+p:reggae:Eimer kippt um|1.00
+p:reggae:Leise raus|1.51
+p:reggae:Schnarre sagt Moin|1.00
+p:reggae:Pauke ohne Eile|1.00
+p:techno:Gummiball ruhig|1.00
+p:techno:Gummiball treibend|1.00
+p:techno:Gummiball Refrain|1.00
+p:techno:Säurebad|0.85
+p:techno:Tiefgarage|0.92
+p:techno:Drei gegen vier|0.96
+p:techno:Endstation Bass|0.91
+p:techno:Förderband|1.00
+p:techno:Kabeltrommel|0.88
+p:techno:Pressluft|0.96
+p:techno:Unter der Halle|0.93
+p:techno:Kein Handyempfang|1.00
+p:house:Sofa ruhig|1.00
+p:house:Sofa treibend|1.00
+p:house:Sofa Refrain|0.94
+p:house:Orgelkeller|1.00
+p:house:Hüpfkästchen|1.00
+p:house:Lange Leitung|0.94
+p:house:Haltestelle Bass|1.00
+p:house:Wäscheleine|1.00
+p:house:Kühltasche|1.00
+p:house:Oktavensprung|1.00
+p:house:Langer Atem|0.93
+p:house:Kontrabass im Garten|1.00
+p:drum-and-bass:Unterwelt ruhig|0.92
+p:drum-and-bass:Unterwelt treibend|0.96
+p:drum-and-bass:Unterwelt Refrain|0.88
+p:drum-and-bass:Brummkreisel|0.73
+p:drum-and-bass:Kontraständchen|1.00
+p:drum-and-bass:Halt und los|0.94
+p:drum-and-bass:Ausrollen|0.87
+p:drum-and-bass:Tiefflug|0.85
+p:drum-and-bass:Gummistiefel|1.00
+p:drum-and-bass:Bodennebel|0.89
+p:drum-and-bass:Quietscheente|0.77
+p:drum-and-bass:Spaziergang im Regen|1.00
+p:trap:Wummer ruhig|0.96
+p:trap:Wummer treibend|0.95
+p:trap:Wummer Refrain|0.86
+p:trap:Rutschpartie|0.89
+p:trap:Zeitlupe|0.87
+p:trap:Klopfzeichen|1.00
+p:trap:Akku leer|0.86
+p:trap:Nachbars Anlage|0.84
+p:trap:Sirup|0.93
+p:trap:Kellertreppe|0.93
+p:trap:Dreimal kurz|1.00
+p:trap:Grummeln im Bauch|0.76
+p:lofi:Kakao ruhig|1.00
+p:lofi:Kakao treibend|1.00
+p:lofi:Kakao Refrain|1.00
+p:lofi:Kater auf Samt|0.96
+p:lofi:Kontrabrumm|1.00
+p:lofi:Fauler Sonntag|1.00
+p:lofi:Decke drüber|1.00
+p:lofi:Müder Dackel|1.00
+p:lofi:Honigglas|1.00
+p:lofi:Hausschuh-Funk|1.00
+p:lofi:Spaziergang zum Bäcker|1.00
+p:lofi:Halb wach|1.00
+p:synthwave:Motor ruhig|0.97
+p:synthwave:Motor treibend|1.00
+p:synthwave:Motor Refrain|1.00
+p:synthwave:Rücklicht|0.92
+p:synthwave:Mitternachtsrunde|0.91
+p:synthwave:Kassettendeck|1.00
+p:synthwave:Garage Bass|0.86
+p:synthwave:Tempomat|0.95
+p:synthwave:Standstreifen|0.96
+p:synthwave:Schlagloch|1.00
+p:synthwave:Beifahrer|1.00
+p:synthwave:Kurve in Zeitlupe|0.88
+p:rock:Achtel, was sonst|1.00
+p:rock:Locker bleiben|1.00
+p:rock:Treppenhaus|1.00
+p:rock:Brummbär|0.88
+p:rock:Mehr Pause als Bass|1.00
+p:rock:Große Wellen|1.00
+p:rock:Angeber am Bass|1.00
+p:rock:Oben, unten, oben|1.00
+p:rock:Punkt, Punkt, Komma|1.00
+p:rock:Bass drückt sich|1.00
+p:rock:Sechzehntel-Säge|1.00
+p:rock:Wandert durchs Haus|1.00
+p:rock:Ein Ton, viel Meinung|0.90
+p:funk:Auf die Eins|1.00
+p:funk:Fauler Freitag|1.01
+p:funk:Daumenkino|0.93
+p:funk:Kleine Schritte|1.00
+p:funk:Gummiband|0.93
+p:funk:Kellertreppe|1.00
+p:funk:Fast schon ein Solo|0.96
+p:funk:Kaugummi unterm Schuh|0.93
+p:funk:Bass guckt um die Ecke|1.00
+p:funk:Sechzehn kleine Bässe|1.00
+p:funk:Nur das Nötigste|1.10
+p:funk:Oktaven im Aufzug|1.00
+p:funk:Langer Spaziergang|1.00
+p:reggae:Tiefenentspannt|1.00
+p:reggae:Lässt die Eins weg|1.00
+p:reggae:Untergeschoss|1.00
+p:reggae:Füße hoch|1.00
+p:reggae:Barfuß treppab|1.00
+p:reggae:Ska-Spaziergang|1.00
+p:reggae:Springt übers Handtuch|1.00
+p:reggae:Geht nur im Kreis|1.00
+p:reggae:Eins, zwei, weg|1.00
+p:reggae:Schwerer als Sand|0.90
+p:reggae:Bass hat Rückenwind|1.00
+p:reggae:Drei Takte Geduld|1.16
+p:reggae:Morgens am Steg|1.00
+p:techno:Nebel Fläche|0.83
+p:techno:Nebel Rhythmus|0.62
+p:techno:Nebel Refrain|0.47
+p:techno:Echo im Schacht|0.68
+p:techno:Leuchtröhre|0.89
+p:techno:Glaspuls|0.81
+p:techno:Kolbenmotor|0.75
+p:techno:Flutlicht|0.36
+p:techno:Licht an|0.41
+p:techno:Grubenlampe Fläche|1.00
+p:techno:Grubenlampe Puls|0.63
+p:techno:Sirenenstich|0.58
+p:techno:Rolltreppe|0.66
+p:techno:Kirche im Keller|0.54
+p:techno:Dreiklang im Takt|0.50
+p:house:Abendsonne Fläche|0.63
+p:house:Abendsonne Rhythmus|0.45
+p:house:Abendsonne Refrain|0.42
+p:house:Klavier im Flur|0.56
+p:house:Orgelstupser|0.65
+p:house:Schrammelecke|0.49
+p:house:Perlenvorhang|0.61
+p:house:Wippe|0.72
+p:house:Sonne weg|0.69
+p:house:Blaue Stunde Takt|0.49
+p:house:Blaue Stunde Refrain|0.43
+p:house:Klavier hämmert|0.46
+p:house:Geigen auf Durchzug|0.47
+p:house:Ukulele im Bad|0.57
+p:house:Tropfender Hahn|0.52
+p:drum-and-bass:Wolkenbahn Fläche|0.80
+p:drum-and-bass:Wolkenbahn Rhythmus|0.47
+p:drum-and-bass:Wolkenbahn Refrain|0.37
+p:drum-and-bass:Harfenregen|0.66
+p:drum-and-bass:Zugfenster|0.69
+p:drum-and-bass:Traumteppich|1.00
+p:drum-and-bass:Kurzwelle|0.50
+p:drum-and-bass:Streicherwelle|0.42
+p:drum-and-bass:Heimkommen|0.54
+p:drum-and-bass:Hochhausdach Fläche|0.72
+p:drum-and-bass:Hochhausdach Schlag|0.58
+p:drum-and-bass:Hochhausdach Refrain|0.40
+p:drum-and-bass:Sanduhr|0.69
+p:drum-and-bass:Gitarre in Eile|0.57
+p:drum-and-bass:Glöckchen im Tunnel|0.85
+p:trap:Mondlicht Fläche|0.79
+p:trap:Mondlicht Rhythmus|0.60
+p:trap:Mondlicht Refrain|0.51
+p:trap:Zupfnacht|0.84
+p:trap:Uhrturm|0.72
+p:trap:Flackerlicht|0.74
+p:trap:Kalte Finger|0.88
+p:trap:Nebelhorn|0.58
+p:trap:Mond weg|0.66
+p:trap:Rabenflug Fläche|1.00
+p:trap:Rabenflug Zupfen|0.87
+p:trap:Rabenflug Refrain|0.41
+p:trap:Cembalo im Nebel|0.75
+p:trap:Tiefe Streicher|0.46
+p:trap:Glocken auf Abstand|0.73
+p:lofi:Plüschsofa Fläche|0.65
+p:lofi:Plüschsofa Rhythmus|0.59
+p:lofi:Plüschsofa Refrain|0.70
+p:lofi:Zerlesenes Buch|0.99
+p:lofi:Wohnzimmerjazz|0.58
+p:lofi:Kerzenwachs|1.00
+p:lofi:Schallplatte|0.62
+p:lofi:Hängematte|0.77
+p:lofi:Gute Nacht|0.62
+p:lofi:Samstag Fläche|1.00
+p:lofi:Samstag Zupfen|0.90
+p:lofi:Samstag Refrain|0.45
+p:lofi:Harfe im Hausflur|0.80
+p:lofi:Orgel auf Zehen|0.69
+p:lofi:Klavier mit Kaugummi|1.00
+p:synthwave:Horizont Fläche|0.86
+p:synthwave:Horizont Rhythmus|0.54
+p:synthwave:Horizont Refrain|0.60
+p:synthwave:Lichterkette|0.93
+p:synthwave:Sternenradio|0.66
+p:synthwave:Glasfassade|0.59
+p:synthwave:Chor am Strand|0.58
+p:synthwave:Leitplanke|0.60
+p:synthwave:Horizont Ende|0.58
+p:synthwave:Wolkenkratzer Fläche|0.96
+p:synthwave:Wolkenkratzer Takt|0.47
+p:synthwave:Wolkenkratzer Refrain|0.46
+p:synthwave:Rasterfahrt|0.68
+p:synthwave:Klavier im Autoradio|0.76
+p:synthwave:Streicher auf Zack|0.77
+p:rock:Dicke Quinten|0.65
+p:rock:Handballen|0.77
+p:rock:Einmal und Schluss|0.65
+p:rock:Zupfen im Regen|0.76
+p:rock:Synkopenbrett|0.80
+p:rock:Kurz mal hängen|0.51
+p:rock:Orgel im Nebel|0.69
+p:rock:Klavier hat Hunger|0.49
+p:rock:Lagerfeuer eskaliert|0.54
+p:rock:Quinten im Galopp|0.80
+p:rock:Erst mal ausklingen|0.44
+p:rock:Hammerorgel|0.50
+p:rock:Lagerfeuer im Mai|0.79
+p:rock:Geigen mit Lederjacke|0.66
+p:rock:Vorhang aus Strom|0.79
+p:rock:Aufstehen, bitte|0.70
+p:funk:Kratzgitarre|0.55
+p:funk:Nur auf zwei und vier|0.76
+p:funk:Cembalo kann auch|0.68
+p:funk:Samtsessel|0.64
+p:funk:Bläser um die Ecke|0.57
+p:funk:Orgel hat Schluckauf|0.61
+p:funk:Hörner halten durch|0.58
+p:funk:Blubberleitung|1.00
+p:funk:Klavier im Türrahmen|0.62
+p:funk:Alle auf die Eins|0.65
+p:funk:Wah macht die Tür auf|0.54
+p:funk:E-Piano mit Hut|0.52
+p:funk:Blech im Stakkato|0.52
+p:funk:Orgel auf dem Teppich|1.00
+p:funk:Eine Saite reicht|0.90
+p:funk:Klavier in Lackschuhen|0.49
+p:funk:Streicher auf Rollen|0.56
+p:reggae:Schrammel auf und|0.65
+p:reggae:Klavier auf und|0.57
+p:reggae:Blubberorgel|0.64
+p:reggae:Orgel in der Sonne|0.99
+p:reggae:Ska-Schrammel|0.55
+p:reggae:Bläser im Chor|0.51
+p:reggae:Ukulele im Liegestuhl|0.63
+p:reggae:Blech aus der Tonne|0.86
+p:reggae:Sonne weg, Licht aus|0.69
+p:reggae:Zweimal schrammeln|0.64
+p:reggae:Orgel mit Echo|0.82
+p:reggae:Zupfen im Sand|0.78
+p:reggae:Himmel über Juist|0.96
+p:reggae:Marimba macht Pause|0.92
+p:reggae:Klavier am Nachmittag|0.58
+p:reggae:Banjo auf Abwegen|1.00
+p:techno:Nachtbus Frage|0.97
+p:techno:Nachtbus Antwort|0.92
+p:techno:Nachtbus Refrain|0.95
+p:techno:Blinklicht Frage|1.00
+p:techno:Blinklicht Antwort|1.00
+p:techno:Dreierschleife|0.70
+p:techno:Morgens um sechs|0.87
+p:techno:Letzte Bahn|0.80
+p:techno:Notausgang Frage|0.94
+p:techno:Notausgang Antwort|0.97
+p:techno:Notausgang Refrain|0.82
+p:techno:Morsezeichen|1.00
+p:techno:Neonfisch|0.79
+p:techno:Leere Halle|0.81
+p:techno:Zwei Töne reichen|1.00
+p:house:Dachgarten Frage|0.86
+p:house:Dachgarten Antwort|0.85
+p:house:Dachgarten Lied|0.90
+p:house:Limonade Frage|1.00
+p:house:Limonade Antwort|1.00
+p:house:Fensterputzer|1.00
+p:house:Sonnenaufgang|0.75
+p:house:Feierabend|0.87
+p:house:Nachbarskatze Frage|0.75
+p:house:Nachbarskatze Antwort|0.75
+p:house:Nachbarskatze Lied|0.88
+p:house:Trompete am Fenster|1.05
+p:house:Klingelstreich|1.00
+p:house:Orgel pfeift mit|0.93
+p:house:Letzter auf der Party|0.82
+p:drum-and-bass:Regentram Frage|1.00
+p:drum-and-bass:Regentram Antwort|1.00
+p:drum-and-bass:Regentram Refrain|0.84
+p:drum-and-bass:Glühwürmchen Frage|1.00
+p:drum-and-bass:Glühwürmchen Antwort|1.00
+p:drum-and-bass:Pfützenspringer|0.86
+p:drum-and-bass:Nebelmorgen|0.65
+p:drum-and-bass:Letzter Tropfen|1.00
+p:drum-and-bass:Papierflieger Frage|0.60
+p:drum-and-bass:Papierflieger Antwort|0.80
+p:drum-and-bass:Papierflieger Lied|0.96
+p:drum-and-bass:Funkloch|1.00
+p:drum-and-bass:Schlafender Riese|0.73
+p:drum-and-bass:Kaugummi am Schuh|1.00
+p:drum-and-bass:Wetterhahn|0.98
+p:trap:Eisblume Frage|1.00
+p:trap:Eisblume Antwort|1.00
+p:trap:Eisblume Refrain|0.89
+p:trap:Straßenkatze Frage|1.00
+p:trap:Straßenkatze Antwort|1.00
+p:trap:Dominosteine|1.00
+p:trap:Letzte Laterne|1.03
+p:trap:Schlüsselbund|1.00
+p:trap:Schneefuchs Frage|1.00
+p:trap:Schneefuchs Antwort|1.00
+p:trap:Schneefuchs Refrain|0.96
+p:trap:Klavier bei Nacht|1.00
+p:trap:Drei Blinzler|1.00
+p:trap:Taschendieb|0.96
+p:trap:Pfeifen im Dunkeln|1.00
+p:lofi:Papierboot Frage|1.00
+p:lofi:Papierboot Antwort|1.00
+p:lofi:Papierboot Refrain|0.83
+p:lofi:Schneekugel Frage|1.00
+p:lofi:Schneekugel Antwort|1.00
+p:lofi:Tagtraum|1.00
+p:lofi:Regenpause|0.65
+p:lofi:Welt auf leise|1.00
+p:lofi:Bäckerduft Frage|0.87
+p:lofi:Bäckerduft Antwort|0.81
+p:lofi:Bäckerduft Refrain|1.00
+p:lofi:Milchschaum|1.00
+p:lofi:Gitarre am Fluss|1.00
+p:lofi:Langsamer Aufzug|1.00
+p:lofi:Kopf auf der Bank|0.83
+p:synthwave:Fernlicht Frage|0.87
+p:synthwave:Fernlicht Antwort|0.87
+p:synthwave:Fernlicht Refrain|1.00
+p:synthwave:Münztelefon Frage|1.00
+p:synthwave:Münztelefon Antwort|0.96
+p:synthwave:Rückspiegel|0.82
+p:synthwave:Nachthimmel|0.86
+p:synthwave:Abspann|0.89
+p:synthwave:Leuchtschrift Frage|0.95
+p:synthwave:Leuchtschrift Antwort|0.92
+p:synthwave:Leuchtschrift Refrain|0.92
+p:synthwave:Letzte Ausfahrt|0.91
+p:synthwave:Pixelregen|1.00
+p:synthwave:Gitarre am Horizont|1.00
+p:synthwave:Zwei Worte zum Mond|1.00
+p:rock:Riff mit Stiefeln|1.20
+p:rock:Hallo Keller?|0.95
+p:rock:Keller sagt nein|0.90
+p:rock:Herz auf elf|1.00
+p:rock:Herz auf zwölf|1.00
+p:rock:Alle grölen mit|0.94
+p:rock:Tastenfeger|0.89
+p:rock:Staubige Straße|1.00
+p:rock:Flinke Finger|1.05
+p:rock:Pfeif drauf|1.00
+p:rock:Wer war das?|1.00
+p:rock:Ich nicht|1.00
+p:rock:Laut nach Hause|0.90
+p:rock:Leise zurück|1.00
+p:rock:Säge im Takt|1.30
+p:rock:Ohohoh im Regen|1.00
+p:funk:Großes Maul|0.93
+p:funk:Kleinlaut|0.90
+p:funk:Trompete hat Vorfahrt|1.15
+p:funk:Zappelphilipp|1.00
+p:funk:Orgel lästert|1.00
+p:funk:Ganz in Samt|1.00
+p:funk:Flöte auf Socken|0.65
+p:funk:Dreckige Saiten|1.00
+p:funk:Kühlschrankfunk|0.89
+p:funk:Zugabe, Zugabe|1.15
+p:funk:Hast du mal Kleingeld?|1.25
+p:funk:Nee, nur Kekse|1.00
+p:funk:Drei Bläser, ein Hut|0.97
+p:funk:Bass will singen|1.00
+p:funk:Vibrafon-Verdacht|0.84
+p:funk:Langer Atem|0.55
+p:reggae:Post vom Strand|0.96
+p:reggae:Rückantwort|0.96
+p:reggae:Bläser mit Hut|1.05
+p:reggae:Sax geht nebenher|0.85
+p:reggae:Ska-Fanfare|1.05
+p:reggae:Tropfsteinhöhle|1.00
+p:reggae:Hängematte|1.00
+p:reggae:Krabbe hat Feierabend|0.94
+p:reggae:Alle im Wasser|0.87
+p:reggae:Wo ist mein Handtuch?|0.96
+p:reggae:Da, wo du sitzt|0.93
+p:reggae:Sonne bis zehn|1.15
+p:reggae:Mundstück und Meer|0.83
+p:reggae:Gitarre blinzelt|1.00
+p:reggae:Skatepark-Bläser|0.91
+p:techno:Rauschanlauf|1.00
+p:techno:Sägen-Anlauf|1.00
+p:techno:Kellerfahrt|1.00
+p:techno:Tiefschlag|1.15
+p:techno:Laserstrahl|1.00
+p:techno:Rückwärtsbecken|1.00
+p:techno:Stahltreffer|1.00
+p:techno:Lagerhallen-Akkord|1.00
+p:techno:Säuretropfen|0.85
+p:techno:Zerhacktes Aah|1.00
+p:techno:Stromtreppe|1.00
+p:techno:Aah von hinten|1.00
+p:techno:Stecker gezogen|1.00
+p:techno:Sprungfeder|1.00
+p:techno:Blechtor-Akkord|1.00
+p:techno:Robo sagt Budabu|1.00
+p:techno:Knisterkasten|1.00
+p:techno:Dampf ablassen|1.24
+p:techno:Trafohäuschen|1.00
+p:techno:Scherben im Flur|1.00
+p:house:Filter auf!|1.00
+p:house:Rauschfahrt|1.00
+p:house:Sanfte Abfahrt|1.00
+p:house:Sonnen-Aah|1.00
+p:house:Ooh-Häppchen|1.00
+p:house:Hey vom Balkon|1.00
+p:house:Orgelstich|1.00
+p:house:Beckenschweif|1.00
+p:house:Teppichschlag|1.08
+p:house:Korken raus|1.00
+p:house:Klavierstich|1.00
+p:house:Geigen rauf|0.94
+p:house:Drei Trompeten|1.00
+p:house:Klavier rückwärts|1.00
+p:house:Klatschwolke|1.00
+p:house:Ba-da-ba|1.00
+p:house:Wah-Happen|1.00
+p:house:Meer hinterm Haus|1.00
+p:house:Platte zurück|1.00
+p:house:Windspiel|1.00
+p:drum-and-bass:Startbahn|1.85
+p:drum-and-bass:Heulboje|0.88
+p:drum-and-bass:Bremsspur|1.00
+p:drum-and-bass:Knurrhahn|1.00
+p:drum-and-bass:Erdrutsch|1.00
+p:drum-and-bass:Becken rückwärts|1.00
+p:drum-and-bass:Doppellaser|1.00
+p:drum-and-bass:Alarm im Keller|0.95
+p:drum-and-bass:Stolper-Hey|1.00
+p:drum-and-bass:Kleiner Amboss|1.00
+p:drum-and-bass:Kratzfuß|0.94
+p:drum-and-bass:Keller gähnt|1.00
+p:drum-and-bass:Trommel rückwärts|1.00
+p:drum-and-bass:Chor hinterm Berg|1.00
+p:drum-and-bass:Klavier im Nebel|1.00
+p:drum-and-bass:Snare-Salve|1.00
+p:drum-and-bass:Wackelkontakt|1.00
+p:drum-and-bass:Düsenjäger|1.00
+p:drum-and-bass:Tropfsteinhöhle|1.00
+p:drum-and-bass:Jaa aus dem Off|1.00
+p:drum-and-bass:Reißverschluss|1.00
+p:trap:Nebel steigt|1.00
+p:trap:Bassrutscher|1.18
+p:trap:Großer Auftritt|1.00
+p:trap:Luft anhalten|1.00
+p:trap:Hey von allen|1.00
+p:trap:Flackerstimme|1.00
+p:trap:Dunkle Glocke|0.99
+p:trap:Zwick-Zwack|0.86
+p:trap:Tiefes Horn|1.00
+p:trap:Kapuzenwind|1.00
+p:trap:Fahrstuhl runter|1.00
+p:trap:Bass steigt aus|1.00
+p:trap:Bass rückwärts|1.06
+p:trap:Spieldose kippt|1.00
+p:trap:Chor im Treppenhaus|1.00
+p:trap:Hi-Hat-Spirale|1.00
+p:trap:Sirene weit weg|1.00
+p:trap:Geisterbahn-Orgel|1.00
+p:trap:Flötenfahne|1.00
+p:trap:Schlüssel fallen|1.00
+p:trap:Schwere Tür|1.67
+p:lofi:Plattenknistern|1.00
+p:lofi:Regen am Fenster|1.00
+p:lofi:Band ab|1.00
+p:lofi:Band steht|0.94
+p:lofi:Nadel aufsetzen|1.00
+p:lofi:Müdes Ooh|0.99
+p:lofi:Seite umblättern|1.00
+p:lofi:Schiefe Spieluhr|0.98
+p:lofi:Langsamer Kratzer|0.87
+p:lofi:Teekessel atmet|1.00
+p:lofi:Kissenschlag|1.19
+p:lofi:Löffel in der Tasse|1.00
+p:lofi:Bleistift kritzelt|1.00
+p:lofi:Kassette klackt|1.00
+p:lofi:Kater schnurrt|1.00
+p:lofi:Akkord mit Eselsohr|1.00
+p:lofi:Pfeifen beim Abwasch|0.86
+p:lofi:Küchenuhr|1.00
+p:lofi:Großes Gähnen|1.00
+p:lofi:Gestern rückwärts|1.00
+p:lofi:Zwei Flageoletts|1.00
+p:synthwave:Sonnenaufgang|1.00
+p:synthwave:Ausfahrt|1.00
+p:synthwave:Langer Laser|1.00
+p:synthwave:Hallenschlag|1.00
+p:synthwave:Neon-Schlag|1.00
+p:synthwave:Neonsurren|0.83
+p:synthwave:Glasschweif|1.00
+p:synthwave:Akkord rückwärts|1.00
+p:synthwave:Aah im Tunnel|0.93
+p:synthwave:Vorbeigebraust|1.00
+p:synthwave:Sternenstaub|0.93
+p:synthwave:Tom-Wasserfall|0.99
+p:synthwave:Sterne zählen|0.96
+p:synthwave:Motor springt an|1.00
+p:synthwave:Neon-Fanfare|0.99
+p:synthwave:Snare rückwärts|1.00
+p:synthwave:Roboter summt|0.91
+p:synthwave:Vorspulen|1.00
+p:synthwave:Sternschnuppe|1.00
+p:synthwave:Donner überm Meer|1.26
+p:synthwave:Gitarrenheuler|1.00
+p:rock:Verstärker pfeift|0.87
+p:rock:Kraftakkord|1.00
+p:rock:Saitenrutscher|1.00
+p:rock:Hand drauf|1.00
+p:rock:Beckenschweif|1.09
+p:rock:Rückwärtsbecken|1.00
+p:rock:Volle Turnhalle|1.00
+p:rock:Hey aus der Kurve|1.00
+p:rock:Jaulhebel|0.93
+p:rock:Kabel rein|1.00
+p:rock:Bühnenboden|1.04
+p:rock:Wackelkontakt|1.00
+p:rock:Akkord taucht ab|1.00
+p:rock:Akkord rückwärts|1.00
+p:rock:Stöcke zählen ein|1.00
+p:rock:Gitarre mit Mund|0.96
+p:rock:Becken abgewürgt|1.00
+p:rock:Tomgewitter|1.00
+p:rock:Oh aus der Menge|1.00
+p:rock:Alles auf einmal|1.00
+p:rock:Gitarrenregen|0.98
+p:funk:Wacka-Wacka|1.00
+p:funk:Kurzer Kratzer|0.89
+p:funk:Kratzbürste|0.85
+p:funk:Hey, Nachbar!|1.00
+p:funk:Kurzes Uh|1.00
+p:funk:Orgelrutscher|0.87
+p:funk:Bläserstoß|1.00
+p:funk:Bläser stolpern|1.00
+p:funk:Schnipsen im Flur|1.00
+p:funk:Glitzerfall|1.00
+p:funk:Treppe runter|1.00
+p:funk:Bä-dap vom Blech|1.00
+p:funk:Bläser schrauben hoch|1.00
+p:funk:Daumen auf Saite|1.00
+p:funk:Plattenteller stoppt|1.05
+p:funk:Au! Auf Zehen|1.00
+p:funk:Doo-ba-dap|1.00
+p:funk:Kaugummi-Synth|1.00
+p:funk:Wah fällt um|1.00
+p:funk:Bläser rückwärts|1.00
+p:funk:Samtakkord|1.00
+p:funk:Kratzer im Dreieck|1.00
+p:reggae:Dub-Sirene|0.90
+p:reggae:Sirene tiefergelegt|1.00
+p:reggae:Akkord mit Echo|1.00
+p:reggae:Federhall-Tritt|1.00
+p:reggae:Boxenwand|1.19
+p:reggae:Hey über den Hof|1.00
+p:reggae:Gischt mit Echo|1.12
+p:reggae:Laser am Strand|1.00
+p:reggae:Lufthorn|0.90
+p:reggae:Nochmal von vorn|0.96
+p:reggae:Flut kommt|1.00
+p:reggae:Zoooom im Keller|1.00
+p:reggae:Rimshot verläuft sich|1.00
+p:reggae:Bläser mit Fernweh|1.00
+p:reggae:Band spult vor|1.00
+p:reggae:Blubb und weg|1.00
+p:reggae:Joo aus der Box|1.00
+p:reggae:Orgel fällt tief|1.00
+p:reggae:Schuss im Nebel|1.00
+p:reggae:Echo rückwärts|1.02
+p:reggae:Melodika-Seufzer|1.00
+p:latin:Hüfte warm|1.03
+p:latin:Salsa im Flur|1.00
+p:latin:Bossa auf dem Balkon|1.30
+p:latin:Samba im Bus|0.90
+p:latin:Dicke Hose tanzt|1.00
+p:latin:Cha und noch mal Cha|1.01
+p:latin:Cumbia ums Eck|1.00
+p:latin:Ganz große Fiesta|0.97
+p:latin:Barfuß auf Fliesen|1.26
+p:latin:Drei plus drei zwei|1.00
+p:latin:Songo, so ungefähr|1.00
+p:latin:Merengue im Flur|1.00
+p:latin:Sambareihe im Hof|0.82
+p:latin:Limettenhaus|1.00
+p:latin:Rumba nach dem Essen|1.00
+p:latin:Straße gesperrt|0.80
+p:shanty-rave:Ebbe im Club|1.08
+p:shanty-rave:Gummistiefel|1.00
+p:shanty-rave:Dieselmotor|1.00
+p:shanty-rave:Decksplanken|1.00
+p:shanty-rave:Windstärke neun|0.97
+p:shanty-rave:Kaffee an Land|1.33
+p:shanty-rave:Polka mit Blaulicht|0.96
+p:shanty-rave:Deichbruch|1.00
+p:shanty-rave:Niedrigwasser|1.24
+p:shanty-rave:Volle Fahrt voraus|1.00
+p:shanty-rave:Schunkelmaschine|0.89
+p:shanty-rave:Stampft übers Deck|0.98
+p:shanty-rave:Hafenbecken-Breakbeat|1.00
+p:shanty-rave:Trance bis Helgoland|1.00
+p:shanty-rave:Halbe Kraft, viel Bug|0.96
+p:shanty-rave:Orkan mit Ansage|0.78
+p:winter:Erster Schnee|1.61
+p:winter:Dicke Socken|1.24
+p:winter:Kutschfahrt|1.00
+p:winter:Schneeflockenfunk|1.00
+p:winter:Zinnsoldaten|1.00
+p:winter:Eisdisco|1.00
+p:winter:Kaminfeuer|1.32
+p:winter:Lichterfest|1.00
+p:winter:Schnee auf Zehen|1.32
+p:winter:Zuckerstange|1.00
+p:winter:Eislaufbahn um acht|1.00
+p:winter:Winterjacke mit Bass|1.12
+p:winter:Nussknacker-Motor|1.00
+p:winter:Tanz ums Fass|1.00
+p:winter:Halbschlaf mit Mütze|1.16
+p:winter:Rodelbahn offen|0.82
+p:onno:Wattläufer|1.25
+p:onno:Schunkelbrise|1.00
+p:onno:Fischbrötchen-Stampf|1.00
+p:onno:Sturm im Eimer|0.91
+p:onno:Onno schleicht an|1.45
+p:onno:Watschelgang|1.00
+p:onno:Pommes auf der Flucht|0.89
+p:onno:Schietwetter-Stampf|0.92
+p:onno:Kutter tuckert|1.09
+p:onno:Ebbe, also Pause|1.00
+p:onno:Dreimal um die Boje|1.00
+p:onno:Deichfest um acht|0.82
+p:boombap:Bordstein leise|1.28
+p:boombap:Bordstein|1.00
+p:boombap:Bordstein voll|1.00
+p:boombap:Bordstein Refrain|1.00
+p:boombap:Pfandflasche leise|1.50
+p:boombap:Pfandflasche|1.00
+p:boombap:Pfandflasche voll|1.00
+p:boombap:Hinkefuß|1.00
+p:boombap:Gestaubt und genickt|1.15
+p:boombap:Fahrstuhl steckt fest|1.00
+p:boombap:Kopfsteinpflaster|1.00
+p:boombap:Hut tief im Gesicht|1.00
+p:boombap:Halbes Tempo, bitte|1.00
+p:boombap:Ganzer Block wippt|0.95
+p:soul:Samtpfote leise|1.61
+p:soul:Samtpfote|1.33
+p:soul:Samtpfote voll|1.00
+p:soul:Samtpfote Refrain|1.00
+p:soul:Zimtschnecke leise|1.53
+p:soul:Zimtschnecke|1.15
+p:soul:Zimtschnecke voll|1.00
+p:soul:Schulterzucken|1.00
+p:soul:Kniestrümpfe|1.31
+p:soul:Barhocker dreht sich|2.04
+p:soul:Halb eins, Regen|1.30
+p:soul:Limousine aus Pappe|1.00
+p:soul:Schuhe aus, tanzen|1.00
+p:soul:Das ganze Viertel|0.96
+p:trance:Deichlauf leise|1.04
+p:trance:Deichlauf|1.00
+p:trance:Deichlauf voll|1.00
+p:trance:Deichlauf Refrain|1.00
+p:trance:Nachtfähre leise|1.00
+p:trance:Nachtfähre|1.00
+p:trance:Nachtfähre voll|0.98
+p:trance:Nur der Herzschlag|1.04
+p:trance:Auf Zehenspitzen|2.07
+p:trance:Halbe Kraft voraus|1.00
+p:trance:Gebrochene Welle|1.00
+p:trance:Galopp auf Sand|1.00
+p:trance:Kopf im Nebel|1.00
+p:trance:Dach geht auf|0.87
+p:eurodance:Turnhalle leise|1.00
+p:eurodance:Turnhalle|1.00
+p:eurodance:Turnhalle voll|0.95
+p:eurodance:Turnhalle Refrain|0.93
+p:eurodance:Autoscooter leise|1.00
+p:eurodance:Autoscooter|1.00
+p:eurodance:Autoscooter voll|0.87
+p:eurodance:Sportschuh-Quietscher|1.00
+p:eurodance:Strophe zum Reinrufen|1.00
+p:eurodance:Pferdchen auf Kufen|1.00
+p:eurodance:Erst mal nur klatschen|1.00
+p:eurodance:Kassette spult vor|0.97
+p:eurodance:Letzte Runde, alle|0.81
+p:eurodance:Bass wartet draußen|1.59
+p:dubstep:Schleppkahn leise|1.04
+p:dubstep:Schleppkahn|1.00
+p:dubstep:Schleppkahn voll|1.00
+p:dubstep:Schleppkahn Refrain|1.00
+p:dubstep:Pflasterstein leise|1.40
+p:dubstep:Pflasterstein|1.00
+p:dubstep:Pflasterstein voll|1.00
+p:dubstep:Pflasterstein Refrain|1.00
+p:dubstep:Fast gar nichts|1.74
+p:dubstep:Bagger auf Asphalt|1.00
+p:dubstep:Zwei Schritte vor|1.00
+p:dubstep:Kopf nickt von selbst|1.00
+p:dubstep:Doppelt gemoppelt|1.00
+p:dubstep:Aus dem Nebenraum|1.40
+p:latin:Clave, bitte|0.94
+p:latin:Conga mit Bauch|0.62
+p:latin:Bongo plappert|0.91
+p:latin:Kratzgurke|1.72
+p:latin:Agogo macht Agogo|1.00
+p:latin:Kürbis aus der Küche|1.00
+p:latin:Tumbao mit Tuba-Bauch|0.58
+p:latin:Glocke und Gegenrede|1.00
+p:latin:Rasselchor|1.00
+p:shanty-rave:Holzbein|1.00
+p:shanty-rave:Schiffsglocke|1.00
+p:shanty-rave:Löffel aus der Kombüse|1.66
+p:shanty-rave:Möwe hat Meinung|0.68
+p:shanty-rave:Kettenrasseln|0.83
+p:shanty-rave:Taue am Mast|0.97
+p:shanty-rave:Eimer auf Reisen|0.84
+p:shanty-rave:Alle Mann klatschen|0.81
+p:shanty-rave:Triangel in Seenot|1.16
+p:winter:Schellen am Schal|0.73
+p:winter:Eiszapfen tropft|1.05
+p:winter:Pferd auf Eis|1.00
+p:winter:Schnee knirscht|1.00
+p:winter:Fäustlinge klatschen|1.00
+p:winter:Kleine Triangel|1.16
+p:winter:Trommler im Schal|0.71
+p:winter:Holz vor der Hütte|1.00
+p:winter:Schellen im Offbeat|0.77
+p:onno:Holzbein|1.10
+p:onno:Muschelkiste|1.16
+p:onno:Schnabel auf Blech|1.00
+p:onno:Krabben klappern|1.00
+p:onno:Flossen klatschen|0.83
+p:onno:Bimmel am Fahrrad|1.00
+p:boombap:Eierkarton|1.70
+p:boombap:Schlüssel in der Hose|1.00
+p:boombap:Bongo hat Feierabend|1.00
+p:boombap:Besteckschublade|1.23
+p:boombap:Kuhglocke im Keller|1.00
+p:boombap:Conga vom Nachbarn|0.67
+p:boombap:Klatschverein|1.00
+p:boombap:Rand statt Mitte|1.19
+p:boombap:Kabasa kehrt aus|1.24
+p:soul:Knöchel auf Holz|1.90
+p:soul:Shaker im Halbschlaf|1.84
+p:soul:Congas mit Manieren|0.84
+p:soul:Dreieck sagt Ping|1.25
+p:soul:Tamburin am Sonntag|1.00
+p:soul:Bongo unter der Decke|1.00
+p:soul:Klanghölzer flüstern|1.05
+p:soul:Kabasa auf Zehen|1.35
+p:soul:Klatschen für Müde|1.18
+p:trance:Sandkörner|1.24
+p:trance:Zwischenrufe vom Hut|1.00
+p:trance:Klatschen vom Steg|0.82
+p:trance:Silberregen|1.40
+p:trance:Holzperlen|1.30
+p:trance:Gezeitentrommel|0.58
+p:trance:Bongo im Halbschlaf|1.00
+p:trance:Tamburin auf Kurs|0.90
+p:trance:Drei im Vierer|1.40
+p:eurodance:Tamburin-Express|0.70
+p:eurodance:Klatschchor|0.68
+p:eurodance:Kuhglocke vom Kiosk|1.00
+p:eurodance:Rasseltasche|1.01
+p:eurodance:Bongo im Aufzug|0.84
+p:eurodance:Trillerpfeife|0.75
+p:eurodance:Hut zischt dazwischen|1.00
+p:eurodance:Plastikeimer|0.49
+p:eurodance:Holzkiste mit Takt|1.00
+p:dubstep:Kieselweg|1.94
+p:dubstep:Tropfender Hahn|1.30
+p:dubstep:Hi-Hat mit Schluckauf|1.13
+p:dubstep:Alte Heizung|1.20
+p:dubstep:Taschenlampe|1.01
+p:dubstep:Bongos im Tunnel|1.00
+p:dubstep:Alle klatschen mit|0.89
+p:dubstep:Stiefel im Kies|0.67
+p:latin:Timbales drehen durch|1.00
+p:latin:Einmal auf den Tisch|0.75
+p:latin:Conga-Wasserfall|0.93
+p:latin:Pfeffer in die Suppe|0.73
+p:latin:Hut in die Luft|0.91
+p:latin:Bongos auf Kaffee|1.00
+p:latin:Schulterwurf|0.89
+p:latin:Kiste, Kiste, Glocke|1.00
+p:latin:Samba-Vollbremsung|0.69
+p:shanty-rave:Welle kommt|0.85
+p:shanty-rave:Kiste über Bord|0.82
+p:shanty-rave:Alle an die Reling|0.93
+p:shanty-rave:Motor stottert|1.00
+p:shanty-rave:Leinen fest|0.78
+p:shanty-rave:Fässer rollen|0.79
+p:shanty-rave:Zwei Takte Anlauf|0.81
+p:shanty-rave:Mast bricht ab|0.57
+p:shanty-rave:Kurze Flaute|1.04
+p:winter:Schnee vom Dach|0.96
+p:winter:Pauken im Schnee|1.00
+p:winter:Schellen rennen los|0.90
+p:winter:Ausgerutscht|0.83
+p:winter:Licht aus, gute Nacht|1.00
+p:winter:Rodel gegen Baum|0.82
+p:winter:Schneekugel wackelt|0.94
+p:winter:Drei Stufen, ein Bein|0.92
+p:winter:Pferd biegt ab|0.88
+p:onno:Über die Reling|0.80
+p:onno:Einmal ausgerutscht|0.86
+p:onno:Schnabel verhakt|1.00
+p:onno:Eimer, Eimer, Onno|0.70
+p:onno:Landung mit Anlauf|0.74
+p:boombap:Zwei Stufen auf einmal|0.93
+p:boombap:Snare verplappert sich|0.94
+p:boombap:Luftloch|1.07
+p:boombap:Kiste kippt um|1.00
+p:boombap:Beinahe pünktlich|1.00
+p:boombap:Deckel zu|1.00
+p:boombap:Klatschen und weg|1.00
+p:boombap:Tom von unten|0.94
+p:soul:Einmal ausatmen|1.00
+p:soul:Treppe auf Socken|1.00
+p:soul:Hi-Hat flattert|1.21
+p:soul:Kurz Luft holen|1.00
+p:soul:Besen fegt durch|1.29
+p:soul:Letztes Wort: Snare|1.00
+p:soul:Großer Bogen|1.00
+p:soul:Kerze aus|1.19
+p:trance:Kurzer Wirbel|0.89
+p:trance:Vier Takte Geduld|1.00
+p:trance:Der Boden ist weg|1.00
+p:trance:Einmal Luft holen|1.00
+p:trance:Welle bricht|0.64
+p:trance:Klatschtreppe|0.87
+p:trance:Kurz gestolpert|0.86
+p:trance:Einschlag und Ruhe|1.00
+p:eurodance:Snare rennt vor|0.74
+p:eurodance:Klatschen bis es kippt|0.75
+p:eurodance:Vier Takte Vorfreude|1.00
+p:eurodance:Eimer auf der Treppe|0.77
+p:eurodance:Stopp! Weiter!|0.90
+p:eurodance:Stottermaschine|0.75
+p:eurodance:Nur noch die Hände|1.00
+p:eurodance:Feierabendschlag|0.67
+p:dubstep:Stille, dann Bumm|1.00
+p:dubstep:Einer hustet noch|1.13
+p:dubstep:Luft raus|0.89
+p:dubstep:Snare auf der Rampe|1.00
+p:dubstep:Umzugskarton|0.72
+p:dubstep:Schublade klemmt|1.00
+p:dubstep:Tür auf, Tür zu|0.70
+p:dubstep:Feierabendbecken|0.87
+p:latin:Bossa-Bauch|1.00
+p:latin:Kommt zu früh|1.00
+p:latin:Drei Schritte vor|1.00
+p:latin:Dicker Mond|0.88
+p:latin:Cumbia-Schaukel|1.00
+p:latin:Tanzt auf Achteln|0.97
+p:latin:Kleiner Umweg|1.00
+p:latin:Tumbao mit Pause|0.93
+p:latin:Bass im Leinenhemd|1.00
+p:latin:Zwei Füße, ein Bass|1.00
+p:latin:Rollt übers Pflaster|0.89
+p:latin:Fährt Schlangenlinien|0.89
+p:latin:Siesta|1.00
+p:shanty-rave:Offbeat an Bord|1.00
+p:shanty-rave:Schiffsschraube|1.00
+p:shanty-rave:Tuba tanzt mit|1.00
+p:shanty-rave:Tiefgang|0.94
+p:shanty-rave:Seemannsgang|1.00
+p:shanty-rave:Oktavhopser|0.85
+p:shanty-rave:Schwerer Seegang|0.90
+p:shanty-rave:Rollender Diesel|1.00
+p:shanty-rave:Drei Wellen, ein Tal|0.79
+p:shanty-rave:Kontrabass seekrank|1.00
+p:shanty-rave:Anker hält, Bass nicht|0.92
+p:shanty-rave:Marsch auf der Mole|1.00
+p:shanty-rave:Grund in Sicht|0.94
+p:winter:Bär im Winterschlaf|0.89
+p:winter:Fellstiefel|1.00
+p:winter:Kontrabass im Schal|1.00
+p:winter:Schlitten bergab|1.00
+p:winter:Tuba friert|0.85
+p:winter:Eisscholle|1.00
+p:winter:Eisdisco-Bass|0.79
+p:winter:Pfoten im Pulverschnee|1.00
+p:winter:Bass trägt Fäustlinge|1.00
+p:winter:Glühend heißer Tee|0.92
+p:winter:Stapft durch den Wald|0.93
+p:winter:Kufen ziehen Linien|1.00
+p:winter:Unter dem Eis|1.25
+p:onno:Barfuß im Schlick|1.00
+p:onno:Seebeine|0.90
+p:onno:Bass mit Schwimmhäuten|1.00
+p:onno:Pfeift auf die Eins|1.00
+p:onno:Kuttermotor|1.00
+p:onno:Alter Seebär|0.86
+p:onno:Schlick bis zum Knie|0.89
+p:onno:Rennt vor der Flut|1.00
+p:boombap:Dachbalken ruhig|1.07
+p:boombap:Dachbalken|1.00
+p:boombap:Dachbalken Refrain|1.00
+p:boombap:Läuft im Kreis|1.00
+p:boombap:Schuhgröße 48|1.00
+p:boombap:Erst denken, dann Bass|1.00
+p:boombap:Tieflader|0.97
+p:boombap:Teppichkante|1.00
+p:boombap:Kontra gibt Kontra|1.00
+p:boombap:Aufzug in den Keller|1.00
+p:boombap:Drei Töne reichen doch|1.00
+p:boombap:Alle vier Ecken|1.01
+p:soul:Wärmflasche ruhig|1.00
+p:soul:Wärmflasche|1.00
+p:soul:Wärmflasche Refrain|1.00
+p:soul:Bauchgefühl|1.00
+p:soul:Sofa mit Subwoofer|0.97
+p:soul:Schlendern|1.00
+p:soul:Späte Antwort|1.00
+p:soul:Knie im Takt|1.00
+p:soul:Gummistiefel aus Samt|0.90
+p:soul:Lässt sich bitten|1.00
+p:soul:Kleiner Spaziergang|1.00
+p:soul:Ton für die Ewigkeit|0.96
+p:trance:Rollfeld ruhig|1.00
+p:trance:Rollfeld|1.00
+p:trance:Rollfeld Oktave|1.00
+p:trance:Rollfeld Refrain|0.92
+p:trance:Unterströmung|0.99
+p:trance:Gegenstrom|0.99
+p:trance:Sauerampfer|1.00
+p:trance:Drei Schritte weiter|1.00
+p:trance:Wanderweg|1.00
+p:trance:Zwei Wellen|1.00
+p:trance:Kaum noch da|1.16
+p:trance:Festgemacht|0.91
+p:eurodance:Hüpfburg ruhig|1.00
+p:eurodance:Hüpfburg|0.92
+p:eurodance:Hüpfburg treibend|0.92
+p:eurodance:Hüpfburg Refrain|1.00
+p:eurodance:Springseil|0.91
+p:eurodance:Gummistiefeltreter|1.00
+p:eurodance:Knopfdruck|1.00
+p:eurodance:Langer Atem unten|0.92
+p:eurodance:Nach der Pause|1.00
+p:eurodance:Rechenmaschine|0.90
+p:eurodance:Drei Stufen runter|0.91
+p:eurodance:Stecker gezogen|0.84
+p:dubstep:Unterdeck ruhig|0.92
+p:dubstep:Unterdeck|1.00
+p:dubstep:Unterdeck voll|0.98
+p:dubstep:Unterdeck Refrain|0.91
+p:dubstep:Frosch im Gully|1.64
+p:dubstep:Frosch hat Besuch|1.45
+p:dubstep:Lange Leitung|0.96
+p:dubstep:Umspannwerk|0.94
+p:dubstep:Drei, drei, zwei|1.00
+p:dubstep:Kellertür auf|1.00
+p:dubstep:Bass mit Bedenkzeit|1.00
+p:dubstep:Punkt und Ende|0.88
+p:latin:Klavier hat Hummeln|0.62
+p:latin:Montuno für Mutige|0.59
+p:latin:Bossa-Finger|0.62
+p:latin:Schrammel mit Sonne|0.54
+p:latin:Warme Abendluft|0.66
+p:latin:Blech auf Zuruf|0.70
+p:latin:Ziehharmonika flirtet|0.56
+p:latin:Holz tanzt Cumbia|0.62
+p:latin:Fertig mit Tanzen|0.48
+p:latin:Klavier im Kreisel|0.59
+p:latin:Nylon und Mückenspray|0.75
+p:latin:Bläser haben Hunger|0.53
+p:latin:Geigen in Hängematten|0.57
+p:latin:Ukulele klaut Limetten|0.50
+p:latin:Tonne am Hafen|0.86
+p:latin:E-Piano um Mitternacht|0.55
+p:shanty-rave:Quetsche auf Strom|0.61
+p:shanty-rave:Blitzlicht|0.56
+p:shanty-rave:Horizont|0.97
+p:shanty-rave:Schunkeln für Profis|0.58
+p:shanty-rave:Banjo im Laufrad|0.74
+p:shanty-rave:Dauerton mit Karo|0.85
+p:shanty-rave:Neonfisch|0.64
+p:shanty-rave:Maultrommelmotor|2.18
+p:shanty-rave:Kutter liegt fest|0.78
+p:shanty-rave:Trance im Hafen|0.46
+p:shanty-rave:Akkordeon pumpt|0.45
+p:shanty-rave:Gitarre an der Pier|0.49
+p:shanty-rave:Orgel aus der Koje|0.73
+p:shanty-rave:Bugwelle aus Strom|0.52
+p:shanty-rave:Klavier im Schwimmring|0.48
+p:shanty-rave:Zupfnetz|0.63
+p:winter:Schneedecke|0.67
+p:winter:Kakao mit Sahne|0.65
+p:winter:Eiskristalle|0.84
+p:winter:Zupfen mit Handschuh|0.55
+p:winter:Kerzenschein|0.73
+p:winter:Harfe taut auf|0.62
+p:winter:Klavier am Fenster|0.76
+p:winter:Aufziehschlitten|1.00
+p:winter:Letzter Glockenschlag|0.95
+p:winter:Glocken über Dächern|0.80
+p:winter:Gitarre am Ofen|1.00
+p:winter:Kinderklavier im Flur|0.88
+p:winter:Nordlicht|0.93
+p:winter:Streicher trippeln|0.74
+p:winter:Hüttenorgel|0.90
+p:winter:E-Piano mit Zimt|0.50
+p:onno:Quetsche auf zwei|0.73
+p:onno:Strandkorb-Ukulele|0.56
+p:onno:Quetsche mit Gegenwind|0.60
+p:onno:Klampfe am Deich|0.40
+p:onno:Nebel mit Ansage|0.97
+p:onno:Kaffeeklavier|0.53
+p:onno:Kleckerburg|0.84
+p:onno:Blech im Gegenlicht|0.47
+p:onno:Banjo sucht Anschluss|0.81
+p:boombap:Kellerlicht Fläche|0.68
+p:boombap:Kellerlicht Rhythmus|0.73
+p:boombap:Kellerlicht Refrain|0.66
+p:boombap:Klavier vom Flohmarkt|0.67
+p:boombap:Platte mit Sprung|0.59
+p:boombap:Zupfkarton|0.97
+p:boombap:Orgel unterm Dach|1.00
+p:boombap:Drei Hörner, ein Wort|0.70
+p:boombap:Blech um halb drei|0.55
+p:boombap:Geigen im Karton|0.70
+p:boombap:Kalimba in der Küche|0.69
+p:boombap:Chor von nebenan|0.57
+p:boombap:Bratsche hat Husten|0.71
+p:boombap:Gitarre auf der Treppe|0.61
+p:boombap:Licht aus im Keller|0.74
+p:soul:Honigbrot Fläche|0.68
+p:soul:Honigbrot Rhythmus|0.66
+p:soul:Honigbrot Refrain|0.60
+p:soul:Nonen zum Frühstück|0.78
+p:soul:Chor auf dem Dachboden|0.75
+p:soul:Himmel über der Garage|0.96
+p:soul:Geigen in Watte|0.56
+p:soul:Perlenkette|0.78
+p:soul:Gitarre flüstert mit|1.00
+p:soul:Kurz angeschlagen|0.64
+p:soul:Sonntagsorgel|0.68
+p:soul:Hörner unter Decken|0.54
+p:soul:Harfe zählt Schäfchen|0.77
+p:soul:Fahrstuhl nach oben|0.67
+p:soul:Alles gesagt|0.87
+p:trance:Weite leise|0.94
+p:trance:Weite|0.62
+p:trance:Weite Refrain|0.59
+p:trance:Lichtschranke|0.48
+p:trance:Hinter dem Schlag|0.49
+p:trance:Ruf über das Watt|0.73
+p:trance:Atemzug|0.70
+p:trance:Perlenschnur|0.63
+p:trance:Lichterfäden|0.87
+p:trance:Dreierkette|0.60
+p:trance:Gezupfter Morgen|0.65
+p:trance:Klavier am Fenster|0.87
+p:trance:Echo vom Leuchtturm|0.63
+p:trance:Bis Sonnenaufgang|0.63
+p:eurodance:Klavier hüpft|0.48
+p:eurodance:Klavier hüpft höher|0.51
+p:eurodance:Klavier zählt vor|0.58
+p:eurodance:Riesentreffer|1.00
+p:eurodance:Treffer im Vorbeigehen|1.00
+p:eurodance:Sägewerk|0.69
+p:eurodance:Sägewerk Refrain|0.62
+p:eurodance:Heimorgel|0.55
+p:eurodance:Nebelmaschine|0.70
+p:eurodance:Chor vom Oberrang|0.86
+p:eurodance:Springbrunnen|0.91
+p:eurodance:Knallbonbons|0.60
+p:eurodance:Laufband|0.70
+p:eurodance:Konfetti-Akkord|0.58
+p:dubstep:Tiefgrund Fläche|0.81
+p:dubstep:Tiefgrund Rhythmus|0.53
+p:dubstep:Tiefgrund Refrain|0.64
+p:dubstep:Echo unter der Brücke|0.58
+p:dubstep:Klavier im Nebel|0.66
+p:dubstep:Streicher ziehen auf|0.54
+p:dubstep:Nervöse Geigen|0.63
+p:dubstep:Schläfrige Harfe|0.64
+p:dubstep:Kristalltreppe|0.69
+p:dubstep:Einmal quer drüber|0.55
+p:dubstep:Orgel im Fahrstuhl|0.65
+p:dubstep:Glimmende Kohle|0.82
+p:dubstep:Alle auf einmal|0.58
+p:latin:Kommst du tanzen?|0.94
+p:latin:Na gut, ein Lied|1.00
+p:latin:Trompete vom Balkon|1.00
+p:latin:Zweiter Balkon|0.90
+p:latin:Flöte hat Fieber|0.75
+p:latin:Heimlich im Hof|1.00
+p:latin:Saxophon bleibt noch|0.81
+p:latin:Holzkopf mit Rhythmus|0.98
+p:latin:Alle rufen Hey|1.00
+p:latin:Schuhe aus, los!|1.15
+p:latin:Schuhe an, nein|1.00
+p:latin:Der ganze Block singt|0.85
+p:latin:Akkordeon ohne Eile|0.92
+p:latin:Mango auf der Mauer|1.00
+p:latin:Flirt mit zwei Saiten|0.83
+p:shanty-rave:Käpt'n ruft|0.94
+p:shanty-rave:Mannschaft mault|1.00
+p:shanty-rave:Hoch die Brause|0.85
+p:shanty-rave:Leuchtturm dreht durch|0.96
+p:shanty-rave:Reel im Fischladen|1.00
+p:shanty-rave:Möwe klaut Pommes|1.00
+p:shanty-rave:Dudelsack will auch|1.15
+p:shanty-rave:Nebelhorn|0.85
+p:shanty-rave:Sonnenaufgang an Deck|0.89
+p:shanty-rave:Wer steuert hier?|0.93
+p:shanty-rave:Der Hund|1.00
+p:shanty-rave:Nordwind im Haar|0.89
+p:shanty-rave:Strobo im Motorraum|0.71
+p:shanty-rave:Pfiff mit Kapuze|0.97
+p:shanty-rave:Fiedel hat Oberwasser|1.00
+p:winter:Wer hat Kekse?|1.00
+p:winter:Keiner gibt es zu|1.00
+p:winter:Sterne zählen|0.70
+p:winter:Sterne von nebenan|0.67
+p:winter:Spieluhr friert ein|1.00
+p:winter:Flöte mit Mütze|0.72
+p:winter:Schneeballschlacht|0.80
+p:winter:Turmbläser|1.00
+p:winter:Fingerabdruck auf Eis|1.00
+p:winter:Mond mit Schal|1.00
+p:winter:Ist der See schon zu?|0.65
+p:winter:Fast, sagt der Bagger|1.00
+p:winter:Alle auf den Hügel|0.88
+p:winter:Harfe zählt Flocken|1.00
+p:winter:Saxophon im Schneefall|0.80
+p:winter:Frostige Finger|1.00
+p:onno:Möwe auf Pfahl|0.89
+p:onno:Krabbengang|0.80
+p:onno:Tuten und Blasen|1.00
+p:onno:Feierabend am Kai|0.86
+p:onno:Krieg ich was ab?|1.00
+p:onno:Is' schon weg|1.00
+p:onno:Onno für alle|1.00
+p:onno:Onno von unten|0.80
+p:onno:Pfützen auf Moll|0.71
+p:onno:Funkel, Matsch, Funkel|1.00
+p:onno:Heimflug, endlich|0.84
+p:boombap:Dachrinne Frage|0.75
+p:boombap:Dachrinne Antwort|0.75
+p:boombap:Hut ab Frage|1.15
+p:boombap:Hut ab Antwort|1.25
+p:boombap:Hut ab Refrain|1.00
+p:boombap:Saxophon wartet|1.00
+p:boombap:Tasten im Dunkeln|1.00
+p:boombap:Fingerhut|0.95
+p:boombap:Klavier auf Zehen|1.00
+p:boombap:Klarinette im Hof|0.98
+p:boombap:Panflöte vom Band|1.00
+p:boombap:Weltschmerz, klein|0.75
+p:boombap:Gitarre redet mit|1.00
+p:boombap:Letzter Bus, bitte|0.78
+p:boombap:Spieluhr im Rucksack|1.02
+p:soul:Fensterplatz Frage|0.88
+p:soul:Fensterplatz Antwort|0.86
+p:soul:Fensterplatz Refrain|0.83
+p:soul:Handynummer vergessen|1.00
+p:soul:Klarinette seufzt|0.90
+p:soul:Chor singt den Kern|0.91
+p:soul:Flöte am Balkon|0.65
+p:soul:Trompete denkt nach|1.05
+p:soul:Glasperlen Frage|1.00
+p:soul:Glasperlen Antwort|1.00
+p:soul:Geige bleibt höflich|0.60
+p:soul:Gitarre macht Kringel|1.00
+p:soul:Zahnpastalächeln|1.00
+p:soul:Summen im Bademantel|0.95
+p:soul:Zugabe im Schlafanzug|0.86
+p:trance:Leuchtfeuer Frage|0.89
+p:trance:Leuchtfeuer Antwort|0.80
+p:trance:Leuchtfeuer Refrain|0.93
+p:trance:Weit draußen Frage|0.94
+p:trance:Weit draußen Antwort|0.89
+p:trance:Sternbild|0.77
+p:trance:Funkspruch|1.00
+p:trance:Morgenrot|1.00
+p:trance:Höhenangst|1.00
+p:trance:Kreisverkehr|0.69
+p:trance:Wind von vorn|0.96
+p:trance:Rückenwind|0.97
+p:trance:Nachtschwimmer|0.87
+p:trance:Licht aus, Sterne an|0.74
+p:eurodance:Kaugummi Frage|0.95
+p:eurodance:Kaugummi Antwort|1.00
+p:eurodance:Kaugummi Refrain|1.00
+p:eurodance:Pausengong Frage|1.00
+p:eurodance:Pausengong Antwort|1.00
+p:eurodance:Alle singen mit|0.95
+p:eurodance:Klavier drängelt|0.81
+p:eurodance:Flöte im Neonanzug|0.93
+p:eurodance:Raketeneis|0.82
+p:eurodance:Geigen ganz oben|0.96
+p:eurodance:Zwei Finger genügen|1.00
+p:eurodance:Seifenblasen|1.00
+p:eurodance:Tanzkurs Fortgeschr.|0.83
+p:eurodance:Tschüss, bis Montag|0.85
+p:dubstep:Letzter Bus Frage|0.88
+p:dubstep:Letzter Bus Antwort|0.86
+p:dubstep:Letzter Bus Refrain|0.86
+p:dubstep:Nachbar klopft Frage|1.00
+p:dubstep:Nachbar klopft zurück|0.98
+p:dubstep:Spieluhr ohne Kind|1.00
+p:dubstep:Taschenrechner singt|1.00
+p:dubstep:Fensterplatz|1.00
+p:dubstep:Geige friert|0.62
+p:dubstep:Funkloch|1.00
+p:dubstep:Dreimal klingeln|1.00
+p:dubstep:Sprechchor ohne Text|0.99
+p:dubstep:Maulwurf pfeift|1.00
+p:dubstep:Letzter macht aus|0.80
+p:latin:Trillerpfeife|1.00
+p:latin:Hey auf dem Platz|1.00
+p:latin:Ei-ei-ei|1.00
+p:latin:Schellenlauf|1.00
+p:latin:Regenmacher|1.00
+p:latin:Klimperkette|0.97
+p:latin:Trommelanlauf|0.92
+p:latin:Ratschgurke|1.00
+p:latin:Bläserruf|1.00
+p:latin:Papagei|0.98
+p:latin:Quietschtrommel|0.80
+p:latin:Ay von nebenan|1.00
+p:latin:Bläserdach fällt|1.00
+p:latin:Timbales-Salve|1.00
+p:latin:Klavier rutscht aus|1.00
+p:latin:Kiste mit Muscheln|1.00
+p:latin:Laa auf der Treppe|1.00
+p:latin:Gitarre wirbelt|1.00
+p:latin:Congas rückwärts|1.00
+p:latin:Limo zischt|1.01
+p:latin:Bass rutscht rein|1.00
+p:shanty-rave:Alle Segel hoch|1.72
+p:shanty-rave:Mann über Bord|1.00
+p:shanty-rave:Dampfpfeife|1.00
+p:shanty-rave:Hey-Ho der Mannschaft|1.00
+p:shanty-rave:Hey mit Schluckauf|0.92
+p:shanty-rave:Ankerkette|1.00
+p:shanty-rave:Kanonenschlag|1.29
+p:shanty-rave:Doppelt geglast|0.99
+p:shanty-rave:Wellenbrecher|1.00
+p:shanty-rave:Quetschstich|1.00
+p:shanty-rave:Welle rückwärts|1.00
+p:shanty-rave:Heulboje|1.00
+p:shanty-rave:Typhon im Takt|0.99
+p:shanty-rave:Akkordeon rückwärts|1.00
+p:shanty-rave:Taucherglocke|1.00
+p:shanty-rave:Rave-Orgelstich|1.00
+p:shanty-rave:Hoo-ruck!|1.05
+p:shanty-rave:Motor springt an|1.00
+p:shanty-rave:Segel knallt|1.21
+p:shanty-rave:Funkspruch|1.00
+p:shanty-rave:Bass geht unter|1.00
+p:winter:Schlittenglocken|1.00
+p:winter:Schneegestöber|1.00
+p:winter:Glitzerschweif|0.98
+p:winter:Eiszapfen klirren|1.00
+p:winter:Glocke im Tal|1.00
+p:winter:Aah im Schnee|0.91
+p:winter:Stiefel im Schnee|1.00
+p:winter:Der See singt|1.00
+p:winter:Frost zieht auf|1.00
+p:winter:Dachlawine|1.00
+p:winter:Kaminknistern|1.00
+p:winter:Schneeball trifft|1.11
+p:winter:Spieldose läuft aus|1.00
+p:winter:Uuh um die Ecke|1.00
+p:winter:Glitzer rückwärts|1.00
+p:winter:Schlittschuh bremst|1.00
+p:winter:Pauke rollt an|1.72
+p:winter:Turmuhr hat Zeit|1.00
+p:winter:Teelöffel im Kakao|1.00
+p:winter:Streicher zittern|1.00
+p:winter:Eis bricht, keiner da|1.00
+p:onno:Möwe ruft|0.93
+p:onno:Möwe lacht|0.90
+p:onno:Möwen am Kutter|0.98
+p:onno:Nebelhorn|1.00
+p:onno:Schiffsglocke|0.93
+p:onno:Wellen am Strand|1.00
+p:onno:Steife Brise|1.00
+p:onno:Teetasse|1.00
+p:onno:Tee auf Kluntje|1.00
+p:onno:Knarzende Planke|1.00
+p:onno:Gummistiefel im Matsch|1.00
+p:onno:Onno trötet|0.98
+p:onno:Onno trötet Tusch|0.88
+p:onno:Onno sagt Nö|1.00
+p:onno:Onno gähnt|1.00
+p:onno:Onno schimpft|1.00
+p:onno:Onno singt vor|0.84
+p:onno:Onno schnarcht|1.00
+p:onno:Schnabel klopft an|1.00
+p:onno:Onno klaut Pommes|1.00
+p:onno:Bruchlandung|1.00
+p:onno:Onno rückwärts|1.00
+p:boombap:Knistern im Karton|1.00
+p:boombap:Zwick und zwack|0.91
+p:boombap:Dreimal gekratzt|0.96
+p:boombap:Ein Takt Nadelquälerei|1.00
+p:boombap:Kratzer mit Hey|1.00
+p:boombap:Platte zurückgezogen|1.00
+p:boombap:Hand auf der Platte|1.00
+p:boombap:Bläserstich|1.00
+p:boombap:Bläser rutschen aus|1.00
+p:boombap:Klavierhieb mit Staub|1.00
+p:boombap:Platte in Scheiben|0.93
+p:boombap:Geigen rennen hoch|1.00
+p:boombap:Akkord fährt rückwärts|1.00
+p:boombap:Dicker Rumms|1.22
+p:boombap:Hinterhof ruft Ho|1.00
+p:boombap:Sprühdose|1.03
+p:boombap:Kontrabass rutscht ab|1.00
+p:soul:Einmal geschnipst|1.00
+p:soul:Vier Leute schnipsen|1.00
+p:soul:Schnipsen im Takt|1.09
+p:soul:Klatscher im Flur|1.00
+p:soul:Chor macht Aah|1.00
+p:soul:Chor macht Ooh|1.00
+p:soul:Chor holt Schwung|1.00
+p:soul:Uh-uh aus der Reihe|1.00
+p:soul:Ooh mit Schlenker|1.00
+p:soul:Kurzes Yeah|1.00
+p:soul:E-Piano streut Perlen|1.00
+p:soul:Akkord auf Samt|1.00
+p:soul:Windspiel im Flur|1.00
+p:soul:Geigen holen aus|1.00
+p:soul:Hörner, aber höflich|1.00
+p:soul:Tiefer Seufzer|1.10
+p:soul:Harfe geht spazieren|1.00
+p:trance:Zwei Takte Fahrtwind|1.00
+p:trance:Startbahn frei|1.00
+p:trance:Tor geht auf|1.00
+p:trance:Rückwärts zum Mond|1.00
+p:trance:Becken von hinten|1.00
+p:trance:Freier Fall|1.00
+p:trance:Donner unter Deck|1.23
+p:trance:Halle ohne Ende|1.10
+p:trance:Wolke aus Sägezähnen|1.00
+p:trance:Gischt|1.01
+p:trance:Aah mit Aussetzern|1.00
+p:trance:Ooh vom anderen Ufer|1.00
+p:trance:Silben im Wind|0.91
+p:trance:Sternschauer|1.00
+p:trance:Zapfenstreich|1.00
+p:trance:Einmal hin und zurück|1.00
+p:eurodance:Hey aus allen Ecken|1.00
+p:eurodance:Einer ruft noch mal|1.00
+p:eurodance:Hey im Takt|1.00
+p:eurodance:O-o-oh|1.00
+p:eurodance:Jäh, genau|1.00
+p:eurodance:Silbensalat|0.90
+p:eurodance:Ganzes Orchester, zack|1.00
+p:eurodance:Fünfmal Orchester|1.00
+p:eurodance:Klavier fällt hin|1.00
+p:eurodance:Klavier rennt hoch|1.00
+p:eurodance:Säge mit Schwung|1.00
+p:eurodance:Kirmes hupt zurück|1.00
+p:eurodance:Plattenwisch|0.99
+p:eurodance:Hey unterm Daumen|1.00
+p:eurodance:Klatschen im Anmarsch|1.03
+p:eurodance:Sirene hat Feierabend|1.00
+p:dubstep:Wackelpudding|1.00
+p:dubstep:Rüttelplatte|1.00
+p:dubstep:Trecker in Triolen|1.00
+p:dubstep:Vier Gänge, kein Öl|1.00
+p:dubstep:Gähnender Wal|1.00
+p:dubstep:Nilpferd sagt Jo|1.00
+p:dubstep:Nilpferde im Streit|1.00
+p:dubstep:Hund unterm Tisch|1.00
+p:dubstep:Dunkle Brühe|1.00
+p:dubstep:Mixer mit Wackler|1.00
+p:dubstep:Garagentor singt|1.00
+p:dubstep:Känguru im Keller|1.00
+p:dubstep:Kurzer Quak|1.00
+p:dubstep:Bass kippt vom Stuhl|1.00
+p:dubstep:Klavier vom Balkon|1.64
+p:dubstep:Snare mit Anhang|1.00
+p:dubstep:Luft holen, Klappe zu|1.00
+p:dubstep:Da braut sich was|1.00
+p:dubstep:Akkord im Treppenhaus|1.22
+p:dubstep:Jo-Ei-Oh mit Knoten|1.00
+p:dubstep:Kleiner Kurzschluss|1.00
+p:hardstyle:Ziegelstein leise|1.00
+p:hardstyle:Ziegelstein|1.00
+p:hardstyle:Ziegelstein voll|0.87
+p:hardstyle:Ziegelstein Refrain|0.89
+p:hardstyle:Dampframme leise|1.00
+p:hardstyle:Dampframme|1.00
+p:hardstyle:Dampframme voll|0.80
+p:hardstyle:Dampframme Refrain|0.73
+p:hardstyle:Blech ohne Boden|1.00
+p:hardstyle:Handarbeit|1.00
+p:hardstyle:Halbes Tempo, ganz|0.99
+p:hardstyle:Aufwärmrunde|1.00
+p:hardstyle:Seitenwechsel|1.00
+p:hardstyle:Karussell zu schnell|0.89
+p:afrobeats:Erst mal ankommen|1.00
+p:afrobeats:Barfuß im Flur|1.00
+p:afrobeats:Flur mit Besuch|1.00
+p:afrobeats:Alle im Flur|0.90
+p:afrobeats:Viertel stehen gerade|1.00
+p:afrobeats:Dachboden mit Aussicht|1.00
+p:afrobeats:Dachboden bebt|0.95
+p:afrobeats:Laterne flackert|1.04
+p:afrobeats:Laterne läuft mit|1.00
+p:afrobeats:Glocke kennt den Weg|1.00
+p:afrobeats:Großes Blech|0.92
+p:afrobeats:Ohne Bassdrum geht's|1.00
+p:afrobeats:Stolpern mit Absicht|1.00
+p:afrobeats:Rücken an der Wand|1.00
+p:reggaeton:Hausflur leise|1.09
+p:reggaeton:Hausflur|1.00
+p:reggaeton:Hausflur voll|1.00
+p:reggaeton:Hausflur Refrain|1.00
+p:reggaeton:Kiste und Karton|1.00
+p:reggaeton:Karton mit Deckel|1.00
+p:reggaeton:Dach vom Karton fliegt|0.92
+p:reggaeton:Tiefgarage nachts|1.11
+p:reggaeton:Tiefgarage mit Echo|1.00
+p:reggaeton:Kurz vor Mitternacht|1.00
+p:reggaeton:Kurz nach Mitternacht|0.89
+p:reggaeton:Snare kommt zu spät|1.00
+p:reggaeton:Eins fehlt heute|1.00
+p:reggaeton:Nur Snare und Mut|1.02
+p:reggaeton:Handgemacht|1.00
+p:pixel:Laufband leise|1.00
+p:pixel:Laufband|1.00
+p:pixel:Laufband voll|1.00
+p:pixel:Laufband Refrain|0.82
+p:pixel:Fledermaus leise|1.00
+p:pixel:Fledermaus|1.00
+p:pixel:Fledermaus voll|0.89
+p:pixel:Tauchgang|1.00
+p:pixel:Tauchgang mit Flossen|1.00
+p:pixel:Eisfläche|1.06
+p:pixel:Pony mit Akku|1.00
+p:pixel:Wolkenhüpfer|1.00
+p:pixel:Zeit wird knapp|0.94
+p:pixel:Dicker Endgegner|0.79
+p:pixel:Wackelkontakt|0.98
+p:glitzerpop:Konfetti leise|1.00
+p:glitzerpop:Konfetti|1.00
+p:glitzerpop:Konfetti voll|1.00
+p:glitzerpop:Konfetti Refrain|0.97
+p:glitzerpop:Turnschuh leise|1.06
+p:glitzerpop:Turnschuh|1.00
+p:glitzerpop:Turnschuh voll|1.00
+p:glitzerpop:Badezimmerspiegel|1.00
+p:glitzerpop:Spiegel beschlagen|1.00
+p:glitzerpop:Hände und Füße|1.00
+p:glitzerpop:Zimmerdisco|1.00
+p:glitzerpop:Zwei links, zwei recht|1.00
+p:glitzerpop:Kissenschlacht|0.91
+p:glitzerpop:Sprung ins Bett|1.00
+p:glitzerpop:Schrank voller Schuhe|1.00
+p:swing:Tanztee leise|1.01
+p:swing:Tanztee|1.00
+p:swing:Tanztee voll|1.00
+p:swing:Tanztee Refrain|0.94
+p:swing:Lackschuh leise|1.00
+p:swing:Lackschuh|1.00
+p:swing:Lackschuh voll|0.95
+p:swing:Nur die Besen|1.16
+p:swing:Federboa|1.00
+p:swing:Trommel im Frack|0.88
+p:swing:Hosenträger|1.00
+p:swing:Zu spät zum Ball|0.81
+p:swing:Taktlose Schritte|1.00
+p:swing:Straßenparade|0.84
+p:kino:Riesen, weit weg|1.44
+p:kino:Riesen|1.00
+p:kino:Riesen, sehr nah|0.84
+p:kino:Riesen Refrain|0.76
+p:kino:Verfolgung leise|1.25
+p:kino:Verfolgung|0.90
+p:kino:Verfolgung voll|0.74
+p:kino:Schwere Stiefel|1.00
+p:kino:Stadt bei Nacht|1.02
+p:kino:Wache zieht auf|1.00
+p:kino:Drei gegen alle|1.00
+p:kino:Karawane|1.00
+p:kino:Turm mit Zahnrädern|1.11
+p:kino:Endkampf|0.83
+p:traumwolke:Kissenpuls leise|2.45
+p:traumwolke:Kissenpuls|2.18
+p:traumwolke:Kissenpuls voll|1.40
+p:traumwolke:Kissenpuls Refrain|1.08
+p:traumwolke:Niesel auf dem Dach|2.86
+p:traumwolke:Schlafwandler|1.51
+p:traumwolke:Schlafwandler wacher|1.34
+p:traumwolke:Trommel hinterm Berg|1.59
+p:traumwolke:Drei Schafe laufen mit|2.19
+p:traumwolke:Besen fegt Sterne|2.36
+p:traumwolke:Ebbe und Flut|2.01
+p:traumwolke:Fast ein Beat|1.36
+p:lagerfeuer:Stampfkreis leise|1.31
+p:lagerfeuer:Stampfkreis|1.00
+p:lagerfeuer:Stampfkreis voll|1.00
+p:lagerfeuer:Stampfkreis Refrain|1.00
+p:lagerfeuer:Feldweg leise|1.96
+p:lagerfeuer:Feldweg|1.23
+p:lagerfeuer:Feldweg voll|1.00
+p:lagerfeuer:Holzkiste|1.00
+p:lagerfeuer:Trommel auf dem Schoß|1.00
+p:lagerfeuer:Reel mit Gummistiefel|0.77
+p:lagerfeuer:Marsch zum Klohaus|1.00
+p:lagerfeuer:Glut statt Flamme|1.29
+p:hardstyle:Hosentasche voll|1.45
+p:hardstyle:Werkbank|1.00
+p:hardstyle:Klatschkolonne|0.79
+p:hardstyle:Dosenöffner|0.91
+p:hardstyle:Rohrpost|0.47
+p:hardstyle:Holz auf Holz|1.11
+p:hardstyle:Tamburin rennt|0.76
+p:hardstyle:Glocke am Rad|1.05
+p:afrobeats:Reis in der Dose|1.00
+p:afrobeats:Dose auf Achteln|1.00
+p:afrobeats:Trommel fragt|0.59
+p:afrobeats:Trommel antwortet|0.69
+p:afrobeats:Trommeln unter sich|0.58
+p:afrobeats:Doppelglocke|1.00
+p:afrobeats:Zwei Hölzer reichen|1.00
+p:afrobeats:Rand und Fell|0.73
+p:afrobeats:Alle Trommeln am Tisch|0.50
+p:afrobeats:Triangel hat Zeit|1.00
+p:reggaeton:Rassel rollt|1.00
+p:reggaeton:Dembow auf Holz|1.00
+p:reggaeton:Conga hält dagegen|0.66
+p:reggaeton:Timbales melden sich|0.56
+p:reggaeton:Glocke unterm Tisch|1.39
+p:reggaeton:Klatschen am Rand|1.00
+p:reggaeton:Ratsche mit Manieren|1.52
+p:reggaeton:Kleinkram im Regal|1.00
+p:reggaeton:Bongo erzählt lang|0.82
+p:pixel:Kästchen klopfen|1.00
+p:pixel:Kieselweg|1.21
+p:pixel:Sparschwein|1.13
+p:pixel:Tickende Kiste|1.00
+p:pixel:Holzbrücke|0.46
+p:pixel:Nasser Schuh|1.00
+p:pixel:Blech am Morgen|0.94
+p:pixel:Eidechsenrassel|1.00
+p:pixel:Hände im Takt|0.59
+p:glitzerpop:Schnipsgruppe|1.21
+p:glitzerpop:Zuckerstreusel|1.41
+p:glitzerpop:Doppelt klatscht mehr|0.63
+p:glitzerpop:Schellen im Ärmel|0.90
+p:glitzerpop:Glasperlen|1.21
+p:glitzerpop:Bongo im Handtuch|0.95
+p:glitzerpop:Kuhglocke mit Schleife|1.00
+p:glitzerpop:Perlenkette reißt|1.56
+p:glitzerpop:Stampfer im Flur|0.70
+p:swing:Stepptanz|1.00
+p:swing:Löffel am Sektglas|1.73
+p:swing:Onkel am Waschbrett|1.14
+p:swing:Klatscht auf zwei|0.67
+p:swing:Kastagnette in Eile|1.93
+p:swing:Glocke am Revers|1.00
+p:swing:Tamburin im Frack|0.92
+p:swing:Schuhputzer|0.91
+p:swing:Bongos mit Fliege|0.78
+p:kino:Hölzer im Dunkeln|1.27
+p:kino:Triangel, ganz fern|2.66
+p:kino:Sand rieselt|1.00
+p:kino:Kleine Felle|1.00
+p:kino:Becken atmet|1.02
+p:kino:Schwarm von Trommeln|0.93
+p:kino:Fell aus der Tiefe|0.88
+p:kino:Kastagnette im Saal|2.55
+p:kino:Eisen auf Eisen|1.00
+p:traumwolke:Muscheln am Faden|1.93
+p:traumwolke:Triangel wartet ab|1.94
+p:traumwolke:Rassel flüstert|1.05
+p:traumwolke:Klopfen am Steg|2.43
+p:traumwolke:Bongo im Bademantel|1.13
+p:traumwolke:Tropfen im Eimer|1.57
+p:traumwolke:Schellen von drüben|1.00
+p:traumwolke:Tango nur geschlurft|1.99
+p:lagerfeuer:Zwei Löffel|0.99
+p:lagerfeuer:Tamburin am Knie|1.00
+p:lagerfeuer:Klatschen, zu früh|0.97
+p:lagerfeuer:Specht am Werk|1.10
+p:lagerfeuer:Rassel aus Eicheln|1.55
+p:lagerfeuer:Geliehenes Waschbrett|1.24
+p:lagerfeuer:Topf und Deckel|1.58
+p:lagerfeuer:Bongo auf Baumstumpf|0.91
+p:lagerfeuer:Fingerschnipser|1.16
+p:hardstyle:Anlauf im Treppenhaus|1.00
+p:hardstyle:Kurz Luft|1.00
+p:hardstyle:Zehn Finger trommeln|0.86
+p:hardstyle:Tomlawine|0.86
+p:hardstyle:Rums, Pause, Rums|1.00
+p:hardstyle:Alle Mann rauf|0.84
+p:hardstyle:Dreierrutsche|0.87
+p:hardstyle:Tor zu, Licht an|1.00
+p:afrobeats:Einmal rundherum|0.91
+p:afrobeats:Rand klappert|1.00
+p:afrobeats:Kurz mal nichts|1.00
+p:afrobeats:Trommeln räumen auf|0.90
+p:afrobeats:Snare nimmt Anlauf|0.85
+p:afrobeats:Dreimal klopfen|0.93
+p:afrobeats:Zwei Takte Anlauf|0.92
+p:afrobeats:Punkt mit Becken|1.00
+p:reggaeton:Dembow stolpert|1.00
+p:reggaeton:Loch im Boden|1.31
+p:reggaeton:Timbales kippen|0.84
+p:reggaeton:Vier Schläge Ernst|0.94
+p:reggaeton:Rolle rückwärts|0.95
+p:reggaeton:Toms im Fahrstuhl|0.94
+p:reggaeton:Zwei Takte Treppe|1.00
+p:reggaeton:Punkt im Hausflur|1.03
+p:pixel:Kiste auf|0.93
+p:pixel:Tür klemmt|0.82
+p:pixel:Loch im Boden|0.73
+p:pixel:Treppe hoch|0.78
+p:pixel:Pausentaste|1.00
+p:pixel:Drei Herzen übrig|1.00
+p:pixel:Alles explodiert|0.57
+p:pixel:Zuletzt gespeichert|1.00
+p:glitzerpop:Alle Hände hoch|0.86
+p:glitzerpop:Luft holen|1.07
+p:glitzerpop:Klatscher auf Treppe|1.00
+p:glitzerpop:Kugel rollt weg|0.82
+p:glitzerpop:Glitzer im Teppich|1.00
+p:glitzerpop:Stolpern mit Stil|1.00
+p:glitzerpop:Trommel sagt Bescheid|0.75
+p:glitzerpop:Schluss mit lustig|1.00
+p:swing:Besen raus|1.00
+p:swing:Trommler stolpert|1.00
+p:swing:Alles anhalten|1.00
+p:swing:Marsch, marsch|0.71
+p:swing:Schuhe machen Lärm|1.12
+p:swing:Kick macht Pause|1.00
+p:swing:Tante am Schlagzeug|0.75
+p:swing:Verbeugung|1.00
+p:kino:Paukenwirbel|1.00
+p:kino:Trommeln rollen an|0.92
+p:kino:Stille vorm Sturm|1.00
+p:kino:Zwei harte Schläge|1.00
+p:kino:Pauken im Gespräch|1.00
+p:kino:Trommeln fallen um|0.96
+p:kino:Wache rennt los|0.93
+p:kino:Schlusspunkt|1.00
+p:traumwolke:Besen holt Schwung|2.39
+p:traumwolke:Becken atmet ein|2.60
+p:traumwolke:Pauken weit draußen|1.26
+p:traumwolke:Kleiner Tomhügel|2.17
+p:traumwolke:Fast umgekippt|2.27
+p:traumwolke:Rassel wird mutig|1.77
+p:traumwolke:Nachttischlampe aus|2.31
+p:lagerfeuer:Alle Füße|0.91
+p:lagerfeuer:Klatschen bis zur Eins|1.00
+p:lagerfeuer:Holz fällt vom Stapel|1.00
+p:lagerfeuer:Stock auf Stein|1.00
+p:lagerfeuer:Tamburin fällt um|1.00
+p:lagerfeuer:Einmal ums Feuer|0.78
+p:lagerfeuer:Kurz verschluckt|1.00
+p:lagerfeuer:Feuer aus|1.00
+p:hardstyle:Gegenwind ruhig|1.00
+p:hardstyle:Gegenwind|1.00
+p:hardstyle:Gegenwind voll|1.00
+p:hardstyle:Gegenwind Refrain|1.00
+p:hardstyle:Galopp im Flur|0.81
+p:hardstyle:Bodenfreiheit|0.96
+p:hardstyle:Gummistiefeltanz|1.00
+p:hardstyle:Hydraulik|0.92
+p:hardstyle:Schräglage|0.96
+p:hardstyle:Tausend Schritte|1.00
+p:hardstyle:Nur ab und zu|0.95
+p:hardstyle:Anker im Beton|0.88
+p:afrobeats:Liegt in der Matte|1.00
+p:afrobeats:Federt nach|1.00
+p:afrobeats:Sprungfeder|0.98
+p:afrobeats:Sprungfeder Refrain|0.93
+p:afrobeats:Kommt nach der Eins|1.00
+p:afrobeats:Klopft von unten|1.00
+p:afrobeats:Zwei Pfeiler|1.00
+p:afrobeats:Treppe mit Geländer|1.00
+p:afrobeats:Gummistiefel im Takt|1.00
+p:afrobeats:Geduld mit Punkt|1.00
+p:afrobeats:Der lange Weg heim|1.00
+p:afrobeats:Bass übt Volleyball|0.92
+p:afrobeats:Punkt unten drunter|0.91
+p:reggaeton:Liegt im Keller|0.93
+p:reggaeton:Bass nickt mit|0.92
+p:reggaeton:Kellerlicht an|0.94
+p:reggaeton:Tritt auf die Eins|1.00
+p:reggaeton:Drei gegen vier|0.85
+p:reggaeton:Bass wartet ab|1.00
+p:reggaeton:Oktave links, rechts|1.00
+p:reggaeton:Schwerer Vorhang|0.97
+p:reggaeton:Holzfuß im Takt|1.00
+p:reggaeton:Nimmt die Treppe|1.00
+p:reggaeton:Vier Etagen tief|0.89
+p:reggaeton:Bass macht Sprüche|1.00
+p:pixel:Dreieck ruhig|1.04
+p:pixel:Dreieck hüpft|1.00
+p:pixel:Dreieck rennt|1.00
+p:pixel:Dreieck Refrain|1.00
+p:pixel:Taucherglocke|0.98
+p:pixel:Ponybass|0.86
+p:pixel:Akku fast leer|1.00
+p:pixel:Kellerspinne|1.00
+p:pixel:Fahrstuhl im Turm|1.00
+p:pixel:Zwei Tasten reichen|1.00
+p:pixel:Endgegner im Socken|0.97
+p:pixel:Stecker im Boden|0.87
+p:glitzerpop:Geleebär ruhig|0.99
+p:glitzerpop:Geleebär|0.91
+p:glitzerpop:Geleebär hüpft|1.00
+p:glitzerpop:Geleebär Refrain|0.84
+p:glitzerpop:Tiefe Schublade|0.98
+p:glitzerpop:Barfuß auf Fliesen|1.00
+p:glitzerpop:Taschenlampenbass|1.00
+p:glitzerpop:Schnürsenkel offen|0.95
+p:glitzerpop:Drei zu eins|0.92
+p:glitzerpop:Kaffeemaschine|1.00
+p:glitzerpop:Rutschsocken|0.97
+p:glitzerpop:Bass geht nach Hause|0.95
+p:swing:Bass schlendert|1.00
+p:swing:Bass geht spazieren|0.98
+p:swing:Bass nimmt zwei Stufen|0.94
+p:swing:Ausgedehnter Bummel|1.00
+p:swing:Fahrstuhl mit Musik|1.00
+p:swing:Zwei Beine, ein Bass|1.00
+p:swing:Bass bleibt stehen|1.00
+p:swing:Gummisohle|1.00
+p:swing:Bartresen|0.87
+p:swing:Unterm Tanzboden|0.94
+p:swing:Tuba trägt Anzug|1.00
+p:swing:Bass packt ein|1.00
+p:kino:Celli flüstern|1.80
+p:kino:Celli in Achteln|1.00
+p:kino:Celli rennen|1.00
+p:kino:Dunkler Boden|0.80
+p:kino:Bläser aus der Tiefe|0.51
+p:kino:Pauken treten auf|1.00
+p:kino:Orgel im Fundament|1.00
+p:kino:U-Boot im Keller|0.93
+p:kino:Schatten geht mit|1.00
+p:kino:Abstieg ins Verlies|0.69
+p:kino:Grummeln im Boden|1.00
+p:kino:Boden bleibt liegen|0.78
+p:traumwolke:Tiefe Ruhe|1.00
+p:traumwolke:Anker im Sand|1.00
+p:traumwolke:Kontrabass gähnt|1.00
+p:traumwolke:Zwei Töne, fertig|1.06
+p:traumwolke:Puls unterm Kissen|1.00
+p:traumwolke:Linke Hand träumt|1.00
+p:traumwolke:Pedal mit Hausschuh|1.35
+p:traumwolke:Lange Dünung|0.86
+p:traumwolke:Wal dreht sich um|1.00
+p:traumwolke:Harfe ganz unten|0.96
+p:traumwolke:Läuft neben dir her|1.00
+p:traumwolke:Boden mit Teppich|1.00
+p:traumwolke:Erst mal abwarten|1.26
+p:lagerfeuer:Stiefel links rechts|1.05
+p:lagerfeuer:Stiefel laufen los|1.00
+p:lagerfeuer:Stiefel tanzen|1.00
+p:lagerfeuer:Eimer mit Besenstiel|1.00
+p:lagerfeuer:Kontrabass auf Kies|1.00
+p:lagerfeuer:Cello im Schlafsack|1.00
+p:lagerfeuer:Tuba trägt Holz|0.85
+p:lagerfeuer:Hat heute frei|1.17
+p:lagerfeuer:Daumen allein|0.96
+p:lagerfeuer:Treppe zum Hochsitz|1.00
+p:lagerfeuer:Synkope mit Rucksack|1.00
+p:lagerfeuer:Brummt im Moos|0.78
+p:hardstyle:Fahnenmast Fläche|0.62
+p:hardstyle:Fahnenmast Rhythmus|0.48
+p:hardstyle:Fahnenmast Refrain|0.63
+p:hardstyle:Pumpe|0.50
+p:hardstyle:Kirche mit Strom|0.58
+p:hardstyle:Klavier vor dem Sturm|0.66
+p:hardstyle:Saal wird still|0.86
+p:hardstyle:Leiter am Himmel|0.93
+p:hardstyle:Klimperkasten|0.68
+p:hardstyle:Harfe hat Eile|0.70
+p:hardstyle:Rückenwind|0.51
+p:hardstyle:Glocken über allem|0.57
+p:hardstyle:Ziellinie|0.65
+p:afrobeats:Warmer Teppich|0.78
+p:afrobeats:Weiche Wolke|1.00
+p:afrobeats:Abends um halb acht|0.51
+p:afrobeats:Versetzte Tasten|0.69
+p:afrobeats:Zupfer Nummer eins|1.00
+p:afrobeats:Zupfer Nummer zwei|0.74
+p:afrobeats:Marimba dreht Kreise|0.62
+p:afrobeats:Regen auf Kalimba|0.91
+p:afrobeats:Orgel lehnt am Zaun|0.83
+p:afrobeats:Bläser mit Ansage|0.57
+p:afrobeats:Klavier schaukelt|0.71
+p:afrobeats:Dach im Nieselregen|1.00
+p:afrobeats:Goldene Stunde|0.68
+p:afrobeats:Lange Schatten|0.83
+p:afrobeats:Alle Lichter an|0.83
+p:reggaeton:Nebel im Hof|1.00
+p:reggaeton:Samtvorhang|0.75
+p:reggaeton:Dunkler Zupfer|0.88
+p:reggaeton:Zupfer im Dreierpack|0.91
+p:reggaeton:Dembow in Akkorden|0.55
+p:reggaeton:Zwei Finger genügen|0.69
+p:reggaeton:Glocken im Treppenhaus|1.00
+p:reggaeton:Orgel im Untergeschoss|1.00
+p:reggaeton:Große Fenster|0.85
+p:reggaeton:Blech in kurzen Hosen|0.71
+p:reggaeton:Nylon nach Feierabend|0.85
+p:reggaeton:Glas auf dem Sims|0.70
+p:reggaeton:Harfe hat Schatten|0.66
+p:reggaeton:Tür zu, Licht aus|0.98
+p:pixel:Krümel leise|1.00
+p:pixel:Krümel|0.82
+p:pixel:Krümel rückwärts|0.82
+p:pixel:Krümel Refrain|0.77
+p:pixel:Krümel im Dreier|0.82
+p:pixel:Kurzer Dienstweg|0.72
+p:pixel:Nur dazwischen|0.50
+p:pixel:Stotterleitung|0.52
+p:pixel:Refrain auf Anschlag|0.57
+p:pixel:Schwebende Insel|0.83
+p:pixel:Speicherpunkt|0.75
+p:pixel:Orgel im Schloss|0.49
+p:pixel:Schneekugel|1.00
+p:pixel:Abspann mit Haltung|1.00
+p:glitzerpop:Zuckerwatte Fläche|0.85
+p:glitzerpop:Zuckerwatte|0.73
+p:glitzerpop:Zuckerwatte Refrain|0.50
+p:glitzerpop:Pumpende Wolke|0.60
+p:glitzerpop:Zahnspange|0.68
+p:glitzerpop:Kettenkarussell|0.64
+p:glitzerpop:Hopsende Harfe|0.57
+p:glitzerpop:Gitarre im Pyjama|1.00
+p:glitzerpop:Kleingeld klimpert|0.95
+p:glitzerpop:Klavier mit Lipgloss|0.47
+p:glitzerpop:Klavier im Kopfstand|0.50
+p:glitzerpop:Geigen auf Zehen|0.68
+p:glitzerpop:Samtiger Dienstag|0.71
+p:glitzerpop:Vorhang zu|0.46
+p:swing:Nachschlag leise|1.00
+p:swing:Nachschlag|0.61
+p:swing:Nachschlag Refrain|0.44
+p:swing:Klavier im Zylinder|0.54
+p:swing:Hundert Finger|0.66
+p:swing:Klavier nickt kurz|0.67
+p:swing:Blech grüßt knapp|0.53
+p:swing:Geigen im Halbdunkel|0.55
+p:swing:Orgel im Ballsaal|0.60
+p:swing:Banjo rollt ab|0.82
+p:swing:Quetsche am Eingang|0.71
+p:swing:Klarinetten zu dritt|0.66
+p:swing:Geigen tupfen|0.65
+p:swing:Licht im Ballsaal|0.69
+p:swing:Hut fällt vom Haken|0.52
+p:kino:Geigen holen Luft|0.57
+p:kino:Geigen in Achteln|1.00
+p:kino:Geigen Refrain|0.54
+p:kino:Geigen zittern|1.00
+p:kino:Hörner halten Wache|0.48
+p:kino:Hörner rufen zurück|0.64
+p:kino:Chor im Nebel|0.82
+p:kino:Chor Refrain|0.54
+p:kino:Kreise aus Glas|1.00
+p:kino:Harfe rinnt|0.61
+p:kino:Leerer Saal|0.70
+p:kino:Himmel reißt auf|0.51
+p:kino:Spion im Lüftungsrohr|0.93
+p:kino:Orgel im Dom|0.74
+p:kino:Abspann läuft|0.67
+p:traumwolke:Wattewolke|0.66
+p:traumwolke:Luftmatratze|1.00
+p:traumwolke:Himmelbett|1.00
+p:traumwolke:Kristallatem|0.96
+p:traumwolke:Klavier lässt Platz|1.00
+p:traumwolke:Klavier im Morgenrock|0.94
+p:traumwolke:Harfe kämmt Wolken|0.79
+p:traumwolke:Harfe zählt Schafe|0.76
+p:traumwolke:Kalimba im Bett|0.69
+p:traumwolke:Gitarre hat frei|1.00
+p:traumwolke:E-Piano im Nebel|0.96
+p:traumwolke:Gläser auf Zuruf|1.92
+p:traumwolke:Spieluhr geht nach|1.06
+p:traumwolke:Chor hinter der Tür|0.80
+p:traumwolke:Akkordeon atmet aus|1.00
+p:traumwolke:Zupfen ohne Schuhe|1.00
+p:traumwolke:Cello und Geduld|0.82
+p:traumwolke:Rollo runter|1.00
+p:lagerfeuer:Feuer glimmt|1.00
+p:lagerfeuer:Feuer brennt|0.64
+p:lagerfeuer:Feuer lodert|0.57
+p:lagerfeuer:Daumen weiß Bescheid|0.84
+p:lagerfeuer:Banjo rollt los|1.00
+p:lagerfeuer:Banjo hackt Holz|0.73
+p:lagerfeuer:Quetsche atmet|0.86
+p:lagerfeuer:Quetsche tanzt|0.64
+p:lagerfeuer:Ukulele im Moos|0.60
+p:lagerfeuer:Geigen wärmen sich|0.74
+p:lagerfeuer:Fiedel brummt mit|0.63
+p:lagerfeuer:Klavier im Vorzelt|0.63
+p:lagerfeuer:Gitarre zählt Funken|1.00
+p:lagerfeuer:Zupfgeigen im Gras|0.69
+p:lagerfeuer:Maultrommel nickt|1.00
+p:lagerfeuer:Aah aus dem Zelt|0.78
+p:lagerfeuer:Letzter Schrumm|0.65
+p:hardstyle:Hymne Frage|0.94
+p:hardstyle:Hymne Antwort|1.00
+p:hardstyle:Hymne Refrain|0.83
+p:hardstyle:Hymne am Klavier|1.00
+p:hardstyle:Alle Arme hoch|0.89
+p:hardstyle:Nur zwei Töne Frage|1.00
+p:hardstyle:Nur zwei Töne Antwort|1.00
+p:hardstyle:Glockenturm mit Takt|1.00
+p:hardstyle:Chor im Stadion|0.86
+p:hardstyle:Flitzebogen|0.70
+p:hardstyle:Fanfare vom Balkon|1.05
+p:hardstyle:Stolpernder Laser|0.97
+p:hardstyle:Ruhe vor dem Rums|0.80
+p:hardstyle:Ende mit Verbeugung|0.79
+p:afrobeats:Marimba fragt|0.72
+p:afrobeats:Marimba antwortet|0.96
+p:afrobeats:Fahrtwind|0.85
+p:afrobeats:Zweite Reihe|0.83
+p:afrobeats:Fahrtwind auf Zehen|1.00
+p:afrobeats:Gitarre plaudert|1.00
+p:afrobeats:Gitarre widerspricht|1.00
+p:afrobeats:Trompeten im Hof|1.00
+p:afrobeats:Kalimba zählt nach|1.00
+p:afrobeats:Flöte schaut vorbei|0.85
+p:afrobeats:Summen beim Abwasch|1.00
+p:afrobeats:Einer ruft, alle da|0.87
+p:afrobeats:Tasten mit Geduld|1.00
+p:afrobeats:Offenes Fenster|0.87
+p:afrobeats:Kleiner Schlussdreh|0.82
+p:reggaeton:Nachbar klingelt|0.93
+p:reggaeton:Keiner macht auf|0.98
+p:reggaeton:Alle auf den Hof|0.87
+p:reggaeton:Hof, zweite Stimme|0.88
+p:reggaeton:Leise Glocke|1.00
+p:reggaeton:Glocke zurück|1.00
+p:reggaeton:Dembow mit Ohrwurm|0.97
+p:reggaeton:Schlangenlinie|0.85
+p:reggaeton:Trompete auf dem Dach|1.25
+p:reggaeton:Chor im Parkhaus|0.82
+p:reggaeton:Gitarre hat Ausgang|1.00
+p:reggaeton:Zerhackter Neonfisch|0.90
+p:reggaeton:Ruf und Schulterzucken|1.00
+p:reggaeton:Refrain mit Kapuze|1.00
+p:reggaeton:Und tschüss, Hausflur|0.96
+p:pixel:Kleiner Held Frage|1.00
+p:pixel:Kleiner Held Antwort|1.00
+p:pixel:Kleiner Held Refrain|0.98
+p:pixel:Held bringt Freund mit|0.79
+p:pixel:Kellerlicht Frage|1.00
+p:pixel:Kellerlicht Antwort|1.00
+p:pixel:Sonne im dritten Level|1.00
+p:pixel:Wolkenlied|0.98
+p:pixel:Landkarte falsch rum|1.00
+p:pixel:Zappelfinger|1.00
+p:pixel:Großer Endkampf|0.83
+p:pixel:Pokal aus Pappe|1.15
+p:pixel:Schatzinsel|1.00
+p:pixel:Drache schnarcht|0.83
+p:pixel:Echo im Brunnen|1.00
+p:pixel:Noch eine Runde|0.96
+p:glitzerpop:Kaugummi Frage|0.80
+p:glitzerpop:Kaugummi Antwort|0.78
+p:glitzerpop:Kaugummi Refrain|0.82
+p:glitzerpop:Kaugummi zu zweit|0.91
+p:glitzerpop:Wimpernschlag links|1.00
+p:glitzerpop:Wimpernschlag rechts|1.00
+p:glitzerpop:Alle nochmal|0.96
+p:glitzerpop:Drei Töne Angeberei|0.92
+p:glitzerpop:Erste Reihe|0.82
+p:glitzerpop:Fensterplatz|1.00
+p:glitzerpop:Kichererbse|1.00
+p:glitzerpop:Luftballon ohne Leine|1.05
+p:glitzerpop:Geheimes Tagebuch|1.00
+p:glitzerpop:Zuckerschock|1.00
+p:glitzerpop:Taxi nach Hause|0.79
+p:glitzerpop:Letztes Selfie|0.72
+p:swing:Klarinette fragt|1.00
+p:swing:Klarinette weiß es|1.00
+p:swing:Klarinette Refrain|0.93
+p:swing:Dämpfer auf Frage|1.20
+p:swing:Dämpfer auf Antwort|1.15
+p:swing:Trompete am Balkon|1.05
+p:swing:Sax bestellt Limo|0.86
+p:swing:Klavier hat Verspätung|0.90
+p:swing:Fingerübung|0.82
+p:swing:Geige tanzt allein|0.99
+p:swing:Tablett voller Gläser|0.92
+p:swing:Drei Töne reichen|1.40
+p:swing:Vorbei am Hausmeister|0.85
+p:swing:Nachts vorm Café|0.90
+p:swing:Tusch mit Hut|1.25
+p:kino:Heldin kommt zu spät|0.85
+p:kino:Heldin hat gute Gründe|0.79
+p:kino:Heldin Refrain|0.83
+p:kino:Fund auf dem Speicher|1.00
+p:kino:Schlüssel im Schnee|1.00
+p:kino:Geige erinnert sich|0.75
+p:kino:Chor ohne Worte|0.89
+p:kino:Cello erzählt|0.74
+p:kino:Über den Wipfeln|0.80
+p:kino:Regen am Set|1.00
+p:kino:Fanfare am Tor|1.25
+p:kino:Treppe ins Licht|1.00
+p:kino:Ruf aus dem Tal|0.97
+p:kino:Detektiv auf Socken|1.00
+p:kino:Saallicht geht an|1.00
+p:traumwolke:Bist du noch wach?|1.00
+p:traumwolke:Jetzt schon|1.00
+p:traumwolke:Wolke sieben, links|0.80
+p:traumwolke:Wolke sieben, rechts|0.62
+p:traumwolke:Schaf Nummer acht|1.30
+p:traumwolke:Schaf Nummer neun|1.23
+p:traumwolke:Gläser haben Fernweh|1.15
+p:traumwolke:Hang zum Nichtstun|1.00
+p:traumwolke:Brief an den Mond|0.72
+p:traumwolke:Mond liest nicht|0.75
+p:traumwolke:Drei Töne genügen|1.03
+p:traumwolke:Harfe lacht leise|1.00
+p:traumwolke:Flöte sucht Decke|0.88
+p:traumwolke:Summen im Halbschlaf|0.86
+p:traumwolke:Okarina am Fenster|0.98
+p:traumwolke:Redet im Schlaf|1.03
+p:traumwolke:Noch fünf Minuten|0.97
+p:lagerfeuer:Wer hat das Holz?|0.72
+p:lagerfeuer:Ich bestimmt nicht|0.93
+p:lagerfeuer:Alle rücken zusammen|0.91
+p:lagerfeuer:Hintere Reihe auch|0.91
+p:lagerfeuer:Flöte ums Zelt|0.75
+p:lagerfeuer:Mücke am Ohr|0.82
+p:lagerfeuer:Tanz ums Brennholz|1.00
+p:lagerfeuer:Banjo sucht Anschluss|1.00
+p:lagerfeuer:Eule fragt|1.00
+p:lagerfeuer:Fuchs winkt ab|0.91
+p:lagerfeuer:Pfiff durch die Lücke|1.00
+p:lagerfeuer:Gitarre erzählt was|1.00
+p:lagerfeuer:Saloon ohne Tür|0.87
+p:lagerfeuer:Summen, Mund voll|1.00
+p:lagerfeuer:Eine Runde noch|1.00
+p:lagerfeuer:Ukulele will ans Meer|1.00
+p:hardstyle:Rums in vier Teilen|1.00
+p:hardstyle:Ein Rums, bitte|1.00
+p:hardstyle:Rums mit Galopp|1.00
+p:hardstyle:Rums wird ungeduldig|1.00
+p:hardstyle:Rums in Socken|1.00
+p:hardstyle:Rums und Gegenbass|1.00
+p:hardstyle:Bass drängelt|1.00
+p:hardstyle:Rums fällt vom Dach|1.00
+p:hardstyle:Staubsauger im Glück|1.00
+p:hardstyle:Einmal kurz saugen|1.00
+p:hardstyle:Akkord mit Muskeln|1.00
+p:hardstyle:Sägewerk im Takt|1.00
+p:hardstyle:Turnhalle in Blech|1.00
+p:hardstyle:Halle singt Oh|1.00
+p:hardstyle:Hey zwischen die Eins|1.00
+p:hardstyle:Anlauf mit Ansage|1.00
+p:hardstyle:Treppe zum Dachboden|0.91
+p:hardstyle:Welle von hinten|1.00
+p:hardstyle:Luft aus dem Reifen|1.00
+p:hardstyle:Rolltor kracht runter|1.35
+p:hardstyle:Eimer voll Konfetti|1.00
+p:afrobeats:Trommel stellt Frage|1.00
+p:afrobeats:Trommel hat Antwort|1.00
+p:afrobeats:Trommel redet viel|1.00
+p:afrobeats:Holzbass fällt um|1.08
+p:afrobeats:Holzbass sagt Moin|1.10
+p:afrobeats:Marimba rennt hoch|1.00
+p:afrobeats:Dose nimmt Fahrt auf|1.17
+p:afrobeats:Perlen am Kürbis|1.00
+p:afrobeats:Bläser winken|1.00
+p:afrobeats:Bläser ziehen hoch|1.00
+p:afrobeats:Ruf übers Dach|1.00
+p:afrobeats:Antwort vom Dach|1.00
+p:afrobeats:Aah rückwärts|1.00
+p:afrobeats:Zupfer verläuft sich|1.00
+p:afrobeats:Sack Mehl|1.21
+p:afrobeats:Sonne geht unter|1.00
+p:reggaeton:Dunkles Blech|1.00
+p:reggaeton:Blech mal drei|1.00
+p:reggaeton:Blech kippt weg|1.00
+p:reggaeton:Snare hat es eilig|1.00
+p:reggaeton:Bass taucht ab|1.01
+p:reggaeton:Kellertür fällt zu|1.31
+p:reggaeton:Glocke im Tunnel|1.00
+p:reggaeton:Glöckchen stolpern|1.00
+p:reggaeton:Glocke saugt ein|1.00
+p:reggaeton:Oh aus der Ferne|1.00
+p:reggaeton:Aah im Reißwolf|1.00
+p:reggaeton:Hey im Treppenhaus|1.00
+p:reggaeton:Tunnel wird heller|1.00
+p:reggaeton:Platte macht Pause|1.00
+p:reggaeton:Zupfer im Hinterhof|1.00
+p:reggaeton:Kratzer rückt an|1.00
+p:pixel:Sprungfeder|0.79
+p:pixel:Taler in der Ritze|0.97
+p:pixel:Kasse voll|1.00
+p:pixel:Stufe geschafft|1.00
+p:pixel:Kiste in die Luft|1.00
+p:pixel:Rauschen lernt Treppe|1.00
+p:pixel:Turbo lädt|0.99
+p:pixel:Vom Rand gefallen|0.94
+p:pixel:Falsch rum gespult|1.00
+p:pixel:Akkord aus der Dose|1.00
+p:pixel:Aua, Kaktus|0.81
+p:pixel:Zauberstab, gebraucht|1.00
+p:pixel:Steintür mit Rücken|1.00
+p:pixel:Automat sagt Ja|1.00
+p:pixel:Herzen alle|1.00
+p:pixel:Reinpusten hilft nicht|1.00
+p:glitzerpop:Glitzer nimmt Anlauf|1.00
+p:glitzerpop:Zerhacktes Oh-ah|1.00
+p:glitzerpop:Zerhacktes Ju-hi|0.96
+p:glitzerpop:Zerhackter Chor|1.00
+p:glitzerpop:Kleines Uuh|0.92
+p:glitzerpop:Aah läuft hinterher|1.00
+p:glitzerpop:Eh, eh, eh, Moment|1.00
+p:glitzerpop:Stimme auf Leiter|1.00
+p:glitzerpop:Einatmen, falsch rum|1.00
+p:glitzerpop:Puderzucker|1.00
+p:glitzerpop:Funkenflug|1.00
+p:glitzerpop:Turnhalle klatscht|1.22
+p:glitzerpop:Haarspray, zu viel|1.00
+p:glitzerpop:Wumms mit Watte|1.40
+p:glitzerpop:Schulterpolster-Akkord|1.00
+p:glitzerpop:Rolltreppe abwärts|1.00
+p:swing:Trompete sagt Nöh|1.00
+p:swing:Trompete lacht aus|1.00
+p:swing:Klarinette hebt ab|1.00
+p:swing:Kapelle, kurz|1.00
+p:swing:Kapelle, doppelt|1.00
+p:swing:Kapelle rutscht aus|1.00
+p:swing:Kapelle holt Luft|1.00
+p:swing:Besen wischt durch|1.04
+p:swing:Platte läuft an|1.00
+p:swing:Platte hat keine Lust|1.00
+p:swing:Klavier fällt Treppe|1.00
+p:swing:Dabadu-dap|1.00
+p:swing:Limo geht auf|1.00
+p:swing:Tusch rückwärts|1.00
+p:swing:Kratzer im Schellack|0.97
+p:swing:Becken erschrickt|1.00
+p:kino:Einschlag nebenan|1.08
+p:kino:Tiefer Bläserstoß|1.00
+p:kino:Bläserstoß im Tunnel|1.00
+p:kino:Spannung steigt|1.00
+p:kino:Trommeln laufen an|1.00
+p:kino:Rückwärtssog|1.00
+p:kino:Alles stürzt ab|1.00
+p:kino:Herz klopft lauter|1.00
+p:kino:Etwas fliegt vorbei|1.00
+p:kino:Geigen kriechen|1.00
+p:kino:Chor sagt Ah|1.00
+p:kino:Chor zieht auf|1.00
+p:kino:Feenstaub, reichlich|1.00
+p:kino:Die Uhr läuft|1.00
+p:kino:Stahl ächzt|1.00
+p:kino:Ferner Donner|1.18
+p:traumwolke:Eine Welle, bitte|1.00
+p:traumwolke:Kleine Welle hinterher|1.06
+p:traumwolke:Landregen|1.25
+p:traumwolke:Tropfen im Topf|1.00
+p:traumwolke:Windspiel am Balkon|1.00
+p:traumwolke:Windspiel rückwärts|1.00
+p:traumwolke:Harfe kippt um|1.00
+p:traumwolke:Wolke sagt Aah|1.00
+p:traumwolke:Wolke sagt Mmh|0.99
+p:traumwolke:Klangschale|1.00
+p:traumwolke:Klavier andersrum|1.00
+p:traumwolke:Gong unter Wasser|1.00
+p:traumwolke:Wal hat Heimweh|1.00
+p:traumwolke:Nebel zieht auf|1.00
+p:traumwolke:Weich gelandet|1.00
+p:lagerfeuer:Knistern, gemütlich|1.12
+p:lagerfeuer:Holz nachgelegt|1.16
+p:lagerfeuer:Funken steigen auf|1.00
+p:lagerfeuer:Streichholz an|1.08
+p:lagerfeuer:Alle Mann stampfen|1.44
+p:lagerfeuer:Applaus, na ja|1.00
+p:lagerfeuer:Hey ums Feuer|1.00
+p:lagerfeuer:Ho aus dem Wald|1.00
+p:lagerfeuer:Ein Schrumm|1.00
+p:lagerfeuer:Schrumm rückwärts|1.00
+p:lagerfeuer:Banjo fällt hin|1.00
+p:lagerfeuer:Geige rutscht ab|1.00
+p:lagerfeuer:Quetsche holt Luft|1.00
+p:lagerfeuer:Eule vom Dienst|0.97
+p:lagerfeuer:Flasche angepustet|1.00
+p:lagerfeuer:Topfdeckel|1.00
+p:fundstuecke:Kalypso im Anorak|1.00
+p:fundstuecke:Kalypso, zweiter Gang|1.00
+p:fundstuecke:Gute Laune, gefaltet|1.00
+p:fundstuecke:Bügeln bei Musik|1.10
+p:fundstuecke:Basar um die Ecke|1.00
+p:fundstuecke:Staubige Stiefel|1.00
+p:fundstuecke:Hufe auf Asphalt|1.00
+p:fundstuecke:Samba im Kleinwagen|1.22
+p:fundstuecke:Samba zu viert|1.00
+p:fundstuecke:Fuß auf der Glocke|0.90
+p:fundstuecke:Sattel quietscht|1.88
+p:fundstuecke:Straßenfest, zu eng|0.84
+p:fundstuecke:Tanzstunde, Reihe zwei|1.06
+p:fundstuecke:Kontrabass fehlt|2.51
+p:fundstuecke:Großstadt-Afro|1.00
+p:fundstuecke:Afro im Schritt|1.00
+p:fundstuecke:Disco, Doppeltritt|1.00
+p:fundstuecke:Bahnhofs-Disco|1.00
+p:fundstuecke:Keller-Breakbeat|1.00
+p:fundstuecke:Funk mit Luft|1.00
+p:fundstuecke:Hibbel-Funk|1.00
+p:fundstuecke:Nicken erlaubt|1.00
+p:fundstuecke:Gehsteigkante|1.00
+p:fundstuecke:Hüfte sagt ja|1.00
+p:fundstuecke:Trommelzug|0.86
+p:fundstuecke:Umzug um halb drei|1.00
+p:fundstuecke:Pop ohne Gedöns|1.00
+p:fundstuecke:Punk im Vorgarten|0.85
+p:fundstuecke:Stadion, leere Ränge|0.83
+p:fundstuecke:Samtpfoten-Soul|1.00
+p:fundstuecke:Klappstuhl-Country|1.42
+p:schlagzeuger:Rock 1: Warmspielen|1.00
+p:schlagzeuger:Rock 2: Zähe Ecke|1.00
+p:schlagzeuger:Rock 3: Feierabend|1.00
+p:schlagzeuger:Rock 4: Zappelfuß|1.00
+p:schlagzeuger:Rock 5: Vier zu vier|0.89
+p:schlagzeuger:Rock 6: Blech offen|1.00
+p:schlagzeuger:Rock 7: Auf der Kuppe|0.89
+p:schlagzeuger:Rock 8: Schiebung|1.00
+p:schlagzeuger:Rock 9: Voller Einkauf|0.88
+p:schlagzeuger:Rock 10: Möbelpacker|0.82
+p:schlagzeuger:Funk 1: Klinken putzen|1.00
+p:schlagzeuger:Funk 2: Trockendock|1.00
+p:schlagzeuger:Funk 3: Zwei Zimmer|1.00
+p:schlagzeuger:Funk 4: Auf Kante|1.00
+p:schlagzeuger:Funk 5: Kein Zufall|1.00
+p:schlagzeuger:Funk 6: Gelenkig|1.00
+p:schlagzeuger:Funk 7: Geisternoten|1.00
+p:schlagzeuger:Funk 8: Kribbeln|1.00
+p:schlagzeuger:Funk 9: Fahrstuhlfuß|1.00
+p:schlagzeuger:Hip-Hop 1: Halbe Kraft|1.00
+p:schlagzeuger:Hip-Hop 2: Kapuze|1.00
+p:schlagzeuger:Hip-Hop 3: Bordstein|1.19
+p:schlagzeuger:Hip-Hop 4: Nachtbus|1.00
+p:schlagzeuger:Hip-Hop 5: Dachboden|1.00
+p:schlagzeuger:Hip-Hop 6: Hinterhof|1.00
+p:schlagzeuger:Soul 1: Warme Milch|1.81
+p:schlagzeuger:Soul 2: Sonntagsschuh|1.75
+p:schlagzeuger:Soul 3: Breites Kreuz|1.00
+p:schlagzeuger:Soul 4: Tanztee|1.00
+p:schlagzeuger:Soul 5: Feiner Sand|1.46
+p:schlagzeuger:Soul 6: Fusseln|1.23
+p:schlagzeuger:Pop 1: Flüstertüte|1.00
+p:schlagzeuger:Pop 2: Handtuchhalter|1.00
+p:schlagzeuger:Pop 3: Regenjacke|1.00
+p:schlagzeuger:Pop 4: Radiowetter|1.00
+p:schlagzeuger:Afro 1: Langer Atem|1.00
+p:schlagzeuger:Afro 2: Offene Tür|1.00
+p:schlagzeuger:Afro 3: Kreisverkehr|1.00
+p:schlagzeuger:Afro 4: Alle Hände|1.00
+p:schlagzeuger:Latin 1: Halbe Drehung|1.00
+p:schlagzeuger:Latin 2: Rand und Band|1.56
+p:schlagzeuger:Latin 3: Küchenparty|0.99
+p:schlagzeuger:Latin 4: Bergziege|0.86
+p:schlagzeuger:Parade 1: Straßenecke|1.00
+p:schlagzeuger:Parade 2: Um den Block|1.00
+p:schlagzeuger:Disco 1: Glatte Sohle|1.00
+p:schlagzeuger:Disco 2: Kugel dreht|1.00
+p:schlagzeuger:Reggae 1: Hängematte|1.00
+p:schlagzeuger:Reggae 2: Liegestuhl|1.00
+p:schlagzeuger:Punk 1: Garagentor|1.00
+p:schlagzeuger:Punk 2: Kurz und laut|0.92
+p:schlagzeuger:Jazz 1: Krumme Beine|1.38
+p:schlagzeuger:Jazz 2: Rollkragen|1.30
+p:fundstuecke:Glocke hat Vorfahrt|1.00
+p:fundstuecke:Kuhglocke, gesprächig|1.00
+p:fundstuecke:Klanghölzer, streng|1.00
+p:fundstuecke:Specht am Vormittag|1.64
+p:fundstuecke:Rand mit Rückfrage|1.00
+p:fundstuecke:Stock trifft Fell|0.59
+p:fundstuecke:Timbales im Flur|0.55
+p:fundstuecke:Zwei gegen den Rand|1.00
+p:fundstuecke:Rumba am Gartentor|0.72
+p:fundstuecke:Merengue im Regen|0.91
+p:fundstuecke:Bongo ohne Pause|1.00
+p:fundstuecke:Rand-Geplauder|1.00
+p:fundstuecke:Conga-Gespräch|0.60
+p:fundstuecke:Drei Congas im Zug|0.54
+p:fundstuecke:Glockenrand|1.00
+p:fundstuecke:Besenkammer|1.00
+p:schlagzeuger:Rand: Samba am Zaun|1.58
+p:schlagzeuger:Holz: Klopf an|1.17
+p:schlagzeuger:Stäbe: Fast zu spät|1.07
+p:schlagzeuger:Ride: Kuppe im Takt|1.00
+p:schlagzeuger:Ride: Große Schritte|1.00
+p:schlagzeuger:Ride: Galopp|1.00
+p:schlagzeuger:Glocke: Frühschicht|1.00
+p:schlagzeuger:Hi-Hat: Atmet aus|1.13
+p:schlagzeuger:Hi-Hat: Macht auf|1.00
+p:schlagzeuger:Hi-Hat: Halb offen|1.01
+p:schlagzeuger:Hi-Hat: Tanzfläche|1.00
+p:schlagzeuger:Rassel: Nebensatz|1.00
+p:schlagzeuger:Rassel: Eilpost|1.00
+p:schlagzeuger:Toms: Rollkoffer|0.85
+p:schlagzeuger:Toms: Zwei Etagen|0.56
+p:schlagzeuger:Congas: Hin und her|0.90
+p:schlagzeuger:Congas: Ein Fell|0.66
+p:schlagzeuger:Congas: Treppauf|0.69
+p:schlagzeuger:Bongos: Pausenlos|1.00
+p:fundstuecke:Fünf Tropfen|1.00
+p:fundstuecke:Kistenstapel|0.89
+p:fundstuecke:Stolpern mit Absicht|1.00
+p:fundstuecke:Alle tragen mit an|1.00
+p:fundstuecke:Treppe, dann Licht|0.83
+p:fundstuecke:Einmal rundherum|0.92
+p:fundstuecke:Blech sagt Ja|0.94
+p:fundstuecke:Murmeln im Eimer|0.98
+p:fundstuecke:Snare mit Anhang|0.72
+p:fundstuecke:Faust auf Fell|0.56
+p:fundstuecke:Treppensturz|0.70
+p:fundstuecke:Aufstampfen|0.53
+p:fundstuecke:Samba-Stolperer|0.80
+p:fundstuecke:Alles auf einmal|0.80
+p:fundstuecke:Drei letzte Worte|0.79
+p:fundstuecke:Höfliches Ende|1.10
+p:schlagzeuger:Fill 1: Räuspern|1.00
+p:schlagzeuger:Fill 2: Kurzer Haken|1.00
+p:schlagzeuger:Fill 3: Zwei Felle|0.95
+p:schlagzeuger:Fill 4: Drei Stufen|0.88
+p:schlagzeuger:Fill 5: Nachgereicht|0.95
+p:schlagzeuger:Fill 6: Blech geht auf|1.00
+p:schlagzeuger:Fill 7: Drei Murmeln|0.83
+p:schlagzeuger:Fill 8: Quer durch|0.83
+p:schlagzeuger:Fill 9: Marschgepäck|0.92
+p:schlagzeuger:Fill 10: Aufgerafft|0.84
+p:schlagzeuger:Fill 11: Zusammen los|0.97
+p:schlagzeuger:Fill 12: Umweg|0.82
+p:schlagzeuger:Fill 13: Schulterblick|0.85
+p:schlagzeuger:Fill 14: Hagelschauer|0.97
+p:schlagzeuger:Fill 15: Zapfenstreich|0.88
+p:schlagzeuger:Fill 16: Drei und drei|0.70
+p:schlagzeuger:Fill 17: Kellertreppe|0.85
+p:schlagzeuger:Fill 18: Zickzack|0.91
+p:schlagzeuger:Fill 19: Dampfwalze|0.78
+p:schlagzeuger:Fill 20: Purzelbaum|0.74
+p:schlagzeuger:Fill 21: Schotterweg|0.99
+p:schlagzeuger:Fill 22: Klare Ansage|0.54
+p:schlagzeuger:Fill 23: Alle Mann|0.71
+p:schlagzeuger:Fill 24: Abrissbirne|0.54
+p:fundstuecke:Bongowirbel|1.00
+p:fundstuecke:Bongo, Hand drauf|1.00
+p:fundstuecke:Conga, offen|1.19
+p:fundstuecke:Conga, tiefergelegt|1.30
+p:fundstuecke:Wüstentrommel, Rand|1.08
+p:fundstuecke:Kistenrand|1.00
+p:fundstuecke:Kistenbauch|1.29
+p:fundstuecke:Fell, armlang|1.29
+p:fundstuecke:Burgtrommel|1.36
+p:fundstuecke:Trommel mit Schellen|1.00
+p:fundstuecke:Trommel hat Hunger|1.83
+p:fundstuecke:Hohler Baum, tief|1.00
+p:fundstuecke:Zwei Hirsche, ein Weg|1.00
+p:fundstuecke:Kuhzähne, gefallen|1.00
+p:fundstuecke:Zwei Bretter|1.65
+p:fundstuecke:Gurke am Reibebrett|1.00
+p:fundstuecke:Reis kommt in Fahrt|0.96
+p:fundstuecke:Eisenstangen|1.04
+p:fundstuecke:Mistgabel, gestimmt|1.54
+p:fundstuecke:Schuster schlägt an|1.00
+p:fundstuecke:Ritter hat Feierabend|1.12
+p:fundstuecke:Blechglocken-Klatsch|1.00
+p:fundstuecke:Triangel hat Einsatz|1.52
+p:fundstuecke:Glöckchen purzeln|1.00
+p:fundstuecke:Wabbelblech|1.00
+p:fundstuecke:Anstoßen mit Saft|1.01
+p:fundstuecke:Topfdeckel kreiselt|1.00
+p:fundstuecke:Becken, gekratzt|1.00
+p:fundstuecke:Anlauf mit Geduld|1.00
+p:fundstuecke:Fanfare fürs Frühstück|1.00
+p:fundstuecke:Posaune ist beleidigt|1.00
+p:fundstuecke:Gitarre singt lange|1.00
+p:fundstuecke:Glitzer runter|1.11
+p:fundstuecke:Tür fällt zu|1.21
+p:fundstuecke:Bordtür auf|1.00
+p:fundstuecke:Triebwerk, kalt|1.00
+p:fundstuecke:Stimme: Highscore|1.00
+p:fundstuecke:Stimme: You win|1.00
+p:fundstuecke:Stimme: Winner|1.00
+p:fundstuecke:Stimme: Combo|1.00
+p:fundstuecke:Stimme: Round one|1.00
+p:fundstuecke:Stimme: Wrong|1.00
+p:fundstuecke:Stimme: Three two one|1.00
+p:fundstuecke:Stimme hopst Treppen|1.00
+p:fundstuecke:Stimme vom Riesen|1.00
+p:fundstuecke:Stimme der Maus|0.99
+p:fundstuecke:Der lange Wumms|1.72
+p:fundstuecke:Kellerkick|1.00
+p:fundstuecke:Türsteher|1.00
+p:fundstuecke:Fester Tritt|1.14
+p:fundstuecke:Tritt mit Wut|1.34
+p:fundstuecke:Runder Tritt|1.38
+p:fundstuecke:Holzfuß|1.74
+p:fundstuecke:Riesentrommel|1.03
+p:fundstuecke:Bass-Schub|1.34
+p:fundstuecke:Snare im Schuhkarton|1.00
+p:fundstuecke:Peitschensnare|1.00
+p:fundstuecke:Ehrliche Snare|1.00
+p:fundstuecke:Blechsnare|1.00
+p:fundstuecke:Gummisnare|1.00
+p:fundstuecke:Schreddersnare|1.00
+p:fundstuecke:Doppelt gemoppelt|1.02
+p:fundstuecke:Die ganze Reihe|1.20
+p:fundstuecke:Einer klatscht|2.02
+p:fundstuecke:Stromklatscher|1.00
+p:fundstuecke:Klatscher im Saal|1.00
+p:fundstuecke:Schnipser|1.16
+p:fundstuecke:Schnipser, hell|1.05
+p:fundstuecke:Schüttel-Ei|1.30
+p:fundstuecke:Große Rassel|1.00
+p:fundstuecke:Perlenreibe|1.00
+p:fundstuecke:Schellenring|1.00
+p:fundstuecke:Schellen, aufgeregt|1.00
+p:fundstuecke:Schlitten verpasst|1.04
+p:fundstuecke:Kuhglocke|1.00
+p:fundstuecke:Blechglocke|1.11
+p:fundstuecke:Holzkopf|1.31
+p:fundstuecke:Klanghölzer|1.29
+p:fundstuecke:Kastagnetten|1.43
+p:fundstuecke:Ratzefatz|1.00
+p:fundstuecke:Klappergestell|1.04
+p:fundstuecke:Knarrender Opa|0.93
+p:fundstuecke:Hohler Baum|1.32
+p:fundstuecke:Bongo sagt Bescheid|1.00
+p:fundstuecke:Auf der Kiste|1.33
+p:fundstuecke:Wüstentrommel|1.08
+p:fundstuecke:Rahmentrommel|1.85
+p:fundstuecke:Knochenarbeit|1.31
+p:fundstuecke:Amboss|1.00
+p:fundstuecke:Schrottplatz|1.03
+p:fundstuecke:Kette fällt|1.00
+p:fundstuecke:Volles Becken|1.06
+p:fundstuecke:Platschbecken|1.00
+p:fundstuecke:Stromzisch|1.00
+p:fundstuecke:Essen ist fertig|1.00
+p:fundstuecke:Rückwärts, ein Takt|1.00
+p:fundstuecke:Rückwärts, halber Takt|1.00
+p:fundstuecke:Rückwärts, kurz|1.00
+p:fundstuecke:Anlauf auf Becken|1.00
+p:fundstuecke:Gong rückwärts|1.00
+p:fundstuecke:Trompetenstoß|1.00
+p:fundstuecke:Dicke Backen|1.00
+p:fundstuecke:Bläser fallen um|1.00
+p:fundstuecke:Posaune räumt auf|1.00
+p:fundstuecke:Gitarre, Hand drauf|1.00
+p:fundstuecke:Gitarre träumt|1.00
+p:fundstuecke:Gitarrenglöckchen|1.00
+p:fundstuecke:Gitarre pfeift|1.00
+p:fundstuecke:Gitarre taucht ab|1.00
+p:fundstuecke:Saitenkratzer|1.00
+p:fundstuecke:Bass schlägt ein|1.00
+p:fundstuecke:Grobian-Bass|1.00
+p:fundstuecke:Bass mit Mund|1.00
+p:fundstuecke:Glasglocke|1.00
+p:fundstuecke:Kleine Berghütte|1.00
+p:fundstuecke:Saiten hoch|1.00
+p:fundstuecke:Saiten runter|1.00
+p:fundstuecke:Glitzer hoch|1.00
+p:fundstuecke:Sternenstaub|1.00
+p:fundstuecke:Wusch|1.00
+p:fundstuecke:Dunkler Wusch|1.23
+p:fundstuecke:Einschlag|1.32
+p:fundstuecke:Langer Einschlag|1.06
+p:fundstuecke:Glas singt|1.00
+p:fundstuecke:Spukflur|1.17
+p:fundstuecke:Brandung|1.00
+p:fundstuecke:Donnerwetter|1.00
+p:fundstuecke:Alte Platte|1.37
+p:fundstuecke:Roboter stolpert|1.00
+p:fundstuecke:Laserchen|1.00
+p:fundstuecke:Extrapunkt|0.85
+p:fundstuecke:Weltraumschrott|1.00
+p:fundstuecke:Kluntjes klingeln|1.00
+p:fundstuecke:Spardose|1.07
+p:fundstuecke:Trillerpfeife|1.00
+p:fundstuecke:Rutschpfeife|1.00
+p:fundstuecke:Bimmelbahn|1.00
+p:fundstuecke:Brummrohr|1.00
+p:fundstuecke:Stimme: Go|1.00
+p:fundstuecke:Stimme: Go go go|1.00
+p:fundstuecke:Stimme: Ready|1.00
+p:fundstuecke:Stimme: Hurry up|1.00
+p:fundstuecke:Stimme: Level up|1.00
+p:fundstuecke:Stimme: Power up|1.00
+p:fundstuecke:Stimme: Final round|1.00
+p:fundstuecke:Stimme: Game over|1.00
+p:fundstuecke:Stimme: Glückwunsch|1.00
+p:fundstuecke:Stimme zählt ein|1.00
+p:fundstuecke:Stimme stottert|1.00
+p:fundstuecke:Stimme rückwärts|1.00
+p:schlagzeuger:Bassdrum, trocken|1.19
+p:schlagzeuger:Bassdrum aus dem Zug|1.50
+p:schlagzeuger:Bassdrum, Festsaal|1.28
+p:schlagzeuger:Snare, hochgezogen|1.00
+p:schlagzeuger:Snare, tiefer gelegt|1.00
+p:schlagzeuger:Snare aus Blech|1.00
+p:schlagzeuger:Snare, volle Kante|1.00
+p:schlagzeuger:Stock quer|1.24
+p:schlagzeuger:Snarewirbel|1.00
+p:schlagzeuger:Wirbel bis zur Pointe|1.00
+p:schlagzeuger:Tom, erste Reihe|1.13
+p:schlagzeuger:Tom, letzte Reihe|1.49
+p:schlagzeuger:Tom für Erwachsene|1.21
+p:schlagzeuger:Hi-Hat, eng|1.53
+p:schlagzeuger:Hi-Hat, Tür offen|1.00
+p:schlagzeuger:Ride, ein Schlag|1.00
+p:schlagzeuger:Crash, zum Merken|1.00
+p:schlagzeuger:Crash im Rückwärtsgang|0.98
+p:schlagzeuger:Vier Schläge vorweg|1.71
+p:schlagzeuger:Bass, nur das Nötige|1.00
+p:schlagzeuger:Bass geht mit|1.00
+p:schlagzeuger:Bass federt|1.00
+p:schlagzeuger:Bass will auch rocken|1.00
+p:schlagzeuger:Bass bleibt im Keller|1.00
+p:schlagzeuger:Klavier hält still|0.58
+p:schlagzeuger:Orgel im Rücken|0.61
+p:schlagzeuger:Gitarre schiebt|0.55
+p:schlagzeuger:E-Piano nickt|0.57
+p:schlagzeuger:Zupfen nebenbei|1.00
+p:schlagzeuger:Bläser, kurz gefasst|0.54
+p:schlagzeuger:Frage in die Runde|0.80
+p:schlagzeuger:Antwort von hinten|0.95
+p:schlagzeuger:Drei Töne reichen|1.00
+p:schlagzeuger:Mitsingen erlaubt|1.05
+p:drum-and-bass:Strandläufer|1.00
+p:drum-and-bass:Strandläufer mit Krach|0.96
+p:drum-and-bass:Priel im Galopp|1.00
+p:drum-and-bass:Pommes geklaut|0.88
+p:drum-and-bass:Schnabel klappert|0.82
+p:drum-and-bass:Kutter kippt|0.76
+p:drum-and-bass:Nebelhorn Schluckauf|0.85
+p:drum-and-bass:Quallentanz|1.00
+p:drum-and-bass:Ganze Kombüse|1.00
+p:drum-and-bass:Taue los|0.77
+p:drum-and-bass:Möwe im Mixer|0.66
+p:drum-and-bass:Drei gegen Sieben|0.80
+p:drum-and-bass:Alles rückwärts|0.74
+p:drum-and-bass:Hafentreppe hoch|0.67
+p:drum-and-bass:Hafentreppe runter|0.58
+p:drum-and-bass:Doppelt so eilig|0.91
+p:drum-and-bass:Snare an Deck|1.00
+p:drum-and-bass:Tritt an Deck|1.49
+p:drum-and-bass:Becken an Deck|1.00
+p:drum-and-bass:Snare tuschelt|2.01
+p:drum-and-bass:Gezupft: Zehen nass|1.00
+p:drum-and-bass:Gezupft: Knie nass|1.00
+p:drum-and-bass:Gezupft: Bauch nass|1.00
+p:drum-and-bass:Gezupft: Alles nass|1.00
+p:drum-and-bass:Gestrichen: Ausguck|1.00
+p:drum-and-bass:Gestrichen: Wind|1.00
+p:drum-and-bass:Gestrichen: Welle|1.00
+p:drum-and-bass:Gestrichen: Ufer|1.00
+p:drum-and-bass:Ruck am Tau in a|1.00
+p:drum-and-bass:Ruck am Tau in E|1.00
+p:drum-and-bass:Zittern im Wind|1.00
+p:drum-and-bass:Kellertreppe brummt|1.00
+p:dubstep:Bagger knurrt|1.31
+p:dubstep:Bagger will heim|0.95
+p:dubstep:Jah-Wau|1.33
+p:dubstep:Moin von ganz unten|1.07
+p:dubstep:Blechdose hat Meinung|1.47
+p:dubstep:Rempler von unten|1.90
+p:dubstep:Reißverschluss XXL|1.06
+p:dubstep:Gummiente im Getriebe|0.90
+p:dubstep:Drei Sägen, ein Brett|1.50
+p:dubstep:Tacker dreht durch|1.20
+p:dubstep:Drei Mann, zwei Stühle|0.94
+p:dubstep:Abfluss lacht zurück|1.22
+p:dubstep:Rolltreppe rückwärts|1.47
+p:dubstep:Halbes Ju|0.95
+p:dubstep:Ein Viertel Eh|0.94
+p:dubstep:Rest vom Oh|0.87
+p:dubstep:Trockenes Hä|1.02
+p:dubstep:Leuchtstab|1.23

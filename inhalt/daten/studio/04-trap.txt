@@ -1,0 +1,283 @@
+paket|Trap|ph-fire-fill|#3DA5D9|140|Geheimnisvoll|Tiefer Bass, nervöse Hi-Hats und ganz viel Platz dazwischen.
+
+# Familie Parkdeck: Klatscher auf der Drei, von leise bis Refrain
+beat|Parkdeck leise|Hip-Hop-Maschine
+  36:X.............X.
+  39:........X.......
+  42:x.x.x.x.x.x.x.x.
+beat|Parkdeck|Hip-Hop-Maschine
+  36:X.....X.......X.X..X......X.....
+  39:........X...............X.......
+  42:x.x.x.x.x.x.xxxxx.x.x.xxx.x.xoXo
+beat|Parkdeck voll|Hip-Hop-Maschine
+  36:X..X..X.....X.X.X..X......XX..X.
+  39:........X...............X......o
+  38:........o.....x.........o....x..
+  42:oxxoxxoxxxxxx.xxoxxoxxoxx.x.xoXX
+  46:.............o...........o......
+beat|Parkdeck Refrain|Hip-Hop-Maschine
+  49:X...............................................................
+  36:X..X..X...X...X.X..X..X..X..X...X..X..X...X...X.X..X..X..XX.X.X.
+  38:........X...............X.....xo........X...............X....xoX
+  39:........X...............X...............X...............X.......
+  42:x.xxx.x.x.xxxxxxx.xxx.x.xxxxoXoXx.xxx.x.x.xxx.x.xxxxx.xxoxoxXxXx
+  54:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.
+# Familie Nachtlinie: schwebend, mit versetzter Bassdrum
+beat|Nachtlinie leise|Roboter-Schlagzeug
+  36:X..........X....
+  37:........X.......
+  42:x...x...x...x.xx
+beat|Nachtlinie|Hip-Hop-Maschine
+  36:X......X......X.......X.....X..X
+  38:........X...............X.......
+  42:x.xxx.x.xxx.x.x.x.xxx.x.xxxxx.x.
+  46:..............o.................
+beat|Nachtlinie voll|Hip-Hop-Maschine
+  36:X.X....X..X...X.X.....X..X..X.XX
+  38:........X...............X....x.o
+  39:........X...............X.......
+  42:xxxox.xxxxxox.x.xxxox.xxooooXxXx
+  46:.....o.........o.....o..........
+  70:..x...x...x...x...x...x...x...x.
+beat|Schluckauf|Hip-Hop-Maschine
+  36:X..X..X...X..X..X..X..X.......XX
+  37:....x..x.....x......x..x........
+  39:........X...............X...X...
+  42:x.xx.xx.xx.xx.xx.xxxx.xx.x.xxxxx
+
+perk|Zappelhut|Hip-Hop-Maschine
+  42:x.x.xxxxx.x.x.x.x.xxx.x.XoXoxxxx
+perk|Fingerschnips|Hip-Hop-Maschine
+  37:....X.......X.......X.......X..x
+  54:..............x...............x.
+perk|Holzfuchs|Hip-Hop-Maschine
+  76:X..x..X.......x.X..x..X...x.....
+  77:........x..x............x..x.x..
+perk|Dunkle Bongos|Roboter-Schlagzeug
+  61:X.....xx....X...X.....xx....X.x.
+  60:...x......X...x....x......X....x
+  64:.....X...............X..........
+perk|Kühlschrank|Hip-Hop-Maschine
+  70:x.xXx.xXx.xXxxxX
+  56:......x.........
+perk|Glasmurmeln|Hip-Hop-Maschine
+  81:X.....x.....x.......x.....x.....
+  75:....x..x......x.......x.x......x
+
+fill|Licht aus|Hip-Hop-Maschine
+  36:X...............
+  39:........X.......
+  42:x.x.x.x.........
+fill|Murmelbahn|Hip-Hop-Maschine
+  36:X...........X...
+  38:........XxoXoXXX
+  42:xxxxooooXXXX....
+fill|Tomkeller|Roboter-Schlagzeug
+  36:X...............
+  48:..X.xX..........
+  45:......xX.X......
+  41:..........xX.XoX
+fill|Aufzug nach oben|Hip-Hop-Maschine
+  36:X.......X.......X...X...........
+  38:x.......x.......x...x...x.x.xxxx
+  39:........x.......x...x...o.o.oXXX
+fill|Garagentor|Hip-Hop-Maschine
+  49:X...............
+  36:X.....X.........
+  39:X...............
+
+# Familie Wummer: langer tiefer Bass
+bass|Wummer ruhig|Synth-Bass
+  C2-8! .-6 C2-2
+bass|Wummer treibend|Synth-Bass
+  C2-3! C2-3 .-4 C2-4! G2-2 C2-3! C2-3 .-4 C2-2! C3-2 G2-2
+bass|Wummer Refrain|Synth-Bass
+  C2-3! C2-3! C2-2 .-2 C3-2! G2-2 C2-2! C2-3! C2-3! C2-2 .-2 G2-2! B2-2 G2-2
+bass|Rutschpartie|Weltraum
+  C2-6! C3-1 G2-1 .-4 E2-1 G2-1 C2-2! C2-6! C3-1 B2-1 .-4 G2-1 E2-1 C2-2!
+bass|Zeitlupe|Synth-Bass
+  C2-12! .-4 .-2 C2-6 G2-4! E2-4
+bass|Klopfzeichen|Synth-Bass
+  C2-1! .-2 C2-1! .-2 C2-2 .-2 G2-1! .-1 C2-1 .-3
+bass|Akku leer|Synth-Bass
+  C2-3! .-1 G2-2 E2-2 C2-8!
+
+# Familie Mondlicht: Akkorde
+akkorde|Mondlicht Fläche|Chor
+  C4+G4+E5-16? C4+G4+B4-16?
+akkorde|Mondlicht Rhythmus|Klavier
+  C4+E4+G4-3! .-3 C4+E4+G4-2? .-4 C4+E4+G4-3! .-1
+akkorde|Mondlicht Refrain|Streichorchester
+  G4+C5+E5-6 G4+B4+E5-2? G4+C5+E5-8 G4+C5+E5-6 G4+B4+E5-2? G4+C5-4 G4+B4-4?
+akkorde|Zupfnacht|Gezupfte Geigen
+  C4-2! G4-1? .-1 E5-2! .-2 B4-2! G4-1? .-1 E4-2 G4-2
+akkorde|Uhrturm|Große Glocken
+  C5-6! G4-2? E4-8 C5-6! B4-2? G4-8
+akkorde|Flackerlicht|Kristallhöhle
+  C5-1! .-1 C5-1? .-1 G4-1! .-1 B4-1 .-1 C5-1! .-1 C5-1? .-1 E5-1! .-1 B4-1 G4-1?
+akkorde|Kalte Finger|Altes Klavier
+  C4-2! E4-2? G4-2 B4-4! G4-2? E4-2 G4-2
+akkorde|Nebelhorn|Synth-Bläser
+  C3+G3+C4-6! .-2 C3+G3+C4-3! .-5 C3+G3+C4-6! .-2 E3+G3+C4-2! .-1 E3+G3+B3-3 .-2
+akkorde|Mond weg|Klavier
+  C3+C4+G4-2! C5-2 E5-2 B4+G5-10!
+
+# Stimmung Am Dm F Em
+melodie|Eisblume Frage|Glockenspiel
+  E5-3! C5-3 A4-2 .-2 C5-2! B4-2 A4-2 F5-3! D5-3 A4-2 .-2 D5-2! C5-2 A4-2
+melodie|Eisblume Antwort|Glockenspiel
+  A5-3! F5-3 C5-2 .-2 F5-2! E5-2 C5-2 G5-3! E5-3 B4-2 .-2 D5-2 E5-4!
+melodie|Eisblume Refrain|Panflöte
+  A5-4! .-2 E5-2 A5-2! B5-2 C6-4 A5-4! .-2 F5-2 A5-2! G5-2 F5-4 A5-4! .-2 C6-2 A5-2! G5-2 F5-4 G5-4! .-2 B5-2 G5-2! D5-2 E5-4
+melodie|Straßenkatze Frage|Panflöte
+  A4-1! .-1 A4-1? C5-1 .-2 A4-2! .-4 G4-2 A4-2! D5-1! .-1 D5-1? F5-1 .-2 D5-2! .-4 C5-2 A4-2
+melodie|Straßenkatze Antwort|Panflöte
+  C5-1! .-1 C5-1? F5-1 .-2 C5-2! .-4 A4-2 C5-2! B4-1! .-1 B4-1? D5-1 .-2 E5-6! .-4
+melodie|Dominosteine|Kalimba
+  E5-1! E5-1? .-1 E5-1 D5-1! .-1 C5-1 .-1 A4-2! .-1 C5-1 D5-2 .-2 E5-1! E5-1? .-1 E5-1 G5-1! .-1 E5-1 .-1 D5-2! .-1 C5-1 A4-2 .-2
+melodie|Letzte Laterne|Spieluhr
+  E5-8! C5-4 B4-4 D5-8 A5-6! G5-2? F5-8! C5-4 E5-4 G5-6 E5-2? B4-8
+melodie|Schlüsselbund|Glockenspiel
+  A5-3! E5-3 C5-2 A4-8!
+
+effekt|Nebel steigt|anlauf.wav
+effekt|Bassrutscher|bassrutscher.wav
+effekt|Großer Auftritt|orchesterschlag.wav
+effekt|Luft anhalten|rueckwaertsbecken.wav
+effekt|Hey von allen|hey.wav
+effekt|Flackerstimme|zerhackte-stimme.wav|4
+effekt|Dunkle Glocke|glockenschweif.wav
+effekt|Zwick-Zwack|scratch.wav
+effekt|Tiefes Horn|tiefes-horn.wav
+effekt|Kapuzenwind|windstoss.wav
+effekt|Fahrstuhl runter|abfahrt.wav
+
+# Familie Kiosk: rollende Hi-Hats über weiter Bassdrum, von leise bis Refrain
+beat|Kiosk leise|Hip-Hop-Maschine
+  36:X...............X.........x.....
+  37:........X...............X.......
+  42:x...x...x...x...x...x...x...xxxx
+beat|Kiosk|Hip-Hop-Maschine
+  36:X.........X.....X...X.....X..X..
+  39:........X...............X.......
+  42:x.x.xxxxx.x.x.x.x.xxx.x.xxxxx.xx
+  46:......o.......................o.
+beat|Kiosk voll|Hip-Hop-Maschine
+  36:X..X......X..X..X...X..X..X..XX.
+  38:........X......x........X..x..x.
+  39:........X...............X.......
+  42:x.xxx.xxoxxxxx.xxxoxx.xxx.xxoooX
+  37:..x..x.....x......x..x.....x..x.
+beat|Kiosk Refrain|Hip-Hop-Maschine
+  49:X...............................X...............................
+  36:X..X......X..X..X.X...X...X..X..X..X......X..X..X.X..X..X.X.XXX.
+  38:........X...............X.....xo........X...............X..x.xXX
+  39:........X...............X...............X...............X.......
+  42:oxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxoxxxXXXX
+  46:..............o.......o.......................o.......o.........
+  54:..x...x...x...x...x...x...x...x...x...x...x...x...x...x...x...x.
+# Familie Hinterhalt: Dreiergefühl
+beat|Hinterhalt leise|Roboter-Schlagzeug
+  36:X.....X.........
+  39:........X.......
+  70:x..x..x.x..x..x.
+beat|Hinterhalt|Hip-Hop-Maschine
+  36:X.....X...X.....X.....X..X..X...
+  39:........X...............X.......
+  38:..............................o.
+  42:x..x..x.x..x..xxx..x..x.x..xxxxx
+  76:...x......x........x......x..x..
+beat|Hinterhalt voll|Hip-Hop-Maschine
+  36:X..X..X...X...X.X..X..X..XX.X.X.
+  38:........X.....x.........X...x.oX
+  39:........X...............X.......
+  42:X.xX.xX.X.xX.xXxX.xX.xX.X.xXoXoX
+  46:....o.......................o...
+  45:...x.......x.......x.......x.x..
+beat|Doppelte Portion|Hip-Hop-Maschine
+  36:X...x...X..X....X...x..X..X...X.
+  38:....X.......X.......X.......X..x
+  42:x.xxx.xxx.xxx.xxx.xxx.xxx.xxx.xx
+  54:..x...x.x.x...x...x...x.x.x...x.
+perk|Münzwurf|Hip-Hop-Maschine
+  81:......X......X..................
+  80:..X.......X.......X...X...X...X.
+perk|Schatten klatscht|Hip-Hop-Maschine
+  39:....x......x........x.........xx
+  69:x..xx..xx..xx..xx..xx..xx..xx..x
+perk|Tiefe Tonne|Roboter-Schlagzeug
+  41:X.....x...X.....X.....x..X..x.x.
+  45:...x....x....x.....x....x.......
+perk|Fallender Groschen|Hip-Hop-Maschine
+  42:X..x..x.X..x..x.X..x..x.X..xooooX..x..x.X..xxx.xxxx.xx..xoxoXXXX
+  46:......................o.........................................
+perk|Glocke aus Blech|Hip-Hop-Maschine
+  56:X..x..x.........
+  75:..........x..x..
+fill|Drei Türen zu|Hip-Hop-Maschine
+  36:X....X....X.....
+  39:X....X....X.....
+  42:............xxxx
+fill|Rolle vorwärts|Hip-Hop-Maschine
+  36:X.......X.......
+  38:....x...x.x.xxXX
+  42:XxxxXxxxXxXxXXXX
+fill|Taschenlampe leer|Hip-Hop-Maschine
+  36:X.....X.....X...X...............
+  39:........X...........X...........
+  42:x.xxx.xxx.xxx.xxx...x.....x.....
+fill|Glas und Donner|Hip-Hop-Maschine
+  81:X...x...x.x.....
+  41:........X.X.XXXX
+  36:X.............X.
+# Bass
+bass|Nachbars Anlage|Synth-Bass
+  C2-6! C2-4 C2-6! C2-6! C2-4 G2-3! E2-3
+bass|Sirup|Synth-Bass
+  C2-10! .-2 G2-2 C2-2 C2-10! .-2 C3-1! B2-1 G2-2 C2-10! .-2 G2-2 C2-2 C2-6! E2-4 G2-4! .-2
+bass|Kellertreppe|Synth-Bass
+  C3-2! .-1 B2-1 G2-2 .-2 C2-6! .-2 C3-2! .-1 B2-1 G2-2 .-2 E2-2! .-2 C2-4!
+bass|Dreimal kurz|Synth-Bass
+  C2-1! C2-1 C2-2! .-6 C2-2! .-4 C2-1! C2-1 C2-2! .-6 E2-2! G2-4
+bass|Grummeln im Bauch|Kobolde
+  C3-4! .-4 C3-3! .-1 G2-4 C3-4! .-4 E3-3! .-1 G2-4
+# Akkorde
+akkorde|Rabenflug Fläche|Traumwelt
+  C4+E4+G4-16? E4+G4+C5-16? C4+E4+G4-16? G4+C5+E5-16?
+akkorde|Rabenflug Zupfen|Gitarre
+  C4-1! .-1 G4-1 C5-1? .-1 E5-2! C5-1? G4-1! .-1 E4-1 G4-1? .-1 C5-2! .-1 C4-1! .-1 G4-1 C5-1? .-1 G5-2! E5-1? C5-1! .-1 G4-1 E4-1? .-1 G4-2! .-1
+akkorde|Rabenflug Refrain|Chor
+  G4+C5+E5-3! .-1 G4+C5+E5-3 .-1 G4+B4+E5-8! G4+C5+E5-3! .-1 G4+C5+E5-3 .-1 E4+G4+C5-8!
+akkorde|Cembalo im Nebel|Cembalo
+  C4-1! E4-1 G4-1! C5-1? E5-2! C5-1? G4-1 B4-1! G4-1 E4-1! G4-1? C5-2! G4-2?
+akkorde|Tiefe Streicher|Cello
+  C3+G3-6! .-2 C3+G3-2 E3+G3-6! C3+G3-6! .-2 G3+C4-2 E3+G3-6
+akkorde|Glocken auf Abstand|Klingende Gläser
+  .-4 C5+G5-2! .-6 E5-2? .-2 .-4 C5+G5-2! .-4 G5-2? .-1 E5-2? .-1
+# Melodien über Am Dm F Em
+melodie|Schneefuchs Frage|Kalimba
+  A4-2! C5-1 E5-1 .-2 D5-2 C5-2! A4-2 .-4 A4-2! D5-1 E5-1 .-2 D5-2 C5-2! D5-2 .-4
+melodie|Schneefuchs Antwort|Kalimba
+  C5-2! D5-1 E5-1 .-2 G5-2 E5-2! C5-2 .-4 B4-2! D5-1 E5-1 .-2 D5-2 B4-2! E4-2 .-4
+melodie|Schneefuchs Refrain|Panflöte
+  E5-4! D5-2 C5-2 E5-4! .-4 D5-4! C5-2 A4-2 D5-4! .-4 C5-4! D5-2 E5-2 A5-4! G5-2 E5-2 G5-4! E5-2 D5-2 E5-6! .-2
+melodie|Klavier bei Nacht|Altes Klavier
+  E5-6! C5-2? A4-8 F5-6! D5-2? A4-8 A5-6! G5-2? E5-4 C5-4 B4-6! D5-2? E5-8
+melodie|Drei Blinzler|Glockenspiel
+  A5-1! .-2 A5-1 .-2 G5-2! .-8 A5-1! .-2 A5-1 .-2 E5-2! .-4 D5-2? .-2
+melodie|Taschendieb|Gezupfte Geigen
+  A4-1! .-1 C5-1 .-1 B4-1! .-1 A4-1 .-1 E5-2! .-2 E4-2 .-2 A4-1! .-1 C5-1 .-1 D5-1! .-1 E5-1 .-1 D5-2! .-2 A4-2 .-2
+melodie|Pfeifen im Dunkeln|Okarina
+  A5-3! G5-1? E5-4 .-4 D5-2 E5-2 D5-6! .-2 C5-2 A4-2 D5-4 C5-3! D5-1? E5-4 .-4 G5-2 A5-2 G5-6! E5-2? B4-8
+effekt|Bass steigt aus|bass-steigt-aus.wav
+effekt|Bass rückwärts|bass-rueckwaerts.wav
+effekt|Spieldose kippt|spieldose-kippt.wav
+effekt|Chor im Treppenhaus|treppenhaus-chor.wav
+effekt|Hi-Hat-Spirale|hihat-spirale.wav|4
+effekt|Sirene weit weg|sirene-weit-weg.wav
+effekt|Geisterbahn-Orgel|geisterorgel.wav
+effekt|Flötenfahne|floetenfahne.wav
+effekt|Schlüssel fallen|schluessel.wav
+effekt|Schwere Tür|schwere-tuer.wav
+
+# aufbau: 1|Zupfnacht|12; 1|Mondlicht Fläche|4; 1|Dunkle Glocke|1; 3|Fingerschnips|2; 3|Nebel steigt|2; 5|Parkdeck|7; 5|Wummer ruhig|4; 5|Eisblume Frage|2; 7|Eisblume Antwort|2; 9|Wummer treibend|4; 9|Eisblume Frage|2; 9|Glasmurmeln|3; 11|Eisblume Antwort|2; 12|Licht aus|1; 13|Parkdeck Refrain|7; 13|Großer Auftritt|1; 13|Wummer Refrain|8; 13|Mondlicht Refrain|8; 13|Kalte Finger|8; 13|Eisblume Refrain|8; 13|Kühlschrank|7; 20|Tomkeller|1; 21|Nachtlinie leise|2; 21|Mondlicht Fläche|4; 21|Letzte Laterne|4; 23|Zeitlupe|2; 23|Aufzug nach oben|2; 25|Parkdeck Refrain|4; 25|Wummer Refrain|4; 25|Mondlicht Refrain|4; 25|Uhrturm|4; 25|Eisblume Refrain|4; 25|Kühlschrank|4; 29|Garagentor|1; 29|Akku leer|1; 29|Mond weg|1; 29|Schlüsselbund|1

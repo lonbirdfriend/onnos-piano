@@ -1,0 +1,308 @@
+# Tonleitern und Blues, verteilt auf die Stufen 3 bis 8 (Kennung k-). Gesammelt stehen sie unter Lernen, „Tonleitern und Blues“.
+# Alle Melodien und Riffs sind eigene Stücke für dieses Programm.
+# frei: mit „band|Stil Akkorde …“ spielt die Band im Kreis (Stile wie unter „Mit Band spielen“), sonst zählt „anzahl“ die Töne. ziel sind die Töne, die gelb leuchten.
+# namen: Tonnamen unter „folge“, wenn die üblichen nicht stimmen (As statt Gis).
+
+lektion|k-fuenfdur|3|Nichts klingt falsch|Fünf Töne, die sich vertragen
+schritt|folge|Fünf Töne: C, D, E, G, A. Das F bleibt draußen, da steigt Finger 4 einfach drüber. Die fünf vertragen sich in jeder Reihenfolge. Hör sie dir mit „Vorspielen“ an und spiel sie dann selbst.
+ziel|60 62 64 67 69 67 64 60
+finger|1 2 3 4 5 4 3 1
+schritt|frei|Jetzt würfelst du. Zwölf Töne, nur gelbe Tasten, die Reihenfolge ist egal. Du kannst dabei nichts falsch machen. Wirklich nicht.
+ziel|60 62 64 67 69
+anzahl|12
+schritt|stueck|Aus den fünf Tönen wird ein Lied. Die Finger bleiben liegen, wo sie sind. Achte auf das Ende: Beim C fühlt es sich fertig an, beim D noch nicht.
+bpm|88
+r|e4(3) g(4) a(5):2 | g(4) e(3) d(2):2 | c(1) d(2) e(3) g(4) | d(2):4
+r|e(3) g(4) a(5):2 | g(4) e(3) d(2):2 | c(1) e(3) d(2) e(3) | c(1):4
+schritt|frei|Und jetzt mit Band. Drück „Start“ und spiel auf den gelben Tasten, was dir einfällt. Lass ruhig Lücken, die Band spielt weiter. Hast du genug, drück „Weiter“.
+ziel|60 62 64 67 69
+band|Pop
+
+lektion|k-bauplan|4|Der Bauplan für Dur|Klappt von jeder Taste aus
+schritt|folge|Eine Tonleiter hat große und kleine Schritte. Zwischen C und D liegt eine schwarze Taste, das ist ein Ganzton. Zwischen E und F und zwischen H und C liegt nichts, das sind Halbtöne. Hör mal, wie eng die klingen.
+ziel|60 62 64 65 71 72
+schritt|egal|Der Bauplan für Dur: ganz, ganz, halb, ganz, ganz, ganz, halb. Du baust jetzt ab D. Ein Ganzton, und du bist beim E. Noch ein Ganzton, also wieder genau eine Taste auslassen, egal welche Farbe. Wo landest du?
+ziel|66
+schritt|egal|Fis, genau. Jetzt kommt der Halbton: gleich die nächste Taste, nichts dazwischen. Welche ist das?
+ziel|67
+schritt|folge|So geht das von überall, auch vom A aus. Die schwarzen Tasten sucht sich niemand aus, der Plan verlangt sie. Hier sind es Cis, Fis und Gis. Das ist A-Dur, gespielt mit den Fingern von C-Dur.
+ziel|69 71 73 74 76 78 80 81
+finger|1 2 3 1 2 3 4 5
+namen|A H Cis D E Fis Gis A
+schritt|stueck|Fünf Töne aus deiner neuen Leiter reichen für ein Lied. Drei Kreuze stehen vorn, du brauchst aber nur eins: Finger 3 liegt die ganze Zeit auf dem Cis.
+bpm|84
+vz|3
+r|a4(1):.5 h(2):.5 cis5(3) e(5) cis(3) | d(4) h4(2) cis5(3):2 | cis(3):.5 d(4):.5 e(5) d(4) cis(3) | h4(2):4
+r|a4(1):.5 h(2):.5 cis5(3) e(5) cis(3) | d(4):.5 cis(3):.5 h4(2) cis5(3):2 | e(5) d(4) cis(3) h4(2) | a(1):4
+l|a2+e3:4 | e2+h2:2 a2+e3:2 | a2+e3:4 | e2+h2:4
+l|a2+e3:4 | e2+h2:2 a2+e3:2 | a2+e3:2 e2+h2:2 | a2+e3:4
+
+lektion|k-durmoll|4|Ein Ton ändert alles|Dieselbe Melodie, zwei Launen
+schritt|folge|Fünf Töne in Dur. Hör auf das E in der Mitte, das knipst das Licht an.
+ziel|60 62 64 65 67 64 62 60
+finger|1 2 3 4 5 3 2 1
+schritt|folge|Jetzt rutscht nur Finger 3 ein Stück nach links aufs Es. Alles andere bleibt genau so. Zack, Moll.
+ziel|60 62 63 65 67 63 62 60
+finger|1 2 3 4 5 3 2 1
+schritt|stueck|Erster Ferientag, alles in Dur. Merk dir die Melodie, die kommt gleich noch einmal.
+bpm|96
+r|e4(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) f(4) e(3):2 | e(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) e(3) c(1):2
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+schritt|stueck|Letzter Ferientag. Dieselbe Melodie, aber vorn stehen jetzt drei b, und damit wird aus jedem E ein Es. Mehr hat sich nicht geändert, und trotzdem regnet es.
+bpm|76
+vz|-3
+r|es4(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) f(4) es(3):2 | es(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) es(3) c(1):2
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+schritt|stueck|Und jetzt Aprilwetter: erst Sonne, dann Regen, und in Takt 7 reißt es wieder auf. Steht im Takt ein b, ist Moll, und zwar bis zum Taktstrich. Steht keins da, scheint die Sonne wieder.
+bpm|88
+r|e4(3) e(3):.5 f(4):.5 g(5) e(3) | d(2) f(4) e(3):2 | es(3) es(3):.5 f(4):.5 g(5) es(3) | d(2) f(4) es(3):2
+r|es(3) f(4) g(5):2 | f(4) es(3) d(2):2 | e(3) f(4) g(5) d(2) | c(1):4
+l|c3+g:4 | g2+d3:2 c3+g:2 | c3+g:4 | g2+d3:2 c3+g:2
+l|c3+g:4 | f2+c3:2 g2+d3:2 | c3+g:2 g2+d3:2 | c3+g:4
+
+lektion|k-fuenfmoll|5|Fünf Töne, dunkler|Dieselben Tasten, neues Zuhause
+schritt|folge|A, C, D, E, G: Das sind die fünf Töne aus „Nichts klingt falsch“. Nur wohnst du diesmal beim A, und schon klingt es nach Moll. Nach dem D taucht der Daumen unten durch aufs E.
+ziel|69 72 74 76 79 81
+finger|1 2 3 1 2 3
+schritt|folge|Und zurück. Nach dem Daumen auf dem E steigt Finger 3 hinüber aufs D.
+ziel|81 79 76 74 72 69
+finger|3 2 1 3 2 1
+schritt|stueck|Eine Straßenlaterne, ein nasser Gehweg, niemand unterwegs. Mehr als diese fünf Töne braucht rechts keiner.
+bpm|80
+r|a4(1):.5 c5(2):.5 d(3) e(1) d(3) | c(2):.5 d(3):.5 c(2) a4(1):2 | a(1):.5 c5(2):.5 d(3) e(1) g(2) | e(1):4
+r|a5(3) g(2) e(1) g(2) | e(1) d(3) c(2):2 | d(3):.5 c(2):.5 a4(1) c5(2) d(3) | a4(1):4
+l|a2+e3:4 | a2+e3:4 | a2+e3:2 c3+g3:2 | a2+e3:4
+l|a2+e3:4 | c3+g3:2 f2+c3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+schritt|frei|Drück „Start“, die Band spielt eine langsame Ballade. Fang mit einem einzigen langen Ton an und hör, was die Band daraus macht. Zwei gute Töne sind besser als zwanzig schnelle.
+ziel|69 72 74 76 79
+band|Ballade
+
+lektion|k-dmoll|5|d-Moll, der Grübler|Ein B und viel Gefühl
+schritt|folge|d-Moll borgt sich das B von F-Dur. Beide haben dasselbe Vorzeichen, nur das Zuhause ist ein anderes. Nach dem F taucht der Daumen unten durch aufs G, das B nimmt Finger 3.
+ziel|62 64 65 67 69 70 72 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Hinunter wird es gleich noch ein bisschen trauriger. Lass dir Zeit beim B, es lehnt sich ans A.
+ziel|74 72 70 69 67 65 64 62
+finger|5 4 3 2 1 3 2 1
+schritt|stueck|Nebel überm Deich. Links liegen nur Quinten, rechts läuft die Leiter erst hinunter und dann hinauf bis zum B.
+bpm|76
+vz|-1
+r|a4(5):1.5 g(4):.5 f(3) e(2) | f(3):1.5 e(2):.5 d(1):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) b(3) | a(2):4
+r|b(3) a(2) g(1) b(3) | a(2):1.5 g(1):.5 f(3):2 | e(2) f(3) g(4) e(2) | d(1):4
+l|d3+a3:4 | b2+f3:2 d3+a3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+l|g2+d3:4 | d3+a3:4 | a2+e3:4 | d3+a3:4
+schritt|frei|Jetzt grübelst du selbst, mit allen sieben Tönen. Drück „Start“. Auf dem D, F und A kannst du dich ausruhen, das E und das B wollen gern weiter. Hör auf, wo es dir gefällt, und drück „Weiter“.
+ziel|62 64 65 67 69 70 72
+band|Ballade Dm B F C
+
+lektion|k-bdur|6|B-Dur hat Ausgang|Diesmal fängt Finger 2 an
+schritt|folge|B-Dur hat zwei schwarze Tasten: B und Es. Da steht der Daumen ungern, darum fängt Finger 2 an. Der Daumen nimmt das C und nach dem Es das F. Hauptsache weiß.
+ziel|58 60 62 63 65 67 69 70
+finger|2 1 2 3 1 2 3 4
+schritt|folge|Zurück steigt Finger 3 über den Daumen aufs Es, und ganz unten holt sich Finger 2 das B.
+ziel|70 69 67 65 63 62 60 58
+finger|4 3 2 1 3 2 1 2
+schritt|stueck|Blasorchester lieben B-Dur, weil Trompeten und Klarinetten darin zu Hause sind. Hier kommen sie um die Ecke, noch im Schritttempo.
+bpm|88
+vz|-2
+r|f4(1) f(1):.5 g(2):.5 a(3) b(4) | a(3):.5 g(2):.5 f(1) es(3):2 | d(2) es(3) f(1) d(2) | c(1):3 -
+r|f(1) f(1):.5 g(2):.5 a(3) b(4) | g(2):.5 a(3):.5 b(4) g(2):2 | f(1) es(3) d(2) c(1) | b3(2):4
+l|b2+f3:4 | f2+c3:4 | b2+f3:4 | f2+c3:4
+l|b2+f3:4 | es3+b3:4 | f2+c3:4 | b2+f3:4
+schritt|stueck|Jetzt spielt links die Tuba, immer kleiner Finger, Daumen. Am Schluss marschiert die ganze Leiter einmal hinauf.
+bpm|108
+vz|-2
+r|f4(1) f(1):.5 g(2):.5 a(3) b(4) | a(3):.5 g(2):.5 f(1) es(3):2 | d(2) es(3) f(1) d(2) | c(1):3 -
+r|f(1) f(1):.5 g(2):.5 a(3) b(4) | g(2):.5 a(3):.5 b(4) g(2):2 | f(1) es(3) d(2) c(1) | b3(2):3 -
+r|b3(2):.5 c4(1):.5 d(2):.5 es(3):.5 f(1):.5 g(2):.5 a(3) | b(4):4
+l|b2(5) f3(1) b2(5) f3(1) | f2(5) c3(1) f2(5) c3(1) | b2(5) f3(1) b2(5) f3(1) | f2(5) c3(1) f2(5) c3(1)
+l|b2(5) f3(1) b2(5) f3(1) | es3(5) b3(1) es3(5) b3(1) | f2(5) c3(1) f2(5) c3(1) | b2(5) f3(1) b2(5):2
+l|b2(5) f3(1) f2(5) c3(1) | b2+f3:4
+
+lektion|k-bluenote|6|Die Blue Note|Zwei Töne streiten sich
+schritt|akkord|Drück Es und E gleichzeitig. Klingt kaputt? Soll es auch. Das Es gehört zu Moll, das E zu Dur, und keins von beiden gibt nach. Aus diesem Streit ist der Blues gemacht.
+ziel|63 64
+finger|2 3
+name|Autsch
+schritt|folge|Nacheinander klingt derselbe Streit auf einmal lässig. Finger 2 tippt das Es nur kurz an, Finger 3 fängt sofort das E auf. So ein Es heißt Blue Note.
+ziel|63 64 67 63 64 60
+finger|2 3 5 2 3 1
+schritt|stueck|Das Es ist der Vorschlag und dauert nur einen Wimpernschlag, das E danach bleibt liegen. Denk nicht zwei Töne, denk einen, der von unten angerutscht kommt.
+bpm|72
+r|es4(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | es(2):.25 e(3):.75 c(1) es(2):.25 e(3):.75 g(5) | c(1):3 -
+schritt|stueck|Links liegt erst C, dann F, dann G. Über dem F lässt du das Es einfach liegen, da passt es ganz friedlich dazu. Danach unter „Mit Band spielen“ den Blues starten und überall ein Es einschmuggeln.
+bpm|84
+r|es4(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | f(4) es(3) c(1):2 | f(4):.5 es(3):.5 f(4) es(3):2
+r|es(2):.25 e(3):.75 g(5) es(2):.25 e(3):.75 c(1) | es(2):.25 e(3):.75 g(5) e(3):2 | g(5) f(4) es(3) d(1) | es(2):.25 e(3):.75 c(1):3
+l|c3+g:4 | c3+g:4 | f2+c3:4 | f2+c3:4
+l|c3+g:4 | c3+g:4 | g2+d3:4 | c3+g:4
+
+lektion|k-vampir|6|Vampir am Klavier|Eine Lücke, die gruselt
+schritt|folge|Nimm d-Moll und schieb das C hinauf zum Cis. Jetzt klafft zwischen B und Cis eine Lücke, größer als ein Ganzton. Genau die klingt nach Schloss bei Nacht. Die Leiter heißt harmonisches Moll.
+ziel|62 64 65 67 69 70 73 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Dieselben Töne, aber jetzt wohnst du auf dem A. Schon steht das Schloss nicht mehr im Nebel, sondern in der Wüste, und nebenan ist Markt.
+ziel|69 70 73 74 73 70 69
+finger|1 2 3 4 3 2 1
+schritt|stueck|Der Vampir setzt sich ans Klavier. Er hat viel Zeit, er ist ja schon 400. Lass das Cis in Takt 4 lange warten, bevor es weitergeht.
+bpm|84
+vz|-1
+r|a4(2) b(3):.5 a(2):.5 g(1) f(3) | e(2) f(3):.5 e(2):.5 d(1):2 | d(1):.5 e(2):.5 f(3):.5 g(1):.5 a(2) b(3) | cis5(4):2 a4(2):2
+r|d5(5) cis(4):.5 b4(3):.5 a(2) b(3) | a(2):.5 g(1):.5 f(3) e(2):2 | a(1) b(2) cis5(3) e(5) | d(4):4
+l|d3+a3:4 | a2+e3:2 d3+a3:2 | d3+a3:2 g2+d3:2 | a2+e3:4
+l|d3+a3:2 g2+d3:2 | d3+a3:2 a2+e3:2 | a2+e3:4 | d3+a3:4
+schritt|frei|Drück „Start“ und spuk selbst herum. Das B und das Cis direkt nacheinander, das ist der ganze Trick. Danach will das Cis nach Hause zum D.
+ziel|62 64 65 67 69 70 73
+band|Ballade Dm Gm A Dm
+
+lektion|k-dorisch|6|Dorisch riecht nach Hafen|Moll, aber mit Rückenwind
+schritt|folge|Von D bis D, nur weiße Tasten. Das ist fast d-Moll, bloß steht da ein H, wo sonst das B wäre. Die Leiter heißt Dorisch. Viele alte Seemannslieder klingen so.
+ziel|62 64 65 67 69 71 72 74
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Hör den Unterschied: erst mit B, das lässt den Kopf hängen. Dann mit H, das setzt Segel.
+ziel|69 70 69 62 69 71 69 62
+finger|4 5 4 1 4 5 4 1
+schritt|stueck|Ein Lied zum Tauziehen, frisch erfunden. Im 6/8-Takt schaukelt es von selbst: auf der Eins ziehen, auf der Vier Luft holen.
+takt|6/8
+bpm|84
+r|d4(1):1 e(2):.5 f(3):1 g(1):.5 | a(2):1 h(3):.5 a(2):1.5 | g(1):1 a(2):.5 g(1):.5 f(3):.5 e(2):.5 | e(2):3
+r|d(1):1 e(2):.5 f(3):1 g(1):.5 | a(2):1 h(3):.5 c5(4):1.5 | h4(3):1 a(2):.5 g(1):1 e(2):.5 | d(1):3
+l|d3+a3:3 | g2+d3:3 | c3+g3:3 | a2+e3:3
+l|d3+a3:3 | a2+e3:3 | g2+d3:1.5 c3+g3:1.5 | d3+a3:3
+schritt|frei|Die Band wechselt nur zwischen Dm und G, hin und her wie die Dünung. Im G steckt genau das H. Drück „Start“ und nimm dir das Ruder.
+ziel|62 64 65 67 69 71 72
+band|Pop Dm G Dm G
+
+lektion|k-mixo|7|Dur mit Lederjacke|Mixolydisch, die Rock-Leiter
+schritt|folge|G-Dur hat ein Fis, das artig nach Hause will. Nimm stattdessen das F, eine Taste weiter links. Klingt immer noch hell, aber viel lässiger. Die Leiter heißt Mixolydisch, und Rockbands leben davon.
+ziel|67 69 71 72 74 76 77 79
+finger|1 2 3 1 2 3 4 5
+schritt|stueck|Ein Riff ist eine kurze Figur, die immer wiederkommt. Dieses tippt nur kurz unters G und holt sich das F. Der Daumen bleibt die ganze Zeit dort stehen.
+bpm|96
+r|g4(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) a(3):.5 g(2):.5 a(3) c5(5) | c(5) h4(4):.5 a(3):.5 g(2) a(3) | g(2):3 -
+schritt|stueck|Links schrubbt die Gitarre: G, F, C, G, gerade Viertel und schön stur. Steh gern dabei auf.
+bpm|116
+r|g4(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) a(3):.5 g(2):.5 a(3) c5(5) | c(5) h4(4):.5 a(3):.5 g(2) a(3) | g(2):3 -
+r|g(2) g(2):.5 f(1):.5 g(2) h(4) | a(3) c5(5) a4(3) f(1) | g(2):.5 a(3):.5 c5(5) h4(4) a(3) | g(2):4
+l|g2+d3 g2+d3 g2+d3 g2+d3 | f2+c3 f2+c3 f2+c3 f2+c3 | c3+g3 c3+g3 c3+g3 c3+g3 | g2+d3 g2+d3 g2+d3:2
+l|g2+d3 g2+d3 g2+d3 g2+d3 | f2+c3 f2+c3 f2+c3 f2+c3 | c3+g3 c3+g3 c3+g3 c3+g3 | g2+d3:4
+schritt|frei|Volle Kapelle! Drück „Start“, such dir zwei oder drei Töne und wiederhol sie, bis sie nach Absicht klingen. Dann erst die nächsten. So entstehen Riffs.
+ziel|67 69 71 72 74 76 77
+band|Rock G F C G
+
+lektion|k-gmoll|7|g-Moll tanzt allein|Die Moll-Schwester von B-Dur
+schritt|folge|Jede Dur-Leiter hat eine Moll-Schwester mit denselben Tönen. Sie wohnt drei Tasten weiter links, schwarze mitgezählt. Vom B aus landest du beim G. Also g-Moll, mit B und Es.
+ziel|67 69 70 72 74 75 77 79
+finger|1 2 3 1 2 3 4 5
+schritt|folge|Für den Schluss leiht sich Moll gern einen Ton: Statt F kommt das Fis, und das zieht nach Hause zum G. Den Trick kennst du von a-Moll und dem Gis.
+ziel|67 69 70 72 74 75 78 79
+finger|1 2 3 1 2 3 4 5
+namen|G A B C D Es Fis G
+schritt|stueck|Ein Walzer für einen leeren Saal. Links halten Quinten die Stellung. In Takt 11 kommt das Fis zu Besuch, dafür steigt Finger 2 über den Daumen.
+takt|3/4
+bpm|108
+vz|-2
+r|d5(5):2 c(4) | b4(3) a(2) g(1) | a(2):2 b(3) | a(2):3
+r|c5(3) d(4) es(5) | d(4) c(3) b4(2) | c5(3) b4(2) a(1) | g(2):3
+r|g(1) b(3) d5(5) | c(4):2 b4(3) | a(2) g(1) fis(2) | g(1) a(2) b(3)
+r|es5(5) d(4) c(3) | b4(2):2 a(1) | g(3) fis(2) a(4) | g(3):3
+l|g2+d3:3 | g2+d3:3 | d3+a3:3 | d3+a3:3
+l|c3+g3:3 | g2+d3:3 | d3+a3:3 | g2+d3:3
+l|g2+d3:3 | c3+g3:3 | d3+a3:3 | g2+d3:3
+l|c3+g3:3 | g2+d3:3 | d3+a3:3 | g2+d3:3
+schritt|stueck|Jetzt dreht er sich: links unten ein Ton, dann zweimal oben. Der erste Schlag trägt, die anderen beiden sind nur Schritte.
+takt|3/4
+bpm|126
+vz|-2
+r|d5(5):2 c(4) | b4(3) a(2) g(1) | a(2):2 b(3) | a(2):3
+r|c5(3) d(4) es(5) | d(4) c(3) b4(2) | c5(3) b4(2) a(1) | g(2):3
+r|g(1) b(3) d5(5) | c(4):2 b4(3) | a(2) g(1) fis(2) | g(1) a(2) b(3)
+r|es5(5) d(4) c(3) | b4(2):2 a(1) | g(3) fis(2) a(4) | g(3):3
+l|g2(5) b2+d3 b2+d3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | a2(5) d3+fis3 d3+fis3
+l|c3(5) es3+g3 es3+g3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | g2(5) b2+d3 b2+d3
+l|g2(5) b2+d3 b2+d3 | c3(5) es3+g3 es3+g3 | a2(5) d3+fis3 d3+fis3 | g2(5) b2+d3 b2+d3
+l|c3(5) es3+g3 es3+g3 | g2(5) b2+d3 b2+d3 | a2(5) d3+fis3 d3+fis3 | g2+d3:3
+
+lektion|k-bluesa|7|Der Blues zieht nach A|Sechs Töne, neue Adresse
+schritt|folge|Die Blues-Leiter kannst du überall aufbauen. Auf A heißt sie A, C, D, Es, E, G. Das ist deine dunkle Fünftonleiter, nur mit dem Es dazwischen. Nach dem Es taucht der Daumen unten durch aufs E.
+ziel|69 72 74 75 76 79 81
+finger|1 2 3 4 1 2 3
+schritt|folge|Und zurück: Nach dem Daumen auf dem E steigt Finger 4 hinüber aufs Es. Da darf es ein bisschen schmieren.
+ziel|81 79 76 75 74 72 69
+finger|3 2 1 4 3 2 1
+schritt|stueck|Montagmorgen, der Kakao ist alle. Rechts wird genörgelt, links bleibt die Quinte liegen und denkt sich ihren Teil. Lass die Achtel humpeln, lang und kurz.
+bpm|84
+r|a4(1):.5 c5(2):.5 d(3) es(4):.5 d(3):.5 c(2) | a4(1):3 - | a(1):.5 c5(2):.5 d(3) es(4):.5 e(1):.5 g(2) | e(1):3 -
+r|a5(3) g(2):.5 e(1):.5 es(4):.5 d(3):.5 c(2) | a4(1):2 c5(2):2 | d(3):.5 es(4):.5 d(3):.5 c(2):.5 a4(1) c5(2) | a4(1):4
+l|a2+e3:4 | a2+e3:4 | a2+e3:4 | a2+e3:4
+l|a2+e3:4 | d3+a3:4 | d3+a3:2 e2+h2:2 | a2+e3:4
+schritt|frei|Zwölf Takte Blues in A, die Band ist wach. Drück „Start“ und beschwer dich. Das Es nur im Vorbeigehen, ausruhen kannst du dich auf dem A.
+ziel|69 72 74 75 76 79
+band|Blues A7 A7 A7 A7 D7 D7 A7 A7 E7 D7 A7 E7
+
+lektion|k-bluesfrage|7|Frage und Antwort|Ein Gespräch in zwölf Takten
+schritt|stueck|Zurück nach C. Eine Frage hört oben auf, beim G. Die Antwort kommt nach Hause zum C. Dazwischen ist Pause, und die gehört dazu, sonst redet ihr durcheinander.
+bpm|88
+r|c4(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+schritt|akkord|Links reichen zwei Töne für einen ganzen Akkord: E und B. Das ist C7, also C-Dur mit einem B obendrauf, nur ohne die Töne, die man sich sowieso dazudenkt.
+ziel|52 58
+finger|4 1
+name|C7
+schritt|akkord|Rutsch mit beiden Fingern eine Taste nach links auf Es und A. Fertig ist F7.
+ziel|51 57
+finger|4 1
+name|F7
+schritt|akkord|Und vom ersten Griff aus eine Taste nach rechts, auf F und H: G7. Drei Akkorde, und die Hand hat sich kaum bewegt.
+ziel|53 59
+finger|4 1
+name|G7
+schritt|stueck|Zwölf Takte. Die Frage kommt zweimal, danach die Pointe. Immer wenn rechts Luft holt, sagt links zweimal kurz: jaja.
+bpm|96
+r|c4(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+r|c(1):.5 es(2):.5 f(3) es(2):.5 f(3):.5 g(5) | g(5):2 -:2 | g(5):.5 fis(4):.5 f(3):.5 es(2):.5 f(3) es(2) | c(1):2 -:2
+r|b4(3):.5 c5(4):.5 b4(3) g(1):2 | f(3) es(2):.5 f(3):.5 es(2) c(1) | c(1):.5 es(2):.5 f(3):.5 fis(4):.5 g(5) es(2) | c(1):4
+l|e3+b:4 | -:2 e3+b:.5 -:.5 e3+b | e3+b:4 | -:2 e3+b:.5 -:.5 e3+b
+l|es3+a:4 | -:2 es3+a:.5 -:.5 es3+a | e3+b:4 | -:2 e3+b:.5 -:.5 e3+b
+l|f3+h:4 | es3+a:4 | e3+b:4 | e3+b:4
+schritt|frei|Jetzt führst du das Gespräch. Zwei Takte fragen, zwei Takte antworten, und dazwischen wirklich still sein. Drück „Start“. Später findest du die Band unter „Mit Band spielen“ wieder, sie heißt Blues.
+ziel|60 63 65 66 67 70
+band|Blues
+
+lektion|k-ganzton|8|Die Traum-Leiter|Lauter gleiche Schritte
+schritt|folge|Zwischen zwei Tönen liegt hier immer genau eine Taste, nie mehr, nie weniger. Kein Ton ist zu Hause, darum schwebt alles. Im Film fängt so der Traum an. Der Daumen nimmt C und gleich wieder E.
+ziel|60 62 64 66 68 70 72
+finger|1 2 1 2 3 4 5
+schritt|frei|Die Ganztonleiter hat nur sechs Töne, und jeder passt zu jedem. Sechzehn Töne, hoch und tief, mit beiden Händen. Wenn du ein Pedal hast, halt es unten.
+ziel|60 62 64 66 68 70
+anzahl|16
+schritt|stueck|Im Traum darf man fliegen. Rechts steigen die Töne auf wie Seifenblasen, links schiebt sich ein Griff leise auf und ab. Am Ende löst sich nichts auf, du wachst einfach auf.
+bpm|66
+r|c4(1):.5 d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c5(5) | b4(4) gis(3) fis(2):2 | d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c5(5):.5 b4(4) | gis(3) fis(2) e(1):2
+r|c5(1):.5 d(2):.5 e(1):.5 fis(2):.5 gis(3):.5 b(4):.5 c6(5) | b5(4) gis(3) fis(2):2 | fis(4) e(3) d(2) c(1) | c(1):4
+l|c3+e:4 | d3+fis:4 | e3+gis:4 | c3+e:4
+l|c3+e:4 | d3+fis:4 | e3+gis:4 | c3+e:4
+zeichen|p 1, ped 1 3, ped 3 5, ped 5 7, ped 7 8:5
+
+lektion|k-blueslauf|8|Der Bass geht spazieren|Links läuft, rechts schimpft
+schritt|folge|Links macht einen Spaziergang: C, E, G, A, dann hoch zum B und denselben Weg zurück. Fürs B steigt Finger 2 über den Daumen.
+ziel|48 52 55 57 58 57 55 52
+finger|5 3 2 1 2 1 2 3
+schritt|folge|Von F aus ist es dieselbe Runde, nur ein Haus weiter. Oben wartet diesmal das Es.
+ziel|41 45 48 50 51 50 48 45
+finger|5 3 2 1 2 1 2 3
+schritt|stueck|Zwölf Takte nur links, ein Schritt pro Schlag. Nicht rennen und nicht stehen bleiben. Erst wenn du dabei an etwas anderes denken kannst, kommt die rechte Hand dazu.
+bpm|100
+l|c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3) | c(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|f2(5) a(3) c3(2) d(1) | es(2) d(1) c(2) a2(3) | c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c(5) e(3) g(2) e(3) | c(5):4
+schritt|stueck|Rechts schimpft immer nur einen Takt lang und lässt dann den Bass allein weitergehen. Wird es eng, mach das Tempo kleiner, nicht den Bass langsamer.
+bpm|92
+r|es4(2):.5 e(3):.5 g(5) c(1):2 | -:4 | es(2):.5 e(3):.5 g(5) e(3) c(1) | -:4
+r|es(2):.5 f(3):.5 fis(4):.5 f(3):.5 es(2) c(1) | -:4 | es(2):.5 e(3):.5 g(5) c(1):2 | -:2 g(1) b(3)
+r|c5(4):.5 b4(3):.5 g(1):2 - | f(3):.5 es(2):.5 c(1):2 - | es(2):.5 e(3):.5 g(5) es(2):.5 e(3):.5 c(1) | c4+e+b:4
+l|c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3) | c(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|f2(5) a(3) c3(2) d(1) | es(2) d(1) c(2) a2(3) | c3(5) e(3) g(2) a(1) | b(2) a(1) g(2) e(3)
+l|g2(5) h(3) d3(2) e(1) | f2(5) a(3) c3(2) d(1) | c(5) e(3) g(2) e(3) | c(5):4
+schritt|frei|Mit Band übernimmt der Bassist, du hast also frei. Oder du läufst links einfach mit. Drück „Start“. Die Blues-Band wohnt sonst unter „Mit Band spielen“, da kannst du sie jederzeit abholen.
+ziel|60 63 65 66 67 70
+band|Blues

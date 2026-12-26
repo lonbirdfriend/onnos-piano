@@ -1,0 +1,4 @@
+# Welches Instrument passt zum Lied, falls gerade weder ein Klavier noch etwas Verwandtes gewählt ist?
+# Liedtitel|Instrument  oder  Ordner/|Instrument. Alles andere spielt der Flügel.
+2 Von der Küste/|Akkordeon
+11 Blues, Boogie und Pop/|Western-Saloon

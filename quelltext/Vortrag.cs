@@ -1,0 +1,90 @@
+// Vortragszeichen für Übungsstücke: Lautstärke, Gabeln, Bögen, Wiederholung, Fermate und Pedal, im Notenbild und beim Vorspielen. Dazu die Reihenfolge des Lernwegs aus daten/lernweg.txt
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Windows;
+using System.Windows.Media;
+
+namespace Klavier {
+// Schreibweise in den Lektionen: "zeichen|p 1:1, auf 1:3 2:4, f 3, bogen 1:1 2:4, halte 2:4, fermate 8, wdh 1 4, ped 1 2". Stelle = Takt:Schlag in Vierteln, der Schlag darf fehlen
+class Vortrag {
+    public class Marke { public string Art; public double Von, Bis; public int Runde; } // Stellen in Vierteln ab Liedanfang
+    public static readonly string[] Stufen = { "pp", "p", "mp", "mf", "f", "ff" }; static readonly int[] staerken = { 38, 52, 68, 82, 102, 118 }; public static readonly int[] Zeichen = { 0xE52B, 0xE520, 0xE52C, 0xE52D, 0xE522, 0xE52F };
+    public List<Marke> Alle = new List<Marke>(); public IEnumerable<Marke> Art(params string[] a) { return Alle.Where(m => a.Contains(m.Art)); }
+    public static bool Gabel(Marke m) { return m.Art == "auf" || m.Art == "ab"; } static bool Laute(Marke m) { return Stufen.Contains(m.Art); }
+    static Note Bei(Lied l, double b, bool lang) { return l.Noten.Where(n => n.Hand != 'x' && Math.Abs(n.B - b) < .02).OrderByDescending(n => n.Hand == 'r').ThenByDescending(n => lang ? n.L : 0).ThenByDescending(n => n.M).FirstOrDefault(); }
+    public static Lied Mit(Lied l, string text, List<string> klagen = null, string wer = "") {
+        if (string.IsNullOrWhiteSpace(text)) return l; var v = new Vortrag(); foreach (var roh in text.Split(',')) {
+            var t = roh.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries); string fehler = null; if (t.Length == 0) continue; try {
+                Func<string, double> stelle = s => { var x = s.Split(':'); var ti = l.Takte[int.Parse(x[0]) - 1]; double q = x.Length > 1 ? double.Parse(x[1], CultureInfo.InvariantCulture) - 1 : 0; if (q < 0 || q > ti.L + .01) throw new Exception("Schlag gibt es nicht"); return ti.B + q; };
+                var m = new Marke { Art = t[0], Von = stelle(t[1]) }; bool zwei = Gabel(m) || m.Art == "bogen" || m.Art == "ped" || m.Art == "wdh"; m.Bis = zwei ? stelle(t[2]) : m.Von;
+                if (m.Art == "wdh") m.Bis += l.Takte[int.Parse(t[2]) - 1].L; else if (m.Art == "fermate") { var n = Bei(l, m.Von, true); if (n == null) fehler = "keine Note"; else m.Bis = n.B + n.L; } else if (m.Art == "bogen") { if (Bei(l, m.Von, false) == null || Bei(l, m.Bis, false) == null) fehler = "keine Note"; }
+                else if (m.Art == "halte") { var a = Bei(l, m.Von, false); var b = a == null ? null : l.Noten.FirstOrDefault(n => n.Hand == a.Hand && n.M == a.M && Math.Abs(n.B - a.B - a.L) < .02); if (b == null) fehler = "kein gleicher Ton danach"; else { a.L += b.L; a.D += b.D; l.Noten.Remove(b); } continue; }
+                else if (!zwei && !Laute(m)) fehler = "unbekannt"; if (zwei && m.Bis <= m.Von) fehler = "Ende liegt vor dem Anfang"; if (fehler == null) v.Alle.Add(m);
+            } catch (Exception e) { fehler = e.Message; } if (fehler != null && klagen != null) klagen.Add(wer + ": Zeichen „" + roh.Trim() + "“, " + fehler); }
+        v.Alle = v.Alle.OrderBy(m => m.Von).ThenBy(m => Laute(m) ? 0 : 1).ToList(); if (v.Alle.Count > 0) l.Zeichen = v; return l; }
+    // Anschlag an dieser Stelle, 0 = kein Zeichen im Stück
+    public int Laut(double b) { if (!Alle.Any(m => Laute(m) || Gabel(m))) return 0; double v = 76; foreach (var m in Alle.Where(x => x.Von <= b + .01)) if (Laute(m)) v = staerken[Array.IndexOf(Stufen, m.Art)]; else if (Gabel(m)) { var z = Alle.FirstOrDefault(x => Laute(x) && x.Von > m.Von + .01 && x.Von <= m.Bis + 1.01); double hin = z != null ? staerken[Array.IndexOf(Stufen, z.Art)] : v + (m.Art == "auf" ? 28 : -28); v += (hin - v) * Math.Min(1, (b - m.Von) / (m.Bis - m.Von)); } return (int)Math.Max(24, Math.Min(122, v)); }
+    public double PedalBis(double b) { var p = Art("ped").LastOrDefault(m => m.Von <= b + .01 && m.Bis > b + .01); return p == null ? 0 : p.Bis; }
+}
+
+partial class Fenster {
+    // Beim Vorspielen: Fermaten bremsen, p und f sind zu hören, das Pedal hält die Töne
+    double VortragTempo { get { if (modus != "hoeren" || lied.Zeichen == null) return 1; double b = lied.Viertel(T); return lied.Zeichen.Art("fermate").Any(m => b >= m.Von && b < m.Bis) ? .5 : 1; } }
+    int VortragLaut(Note n) { if (lied.Zeichen == null && lied.Wortlaut) return Math.Max(20, Math.Min(120, n.V)); int v = lied.Zeichen == null ? 0 : lied.Zeichen.Laut(n.B); return v == 0 ? lied.Anschlag(n) : n.Hand == 'r' ? v : v * 3 / 4; }
+    double KlingtBis(Note n) { double e = n.T + n.D * .97; if (modus != "hoeren") return e; if (lied.Zeichen == null) return Math.Max(e, n.Nach - .02); double p = lied.Zeichen.PedalBis(n.B); return p == 0 ? e : Math.Max(e, lied.Zeit(p) - .02); }
+    // Wiederholungszeichen: am Ende einmal zurück zum Anfang. frueh: so viele Sekunden vorher zählt der erste Ton schon. taste: ist sie der erste Ton, geht es sofort zurück
+    bool Zurueck(double frueh, int taste = -1) {
+        if (lied == null || lied.Zeichen == null || abVon >= 0) return false; foreach (var w in lied.Zeichen.Art("wdh")) { double von = lied.Zeit(w.Von), bis = Math.Min(lied.Zeit(w.Bis), lied.Ende + .25); if (T < von - .001) w.Runde = 0; if (w.Runde > 0) continue; bool dran = T >= bis - .001 - frueh * Tempo; if (!dran && taste < 0) continue; var l = lied.Noten.Where(n => n.T >= von - .01 && n.T < bis - .01).ToList(); if (!dran && !ErsterTon(l, taste)) continue; if (modus == "ueben" && l.Any(n => n.Mein && !n.Ok)) continue;
+            w.Runde = 1; Stumm(); foreach (var n in l) { n.Ok = n.Vorbei = n.Fehl = n.Gespielt = false; n.Gehalten = 0; } T = von; klick = int.MinValue; int takt = lied.TaktBei(w.Von) + 1; meldung.Text = Spr.F("Wiederholungszeichen! Noch einmal ab Takt {0}.", takt); return true; } return false; }
+
+    // Reihenfolge des Lernwegs: "Stufe|Kennung Kennung ...". Was nicht drinsteht, kommt ans Ende seiner Stufe; das Konzert schließt seine Stufe immer ab
+    static Lek[] Lernweg(List<Lek> l) {
+        var platz = new Dictionary<string, int>(); try { var f = Spr.Datei("daten/lernweg.txt"); if (File.Exists(f)) foreach (var roh in File.ReadAllLines(f, Encoding.UTF8)) { var z = roh.Trim(); int i = z.IndexOf('|'), st; if (z.StartsWith("#") || i < 0 || !int.TryParse(z.Substring(0, i).Trim(), out st) || st < 1 || st > stufen.Length) continue; foreach (var id in z.Substring(i + 1).Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries)) { var x = l.FirstOrDefault(y => y.Id == id); if (x == null || platz.ContainsKey(id)) continue; platz[id] = platz.Count; x.Stufe = st; } } } catch (IOException) { } catch (UnauthorizedAccessException) { }
+        return l.OrderBy(x => x.Stufe).ThenBy(x => x.Id == "konzert" ? 1 : 0).ThenBy(x => platz.ContainsKey(x.Id) ? platz[x.Id] : int.MaxValue).ToArray(); }
+
+#if PROBE
+    void ProbeLehre(Action<string, bool> ok, Action<string> foto) {
+        var alle = lektionen.Select(x => x.Id).ToList(); ok(alle.Count + " Lektionen, keine Kennung doppelt", alle.Distinct().Count() == alle.Count); var klagen = new List<string>(); foreach (var f in Directory.GetFiles("daten/lektionen", "*.txt")) foreach (var x in LiesLektionen(f, klagen)) if (!alle.Contains(x.Id)) klagen.Add(x.Id + " fehlt im Lernweg"); foreach (var x in festeLektionen) if (!alle.Contains(x.Id)) klagen.Add(x.Id + " fehlt im Lernweg"); ok("Lektionstexte ohne Beanstandung" + (klagen.Count > 0 ? ": " + klagen.Count + ", " + klagen[0] : ""), klagen.Count == 0);
+        if (File.Exists("daten/lernweg.txt")) { var weg = File.ReadAllLines("daten/lernweg.txt", Encoding.UTF8).Where(z => z.Contains("|") && !z.StartsWith("#")).SelectMany(z => z.Substring(z.IndexOf('|') + 1).Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries)).ToList(); var fremd = weg.Where(x => !alle.Contains(x)).Concat(alle.Where(x => !weg.Contains(x))).Concat(weg.GroupBy(x => x).Where(g => g.Count() > 1).Select(g => g.Key)).ToList(); ok("Lernweg nennt jede Lektion genau einmal" + (fremd.Count > 0 ? ": " + string.Join(", ", fremd.ToArray()) : ""), fremd.Count == 0); Func<string, int> wo = x => alle.IndexOf(x); ok("Reihenfolge: Puls früh, Punkt vor Punkte, Sprünge am Ende von Stufe 5, Stufe 6 ohne Sechzehntel am Anfang", wo("r-puls") < wo("violin") && wo("r-punkt") < wo("punkte") && wo("t-spruenge") == wo("konzert") - 1 && lektionen.First(x => x.Stufe == 6).Id != "r-sechzehntel"); }
+        // Wiederholung: jeder Ton kommt zweimal dran, auch beim Vorspielen
+        var kurz = Vortrag.Mit(Uebung.Stueck("Probe", 120, 4, 4, 0, "c4(1) d(2) e(3) f(4) | g(5):4 | c(1):4", null), "wdh 1 2, p 1, auf 1:2 2, f 2, fermate 3"); int rein = 0; Uebe(kurz, new Vorgabe { Titel = "Probe", Text = "Probe", Licht = true, Fertig = (q, f) => { rein = f == 0 ? 1 : -1; } }); var ge = new List<int>(); VonVorn(); laeuft = true; for (int i = 0; i < 3000 && rein == 0; i++) { laeuft = true; var gr = Gruppe(); if (gr.Count > 0 && (gr[0].T - T) < .01) { ge.Add(gr[0].M); SongTon(gr[0].M); } if (rein == 0) Schritt(.02); } ok("Wiederholungszeichen springt zurück: " + ge.Count + " Töne", rein == 1 && string.Join(" ", ge.ToArray()) == "60 62 64 65 67 60 62 64 65 67 60");
+        Uebe(kurz, new Vorgabe { Titel = "Probe", Text = "Probe", Licht = true, Fertig = (q, f) => { } }); vorspiel = true; modus = "hoeren"; VonVorn(); int huepf = 0; double dauer = 0; for (int i = 0; i < 3000 && vorspiel; i++) { laeuft = true; double t0 = T; Schritt(.02); dauer += .02; if (vorspiel && T < t0 - .5) huepf++; } ok("Vorspielen wiederholt einmal und bremst bei der Fermate (" + Math.Round(dauer, 1) + " s)", huepf == 1 && !vorspiel && dauer > 11.5 && dauer < 14);
+        ok("p ist leise, f ist laut, die Gabel liegt dazwischen", kurz.Zeichen.Laut(0) < 60 && kurz.Zeichen.Laut(4) > 95 && kurz.Zeichen.Laut(3) > 60 && kurz.Zeichen.Laut(3) < 95); Stopp();
+        foreach (var l in lektionen.Where(x => x.Id.StartsWith("n-") || x.Id.StartsWith("u-") || x.Id.StartsWith("p-") || x.Id.StartsWith("z-") || x.Id.StartsWith("v-"))) for (int i = 0; i < l.S.Length; i++) if (l.S[i].Art == "stueck") { Beginne(l); nr = i; SchrittStart(); foto("lehre-" + l.Id + "-" + (i + 1)); Stopp(); } }
+#endif
+}
+
+// Zeichen im Notenbild
+partial class Notenblatt {
+    double zDyn, zPed;
+    Sym SymBei(double b, char h) { int a = Rund(b); return takte.SelectMany(t => t.S).FirstOrDefault(s => !s.Pause && s.A == a && s.Hand == h); }
+    char Melodie { get { return takte.Any(t => t.S.Any(s => !s.Pause && s.Hand == 'r')) ? 'r' : 'l'; } }
+    // Oberkante und Unterkante einer Note mit Hals, Balken und Fingerzahl, in Linienabständen unter der obersten Linie
+    double Kante(Sym s, bool oben) {
+        var g = s.Gruppe < 0 ? new List<Sym> { s } : takte.SelectMany(t => t.S).Where(x => x.Gruppe == s.Gruppe).ToList(); bool hals = s.D < 192 && s.Hoch == oben; double y = oben ? g.Min(x => Hoehe(x.K.Last().Stufe, x.Hand)) : g.Max(x => Hoehe(x.K[0].Stufe, x.Hand)); if (!hals) y = Hoehe(oben ? s.K.Last().Stufe : s.K[0].Stufe, s.Hand) + (oben ? -.5 : .5); else y = oben ? Math.Min(y - 3.4, 2) : Math.Max(y + 3.4, 2);
+        if (finger && s.K.Any(k => k.N.Finger > 0) && oben == (s.Hand == 'r')) y = oben ? Math.Min(-1.1, y - .5) - 1.3 : Math.Max(5.9, y + 1.6) + .2; return y; }
+    class Schwung { public bool Oben; public double Y1, Y2, C, Tiefst; public Sym A, B; }
+    Schwung Schwinge(Vortrag.Marke m) { char h = Melodie; var a = SymBei(m.Von, h); var b = SymBei(m.Bis, h); if (a == null || b == null) return null; var l = takte.SelectMany(t => t.S).Where(s => !s.Pause && s.Hand == h && s.A >= a.A && s.A <= b.A).ToList(); bool oben = !l.All(s => s.Hoch); int v = oben ? -1 : 1; Func<Sym, double> k = s => Kante(s, oben) + v * .35; double y1 = k(a), y2 = k(b), weit = l.Max(s => v * k(s)), mi = v * (y1 + y2) / 2, c = Math.Max(Math.Max(v * y1, v * y2) + .9, (weit + .45 - .25 * mi) / .75); return new Schwung { Oben = oben, A = a, B = b, Y1 = y1, Y2 = y2, C = v * c, Tiefst = v * (.25 * mi + .75 * c) }; }
+    // Platz schaffen, bevor umbrochen wird
+    void ZeichenPlatz() {
+        zDyn = zPed = 0; if (lied.Zeichen == null) return; var z = lied.Zeichen; char h = Melodie; var noten = takte.SelectMany(t => t.S).Where(s => !s.Pause).ToList(); var boegen = z.Art("bogen").Select(Schwinge).Where(s => s != null).ToList(); foreach (var b in boegen.Where(b => b.Oben)) obenR = Math.Max(obenR, .4 - b.Tiefst); foreach (var f in z.Art("fermate")) { var s = SymBei(f.Von, h); if (s != null) obenR = Math.Max(obenR, 2.4 - Kante(s, true)); }
+        double u = noten.Where(s => s.Hand == h).Select(s => Kante(s, false)).Concat(boegen.Where(b => !b.Oben).Select(b => b.Tiefst)).DefaultIfEmpty(4).Max(), unten = Math.Max(4, u); if (z.Alle.Any(m => Vortrag.Gabel(m) || Vortrag.Stufen.Contains(m.Art))) { zDyn = unten + 1.9; unten = zDyn + .5; }
+        if (einzeln) { if (z.Art("ped").Any()) { zPed = unten + 1.9; unten = zPed + .3; } untenL = Math.Max(untenL, unten - 4 + .4); }
+        else { double hl = noten.Where(s => s.Hand == 'l').Select(s => Kante(s, true)).DefaultIfEmpty(0).Min(); spalt = Math.Max(spalt, unten - 4 + .5 + Math.Max(0, -hl)); if (z.Art("ped").Any()) { zPed = Math.Max(4, noten.Where(s => s.Hand == 'l').Select(s => Kante(s, false)).DefaultIfEmpty(4).Max()) + 2; untenL = Math.Max(untenL, zPed - 4 + .7); } }
+        foreach (var w in z.Art("wdh")) { var t = takte.FirstOrDefault(x => Math.Abs(x.I.B - w.Von) < .01); if (t == null || t == takte[0]) continue; foreach (var k in t.X.Keys.ToList()) t.X[k] += 1.2; t.Breite += 1.2; } }
+    void MaleZeichen(DrawingContext d, Zeile z, double[] y0, double rechtsX) {
+        if (lied.Zeichen == null) return; double a = takte[z.Von].I.B, e = takte[z.Bis - 1].I.B + takte[z.Bis - 1].I.L, y = y0[0], yu = y0.Last(), linksX = takte[z.Von].Links; var stift = new Pen(tinte, Math.Max(1, sp * .14)) { StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round, LineJoin = PenLineJoin.Round }; Action<double, double, double, double> strich = (x1, q1, x2, q2) => d.DrawLine(stift, new Point(x1 * sp, q1), new Point(x2 * sp, q2)); Func<double, bool> hier = b => b >= a - .01 && b < e - .01; var v = lied.Zeichen; Func<double, double> laut = b => v.Alle.Where(m => Vortrag.Stufen.Contains(m.Art) && Math.Abs(m.Von - b) < .3).Select(m => Gl.Breite(Vortrag.Zeichen[Array.IndexOf(Vortrag.Stufen, m.Art)]) / 2 + .5).FirstOrDefault(); // Platz für den Buchstaben
+        foreach (var m in v.Alle) {
+            int i = Array.IndexOf(Vortrag.Stufen, m.Art); if (i >= 0) { if (hier(m.Von)) { int c = Vortrag.Zeichen[i]; Gl.Male(d, c, XBei(m.Von, z) + .6 - Gl.Breite(c) / 2 > .1 ? (XBei(m.Von, z) + .6 - Gl.Breite(c) / 2) * sp : .1 * sp, y + zDyn * sp, sp, tinte); } }
+            else if (Vortrag.Gabel(m)) { if (m.Bis <= a + .01 || m.Von >= e - .01) continue; double x1 = m.Von < a ? linksX : XBei(m.Von, z) + (laut(m.Von) > 0 ? .7 + laut(m.Von) : 0), x2 = m.Bis > e + .01 ? rechtsX - .4 : Math.Abs(m.Bis - e) < .01 ? rechtsX - (laut(m.Bis) > 0 ? 1.2 : .5) : XBei(m.Bis, z) + (laut(m.Bis) > 0 ? .05 - laut(m.Bis) : 1), f1 = Math.Max(0, (a - m.Von) / (m.Bis - m.Von)), f2 = Math.Min(1, (e - m.Von) / (m.Bis - m.Von)); if (m.Art == "ab") { f1 = 1 - f1; f2 = 1 - f2; } double ym = y + (zDyn - .5) * sp, w = .6 * sp; strich(x1, ym - f1 * w, x2, ym - f2 * w); strich(x1, ym + f1 * w, x2, ym + f2 * w); }
+            else if (m.Art == "fermate") { var s = SymBei(m.Von, Melodie); if (hier(m.Von) && s != null) Gl.Male(d, 0xE4C0, (s.X + Gl.Breite(s.D >= 192 ? 0xE0A2 : 0xE0A4) / 2 - Gl.Breite(0xE4C0) / 2) * sp, y + (Kante(s, true) - .35) * sp, sp, tinte); }
+            else if (m.Art == "bogen") { var b = Schwinge(m); if (b == null || m.Bis < a - .01 || m.Von >= e - .01) continue; bool da = hier(m.Von), dort = hier(m.Bis); double x1 = da ? b.A.X + .6 : linksX - .3, x2 = dort ? b.B.X + .6 : rechtsX - .2, dick = (b.Oben ? -1 : 1) * .3; if (!da) b.Y1 = (b.Y1 + b.C) / 2; if (!dort) b.Y2 = (b.Y2 + b.C) / 2; Func<double, double, Point> p = (f, q) => new Point((x1 + (x2 - x1) * f) * sp, y + q * sp); var g = new StreamGeometry(); using (var c = g.Open()) { c.BeginFigure(p(0, b.Y1), true, true); c.BezierTo(p(.22, b.C), p(.78, b.C), p(1, b.Y2), true, false); c.BezierTo(p(.78, b.C - dick), p(.22, b.C - dick), p(0, b.Y1), true, false); } g.Freeze(); d.DrawGeometry(tinte, null, g); }
+            else if (m.Art == "wdh") { double unten = yu + 4 * sp; if (m.Bis > a + .01 && m.Bis <= e + .01) { int t = takte.FindIndex(q => q.I.B + q.I.L > m.Bis - .01); double x = takte[t].Links + takte[t].Breite * strecke[t]; d.DrawRectangle(tinte, null, new Rect((x - .5) * sp, y, .5 * sp, unten - y)); strich(x - .95, y, x - .95, unten); foreach (var q in y0) for (int k = 1; k < 3; k++) d.DrawEllipse(tinte, null, new Point((x - 1.55) * sp, q + (k + .5) * sp), sp * .24, sp * .24); }
+                if (hier(m.Von) && m.Von > takte[0].I.B + .01) { double x = takte.First(q => Math.Abs(q.I.B - m.Von) < .01).Links; d.DrawRectangle(tinte, null, new Rect(x * sp, y, .5 * sp, unten - y)); strich(x + .95, y, x + .95, unten); foreach (var q in y0) for (int k = 1; k < 3; k++) d.DrawEllipse(tinte, null, new Point((x + 1.55) * sp, q + (k + .5) * sp), sp * .24, sp * .24); } }
+            else if (m.Art == "ped") { if (m.Bis <= a + .01 || m.Von >= e - .01) continue; double q = yu + zPed * sp, hoch = q - .9 * sp; bool da = hier(m.Von), kette = da && m.Von > a + .01 && v.Art("ped").Any(p => Math.Abs(p.Bis - m.Von) < .05), weiter = v.Art("ped").Any(p => Math.Abs(p.Von - m.Bis) < .05) && m.Bis < e - .01; double x1 = da ? XBei(m.Von, z) : linksX, x2 = m.Bis >= e - .01 ? rechtsX - .3 : XBei(m.Bis, z); if (kette) { strich(x1 + .1, hoch, x1 + .6, q); x1 += .6; } else if (da) { Gl.Male(d, 0xE650, x1 * sp, q, sp * .8, tinte); x1 += Gl.Breite(0xE650) * .8 + .3; } if (weiter) { strich(x1, q, x2 - .4, q); strich(x2 - .4, q, x2 + .1, hoch); } else { strich(x1, q, x2, q); if (m.Bis <= e + .01) strich(x2, q, x2, hoch); } } } }
+}
+}
