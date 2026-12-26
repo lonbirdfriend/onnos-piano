@@ -5,6 +5,7 @@ if ! command -v dotnet >/dev/null || ! dotnet --list-sdks | grep -q '^10\.'; the
   curl -fsSL --retry 3 https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh; bash /tmp/dotnet-install.sh --channel 10.0 --install-dir /tmp/dotnet --no-path; export DOTNET_ROOT=/tmp/dotnet PATH="/tmp/dotnet:$PATH"
 fi
 export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
+echo ".NET $(dotnet --version)"
 # Vorübersetzt läuft das Programm im Browser um ein Mehrfaches schneller. Klappt das Werkzeug dafür nicht, geht die Seite trotzdem online, nur langsamer
 if [ "${AOT:-1}" = 1 ]; then if dotnet workload install wasm-tools --skip-manifest-update >/tmp/werkzeug.txt 2>&1; then export AOT=1; else echo 'ACHTUNG: wasm-tools ließ sich nicht holen, das Programm wird langsamer'; tail -5 /tmp/werkzeug.txt; export AOT=0; fi; fi
 if [ "$AOT" = 1 ]; then python3 netz/bau.py && exit 0; echo 'ACHTUNG: Vorübersetzen ging nicht, jetzt ohne'; rm -rf fertig; fi

@@ -5,7 +5,7 @@ export const da = !!BIN, hier = import.meta.dirname, migrationen = () => fs.read
 export function starte({ mitMigrationen = true } = {}) {
   const ort = fs.mkdtempSync(path.join(process.env.PRUEF_ORT || os.tmpdir(), 'klavier-pg-')), daten = path.join(ort, 'daten'), port = 55000 + Math.floor(Math.random() * 5000), b = n => path.join(BIN, n), env = { ...process.env, PGCLIENTENCODING: 'UTF8' };
   execFileSync(b('initdb'), ['-D', daten, '-U', 'postgres', '-A', 'trust', '-E', 'UTF8', '--locale=C', '-N'], { stdio: 'ignore', env });
-  execFileSync(b('pg_ctl'), ['-D', daten, '-o', `-p ${port} -c listen_addresses=127.0.0.1 -c fsync=off -c max_connections=20`, '-l', path.join(ort, 'log.txt'), '-w', 'start'], { stdio: 'ignore', env });
+  execFileSync(b('pg_ctl'), ['-D', daten, '-o', `-p ${port} -c listen_addresses=127.0.0.1 -c fsync=off -c max_connections=20${process.platform === 'win32' ? '' : ` -c unix_socket_directories='${ort}'`}`, '-l', path.join(ort, 'log.txt'), '-w', 'start'], { stdio: 'ignore', env });
   const lauf = (args, eingabe) => { const r = spawnSync(b('psql'), ['-h', '127.0.0.1', '-p', String(port), '-U', 'postgres', '-X', '-q', '-t', '-A', '-v', 'ON_ERROR_STOP=1', ...args], { input: eingabe, encoding: 'utf8', env, maxBuffer: 1 << 27 }); if (r.status !== 0) { const e = new Error((r.stderr || '').trim()); e.kurz = /(?:ERROR|FEHLER): {1,2}(.*)/.exec(r.stderr)?.[1]?.trim(); throw e; } return r.stdout.trim(); };
   const db = { port, sql: s => lauf(['-f', '-'], s), datei: f => lauf(['-f', f]),
     ende() { try { execFileSync(b('pg_ctl'), ['-D', daten, '-m', 'immediate', '-w', 'stop'], { stdio: 'ignore' }); } catch { } fs.rmSync(ort, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); } };

@@ -1,1 +1,1 @@
-<Project><PropertyGroup><BaseIntermediateOutputPath>$(TEMP)/onno-web/obj/</BaseIntermediateOutputPath><BaseOutputPath>$(TEMP)/onno-web/bin/</BaseOutputPath></PropertyGroup></Project>
+<Project><PropertyGroup><BaseIntermediateOutputPath>$([System.IO.Path]::GetTempPath())/onno-web/obj/</BaseIntermediateOutputPath><BaseOutputPath>$([System.IO.Path]::GetTempPath())/onno-web/bin/</BaseOutputPath></PropertyGroup></Project>
