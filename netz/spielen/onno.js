@@ -77,4 +77,6 @@ async function ladeSong(id) { try { const s = await konto.holeSong(id); kern.Sag
 // ---------- Telefon hochkant: quer passt mehr Klavier hin ----------
 function hoch() { const d = $('drehen'); d.querySelector('p').textContent = t.drehen; const b = d.querySelector('button'); b.textContent = t.trotzdem; let egal = false; b.onclick = () => { egal = true; d.hidden = true; }; const sieh = () => { d.hidden = egal || !(innerHeight > innerWidth * 1.15 && innerWidth < 620); }; addEventListener('resize', sieh); sieh(); }
 
-starte().catch(e => { console.error(e); window.letzterFehler = String(e.stack || e); if (!verlassen) halt(navigator.onLine === false ? t.keinNetz : t.fehler, [t.nochmal, () => location.reload()], [t.zurueck, () => location.assign('../'), true]); });
+// Wer genau beim Hochladen einer neuen Fassung lädt, findet manche Datei nicht mehr. Einmal neu laden holt alles aus einem Guss, erst danach steht eine Meldung da
+function vonSelbst() { try { const n = Date.now(), v = +sessionStorage.getItem('onno-nochmal') || 0; if (n - v < 120000) return false; sessionStorage.setItem('onno-nochmal', n); return sessionStorage.getItem('onno-nochmal') === String(n); } catch { return false; } }
+starte().catch(e => { console.error(e); window.letzterFehler = String(e.stack || e); if (verlassen) return; if (navigator.onLine !== false && vonSelbst()) return location.reload(); halt(navigator.onLine === false ? t.keinNetz : t.fehler, [t.nochmal, () => location.reload()], [t.zurueck, () => location.assign('../'), true]); });
