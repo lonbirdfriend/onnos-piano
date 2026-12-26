@@ -177,6 +177,7 @@ Der Simulator kann das nicht zeigen:
 * Ton trotz Stummschalter, Verzögerung zwischen Taste und Ton
 * Anruf und Siri während eines Lieds, Kopfhörer an und ab, Bluetooth-Kopfhörer: Der Ton kommt danach von selbst wieder
 * USB-Keyboard an- und abstecken, Bluetooth-Keyboard finden, MIDI vom Mac übers WLAN
+* **Teilen auf einem iPhone mit iOS 26, quer gehalten: Lässt sich das Fenster ohne Auswahl wieder schließen?** Im Simulator (26.5) fehlte der Knopf, und weder Tippen daneben noch Wischen half. Mit iOS 27.2 geht es. Vor dem Einreichen klären
 * Mikrofon: Onno hört ein echtes Klavier, danach ist der Ton wieder laut und kommt aus dem Lautsprecher
 * Anmelden mit Google, Apple und E-Mail, zurück in der App
 * Ältere Geräte mit iOS 16.4: Startzeit und Speicher
