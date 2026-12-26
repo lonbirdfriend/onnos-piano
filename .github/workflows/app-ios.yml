@@ -1,0 +1,159 @@
+# Baut und prüft die App für iPhone und iPad (app/ios). Läuft nur auf dem Zweig app-ios oder von Hand, denn macOS-Minuten sind teuer.
+# Im Text des letzten Commits: [ersatz] nimmt eine winzige Ersatzseite statt des Programms, [archiv] baut zusätzlich das unsignierte Archiv, [aot] das schnelle Programm, [26] prüft mit Xcode 26.
+# Hochladen zu TestFlight geht erst von Hand mit „hochladen“ und nur, wenn alle vier Geheimnisse gesetzt sind:
+#   APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (Inhalt der .p8-Datei, Schlüssel aus App Store Connect mit der Rolle „Admin“)
+name: App iOS
+on:
+  push:
+    branches: [app-ios]
+  workflow_dispatch:
+    inputs:
+      hochladen:
+        description: Signieren und zu TestFlight hochladen
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: app-ios
+  cancel-in-progress: true
+env:
+  TEXT: ${{ github.event.head_commit.message }}
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      schluessel: ${{ steps.art.outputs.schluessel }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Swift lesen und die Zerlegung von MIDI prüfen
+        run: |
+          cd app/ios; swiftc --version; swiftc -parse App/*.swift Pruefung/*.swift
+          swiftc App/UmpZerleger.swift App/Bereich.swift zerleger-probe.swift -o "$RUNNER_TEMP/probe" && "$RUNNER_TEMP/probe"
+      - id: art
+        env:
+          QUELLE: ${{ hashFiles('netz/**', 'inhalt/**', 'quelltext/**', 'webseite/**', 'klaenge-klein/**', 'app/bau.py', 'app/werte.json', 'global.json') }}
+        run: |
+          a=0; case "$TEXT" in *"[aot]"*) a=1;; esac; [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] && a=1
+          k="app-web-$a-$QUELLE"; case "$TEXT" in *"[ersatz]"*) k="app-web-ersatz-${{ hashFiles('app/ios/ersatz.py') }}";; esac
+          echo "aot=$a" >> "$GITHUB_OUTPUT"; echo "schluessel=$k" >> "$GITHUB_OUTPUT"; echo "$k"
+      - id: da
+        uses: actions/cache@v4
+        with:
+          path: app/web
+          key: ${{ steps.art.outputs.schluessel }}
+      - if: steps.da.outputs.cache-hit != 'true' && contains(env.TEXT, '[ersatz]')
+        run: python3 app/ios/ersatz.py
+      - if: steps.da.outputs.cache-hit != 'true' && !contains(env.TEXT, '[ersatz]')
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Webfassung bauen
+        if: steps.da.outputs.cache-hit != 'true' && !contains(env.TEXT, '[ersatz]')
+        env:
+          AOT: ${{ steps.art.outputs.aot }}
+          KONTO_ADRESSE: ${{ vars.KONTO_ADRESSE }}
+          KONTO_SCHLUESSEL: ${{ vars.KONTO_SCHLUESSEL }}
+          KONTO_WEGE: ${{ vars.KONTO_WEGE }}
+        run: bash netz/vercel.sh && python3 app/bau.py && du -sh app/web app/web/*
+
+  app:
+    needs: web
+    runs-on: ${{ contains(github.event.head_commit.message, '[26]') && 'macos-26' || 'xcode-27' }}
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: app
+      - name: Webfassung holen
+        uses: actions/cache/restore@v4
+        with:
+          path: app/web
+          key: ${{ needs.web.outputs.schluessel }}
+          fail-on-cache-miss: true
+      - name: Xcode wählen und Simulatoren starten
+        run: |
+          for x in /Applications/Xcode_27.2.app /Applications/Xcode_26.6.app; do if [ -d "$x" ]; then sudo xcode-select -s "$x"; break; fi; done
+          xcodebuild -version; python3 app/ios/werte.py "$GITHUB_RUN_NUMBER"
+          xcrun simctl list -j devices available > "$RUNNER_TEMP/geraete.json"
+          python3 - "$RUNNER_TEMP/geraete.json" >> "$GITHUB_ENV" <<'P'
+          import json, re, sys
+          d = json.load(open(sys.argv[1]))['devices']; l = [(tuple(map(int, re.findall(r'\d+', k.split('iOS-')[-1]))), g['name'], g['udid']) for k, v in d.items() if 'iOS-' in k for g in v]
+          hoechste = max(x[0] for x in l if x[1] == 'iPhone 17')
+          for was, name in ('IPHONE', 'iPhone 17'), ('IPAD', 'iPad (A16)'): print('%s=%s' % (was, next(x[2] for x in l if x[0] == hoechste and x[1] == name)))
+          P
+          grep IP "$GITHUB_ENV"
+      - name: Bauen
+        run: |
+          cd app/ios; (xcrun simctl boot "$IPHONE" || true) &
+          set -o pipefail; xcodebuild build-for-testing -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPHONE" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > "$RUNNER_TEMP/bau.txt" 2>&1 || { grep -E "error|warning: .*nearly|BUILD" "$RUNNER_TEMP/bau.txt" | sort -u | head -60; tail -15 "$RUNNER_TEMP/bau.txt"; exit 1; }
+          grep -E "warning:" "$RUNNER_TEMP/bau.txt" | sort -u | head -40 || true; tail -1 "$RUNNER_TEMP/bau.txt"
+          du -sh "$RUNNER_TEMP"/dd/Build/Products/*/OnnosKlavier.app
+      - name: Auf dem iPhone prüfen
+        id: iphone
+        run: |
+          mkdir -p "$RUNNER_TEMP/bilder"; t=testKlavier; case "$TEXT" in *"[ersatz]"*) t=testGrundlagen;; esac; echo "T=$t" >> "$GITHUB_ENV"
+          e=0; xcodebuild test-without-building -project app/ios/OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPHONE" -derivedDataPath "$RUNNER_TEMP/dd" -resultBundlePath "$RUNNER_TEMP/iphone.xcresult" -only-testing:"Pruefung/Pruefung/$t" > "$RUNNER_TEMP/iphone.txt" 2>&1 || e=$?
+          grep -E "ERGEBNIS|error:|Test Case|\*\* TEST" "$RUNNER_TEMP/iphone.txt" | cut -c1-6000 || true; exit $e
+      - name: Auf dem iPad prüfen
+        if: success() || failure() && steps.iphone.outcome == 'failure'
+        run: |
+          xcrun simctl shutdown "$IPHONE" || true
+          e=0; xcodebuild test-without-building -project app/ios/OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPAD" -derivedDataPath "$RUNNER_TEMP/dd" -resultBundlePath "$RUNNER_TEMP/ipad.xcresult" -only-testing:"Pruefung/Pruefung/$T" > "$RUNNER_TEMP/ipad.txt" 2>&1 || e=$?
+          grep -E "ERGEBNIS|error:|Test Case|\*\* TEST" "$RUNNER_TEMP/ipad.txt" | cut -c1-6000 || true; exit $e
+      - name: Bilder herausholen
+        if: always()
+        run: |
+          for g in iphone ipad; do [ -d "$RUNNER_TEMP/$g.xcresult" ] || continue; xcrun xcresulttool export attachments --path "$RUNNER_TEMP/$g.xcresult" --output-path "$RUNNER_TEMP/roh-$g" >/dev/null || continue
+          python3 - "$RUNNER_TEMP/roh-$g" "$RUNNER_TEMP/bilder" $g <<'P'
+          import json, os, re, subprocess, sys
+          von, nach, g = sys.argv[1:]; n = 0
+          for t in json.load(open(von + '/manifest.json')):
+              for a in t.get('attachments', []):
+                  f = a['exportedFileName']; w = re.sub(r'_\d+_[0-9A-F-]{36}.*$', '', a.get('suggestedHumanReadableName', f)); n += 1; e = os.path.splitext(f)[1]
+                  if e in ('.png', '.heic', '.jpeg', '.jpg'): subprocess.call(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', '-Z', '1400', os.path.join(von, f), '--out', '%s/%s-%02d-%s.jpg' % (nach, g, n, w)], stdout=subprocess.DEVNULL)
+                  elif e == '.txt': os.replace(os.path.join(von, f), '%s/%s-%02d-%s.txt' % (nach, g, n, w))
+          P
+          done; cp "$RUNNER_TEMP"/*.txt "$RUNNER_TEMP/bilder/" 2>/dev/null; cp ~/Library/Logs/DiagnosticReports/OnnosKlavier* "$RUNNER_TEMP/bilder/" 2>/dev/null; ls "$RUNNER_TEMP/bilder"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-ios
+          path: ${{ runner.temp }}/bilder
+          retention-days: 5
+
+      # ---------- Für Geräte, ohne Unterschrift. Zeigt, dass Archiv und Paket entstehen ----------
+      - name: Archiv ohne Unterschrift
+        if: (contains(env.TEXT, '[archiv]') || github.event_name == 'workflow_dispatch') && !inputs.hochladen
+        run: |
+          set -o pipefail; cd app/ios; xcodebuild archive -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/Onno.xcarchive" -derivedDataPath "$RUNNER_TEMP/dd2" CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > "$RUNNER_TEMP/archiv.txt" 2>&1 || { grep -E "error" "$RUNNER_TEMP/archiv.txt" | sort -u | head -40; tail -15 "$RUNNER_TEMP/archiv.txt"; exit 1; }
+          grep -E "warning:" "$RUNNER_TEMP/archiv.txt" | sort -u | head -20 || true
+          A="$RUNNER_TEMP/Onno.xcarchive/Products/Applications/OnnosKlavier.app"; plutil -p "$A/Info.plist"; ls "$A"; lipo -info "$A/OnnosKlavier"; plutil -lint "$A/PrivacyInfo.xcprivacy"
+          mkdir -p "$RUNNER_TEMP/paket/Payload"; cp -R "$A" "$RUNNER_TEMP/paket/Payload/"; (cd "$RUNNER_TEMP/paket" && zip -qr9 OnnosKlavier-unsigniert.ipa Payload && ls -l OnnosKlavier-unsigniert.ipa)
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && !inputs.hochladen
+        with:
+          name: ipa-unsigniert
+          path: ${{ runner.temp }}/paket/OnnosKlavier-unsigniert.ipa
+          retention-days: 5
+          compression-level: 0
+
+      # ---------- Abgeschaltet, bis es ein Entwicklerkonto gibt ----------
+      - name: Signieren und zu TestFlight hochladen
+        if: github.event_name == 'workflow_dispatch' && inputs.hochladen
+        env:
+          TEAM: ${{ secrets.APPLE_TEAM_ID }}
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+          KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          for x in TEAM KEY_ID ISSUER KEY_P8; do [ -n "${!x}" ] || { echo "Es fehlt noch ein Geheimnis: $x. Siehe Kopf dieser Datei."; exit 1; }; done
+          S="$RUNNER_TEMP/schluessel"; mkdir -m 700 "$S"; trap 'rm -rf "$S"' EXIT; printf '%s\n' "$KEY_P8" > "$S/AuthKey_$KEY_ID.p8"
+          recht=(-allowProvisioningUpdates -authenticationKeyPath "$S/AuthKey_$KEY_ID.p8" -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER")
+          cd app/ios; xcodebuild archive -quiet -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/Onno.xcarchive" DEVELOPMENT_TEAM="$TEAM" "${recht[@]}"
+          sed "s/TEAM/$TEAM/" ausfuhr.plist > "$RUNNER_TEMP/ausfuhr.plist"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Onno.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/ausfuhr.plist" -exportPath "$RUNNER_TEMP/aus" "${recht[@]}"

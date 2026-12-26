@@ -1,0 +1,9 @@
+CFBundleName = "Onnos Klavier";
+CFBundleDisplayName = "Onnos Klavier";
+NSMicrophoneUsageDescription = "Onno hört zu, wenn du auf einem echten Klavier übst, und nimmt im Studio deine Stimme auf. Der Ton bleibt auf dem Gerät.";
+NSBluetoothAlwaysUsageDescription = "Damit findet die App dein Bluetooth-Keyboard und hört, welche Tasten du spielst.";
+NSLocalNetworkUsageDescription = "Damit kannst du ein Keyboard oder einen Mac übers WLAN mit dem Klavier verbinden. Nur nötig, wenn du „MIDI übers WLAN“ einschaltest.";
+KURZ_LERNEN = "Lernen";
+KURZ_LIEDER = "Lieder";
+KURZ_STUDIO = "Studio";
+KURZ_KEYBOARD = "Keyboard verbinden";

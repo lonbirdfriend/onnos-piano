@@ -1,0 +1,11 @@
+# Legt eine winzige Ersatzseite nach app/web/, um die Hülle ohne das eigentliche Programm zu prüfen (Pruefung/Pruefung.swift, testGrundlagen)
+import os, shutil
+W = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'web'); shutil.rmtree(W, ignore_errors=True)
+def leg(n, b): p = os.path.join(W, *n.split('/')); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(b if isinstance(b, bytes) else b.encode('utf-8'))
+leg('spielen/index.html', '<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Ersatz</title><style>html,body{margin:0;height:100%;background:#0B1420;color:#F3F6F8;font:20px sans-serif;overflow:hidden}#r{position:fixed;top:env(safe-area-inset-top);left:env(safe-area-inset-left);right:env(safe-area-inset-right);bottom:env(safe-area-inset-bottom);border:3px solid #FF7A59;padding:20px}</style><div id="r">Ersatzseite <a href="/datenschutz.html" target="_blank">Datenschutz</a></div><script type="module" src="seite.js"></script></html>')
+leg('spielen/seite.js', "import { zahl } from './teil.js'; window.modul = zahl; webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: 0, was: 'fertig' }));\n")
+leg('spielen/teil.js', 'export const zahl = 42;\n')
+leg('spielen/dienst.js', "import { zahl } from './teil.js'; onmessage = () => postMessage(zahl);\n")
+leg('spielen/worklet.js', "registerProcessor('probe', class extends AudioWorkletProcessor { process(e, a) { for (const k of a[0]) for (let i = 0; i < k.length; i++) k[i] = Math.sin((currentFrame + i) / 20) * .2; if (!this.da) { this.da = 1; this.port.postMessage(currentTime); } return true; } });\n")
+leg('spielen/klein.wasm', b'\0asm\1\0\0\0'); leg('spielen/gross.bin', bytes(range(256)) * 4096 * 20); leg('spielen/Ü ♯.txt', 'geht')
+leg('datenschutz.html', '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Datenschutz</title><h1>Datenschutz</h1>')

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>Onnos Klavier</string>
+	<key>CFBundleDisplayName</key><string>Onnos Klavier</string>
+	<key>CFBundlePackageType</key><string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key><true/>
+	<key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+	<key>OnnoSchema</key><string>$(ONNO_SCHEMA)</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key><false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key><string>Klavier</string>
+					<key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key><string>Nacht</string>
+		<key>UIImageName</key><string>Onno</string>
+		<key>UIImageRespectsSafeAreaInsets</key><false/>
+	</dict>
+	<key>UIUserInterfaceStyle</key><string>Dark</string>
+	<key>UIStatusBarHidden</key><true/>
+	<key>UIViewControllerBasedStatusBarAppearance</key><true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key><true/>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array><string>arm64</string></array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>NSMicrophoneUsageDescription</key><string>Onno hört zu, wenn du auf einem echten Klavier übst, und nimmt im Studio deine Stimme auf. Der Ton bleibt auf dem Gerät.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key><string>Damit findet die App dein Bluetooth-Keyboard und hört, welche Tasten du spielst.</string>
+	<key>NSLocalNetworkUsageDescription</key><string>Damit kannst du ein Keyboard oder einen Mac übers WLAN mit dem Klavier verbinden. Nur nötig, wenn du „MIDI übers WLAN“ einschaltest.</string>
+	<key>NSBonjourServices</key>
+	<array><string>_apple-midi._udp</string></array>
+	<key>LSSupportsOpeningDocumentsInPlace</key><false/>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key><string>MIDI</string>
+			<key>CFBundleTypeRole</key><string>Viewer</string>
+			<key>LSHandlerRank</key><string>Alternate</string>
+			<key>LSItemContentTypes</key><array><string>public.midi-audio</string></array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key><string>Onno-Song</string>
+			<key>CFBundleTypeRole</key><string>Editor</string>
+			<key>LSHandlerRank</key><string>Owner</string>
+			<key>LSItemContentTypes</key><array><string>$(PRODUCT_BUNDLE_IDENTIFIER).song</string></array>
+		</dict>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER).song</string>
+			<key>UTTypeDescription</key><string>Onno-Song</string>
+			<key>UTTypeConformsTo</key><array><string>public.data</string></array>
+			<key>UTTypeTagSpecification</key>
+			<dict><key>public.filename-extension</key><array><string>song</string></array></dict>
+		</dict>
+	</array>
+	<key>UIApplicationShortcutItems</key>
+	<array>
+		<dict>
+			<key>UIApplicationShortcutItemType</key><string>Lernen</string>
+			<key>UIApplicationShortcutItemTitle</key><string>KURZ_LERNEN</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key><string>graduationcap</string>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key><string>Songs</string>
+			<key>UIApplicationShortcutItemTitle</key><string>KURZ_LIEDER</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key><string>music.note.list</string>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key><string>Studio</string>
+			<key>UIApplicationShortcutItemTitle</key><string>KURZ_STUDIO</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key><string>slider.horizontal.3</string>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key><string>Keyboard</string>
+			<key>UIApplicationShortcutItemTitle</key><string>KURZ_KEYBOARD</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key><string>pianokeys</string>
+		</dict>
+	</array>
+</dict>
+</plist>
