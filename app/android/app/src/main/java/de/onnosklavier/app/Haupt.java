@@ -7,7 +7,6 @@ import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.ClipData;
 import android.content.Intent;
-import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
@@ -62,13 +61,13 @@ import org.json.JSONObject;
 /** Die ganze App: ein Fenster mit der mitgelieferten Webfassung und die Brücke dazu, siehe app/BRUECKE.md */
 public final class Haupt extends Activity {
     private static final int MINDESTENS = 108; // Fassung von WebView: 100dvh und interactive-widget gibt es ab 108, das Programm selbst bräuchte 95
-    private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72; private static final long ANMELDEZEIT = 3600_000;
-    private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher; private SharedPreferences merk;
+    private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72;
+    private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher;
     private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt; private String rueckkehr;
     private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
 
     @Override protected void onCreate(Bundle alt) {
-        super.onCreate(alt); merk = getPreferences(MODE_PRIVATE); rahmen = new FrameLayout(this); setContentView(rahmen); vollbild(); ausrichtung(getResources().getConfiguration());
+        super.onCreate(alt); rahmen = new FrameLayout(this); setContentView(rahmen); vollbild(); ausrichtung(getResources().getConfiguration());
         setVolumeControlStream(AudioManager.STREAM_MUSIC); ton = getSystemService(AudioManager.class);
         fokus = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN).setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build())
             .setOnAudioFocusChangeListener(w -> { if (w == AudioManager.AUDIOFOCUS_GAIN) { tonDa = true; pruefeRuhe(); } else if (w == AudioManager.AUDIOFOCUS_LOSS || w == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) { tonDa = false; pruefeRuhe(); } }, h).build();
@@ -79,7 +78,7 @@ public final class Haupt extends Activity {
             @Override public boolean sichtbar() { return sichtbar; } });
         if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::zurueck);
         int f = webviewFassung(); if (f < MINDESTENS) { hinweis(getString(R.string.alt), getString(R.string.alt_tu), this::holeWebView); return; }
-        if (alt == null && istRueckkehr(getIntent()) && anmeldungLief()) rueckkehr = String.valueOf(getIntent().getData()); baue(); // Android hatte die App hinter dem Browser beendet
+        if (alt == null && istRueckkehr(getIntent())) rueckkehr = String.valueOf(getIntent().getData()); baue(); // aus der Anmelde-Mail, oder Android hatte die App hinter dem Browser beendet
     }
 
     // ---------- Webseite ----------
@@ -170,21 +169,19 @@ public final class Haupt extends Activity {
     }
 
     // ---------- Anmelden im Browser des Systems ----------
-    @SuppressLint("ApplySharedPref") // muss auf der Platte sein, bevor der Browser aufgeht: Android kann die App dahinter beenden
     private void anmelden(int nr, String adresse) {
-        Uri u = Uri.parse(adresse); if (!"https".equals(u.getScheme()) || u.getHost() == null) { antworte(nr, false, "\"adresse\""); return; } if (anmeldung >= 0) antworte(anmeldung, true, "null"); anmeldung = nr; imBrowser = false; merk.edit().putLong("anmeldung", System.currentTimeMillis()).commit();
+        Uri u = Uri.parse(adresse); if (!"https".equals(u.getScheme()) || u.getHost() == null) { antworte(nr, false, "\"adresse\""); return; } if (anmeldung >= 0) antworte(anmeldung, true, "null"); anmeldung = nr; imBrowser = false;
         Intent i = new Intent(Intent.ACTION_VIEW, u).addCategory(Intent.CATEGORY_BROWSABLE); Bundle b = new Bundle(); b.putBinder("android.support.customtabs.extra.SESSION", null); i.putExtras(b); // damit wird der Browser zum Custom Tab, ganz ohne Bibliothek
         i.putExtra("android.support.customtabs.extra.TOOLBAR_COLOR", getColor(R.color.nacht)).putExtra("androidx.browser.customtabs.extra.COLOR_SCHEME", 2).putExtra("android.support.customtabs.extra.TITLE_VISIBILITY", 1).putExtra("androidx.browser.customtabs.extra.SHARE_STATE", 2);
         if (!starte(i)) { anmeldung = -1; antworte(nr, true, "null"); }
     }
-    private boolean anmeldungLief() { long t = System.currentTimeMillis() - merk.getLong("anmeldung", 0); merk.edit().remove("anmeldung").apply(); return t >= 0 && t < ANMELDEZEIT; }
     /** onnosklavier://konto/zurueck?… */
     private static boolean istRueckkehr(Intent i) { Uri u = i == null || !Intent.ACTION_VIEW.equals(i.getAction()) || (i.getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0 ? null : i.getData(); return u != null && BuildConfig.SCHEMA.equals(u.getScheme()) && "konto".equals(u.getHost()) && "/zurueck".equals(u.getPath()); }
     private void sagRueckkehr() { if (rueckkehr != null && fertig) { ereignis("rueckkehr", JSONObject.quote(rueckkehr)); rueckkehr = null; } }
     @Override protected void onNewIntent(Intent i) {
         super.onNewIntent(i); setIntent(i); if (!istRueckkehr(i)) return;
-        if (anmeldung >= 0) { int n = anmeldung; anmeldung = -1; merk.edit().remove("anmeldung").apply(); antworte(n, true, JSONObject.quote(String.valueOf(i.getData()))); }
-        else if (anmeldungLief()) { rueckkehr = String.valueOf(i.getData()); sagRueckkehr(); } // die Seite wurde inzwischen neu geladen und wartet auf nichts mehr
+        if (anmeldung >= 0) { int n = anmeldung; anmeldung = -1; antworte(n, true, JSONObject.quote(String.valueOf(i.getData()))); }
+        else { rueckkehr = String.valueOf(i.getData()); sagRueckkehr(); } // niemand wartet darauf. Die Seite nimmt sie nur mit dem Zustand an, den sie selbst vergeben hat
     }
 
     // ---------- Dateien ----------

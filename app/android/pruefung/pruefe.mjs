@@ -28,6 +28,9 @@ const LAUSCHER = `(() => { if (window.__pegel) return; const A = window.AudioCon
   const e = window.__ereignisse = []; let f; Object.defineProperty(window, 'onnoEreignis', { configurable: true, get: () => f && ((w, x) => { e.push([w, x, performance.now()]); return f(w, x); }), set: x => f = x }); })()`;
 const ereignisse = was => js(`__ereignisse.filter(x => x[0] === ${JSON.stringify(was)}).map(x => x[1])`);
 
+const hu = `(window.__hu ||= import('/spielen/huelle.js').then(m => m.huelle.bereit))`; let B, HO, p, w, k, r; process.on('unhandledRejection', () => { }); // Dialoge, auf die niemand mehr wartet
+// Jeder Teil für sich: Scheitert einer, laufen die anderen trotzdem. Vorher ist die App wieder vorn
+async function teil(name, f) { try { if (!inApp()) { sh(`am start -n ${PAKET}/.Haupt`); await warte(1500); } await f(); } catch (e) { ok(name, false, String(e.message || e)); bild('abbruch-' + name.toLowerCase()); } }
 async function neu() {
   sh(`pm enable ${PAKET}/.ProbeKeyboard`); const t0 = Date.now(); console.log(sh(`am start -W -n ${PAKET}/.Haupt`).replace(/\s*\n\s*/g, ' | ')); await warte(350); bild('01-start'); await verbinde();
   const an = await da(120000); ok('Programm läuft', !!an, `${((Date.now() - t0) / 1000).toFixed(1)} s nach dem Antippen (Emulator, ohne Grafikkarte)`); if (!an) { bild('01-haengt'); console.log(klagen.slice(0, 5)); throw new Error('Das Programm startet nicht'); }
@@ -41,60 +44,83 @@ async function neu() {
   console.log('        ' + JSON.stringify(u)); ok('Herkunft stimmt', u.ort.startsWith(H + '/spielen/')); ok('Sicherer Kontext, AudioWorklet, Mikrofon möglich', u.sicher && u.worklet === 'function' && u.mikro); ok('WASM mit richtigem Typ und Länge', u.wasm[0] === 200 && u.wasm[1] === 'application/wasm' && u.wasm[2] === u.wasm[3]); ok('inhalt.gz bleibt gepackt', u.gz[1] === 0x1F && u.gz[2] === 0x8B && u.gz[3]);
   ok('Teilstücke (Range)', u.teil[0] === 206 && u.teil[1] === 1000 && u.teil[2] && u.ende[1] === 500 && u.ende[2]); ok('Fremde Adressen sind zu, Fehlendes ist 404', u.fremd === 'zu' && u.fehlt[0] === 404); ok('Sicherheitsregeln (CSP)', /script-src 'self' 'wasm-unsafe-eval'/.test(u.csp || '')); ok('Quer auf dem Telefon', u.bild[0] > u.bild[1]);
   await js('window.__marke = 1; 0');
-  if (!await js('document.documentElement.classList.contains("app")')) { console.log('        ACHTUNG: onno.js kennt die Hülle noch nicht, die Prüfung hilft aus'); await js(`import('/spielen/huelle.js').then(async m => { const h = await m.huelle.bereit; h.auf('zurueck', () => h.sag('beenden')); h.auf('ruhe', () => 0); h.auf('weiter', () => 0); h.sag('fertig'); }).then(() => 0)`); await warte(500); }
 
   // Navigation nach draußen
-  await js(`location.href = 'https://example.com/'; 0`, false); await warte(1500); ok('Fremde Seite öffnet sich nicht im Fenster', await js('window.__marke === 1 && location.host') === 'appassets.androidplatform.net' && inApp()); const rahmen = await js(`new Promise(r => { const f = document.createElement('iframe'); f.src = 'https://example.com/'; f.onload = () => { f.remove(); r('leer'); }; document.body.append(f); setTimeout(() => r('nichts'), 3000); })`); console.log('        iframe: ' + rahmen);
+  await teil('Navigation', async () => {
+  await js(`location.href = 'https://example.com/'; 0`); await warte(4000); const da2 = vorn(); sh(`am start -n ${PAKET}/.Haupt`); await warte(1500); ok('Fremde Seite öffnet sich im Browser, nicht im Fenster', await js('window.__marke === 1 && location.host') === 'appassets.androidplatform.net' && !da2.startsWith(PAKET), da2); const rahmen = await js(`new Promise(r => { const f = document.createElement('iframe'); f.src = 'https://example.com/'; f.onload = () => { f.remove(); r('leer'); }; document.body.append(f); setTimeout(() => r('nichts'), 3000); })`); console.log('        iframe: ' + rahmen);
+  });
 
   // Ton
-  const [B, HO] = sh('wm size').match(/(\d+)x(\d+)/).slice(1).map(Number).sort((a, b) => b - a); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(2500); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); let p = await js('__pegel(1500)'); if (!(p > 0.001)) { for (const x of [.3, .6]) { sh(`input swipe ${Math.round(B * x)} ${Math.round(HO * .85)} ${Math.round(B * x)} ${Math.round(HO * .85)} 700`); p = Math.max(p, await js('__pegel(1500)')); } }
+  await teil('Ton', async () => {
+  [B, HO] = sh('wm size').match(/(\d+)x(\d+)/).slice(1).map(Number).sort((a, b) => b - a); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(2500); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); p = await js('__pegel(1500)'); if (!(p > 0.001)) { for (const x of [.3, .6]) { sh(`input swipe ${Math.round(B * x)} ${Math.round(HO * .85)} ${Math.round(B * x)} ${Math.round(HO * .85)} 700`); p = Math.max(p, await js('__pegel(1500)')); } }
   bild('03-instrumente'); ok('Taste antippen klingt', p > 0.001, { pegel: p, uhren: await js('__uhren()') }); const af = sh('dumpsys audio'); ok('Audiofokus liegt bei der App', new RegExp('Audio Focus stack entries[\\s\\S]{0,1200}' + PAKET.replaceAll('.', '\\.')).test(af)); console.log('        ' + (sh('dumpsys media.audio_flinger').split('\n').filter(x => /Sample rate|HAL frame count|Fast track|FastMixer/i.test(x)).slice(0, 5).map(x => x.trim()).join(' | ')));
+  });
 
   // MIDI mit dem erfundenen Keyboard
+  await teil('MIDI', async () => {
   const m = await js(`(async () => { const z = await navigator.requestMIDIAccess({ sysex: true }); for (let i = 0; i < 40 && ![...z.inputs.values()].some(x => x.name === 'Probeklavier'); i++) await new Promise(r => setTimeout(r, 100)); const e = [...z.inputs.values()].find(x => x.name === 'Probeklavier'), a = [...z.outputs.values()].find(x => x.name === 'Probeklavier'); if (!e || !a) return { ports: [[...z.inputs.values()].map(x => x.name), [...z.outputs.values()].map(x => x.name)] }; await new Promise(r => setTimeout(r, 600));
     const da = []; e.addEventListener('midimessage', x => da.push([Array.from(x.data).map(y => y.toString(16).padStart(2, '0')).join(''), x.timeStamp, performance.now()])); const t = performance.now(); a.send([0xF0, 0x7E, 0x7F, 6, 1, 0xF7]); await new Promise(r => setTimeout(r, 800)); const l = da.splice(0), weg = []; for (let i = 0; i < 30; i++) { const s = performance.now(); a.send([0x90, 72, 1]); await new Promise(r => setTimeout(r, 30)); a.send([0x80, 72, 0]); await new Promise(r => setTimeout(r, 20)); const x = da.splice(0)[0]; if (x) weg.push([x[1] - s, x[2] - s, x[2] - x[1]]); } const mitte = k => weg.map(x => x[k]).sort((a, b) => a - b)[weg.length >> 1]; return { l: l.map(x => x[0]), zeit: l.map(x => [x[1] - t, x[2] - t]), anzahl: weg.length, stempel: mitte(0), da: mitte(1), verzug: mitte(2) }; })()`);
   ok('MIDI: erfundenes Keyboard ist da', !!m.l, m); if (m.l) { ok('MIDI: Strom richtig zerlegt', m.l.join(' ') === '903c64 903e65 f8 904000 f8 f0010203f7 c105 f07e7f0601f7', m.l.join(' ')); ok('MIDI: Zeitstempel passen zur Uhr der Seite', m.zeit.every(([a, b]) => a > -8 && a <= b + 8), { hinUndZurueck: m.da, stempelNach: m.stempel, vomStempelZurSeite: m.verzug }); }
   await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(500); await js(`(async () => { const z = await navigator.requestMIDIAccess(); const a = [...z.outputs.values()].find(x => x.name === 'Probeklavier'); if (a) { a.send([0x90, 60, 110]); setTimeout(() => a.send([0x80, 60, 0]), 900); } })(); 0`); p = await js('__pegel(1200)'); bild('04-midi'); ok('MIDI-Taste klingt', p > 0.001, { pegel: p });
+  });
 
   // Mikrofon: erst ablehnen, dann erlauben
+  await teil('Mikrofon', async () => {
   const mik = () => js(`navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(async s => { const c = new AudioContext(), q = c.createMediaStreamSource(s), a = c.createAnalyser(), b = new Float32Array(a.fftSize); q.connect(a); let m = 0, t0 = c.currentTime; for (let i = 0; i < 50; i++) { await new Promise(r => setTimeout(r, 40)); a.getFloatTimeDomainData(b); for (const x of b) m = Math.max(m, Math.abs(x)); } const e = s.getAudioTracks()[0], r = { an: e.readyState, stumm: e.muted, name: e.label, pegel: m, lief: c.currentTime - t0 }; s.getTracks().forEach(x => x.stop()); c.close(); return r; }, e => ({ fehler: e.name }))`);
-  let w = mik(), k = await tippe(/permission_deny_button/); let r = await w; ok('Mikrofon abgelehnt', !!k && r.fehler === 'NotAllowedError', r); w = mik(); await bis(() => knoten(/permission_allow_foreground_only_button/), 8000); bild('05-mikrofon'); k = await tippe(/permission_allow_foreground_only_button/); r = await w; ok('Mikrofon erlaubt und läuft', !!k && r.an === 'live' && r.lief > 1, r); await warte(500); ok('Nach dem Mikrofon klingt es noch', (sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`), await js('__pegel(1500)')) > 0.001);
+  w = mik(); k = await tippe(/permission_deny_button/); r = await w; ok('Mikrofon abgelehnt', !!k && r.fehler === 'NotAllowedError', r); w = mik(); await bis(() => knoten(/permission_allow_foreground_only_button/), 8000); bild('05-mikrofon'); k = await tippe(/permission_allow_foreground_only_button/); r = await w; ok('Mikrofon erlaubt und läuft', !!k && r.an === 'live' && r.lief > 1, r); await warte(500); ok('Nach dem Mikrofon klingt es noch', (sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`), await js('__pegel(1500)')) > 0.001);
+  });
 
   // Datei speichern, öffnen
-  const hu = `(window.__hu ||= import('/spielen/huelle.js').then(m => m.huelle.bereit))`; ok('info', true, await js(`${hu}.then(h => h.info)`)); const inh = 'Moin '.repeat(300000);
+  await teil('Dateien', async () => {
+  r = await js(`${hu}.then(h => h.info)`); ok('info', r.system === 'android' && !!r.fassung && r.midi === true, r); const inh = 'Moin '.repeat(300000);
   w = js(`${hu}.then(h => h.speichere('Probe: Lied.txt', new TextEncoder().encode('Moin '.repeat(300000)), 'text/plain'))`); await bis(() => knoten(/^save$|^speichern$/i), 15000); bild('06-speichern'); k = await tippe(/^save$|^speichern$/i, 3000); r = await Promise.race([w, warte(15000)]); await warte(500); const d = sh('ls -l /sdcard/Download/ /sdcard/Documents/ 2>/dev/null'); ok('Datei gespeichert, in Teilen', r === true && d.includes(String(inh.length)), d.split('\n').filter(x => /Probe/.test(x)).join('|'));
   w = js(`${hu}.then(h => h.speichere('nein.txt', new Uint8Array(10), 'text/plain'))`); await bis(() => knoten(/^save$|^speichern$/i), 15000); for (let i = 0; i < 4 && !inApp(); i++) { sh('input keyevent 4'); await warte(900); } r = await Promise.race([w, warte(8000)]); ok('Speichern abgebrochen', r === false, r);
   await js(`(() => { const i = window.__wahl = document.createElement('input'); i.type = 'file'; i.accept = '.onno,.mid'; i.multiple = true; i.oncancel = () => window.__wahl = 'zu'; document.body.append(i); i.click(); })(); 0`); ok('Dateiauswahl geht auf', !!await bis(() => !inApp(), 8000), vorn()); await warte(1500); bild('07-dateien'); for (let i = 0; i < 4 && !inApp(); i++) { sh('input keyevent 4'); await warte(900); } await js(`document.querySelectorAll('input[type=file]').forEach(x => x.remove()); 0`);
+  });
 
   // Anmelden: Browser geht auf, Rückweg über onnosklavier://
+  await teil('Anmelden', async () => {
   w = js(`${hu}.then(h => h.anmelden('https://example.com/?probe=1'))`); ok('Anmelden öffnet den Browser', !!await bis(() => !inApp(), 10000), vorn()); await warte(2500); bild('08-anmelden'); sh(`am start -a android.intent.action.VIEW -c android.intent.category.BROWSABLE -d 'onnosklavier://konto/zurueck?code=abc&zustand=xyz'`); r = await Promise.race([w, warte(10000)]); ok('Rückkehr bringt die ganze Adresse', r === 'onnosklavier://konto/zurueck?code=abc&zustand=xyz' && await js('__marke') === 1, r);
   w = js(`${hu}.then(h => h.anmelden('https://example.com/?probe=2'))`); await bis(() => !inApp(), 10000); await warte(1500); for (let i = 0; i < 5 && !inApp(); i++) { sh('input keyevent 4'); await warte(900); } r = await Promise.race([w, warte(8000).then(() => 'keine Antwort')]); ok('Anmelden abgebrochen', r === null, r);
   sh(`am start -a android.intent.action.VIEW -d 'onnosklavier://konto/zurueck?code=boese'`); await warte(1200); ok('Ungebetene Rückkehr ändert nichts', await js('__marke') === 1);
   w = js(`${hu}.then(h => h.teile('Mein Lied', 'https://example.com/song/abc'))`); r = await Promise.race([w, warte(8000)]); await warte(1200); bild('09-teilen'); ok('Teilen', r === true); for (let i = 0; i < 3 && !inApp(); i++) { sh('input keyevent 4'); await warte(700); }
   await js(`${hu}.then(h => { h.wach(true); }); 0`); await warte(500); const wach = /KEEP_SCREEN_ON/.test(sh('dumpsys window windows').split(PAKET + '/').slice(1).join('').slice(0, 6000)); ok('Bildschirm bleibt an', wach);
+  });
 
   // Zurück
+  await teil('Zurück', async () => {
   await js(`kern.Sag('geh\\0Studio'); 0`); await warte(1200); bild('10-studio'); const vorher = (await ereignisse('zurueck')).length; sh('input keyevent 4'); await warte(1200); ok('Zurück kommt bei der Seite an', (await ereignisse('zurueck')).length === vorher + 1, vorn()); bild('11-zurueck'); let n = 0; for (; n < 6 && inApp(); n++) { sh('input keyevent 4'); await warte(1000); } console.log(`        nach ${n + 1}-mal Zurück im Hintergrund: ${!inApp()}`); sh(`am start -n ${PAKET}/.Haupt`); await warte(1500); ok('Danach ist alles noch da', await js('__marke') === 1);
+  });
 
   // Drehen
+  await teil('Drehen', async () => {
   sh('settings put system accelerometer_rotation 0'); for (const x of [3, 0, 1]) { sh('settings put system user_rotation ' + x); await warte(1500); } const g = await js('[innerWidth, innerHeight, window.__marke]'); ok('Drehen: bleibt quer, lädt nicht neu', g[0] > g[1] && g[2] === 1, g);
   // Tablet: kleinste Breite 800 dp
   sh('wm size 1600x2560'); sh('wm density 320'); await warte(3000); sh('settings put system user_rotation 0'); await warte(2500); let t = await js('[innerWidth, innerHeight, window.__marke]'); bild('12-tablet-hoch'); ok('Tablet hochkant erlaubt, lädt nicht neu', t[1] > t[0] && t[2] === 1, t); sh('settings put system user_rotation 1'); await warte(2500); t = await js('[innerWidth, innerHeight, window.__marke]'); bild('13-tablet-quer'); ok('Tablet quer', t[0] > t[1] && t[2] === 1, t);
   sh('wm size reset'); sh('wm density reset'); sh('settings put system user_rotation 0'); await warte(3000); sh('cmd uimode night yes'); sh('settings put system font_scale 1.3'); await warte(2000); ok('Dunkel, große Schrift: lädt nicht neu', await js('__marke') === 1); sh('settings put system font_scale 1.0');
   // Kerbe
   sh('cmd overlay enable-exclusive --category com.android.internal.display.cutout.emulation.double'); await warte(3000); bild('14-kerbe'); console.log('        Rand für die Kerbe: ' + await js(`(() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'; document.body.append(d); const s = getComputedStyle(d).padding; d.remove(); return s + ', Bild ' + JSON.stringify(document.getElementById('c').getBoundingClientRect()); })()`)); sh('cmd overlay disable com.android.internal.display.cutout.emulation.double'); await warte(2000);
+  });
 
   // Hintergrund: auch länger, als die Seite sichern darf
+  await teil('Hintergrund', async () => {
   await js('__ereignisse.length = 0'); const c0 = (await js('__uhren()'))[0]; sh('input keyevent 3'); await warte(14000); sh(`am start -n ${PAKET}/.Haupt`); await warte(2000); const e = (await js('__ereignisse')).map(x => x[0]).filter(x => /ruhe|weiter/.test(x)); ok('Hintergrund und zurück', await js('__marke') === 1 && e[0] === 'ruhe' && e.at(-1) === 'weiter', e); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(1500); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); p = await js('__pegel(1500)'); ok('Danach klingt es wieder', p > 0.001, { pegel: p, vorher: c0, jetzt: await js('__uhren()') }); bild('15-wieder-da');
+  });
 
   // Prozess beendet, Spielstand noch da
+  await teil('Prozess', async () => {
   const zahl = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const q = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); q.onsuccess = () => { a.result.close(); r(q.result); }; }; a.onerror = () => r(null); })`; const stand = await js(zahl); sh('input keyevent 3'); await warte(1500); sh(`input swipe ${HO / 2} ${B * .8} ${HO / 2} ${B * .2} 200`); await warte(2000); bild('16-symbol'); sh('input keyevent 3'); await warte(1500); sh('am kill ' + PAKET); await warte(1000); const weg = !sh('pidof ' + PAKET); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const stand2 = await js(zahl); ok('Spielstand noch da', !!stand2?.length && stand.every(x => stand2.includes(x)), { vorher: stand?.length, nachher: stand2?.length });
+  });
 
   // Android beendet die App hinter dem Browser: Die Rückkehr kommt an, sobald die Seite wieder da ist
+  await teil('Rückkehr', async () => {
   js(`${hu}.then(h => h.anmelden('https://example.com/?probe=3'))`).catch(() => 0); await bis(() => !inApp(), 10000); await warte(3500); sh('am kill ' + PAKET); await warte(1000); const tot = !sh('pidof ' + PAKET); adb('logcat', '-c'); sh(`am start -a android.intent.action.VIEW -d 'onnosklavier://konto/zurueck?code=spaet&zustand=1'`); await verbinde(); await da(120000); ok('Rückkehr, nachdem Android die App beendet hatte', tot && !!await bis(() => adb('logcat', '-d', '-s', 'Onno:I').includes('Ereignis rueckkehr'), 10000));
+  });
 
   // Absturz der Seite
+  await teil('Absturz', async () => {
   await js('window.__marke = 2; 0'); ruf('Page.crash').catch(() => 0); await warte(4000); await verbinde(); ok('Seite abgestürzt, App lädt sie neu', !!await da(120000) && inApp()); await warte(1000); bild('17-nach-absturz');
+  });
   sh('cmd uimode night no'); const fehler = klagen.filter(x => !/example\.com|Failed to load resource/.test(x)); for (const x of fehler.slice(0, 12)) console.log('        ' + String(x).slice(0, 400)); ok('Keine Ausnahme in der Seite', !fehler.length, fehler.length);
   const lc = adb('logcat', '-d', '-s', 'AndroidRuntime:E'); ok('Kein Absturz der App', !lc.includes(PAKET), lc.slice(-600)); console.log('        ' + sh('dumpsys meminfo ' + PAKET).split('\n').filter(x => /TOTAL PSS|TOTAL:/.test(x)).join(' ').trim() + ', Seite: ' + (sh('dumpsys meminfo | grep -i sandboxed_process | head -1')).trim()); }
 

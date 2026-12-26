@@ -81,7 +81,7 @@ jobs:
           export ANDROID_AVD_HOME="$HOME/.android/avd"; mkdir -p "$ANDROID_AVD_HOME"; echo "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           echo no | "$S/avdmanager" create avd -n neu -k 'system-images;android-36;google_apis;x86_64' -d pixel_7; echo no | "$S/avdmanager" create avd -n alt -k 'system-images;android-28;default;x86_64' -d pixel_2; df -h / | tail -1
       - name: Im Emulator ausprobieren (Android 16)
-        timeout-minutes: 14
+        timeout-minutes: 16
         run: bash app/android/pruefung/emulator.sh neu
       - name: Altes WebView (Android 9)
         if: always() && steps.emu.outcome == 'success'
