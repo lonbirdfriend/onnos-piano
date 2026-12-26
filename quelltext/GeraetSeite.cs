@@ -29,7 +29,7 @@ partial class Fenster {
     // ---------- An- und Abstecken ----------
     void GeraetMelden(bool vorher) {
         bool da = midi.Namen.Count > 0, warDa = Geraet.Da; string alt = Geraet.Name; bool anders = false; bool kannte = da && Geraet.Kannte(Geraet.Gemeint(midi.Namen)); if (da) anders = Geraet.Nimm(Geraet.Gemeint(midi.Namen)); else Geraet.Da = false; bool neues = da && (!warDa || alt != Geraet.Name); if (neues) GeraetFragen();
-        if (da) Status("ph-plugs-connected-fill", Spr.Roh(Kurz(Geraet.Name)), F.Gut); else Status("ph-plugs-fill", midi.Belegt ? "Keyboard ist belegt" : "Keyboard anschließen", F.Falsch); tasten.Buchstabe = da ? null : (Func<int, string>)PcBuchstabe;
+        if (da) Status("ph-plugs-connected-fill", Spr.Roh(Kurz(Geraet.Name)), F.Gut); else Status("ph-plugs-fill", midi.Belegt ? "Keyboard ist belegt" : "Keyboard anschließen", F.Falsch); tasten.Buchstabe = da || nurFinger ? null : (Func<int, string>)PcBuchstabe;
         if (!da && warDa && laeuft) { Pause(); Hinweis("ph-plugs-fill", "Das Keyboard ist weg. Steck es wieder an, dann geht es hier weiter.", F.C("#FFC857")); }
         if (anders) { bool lief = laeuft; if (lief) Pause(); SetzeOktave(0); if (lied != null) VonVorn(); else if (lektion != null && nr < lektion.S.Length && !wartet) { LageSchritt(lektion.S[nr]); ZeigeSchritt(); } } else TastenZeigen();
         if (anders || da != warDa) ListeAuffrischen(); if (tab == "Instrumente" && IsLoaded) HeldZeigen(); if (einrichten != null) { if (neues || !da) { einrichten.Schritt = !da ? 0 : einrichten.Schritt == 0 ? 3 : 1; einrichten.Falsch = null; } EinrichtenZeigen(); } else if (keyboardOffen) ZeigeKeyboard();

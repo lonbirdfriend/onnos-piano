@@ -8,6 +8,7 @@
   "bloecke": [
    {
     "h": "In this order",
+    "zahlen": true,
     "l": [
      "Switch the keyboard off and connect the cable, keyboard end first, then the computer.",
      "Switch the keyboard on.",
@@ -28,13 +29,14 @@
    {
     "h": "The keys light up but there is no sound",
     "p": [
-     "Then the cable is fine. The sound comes from the computer, so check the Windows volume, and whether Windows has the right speakers or headphones selected. The program uses whatever Windows uses."
+     "Then the cable is fine. The sound comes from the computer, so check the volume there, and whether the right speakers or headphones are selected. Onno’s Piano uses whatever your computer uses."
     ]
    },
    {
     "h": "Which keyboards work",
     "p": [
-     "Any that show up in Windows as a MIDI device. The program recognises it by itself. Often it knows straight away how many keys there are, otherwise it notices while you play. If the number is wrong, two key presses put it right.",
+     "Any that show up on the computer as a MIDI device. Onno’s Piano recognises it by itself. Often it knows straight away how many keys there are, otherwise it notices while you play. If the number is wrong, two key presses put it right.",
+     "On a computer that works in Chrome, Edge and Firefox. On iPhone and iPad, a browser can’t reach keyboards. You can still play on the screen.",
      "We haven’t tested every model. So far we have tried it with: {geraete}. If yours refuses, tell us in the program, under “Report a problem”."
     ]
    },
@@ -133,7 +135,7 @@
     "h": "Account and progress",
     "p": [
      "An account is optional. If you create one, we store your email address, player name, sign-in method (email, Google or Apple) and your progress, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
-     "Database and sign-in are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use either of those.",
+     "Database and sign-in are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
      "If you are under 16, please ask your parents first."
     ]
    },
@@ -284,7 +286,7 @@
    },
    {
     "f": "Does it run on a Mac, a tablet or a phone?",
-    "a": "In the browser, yes, best on a computer or a tablet held sideways. Chrome, Edge and Firefox can talk to a keyboard on a cable. If you’d rather install something, there’s a version for Windows {windows}."
+    "a": "In the browser, yes, best on a computer or a tablet held sideways. On a computer, Chrome, Edge and Firefox can talk to a keyboard on a cable. On iPhone and iPad, a browser can’t reach keyboards, so there you play on the screen. If you’d rather install something, there’s a version for Windows {windows}."
    },
    {
     "f": "Does it replace piano lessons?",

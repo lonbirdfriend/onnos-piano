@@ -2,7 +2,7 @@
  "name": "Onnos Klavier",
  "short_name": "Onno",
  "lang": "de",
- "start_url": "spielen/",
+ "start_url": "spielen/?sprache=de",
  "scope": "./",
  "display": "browser",
  "background_color": "#0B1420",

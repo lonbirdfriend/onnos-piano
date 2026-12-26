@@ -16,6 +16,7 @@ class Oktopusse : FrameworkElement {
 
     // ---------- Wo jeder Arm gerade ist ----------
     // X in Punkten, Y als Anteil der Tastenlänge. Reich: 0 = eingerollt am Körper, 1 = auf der Taste. Seit: Sekunden seit dem Anschlag
+    public bool Frei;
     public class Pose { public double Mitte; public double[] X = new double[6], Y = new double[6], Druck = new double[6], Hoch = new double[6], Reich = new double[6], Seit = new double[6]; }
     double Weiss { get { return ActualWidth / Ton.WeisseTasten; } }
     double Ort(double u, bool li) { return ((li ? -u : u) - Ton.Links + .5) * Weiss; }
@@ -23,7 +24,7 @@ class Oktopusse : FrameworkElement {
     public static int Bei(List<Griff_> g, double t) { int a = 0, b = g.Count; while (a < b) { int m = (a + b) / 2; if (g[m].T <= t + .012) a = m + 1; else b = m; } return a - 1; }
     // Mitte der fünf Finger in weißen Tasten. Kurz vor dem nächsten Griff geht es weiter
     static double Platz(List<Griff_> g, double t, double k) { int i = Bei(g, t); if (i < 0) return g[0].Mitte + 2; if (i + 1 >= g.Count) return g[i].Mitte + 2; double a = g[i].T, b = g[i + 1].T; return 2 + g[i].Mitte + (g[i + 1].Mitte - g[i].Mitte) * Weich((t - Math.Max(a, b - .45 * k)) / Math.Max(.01, Math.Min(b - a, .45 * k))); }
-    Point Ziel(int m) { var k = F.Taste(m, ActualWidth, Tasten); return new Point(k.X + k.Width / 2, Ton.Schwarz(m) ? .44 : .74); }
+    Point Ziel(int m) { var k = F.Taste(m, ActualWidth, Tasten); return new Point(k.X + k.Width / 2, Ton.Schwarz(m) ? .44 : Frei ? ActualHeight > Tasten * 1.12 ? 1.02 : .9 : .74); } // Frei: Auf den Tasten stehen die Buchstaben der Computertastatur, dann drückt er am Rand
     public Pose Jetzt(List<Griff_> g, bool li) {
         int i = Bei(g, T); double k = Math.Max(.3, Tempo); var p = new Pose(); double u = 0; for (int s = -2; s <= 2; s++) u += Platz(g, T + s * .07 * k, k); p.Mitte = Ort(u / 5, li);
         for (int f = 1; f <= 5; f++) {
@@ -107,7 +108,7 @@ partial class Fenster {
     // Allgemeines zur Haltung, solange nichts läuft
     static readonly string[] haltung = { "Arm 1 ist dein Daumen, Arm 5 dein kleiner Finger", "Finger rund, als läge ein Ball in der Hand", "Handgelenk so hoch wie die Knöchel, Schultern locker", "Mit den Kuppen drücken, nicht mit den Nägeln", "Der Daumen drückt mit der Seite seiner Kuppe", "Schwarze Tasten sind für die langen Finger" };
     void OktoTakt() {
-        if (oktopusse.Visibility != Visibility.Visible || lied == null) return; oktopusse.L = lied.Griffe('l'); oktopusse.R = lied.Griffe('r'); oktopusse.T = T; oktopusse.Tempo = Tempo; oktopusse.Laeuft = laeuft; oktopusse.ZeigL = modus == "hoeren" || hand != "r"; oktopusse.ZeigR = modus == "hoeren" || hand != "l";
+        if (oktopusse.Visibility != Visibility.Visible || lied == null) return; oktopusse.L = lied.Griffe('l'); oktopusse.R = lied.Griffe('r'); oktopusse.T = T; oktopusse.Frei = tasten.Buchstabe != null; oktopusse.Tempo = Tempo; oktopusse.Laeuft = laeuft; oktopusse.ZeigL = modus == "hoeren" || hand != "r"; oktopusse.ZeigR = modus == "hoeren" || hand != "l";
         if (!laeuft) { if (handSatz == null || !haltung.Contains(handSatz) || Jetzt - handSatzSeit > 9) { handSatz = haltung[haltungNr++ % haltung.Length]; handSatzSeit = Jetzt; } }
         else { string neu = null; foreach (var g in new[] { oktopusse.ZeigR ? oktopusse.R : null, oktopusse.ZeigL ? oktopusse.L : null }) { if (g == null || g.Count == 0) continue; int i = Oktopusse.Bei(g, T); for (int j = Math.Max(0, i); j < g.Count && g[j].T < T + .9 * Tempo && neu == null; j++) if (g[j].Regel != null && g[j].Bis > T) neu = oktopusse.ZeigL && oktopusse.ZeigR ? Spr.F(g == oktopusse.L ? "Links: {0}" : "Rechts: {0}", g[j].Regel) : g[j].Regel; }
             if (neu != handSatz && (Jetzt - handSatzSeit > 2.4 || haltung.Contains(handSatz))) { handSatz = neu; handSatzSeit = Jetzt; } }

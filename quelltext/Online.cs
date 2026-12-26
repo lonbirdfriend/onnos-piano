@@ -23,9 +23,10 @@ partial class Fenster {
         if (Online.Da && !Online.Angemeldet) { var an = Ui.Knopf("st-person", "Anmelden", () => { DeckeZu(); Online.Konto(this); }, true); an.FontSize = 16; an.VerticalAlignment = VerticalAlignment.Center; an.Margin = new Thickness(14, 0, 0, 0); var satz = Ui.Text(Laden.Geld > 0 ? Spr.F("Freiwillig. Ein neues Konto übernimmt deinen Spielstand und deine {0} Kluntjes.", Laden.Geld) : Spr.T("Freiwillig. Alles geht auch ohne Konto."), 15, F.Text2); satz.TextWrapping = TextWrapping.Wrap;
             var reihe = new DockPanel(); DockPanel.SetDock(an, Dock.Right); reihe.Children.Add(an); reihe.Children.Add(Ui.Spalte(Ui.Fett("Spielstand mitnehmen", 19), satz)); s.Children.Add(new Border { Background = F.Hoch, CornerRadius = new CornerRadius(18), Padding = new Thickness(18, eng ? 9 : 14, 14, eng ? 9 : 14), Margin = new Thickness(0, 0, 0, eng ? 8 : 12), Child = reihe }); }
         if (Online.Da && Online.Angemeldet) k("st-person", "Dein Konto", "Dein Spielstand kommt auf jedes Gerät mit", F.C("#5CC8D7"), () => Online.Konto(this));
+        k("st-person", "Wer spielt?", "Jeder bekommt einen eigenen Spielstand", F.C("#8FD6A0"), ZeigeWer);
         if (Online.Da) k("ph-music-notes-fill", "Songs der anderen", "Anhören, Sterne geben, selbst einen zeigen", cGruen, () => Online.Board(this));
         if (Online.MeldenDa) k("st-melden", "Problem melden", "Etwas klemmt? Zwei Sätze reichen", cRosa, () => Online.Melden(this));
-        var tasse = Kaufinfo.Kaffee; if (tasse != "") k("ph-coffee-fill", "Einen Kaffee ausgeben", "Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos", cGelb, () => EwOeffne(tasse));
+        var tasse = Kaufinfo.Kaffee; if (tasse != "") k("ph-coffee-fill", "Onno einen Tee ausgeben", "Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos", cGelb, () => EwOeffne(tasse));
         if (Online.Andere != "") k(Online.AndereBild, Online.AndereName, Online.AndereSatz, F.C("#B79CFF"), () => EwOeffne(Online.Andere));
         Decke(s, 620); }
     // Den Song aus dem Studio aufs Board

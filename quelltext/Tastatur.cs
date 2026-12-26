@@ -86,6 +86,8 @@ partial class Fenster {
     int pcAb = 60; static int PcMitte() { return Math.Max(0, (Ton.Von + Ton.Breit / 2) / 12 * 12); }
     // Die 16 Buchstaben dorthin legen, wo das Lied die meisten Töne hat
     void PcFuer(ICollection<int> toene) { int alt = pcAb; pcAb = PcMitte(); if (toene.Count > 0) pcAb = Enumerable.Range(1, 8).Select(o => o * 12).OrderBy(b => toene.Count(m => m < b || m > b + 15) + Math.Abs(b - 60) * .01).First(); if (pcAb != alt) tasten.InvalidateVisual(); }
+    // Handy und Tablet im Browser: Dort stehen keine Buchstaben auf den Tasten, bis jemand eine Computertaste drückt
+    static bool nurFinger = Environment.GetEnvironmentVariable("KLAVIER_FINGER") == "1"; void TastaturDa() { if (!nurFinger) return; nurFinger = false; if (!Geraet.Da) tasten.Buchstabe = PcBuchstabe; tasten.InvalidateVisual(); }
     static string[] pcNamen; string PcBuchstabe(int m) { int i = m - pcAb; if (i < 0 || i > 15) return null; if (pcNamen == null) pcNamen = stelle.Select(x => { uint c = MapVirtualKey(MapVirtualKey(x, 1), 2) & 0xFFFF; return c > 32 ? ((char)c).ToString().ToUpperInvariant() : "?"; }).ToArray(); return pcNamen[i]; }
 
     // ---------- Pedal, Programmtasten und „Alles aus“, aus dem MIDI-Faden ----------

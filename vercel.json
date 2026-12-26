@@ -22,7 +22,7 @@
     },
     {
       "source": "/studio",
-      "destination": "/spielen/#studio",
+      "destination": "/spielen/?sprache=de#studio",
       "permanent": false
     }
   ],

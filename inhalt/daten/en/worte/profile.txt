@@ -53,3 +53,5 @@ Spielstand löschen	Delete player
 Sterne, Lektionen, Kluntjes, Zimmer, Loops, Songs und aufgenommene Klänge kommen in den Papierkorb von Windows. Von dort lassen sie sich zurückholen, bis er geleert wird.	Stars, lessons, Kluntjes, rooms, loops, songs and recorded sounds go to the Windows Recycle Bin. They can be restored from there until it is emptied.
 „{0}“ liegt im Papierkorb von Windows.	“{0}” is in the Windows Recycle Bin.
 Das Löschen hat nicht geklappt. Es ist noch alles da.	Deleting didn’t work. Everything is still there.
+Jeder bekommt einen eigenen Spielstand	Everyone gets their own progress
+Ansicht	View

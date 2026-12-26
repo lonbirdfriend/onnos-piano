@@ -140,7 +140,7 @@ partial class Fenster {
     // Gewählt wird die Sprache mit einem Klick. Weil manches schon gezeichnet ist, macht das Programm sich dafür kurz zu und gleich wieder auf
     void AnfangSprache(string code) {
         if (code == Spr.Code || anfangSprache == code) return; anfangSprache = code; Stand.Setze("anfang:sprache", 1); var t = Ui.Fett(Spr.Roh(code == "en" ? "One moment, please." : "Einen Moment, bitte."), 30); t.HorizontalAlignment = HorizontalAlignment.Center; t.VerticalAlignment = VerticalAlignment.Center;
-        if (Program.Test || Erststart.An) return; Spr.Merke(code); anfangUhr.Stop(); StimmeAus(); anfang.Children.Clear(); anfang.Children.Add(t); Stand.Sichern(); neuStart = true; OnnoGleich(.25, Close); }
+        if (Program.Test || Erststart.An) return; Spr.Merke(code); anfangUhr.Stop(); StimmeAus(); anfang.Children.Clear(); anfang.Children.Add(t); Stand.Sichern(); neuStart = true; OnnoGleich(.25, () => Netz_.Neustart(this)); }
 
     // ---------- Aussehen ----------
     void AnfangLegen() {

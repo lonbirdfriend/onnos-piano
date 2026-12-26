@@ -8,6 +8,7 @@
   "bloecke": [
    {
     "h": "Reihenfolge",
+    "zahlen": true,
     "l": [
      "Keyboard ausschalten und das Kabel anschließen, erst am Keyboard, dann am Rechner.",
      "Keyboard einschalten.",
@@ -28,13 +29,14 @@
    {
     "h": "Man hört nichts, aber die Tasten leuchten",
     "p": [
-     "Dann stimmt das Kabel, und es fehlt nur der Ton. Er kommt aus dem Rechner: Lautstärke in Windows prüfen und dort auch, ob der richtige Lautsprecher oder Kopfhörer ausgewählt ist. Das Programm nimmt den, den Windows nimmt."
+     "Dann stimmt das Kabel, und es fehlt nur der Ton. Er kommt aus dem Rechner: Dort die Lautstärke prüfen, und ob der richtige Lautsprecher oder Kopfhörer ausgewählt ist. Onnos Klavier nimmt den, den dein Rechner nimmt."
     ]
    },
    {
     "h": "Welche Keyboards gehen",
     "p": [
-     "Jedes, das sich bei Windows als MIDI-Gerät meldet. Das Programm erkennt es von selbst. Wie viele Tasten es hat, weiß es oft gleich, sonst merkt es das beim Spielen. Stimmt die Zahl nicht, zählst du mit zwei Tastendrücken nach.",
+     "Jedes, das sich am Rechner als MIDI-Gerät meldet. Onnos Klavier erkennt es von selbst. Wie viele Tasten es hat, weiß es oft gleich, sonst merkt es das beim Spielen. Stimmt die Zahl nicht, zählst du mit zwei Tastendrücken nach.",
+     "Am Rechner klappt das in Chrome, Edge und Firefox. Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran. Auf dem Bildschirm spielen geht dort trotzdem.",
      "Mit jedem Modell getestet haben wir es nicht. Ausprobiert ist es bisher mit: {geraete}. Wenn eins nicht will, sag es uns im Programm unter „Problem melden“."
     ]
    },
@@ -133,7 +135,7 @@
     "h": "Konto und Spielstand",
     "p": [
      "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail, Google oder Apple) und deinen Spielstand, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
-     "Datenbank und Anmeldung laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Beides benutzen wir nicht.",
+     "Datenbank und Anmeldung laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Namen und Bild benutzen wir nicht.",
      "Bist du noch keine 16, frag bitte vorher deine Eltern."
     ]
    },
@@ -284,7 +286,7 @@
    },
    {
     "f": "Läuft das auf Mac, Tablet oder Handy?",
-    "a": "Im Browser ja, am besten am Rechner oder auf dem Tablet quer. Ein Keyboard am Kabel versteht der Browser in Chrome, Edge und Firefox. Wer lieber etwas installiert: Die feste Fassung läuft unter Windows {windows}."
+    "a": "Im Browser ja, am besten am Rechner oder auf dem Tablet quer. Ein Keyboard am Kabel verstehen am Rechner Chrome, Edge und Firefox. Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran, da spielst du auf dem Bildschirm. Wer lieber etwas installiert: Die feste Fassung läuft unter Windows {windows}."
    },
    {
     "f": "Ersetzt das den Klavierunterricht?",

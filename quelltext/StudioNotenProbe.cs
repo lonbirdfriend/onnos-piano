@@ -12,7 +12,11 @@ using System.Windows.Media;
 
 namespace Klavier {
 partial class Fenster {
+#if NETZ
+    static bool SetKeyboardState(byte[] b) { return true; } static bool GetKeyboardState(byte[] b) { return true; }
+#else
     [DllImport("user32.dll")] static extern bool SetKeyboardState(byte[] b); [DllImport("user32.dll")] static extern bool GetKeyboardState(byte[] b);
+#endif
     // Eine Taste wie vom Rechner: Sie geht dahin, wo der Tastaturfokus wirklich ist, und nirgendwohin, wenn keiner da ist. Strg und Umschalt gelten nur in diesem Faden
     string echtPanne = ""; void Echt(Key k, bool strg = false, bool um = false) {
         for (int i = 0; i < 25 && Keyboard.FocusedElement == null; i++) Warte(20); // ein anderes Fenster auf dem Rechner kann ihn gerade weggenommen haben. Fehlt er danach noch, liegt es am Programm

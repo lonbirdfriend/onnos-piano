@@ -8,8 +8,8 @@ Kurze Pause. In {0} Sekunden geht es weiter.	Short break. You can carry on in {0
 Kostenlos zum Lernen	Free for learning
 Hier ist alles kostenlos: {0} Lieder, {1} Lektionen, {2} Instrumente, Mitsingen, der Looper, das Studio mit {3} Paketen und Onno mit {4} Sachen in seinem Laden.	Everything here is free: {0} songs, {1} lessons, {2} instruments, singing along, the looper, the studio with {3} packs, and Onno with {4} things in his shop.
 Im Laden kostet alles Kluntjes, und die gibt es nur fürs Üben und Spielen, nie für Geld.	In the shop, everything costs Kluntjes, and those are only earned by practising and playing, never bought with money.
-Einen Kaffee ausgeben	Buy a coffee
-Wer mag, kann das Projekt mit einem Kaffee unterstützen. Das ist freiwillig und ändert im Programm nichts.	If you like, you can support the project with a coffee. It is voluntary and changes nothing in the program.
+Onno einen Tee ausgeben	Buy Onno a cup of tea
+Wer mag, kann das Projekt mit einem Tee unterstützen. Das ist freiwillig und ändert im Programm nichts.	If you like, you can support the project with a cup of tea. It is voluntary and changes nothing in the program.
 Kontakt und Sicherheit	Contact and security
 Fragen, Fehler oder eine Sicherheitslücke gefunden? Schreiben Sie uns:	Questions, a bug or a security problem? Write to us:
 Über das Programm	About the program
