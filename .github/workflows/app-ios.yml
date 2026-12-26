@@ -117,7 +117,7 @@ jobs:
           von, nach, g = sys.argv[1:]; n = 0
           for t in json.load(open(von + '/manifest.json')):
               for a in t.get('attachments', []):
-                  f = a['exportedFileName']; w = re.sub(r'_\d+_[0-9A-F-]{36}.*$', '', a.get('suggestedHumanReadableName', f)); n += 1; e = os.path.splitext(f)[1]
+                  f = a['exportedFileName']; w = re.sub(r'_\d+_[0-9A-F-]{36}.*$', '', a.get('suggestedHumanReadableName', f)); w = re.sub(r'[^\w.-]+', '_', w)[:60]; n += 1; e = os.path.splitext(f)[1]
                   if e in ('.png', '.heic', '.jpeg', '.jpg'): subprocess.call(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', '-Z', '1400', os.path.join(von, f), '--out', '%s/%s-%02d-%s.jpg' % (nach, g, n, w)], stdout=subprocess.DEVNULL)
                   elif e == '.txt': os.replace(os.path.join(von, f), '%s/%s-%02d-%s.txt' % (nach, g, n, w))
           P
