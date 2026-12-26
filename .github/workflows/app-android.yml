@@ -29,13 +29,19 @@ jobs:
           node-version: 22
       - name: Webfassung schon gebaut?
         id: web
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: fertig
           key: web-aot-${{ hashFiles('netz/**', 'webseite/**', 'quelltext/**', 'inhalt/**', 'klaenge-klein/**', 'global.json', 'api/**') }}
       - name: Webfassung bauen wie bei Vercel
         if: steps.web.outputs.cache-hit != 'true'
         run: bash netz/vercel.sh
+      - name: Webfassung merken # gleich hier, sonst fehlt sie, wenn später etwas scheitert
+        if: steps.web.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: fertig
+          key: ${{ steps.web.outputs.cache-primary-key }}
       - name: Für die App zusammenstellen
         run: python3 app/bau.py && du -sh app/web app/web/*
       - name: MIDI zerlegen, ohne Android

@@ -13,6 +13,7 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.res.Configuration;
 import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
 import android.media.AudioAttributes;
 import android.media.AudioFocusRequest;
 import android.media.AudioManager;
@@ -248,6 +249,6 @@ public final class Haupt extends Activity {
     private void hinweis(String text, String knopf, Runnable tu) {
         rahmen.removeAllViews(); getWindow().setBackgroundDrawableResource(R.color.nacht); float d = getResources().getDisplayMetrics().density; LinearLayout l = new LinearLayout(this); l.setOrientation(LinearLayout.VERTICAL); l.setGravity(Gravity.CENTER); l.setPadding((int) (32 * d), (int) (24 * d), (int) (32 * d), (int) (24 * d));
         TextView t = new TextView(this); t.setText(text); t.setTextSize(20); t.setTextColor(getColor(R.color.hell)); t.setGravity(Gravity.CENTER); t.setMaxWidth((int) (480 * d)); l.addView(t, new LinearLayout.LayoutParams(-2, -2));
-        Button b = new Button(this); b.setText(knopf); b.setAllCaps(false); b.setTextSize(18); b.setTextColor(getColor(R.color.tinte)); b.setBackgroundTintList(getColorStateList(R.color.abendrot)); b.setMinHeight((int) (52 * d)); b.setPadding((int) (28 * d), 0, (int) (28 * d), 0); b.setOnClickListener(v -> tu.run()); LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-2, ViewGroup.LayoutParams.WRAP_CONTENT); p.topMargin = (int) (24 * d); l.addView(b, p); rahmen.addView(l, new FrameLayout.LayoutParams(-1, -1));
+        Button b = new Button(this); b.setText(knopf); b.setAllCaps(false); b.setTextSize(18); b.setTextColor(getColor(R.color.tinte)); GradientDrawable g = new GradientDrawable(); g.setColor(getColor(R.color.abendrot)); g.setCornerRadius(99 * d); b.setBackground(g); b.setStateListAnimator(null); b.setMinHeight((int) (52 * d)); b.setPadding((int) (28 * d), 0, (int) (28 * d), 0); b.setOnClickListener(v -> tu.run()); LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-2, ViewGroup.LayoutParams.WRAP_CONTENT); p.topMargin = (int) (24 * d); l.addView(b, p); rahmen.addView(l, new FrameLayout.LayoutParams(-1, -1));
     }
 }

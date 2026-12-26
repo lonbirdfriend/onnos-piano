@@ -6,6 +6,7 @@ Android- und iOS-App sind dünne eigene Hüllen (Java, Swift) um dieselbe Webfas
 |---|---|
 | `app/werte.json` | Kennung, Name, Fassung, Adressen. Die einzige Stelle dafür |
 | `app/bau.py` | sammelt `fertig/` (aus `netz/bau.py`) zu `app/web/` zusammen, setzt die Werte in beide Hüllen ein |
+| `app/rechtstexte.json` | Datenschutz und Lizenzen, wie sie in der App stehen (deutsch, englisch) |
 | `app/android/` | Gradle-Projekt, Paket `de.onnosklavier.app` |
 | `app/ios/` | Xcode-Projekt, dieselbe Kennung |
 | `netz/spielen/huelle.js` | die Webseite der Brücke. Außerhalb der App tut sie nichts |
@@ -48,6 +49,14 @@ Hülle an Seite: `window.onnoAntwort(nr, gut, wert)` und `window.onnoEreignis(wa
 | `midi.daten` | `[port, zeit in ms (performance.now-Maß, 0 = jetzt), [bytes]]` |
 | `zurueck` | Zurück-Geste bei Android. Die Seite schließt, was offen ist, oder antwortet mit `beenden` |
 | `ruhe`, `weiter` | App geht in den Hintergrund oder kommt zurück |
+| `rueckkehr` | volle Adresse `onnosklavier://konto/zurueck?…`, wenn niemand mehr auf die Antwort von `anmelden` wartet: Verweis aus der Anmelde-Mail, oder Android hatte die App hinter dem Browser beendet. Erst nach `fertig` schicken |
+
+Dazu verabredet:
+
+* `teil` zählt ab 1. Die Seite schickt 384 KB Rohdaten je Teil, das sind genau 512 KB Base64. Eine leere Datei ist ein Teil mit leeren `daten`.
+* `wert` darf Wert oder JSON-Text sein. Auf `info` wartet die Seite höchstens 4 Sekunden, dann startet sie ohne. Auf Dialoge (`speichern`, `teilen`, `anmelden`) wartet sie ohne Frist.
+* Die Hülle zeigt `alert` und `confirm`, öffnet die Dateiauswahl bei `<input type="file">` und reicht die Mikrofon-Erlaubnis nur an die eigene Herkunft weiter.
+* Kommen die `midi.ports` nicht binnen 1,5 Sekunden, geht es ohne Keyboard los. Es darf jederzeit später kommen.
 
 ## Was in der App anders ist als im Browser
 
@@ -55,4 +64,19 @@ Hülle an Seite: `window.onnoAntwort(nr, gut, wert)` und `window.onnoEreignis(wa
 * Anmelden über das Browserfenster des Systems. Google sperrt eingebettete Ansichten.
 * Kein Service Worker, kein „Zurück zur Webseite“, kein Knopf für Vollbild.
 * `navigator.requestMIDIAccess` wird durch die Brücke ersetzt, gleiche Schnittstelle. `netz/klang/midi.js` merkt davon nichts.
+* Drucken gibt es nicht, `window.print` fehlt dort. Noten werden ein PDF und gehen über `speichern`.
+* Langes Halten (550 ms, unter 10 Punkten Bewegung) gilt als rechte Maustaste, sonst käme man am Finger nicht an die Menüs.
+* Datenschutz, Regeln, Impressum und Lizenzen liegen in der App und öffnen sich als Tafel, nicht als neue Seite.
+* iOS: Google steht nur da, wenn auch Apple eingerichtet ist. Sonst gibt es dort kein Konto, das Board lässt sich trotzdem ansehen, melden und ausblenden.
+* Aus `onnosklavier:` nimmt die Seite nur `onnosklavier://konto/zurueck…` an, und nur mit dem Zustand, den sie selbst vergeben hat.
 * Dateien speichern, Teilen und fremde Adressen laufen über die Hülle.
+
+## Bauen und prüfen
+
+```
+python netz/bau.py                       # fertig/
+python app/bau.py                        # fertig/ nach app/web/, wahlweise --von <ordner> --nach <ordner>
+node webseite/werkzeug/knips.mjs netz/probe/huelle.mjs app/web   # nachgebaute Hülle, braucht PostgreSQL
+```
+
+`app/bau.py` schreibt `app/web/huelle.json` (Werte und Kontaktadresse) und bricht ab, wenn in `app/web/` ein Spendenlink, ein geheimer Schlüssel, eine fremde Quelle, ein Verweis auf Windows oder andere Stores oder auf das Projekt bei GitHub steht. Der öffentliche Schlüssel `sb_publishable_…` ist erlaubt. Konto und Board kommen aus `KONTO_ADRESSE`, `KONTO_SCHLUESSEL` und `KONTO_WEGE` beim Bau von `fertig/`.

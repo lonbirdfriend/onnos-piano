@@ -35,8 +35,8 @@ final class Auslieferung {
         try { ein = dateien.open(weg.endsWith(".gz") ? weg + "_" : weg, AssetManager.ACCESS_STREAMING); n = ein.available(); } catch (IOException e) { return nichts(404, "Not Found"); } // available nennt bei Dateien aus der APK die ganze Länge, auch bei gepackten
         String mime = mime(weg), zeichen = mime.startsWith("text/") || mime.endsWith("json") || mime.endsWith("xml") ? "utf-8" : null; Map<String, String> kopf = kopf();
         kopf.put("Accept-Ranges", "bytes"); long[] teil = teil(frage.getRequestHeaders(), n);
-        if (teil == null) { kopf.put("Content-Length", String.valueOf(n)); return new WebResourceResponse(mime, zeichen, 200, "OK", kopf, ein); }
-        kopf.put("Content-Range", "bytes " + teil[0] + "-" + teil[1] + "/" + n); kopf.put("Content-Length", String.valueOf(teil[1] - teil[0] + 1));
+        if (teil == null) return new WebResourceResponse(mime, zeichen, 200, "OK", kopf, ein); // Content-Length schreibt WebView selbst nach available(). Ein zweites Mal gesetzt, stünde da „5, 5“
+        kopf.put("Content-Range", "bytes " + teil[0] + "-" + teil[1] + "/" + n);
         return new WebResourceResponse(mime, zeichen, 206, "Partial Content", kopf, new Ausschnitt(ein, teil[0], teil[1], n));
     }
 
@@ -56,7 +56,7 @@ final class Auslieferung {
 
     private static Map<String, String> kopf() {
         Map<String, String> k = new HashMap<>(); k.put("Content-Security-Policy", BuildConfig.REGELN); k.put("X-Content-Type-Options", "nosniff"); k.put("Referrer-Policy", "no-referrer");
-        k.put("Permissions-Policy", "microphone=(self), midi=(self), fullscreen=(self), camera=(), geolocation=(), payment=()"); k.put("Cache-Control", "no-cache"); return k; // nach einem Update nie alte Teile
+        k.put("Permissions-Policy", "microphone=(self), midi=(self), fullscreen=(self), camera=(), geolocation=()"); k.put("Cache-Control", "no-cache"); return k; // nach einem Update nie alte Teile
     }
     static WebResourceResponse nichts(int nr, String grund) { return new WebResourceResponse("text/plain", "utf-8", nr, grund, kopf(), new ByteArrayInputStream(new byte[0])); }
 
