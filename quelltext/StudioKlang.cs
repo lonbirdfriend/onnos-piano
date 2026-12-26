@@ -82,7 +82,7 @@ static class EigeneKlaenge {
         var i = Schnipsel(name); if (i.Fehlt) return null;
         int[] weiss = { 60, 62, 64, 65, 67, 69, 71, 72 }; return new Muster { Id = Muster.NeueId(), Name = name + " zerschnippelt", Art = "klang", Mit = i, Lang = 4, Noten = new[] { 0, 2, 1, 0, 4, 5, 3, 7 }.Select((s, n) => new LNote { T = n * .5, D = .5, M = weiss[s], V = 100 }).ToList() }; }
     public static Action<string> Korb = Papierkorb.Weg; // der Selbsttest nimmt einen eigenen
-    public static void Wegwerfen(string name) { fertig.Remove(name); fertig.Remove(name + schnipselWort); Korb(Datei(name)); KlangAblage.Wegwerfen(name); }
+    public static void Wegwerfen(string name) { fertig.Remove(name); fertig.Remove(name + schnipselWort); Ablage.Versuche(() => Korb(Datei(name))); KlangAblage.Wegwerfen(name); }
 }
 
 #if !NETZ // im Browser: netz/bruecke/Klang.cs

@@ -266,6 +266,6 @@ static class KlangAblage {
             fertig.Schreibe(frisch); if (neu) { EigeneKlaenge.Wegwerfen(name); roh.Schreibe(Original(name)); } else if (!Gilt(name)) { Wegwerfen(name); File.Copy(f, Original(name)); }
             Notiere(name, r, frisch, f); /* beide Fassungen: Klappt das Tauschen nicht, gehört das Original immer noch dazu */ Ablage.Versuche(() => File.Copy(frisch, f, true)); File.SetLastWriteTime(f, DateTime.Now); return name;
         } finally { try { File.Delete(frisch); } catch (IOException) { } catch (UnauthorizedAccessException) { } } }
-    public static void Wegwerfen(string name) { foreach (var f in new[] { Original(name), Zettel(name) }) if (File.Exists(f)) EigeneKlaenge.Korb(f); }
+    public static void Wegwerfen(string name) { foreach (var f in new[] { Original(name), Zettel(name) }) if (File.Exists(f)) { var weg = f; Ablage.Versuche(() => EigeneKlaenge.Korb(weg)); } }
 }
 }

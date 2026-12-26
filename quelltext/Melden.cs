@@ -41,7 +41,7 @@ static class Melden {
     // ---------- Bild ----------
     // Nur das eigene Fenster, nie der Bildschirm: Was sonst offen ist, geht niemanden etwas an. Vor dem Öffnen der Meldeseite aufrufen, auf dem Faden der Oberfläche
     public static BitmapSource Foto(FrameworkElement e) {
-        double b = e.ActualWidth, h = e.ActualHeight; if (b < 1 || h < 1) return null; double f = Math.Min(1, 1600 / Math.Max(b, h)); var v = new DrawingVisual(); using (var d = v.RenderOpen()) { d.DrawRectangle(new SolidColorBrush(Color.FromRgb(11, 20, 32)), null, new Rect(0, 0, b * f, h * f)); d.DrawRectangle(new VisualBrush(e) { Stretch = Stretch.Fill }, null, new Rect(0, 0, b * f, h * f)); }
+        double b = e.ActualWidth, h = e.ActualHeight; if (b < 1 || h < 1) return null; double f = Math.Min(1, 1600 / Math.Max(b, h)); var v = new DrawingVisual(); using (var d = v.RenderOpen()) { d.DrawRectangle(new SolidColorBrush(Color.FromRgb(11, 20, 32)), null, new Rect(0, 0, b * f, h * f)); d.DrawRectangle(new VisualBrush(e) { Stretch = Stretch.Fill, ViewboxUnits = BrushMappingMode.Absolute, Viewbox = new Rect(0, 0, b, h) }, null, new Rect(0, 0, b * f, h * f)); }
         var r = new RenderTargetBitmap((int)Math.Ceiling(b * f), (int)Math.Ceiling(h * f), 96, 96, PixelFormats.Pbgra32); r.Render(v); r.Freeze(); return r; }
     // Ein Bild aus der Zwischenablage oder einer Datei auf dieselbe Größe bringen
     public static BitmapSource Passend(BitmapSource b) { double f = Math.Min(1, 1600.0 / Math.Max(b.PixelWidth, b.PixelHeight)); BitmapSource r = f < 1 ? new TransformedBitmap(b, new ScaleTransform(f, f)) : b; r = new FormatConvertedBitmap(r, PixelFormats.Bgr24, null, 0); r.Freeze(); return r; }
