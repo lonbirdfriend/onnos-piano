@@ -7,8 +7,9 @@
 # Mit _en am Ende (kontakt_en, anschrift_en …) gilt eine Angabe nur auf Englisch
 kaffee=https://buymeacoffee.com/federbox
 projekt=https://github.com/lonbirdfriend/onnos-piano
-kontakt=
-anbieter=
-anschrift=
-webseite=
+kontakt=leon.janssen.leer@gmail.com
+anbieter=Leon Janssen
+anschrift=Rheinstraße 123, 65185 Wiesbaden, Deutschland
+anschrift_en=Rheinstraße 123, 65185 Wiesbaden, Germany
+webseite=https://onnos-piano.vercel.app
 quellen=

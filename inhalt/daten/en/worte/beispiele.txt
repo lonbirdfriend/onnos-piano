@@ -110,7 +110,7 @@ Kapelle	Band
 Ju	Yoo
 Insel	Island
 Hey und Zack	Hey and zap
-Heldin	Heroine
+Heldin	Hero theme
 Held	Hero
 Glitzerkanone	Glitter cannon
 Glas und Harfe	Glass and harp
@@ -163,9 +163,9 @@ Planke quietscht	Squeaky plank
 Onno übt Trompete	Onno on trumpet
 Nur mal kurz	Just quickly
 Geigen noch höher	Violins, higher
-Heldin als Spieluhr	Music box heroine
-Heldin im Cello	Cello heroine
-Heldin mit allen	Heroine with all
+Heldin als Spieluhr	Hero theme, music box
+Heldin im Cello	Hero theme, cello
+Heldin mit allen	Hero theme, everyone
 Nichts gemacht, müde	Did nothing, tired
 Nur drei Töne	Three notes
 Ohrwurm am Klavier	Earworm on piano

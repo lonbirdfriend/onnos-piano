@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /w/
 
-Sitemap: https://www.example.org/sitemap.xml
+Sitemap: https://onnos-piano.vercel.app/sitemap.xml

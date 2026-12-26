@@ -52,7 +52,7 @@ public static class VisualTreeHelper {
     internal static HitTestResult Such(Visual v, Point p, HitTestFilterCallback nur) { // p in den Maßen von v
         if (!v.Zeigt) return null; if (v.Fach != null && !v.Fach.Value.Contains(p)) return null; if (v.Schnitt != null && !v.Schnitt.Enthaelt(p)) return null; var f = nur == null ? HitTestFilterBehavior.Continue : nur(v); if (f == HitTestFilterBehavior.ContinueSkipSelfAndChildren) return null;
         if (f != HitTestFilterBehavior.ContinueSkipChildren) for (int i = v.KinderZahl - 1; i >= 0; i--) { var k = v.Kind(i); var m = k.InsEltern(); if (!m.HasInverse) continue; m.Invert(); var r = Such(k, m.Transform(p), nur); if (r != null) return r; }
-        if (f == HitTestFilterBehavior.ContinueSkipSelf) return null; var e = v.Triff(p); return e != null && ImUmfang(v, p) ? e : null; }
+        if (f == HitTestFilterBehavior.ContinueSkipSelf) return null; var e = v.Triff(p); return e != null && (v is System.Windows.Controls.ScrollViewer || ImUmfang(v, p)) ? e : null; }
     // WPF fragt HitTestCore nur, wenn der Punkt im Umfang des Elements samt Kindern liegt. Ohne das finge ein Element, das immer Ja sagt, Klicks auf der ganzen Seite ab
     static bool ImUmfang(Visual v, Point p) { if (!v.Zeigt || v.Fach != null && !v.Fach.Value.Contains(p) || v.Schnitt != null && !v.Schnitt.Enthaelt(p)) return false; if (v.Bild != null && v.Bild.Grenzen.Contains(p)) return true; for (int i = v.KinderZahl - 1; i >= 0; i--) { var k = v.Kind(i); var m = k.InsEltern(); if (!m.HasInverse) continue; m.Invert(); if (ImUmfang(k, m.Transform(p))) return true; } return false; }
     // Mit einer Form statt eines Punkts: Es genügt dem Programm, die Umrisse über ihre Rechtecke und Stichpunkte zu prüfen

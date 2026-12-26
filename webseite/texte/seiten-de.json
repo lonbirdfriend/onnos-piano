@@ -65,8 +65,7 @@
    {
     "h": "Kontakt",
     "adresse": [
-     "E-Mail: {?impressum.email|E-Mail-Adresse}",
-     "{?impressum.zweiter_weg|zweiter schneller Weg, zum Beispiel Telefon oder Kontaktformular}"
+     "E-Mail: {?impressum.email|E-Mail-Adresse}"
     ]
    },
    {
@@ -102,7 +101,7 @@
     "h": "Beim Besuch dieser Seite",
     "p": [
      "Wer eine Webseite aufruft, schickt dem Server immer ein paar Angaben mit: IP-Adresse, Zeitpunkt, aufgerufene Adresse, Browser. Ohne die IP-Adresse wüsste der Server nicht, wohin mit der Seite.",
-     "Die Seite liegt bei {?hoster|Name und Anschrift des Hosters}. Dort stehen diese Angaben für {?log_tage|Zahl} Tage im Serverprotokoll und werden dann gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, das Interesse an einem sicheren und funktionierenden Betrieb. Mit dem Hoster besteht ein Vertrag nach Art. 28 DSGVO. {?avv|Vertrag abschließen und diesen Satz bestätigen}"
+     "Die Seite liegt bei {?hoster|Name und Anschrift des Hosters}. Wir selbst können die Protokolle dort nur etwa eine Stunde lang einsehen. Was Vercel darüber hinaus aufhebt, steht in den [Datenschutzhinweisen von Vercel](https://vercel.com/legal/privacy-policy). Dabei können Angaben in die USA gelangen. Vercel nimmt nach eigener Angabe am Datenschutzrahmen zwischen der EU und den USA teil. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, das Interesse an einem sicheren und funktionierenden Betrieb."
     ]
    },
    {
@@ -115,13 +114,13 @@
     "h": "Das Windows-Programm",
     "p": [
      "Lernstand, Aufnahmen und Einstellungen liegen auf deinem Rechner. Es gibt keine Nutzungsstatistik. Nur wer sich anmeldet, legt den Lernstand zusätzlich online ab.",
-     "Das Programm funktioniert ohne Internet. Nur die Update-Suche fragt online nach, und die lässt sich abschalten. Dabei erfährt GitHub (GitHub Inc., USA) deine IP-Adresse. {?update_weg|Update-Adresse und Rechtsgrundlage der Übermittlung prüfen}"
+     "Das Programm funktioniert ohne Internet. Nur die Update-Suche fragt online nach, und die lässt sich abschalten. Dabei erfährt GitHub (GitHub Inc., USA) deine IP-Adresse. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, das Interesse daran, dass Fehler schnell behoben sind."
     ]
    },
    {
     "h": "Download",
     "p": [
-     "Beim Laden der Datei fallen dieselben Angaben an wie beim Besuch der Seite. {?download_hoster|Falls die Datei woanders liegt: Anbieter nennen}"
+     "Die Datei liegt bei GitHub (GitHub Inc., USA). Beim Laden erfährt GitHub dieselben Angaben, die sonst der Server dieser Seite bekommt."
     ]
    },
    {
@@ -168,6 +167,7 @@
    },
    {
     "h": "Unsere Seiten bei Facebook und Instagram",
+    "wenn": "meta",
     "p": [
      "Für Besuche dort sind wir gemeinsam mit Meta Platforms Ireland Ltd. verantwortlich. Meta zeigt uns nur zusammengefasste Zahlen. {?meta|Adressen der Seiten und Verweis auf die Vereinbarung mit Meta einsetzen}"
     ]

@@ -65,8 +65,7 @@
    {
     "h": "Contact",
     "adresse": [
-     "Email: {?impressum.email|email address}",
-     "{?impressum.zweiter_weg|a second quick way to get in touch, such as a phone number or form}"
+     "Email: {?impressum.email|email address}"
     ]
    },
    {
@@ -102,7 +101,7 @@
     "h": "When you visit this site",
     "p": [
      "Opening any web page sends the server a few details: IP address, time, page requested, browser. Without the IP address the server would not know where to send the page.",
-     "The site is hosted by {?hoster|name and address of the host}. These details stay in the server log for {?log_tage|number} days and are then deleted. The legal basis is Art. 6 (1) (f) GDPR, our interest in running a safe and working site. We have a contract with the host under Art. 28 GDPR. {?avv|Sign the contract, then confirm this sentence}"
+     "The site is hosted by {?hoster|name and address of the host}. We ourselves can only look at the logs there for about an hour. What Vercel keeps beyond that is set out in [Vercel’s privacy notice](https://vercel.com/legal/privacy-policy). Details may reach the USA in the process. Vercel says it takes part in the EU-U.S. Data Privacy Framework. The legal basis is Art. 6 (1) (f) GDPR, our interest in running a safe and working site."
     ]
    },
    {
@@ -115,13 +114,13 @@
     "h": "The Windows program",
     "p": [
      "Progress, recordings and settings are kept on your computer. There is no usage tracking. Only if you sign in is your progress kept online as well.",
-     "The program works without the internet. Only the update check goes online, and you can switch that off. When it does, GitHub (GitHub Inc., USA) sees your IP address. {?update_weg|Check the update address and the legal basis for the transfer}"
+     "The program works without the internet. Only the update check goes online, and you can switch that off. When it does, GitHub (GitHub Inc., USA) sees your IP address. The legal basis is Art. 6 (1) (f) GDPR, our interest in getting faults fixed quickly."
     ]
    },
    {
     "h": "Download",
     "p": [
-     "Downloading the file involves the same details as visiting the site. {?download_hoster|If the file is hosted elsewhere, name the provider}"
+     "The file is hosted by GitHub (GitHub Inc., USA). When you download it, GitHub sees the same details this site’s server would otherwise get."
     ]
    },
    {
@@ -168,6 +167,7 @@
    },
    {
     "h": "Our pages on Facebook and Instagram",
+    "wenn": "meta",
     "p": [
      "For visits there, we share responsibility with Meta Platforms Ireland Ltd. Meta only shows us summarised figures. {?meta|Add the page addresses and a link to the agreement with Meta}"
     ]

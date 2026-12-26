@@ -1,6 +1,6 @@
 {
  "_hinweis": "Alles Veränderliche der Webseite. Nach jeder Änderung: python bauen.py. Leere Adressen lassen den Verweis einfach weg.",
- "domain": "https://www.example.org",
+ "domain": "https://onnos-piano.vercel.app",
  "spielen": "spielen/?sprache=de",
  "spielen_en": "spielen/?sprache=en",
  "_repo": "Adresse des Quelltextes bei GitHub, z. B. https://github.com/name/onnos-klavier. Ist download_adresse leer, zeigt der Windows-Knopf auf die neueste Fassung dort",
@@ -19,25 +19,22 @@
   "Roland A-500S"
  ],
  "impressum": {
-  "name": "",
-  "strasse": "",
-  "ort": "",
+  "name": "Leon Janssen",
+  "strasse": "Rheinstraße 123",
+  "ort": "65185 Wiesbaden",
   "land": "Deutschland",
   "land_en": "Germany",
-  "email": "",
-  "zweiter_weg": "",
+  "email": "leon.janssen.leer@gmail.com",
   "ustid": ""
  },
- "hoster": "",
- "log_tage": "",
- "avv": "",
- "konto_anbieter": "",
+ "hoster": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA",
+ "konto_anbieter": "Supabase (Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapur 049513), auf Servern in Frankfurt am Main",
+ "konto_anbieter_en": "Supabase (Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513), on servers in Frankfurt, Germany",
  "_zaehlung": "Name des Besucherzählers. Leer = der Abschnitt im Datenschutz entfällt",
  "zaehlung": "",
- "update_weg": "",
- "download_hoster": "",
  "meta": "",
- "aufsicht": "",
+ "aufsicht": "der Hessische Beauftragte für Datenschutz und Informationsfreiheit in Wiesbaden",
+ "aufsicht_en": "the Hessian Commissioner for Data Protection and Freedom of Information in Wiesbaden",
  "stand": "Dezember 2026",
  "stand_en": "December 2026"
 }

@@ -113,7 +113,7 @@ def main():
     schreibe('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join('<url><loc>%s</loc><xhtml:link rel="alternate" hreflang="de" href="%s"/><xhtml:link rel="alternate" hreflang="en" href="%s"/><xhtml:link rel="alternate" hreflang="x-default" href="%s"/></url>\n' % (dom + h, dom + d, dom + e, dom + e) for d, e in orte for h in (d, e)) + '</urlset>\n')
     # Schlüssel für IndexNow: nicht geheim, er liegt absichtlich öffentlich. Einmal erzeugt, bleibt er
     alt = [f for f in os.listdir(HIER) if re.match(r'^[0-9a-f]{32}\.txt$', f)]; s_ = alt[0][:-4] if alt else secrets.token_hex(16); schreibe(s_ + '.txt', s_)
-    luecken = [x for x in ('repo', 'hoster', 'log_tage', 'avv', 'konto_anbieter', 'aufsicht', 'kaffee_adresse') if not w[x]] + ['impressum.' + x for x in ('name', 'strasse', 'ort', 'email', 'zweiter_weg') if not w['impressum'][x]] + (['domain'] if 'example.org' in w['domain'] else []) + ([] if laden else ['download_adresse (oder repo, bis dahin fehlt der Windows-Knopf)'])
+    luecken = [x for x in ('repo', 'hoster', 'konto_anbieter', 'aufsicht', 'kaffee_adresse') if not w[x]] + ['impressum.' + x for x in ('name', 'strasse', 'ort', 'email') if not w['impressum'][x]] + (['domain'] if 'example.org' in w['domain'] else []) + ([] if laden else ['download_adresse (oder repo, bis dahin fehlt der Windows-Knopf)'])
     print('%d Dateien gebaut nach %s' % (len(geschrieben), ziel)); print('Noch leer in werte.json: ' + ', '.join(luecken) if luecken else 'Alle Werte gefüllt')
 if __name__ == '__main__':
     try: sys.stdout.reconfigure(encoding='utf-8')

@@ -56,7 +56,12 @@ class Wav {
 static class EigeneKlaenge {
     public const string Gruppe = "Meine Klänge"; public const int Nachklang = 4500, Kurz = -10000; const string schnipselWort = " (Schnipsel)"; // auf den Tasten klingt eine Aufnahme immer zu Ende, im Song hört sie mit dem Baustein auf
     static string ordner; public static string Ordner { get { return ordner ?? Profile.Eigen("Eigene Klänge"); } set { ordner = value; fertig.Clear(); } }
+#if NETZ
+    // Im Browser gibt es nur ein Programm und keine Prozessnummern. Was vom letzten Mal übrig ist, kann weg
+    static string werk; public static string Werk { get { if (werk != null) return werk; var w = Path.Combine(Path.GetTempPath(), Person.Ordner + "-klaenge", "werk"); try { if (Directory.Exists(w)) Directory.Delete(w, true); } catch (IOException) { } catch (UnauthorizedAccessException) { } Directory.CreateDirectory(w); return werk = w; } }
+#else
     static string werk; public static string Werk { get { if (werk != null) return werk; var oben = Path.Combine(Path.GetTempPath(), Person.Ordner + "-klaenge"); try { if (Directory.Exists(oben)) foreach (var d in Directory.GetDirectories(oben)) try { int id; if (int.TryParse(Path.GetFileName(d), out id) && !System.Diagnostics.Process.GetProcesses().Any(p => p.Id == id)) Directory.Delete(d, true); } catch (IOException) { } catch (UnauthorizedAccessException) { } } catch (IOException) { } werk = Path.Combine(oben, System.Diagnostics.Process.GetCurrentProcess().Id.ToString()); Directory.CreateDirectory(werk); return werk; } }
+#endif
     public static void Aufraeumen() { if (werk != null) try { Directory.Delete(werk, true); } catch (IOException) { } catch (UnauthorizedAccessException) { } }
     class Fertiges { public Instrument Mit; public double Sek; public DateTime Stand; public float[] Bild; } static readonly Dictionary<string, Fertiges> fertig = new Dictionary<string, Fertiges>(); static int nr;
     public static List<string> Namen { get { try { return Directory.Exists(Ordner) ? Directory.GetFiles(Ordner, "*.*").Where(Klangdatei.Kennt).OrderByDescending(File.GetLastWriteTime).Select(Path.GetFileNameWithoutExtension).ToList() : new List<string>(); } catch (IOException) { return new List<string>(); } } }
