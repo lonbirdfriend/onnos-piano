@@ -30,3 +30,19 @@ einstellungen.json
 *.pem
 *.snk
 *-update.xml
+
+# Apps
+/app/web/
+/app/**/build/
+.gradle/
+local.properties
+DerivedData/
+xcuserdata/
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.apk
+*.aab
+*.ipa

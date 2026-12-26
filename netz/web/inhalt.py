@@ -1,6 +1,6 @@
 # Packt die Inhalte für die Webfassung: inhalt.gz (alles, was beim Start da sein muss) und fern/ (Klangschnipsel, die einzeln nachkommen)
 #   python inhalt.py <ziel> [entpackt]      entpackt: legt stattdessen einen Ordner an, wie ihn der Prüfstand braucht
-import gzip, os, shutil, struct, sys
+import gzip, os, re, shutil, struct, sys
 W = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); I = os.path.join(W, 'inhalt'); ziel = sys.argv[1]; offen = 'entpackt' in sys.argv[2:]
 KLEIN = os.path.join(W, 'klaenge-klein'); fern, hier = [], []
 def packe(b):
@@ -30,8 +30,8 @@ if offen:
     for p, f in hier: z = os.path.join(ziel, *p.split('/')); os.makedirs(os.path.dirname(z), exist_ok=True); shutil.copyfile(f, z)
     open(os.path.join(ziel, 'fern.txt'), 'wb').write(text)
 else:
-    aus = [struct.pack('<i', len(hier) + 1)]
-    for p, b in [('fern.txt', text)] + [(p, open(f, 'rb').read()) for p, f in hier]: n = p.encode(); aus += [struct.pack('<ii', len(n), len(b)), n, b]
+    aus = [struct.pack('<i', len(hier) + 1)]; lies = lambda p, f: re.sub(rb'(?m)^projekt=.*$', b'projekt=', open(f, 'rb').read()) if p == 'daten/kauf.txt' and 'ohneprojekt' in sys.argv[2:] else open(f, 'rb').read() # siehe netz/bau.py
+    for p, b in [('fern.txt', text)] + [(p, lies(p, f)) for p, f in hier]: n = p.encode(); aus += [struct.pack('<ii', len(n), len(b)), n, b]
     roh = b''.join(aus); open(os.path.join(ziel, 'inhalt.gz'), 'wb').write(packe(roh)); print('inhalt.gz %.1f MB, entpackt %.1f MB' % (os.path.getsize(os.path.join(ziel, 'inhalt.gz')) / 1e6, len(roh) / 1e6))
 if not offen:
     for n, g in quelle.items(): z = os.path.join(ziel, 'fern', *n.split('/')); os.makedirs(os.path.dirname(z), exist_ok=True); shutil.copyfile(g, z)

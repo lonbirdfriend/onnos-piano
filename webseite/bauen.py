@@ -37,12 +37,13 @@ SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.ht
 QUELLEN = {'start': ('klang', 'start'), 'buehne': ('vogel', 'zeichner', 'planet', 'buehne')}  # werden in dieser Reihenfolge zu skript/start.js und skript/buehne.js
 PFAD = {'start': "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');\n", 'buehne': "self.ONNO=self.ONNO||{};ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"}
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('--ziel', default=HIER); a.add_argument('--probe', help='werte.json mit dieser JSON-Datei ergänzen'); arg = a.parse_args(); ziel = os.path.abspath(arg.ziel)
+    a = argparse.ArgumentParser(); a.add_argument('--ziel', default=HIER); a.add_argument('--probe', help='werte.json mit dieser JSON-Datei ergänzen'); a.add_argument('--ohne', default='', help='repo oder laden: dieser Verweis führt noch ins Leere und bleibt weg'); arg = a.parse_args(); ziel = os.path.abspath(arg.ziel)
     w = daten('werte.json')
     if arg.probe:
         with open(arg.probe, encoding='utf8') as f: w.update(json.load(f))
-    dom = w['domain'].rstrip('/') + '/'; geschrieben = []
-    laden = w['download_adresse'] or (w['repo'].rstrip('/') + '/releases/latest/download/' + w['download_datei'] if w['repo'] else '')
+    ohne = arg.ohne.split(','); dom = w['domain'].rstrip('/') + '/'; geschrieben = []
+    laden = '' if 'laden' in ohne else w['download_adresse'] or (w['repo'].rstrip('/') + '/releases/latest/download/' + w['download_datei'] if w['repo'] else '')
+    if 'repo' in ohne: w['repo'] = ''
     def schreibe(pfad, text):
         p = os.path.join(ziel, *pfad.split('/')); os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, 'w', encoding='utf-8', newline='\n') as f: f.write(text)

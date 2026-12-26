@@ -1,0 +1,61 @@
+# Baut den Windows-Installer zum Ausprobieren, von Hand gestartet. Er liegt danach als Anhang am Lauf, veröffentlicht wird nichts.
+# Für eine richtige Fassung mit Release und Aktualisierung aus dem Programm heraus ist veroeffentlichen.yml da.
+name: Installer
+on:
+  workflow_dispatch:
+    inputs:
+      fassung:
+        description: Fassung, zum Beispiel 1.1
+        default: '1.1'
+permissions:
+  contents: read
+concurrency:
+  group: installer
+  cancel-in-progress: true
+jobs:
+  installer:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    env:
+      FASSUNG: ${{ inputs.fassung }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Übersetzen und packen
+        shell: powershell
+        run: |
+          if ($env:FASSUNG -notmatch '^\d+(\.\d+){1,2}$') { throw 'Die Fassung sieht so aus: 1.1' }
+          ./werkzeug/bauen.ps1 -Fassung $env:FASSUNG; ./werkzeug/packen.ps1 -Fassung $env:FASSUNG -Quelle $env:GITHUB_REPOSITORY
+      - name: Startet das Programm?
+        shell: powershell
+        run: |
+          $p = Start-Process -FilePath ausgabe\programm\Klavier.exe -ArgumentList '--startprobe' -PassThru -RedirectStandardError startprobe-fehler.txt
+          $null = $p.Handle
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); throw 'Startprobe hängt' }
+          Get-Content startprobe-fehler.txt
+          if ($p.ExitCode -ne 0) { throw "Startprobe fehlgeschlagen: $($p.ExitCode)" }
+      - name: Installer bauen
+        shell: powershell
+        run: ./werkzeug/installer.ps1 -Kompression lzma2/max
+      - name: Installieren, starten, entfernen
+        shell: powershell
+        run: |
+          $ziel = Join-Path $env:RUNNER_TEMP 'onno'
+          $p = Start-Process ausgabe\Onnos-Klavier-Setup.exe -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$ziel", "/LOG=$env:RUNNER_TEMP\setup.txt" -PassThru; $null = $p.Handle
+          if (-not $p.WaitForExit(240000)) { $p.Kill(); throw 'Der Installer hängt' }
+          if ($p.ExitCode -ne 0) { Get-Content "$env:RUNNER_TEMP\setup.txt" -Tail 40; throw "Installer: $($p.ExitCode)" }
+          $k = Start-Process -FilePath "$ziel\Klavier.exe" -ArgumentList '--startprobe' -WorkingDirectory $ziel -PassThru; $null = $k.Handle
+          if (-not $k.WaitForExit(120000)) { $k.Kill(); throw 'Das installierte Programm hängt' }
+          if ($k.ExitCode -ne 0) { throw "Das installierte Programm startet nicht: $($k.ExitCode)" }
+          $u = Get-ChildItem $ziel -Filter 'unins*.exe' | Select-Object -First 1; if (-not $u) { throw 'Kein Deinstallationsprogramm' }
+          $d = Start-Process $u.FullName -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -PassThru; $null = $d.Handle; $null = $d.WaitForExit(120000); Start-Sleep 5
+          if (Test-Path "$ziel\Klavier.exe") { throw 'Nach dem Entfernen liegt das Programm noch da' }
+          Write-Host 'Installiert, gestartet und wieder entfernt.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Onnos-Klavier-Setup
+          path: ausgabe/Onnos-Klavier-Setup.exe
+          retention-days: 5
+          compression-level: 0
+          if-no-files-found: error
