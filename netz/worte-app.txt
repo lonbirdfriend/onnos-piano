@@ -101,3 +101,23 @@ Strg+V
 Strg+X		
 Strg+Z		
 Strg+Y		
+Tipp: Die rechte Maustaste kann hier noch viel mehr.	Tipp: Halt den Finger lange auf einen Baustein, da steckt noch viel mehr drin.	Tip: hold your finger on a block. There’s a great deal more in there.
+Alles, was geht. Auch mit der rechten Maustaste.	Alles, was geht. Auch mit langem Halten.	Everything you can do. Holding your finger down works too.
+Entf		
+Löschen (Entf)	Löschen	Delete
+Fertig (Esc)	Fertig	Done
+Zumachen (Esc)	Zumachen	Close
+Geht auch mit der Leertaste		
+Kommt in die Truhe und gehört dir weiter. Geht auch mit Entf.	Kommt in die Truhe und gehört dir weiter.	Goes into the chest and stays yours.
+Zwei Bausteine, und schon ist es Musik. Drück auf „{0}“! Mit der Leertaste geht es auch.	Zwei Bausteine, und schon ist es Musik. Drück auf „{0}“!	Two blocks, and already it’s music. Press “{0}”!
+Spiel etwas ein und drück noch einmal: Dann läuft es im Kreis. Geht auch mit der Leertaste.	Spiel etwas ein und drück noch einmal: Dann läuft es im Kreis.	Play something and press again: then it goes round in a loop.
+Drück bei jeder Silbe die Leertaste oder eine Klaviertaste.	Drück bei jeder Silbe eine Klaviertaste.	Press a piano key on every syllable.
+Leertaste oder Pedal: Nachladen!	Tippen oder Pedal: Nachladen!	Tap or pedal: reload!
+Je fester du die Taste anschlägst, desto höher fliegt der Schuss. Nachladen: Hebel zur Seite, Pedal oder Leertaste.	Je fester du die Taste anschlägst, desto höher fliegt der Schuss. Nachladen: Hebel zur Seite, Pedal oder auf den Bildschirm tippen.	The harder you hit the key, the higher the shot flies. To reload: lever sideways, pedal or a tap on the screen.
+Gerade kein Netz. Dein Spielstand liegt auf diesem Rechner und geht später mit.	Gerade kein Netz. Dein Spielstand liegt auf diesem Gerät und geht später mit.	No connection right now. Your progress is safe on this device and will catch up later.
+Noten drucken	Noten als PDF	Sheet music as a PDF
+{0} Seite geht an den Drucker.	{0} Seite als PDF.	{0} page as a PDF.
+{0} Seiten gehen an den Drucker.	{0} Seiten als PDF.	{0} pages as a PDF.
+Das Drucken ging nicht. {0}	Das PDF wollte nicht. {0}	The PDF declined. {0}
+{0} konnte nicht starten. Öffne es noch einmal. Klappt es wieder nicht, hilft oft ein Neustart vom Computer.	{0} konnte nicht starten. Öffne es noch einmal. Klappt es wieder nicht, hilft oft ein Neustart vom Gerät.	{0} could not start. Open it again. If that doesn’t work either, restarting the device often helps.
+Pfeiltaste: Nachladen!	Tippen: Nachladen!	Tap to reload!

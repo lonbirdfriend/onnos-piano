@@ -80,13 +80,13 @@ final class Pruefung: XCTestCase {
     func testKlavier() throws {
         starte(Self.kopf + """
         if ((await fetch('/spielen/klein.wasm')).status === 200) return { ersatz: true };
-        const ab = performance.now(); let laut = 0; const da = () => window.kern && document.documentElement.classList.contains('da'), horch = async ms => { laut = 0; for (const bis = performance.now() + ms; performance.now() < bis && laut < .001;) { laut = Math.max(laut, K.M.klang_pegel(0)); await warte(20); } return +laut.toFixed(4); };
+        const ab = performance.now(); let laut = 0; const da = () => window.kern && document.documentElement.classList.contains('da'), /* der lauteste Augenblick der ganzen Zeit */ horch = async ms => { laut = 0; for (const bis = performance.now() + ms; performance.now() < bis;) { laut = Math.max(laut, K.M.klang_pegel(0)); await warte(20); } return +laut.toFixed(4); };
         await t('da', async () => { while (!da()) await warte(100); return Math.round(performance.now() - ab); }, 170000); if (!da()) { r.fehler = window.letzterFehler || document.getElementById('satz').textContent; return r; }
-        await stand('da'); await warte(4000); await grund(); await t('ton', () => horch(15000), 20000); await t('laeuft', async () => [K.laeuft(), K.M.klang_verzug()]);
+        await stand('da'); await warte(4000); await grund(); await t('ton', () => horch(6000), 20000); await t('laeuft', async () => [K.laeuft(), K.M.klang_verzug()]);
         await t('mikro', async () => { const s = await navigator.mediaDevices.getUserMedia({ audio: true }), a = [s.getAudioTracks().length, navigator.audioSession.type]; s.getTracks().forEach(x => x.stop()); await warte(600); a.push(navigator.audioSession.type, K.laeuft()); return a; }, 30000);
-        await keyboard(); await t('tastenton', async () => { const p = horch(4000); await ios({ was: 'probeton', worte: [0x20904064] }); const l = await p; await ios({ was: 'probeton', worte: [0x20804000] }); return l; });
-        await stand('hintergrund'); let weg = false; document.addEventListener('visibilitychange', () => { if (document.hidden) weg = true; }); await t('zurueck', async () => { for (let i = 0; i < 200 && !(weg && !document.hidden); i++) await warte(100); await warte(2500); const l = K.laeuft(), p = horch(4000); await ios({ was: 'probeton', worte: [0x20904364] }); const h = await p; await ios({ was: 'probeton', worte: [0x20804300] }); return [weg, l, h]; }, 40000);
-        for (const o of ['Studio', 'Songs', 'Lernen', 'Looper', 'Instrumente']) { kern.Sag('geh\\0' + o); await warte(1800); await stand('bild-' + o); await warte(2500); }
+        await keyboard(); await t('tastenton', async () => { const p = horch(2000); await ios({ was: 'probeton', worte: [0x20904064] }); const l = await p; await ios({ was: 'probeton', worte: [0x20804000] }); return l; });
+        await stand('hintergrund'); let weg = false; document.addEventListener('visibilitychange', () => { if (document.hidden) weg = true; }); await t('zurueck', async () => { for (let i = 0; i < 600 && !(weg && !document.hidden); i++) await warte(100); await warte(2500); const l = K.laeuft(), p = horch(2000); await ios({ was: 'probeton', worte: [0x20904364] }); const h = await p; await ios({ was: 'probeton', worte: [0x20804300] }); return [weg, l, h]; }, 90000);
+        for (const o of ['Studio', 'Songs', 'Lernen', 'Looper', 'Instrumente']) { kern.Sag('geh\\0' + o); await warte(1500); await stand('bild-' + o); await warte(1600); }
         await t('takt', () => new Promise(j => { let n = 0; const a = performance.now(), f = () => { if (++n < 90) requestAnimationFrame(f); else j(Math.round(9e4 / (performance.now() - a))); }; requestAnimationFrame(f); })); r.fehler = window.letzterFehler || null; r.groesse = [innerWidth, innerHeight, devicePixelRatio]; return r;
         """)
         sleep(1); bild("start")
@@ -100,13 +100,14 @@ final class Pruefung: XCTestCase {
         let r = try ende(30)
         XCTAssertEqual(r["sicher"] as? Bool, true); XCTAssertTrue(r["da"] is Int, "\(r["fehler"] ?? "")")
         XCTAssertGreaterThan(max(r["ton"] as? Double ?? 0, r["tastenton"] as? Double ?? 0), 0, "Kein Ton")
-        XCTAssertGreaterThan((r["zurueck"] as? [Any])?.last as? Double ?? 0, 0, "Kein Ton nach der Rückkehr")
+        let zu = r["zurueck"] as? [Any] ?? []; XCTAssertEqual(zu.first as? Bool, true, "Die Seite hat vom Hintergrund nichts gemerkt"); XCTAssertGreaterThan(zu.last as? Double ?? 0, 0.005, "Kein Ton nach der Rückkehr")
+        XCTAssertEqual((r["midi"] as? [Any])?.contains { ($0 as? [Int]) == [144, 60, 100] }, true, "Keyboard kommt nicht an")
         for (k, w) in r where "\(w)".contains("FEHLER") { XCTFail("\(k): \(w)") }
         // Neustart auf Englisch: Der Spielstand muss noch da sein
         app.terminate()
         starte(Self.kopf + """
         const l = await new Promise((j, n) => { const a = indexedDB.open('onno-dateien', 1); a.onsuccess = () => { const b = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); b.onsuccess = () => { a.result.close(); j(b.result); }; b.onerror = () => n(b.error); }; a.onerror = () => n(a.error); }); r.dateien = l;
-        await grund(); await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000); await warte(2500); await stand('da'); await warte(2500); r.fehler = window.letzterFehler || null; return r;
+        await grund(); await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000); await warte(6000); await stand('da'); await warte(2500); r.fehler = window.letzterFehler || null; return r;
         """, "en")
         if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
         warte(180, { $0 == "da" }); bild("neustart-en")
@@ -121,11 +122,11 @@ final class Pruefung: XCTestCase {
         await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
         await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
         await stand('teilen'); await t('teilen', () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); }, 25000);
-        await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await ios({ was: 'probeabsturz' }); return r;
+        await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await warte(3000); await ios({ was: 'probeabsturz' }); return null;
         """)
         for o in ["bild-mid", "bild-kurz"] { warte(180, { $0 == o }); bild(o) }
         warte(20, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
-        warte(20, { $0 == "teilen" }); sleep(3); bild("teilen")
+        warte(20, { $0 == "teilen" }); _ = app.otherElements["ActivityListView"].firstMatch.waitForExistence(timeout: 8); sleep(2); bild("teilen")
         for n in ["Schließen", "Close", "header.closeButton"] where app.buttons[n].firstMatch.exists { app.buttons[n].firstMatch.tap(); break }
         sleep(1); if stand == "teilen" { tippe(0.02, 0.5) }
         let s = warte(30, { $0.hasPrefix("absturz") }); print("ERGEBNIS Dateien: \(s)"); XCTAssertTrue(s.contains("\"teilen\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"unfug\":false"), s)

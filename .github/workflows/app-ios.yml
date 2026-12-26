@@ -1,5 +1,5 @@
 # Baut und prüft die App für iPhone und iPad (app/ios). Läuft nur auf dem Zweig app-ios oder von Hand, denn macOS-Minuten sind teuer.
-# Im Text des letzten Commits: [ersatz] nimmt eine winzige Ersatzseite statt des Programms, [archiv] baut zusätzlich das unsignierte Archiv, [aot] das schnelle Programm, [26] prüft mit Xcode 26.
+# Im Text des letzten Commits: [ersatz] nimmt eine winzige Ersatzseite statt des Programms, [archiv] baut zusätzlich das unsignierte Archiv, [aot] das schnelle Programm, [iphone] lässt das iPad weg, [26] prüft mit Xcode 26.
 # Hochladen zu TestFlight geht erst von Hand mit „hochladen“ und nur, wenn alle vier Geheimnisse gesetzt sind:
 #   APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (Inhalt der .p8-Datei, Schlüssel aus App Store Connect mit der Rolle „Admin“)
 name: App iOS
@@ -63,7 +63,7 @@ jobs:
   app:
     needs: web
     runs-on: ${{ contains(github.event.head_commit.message, '[26]') && 'macos-26' || 'xcode-27' }}
-    timeout-minutes: 14
+    timeout-minutes: 13
     steps:
       - uses: actions/checkout@v4
         with:
@@ -93,18 +93,18 @@ jobs:
           set -o pipefail; xcodebuild build-for-testing -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPHONE" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > "$RUNNER_TEMP/bau.txt" 2>&1 || { grep -E "error|warning: .*nearly|BUILD" "$RUNNER_TEMP/bau.txt" | sort -u | head -60; tail -15 "$RUNNER_TEMP/bau.txt"; exit 1; }
           grep -E "warning:" "$RUNNER_TEMP/bau.txt" | sort -u | head -40 || true; tail -1 "$RUNNER_TEMP/bau.txt"
           du -sh "$RUNNER_TEMP"/dd/Build/Products/*/OnnosKlavier.app
-          # Nur fürs Prüfen: Damit darf die App sich selbst ein Keyboard vorspielen (App/Midi.swift, probekeyboard)
-          plutil -insert UIBackgroundModes -json '["audio"]' "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/OnnosKlavier.app/Info.plist"
       - name: Auf dem iPhone prüfen
         id: iphone
+        timeout-minutes: 5
         run: |
           mkdir -p "$RUNNER_TEMP/bilder"; t=testKlavier; case "$TEXT" in *"[ersatz]"*) t=testGrundlagen;; esac; echo "T=$t" >> "$GITHUB_ENV"
           e=0; xcodebuild test-without-building -project app/ios/OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPHONE" -derivedDataPath "$RUNNER_TEMP/dd" -resultBundlePath "$RUNNER_TEMP/iphone.xcresult" -only-testing:"Pruefung/Pruefung/$t" > "$RUNNER_TEMP/iphone.txt" 2>&1 || e=$?
           grep -E "ERGEBNIS|error:|Test Case|\*\* TEST" "$RUNNER_TEMP/iphone.txt" | cut -c1-6000 || true; exit $e
       - name: Auf dem iPad prüfen
-        if: success() || failure() && steps.iphone.outcome == 'failure'
+        if: (success() || failure() && steps.iphone.outcome == 'failure') && !contains(env.TEXT, '[iphone]')
+        timeout-minutes: 6
         run: |
-          xcrun simctl shutdown "$IPHONE" || true; plutil -remove UIBackgroundModes "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/OnnosKlavier.app/Info.plist"
+          xcrun simctl shutdown "$IPHONE" || true
           e=0; xcodebuild test-without-building -project app/ios/OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPAD" -derivedDataPath "$RUNNER_TEMP/dd" -resultBundlePath "$RUNNER_TEMP/ipad.xcresult" -only-testing:"Pruefung/Pruefung/$T" > "$RUNNER_TEMP/ipad.txt" 2>&1 || e=$?
           grep -E "ERGEBNIS|error:|Test Case|\*\* TEST" "$RUNNER_TEMP/ipad.txt" | cut -c1-6000 || true; exit $e
       - name: Bilder herausholen

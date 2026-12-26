@@ -51,6 +51,9 @@ final class Midi {
             // Die Nummer reist als Zeiger mit. Das Bit oben verhindert den leeren Zeiger
             if MIDIPortConnectSource(ein, e, UnsafeMutableRawPointer(bitPattern: UInt(UInt32(bitPattern: nr)) | 1 << 40)) == noErr { quellen[nr] = e }
         }
+        #if DEBUG
+        if probe { l.append(Port(id: "e1", name: "Probekeyboard", art: "input")) }
+        #endif
         ziele = hin; ports = l
         beiPorts?(l)
     }
@@ -110,13 +113,13 @@ final class Midi {
     }
 
     #if DEBUG
-    private var probe = MIDIEndpointRef()
-    // Ein erfundenes Keyboard zum Prüfen. Das erlaubt iOS nur Apps, die auch im Hintergrund klingen dürfen (sonst -10844), der Ablauf trägt das für die Prüfung in die Info.plist ein
-    func probekeyboard() -> Int32 { probe != 0 ? 0 : MIDISourceCreateWithProtocol(kunde, "Probekeyboard" as CFString, ._1_0, &probe) }
+    // Ein erfundenes Keyboard zum Prüfen. Eine echte virtuelle Quelle erlaubt iOS nur Apps, die auch im Hintergrund klingen (sonst -10844), darum geht es gleich in den Empfang
+    private var probe = false
+    func probekeyboard() -> Int32 { probe = true; schau(); return 0 }
     func probeton(_ worte: [UInt32]) -> Int32 {
         var l = MIDIEventList(); let p = MIDIEventListInit(&l, ._1_0)
         _ = MIDIEventListAdd(&l, MemoryLayout<MIDIEventList>.size, p, mach_absolute_time(), worte.count, worte)
-        return MIDIReceivedEventList(probe, &l)
+        angekommen(&l, UnsafeMutableRawPointer(bitPattern: 1 | 1 << 40)); return 0
     }
     #endif
 }

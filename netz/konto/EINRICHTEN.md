@@ -14,7 +14,7 @@ Ohne diese Schritte läuft die Seite trotzdem, nur ohne Anmeldung, Board und Mel
 2. **Region: Frankfurt (eu-central-1).** Das lässt sich später nicht ändern.
 3. Das Datenbank-Passwort erzeugen lassen und im Passwortspeicher ablegen.
 4. Links **SQL Editor** öffnen. Jede Datei aus `netz/supabase/migrationen` der Reihe nach hineinkopieren und mit **Run** ausführen:
-   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`. Jede genau einmal. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
+   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`, `0007_ausblenden`. Jede genau einmal. Ist die Datenbank schon eingerichtet, fehlt nur die letzte. Bis sie da ist, merkt sich „Künstler ausblenden“ nur das Gerät, und wer den Künstler statt des Songs meldet, landet unter „Etwas anderes“. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
 5. Unter **Project Settings > Data API** nachsehen: Bei „Exposed schemas“ darf **`klavier` nicht** stehen, `public` muss stehen bleiben.
 6. Unter **Project Settings > API Keys** den **Publishable key** kopieren (fängt mit `sb_publishable_` an). Der darf öffentlich sein. Den geheimen Schlüssel (`sb_secret_…`) brauchst du nirgends.
 7. Auftragsverarbeitungsvertrag (DPA) von Supabase abschließen, zu finden bei den Rechtsdokumenten im Dashboard. **[ungeprüft]**
@@ -29,6 +29,7 @@ Gut zu wissen: Kostenlose Projekte schlafen ein, wenn eine Woche lang niemand ko
 - Redirect URLs, jede einzeln:
   - `https://DEINE-DOMAIN.de/konto/zurueck**`
   - `http://127.0.0.1:*/**` (für das Windows-Programm, zeigt immer nur auf den eigenen Rechner)
+  - `onnosklavier://konto/zurueck**` (für die Apps)
 
 Klappt später das Anmelden nicht und du landest auf der Startseite, stimmt fast immer etwas in dieser Liste nicht. **[Das Muster mit `*` ist nach der Anleitung geschrieben, beim ersten Anmelden aus dem Windows-Programm prüfen]**
 
@@ -59,11 +60,13 @@ Der eingebaute Mailversand geht nur an dich selbst und nur zweimal in der Stunde
    - Authorized redirect URIs: `https://PROJEKT.supabase.co/auth/v1/callback`
 6. Client-ID und Geheimnis in Supabase unter **Authentication > Sign In / Providers > Google** eintragen und einschalten.
 
+**iPhone und iPad:** Google allein nimmt Apple nicht an (Regel 4.8, es muss eine gleichwertige Anmeldung daneben stehen). Die iOS-App zeigt Google darum erst, wenn in `KONTO_WEGE` auch `apple` steht. Ist nur Google eingerichtet, gibt es dort kein Konto, alles andere geht. Android zeigt Google auch allein.
+
 Im Google-Fenster steht zunächst `PROJEKT.supabase.co` statt deines Namens. Das ändert sich nach der Prüfung des Brandings (dauert einige Tage) oder mit einer eigenen Domain bei Supabase (kostet).
 
 ## 5. Apple
 
-Kostet 99 US-Dollar im Jahr (Apple Developer Program). Für die iOS-App brauchst du es später sowieso, vorher kannst du Apple weglassen: `KONTO_WEGE` auf `google,mail` setzen.
+Kostet 99 US-Dollar im Jahr (Apple Developer Program). Für die iOS-App brauchst du es später sowieso, vorher kannst du Apple weglassen: `KONTO_WEGE` auf `google,mail` setzen. In der iOS-App bleibt dann nur die Anmeldung per Mail (siehe oben).
 
 1. developer.apple.com > **Certificates, Identifiers & Profiles**
 2. **Identifiers**: eine **App ID** anlegen, „Sign in with Apple“ ankreuzen.

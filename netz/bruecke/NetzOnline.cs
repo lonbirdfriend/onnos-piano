@@ -24,7 +24,9 @@ partial class Fenster {
     // Zurück-Geste der App: dasselbe wie Escape, danach die Tour, dann nach Hause. Falsch heißt: Hier ist nichts mehr offen, die App darf gehen
     internal bool Geste() {
         if (titel != null) return false; if (Kontext.Offen) { Kontext.Zu(); return true; } if (System.Windows.Input.Keyboard.FocusedElement is System.Windows.Controls.TextBox) FensterFokus();
-        bool r = System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, true, false, System.Windows.Input.ModifierKeys.None); System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, false, false, System.Windows.Input.ModifierKeys.None); if (r) return true;
+        // Im Studio nimmt Escape die Auswahl weg und gilt immer als erledigt. Ist nichts gewählt und nichts offen, geht es gleich weiter
+        bool nichts = tab == "Studio" && decke.Visibility != System.Windows.Visibility.Visible && lied == null && effektVon == null && noten == null && (strahl == null || strahl.Gewaehlt == null);
+        bool r = !nichts && System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, true, false, System.Windows.Input.ModifierKeys.None); if (!nichts) System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, false, false, System.Windows.Input.ModifierKeys.None); if (r) return true;
         if (tour != null) { TourSpaeter(); return true; } if (tab != "Instrumente") { Wechsle("Instrumente"); return true; } return false; }
     internal void OnlineNeu() { if (tab == "Studio") ZeigeStudio(); } internal void Sage(string t) { Hinweis("ph-check-bold", t, cGruen); } internal void Warne(string t) { Hinweis("ph-x-bold", t, cGelb); } internal string WoGerade { get { return tab == "Studio" ? "studio" : tab == "Looper" ? "looper" : tab == "Instrumente" ? "instrumente" : tab == "Songs" ? "lieder" : "lernen"; } } internal string StudioText { get { return studio == null || studio.Bausteine.Count == 0 ? "" : studio.Text(); } } internal string StudioTitel { get { return studio == null ? "" : studio.Name; } } }
 }

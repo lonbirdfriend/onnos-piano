@@ -53,7 +53,13 @@ class SpielHuhn : Kleinspiel {
     static double Ort(int m) { return 14 + Lage(m) * 972; }
     static double Gipfel(int v) { return 560 - Math.Max(96, Math.Min(532, 96 + (v - 18) / 92.0 * 436)); } // leise 96, kräftig bis unter den oberen Rand
     public override void Ton(int m, int v) { Wirf(Ort(m), Gipfel(v), v, Lage(m)); }
-    public override void Maus(double x, double y, bool klick) { if (klick) Wirf(x, Math.Max(24, Math.Min(464, y - 6)), 98, x / 1000); } public override void Knopf() { Lade(); }
+#if NETZ
+    // Am Finger gibt es weder Leertaste noch Pedal: Ist nichts mehr drin, lädt der nächste Tipper nach
+    bool TippLaedt() { if (Schuss > 0 || !System.Windows.Eingabe.HatFinger) return false; Lade(); return true; }
+#else
+    bool TippLaedt() { return false; }
+#endif
+    public override void Maus(double x, double y, bool klick) { if (klick && !TippLaedt()) Wirf(x, Math.Max(24, Math.Min(464, y - 6)), 98, x / 1000); } public override void Knopf() { Lade(); }
     void Wirf(double x, double hoch, int kraft, double lage) {
         if (Schuss <= 0) { leerZeit = .9; Klinge(115, 62, 40, .1, 0); return; } Schuss--; wuerfe.Add(new Wurf { X = x, Y = 560, Hoch = hoch, Start = Math.Sqrt(2 * G * (560 - hoch)), Kraft = kraft }); Klinge(45, Penta((int)(lage * 9)), 34 + kraft / 3, .3, 0); if (kraft >= 100) Klinge(116, 43, 46, .3, 0); }
     void Lade() { if (Schuss == Voll) return; Schuss = Voll; ladeZeit = .5; leerZeit = 0; Klinge(115, 70, 52, .1, 0); Klinge(115, 77, 58, .1, .09); }
