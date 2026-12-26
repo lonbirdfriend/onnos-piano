@@ -15,7 +15,7 @@ static class Spr {
     public static readonly HashSet<string> Fehlt = new HashSet<string>(); // nur im Selbsttest: was auf Englisch noch deutsch erschien
     public static string Code { get; private set; } public static bool En { get { return Code == "en"; } }
     public static CultureInfo Kultur { get { return CultureInfo.GetCultureInfo(En ? "en-GB" : "de-DE"); } }
-    static string Merkzettel { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), Person.Ordner, "sprache.txt"); } }
+    static string Merkzettel { get { return Path.Combine(Fest.Spielstand, "sprache.txt"); } }
 
     // Mit einem Schalter wie --kram ist das Programm ein Werkzeug und spricht Deutsch, außer KLAVIER_SPRACHE sagt etwas anderes
     static bool Werkzeug { get { var a = Environment.GetCommandLineArgs(); return a.Length > 1 && a[1].StartsWith("--"); } }

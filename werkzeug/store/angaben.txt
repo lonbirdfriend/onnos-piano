@@ -1,0 +1,9 @@
+# Angaben aus dem Partner Center: Produkt „Onnos Klavier“, links „Produktverwaltung“, dann „Produktidentität“.
+# Dort steht alles genau so, wie es hier hineingehört, Zeichen für Zeichen. Geheim ist davon nichts, es steht später in jedem Paket.
+# Solange hier PLATZHALTER steht, taugt das Paket nur zum Ausprobieren. store.ps1 -Einreichen bricht dann ab.
+# Package/Identity/Name, zum Beispiel 12345Name.OnnosKlavier
+name=PLATZHALTER.OnnosKlavier
+# Package/Identity/Publisher, zum Beispiel CN=1A2B3C4D-....
+herausgeber=CN=PLATZHALTER
+# Package/Properties/PublisherDisplayName, der Name über dem Laden
+herausgeber_name=PLATZHALTER
