@@ -38,10 +38,10 @@ partial class Fenster {
     static readonly FieldInfo tourSorte = typeof(Muster).GetField("Sorte"); static string TourArt(Muster m) { if (m.IstKlang && m.Mit != null && m.Mit.Gruppe == EigeneKlaenge.Gruppe && m.Id.StartsWith("k-")) return "eigenklang"; var s = tourSorte == null ? null : tourSorte.GetValue(m) as string; return string.IsNullOrEmpty(s) ? m.Art : s; }
     // Ein passender Baustein links: entweder als einzelne Kachel oder im gezeichneten Regal
     Muster TourMuster(string art) { var k = kacheln2.FirstOrDefault(x => x.IsVisible && TourArt(x.M) == art); if (k != null) return k.M; var r = TourRegal; return r == null ? null : TourImRegal(r, art); }
-    FrameworkElement TourRegal { get { return TourFinde("regal", studioLinks, e => e.GetType().Name == "Regal"); } }
-    static Muster TourImRegal(dynamic regal, string art) { foreach (dynamic t in regal.Teile) { if (t.Dazu || t.Zu) continue; foreach (Muster m in t.M) if (TourArt(m) == art) return m; } return null; }
+    Regal TourRegal { get { return TourFinde("regal", studioLinks, e => e is Regal) as Regal; } }
+    static Muster TourImRegal(Regal regal, string art) { foreach (var t in regal.Teile) { if (t.Dazu || t.Zu) continue; foreach (Muster m in t.M) if (TourArt(m) == art) return m; } return null; }
     Rect TourKachel(string art) {
-        var k = kacheln2.FirstOrDefault(x => x.IsVisible && TourArt(x.M) == art); if (k != null) return TourRect(k); var reg = TourRegal; if (reg == null) return Rect.Empty; var m = TourImRegal(reg, art); if (m == null) return Rect.Empty; dynamic d = reg; var o = TourRect(reg); if (o.IsEmpty) return o;
+        var k = kacheln2.FirstOrDefault(x => x.IsVisible && TourArt(x.M) == art); if (k != null) return TourRect(k); var reg = TourRegal; if (reg == null) return Rect.Empty; var m = TourImRegal(reg, art); if (m == null) return Rect.Empty; var d = reg; var o = TourRect(reg); if (o.IsEmpty) return o;
         for (int i = 0; i < 2; i++) { Point p = d.Mitte(m); if (p.X >= 0 && p.Y > 8 && p.Y < o.Height - 8) { bool gross = d.Gross; var r = new Rect(o.X + p.X - 40, o.Y + p.Y - (gross ? 31 : 21), gross ? 176 : Math.Max(60, o.Width - 13), gross ? 62 : 42); r.Intersect(o); return r; } d.ZeigeMuster(m); } return Rect.Empty; }
     Rect TourImStrahl(Rect r) { if (strahl == null) return Rect.Empty; var o = TourRect(strahl); if (o.IsEmpty) return o; r.Offset(o.X, o.Y); r.Intersect(new Rect(o.X + strahl.Kopf, o.Y, Math.Max(1, o.Width - strahl.Kopf), o.Height)); return r.IsEmpty || r.Width < 4 ? Rect.Empty : r; }
     Rect TourFreieSpur() { if (studio == null || strahl == null) return Rect.Empty; int n = Enumerable.Range(0, studio.Spuren.Count).Where(i => studio.Bausteine.All(b => b.Spur != i)).DefaultIfEmpty(-1).First(); var r = n < 0 ? Rect.Empty : TourImStrahl(strahl.Ort(new Baustein { Spur = n, Start = strahl.Ab, Lang = 16 })); if (!r.IsEmpty) return r;
@@ -81,8 +81,8 @@ partial class Fenster {
 
     // ---------- Eigene Klänge ----------
     int tourKlangZahl; bool tourOhne; bool TourNeuerKlang { get { return tourOhne || EigeneKlaenge.Namen.Count > tourKlangZahl; } }
-    FrameworkElement TourEffekt { get { return TourFinde("f-effekt", decke, e => e.GetType().Name == "EffektKachel" || e is CheckBox && ((CheckBox)e).Content as string == TourWort("Rückwärts")); } } // Kachel aus der Klangwerkstatt, sonst der alte Schalter
-    bool TourEffektAn() { var e = TourEffekt; if (e == null) return false; var c = e as CheckBox; if (c != null) return c.IsChecked == true; var p = VisualTreeHelper.GetParent(e) as Panel; if (p == null) return false; foreach (dynamic k in p.Children) if (k.An) return true; return false; }
+    FrameworkElement TourEffekt { get { return TourFinde("f-effekt", decke, e => e is EffektKachel || e is CheckBox && ((CheckBox)e).Content as string == TourWort("Rückwärts")); } } // Kachel aus der Klangwerkstatt, sonst der alte Schalter
+    bool TourEffektAn() { var e = TourEffekt; if (e == null) return false; var c = e as CheckBox; if (c != null) return c.IsChecked == true; var p = VisualTreeHelper.GetParent(e) as Panel; if (p == null) return false; foreach (var k in p.Children.OfType<EffektKachel>()) if (k.An) return true; return false; }
     Tour TourKlaenge() {
         var l = new List<TourSchritt>(); int klaenge = 0, amAnfang = 0; Func<bool> fertigGeholt = () => TourNeuerKlang;
         l.Add(new TourSchritt { Text = Spr.F("Das Studio kann auch deine Geräusche: Klatschen, Singen, Türenknallen. Klick auf „{0}“.", TourWort("Selber machen")), Haltung = "wink", Seite = "Studio", Ziele = new[] { "selber" }, Egal = () => kasten == "selber", Bereite = TourKasten, Fertig = () => kasten == "selber", Tu = () => { kasten = "selber"; StudioLinksZeigen(); } });

@@ -20,8 +20,12 @@ class Spur {
 }
 
 class Looper : IDisposable {
+#if NETZ
+    static void timeBeginPeriod(int ms) { } static void timeEndPeriod(int ms) { } // der Browser hat seinen eigenen Takt
+#else
     [DllImport("winmm")] static extern int timeBeginPeriod(int ms);
     [DllImport("winmm")] static extern int timeEndPeriod(int ms);
+#endif
     // Je Zeile ein Schlaginstrument (Nummer im General-MIDI-Schlagzeug), 16 Sechzehntel: X laut, x leise
     public static readonly KeyValuePair<string, string[]>[] Beats = {
         B("Pop", "36:X.......X.......", "38:....X.......X...", "42:x.x.x.x.x.x.x.x."),

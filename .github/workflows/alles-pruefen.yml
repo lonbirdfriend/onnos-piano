@@ -35,7 +35,7 @@ jobs:
           KLAVIER_SPRACHE: ${{ matrix.sprache }}
           KLAVIER_STUMM: '1'
         run: |
-          mkdir -p ausgabe/pruefung ergebnis; cp -r inhalt/. ausgabe/pruefung/; cp ausgabe/entwicklung/Klavier.exe ausgabe/pruefung/; mkdir -p ausgabe/pruefung/klaenge; cp klaenge-klein/*.sf3 ausgabe/pruefung/klaenge/
+          set +e; mkdir -p ausgabe/pruefung ergebnis; cp -r inhalt/. ausgabe/pruefung/; cp ausgabe/entwicklung/Klavier.exe ausgabe/pruefung/; mkdir -p ausgabe/pruefung/klaenge; cp klaenge-klein/*.sf3 ausgabe/pruefung/klaenge/
           aus="$PWD/ergebnis"; cd ausgabe/pruefung; fehler=0
           for g in $SPUR; do
             [ -n "$NUR" ] && [[ " $NUR " != *" $g "* ]] && continue
