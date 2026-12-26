@@ -35,6 +35,7 @@ jobs:
         timeout-minutes: 12
         run: ./werkzeug/store/pruefen.ps1 -Aus "$env:RUNNER_TEMP\store"
       - name: Prüfprogramm von Microsoft
+        if: ${{ !cancelled() }}
         shell: powershell
         timeout-minutes: 25
         run: ./werkzeug/store/pruefen.ps1 -Aus "$env:RUNNER_TEMP\store" -Zertifizierung

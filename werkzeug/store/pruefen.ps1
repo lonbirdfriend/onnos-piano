@@ -31,13 +31,15 @@ function Foto([string]$n) { $r = [Windows.Forms.Screen]::PrimaryScreen.Bounds; $
 function Fenster($k) { for ($i = 0; $i -lt 60; $i++) { $k.Refresh(); if ($k.HasExited) { throw "Das Programm ist gleich wieder zu, Code $($k.ExitCode)." }; if ($k.MainWindowHandle -ne 0) { return }; Start-Sleep 1 }; Foto 'kein-fenster'; throw 'Es kommt kein Fenster.' }
 function Zu($k, [string]$n) { Foto $n; $k.Refresh(); [void]$k.CloseMainWindow(); if (-not $k.WaitForExit(45000)) { Foto "$n-haengt"; $k.Kill(); Gut "$n geht zu" $false } else { Gut "$n geht zu, Code $($k.ExitCode)" ($k.ExitCode -eq 0) } }
 function Knoepfe($k) { $k.Refresh(); [Windows.Automation.AutomationElement]::FromHandle($k.MainWindowHandle).FindAll('Descendants', [Windows.Automation.Condition]::TrueCondition) }
+# Das Titelbild geht mit einer Taste weg
+function Taste($k) { [void](New-Object -ComObject WScript.Shell).AppActivate($k.Id); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait(' '); Start-Sleep 5 }
 $stand = "$daten\stand.txt"; $song = "$daten\Eigene Studio-Songs\Zuletzt.song"
 
 # ---------- Startprobe aus dem Paket heraus ----------
 $k = Get-Process -Id ([Paketstart]::Los($app, '--startprobe')); $null = $k.Handle; if (-not $k.WaitForExit(120000)) { Foto 'startprobe'; $k.Kill(); throw 'Die Startprobe hängt.' }; Gut "Startprobe aus dem Paket, Code $($k.ExitCode)" ($k.ExitCode -eq 0); if ($k.ExitCode) { Get-Content "$env:TEMP\startprobe.txt", "$eigen\AC\Temp\startprobe.txt" -ErrorAction SilentlyContinue }
 
 # ---------- Erster Start: Der Spielstand entsteht im Datenordner ----------
-$k = Get-Process -Id ([Paketstart]::Los($app, '')); $null = $k.Handle; Fenster $k; Start-Sleep 15; Zu $k '1-erster-start'
+$k = Get-Process -Id ([Paketstart]::Los($app, '')); $null = $k.Handle; Fenster $k; Start-Sleep 12; Foto '1-titel'; Taste $k; Zu $k '1-erster-start'
 Gut 'Der Spielstand liegt im Datenordner vom Paket' (Test-Path $stand); if (Test-Path $stand) { Get-Content $stand | Select-Object -First 12 }
 [IO.File]::AppendAllText($stand, "storeprobe=4711`r`n") # daran zeigt sich, ob der nächste Start diese Datei wirklich liest und weiterschreibt
 
@@ -48,11 +50,14 @@ $null = $k.Handle; Fenster $k; Gut 'Die Songdatei öffnet das Programm aus dem P
 $inhalt = [IO.File]::ReadAllText($stand); Gut 'Der Spielstand wurde gelesen und weitergeschrieben' ($inhalt -match 'storeprobe=4711' -and (Get-Item $stand).LastWriteTimeUtc -gt $vor)
 Gut 'Der Song liegt im Datenordner' (Test-Path $song); if (Test-Path $song) { $kopf = Get-Content $song -Encoding UTF8 -TotalCount 4; $kopf }
 
-# ---------- Dritter Start: Der Song ist wieder da ----------
-$k = Get-Process -Id ([Paketstart]::Los($app, '')); $null = $k.Handle; Fenster $k; Start-Sleep 12; Foto '3-titel'; (New-Object -ComObject WScript.Shell).AppActivate($k.Id) | Out-Null; [Windows.Forms.SendKeys]::SendWait(' '); Start-Sleep 5
-$alle = @(Knoepfe $k); $alle | ForEach-Object { try { "$($_.Current.ControlType.ProgrammaticName) $($_.Current.Name)" } catch { } } | Set-Content "$Aus\3-elemente.txt" -Encoding UTF8
-$knopf = $alle | Where-Object { $_.Current.Name -eq 'Studio' } | Select-Object -First 1; if ($knopf) { $w = $knopf; $m = $null; while ($w -and -not $w.TryGetCurrentPattern([Windows.Automation.InvokePattern]::Pattern, [ref]$m)) { $w = [Windows.Automation.TreeWalker]::ControlViewWalker.GetParent($w) }; if ($m) { $m.Invoke() } }; Start-Sleep 6
-$namen = @(Knoepfe $k | ForEach-Object { try { $_.Current.Name } catch { } }); $namen | Set-Content "$Aus\3-studio.txt" -Encoding UTF8; Gut 'Nach dem Neustart steht der Song wieder im Studio' (@($namen | Where-Object { $_ -like '*Mein Probelied*' }).Count -gt 0); Zu $k '3-neustart'
+# ---------- Dritter Start: Song und eigenes Lied sind wieder da ----------
+New-Item -ItemType Directory -Force "$daten\Lieder\Eigene Songs" | Out-Null; Copy-Item (Get-ChildItem "$($p.InstallLocation)\Lieder" -Recurse -Filter 'Alle meine Entchen.mid' | Select-Object -First 1).FullName "$daten\Lieder\Eigene Songs\Mein Probestueck.mid"
+$k = Get-Process -Id ([Paketstart]::Los($app, '')); $null = $k.Handle; Fenster $k; Start-Sleep 12; Taste $k
+# Oben stehen die fünf Seiten nebeneinander: Instrumente, Looper, Studio, Songs, Lernen. Nur die offene zeigt ihren Namen
+function Seite($k, [int]$nr) { $l = @(Knoepfe $k); $n = 0..($l.Count - 1) | Where-Object { $l[$_].Current.Name -in 'Instruments', 'Instrumente' } | Select-Object -First 1; $s = @($l[($n + 1)..($l.Count - 1)] | Where-Object { $_.Current.ControlType -eq [Windows.Automation.ControlType]::Button })[$nr - 1]; $s.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 7; @(Knoepfe $k | ForEach-Object { try { $_.Current.Name } catch { } }) }
+$songs = Seite $k 3; $songs | Set-Content "$Aus\3-songs.txt" -Encoding UTF8; Foto '3-songs'; Gut 'Ein eigenes Lied im Datenordner steht bei den Songs' (@($songs | Where-Object { $_ -like '*Mein Probestueck*' }).Count -gt 0)
+Zu $k '3-neustart'
+$k = Get-Process -Id ([Paketstart]::Los($app, '')); $null = $k.Handle; Fenster $k; Start-Sleep 12; Taste $k; $studio = Seite $k 2; $studio | Set-Content "$Aus\4-studio.txt" -Encoding UTF8; Gut 'Nach dem Neustart steht der Song wieder im Studio' (@($studio | Where-Object { $_ -like '*Mein Probelied*' }).Count -gt 0); Zu $k '4-studio'
 Gut 'Auch danach ist alles noch da' ([IO.File]::ReadAllText($stand) -match 'storeprobe=4711' -and (Test-Path $song))
 
 # ---------- Nichts daneben, dann entfernen ----------
