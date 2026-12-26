@@ -119,7 +119,7 @@ Kategorie / category: **Alle anderen App-Arten / All other app types**
 | Gewalt, Sexualität, Schimpfwörter, Drogen, Grusel / violence, sexuality, language, controlled substances, fear | nein / no |
 | Glücksspiel, auch gespieltes / gambling, simulated gambling | nein / no |
 | Können Nutzer Inhalte austauschen oder miteinander in Kontakt treten? / users interact or exchange content | **ja / yes**: Songs mit Titel und ausgedachtem Spielnamen. Kein Chat, keine Bilder, keine Kommentare |
-| Lassen sich Inhalte und Nutzer melden und blockieren? / report and block | Inhalte melden: ja. Nutzer blockieren: erst mit ja beantworten, wenn die App das kann |
+| Lassen sich Inhalte und Nutzer melden und blockieren? / report and block | **ja / yes**: Songs melden, Künstler ausblenden (beides am Song auf dem Board, auch ohne Anmeldung) |
 | Standort teilen / share location | nein / no |
 | Digitale Käufe / digital purchases | nein / no |
 | Freier Zugang zum Internet / unrestricted internet | nein / no. Verweise nach draußen öffnen im Browser |

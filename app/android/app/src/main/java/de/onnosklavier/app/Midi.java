@@ -48,7 +48,7 @@ final class Midi {
     private static final ParcelUuid DIENST = ParcelUuid.fromString("03B80E5A-EDE8-4B33-A751-6CE34EC4C700"); // MIDI über Bluetooth
     private final Activity a; private final Seite seite; private final MidiManager m; private final Handler h;
     private final Map<Integer, Geraet> geraete = new TreeMap<>(); private final Map<String, MidiDevice> funk = new HashMap<>(); private final Set<String> versucht = new HashSet<>();
-    private boolean an; private volatile double versatz = Double.NaN; // performance.now der Seite minus System.nanoTime in ms, beide zählen dieselbe Uhr
+    private boolean an; private int seiten; private volatile double versatz = Double.NaN; // performance.now der Seite minus System.nanoTime in ms, beide zählen dieselbe Uhr
     private Rueck suche;
 
     Midi(Activity a, Seite seite) {
@@ -65,7 +65,7 @@ final class Midi {
     /** Die Seite will Keyboards. Darf mehrmals kommen, auch nach einem Neuladen */
     @SuppressWarnings("deprecation") // die neueren Aufrufe gibt es erst ab Android 13, diese hier tun dasselbe
     void auf() {
-        if (m == null) { melde(); return; } stelleUhr(5, Double.MAX_VALUE);
+        if (m == null) { melde(); return; } stelleUhr(60, Double.NEGATIVE_INFINITY, Double.POSITIVE_INFINITY);
         if (!an) { an = true; m.registerDeviceCallback(wechsel, h); for (MidiDeviceInfo i : m.getDevices()) dazu(i); }
         melde(); verbindeBekannte();
     }
@@ -80,7 +80,7 @@ final class Midi {
     /** Beim Weggehen: Was noch gedrückt ist, loslassen. Danach kommt nichts mehr, bis die App wieder zu sehen ist */
     void ruhe() { for (Geraet g : geraete.values()) for (Eingang e : g.ein) e.loslassen(); leere(); }
     void weiter() { versucht.clear(); if (an) verbindeBekannte(); }
-    void neueSeite() { versatz = Double.NaN; }
+    void neueSeite() { versatz = Double.NaN; seiten++; }
 
     String sende(String port, JSONArray daten) throws JSONException {
         byte[] b = new byte[daten.length()]; for (int i = 0; i < b.length; i++) b[i] = (byte) daten.getInt(i);
@@ -120,9 +120,10 @@ final class Midi {
             if (bestellt) return; bestellt = true; } h.post(this::leere);
     }
     private void leere() { String s; synchronized (stau) { s = stau.toString(); stau.setLength(0); bestellt = false; } if (s.isEmpty()) return; seite.rechne("if(window.onnoEreignis){" + s + "}", null); }
-    /** Ein paarmal fragen, wie spät es auf der Seite ist. Die schnellste Antwort ist die genaueste */
-    private void stelleUhr(int noch, double beste) {
-        long t0 = System.nanoTime(); seite.rechne("performance.now()", w -> { long t1 = System.nanoTime(); double weg = (t1 - t0) / 1e6, b = beste; try { double p = Double.parseDouble(w); if (weg < b) { b = weg; versatz = p - (t0 / 1e6 + weg / 2); } } catch (RuntimeException e) { return; } if (noch > 1) { double x = b; h.postDelayed(() -> stelleUhr(noch - 1, x), 60); } });
+    /** Fragt mehrmals, wie spät es auf der Seite ist. Jede Antwort grenzt den Versatz ein: Gelesen wurde die Uhr nach der Frage und vor der Antwort. Auf 4 ms genau reicht */
+    private void stelleUhr(int noch, double von, double bis) {
+        long t0 = System.nanoTime(); int s = seiten; seite.rechne("performance.now()", w -> { long t1 = System.nanoTime(); if (s != seiten) return; double p, v, b; try { p = Double.parseDouble(w); } catch (RuntimeException e) { return; }
+            v = Math.max(von, p - t1 / 1e6); b = Math.min(bis, p - t0 / 1e6); versatz = (v + b) / 2; if (noch > 1 && b - v > 4) h.postDelayed(() -> stelleUhr(noch - 1, v, b), 100); else if (BuildConfig.PROBE) Log.i("Onno", "Uhr auf " + (b - v) / 2 + " ms genau"); });
     }
 
     // ---------- Bluetooth ----------
