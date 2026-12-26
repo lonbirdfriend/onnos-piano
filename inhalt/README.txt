@@ -1,16 +1,28 @@
 ﻿ONNO’S PIANO
 
 Getting started
+{nur direkt}
 1. Run "Onnos-Klavier-Setup.exe". If you were given the program as a folder, copy the whole folder to the
    computer, not just the one file.
+{ende}
+{nur store}
+1. Click "Install" in the Microsoft Store. The Store looks after new versions as well.
+{ende}
 2. Switch on your keyboard or digital piano and connect it to the computer by USB. The program is meant for
    any of them with USB MIDI, ideally with 49 to 88 keys. You can also try it without one, using the mouse
    and the computer keyboard.
+{nur direkt}
 3. Double-click "Onno’s Piano". In the folder the file is called "Klavier.exe". Onno flies in, press any key
    or click, and off you go.
+{ende}
+{nur store}
+3. Click "Onno’s Piano" in the Start menu. Onno flies in, press any key or click, and off you go.
+{ende}
    The program recognises a new keyboard by itself and assumes how many keys it has. If there are more, it
    notices while you play. If the number is wrong, click the name at the top right and count the keys.
+{nur direkt}
    If Windows shows a warning the first time: "More info", then "Run anyway".
+{ende}
 Everything works without the internet (Windows 10 or 11).
 {nur suche}
 If there is a connection, the program checks at most once a day for a new version and installs it when you
@@ -18,7 +30,9 @@ close the program. Your progress and your own things are kept. You can turn this
 "For grown-ups".
 {ende}
 You can change the language in the program under "For grown-ups". Auf Deutsch steht alles in LIESMICH.txt.
+{nur direkt}
 The program can put an icon on the desktop the first time you start it.
+{ende}
 
 What does it cost?
 Nothing. Everything is free and open source. No advertising, no subscription, nothing to buy.
@@ -74,8 +88,13 @@ how many days in a row you have played. Click it, or the room on the home page, 
 - Rooms        Robbert the seal lets three more, on credit and without interest.
 - Colour Day   On Wednesdays and Saturdays the Shop has your things in other colours.
 - Walk         On the home page Onno is out and about. Places, weather and people change the further he goes.
+{nur direkt}
 - Screensaver  The sun at the top right sends Onno off at once. In the Tea Room under "Streak", "As the Windows
                screensaver" makes him the screensaver for the whole computer.
+{ende}
+{nur store}
+- Screensaver  The sun at the top right sends Onno off at once.
+{ende}
 - Arcade       You will find it in the Shop. Six small games, played with the piano keys, the pedal or the
                lever. Each one costs Kluntjes, in any order you like.
                Under "For grown-ups", parents can limit it to 10, 20 or 30 minutes a day for each player,
@@ -86,10 +105,12 @@ how many days in a row you have played. Click it, or the room on the home page, 
                Every round runs the same way. Remember it and you score more.
 - Observations Onno’s jokes. Some are included, three more packs are in the Shop: poor, adequate and “good”.
 And there are secrets. That is all we are saying.
+{nur direkt}
 Your own jokes: put a text file called "eigene-witze.txt" in the folder "daten", one joke per line. Separate
 the parts with |, the last one is the punchline. A ~ makes a small dramatic pause. For an example see
 "daten\en\witze.txt".
 Your own sayings for Onno: the same way in "eigene-sprueche.txt", laid out like "daten\en\onno.txt".
+{ende}
 
 Several players
 Near the question mark at the top you will find "Who’s playing?". Everyone can have their own progress there, up
@@ -145,10 +166,19 @@ double-click shows its notes. Click to add one, drag to move it, pull its right 
 Del to delete it. The blocks that came with the program stay as they are: you only ever change your own version.
 
 Your own songs
+{nur direkt}
 Put MIDI files (ending in .mid or .kar) in the folder "Lieder\Eigene Songs". They then appear under "Songs".
 If a file contains lyrics, they run along. Many songs in the program come with their lyrics, for the others
 use "Add lyrics".
 Your own lyrics are text files in the folder "Eigene Liedtexte".
+{ende}
+{nur store}
+Drag MIDI files (ending in .mid or .kar) onto the "Songs" page, or open them there with the button at the top.
+If a file contains lyrics, they run along. Many songs in the program come with their lyrics, for the others
+use "Add lyrics".
+The very bottom of "Songs" opens your folder. When you uninstall the app, Windows clears everything away,
+including your progress and your own songs. Copy anything you want to keep beforehand.
+{ende}
 
 If something does not work
 - The top right says "Connect a keyboard": turn the keyboard off and on and plug the USB cable in again,

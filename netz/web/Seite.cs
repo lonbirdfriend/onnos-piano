@@ -46,6 +46,7 @@ static partial class Seite {
         for (; n > 0; n--) { int a = BitConverter.ToInt32(s.Slice(i)), b = BitConverter.ToInt32(s.Slice(i + 4)); i += 8; var f = Encoding.UTF8.GetString(s.Slice(i, a)); i += a; var o = Path.GetDirectoryName(f); if (!string.IsNullOrEmpty(o)) System.IO.Directory.CreateDirectory(o); System.IO.File.WriteAllBytes(f, s.Slice(i, b).ToArray()); i += b; } }
     // Eine gemerkte Datei zurücklegen
     [JSExport] static void Zurueck(string name, double zeit, byte[] b) { var o = Path.GetDirectoryName(name); if (!string.IsNullOrEmpty(o)) System.IO.Directory.CreateDirectory(o); System.IO.File.WriteAllBytes(name, b); if (zeit > 0) System.IO.File.SetLastWriteTimeUtc(name, DateTimeOffset.FromUnixTimeMilliseconds((long)zeit).UtcDateTime); }
+    [JSExport] static bool Geste() { bool r = false; Sicher(() => r = Netz.F != null && Netz.F.Geste()); return r; } // Zurück-Geste der App
     [JSExport] static void Umgebung(string name, string wert) { System.Environment.SetEnvironmentVariable(name, wert); }
     [JSExport] static void Los() { Netz.Los(); }
     static void Sicher(Action a) { try { a(); } catch (Exception e) { JSag("fehler", e.ToString()); } }

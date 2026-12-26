@@ -11,13 +11,16 @@ const b64 = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\/
 export const probeZu = async beweis => b64(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(beweis))));
 
 // Nur Wege auf der eigenen Seite. „//boese.de“, „/\boese.de“ und „https:…“ fallen durch
-export function innererWeg(w, ursprung = location.origin) { try { if (typeof w !== 'string' || !w.startsWith('/')) return '/'; const u = new URL(w, ursprung); return u.origin === ursprung ? u.pathname + u.search + u.hash : '/'; } catch { return '/'; } }
+// In der iOS-App heißt die Herkunft onno://app. Für solche Adressen ist „origin“ laut Standard „null“, darum Protokoll und Rechner einzeln
+const herkunft = () => location.host ? location.protocol + '//' + location.host : location.origin;
+export function innererWeg(w, ursprung = herkunft()) { try { if (typeof w !== 'string' || !w.startsWith('/')) return '/'; const u = new URL(w, ursprung), o = new URL(ursprung); return u.protocol === o.protocol && u.host === o.host ? u.pathname + u.search + u.hash : '/'; } catch { return '/'; } }
 
 const speicher = () => { try { const s = globalThis.localStorage; s.setItem('onno-x', '1'); s.removeItem('onno-x'); return s; } catch { const m = new Map(); return { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, v), removeItem: k => m.delete(k) }; } };
 
 export class Anmeldung {
-  constructor(anbieter, { rueckweg = '/konto/zurueck', ablage = speicher() } = {}) {
-    this.anbieter = anbieter; this.rueckweg = rueckweg; this.ablage = ablage; this.hoerer = new Set(); this.vorher = async () => { };
+  // fenster: (adresse) => Rückkehradresse oder null. Nur in der App: Google und Apple gehen dort im Browserfenster des Systems auf, die Seite bleibt stehen
+  constructor(anbieter, { rueckweg = '/konto/zurueck', ablage = speicher(), fenster = null } = {}) {
+    this.anbieter = anbieter; this.rueckweg = rueckweg; this.fenster = fenster; this.ablage = ablage; this.hoerer = new Set(); this.vorher = async () => { };
     // Meldet sich ein anderer Reiter an oder ab, gilt das hier auch
     globalThis.addEventListener?.('storage', e => { if (e.key === AUSWEIS) this.#sag(); });
   }
@@ -29,11 +32,12 @@ export class Anmeldung {
   get an() { return !!this.wer; }
 
   async #beginne(weiter) {
-    const beweis = zufall(48), zustand = zufall(18), z = new URL(this.rueckweg, location.origin); z.searchParams.set('zustand', zustand);
+    const beweis = zufall(48), zustand = zufall(18), z = new URL(this.rueckweg, herkunft()); z.searchParams.set('zustand', zustand);
     this.#merke(OFFEN, { beweis, zustand, weiter: innererWeg(weiter), seit: Date.now() }); return { zurueck: z.href, probe: await probeZu(beweis) };
   }
   // Verlässt die Seite. „vorher“ darf den Spielstand noch sichern
-  async mit(weg, weiter = location.pathname + location.search) { const { zurueck, probe } = await this.#beginne(weiter), ziel = this.anbieter.verweis(weg, zurueck, probe); await this.vorher(); location.assign(ziel); }
+  async mit(weg, weiter = location.pathname + location.search) { const { zurueck, probe } = await this.#beginne(weiter), ziel = this.anbieter.verweis(weg, zurueck, probe); await this.vorher(); if (!this.fenster) { location.assign(ziel); return; }
+    const a = await this.fenster(ziel); if (!a) { this.#merke(OFFEN, null); throw new KontoFehler('abgebrochen'); } await this.rueckkehr(a); }
   async mailSenden(mail, weiter = location.pathname + location.search) {
     mail = (mail || '').trim(); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail) || mail.length > 200) throw new KontoFehler('mail_falsch');
     const { zurueck, probe } = await this.#beginne(weiter); await this.anbieter.mailSenden(mail, zurueck, probe); return mail; }
@@ -41,7 +45,8 @@ export class Anmeldung {
 
   // Auf der Rückkehrseite aufrufen. Liefert den Weg, auf den es weitergeht. Der Code verschwindet als Erstes aus Adresszeile und Verlauf
   async rueckkehr(adresse = location.href) {
-    const u = new URL(adresse), p = u.searchParams, o = this.#lies(OFFEN); globalThis.history?.replaceState?.(null, '', u.pathname); this.#merke(OFFEN, null);
+    if (this.fenster && !adresse.startsWith(this.rueckweg)) throw new KontoFehler('anmelden_ging_nicht');
+    const u = new URL(adresse), p = u.searchParams, o = this.#lies(OFFEN); if (!this.fenster) globalThis.history?.replaceState?.(null, '', u.pathname); this.#merke(OFFEN, null);
     if (p.get('error') || p.get('error_code')) throw new KontoFehler(p.get('error_code') === 'otp_expired' ? 'link_alt' : p.get('error') === 'access_denied' ? 'abgebrochen' : 'anmelden_ging_nicht');
     const code = p.get('code'); if (!code) throw new KontoFehler('anmelden_ging_nicht');
     if (!o) throw new KontoFehler('link_anderer_browser'); if (Date.now() - o.seit > 3600e3) throw new KontoFehler('link_alt');

@@ -26,6 +26,9 @@ static class Rechtstext {
 }
 partial class Fenster {
     UIElement EwUeber() {
+#if NETZ
+        if (Online.App) return EwTeil("Über das Programm", EwText(Spr.F("{0}, Fassung {1}", Spr.T(Person.Programm), Aktuell.Fassung)), EwText("Das Programm, seine Zeichnungen und viele Texte sind mit Hilfe von KI entstanden. Was hineinkommt und was nicht, hat ein Mensch entschieden."), EwKnoepfe(Ui.Knopf("Datenschutz und Kontakt", () => Online.Rechtliches()), Ui.Knopf("Fremde Bestandteile", () => EwLies(Rechtstext.Alle[3]))));
+#endif
         var projekt = Kaufinfo.Projekt; var da = Rechtstext.Alle.Where(t => File.Exists(Rechtstext.Datei(t))).Select(t => Ui.Knopf(t[0], () => EwLies(t))).ToList(); if (File.Exists(Rechtstext.Anleitung)) da.Insert(0, Ui.Knopf("ph-question-bold", "Anleitung öffnen", () => EwOeffne(Rechtstext.Anleitung))); if (Directory.Exists("lizenzen")) da.Add(Ui.Knopf("ph-folder-open-bold", "Lizenzen öffnen", () => EwOeffne(Path.GetFullPath("lizenzen"))));
         if (projekt != "") da.Add(Ui.Knopf("Quelltext ansehen", () => EwOeffne(projekt)));
         return EwTeil("Über das Programm", EwText(Spr.F("{0}, Fassung {1}", Spr.T(Person.Programm), Aktuell.Fassung)), EwText("Das Programm, seine Zeichnungen und viele Texte sind mit Hilfe von KI entstanden. Was hineinkommt und was nicht, hat ein Mensch entschieden."), da.Count == 0 ? null : EwKnoepfe(da.ToArray())); }

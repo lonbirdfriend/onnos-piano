@@ -101,16 +101,18 @@ export class Synth {
 
   // ---------- Klänge ----------
   setzeBank(nr, bank) { this.baenke.set(nr, bank); for (const k of this.kanaele) if (k.bankNr === nr) this.programm(k.nr, nr, k.b, k.p); }
-  vergissBank(nr) { this.baenke.delete(nr); for (const k of this.kanaele) if (k.bankNr === nr) { k.zonen = null; k.bank = null; } }
+  vergissBank(nr) { this.baenke.delete(nr); for (const k of this.kanaele) if (k.bankNr === nr) { k.zonen = null; k.bank = null; } for (const w of this.wartend) if (!w.k.zonen) w.fehlt = null; }
   setzeProbe(nr, i, d) { const b = this.baenke.get(nr), p = b && b.proben[i]; if (!p) return; if (d === null) { p.d = null; p.da = 0; return; } if (d.length < p.da) return; p.d = d; p.da = d.length; for (const v of this.stimmen) if (v.an && v.p === p) v.d = d; }
   // Bank noch nicht da: Der Kanal merkt sich den Wunsch, setzeBank löst ihn ein
-  programm(k, nr, bank, prog) { const c = this.kanaele[k]; if (!c) return -1; c.bankNr = nr; c.b = bank; c.p = prog; const b = this.baenke.get(nr); if (!b) { c.bank = null; c.zonen = null; return 0; } const z = b.zonen(bank, prog); if (!z) return -1; c.bank = b; c.zonen = z; return 0; }
+  programm(k, nr, bank, prog) { const c = this.kanaele[k]; if (!c) return -1; c.bankNr = nr; c.b = bank; c.p = prog; const b = this.baenke.get(nr); if (!b) { c.bank = null; c.zonen = null; return 0; } const z = b.zonen(bank, prog); if (!z) return -1; if (c.zonen !== z) for (const w of this.wartend) if (w.k === c) w.fehlt = null; /* wer noch wartet, spielt mit dem neuen Klang */ c.bank = b; c.zonen = z; return 0; }
   // Welche Proben braucht dieser Ton?
   static proben(zonen, t, v) { return zonen.filter(z => t >= z.kl && t <= z.kh && v >= z.vl && v <= z.vh).map(z => z.probe); }
 
   // ---------- Ereignisse. zeit in Samples seit Beginn, -1 = sofort ----------
-  ereignis(zeit, art, k, a, b, c) { if (!(zeit > this.zeit)) { this.tu(art, k, a, b, c); return; } const p = this.plan; let i = p.length; while (i > 0 && p[i - 1].zeit > zeit) i--; p.splice(i, 0, { zeit, art, k, a, b, c }); }
-  tu(art, k, a, b, c) { switch (art) { case 1: this.an(k, a, b); break; case 2: this.aus(k, a); break; case 3: this.cc(k, a, b); break; case 4: this.formen(k, a, b); break; case 5: this.biege(k, a); break; case 6: this.programm(k, a, b, c); break; case 7: this.allesAus(k); break; case 8: this.allesStill(k); break; case 9: this.lautSoll = a; break; case 10: this.filter2 = a; } }
+  // Was schon fällig ist, kommt vorher dran: Sonst überholte ein Aus, das genau jetzt eintrifft, das An, das auf den nächsten Block wartet
+  ereignis(zeit, art, k, a, b, c) { if (!(zeit > this.zeit)) { this.faellig(); this.tu(art, k, a, b, c); return; } const p = this.plan; let i = p.length; while (i > 0 && p[i - 1].zeit > zeit) i--; p.splice(i, 0, { zeit, art, k, a, b, c }); }
+  faellig() { const p = this.plan; let n = 0; while (n < p.length && p[n].zeit <= this.zeit) n++; if (n) for (const e of p.splice(0, n)) this.tu(e.art, e.k, e.a, e.b, e.c); }
+  tu(art, k, a = 0, b = 0, c = 0) { if (!Number.isFinite(a + b + c)) return; switch (art) { case 1: this.an(k, a, b); break; case 2: this.aus(k, a); break; case 3: this.cc(k, a, b); break; case 4: this.formen(k, a, b); break; case 5: this.biege(k, a); break; case 6: this.programm(k, a, b, c); break; case 7: this.allesAus(k); break; case 8: this.allesStill(k); break; case 9: this.lautSoll = a; break; case 10: this.filter2 = a; } }
   an(kn, t, w) {
     const k = this.kanaele[kn]; if (!k || t < 0 || t > 127) return -1; if (w <= 0) return this.aus(kn, t); for (const v of this.stimmen) if (v.an && v.k === k && v.taste === t && !v.los) this.lasse(v); if (!k.zonen) { if (k.bankNr >= 0 && !this.baenke.has(k.bankNr)) this.wartend.push({ k, t, w, seit: this.zeit, aus: -1, fehlt: null }); return 0; }
     const z = k.zonen.filter(z => t >= z.kl && t <= z.kh && w >= z.vl && w <= z.vh), fehlt = z.filter(x => !this.reicht(k.bank.proben[x.probe])); if (fehlt.length) { if (this.meldet) for (const x of fehlt) this.meldet(k.bankNr, x.probe); this.wartend.push({ k, t, w, seit: this.zeit, aus: -1, fehlt }); return 0; }
@@ -119,7 +121,7 @@ export class Synth {
   reicht(p) { return p.da >= p.n || p.da > 8000; }
   beginne(k, zonen, t, w) { const neu = ++this.nr; for (const z of zonen) this.stimme(k, z, t, w, neu); }
   stimme(k, z, t, w, nr) {
-    const p = k.bank.proben[z.probe]; if (!p.d || p.n < 4) return; let v = null; if (this.stimmen.length >= this.hoechst) this.verdraenge(nr); for (const x of this.vorrat) if (!x.an) { v = x; break; } if (!v) return;
+    const p = k.bank.proben[z.probe]; if (!p.d || p.n < 4) return; let v = null; for (const x of this.vorrat) if (!x.an) { v = x; break; } if (!v) return; if (this.stimmen.length >= this.hoechst) this.verdraenge(nr); /* erst nachsehen, dann verdrängen: Sonst löschte ein Schwall von Tönen alles aus, auch sich selbst */
     v.an = true; v.nr = nr; v.k = k; v.z = z; v.p = p; v.d = p.d; v.taste = t; v.ton = z.gen[46] >= 0 ? z.gen[46] : t; v.wucht = z.gen[47] > 0 ? z.gen[47] : w; v.los = v.pedal = v.lief = v.wuergt = false; v.alter = 0; v.amp = 0; v.st = v.mst = 0; v.env = v.menv = 0; v.f1 = v.f2 = 0; v.r1 = v.r2 = 1; v.x1 = v.x2 = v.h1 = v.h2 = 0; v.fc = v.hfc = -1; v.spaet = -1; v.schnitt = 0; v.duerr = 0; v.frisch = true; if (p.da < p.n && this.meldet) this.meldet(k.bankNr, z.probe);
     this.stelle(v); v.pos = v.anf; v.rest = v.vWarte; v.mrest = v.mWarte; v.klasse = v.g[57]; if (v.klasse) for (const x of this.stimmen) if (x.an && x.k === k && x.klasse === v.klasse && x.nr !== nr) { x.klasse = 0; x.schnitt = -2000; this.stelle(x); if (!x.los) this.lasse(x, true); } this.stimmen.push(v);
   }
@@ -191,11 +193,16 @@ export class Synth {
     return !(fertig || ende);
   }
   block() {
-    const p = this.plan; let n = 0; while (n < p.length && p[n].zeit <= this.zeit) { const e = p[n++]; this.tu(e.art, e.k, e.a, e.b, e.c); } if (n) p.splice(0, n);
+    if (this.plan.length) this.faellig();
     if (this.wartend.length) { const w = this.wartend; let o = 0; for (let i = 0; i < w.length; i++) { const x = w[i]; if (this.zeit - x.seit > this.warteMax) { this.verworfen++; continue; } if (!x.fehlt && x.k.zonen) { x.fehlt = x.k.zonen.filter(z => x.t >= z.kl && x.t <= z.kh && x.w >= z.vl && x.w <= z.vh); if (this.meldet) for (const z of x.fehlt) if (!this.reicht(x.k.bank.proben[z.probe])) this.meldet(x.k.bankNr, z.probe); } if (x.fehlt && x.k.bank && x.fehlt.every(z => this.reicht(x.k.bank.proben[z.probe]))) { this.beginne(x.k, x.k.zonen.filter(z => x.t >= z.kl && x.t <= z.kh && x.w >= z.vl && x.w <= z.vh), x.t, x.w); if (x.aus >= 0) { const d = Math.max(this.rate / 100, x.aus - x.seit); for (const v of this.stimmen) if (v.nr === this.nr) v.spaet = d; } continue; } w[o++] = x; } w.length = o; }
     const { L, R, H, C, stimmen } = this; L.fill(0); R.fill(0); H.fill(0); C.fill(0); let o = 0; for (let i = 0; i < stimmen.length; i++) { const v = stimmen[i]; if (this.spiele(v)) stimmen[o++] = v; else { v.an = false; v.d = v.p = v.z = null; } } stimmen.length = o;
     if (this.hallAn) this.hall.rechne(H, L, R, 1); if (this.chorAn) this.chor.rechne(C, L, R, 1); const g0 = this.laut, g1 = this.lautSoll; if (g0 === g1) for (let i = 0; i < BLOCK; i++) { L[i] *= g0; R[i] *= g0; } else { const d = (g1 - g0) / BLOCK; for (let i = 0; i < BLOCK; i++) { const g = g0 + d * (i + 1); L[i] *= g; R[i] *= g; } this.laut = g1; } this.zeit += BLOCK; this.ort = 0;
+    let s = 0; for (let i = 0; i < BLOCK; i++) s += Math.abs(L[i]) + Math.abs(R[i]); if (!(s < 1e6)) this.rette(); // Eine kaputte Zahl bliebe sonst für immer im Hall, und der Ausgang mit ihr stumm
   }
+  // Alles, was klingt oder nachklingt, fängt neu an. Klänge, Regler und geplante Töne bleiben
+  rette() { this.gerettet = (this.gerettet || 0) + 1; for (const v of this.stimmen) { v.an = false; v.d = v.p = v.z = null; v.cent = NaN; } this.stimmen.length = 0; this.wartend.length = 0; this.hall = new Hall(this.rate); this.chor = new Chor(this.rate); for (const x of [this.L, this.R, this.H, this.C]) x.fill(0); if (!Number.isFinite(this.laut)) this.laut = this.lautSoll = .6; this.ort = 0; }
+  // Kommt der Rechner nicht hinterher, klingen weniger Töne zugleich, dafür ohne Aussetzer
+  begrenze(n) { this.hoechst = n; let zuviel = this.stimmen.length - n; for (const v of this.stimmen) if (v.wuergt) zuviel--; for (; zuviel > 0; zuviel--) this.verdraenge(-1); }
   // Wie fluid_synth_write_float: füllt n Samples ab lo und ro in Schritten von li und ri. Reste vom letzten Block kommen zuerst
   rechne(n, l, lo = 0, li = 1, r = l, ro = 0, ri = 1) { while (n > 0) { if (this.ort >= BLOCK) this.block(); let k = Math.min(n, BLOCK - this.ort), q = this.ort; n -= k; this.ort += k; if (li === 1 && ri === 1) while (k--) { l[lo++] = this.L[q]; r[ro++] = this.R[q++]; } else while (k--) { l[lo] = this.L[q]; r[ro] = this.R[q++]; lo += li; ro += ri; } } return 0; }
 }
@@ -204,17 +211,22 @@ const konvex = x => 1 - konkav(1 - x);
 // ---------- Im Tonfaden des Browsers ----------
 if (typeof AudioWorkletProcessor !== 'undefined') registerProcessor('onno-klang', class extends AudioWorkletProcessor {
   constructor(o) {
-    super(); this.s = new Synth({ ...(o.processorOptions || {}), rate: sampleRate }); this.s.meldet = (b, p) => this.port.postMessage(['fehlt', b, p]); this.spL = this.spR = 0; this.n = 0; this.g = 1; this.last = 0; this.port.onmessage = e => this.nimm(e.data); this.an = true;
+    super(); this.s = new Synth({ ...(o.processorOptions || {}), rate: sampleRate }); this.s.meldet = (b, p) => this.port.postMessage(['fehlt', b, p]); this.spL = this.spR = 0; this.n = 0; this.g = 1; this.last = 0; this.ms = this.runden = 0; this.voll = this.s.hoechst; this.gehoert = 0; this.port.onmessage = e => this.nimm(e.data); this.an = true;
   }
+  // Wirft hier etwas, beendet der Browser den Tonfaden ohne ein Wort, und es bleibt still, bis jemand die Seite neu lädt
+  stolpert(e) { this.s.rette(); if (!(this.klagen > 5)) { this.klagen = (this.klagen || 0) + 1; this.port.postMessage(['gestolpert', String(e && e.stack || e)]); } }
   nimm(m) {
-    if (m instanceof Float64Array) { for (let i = 0; i < m.length; i += 6) this.s.ereignis(m[i] < 0 ? -1 : m[i] * sampleRate - this.null_(), m[i + 1], m[i + 2], m[i + 3], m[i + 4], m[i + 5]); return; }
+    this.gehoert = this.s.zeit; if (m instanceof Float64Array) { if (this.versatz === undefined) this.versatz = currentFrame - this.s.zeit; const ab = this.versatz; for (let i = 0; i < m.length; i += 6) try { this.s.ereignis(m[i] < 0 ? -1 : m[i] * sampleRate - ab, m[i + 1], m[i + 2], m[i + 3], m[i + 4], m[i + 5]); } catch (e) { this.stolpert(e); } return; } try { this.stell(m); } catch (e) { this.stolpert(e); }
+  }
+  stell(m) {
     switch (m[0]) { case 'bank': this.s.setzeBank(m[1], new Bank(m[2], m[3])); break; case 'datei': { const b = Bank.ausDatei(m[2]); if (b) this.s.setzeBank(m[1], b); break; } case 'probe': this.s.setzeProbe(m[1], m[2], m[3]); break; case 'weg': this.s.vergissBank(m[1]); break; case 'tor': m[1].onmessage = e => this.nimm(e.data); break; case 'ende': this.an = false; }
   }
-  null_() { return this.versatz || 0; } // Ereigniszeiten zählen ab Beginn der AudioContext-Uhr, der Motor zählt ab seinem ersten Block
   process(_, aus) {
-    const L = aus[0][0], R = aus[0][1] || L, n = L.length; if (this.versatz === undefined) this.versatz = currentFrame; this.s.rechne(n, L, 0, 1, R, 0, 1);
+    const L = aus[0][0], R = aus[0][1] || L, n = L.length; const t0 = Date.now(), ab = currentFrame - this.s.zeit; if (ab !== this.versatz) { if (this.versatz !== undefined) for (const e of this.s.plan) e.zeit -= ab - this.versatz; this.versatz = ab; } // Ereigniszeiten zählen ab Beginn der AudioContext-Uhr, der Motor zählt seine eigenen Blöcke. War der Knoten eine Weile nicht angeschlossen, stand nur die eine
+    if (this.s.stimmen.length && this.s.zeit - this.gehoert > 6 * sampleRate) { this.gehoert = this.s.zeit; this.s.allesAus(-1); } // Die Seite meldet sich sonst jede Sekunde. Ist sie eingefroren, kommt auch kein Loslassen mehr
+    try { this.s.rechne(n, L, 0, 1, R, 0, 1); } catch (e) { this.stolpert(e); L.fill(0); R.fill(0); } this.ms += Date.now() - t0; if ((this.runden += n) >= sampleRate / 4) { this.last = this.ms / (this.runden / sampleRate * 1000); this.ms = this.runden = 0; const h = this.s.hoechst; if (this.last > .8 && h > 40) this.s.begrenze(Math.max(40, Math.min(h, this.s.stimmen.length) * .75 | 0)); else if (this.last < .5 && h < this.voll) this.s.begrenze(Math.min(this.voll, h + 6)); }
     // Weiche Bremse, wenn es über Vollausschlag ginge (unter Windows macht das der Mischer): sofort herunter, in etwa 0,2 s zurück
     let sp = 0; for (let i = 0; i < n; i++) { const a = Math.abs(L[i]), b = Math.abs(R[i]); if (a > this.spL) this.spL = a; if (b > this.spR) this.spR = b; if (a > sp) sp = a; if (b > sp) sp = b; } const soll = sp > .985 ? .985 / sp : 1, g0 = this.g, g1 = soll < g0 ? soll : Math.min(soll, g0 + (1 - g0) * .015 + 1e-4); if (g0 < 1 || g1 < 1) { for (let i = 0; i < n; i++) { const g = soll < g0 ? soll + (g0 - soll) * Math.max(0, 1 - i / 16) : g0 + (g1 - g0) * i / n; L[i] = klemm(L[i] * g, -1, 1); R[i] = klemm(R[i] * g, -1, 1); } } this.g = g1;
-    if ((this.n += n) >= 1024) { this.n = 0; this.port.postMessage(['pegel', Math.min(1, this.spL), Math.min(1, this.spR), this.s.stimmen.length, this.s.zeit + (this.versatz || 0), this.s.verworfen]); this.spL = this.spR = 0; } return this.an;
+    if ((this.n += n) >= 1024) { this.n = 0; this.port.postMessage(['pegel', Math.min(1, this.spL), Math.min(1, this.spR), this.s.stimmen.length, this.s.zeit + (this.versatz || 0), this.s.verworfen, this.last]); this.spL = this.spR = 0; } return this.an;
   }
 });

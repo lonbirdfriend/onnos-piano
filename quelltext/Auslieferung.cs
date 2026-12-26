@@ -26,6 +26,19 @@ static class Fest {
     static string Wort(string name) { var l = Teil(name); return l == null || l.Count == 0 ? "" : l[0]; }
     // Fassung aus dem Microsoft Store: Den Nachschub liefert der Store, das Programm sucht selbst nie
     public static bool Store { get { return Wort("vertrieb") == "store"; } }
+    // ---------- Wohin mit Eigenem ----------
+    // Aus dem Store liegt das Programm in einem Ordner, in den niemand schreiben darf. Dann kommt alles Eigene an die eine Stelle Daten. Sonst bleibt es, wo es immer war: Songs, Loops und Klänge neben dem Programm, der Spielstand in AppData
+#if NETZ
+    static string Paket { get { return null; } }
+#else
+    [System.Runtime.InteropServices.DllImport("kernel32", CharSet = System.Runtime.InteropServices.CharSet.Unicode)] static extern int GetCurrentPackageFamilyName(ref int lang, StringBuilder name);
+    static string Paket { get { try { int n = 256; var s = new StringBuilder(n); return GetCurrentPackageFamilyName(ref n, s) == 0 ? s.ToString() : null; } catch (EntryPointNotFoundException) { return null; } } }
+#endif
+    // Der Ordner vom Paket heißt für den Explorer genauso wie für das Programm. AppData biegt Windows bei Paketen um, „Ordner öffnen“ ginge dort ins Leere
+    static string daten; static string Daten { get { if (daten != null) return daten; var o = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData); var p = Paket; o = p != null ? Path.Combine(o, "Packages", p, "LocalState") : Path.Combine(o, "Onnos Klavier"); Directory.CreateDirectory(o); return daten = o; } }
+    public static string Eigen(string name) { return Store ? Path.Combine(Daten, name.Replace('/', '\\')) : Dateidialog.Fest(name); }
+    public static string Spielstand { get { return Store ? Daten : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), Person.Ordner); } }
+    public static string Lieder { get { return Eigen("Lieder/Eigene Songs"); } }
     public static void Sprueche(Dictionary<string, List<Spruch>> alle) {
         foreach (var z in Teil(Spr.En ? "sprueche-en" : "sprueche") ?? new List<string>()) { var t = z.Split('|'); if (t.Length < 3 || t[2].Trim() == "") continue; List<Spruch> l; if (!alle.TryGetValue(t[0].Trim(), out l)) alle[t[0].Trim()] = l = new List<Spruch>(); l.Add(new Spruch { Haltung = t[1].Trim(), Text = t[2].Trim(), Klein = t.Length > 3 ? t[3].Trim() : "" }); } }
     public static IEnumerable<string> Worte { get { return Teil("worte-en") ?? new List<string>(); } }
@@ -37,8 +50,8 @@ partial class Fenster { void TempoLauf() { } }
 partial class OnnoBuehne { static Random Wurf() { return new Random(); } static readonly List<Stueck> NurProbe = null; }
 // Ohne den nachgestellten ersten Start liegt alles Eigene immer am gewöhnlichen Ort
 static class Erststart {
-    public const bool An = false; public static string Eigen(string name) { return Dateidialog.Fest(name); }
-    public static string Stand { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), Person.Ordner, "stand.txt"); } }
+    public const bool An = false; public static string Eigen(string name) { return Fest.Eigen(name); }
+    public static string Stand { get { return Path.Combine(Fest.Spielstand, "stand.txt"); } }
 }
 #endif
 // Die Startprobe gibt es auch in der Auslieferung, sonst wüsste niemand, ob genau diese exe läuft

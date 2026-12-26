@@ -16,9 +16,9 @@ partial class Fenster {
         g.Drop += (s, e) => { e.Handled = true; var f = e.Data.GetData(DataFormats.FileDrop) as string[]; if (f == null || f.Length == 0 || decke.Visibility == Visibility.Visible) return; Activate(); LiederHolen(f); }; }
     // Erst lesen, dann kopieren: Was sich nicht öffnen lässt, kommt gar nicht erst in die Liste. Was schon da ist, wird nicht doppelt
     void LiederHolen(string[] was) {
-        var ordner = Path.GetFullPath("Lieder/Eigene Songs"); var da = new List<string>(); string klage = null;
+        var ordner = Klavier.Fest.Lieder; var da = new List<string>(); string klage = null;
         foreach (var f in was) try {
-            var endung = Path.GetExtension(f).ToLowerInvariant(); if (!midiEndungen.Contains(endung)) throw new Exception(Spr.T("Das ist keine MIDI-Datei.")); Lied.Lade(f); if (Path.GetFullPath(f).StartsWith(Path.GetFullPath("Lieder") + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)) { da.Add(Path.GetFullPath(f)); continue; }
+            var endung = Path.GetExtension(f).ToLowerInvariant(); if (!midiEndungen.Contains(endung)) throw new Exception(Spr.T("Das ist keine MIDI-Datei.")); Lied.Lade(f); if (new[] { Path.GetFullPath("Lieder"), ordner }.Any(o => Path.GetFullPath(f).StartsWith(o + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))) { da.Add(Path.GetFullPath(f)); continue; }
             var b = File.ReadAllBytes(f); Directory.CreateDirectory(ordner); var ziel = Directory.GetFiles(ordner).FirstOrDefault(x => new FileInfo(x).Length == b.Length && File.ReadAllBytes(x).SequenceEqual(b)); if (ziel == null) { ziel = Ablage.Frei(ordner, Path.GetFileNameWithoutExtension(f), endung == ".kar" ? ".kar" : ".mid"); Ablage.Versuche(() => File.WriteAllBytes(ziel, b)); } da.Add(ziel);
         } catch (Exception e) { klage = e.Message; }
         if (da.Count == 0) { Hinweis("ph-x-bold", Spr.F("Das Lied lässt sich nicht öffnen. {0}", klage), F.C("#FF5D6C")); return; }

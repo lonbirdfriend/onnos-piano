@@ -12,11 +12,22 @@ This version never connects to the internet by itself.
 {ende}
 
 What is stored on this computer
+{nur direkt}
 - Progress, settings and chosen language: %APPDATA%\OnnosKlavier
 - Your own songs, loops, lyrics and sounds: in the program folder
+{ende}
+{nur store}
+- Progress, settings, chosen language, your own songs, loops, lyrics and sounds: in the app’s data folder, %LOCALAPPDATA%\Packages\…OnnosKlavier…\LocalState
+{ende}
 - Photos of Onno’s room, if you take any: in your Pictures folder
 - Working files for your own sounds: in the folder for temporary files
-We never see any of it. When you uninstall the program, you can have your progress and your own songs deleted too. Photos stay until you delete them yourself.
+We never see any of it.
+{nur direkt}
+When you uninstall the program, you can have your progress and your own songs deleted too. Photos stay until you delete them yourself.
+{ende}
+{nur store}
+When you uninstall the app, Windows deletes the data folder, including your progress and your own songs. Copy anything you want to keep beforehand. Photos stay until you delete them yourself.
+{ende}
 
 Microphone
 It is on only while you record a sound of your own in the Studio, for no more than 15 seconds at a time. The recording stays on this computer.

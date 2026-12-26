@@ -19,7 +19,7 @@ export function wege(k, kasten, { los, senden, pruefen, mailText, fertig, vorweg
 // -> true, wenn jemand angemeldet ist. Google und Apple verlassen die Seite und kommen über den Rückweg wieder
 export async function anmelden(k, { weiter, warum } = {}) {
   const { t } = k; if (k.anmeldung?.an) return true;
-  if (!k.anmeldung) { await dialog(t('ohne_titel'), t, (b, zu) => b.append(h('p', {}, t('ohne_text')), h('div.reihe', {}, knopf(t('zu'), () => zu())))).ende; return false; }
+  if (!k.anmeldung || k.ohneWege) { await dialog(t('ohne_titel'), t, (b, zu) => b.append(h('p', {}, t('ohne_text')), h('div.reihe', {}, knopf(t('zu'), () => zu())))).ende; return false; }
   const d = dialog(t(warum ? 'anmelden' : 'an_titel'), t, (b, zu) => wege(k, b, { vorweg: [h('p.leise', {}, warum || t('an_text'))], los: w => k.anmeldung.mit(w, weiter), senden: m => k.anmeldung.mailSenden(m, weiter), pruefen: (m, c) => k.anmeldung.mailPruefen(m, c), fertig: () => zu(true) }));
   const ab = k.anmeldung.horche(a => a && d.zu(true)); try { return await d.ende === true; } finally { ab(); } // der Link kann auch in einem anderen Reiter aufgegangen sein
 }
@@ -43,5 +43,5 @@ export async function zeigeSong(k, text, { titel, herkunft } = {}) {
     b.append(h('form.spalte', { onsubmit: e => { e.preventDefault(); ja.click(); } }, h('label.feld', {}, h('span', {}, t('z_song')), feld), h('p.leise.klein', {}, t('z_name', name(ich.name, t.sprache)), '. ', t('z_hilfe')), /^herkunft\|/m.test(s.datei) && h('p.leise.klein', {}, t('z_nach')), h('label.haken', {}, ok, h('span', {}, t('z_regeln'))), k.seiten.regeln && h('a.klein', { href: k.seiten.regeln, target: '_blank', rel: 'noopener' }, t('regeln')), sag, h('div.reihe', {}, ja, knopf(t('abbrechen'), () => zu(null))))); }).ende.then(x => x || null);
 }
 export async function teile(k, song) {
-  const url = new URL(k.songAdresse(song.id), location.origin).href; if (navigator.share && matchMedia('(pointer: coarse)').matches) try { await navigator.share({ title: song.titel, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+  const url = new URL(k.songAdresse(song.id), location.href).href; if (k.huelle) { await k.huelle.teile(song.titel, url).catch(() => 0); return; } if (navigator.share && matchMedia('(pointer: coarse)').matches) try { await navigator.share({ title: song.titel, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(url); hinweis(k.t('b_kopiert')); } catch { dialog(k.t('b_teilen'), k.t, b => { const f = h('input', { type: 'text', readOnly: true, value: url }); b.append(f); f.select(); }); } }

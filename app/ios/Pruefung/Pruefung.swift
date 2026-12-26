@@ -25,7 +25,7 @@ final class Pruefung: XCTestCase {
         let a = XCTAttachment(string: s); a.name = "ergebnis"; a.lifetime = .keepAlways; add(a)
         return try XCTUnwrap(JSONSerialization.jsonObject(with: Data(s.dropFirst(5).utf8)) as? [String: Any], s)
     }
-    private func bild(_ name: String) { let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
+    private func bild(_ name: String) { usleep(300_000); let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
     private func erlaube() { let a = system.alerts.firstMatch; if a.exists { bild("erlaubnis"); a.buttons.element(boundBy: a.buttons.count - 1).tap() } }
     private func tippe(_ x: Double, _ y: Double) { app.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)).tap() }
 
@@ -52,7 +52,7 @@ final class Pruefung: XCTestCase {
         await t('sofort', async () => { const x = new XMLHttpRequest(); x.open('GET', '/spielen/gross.bin', false); x.overrideMimeType('text/plain; charset=x-user-defined'); x.send(); return [x.status, x.responseText.length, x.responseText.charCodeAt(200) & 255]; });
         await t('arbeiter', () => new Promise((j, n) => { const w = new Worker('/spielen/dienst.js', { type: 'module' }); w.onmessage = e => j(e.data); w.onerror = e => n(new Error('Worker ' + e.message)); w.postMessage(0); }));
         await t('worklet', async () => { const c = new AudioContext(); await c.audioWorklet.addModule('/spielen/worklet.js'); const k = new AudioWorkletNode(c, 'probe', { numberOfInputs: 0 }), m = c.createAnalyser(); const da = new Promise(j => k.port.onmessage = e => j(e.data)); k.connect(m).connect(c.destination); await c.resume(); await da; await warte(400); const f = new Float32Array(512); m.getFloatTimeDomainData(f); window.C = c; return [c.state, c.sampleRate, Math.max(...f).toFixed(2), (c.baseLatency * 1000).toFixed(1), c.currentTime > .1]; });
-        await t('mikro', async () => { const s = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false } }), a = [s.getAudioTracks()[0].label, navigator.audioSession && navigator.audioSession.type]; s.getTracks().forEach(x => x.stop()); a.push(navigator.audioSession && navigator.audioSession.type); return a; }, 25000);
+        await t('mikro', async () => { const s = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false } }), a = [s.getAudioTracks()[0].label, navigator.audioSession && navigator.audioSession.type]; s.getTracks().forEach(x => x.stop()); await warte(300); a.push(navigator.audioSession && navigator.audioSession.type); return a; }, 25000);
         await t('info', () => new Promise(j => { window.onnoAntwort = (n, g, w) => j([n, g, w]); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: 7, was: 'info' })); }));
         await t('ausgesperrt', async () => { try { await fetch('https://example.com/'); return 'offen'; } catch { return 'zu'; } });
         const vorbei = []; window.onnoEreignis = (w, x) => vorbei.push([w, x]);
@@ -83,6 +83,7 @@ final class Pruefung: XCTestCase {
         const ab = performance.now(); let laut = 0; const da = () => window.kern && document.documentElement.classList.contains('da'), horch = async ms => { laut = 0; for (const bis = performance.now() + ms; performance.now() < bis && laut < .001;) { laut = Math.max(laut, K.M.klang_pegel(0)); await warte(20); } return +laut.toFixed(4); };
         await t('da', async () => { while (!da()) await warte(100); return Math.round(performance.now() - ab); }, 170000); if (!da()) { r.fehler = window.letzterFehler || document.getElementById('satz').textContent; return r; }
         await stand('da'); await warte(4000); await grund(); await t('ton', () => horch(15000), 20000); await t('laeuft', async () => [K.laeuft(), K.M.klang_verzug()]);
+        await t('mikro', async () => { const s = await navigator.mediaDevices.getUserMedia({ audio: true }), a = [s.getAudioTracks().length, navigator.audioSession.type]; s.getTracks().forEach(x => x.stop()); await warte(600); a.push(navigator.audioSession.type, K.laeuft()); return a; }, 30000);
         await keyboard(); await t('tastenton', async () => { const p = horch(4000); await ios({ was: 'probeton', worte: [0x20904064] }); const l = await p; await ios({ was: 'probeton', worte: [0x20804000] }); return l; });
         await stand('hintergrund'); let weg = false; document.addEventListener('visibilitychange', () => { if (document.hidden) weg = true; }); await t('zurueck', async () => { for (let i = 0; i < 200 && !(weg && !document.hidden); i++) await warte(100); await warte(2500); const l = K.laeuft(), p = horch(4000); await ios({ was: 'probeton', worte: [0x20904364] }); const h = await p; await ios({ was: 'probeton', worte: [0x20804300] }); return [weg, l, h]; }, 40000);
         for (const o of ['Studio', 'Songs', 'Lernen', 'Looper', 'Instrumente']) { kern.Sag('geh\\0' + o); await warte(1800); await stand('bild-' + o); await warte(2500); }
@@ -92,7 +93,7 @@ final class Pruefung: XCTestCase {
         let da = warte(180, { $0 == "da" }, erlaube)
         try XCTSkipIf(da.contains("\"ersatz\":true"), "Nur die Ersatzseite")
         sleep(1); bild("da")
-        warte(25, { $0 == "hintergrund" }) { tippe(0.5, 0.86) }
+        warte(60, { $0 == "hintergrund" }) { erlaube(); if !system.alerts.firstMatch.exists { tippe(0.5, 0.86) } }
         bild("gespielt")
         if stand == "hintergrund" { XCUIDevice.shared.press(.home); sleep(3); app.activate(); sleep(1); bild("zurueck") }
         for o in ["Studio", "Songs", "Lernen", "Looper", "Instrumente"] { warte(40, { $0 == "bild-" + o }); bild("seite-" + o) }

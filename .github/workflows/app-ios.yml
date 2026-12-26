@@ -93,6 +93,8 @@ jobs:
           set -o pipefail; xcodebuild build-for-testing -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPHONE" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > "$RUNNER_TEMP/bau.txt" 2>&1 || { grep -E "error|warning: .*nearly|BUILD" "$RUNNER_TEMP/bau.txt" | sort -u | head -60; tail -15 "$RUNNER_TEMP/bau.txt"; exit 1; }
           grep -E "warning:" "$RUNNER_TEMP/bau.txt" | sort -u | head -40 || true; tail -1 "$RUNNER_TEMP/bau.txt"
           du -sh "$RUNNER_TEMP"/dd/Build/Products/*/OnnosKlavier.app
+          # Nur fürs Prüfen: Damit darf die App sich selbst ein Keyboard vorspielen (App/Midi.swift, probekeyboard)
+          plutil -insert UIBackgroundModes -json '["audio"]' "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/OnnosKlavier.app/Info.plist"
       - name: Auf dem iPhone prüfen
         id: iphone
         run: |
@@ -102,7 +104,7 @@ jobs:
       - name: Auf dem iPad prüfen
         if: success() || failure() && steps.iphone.outcome == 'failure'
         run: |
-          xcrun simctl shutdown "$IPHONE" || true
+          xcrun simctl shutdown "$IPHONE" || true; plutil -remove UIBackgroundModes "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/OnnosKlavier.app/Info.plist"
           e=0; xcodebuild test-without-building -project app/ios/OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination "id=$IPAD" -derivedDataPath "$RUNNER_TEMP/dd" -resultBundlePath "$RUNNER_TEMP/ipad.xcresult" -only-testing:"Pruefung/Pruefung/$T" > "$RUNNER_TEMP/ipad.txt" 2>&1 || e=$?
           grep -E "ERGEBNIS|error:|Test Case|\*\* TEST" "$RUNNER_TEMP/ipad.txt" | cut -c1-6000 || true; exit $e
       - name: Bilder herausholen
@@ -118,7 +120,7 @@ jobs:
                   if e in ('.png', '.heic', '.jpeg', '.jpg'): subprocess.call(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', '-Z', '1400', os.path.join(von, f), '--out', '%s/%s-%02d-%s.jpg' % (nach, g, n, w)], stdout=subprocess.DEVNULL)
                   elif e == '.txt': os.replace(os.path.join(von, f), '%s/%s-%02d-%s.txt' % (nach, g, n, w))
           P
-          done; cp "$RUNNER_TEMP"/*.txt "$RUNNER_TEMP/bilder/" 2>/dev/null; cp ~/Library/Logs/DiagnosticReports/OnnosKlavier* "$RUNNER_TEMP/bilder/" 2>/dev/null; ls "$RUNNER_TEMP/bilder"
+          done; cp "$RUNNER_TEMP"/*.txt "$RUNNER_TEMP/bilder/" 2>/dev/null || true; cp ~/Library/Logs/DiagnosticReports/OnnosKlavier* "$RUNNER_TEMP/bilder/" 2>/dev/null || true; ls "$RUNNER_TEMP/bilder"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

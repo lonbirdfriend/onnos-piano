@@ -31,7 +31,7 @@ partial class Fenster {
     class LiedGriff { public string Datei; public Action HerzDrehen; public Action<string> Oeffnen; }
     class LiedEintrag { public string Datei, Ordner, Heu; public Color Farbe; } readonly Dictionary<string, FrameworkElement> songKarten = new Dictionary<string, FrameworkElement>(); // Block und Datei -> Karte
     void ZeigeSongs() {
-        HoeheMerken(); songKarten.Clear(); var s = new StackPanel { Margin = new Thickness(24, 4, 12, 16) }; string eigene = Path.GetFullPath("Lieder/Eigene Songs"); Action<string> wahl = Oeffne; const string seite = "songs";
+        HoeheMerken(); songKarten.Clear(); var s = new StackPanel { Margin = new Thickness(24, 4, 12, 16) }; string eigene = Klavier.Fest.Lieder; Action<string> wahl = Oeffne; const string seite = "songs";
         var ordner = Directory.GetDirectories("Lieder").OrderBy(OrdnerNr).ThenBy(x => x).Where(o => Path.GetFileName(o) != "Eigene Songs" && Directory.GetFiles(o, "*.mid").Length > 0).ToList();
         var alle = new List<LiedEintrag>(); Action<string, Color> lies = (o, c) => { foreach (var f in LiederIn(o)) alle.Add(new LiedEintrag { Datei = f, Ordner = o, Farbe = c }); }; for (int i = 0; i < ordner.Count; i++) lies(ordner[i], farben[i % farben.Length]); if (Directory.Exists(eigene)) lies(eigene, F.C("#FF7A59"));
         var lieb = alle.Where(x => Lieb.Ist(Lieb.Lied(x.Datei))).ToList(); if (songOrdner == Lieblinge && lieb.Count == 0) songOrdner = null; var zuletzt = Stand.Alle("zuletzt:").OrderByDescending(x => x.Value).Take(4).Select(x => alle.FirstOrDefault(f => Path.GetFileName(f.Datei) == x.Key.Substring(8))).Where(f => f != null).ToList();

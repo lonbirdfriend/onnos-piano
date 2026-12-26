@@ -8,9 +8,6 @@ final class Webdateien: NSObject, WKURLSchemeHandler {
     private var offen = Set<ObjectIdentifier>()
     private var gaeste: [String: URL] = [:]
 
-    // Dieselben Umleitungen wie in vercel.json
-    private static let andere = ["/board", "/konto", "/konto/zurueck", "/konto/programm"]
-
     // Eine Datei von draußen für die Seite lesbar machen. Die Adresse kennt nur, wer sie bekommen hat
     func gast(_ datei: URL) -> String {
         let k = UUID().uuidString
@@ -24,7 +21,7 @@ final class Webdateien: NSObject, WKURLSchemeHandler {
     }
     // „/spielen“ statt „/spielen/“: Die Adresse mit Schrägstrich, sonst stimmen die Verweise auf der Seite nicht
     func ordner(_ u: URL) -> URL? {
-        guard let w = weg(u), !w.hasSuffix("/"), !Self.andere.contains(w), var t = URLComponents(url: u, resolvingAgainstBaseURL: false) else { return nil }
+        guard let w = weg(u), !w.hasSuffix("/"), var t = URLComponents(url: u, resolvingAgainstBaseURL: false) else { return nil }
         var ja: ObjCBool = false
         guard FileManager.default.fileExists(atPath: wurzel.appendingPathComponent(w).path, isDirectory: &ja), ja.boolValue else { return nil }
         t.percentEncodedPath += "/"
@@ -33,7 +30,6 @@ final class Webdateien: NSObject, WKURLSchemeHandler {
     private func datei(_ u: URL) -> URL? {
         guard var w = weg(u) else { return nil }
         if w.hasPrefix("/.gast/") { return gaeste[String(w.dropFirst(7))] }
-        if Self.andere.contains(w) { w = "/spielen/konto-seite.html" }
         if w.isEmpty || w.hasSuffix("/") { w += "index.html" }
         return wurzel.appendingPathComponent(w)
     }

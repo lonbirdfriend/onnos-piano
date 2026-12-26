@@ -242,7 +242,8 @@ partial class Studio : IDisposable {
     Studio(Studio s) { var neu = new Dictionary<Muster, Muster>(); foreach (var m in s.Bausteine.Select(b => b.M).Distinct()) { var n = m.Kopie(); n.Id = m.Id; n.Sorte = m.Sorte; n.Paket = m.Paket; neu[m] = n; } Bausteine.AddRange(s.Bausteine.Select(b => new Baustein { M = neu[b.M], Spur = b.Spur, Stufen = b.Stufen, Start = b.Start, Lang = b.Lang, Fein = b.Fein })); foreach (var x in s.Spuren) { var y = x.Kopie(); y.Stumm = x.Stumm; y.Solo = x.Solo; Spuren.Add(y); } s.Harmonie.CopyTo(Harmonie, 0); bpm = s.bpm; tonart = s.tonart; Name = s.Name; }
 #if NETZ
     // fertig: Nummer der Musikdatei auf der Seite oder ein Fehler
-    public void AlsDatei(Action<double> stand, Func<bool> ab, Action<int, string> fertig) { Studio2 t; LoopKlaenge.Warten = true; try { t = new Studio2(this); } finally { LoopKlaenge.Warten = false; } new Thread(() => t.Schreib(stand, ab, fertig)).Start(); }
+    public void AlsDatei(Action<double> stand, Func<bool> ab, Action<int, string> fertig) { Studio2 t; LoopKlaenge.Warten = true; try { t = new Studio2(this); } finally { LoopKlaenge.Warten = false; } new Thread(() => MitKlage(t.Schreib(stand, ab, fertig), e => fertig(0, e.Message))).Start(); }
+    internal static IEnumerable<double> MitKlage(IEnumerable<double> l, Action<Exception> klage) { using (var e = l.GetEnumerator()) while (true) { double w; try { if (!e.MoveNext()) yield break; w = e.Current; } catch (Exception x) { klage(x); yield break; } yield return w; } } // sonst stünde „Musikdatei entsteht“ für immer da
 #endif
     class Studio2 {
         readonly SEr[] f; readonly List<StudioSpur> spuren; readonly Teil[] teile; readonly double bpm, bis;

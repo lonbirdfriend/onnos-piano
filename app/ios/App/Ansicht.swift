@@ -95,7 +95,10 @@ final class Ansicht: UIViewController {
     }
     func oeffne(_ l: [URL]) {
         loadViewIfNeeded()
-        for u in l where u.isFileURL {
+        for u in l {
+            // Der Verweis aus der Anmelde-Mail, onnosklavier://konto/zurueck?…
+            if u.scheme?.lowercased() == Werte.rueckkehr { tu("window.onnoEreignis&&window.onnoEreignis('rueckkehr',\(json(u.absoluteString)))"); continue }
+            guard u.isFileURL else { continue }
             // Liegt im Eingang der App (Documents/Inbox). Umziehen, sonst sammelt sich dort alles an
             guard let z = try? Ablage.platz(u.lastPathComponent), (try? FileManager.default.moveItem(at: u, to: z)) != nil || (try? FileManager.default.copyItem(at: u, to: z)) != nil else { continue }
             tu("void onnoIos.datei(\(json(u.lastPathComponent)),\(json(dateien.gast(z))))")
@@ -141,7 +144,7 @@ extension Ansicht: WKNavigationDelegate, WKDownloadDelegate {
         case Werte.schema:
             if let o = dateien.ordner(u) { darf(.cancel); w.load(URLRequest(url: o)); return }
             // Vom Impressum zurück ins Programm: Das läuft dahinter ja noch
-            if w !== web, u.path.hasPrefix("/spielen"), !u.path.contains("konto") { darf(.cancel); dismiss(animated: true); return }
+            if w !== web, u.path.hasPrefix("/spielen") { darf(.cancel); dismiss(animated: true); return }
             darf(.allow)
         case "about": darf(.allow)
         case "blob", "data": darf(haupt ? .cancel : .allow)
