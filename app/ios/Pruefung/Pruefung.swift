@@ -108,14 +108,28 @@ final class Pruefung: XCTestCase {
         const l = await new Promise((j, n) => { const a = indexedDB.open('onno-dateien', 1); a.onsuccess = () => { const b = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); b.onsuccess = () => { a.result.close(); j(b.result); }; b.onerror = () => n(b.error); }; a.onerror = () => n(a.error); }); r.dateien = l;
         await grund(); await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000); await warte(2500); await stand('da'); await warte(2500); r.fehler = window.letzterFehler || null; return r;
         """, "en")
-        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .portrait }
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
         warte(180, { $0 == "da" }); bild("neustart-en")
         let z = try ende(20)
         XCTAssertEqual(z["gemerkt"] as? String, "da"); XCTAssertEqual(z["gelesen"] as? Int, 300_000); XCTAssertFalse((z["dateien"] as? [Any] ?? []).isEmpty, "Kein Spielstand")
-        // Das eigene Fenster für Keyboards
-        XCUIDevice.shared.orientation = .landscapeLeft
+        // Dateien aus anderen Apps, das Fenster für Keyboards, Teilen, und was passiert, wenn iOS den Prozess der Seite beendet
         app.terminate()
-        starte(Self.kopf + "webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: 0, was: 'bluetooth' })); await stand('fenster'); await warte(5000); return r;")
-        warte(20, { $0 == "fenster" }); sleep(2); bild("keyboards")
+        starte(Self.kopf + """
+        let n = 90000; const alt = window.onnoAntwort, da = new Map(); window.onnoAntwort = (m, g, w) => da.has(m) ? da.get(m)([g, w]) : alt(m, g, w); const H = (was, a) => new Promise(j => { da.set(++n, j); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: n, was, ...a })); }), b64 = b => btoa(String.fromCharCode(...b));
+        await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000);
+        const noten = [0, 0x90, 60, 80, 0x60, 0x80, 60, 0, 0, 0x90, 64, 80, 0x60, 0x80, 64, 0, 0, 0x90, 67, 80, 0x60, 0x80, 67, 0, 0, 0xFF, 0x2F, 0], mid = [77, 84, 104, 100, 0, 0, 0, 6, 0, 0, 0, 1, 0, 96, 77, 84, 114, 107, 0, 0, 0, noten.length, ...noten];
+        await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
+        await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
+        await stand('teilen'); await t('teilen', () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); }, 25000);
+        await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await ios({ was: 'probeabsturz' }); return r;
+        """)
+        for o in ["bild-mid", "bild-kurz"] { warte(180, { $0 == o }); bild(o) }
+        warte(20, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
+        warte(20, { $0 == "teilen" }); sleep(3); bild("teilen")
+        for n in ["Schließen", "Close", "header.closeButton"] where app.buttons[n].firstMatch.exists { app.buttons[n].firstMatch.tap(); break }
+        sleep(1); if stand == "teilen" { tippe(0.02, 0.5) }
+        let s = warte(30, { $0.hasPrefix("absturz") }); print("ERGEBNIS Dateien: \(s)"); XCTAssertTrue(s.contains("\"teilen\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"unfug\":false"), s)
+        let bis = Date() + 60; while Date() < bis, stand != "NEU GELADEN" { usleep(300_000) }
+        XCTAssertEqual(stand, "NEU GELADEN"); sleep(8); bild("nach-absturz")
     }
 }

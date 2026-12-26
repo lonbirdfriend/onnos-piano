@@ -13,7 +13,8 @@ enum Pruefhilfe {
     }()
     static func stand(_ t: String) { schild.accessibilityLabel = t; print("PRUEFUNG " + t) }
     static func los(_ a: Ansicht) {
-        guard let js = ProcessInfo.processInfo.environment["ONNO_PRUEF"], schild.superview == nil else { return }
+        guard let js = ProcessInfo.processInfo.environment["ONNO_PRUEF"] else { return }
+        if schild.superview != nil { stand("NEU GELADEN"); return }
         stand("wartet")
         a.view.addSubview(schild)
         a.web.callAsyncJavaScript(js, arguments: [:], in: nil, in: .page) { r in

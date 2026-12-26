@@ -5,8 +5,8 @@ enum Nachhilfe {
       if (location.protocol !== 'onno:' || window.onnoIos) return; const ios = x => webkit.messageHandlers.ios.postMessage(x);
 
       // ---------- Ton trotz Stummschalter. Solange ein Mikrofon offen ist, muss WebKit auf Aufnehmen und Wiedergeben stehen, sonst lehnt es ab. Das Umstellen wirkt erst einen Augenblick später ----------
-      const warte = ms => new Promise(r => setTimeout(r, ms)), art = x => { try { if (navigator.audioSession) navigator.audioSession.type = x; } catch { } }; art('playback'); const md = navigator.mediaDevices; let offen = 0;
-      if (md && md.getUserMedia) { const hol = md.getUserMedia.bind(md), zu = () => { if (!--offen) art('playback'); }; md.getUserMedia = async w => { offen++; try { let s; for (const [x, ms] of [['play-and-record', 30], ['play-and-record', 250], ['auto', 250], ['auto', 1000]]) { art(x); await warte(ms); try { s = await hol(w); break; } catch (e) { if (e.name !== 'InvalidStateError' || ms === 1000) throw e; } }
+      const warte = ms => new Promise(r => setTimeout(r, ms)), art = x => { try { if (navigator.audioSession) navigator.audioSession.type = x; } catch { } }; art('playback'); let offen = 0;
+      const MD = globalThis.MediaDevices && MediaDevices.prototype; /* am Prototyp: navigator.mediaDevices selbst baut WebKit zwischendurch neu */ if (MD && MD.getUserMedia) { const alt = MD.getUserMedia, zu = () => { if (!--offen) art('playback'); }; MD.getUserMedia = async function (w) { offen++; try { let s; for (const [x, ms] of [['play-and-record', 30], ['play-and-record', 250], ['auto', 250], ['auto', 1000]]) { art(x); await warte(ms); try { s = await alt.call(this, w); break; } catch (e) { if (e.name !== 'InvalidStateError' || ms === 1000) throw e; } }
         for (const t of s.getTracks()) { offen++; let da = true; const ende = () => { if (da) { da = false; zu(); } }, halt = t.stop.bind(t); t.stop = () => { halt(); ende(); }; t.addEventListener('ended', ende); } return s; } finally { zu(); } }; }
 
       // ---------- Dateiauswahl des Systems statt des Menüs mit Fotos und Kamera ----------
