@@ -123,8 +123,15 @@ final class Ansicht: UIViewController {
             einmal?(ja); einmal = nil
         }
         if let p = v.popoverPresentationController { p.sourceView = view; p.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1); p.permittedArrowDirections = [] }
-        zeige(v)
+        // iOS 26 zeigt auf dem quer gehaltenen iPhone keinen Knopf zum Schließen, und Tippen daneben tut dort nichts. Darum schließt die App selbst
+        oberste.present(v, animated: true) { [weak self, weak v] in
+            guard let self, let v, UIDevice.current.userInterfaceIdiom == .phone, let flaeche = v.presentationController?.containerView else { return }
+            let d = Daneben(v.view) { [weak v] in v?.presentingViewController?.dismiss(animated: true) { einmal?(false); einmal = nil } }
+            let g = UITapGestureRecognizer(target: d, action: #selector(Daneben.getippt)); g.delegate = d; g.cancelsTouchesInView = false
+            flaeche.addGestureRecognizer(g); self.daneben = d
+        }
     }
+    private var daneben: Daneben?
     fileprivate func frage(_ text: String, _ knoepfe: [(String, UIAlertAction.Style, (UIAlertController) -> Void)], feld: String? = nil) {
         let a = UIAlertController(title: nil, message: text, preferredStyle: .alert)
         if let feld { a.addTextField { $0.text = feld } }
@@ -219,4 +226,14 @@ extension Ansicht: WKUIDelegate {
         guard view.window != nil else { fertig(nil); return }
         frage(text, [(wort("Abbrechen"), .cancel, { _ in fertig(nil) }), (wort("OK"), .default, { a in fertig(a.textFields?.first?.text) })], feld: vor ?? "")
     }
+}
+
+// Hört nur auf Berührungen neben dem Fenster
+private final class Daneben: NSObject, UIGestureRecognizerDelegate {
+    private weak var fenster: UIView?
+    private let tu: () -> Void
+    init(_ fenster: UIView, _ tu: @escaping () -> Void) { self.fenster = fenster; self.tu = tu }
+    @objc func getippt() { tu() }
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive t: UITouch) -> Bool { fenster.map { !$0.bounds.contains(t.location(in: $0)) } ?? false }
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith a: UIGestureRecognizer) -> Bool { true }
 }
