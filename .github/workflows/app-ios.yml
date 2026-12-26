@@ -136,6 +136,9 @@ jobs:
           set -o pipefail; cd app/ios; xcodebuild archive -project OnnosKlavier.xcodeproj -scheme OnnosKlavier -destination generic/platform=iOS -archivePath "$RUNNER_TEMP/Onno.xcarchive" -derivedDataPath "$RUNNER_TEMP/dd2" CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > "$RUNNER_TEMP/archiv.txt" 2>&1 || { grep -E "error" "$RUNNER_TEMP/archiv.txt" | sort -u | head -40; tail -15 "$RUNNER_TEMP/archiv.txt"; exit 1; }
           grep -E "warning:" "$RUNNER_TEMP/archiv.txt" | sort -u | head -20 || true
           A="$RUNNER_TEMP/Onno.xcarchive/Products/Applications/OnnosKlavier.app"; plutil -p "$A/Info.plist"; ls "$A"; lipo -info "$A/OnnosKlavier"; plutil -lint "$A/PrivacyInfo.xcprivacy"
+          # Nichts aus der Prüffassung darf in den Laden, vor allem nicht der private Aufruf aus dem Absturztest
+          if strings -a "$A/OnnosKlavier" | grep -E "_killWebContent|Probekeyboard|ONNO_PRUEF"; then echo "Prüfteile im Paket"; exit 1; fi; echo "Keine Prüfteile im Paket"
+          du -sh "$A" "$A"/web/* "$A/Assets.car" 2>/dev/null || true
           mkdir -p "$RUNNER_TEMP/paket/Payload"; cp -R "$A" "$RUNNER_TEMP/paket/Payload/"; (cd "$RUNNER_TEMP/paket" && zip -qr9 OnnosKlavier-unsigniert.ipa Payload && ls -l OnnosKlavier-unsigniert.ipa)
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'workflow_dispatch' && !inputs.hochladen
