@@ -13,12 +13,13 @@ const tippe = async (re, ms = 12000) => { const k = await bis(() => knoten(re), 
 
 // ---------- Entwicklerwerkzeuge ----------
 let ws, nr = 0; const offen = new Map(), klagen = [];
-async function verbinde(ms = 40000) {
+async function verbinde() { for (let i = 0; ; i++) try { return await verbindeEinmal(40000); } catch (e) { if (i > 3) throw e; await warte(3000); } } // ein eben abgestürztes Fenster steht noch kurz in der Liste
+async function verbindeEinmal(ms) {
   try { ws?.close(); } catch { } for (const o of offen.values()) o[1](new Error('getrennt')); offen.clear();
   const ziel = await bis(async () => { const pid = sh('pidof ' + PAKET).split(/\s+/)[0]; if (!pid) return null; adb('forward', 'tcp:9333', 'localabstract:webview_devtools_remote_' + pid); return (await (await fetch('http://127.0.0.1:9333/json', { signal: AbortSignal.timeout(3000) })).json()).find(x => x.type === 'page' && x.url.startsWith(H)); }, ms); if (!ziel) throw new Error('Keine Seite in der App gefunden');
   ws = new WebSocket(ziel.webSocketDebuggerUrl); await new Promise((r, n) => { ws.onopen = r; ws.onerror = n; });
   ws.onmessage = e => { const m = JSON.parse(e.data), p = m.params; if (m.id) { const o = offen.get(m.id); offen.delete(m.id); if (o) m.error ? o[1](new Error(JSON.stringify(m.error))) : o[0](m.result); } else if (m.method === 'Runtime.exceptionThrown') klagen.push(p.exceptionDetails.exception?.description || p.exceptionDetails.text); else if (m.method === 'Runtime.consoleAPICalled' && p.type === 'error') klagen.push(p.args.map(a => a.value ?? a.description).join(' ')); };
-  await ruf('Runtime.enable'); await ruf('Page.enable'); }
+  await ruf('Runtime.enable', {}, 10000); await ruf('Page.enable', {}, 10000); }
 const ruf = (method, params = {}, ms = 60000) => new Promise((a, b) => { const id = ++nr, u = setTimeout(() => { offen.delete(id); b(new Error(method + ' antwortet nicht')); }, ms); offen.set(id, [x => { clearTimeout(u); a(x); }, x => { clearTimeout(u); b(x); }]); ws.send(JSON.stringify({ id, method, params })); });
 const js = async (a, geste = true) => { const r = await ruf('Runtime.evaluate', { expression: a, awaitPromise: true, returnByValue: true, userGesture: geste }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
 const da = ms => bis(() => js('document.documentElement.classList.contains("da") && !!window.kern'), ms);
@@ -31,6 +32,10 @@ const ereignisse = was => js(`__ereignisse.filter(x => x[0] === ${JSON.stringify
 const hu = `(window.__hu ||= import('/spielen/huelle.js').then(m => m.huelle.bereit))`; let B, HO, p, w, k, r; process.on('unhandledRejection', () => { }); // Dialoge, auf die niemand mehr wartet
 // Jeder Teil für sich: Scheitert einer, laufen die anderen trotzdem. Vorher ist die App wieder vorn
 async function teil(name, f) { try { if (!inApp()) { sh(`am start -n ${PAKET}/.Haupt`); await warte(1500); } await f(); } catch (e) { ok(name, false, String(e.message || e)); bild('abbruch-' + name.toLowerCase()); try { await verbinde(); await da(60000); } catch { } } }
+// Lauteste Stelle, während eine Taste gehalten wird. adb sperrt node, darum hört die Seite schon vorher zu
+const klang = async () => { let m = 0; for (let i = 0; i < 3 && m <= 0.001; i++) { const h = js('__pegel(3500)'); await warte(200); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); m = await h; } return m; };
+// Als hätte Android den Speicher gebraucht. „am kill“ rührt den Prozess nicht an, weil das erfundene Keyboard darin läuft
+const beende = async () => { const alt = sh('pidof ' + PAKET); sh('kill -9 ' + alt); await warte(1500); return !!alt && sh('pidof ' + PAKET) !== alt; };
 async function neu() {
   sh(`pm enable ${PAKET}/.ProbeKeyboard`); const t0 = Date.now(); console.log(sh(`am start -W -n ${PAKET}/.Haupt`).replace(/\s*\n\s*/g, ' | ')); await warte(350); bild('01-start'); await verbinde();
   const an = await da(120000); ok('Programm läuft', !!an, `${((Date.now() - t0) / 1000).toFixed(1)} s nach dem Antippen (Emulator, ohne Grafikkarte)`); if (!an) { bild('01-haengt'); console.log(klagen.slice(0, 5)); throw new Error('Das Programm startet nicht'); }
@@ -67,7 +72,7 @@ async function neu() {
   // Mikrofon: erst ablehnen, dann erlauben
   await teil('Mikrofon', async () => {
   const mik = () => js(`navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(async s => { const c = new AudioContext(), q = c.createMediaStreamSource(s), a = c.createAnalyser(), b = new Float32Array(a.fftSize); q.connect(a); let m = 0, t0 = c.currentTime; for (let i = 0; i < 50; i++) { await new Promise(r => setTimeout(r, 40)); a.getFloatTimeDomainData(b); for (const x of b) m = Math.max(m, Math.abs(x)); } const e = s.getAudioTracks()[0], r = { an: e.readyState, stumm: e.muted, name: e.label, pegel: m, lief: c.currentTime - t0 }; s.getTracks().forEach(x => x.stop()); c.close(); return r; }, e => ({ fehler: e.name }))`);
-  w = mik(); k = await tippe(/permission_deny_button/); r = await w; ok('Mikrofon abgelehnt', !!k && r.fehler === 'NotAllowedError', r); w = mik(); await bis(() => knoten(/permission_allow_foreground_only_button/), 8000); bild('05-mikrofon'); k = await tippe(/permission_allow_foreground_only_button/); r = await w; ok('Mikrofon erlaubt und läuft', !!k && r.an === 'live' && r.lief > 1, r); await warte(500); ok('Nach dem Mikrofon klingt es noch', (sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`), await js('__pegel(1500)')) > 0.001);
+  w = mik(); k = await tippe(/permission_deny_button/); r = await w; ok('Mikrofon abgelehnt', !!k && r.fehler === 'NotAllowedError', r); w = mik(); await bis(() => knoten(/permission_allow_foreground_only_button/), 8000); bild('05-mikrofon'); k = await tippe(/permission_allow_foreground_only_button/); r = await w; ok('Mikrofon erlaubt und läuft', !!k && r.an === 'live' && r.lief > 1, r); await warte(500); ok('Nach dem Mikrofon klingt es noch', (p = await klang()) > 0.001, { pegel: p, uhren: await js('__uhren()') });
   });
 
   // Datei speichern, öffnen
@@ -95,6 +100,8 @@ async function neu() {
   // Drehen
   await teil('Drehen', async () => {
   sh('settings put system accelerometer_rotation 0'); for (const x of [3, 0, 1]) { sh('settings put system user_rotation ' + x); await warte(1500); } const g = await js('[innerWidth, innerHeight, window.__marke]'); ok('Drehen: bleibt quer, lädt nicht neu', g[0] > g[1] && g[2] === 1, g);
+  const rand = () => js(`(() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'; document.body.append(d); const s = getComputedStyle(d), a = [parseFloat(s.paddingLeft), parseFloat(s.paddingRight), innerWidth]; d.remove(); const b = document.getElementById('c').getBoundingClientRect(); return { links: a[0], rechts: a[1], bild: [b.left, a[2] - b.right] }; })()`);
+  r = await rand(); ok('Die Kerbe verdeckt nichts', (r.links > 0 || r.rechts > 0) && r.bild[0] >= r.links - 1 && r.bild[1] >= r.rechts - 1, r);
   // Tablet: kleinste Breite 800 dp
   sh('wm size 1600x2560'); sh('wm density 320'); await warte(3000); sh('settings put system user_rotation 0'); await warte(2500); let t = await js('[innerWidth, innerHeight, window.__marke]'); bild('12-tablet-hoch'); ok('Tablet hochkant erlaubt, lädt nicht neu', t[1] > t[0] && t[2] === 1, t); sh('settings put system user_rotation 1'); await warte(2500); t = await js('[innerWidth, innerHeight, window.__marke]'); bild('13-tablet-quer'); ok('Tablet quer', t[0] > t[1] && t[2] === 1, t);
   sh('wm size reset'); sh('wm density reset'); sh('settings put system user_rotation 0'); await warte(3000); sh('cmd uimode night yes'); sh('settings put system font_scale 1.3'); await warte(2000); ok('Dunkel, große Schrift: lädt nicht neu', await js('__marke') === 1); sh('settings put system font_scale 1.0');
@@ -102,22 +109,22 @@ async function neu() {
 
   // Hintergrund: auch länger, als die Seite sichern darf
   await teil('Hintergrund', async () => {
-  await js('__ereignisse.length = 0'); const c0 = (await js('__uhren()'))[0]; sh('input keyevent 3'); await warte(14000); sh(`am start -n ${PAKET}/.Haupt`); await warte(2000); const e = (await js('__ereignisse')).map(x => x[0]).filter(x => /ruhe|weiter/.test(x)); ok('Hintergrund und zurück', await js('__marke') === 1 && e[0] === 'ruhe' && e.at(-1) === 'weiter', e); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(1500); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); p = await js('__pegel(1500)'); ok('Danach klingt es wieder', p > 0.001, { pegel: p, vorher: c0, jetzt: await js('__uhren()') }); bild('15-wieder-da');
+  await js('__ereignisse.length = 0'); const c0 = (await js('__uhren()'))[0]; sh('input keyevent 3'); await warte(14000); sh(`am start -n ${PAKET}/.Haupt`); await warte(2000); const e = (await js('__ereignisse')).map(x => x[0]).filter(x => /ruhe|weiter/.test(x)); ok('Hintergrund und zurück', await js('__marke') === 1 && e[0] === 'ruhe' && e.at(-1) === 'weiter', e); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(1500); p = await klang(); ok('Danach klingt es wieder', p > 0.001, { pegel: p, vorher: c0, jetzt: await js('__uhren()') }); bild('15-wieder-da');
   });
 
   // Prozess beendet, Spielstand noch da
   await teil('Prozess', async () => {
-  const zahl = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const q = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); q.onsuccess = () => { a.result.close(); r(q.result); }; }; a.onerror = () => r(null); })`; const stand = await js(zahl); sh('input keyevent 3'); await warte(1500); sh(`input swipe ${HO / 2} ${B * .8} ${HO / 2} ${B * .2} 200`); await warte(2000); bild('16-symbol'); sh('input keyevent 3'); await warte(1500); sh('am kill ' + PAKET); await warte(1000); const weg = !sh('pidof ' + PAKET); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const stand2 = await js(zahl); ok('Spielstand noch da', !!stand2?.length && stand.every(x => stand2.includes(x)), { vorher: stand?.length, nachher: stand2?.length });
+  const zahl = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const q = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); q.onsuccess = () => { a.result.close(); r(q.result); }; }; a.onerror = () => r(null); })`; const stand = await js(zahl); sh('input keyevent 3'); await warte(1500); sh(`input swipe ${HO / 2} ${B * .8} ${HO / 2} ${B * .2} 200`); await warte(2000); bild('16-symbol'); sh('input keyevent 3'); await warte(1500); const weg = await beende(); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const stand2 = await js(zahl); ok('Spielstand noch da', !!stand2?.length && stand.every(x => stand2.includes(x)), { vorher: stand?.length, nachher: stand2?.length });
   });
 
   // Android beendet die App hinter dem Browser: Die Rückkehr kommt an, sobald die Seite wieder da ist
   await teil('Rückkehr', async () => {
-  js(`${hu}.then(h => h.anmelden('https://example.com/?probe=3'))`).catch(() => 0); await bis(() => !inApp(), 10000); await warte(3500); sh('am kill ' + PAKET); await warte(1000); const tot = !sh('pidof ' + PAKET); adb('logcat', '-c'); sh(`am start -a android.intent.action.VIEW -d 'onnosklavier://konto/zurueck?code=spaet&zustand=1'`); await verbinde(); await da(120000); ok('Rückkehr, nachdem Android die App beendet hatte', tot && !!await bis(() => adb('logcat', '-d', '-s', 'Onno:I').includes('Ereignis rueckkehr'), 10000));
+  js(`${hu}.then(h => h.anmelden('https://example.com/?probe=3'))`).catch(() => 0); await bis(() => !inApp(), 10000); await warte(3500); const tot = await beende(); adb('logcat', '-c'); sh(`am start -a android.intent.action.VIEW -d 'onnosklavier://konto/zurueck?code=spaet&zustand=1'`); await verbinde(); await da(120000); ok('Rückkehr, nachdem Android die App beendet hatte', tot && !!await bis(() => adb('logcat', '-d', '-s', 'Onno:I').includes('Ereignis rueckkehr'), 10000));
   });
 
   // Kerbe. Beim Umschalten legt Android das Fenster neu an, die Seite lädt dann einmal
   await teil('Kerbe', async () => {
-  sh('cmd overlay enable-exclusive --category com.android.internal.display.cutout.emulation.double'); await warte(3000); await verbinde(); await da(120000); await warte(2500); bild('14-kerbe'); console.log('        Rand für die Kerbe: ' + await js(`(() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'; document.body.append(d); const s = getComputedStyle(d).padding; d.remove(); return s + ', Bild ' + JSON.stringify(document.getElementById('c').getBoundingClientRect()); })()`)); sh('cmd overlay disable com.android.internal.display.cutout.emulation.double'); await warte(3000); await verbinde(); ok('Nach der Kerbe', !!await da(120000));
+  sh('cmd overlay enable-exclusive --category com.android.internal.display.cutout.emulation.double'); await warte(3000); await verbinde(); await da(120000); await warte(2500); bild('14-kerbe'); sh('cmd overlay disable com.android.internal.display.cutout.emulation.double'); await warte(3000); await verbinde(); ok('Nach der Kerbe', !!await da(120000));
   });
 
   // Absturz der Seite
