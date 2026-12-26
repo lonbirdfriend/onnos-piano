@@ -116,8 +116,8 @@ final class Pruefung: XCTestCase {
         // Dateien aus anderen Apps, das Fenster für Keyboards, Teilen, und was passiert, wenn iOS den Prozess der Seite beendet
         app.terminate()
         starte(Self.kopf + """
-        let n = 90000; const alt = window.onnoAntwort, da = new Map(); window.onnoAntwort = (m, g, w) => da.has(m) ? da.get(m)([g, w]) : alt(m, g, w); const H = (was, a) => new Promise(j => { da.set(++n, j); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: n, was, ...a })); }), b64 = b => btoa(String.fromCharCode(...b));
         await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000);
+        /* erst jetzt, huelle.js setzt onnoAntwort beim Laden */ let n = 90000; const alt = window.onnoAntwort, da = new Map(); window.onnoAntwort = (m, g, w) => da.has(m) ? da.get(m)([g, w]) : alt(m, g, w); const H = (was, a) => new Promise(j => { da.set(++n, j); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: n, was, ...a })); }), b64 = b => btoa(String.fromCharCode(...b));
         const noten = [0, 0x90, 60, 80, 0x60, 0x80, 60, 0, 0, 0x90, 64, 80, 0x60, 0x80, 64, 0, 0, 0x90, 67, 80, 0x60, 0x80, 67, 0, 0, 0xFF, 0x2F, 0], mid = [77, 84, 104, 100, 0, 0, 0, 6, 0, 0, 0, 1, 0, 96, 77, 84, 114, 107, 0, 0, 0, noten.length, ...noten];
         await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
         await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
