@@ -1,0 +1,55 @@
+# Alle Prüfgruppen der Windows-Fassung auf Deutsch und Englisch. Läuft nur auf Knopfdruck, dauert länger als der Ablauf „Prüfen“
+name: Alles prüfen
+on:
+  workflow_dispatch:
+    inputs:
+      gruppen:
+        description: Nur diese Gruppen, mit Leerzeichen getrennt (leer = alle)
+        default: ''
+permissions:
+  contents: read
+jobs:
+  gruppen:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        sprache: [de, en]
+        spur:
+          - haupt1 rechts fein klein
+          - haupt2 effekt tour frei onno
+          - studio noten tonart kind profile
+          - singen stimme leben suche verstecke okto songs
+          - ueben spiel erwachsen teilen texte anfang start online tasten
+    steps:
+      - uses: actions/checkout@v4
+      - name: Übersetzen
+        shell: powershell
+        run: ./werkzeug/bauen.ps1 -Entwicklung
+      - name: Prüfen
+        shell: bash
+        env:
+          NUR: ${{ inputs.gruppen }}
+          SPUR: ${{ matrix.spur }}
+          KLAVIER_SPRACHE: ${{ matrix.sprache }}
+          KLAVIER_STUMM: '1'
+        run: |
+          mkdir -p ausgabe/pruefung ergebnis; cp -r inhalt/. ausgabe/pruefung/; cp ausgabe/entwicklung/Klavier.exe ausgabe/pruefung/; mkdir -p ausgabe/pruefung/klaenge; cp klaenge-klein/*.sf3 ausgabe/pruefung/klaenge/
+          aus="$PWD/ergebnis"; cd ausgabe/pruefung; fehler=0
+          for g in $SPUR; do
+            [ -n "$NUR" ] && [[ " $NUR " != *" $g "* ]] && continue
+            mkdir -p "$aus/$g"; KLAVIER_NUR=$g timeout -k 10 900 ./Klavier.exe --oberflaeche "$(cygpath -w "$aus/$g")" 1366 730; c=$?
+            echo "$g $KLAVIER_SPRACHE: Code $c, $(grep '^Summe' "$aus/$g/ergebnis.txt")"; grep -E '^(FEHLER|--)' "$aus/$g/ergebnis.txt"; [ $c = 0 ] || fehler=1
+          done; exit $fehler
+      - name: Benennen
+        if: always()
+        shell: bash
+        run: set -- ${{ matrix.spur }}; echo "NAME=$1-${{ matrix.sprache }}" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-${{ env.NAME }}
+          path: ergebnis
+          if-no-files-found: ignore
+          retention-days: 7
