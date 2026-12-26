@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- webseite/bild/favicon.svg, mit Rand: Das System zeigt nur den Kreis in der Mitte -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" tools:ignore="VectorRaster" android:width="288dp" android:height="288dp" android:viewportWidth="144" android:viewportHeight="144">
+    <group android:translateX="40" android:translateY="40">
+        <path android:fillColor="@color/abendrot" android:pathData="M13,0H51A13,13 0 0 1 64,13V51A13,13 0 0 1 51,64H13A13,13 0 0 1 0,51V13A13,13 0 0 1 13,0Z" />
+        <path android:fillColor="@color/taste" android:pathData="M12,24h12v28H12zM26,24h12v28H26zM40,24h12v28H40z" />
+        <path android:fillColor="@color/tinte" android:pathData="M20.5,24h7v15h-7zM35.5,24h7v15h-7z" />
+        <path android:strokeColor="@color/tinte" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,18C15,8 24,8 32,17C40,8 49,8 56,18" />
+    </group>
+</vector>

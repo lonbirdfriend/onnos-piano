@@ -1,0 +1,98 @@
+# Android-App bauen und im Emulator ausprobieren. Läuft nur auf dem Zweig app-android und auf Knopfdruck, damit die Minuten reichen.
+# APK (zum Ausprobieren, Debug-Schlüssel) und AAB (für Google Play) werden nur auf Knopfdruck aufgehoben oder wenn in der Commit-Nachricht [pakete] steht: zusammen rund 350 MB.
+# Unterschrieben wird das AAB nur, wenn diese Secrets da sind: ANDROID_SCHLUESSEL (Schlüsseldatei als Base64), ANDROID_SCHLUESSEL_PASSWORT, ANDROID_SCHLUESSEL_NAME,
+# bei Bedarf ANDROID_SCHLUESSEL_NAME_PASSWORT. Ohne sie bleibt es ohne Unterschrift. Mehr in app/android/PLAY.md
+name: App Android
+on:
+  push:
+    branches: [app-android]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: app-android
+  cancel-in-progress: true
+env:
+  GRADLE: 8.14.3
+  GRADLE_SUMME: bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531
+  PAKETE: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[pakete]') }}
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Webfassung schon gebaut?
+        id: web
+        uses: actions/cache@v4
+        with:
+          path: fertig
+          key: web-aot-${{ hashFiles('netz/**', 'webseite/**', 'quelltext/**', 'inhalt/**', 'klaenge-klein/**', 'global.json', 'api/**') }}
+      - name: Webfassung bauen wie bei Vercel
+        if: steps.web.outputs.cache-hit != 'true'
+        run: bash netz/vercel.sh
+      - name: Für die App zusammenstellen
+        run: |
+          if [ -f app/bau.py ]; then python3 app/bau.py; else cp -r fertig app/web; cp app/werte.json app/web/huelle.json; fi; du -sh app/web app/web/*
+      - name: MIDI zerlegen, ohne Android
+        run: |
+          mkdir -p "$RUNNER_TEMP/z"; "$JAVA_HOME_21_X64/bin/javac" -encoding UTF-8 -d "$RUNNER_TEMP/z" app/android/app/src/main/java/de/onnosklavier/app/MidiZerleger.java app/android/pruefung/ZerlegerProbe.java
+          "$JAVA_HOME_21_X64/bin/java" -cp "$RUNNER_TEMP/z" de.onnosklavier.app.ZerlegerProbe
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/gradle-*.zip
+          key: gradle-${{ env.GRADLE }}-${{ hashFiles('app/android/build.gradle') }}
+      - name: Bauen und Lint
+        env:
+          ANDROID_SCHLUESSEL: ${{ secrets.ANDROID_SCHLUESSEL }}
+          ANDROID_SCHLUESSEL_PASSWORT: ${{ secrets.ANDROID_SCHLUESSEL_PASSWORT }}
+          ANDROID_SCHLUESSEL_NAME: ${{ secrets.ANDROID_SCHLUESSEL_NAME }}
+          ANDROID_SCHLUESSEL_NAME_PASSWORT: ${{ secrets.ANDROID_SCHLUESSEL_NAME_PASSWORT }}
+        run: |
+          export JAVA_HOME="$JAVA_HOME_21_X64"; z="$HOME/gradle-$GRADLE.zip"; [ -f "$z" ] || curl -fsSL --retry 3 -o "$z" "https://services.gradle.org/distributions/gradle-$GRADLE-bin.zip"
+          echo "$GRADLE_SUMME  $z" | sha256sum -c -; unzip -q "$z" -d "$RUNNER_TEMP"
+          if [ -n "$ANDROID_SCHLUESSEL" ]; then export ANDROID_SCHLUESSEL_DATEI="$RUNNER_TEMP/schluessel"; (umask 077; echo "$ANDROID_SCHLUESSEL" | base64 -d > "$ANDROID_SCHLUESSEL_DATEI"); fi
+          [ -n "$ANDROID_SCHLUESSEL_NAME_PASSWORT" ] || unset ANDROID_SCHLUESSEL_NAME_PASSWORT
+          c=0; "$RUNNER_TEMP/gradle-$GRADLE/bin/gradle" -p app/android --no-daemon --console=plain :app:assembleProbe :app:bundleRelease :app:lintRelease || c=$?; rm -f "$RUNNER_TEMP/schluessel"; exit $c
+      - name: Was ist drin?
+        run: |
+          mkdir -p ergebnis; cp app/android/app/build/reports/lint-results-release.* ergebnis/ || true; B="$ANDROID_HOME/build-tools/36.0.0"; A=app/android/app/build/outputs; ls -l $A/apk/probe/*.apk $A/bundle/release/*.aab
+          "$B/aapt2" dump badging $A/apk/probe/app-probe.apk | tee ergebnis/apk.txt; "$B/apksigner" verify --verbose $A/apk/probe/app-probe.apk | head -8; ! unzip -l $A/apk/probe/app-probe.apk | grep '\.so$'
+          unzip -l $A/bundle/release/app-release.aab | grep -c 'base/assets/'; unzip -l $A/bundle/release/app-release.aab | grep '_framework/.*wasm' | head -3; "$B/zipalign" -c -P 16 4 $A/apk/probe/app-probe.apk && echo '16-KB-Seiten: in Ordnung'
+          grep -A3 -i 'warning\|error' ergebnis/lint-results-release.txt | head -40
+      - name: Emulator vorbereiten
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          S="$ANDROID_HOME/cmdline-tools/latest/bin"; yes | "$S/sdkmanager" --licenses > /dev/null || true; "$S/sdkmanager" emulator platform-tools 'system-images;android-36;google_apis;x86_64' 'system-images;android-28;default;x86_64' > /dev/null
+          echo no | "$S/avdmanager" create avd -n neu -k 'system-images;android-36;google_apis;x86_64' -d pixel_7; echo no | "$S/avdmanager" create avd -n alt -k 'system-images;android-28;default;x86_64' -d pixel_2; df -h / | tail -1
+      - name: Im Emulator ausprobieren (Android 16)
+        timeout-minutes: 14
+        run: bash app/android/pruefung/emulator.sh neu
+      - name: Altes WebView (Android 9)
+        if: always()
+        timeout-minutes: 6
+        run: bash app/android/pruefung/emulator.sh alt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pruefung
+          path: ergebnis
+          if-no-files-found: ignore
+          retention-days: 5
+      - uses: actions/upload-artifact@v4
+        if: env.PAKETE == 'true'
+        with:
+          name: onnos-klavier-android
+          path: |
+            app/android/app/build/outputs/apk/probe/app-probe.apk
+            app/android/app/build/outputs/bundle/release/app-release.aab
+            app/android/app/build/outputs/mapping/release/mapping.txt
+          compression-level: 0
+          retention-days: 5

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Onnos Klavier</string>
+    <string name="alt">Onnos Klavier braucht eine neuere Fassung von „Android System WebView“. Sie kostet nichts und ist schnell geholt.</string>
+    <string name="alt_tu">Jetzt aktualisieren</string>
+    <string name="kaputt">Da ist etwas schiefgegangen. Alles, was du gemacht hast, ist noch da.</string>
+    <string name="nochmal">Nochmal versuchen</string>
+    <string name="kein_bluetooth">Dieses Gerät kann keine Bluetooth-Keyboards suchen. Mit USB-Kabel klappt es.</string>
+    <string name="bluetooth_aus">Schalte zuerst Bluetooth ein.</string>
+    <string name="bluetooth_nein">Das Keyboard hat sich nicht verbunden. Schalte es einmal aus und an und stell es nah heran.</string>
+    <string name="bluetooth_da">%1$s ist verbunden.</string>
+</resources>

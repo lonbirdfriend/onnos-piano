@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- Konto und Songs anderer. Gespielt wird ohne Netz -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Singen und Klänge aufnehmen. Gefragt wird erst dann. Ohne die zweite findet WebView kein Mikrofon -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <!-- Bluetooth-Keyboards. Gesucht wird im Fenster des Systems (CompanionDeviceManager), darum weder Standort noch BLUETOOTH_SCAN -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <uses-feature android:name="android.software.midi" android:required="false" />
+    <uses-feature android:name="android.software.companion_device_setup" android:required="false" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Onno"
+        android:appCategory="audio"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/sicherung_alt"
+        android:dataExtractionRules="@xml/sicherung"
+        android:networkSecurityConfig="@xml/netz"
+        android:usesCleartextTraffic="false"
+        android:localeConfig="@xml/sprachen"
+        android:enableOnBackInvokedCallback="true"
+        android:supportsRtl="true"
+        tools:targetApi="36">
+
+        <!-- WebView zeigt nur eigene Seiten: keine Abfragen bei Google, keine Statistik -->
+        <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="false" />
+        <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />
+
+        <!-- Dreht sich etwas oder kommt eine Tastatur dazu, läuft die Seite weiter und wird nicht neu geladen -->
+        <activity
+            android:name=".Haupt"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|fontScale|fontWeightAdjustment|keyboard|keyboardHidden|navigation|touchscreen|uiMode|locale|layoutDirection|colorMode|mcc|mnc|grammaticalGender">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Rückweg von der Anmeldung im Browser -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="${schema}" android:host="konto" android:path="/zurueck" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

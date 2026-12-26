@@ -1,0 +1,5 @@
+// Android-Hülle. Fremde Bibliotheken gibt es keine, nur das Android-Gradle-Plugin zum Bauen
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS; repositories { google(); mavenCentral() } }
+rootProject.name = 'OnnosKlavier'
+include ':app'

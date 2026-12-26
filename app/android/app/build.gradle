@@ -1,0 +1,75 @@
+// Bauen:   gradle -p app/android :app:assembleProbe     APK zum Ausprobieren: wie die Freigabe, aber mit Debug-Schlüssel und offen für die Entwicklerwerkzeuge von Chrome
+//          gradle -p app/android :app:bundleRelease     AAB für Google Play, unterschrieben nur, wenn der Hochladeschlüssel da ist
+// Vorher füllt app/bau.py den Ordner app/web. Eine andere Seite geht mit -Pweb=<Ordner>.
+// Schlüssel: Umgebungsvariablen ANDROID_SCHLUESSEL_DATEI, ANDROID_SCHLUESSEL_PASSWORT, ANDROID_SCHLUESSEL_NAME, dazu ANDROID_SCHLUESSEL_NAME_PASSWORT, falls es ein anderes ist
+import groovy.json.JsonSlurper
+import groovy.xml.XmlSlurper
+apply plugin: 'com.android.application'
+
+def wurzel = rootDir.parentFile.parentFile
+def werte = new JsonSlurper().parse(new File(wurzel, 'app/werte.json'), 'UTF-8')
+def web = project.hasProperty('web') ? rootDir.toPath().resolve(project.property('web').toString()).toFile() : new File(wurzel, 'app/web')
+// Dieselben Regeln wie auf der Webseite. Dazu kommt nur die eigene Seite, dorthin gehen in der App die Aufrufe von /api
+def regeln = new JsonSlurper().parse(new File(wurzel, 'vercel.json'), 'UTF-8').headers.find { it.source == '/(.*)' && !it.has }.headers.find { it.key == 'Content-Security-Policy' }.value.replace("connect-src 'self'", "connect-src 'self' " + werte.seite)
+if (!regeln.contains(werte.seite)) throw new GradleException('vercel.json: connect-src nicht gefunden')
+def text = { String s -> '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"' }
+def schluessel = System.getenv('ANDROID_SCHLUESSEL_DATEI')
+
+android {
+    namespace 'de.onnosklavier.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId werte.kennung
+        minSdk 26 // ab hier gibt es das Fenster des Systems für Bluetooth-Geräte (keine Standort-Erlaubnis nötig), und WebView wurde auch dort bis Fassung 138 gepflegt
+        targetSdk 36
+        versionCode werte.nummer as int
+        versionName werte.fassung
+        manifestPlaceholders = [schema: werte.schema]
+        buildConfigField 'String', 'SEITE', text(werte.seite)
+        buildConfigField 'String', 'SCHEMA', text(werte.schema)
+        buildConfigField 'String', 'REGELN', text(regeln)
+        buildConfigField 'boolean', 'PROBE', 'false'
+    }
+    signingConfigs {
+        if (schluessel) freigabe {
+            storeFile file(schluessel); storePassword System.getenv('ANDROID_SCHLUESSEL_PASSWORT')
+            keyAlias System.getenv('ANDROID_SCHLUESSEL_NAME'); keyPassword System.getenv('ANDROID_SCHLUESSEL_NAME_PASSWORT') ?: System.getenv('ANDROID_SCHLUESSEL_PASSWORT')
+        }
+    }
+    buildTypes {
+        debug { buildConfigField 'boolean', 'PROBE', 'true' }
+        release {
+            minifyEnabled true; shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            if (schluessel) signingConfig signingConfigs.freigabe
+        }
+        probe { initWith release; signingConfig signingConfigs.debug; buildConfigField 'boolean', 'PROBE', 'true' }
+    }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources {
+        // Klänge und Bilder sind schon gepackt. So liest Android sie ohne Umweg aus der APK
+        noCompress += ['ogg', 'flac', 'bin', 'kopf', 'webp', 'png', 'jpg', 'woff2', 'gz_']
+        // Voreingestellt ließe Android Ordner mit _ am Anfang weg, also _framework. Und .gz packt es ungefragt aus, siehe gzAblegen
+        ignoreAssetsPattern '!.svn:!.git:!.ds_store:!thumbs.db:!*~:!*.gz:!*.map'
+    }
+    sourceSets { main { assets.srcDirs = [web, layout.buildDirectory.dir('gz').get().asFile] } }
+    bundle { language { enableSplit = false } }
+    dependenciesInfo { includeInApk = false; includeInBundle = false }
+    lint { abortOnError true; checkReleaseBuilds false; textReport true; htmlReport true }
+}
+
+// .gz bekommt in der APK einen anderen Namen, ausgeliefert wird die Datei unter dem richtigen (Auslieferung.java)
+def gzAblegen = tasks.register('gzAblegen', Sync) {
+    from(web) { include '**/*.gz'; includeEmptyDirs = false; rename { it + '_' } }
+    into layout.buildDirectory.dir('gz')
+}
+def pruefeWeb = tasks.register('pruefeWeb') {
+    def start = new File(web, 'spielen/index.html'), ort = web.path, soll = [werte.name_en, werte.name]
+    def namen = ['values', 'values-de'].collect { o -> new XmlSlurper().parse(file("src/main/res/$o/strings.xml")).string.find { it.@name == 'app_name' }.text() }
+    doLast {
+        if (!start.exists()) throw new GradleException("$ort: spielen/index.html fehlt. Vorher: python netz/bau.py und python app/bau.py")
+        if (namen != soll) throw new GradleException("Der Name in strings.xml $namen passt nicht zu app/werte.json $soll")
+    }
+}
+tasks.named('preBuild').configure { dependsOn gzAblegen, pruefeWeb }

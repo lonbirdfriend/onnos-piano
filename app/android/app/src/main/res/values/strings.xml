@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Onno’s Piano</string>
+    <string name="alt">Onno’s Piano needs a newer version of “Android System WebView”. It is free and quickly updated.</string>
+    <string name="alt_tu">Update now</string>
+    <string name="kaputt">Something went wrong. Everything you made is safe.</string>
+    <string name="nochmal">Try again</string>
+    <string name="kein_bluetooth">This device cannot search for Bluetooth keyboards. A keyboard with a USB cable works.</string>
+    <string name="bluetooth_aus">Please turn on Bluetooth first.</string>
+    <string name="bluetooth_nein">The keyboard did not connect. Switch it off and on again and keep it close.</string>
+    <string name="bluetooth_da">%1$s is connected.</string>
+</resources>
