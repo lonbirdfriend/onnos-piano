@@ -118,6 +118,13 @@
     ]
    },
    {
+    "h": "The app for phones and tablets",
+    "p": [
+     "Progress, recordings and settings are kept in the app’s storage on your device. Delete the app and they are gone. There are no adverts and no usage tracking.",
+     "The app works without the internet. It only connects when you open other people’s songs, sign in or report a problem, and while you are signed in, to sync your progress. The same paragraphs as for the browser apply. It asks for the microphone and Bluetooth only once you want to use them."
+    ]
+   },
+   {
     "h": "Download",
     "p": [
      "The file is hosted by GitHub (GitHub Inc., USA). When you download it, GitHub sees the same details this site’s server would otherwise get."
@@ -139,10 +146,24 @@
     ]
    },
    {
+    "id": "konto-loeschen",
+    "h": "Deleting your account",
+    "l": [
+     "In the program, the browser or the app: “More” at the top right, then “Your account”, and “Delete account”. It takes effect immediately.",
+     "Without the program: sign in [on the account page]({domain}/konto?sprache=en) and choose “Delete account”.",
+     "If you can no longer get in: send an email to {?impressum.email|email address}, ideally from the address you signed in with. We will then delete the account within a month."
+    ],
+    "p": [
+     "This applies to “Onno’s Piano” (“Onnos Klavier”) by {?impressum.name|name}, on whatever device. Afterwards your email address, player name, progress including older versions, published songs, stars, reports and the list of people you have blocked are gone.",
+     "What remains is what we can no longer trace to you: copies of your songs that other people have already built on, and texts from “Report a problem”, which arrive without a name. The progress on your device stays too, until you delete it there yourself."
+    ]
+   },
+   {
     "h": "Published songs",
     "p": [
      "If you publish a song, everybody can see the song, its title and your player name. The player name is put together from a list, and your real name appears nowhere. You can take the song down whenever you like. Stars are counted per account, and only the total is shown.",
-     "To stop anyone pushing a song up the list by playing it on repeat, we work out a check number from the IP address. It is only valid for one day and is then deleted. We don’t store the IP address itself. The same goes for reporting a song without an account."
+     "To stop anyone pushing a song up the list by playing it on repeat, we work out a check number from the IP address. It is only valid for one day and is then deleted. We don’t store the IP address itself. The same goes for reporting a song without an account.",
+     "Under every song by someone else there is also “Block artist”. You will then see nothing more from them. With an account we keep that with the account, otherwise only your device remembers it. The other person is not told."
     ]
    },
    {
@@ -345,7 +366,8 @@
     "h": "If something is not right",
     "p": [
      "There is a “Report” button under every song. You don’t need an account for it. If several people report the same song, it disappears by itself until somebody has had a look.",
-     "Anything that breaks the rules is taken down. Anyone who keeps at it can no longer show songs. Their progress is not affected.",
+     "If you have had enough of somebody, choose “Block artist”. You no longer see their songs, and they are not told. You can also report the artist, not just the song.",
+     "Insults, hate and harassment are not tolerated here. Anything that breaks the rules is taken down as quickly as we can. Anyone who keeps at it can no longer show songs. Their progress is not affected.",
      "If you think we got it wrong, or your rights are involved, write to {?impressum.email|email address}. A person reads it, and answers too."
     ]
    },

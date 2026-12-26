@@ -19,7 +19,7 @@ partial class Fenster {
     protected override void OnMouseRightButtonDown(MouseButtonEventArgs e) { base.OnMouseRightButtonDown(e); if (!e.Handled && RechtsKlick(e.OriginalSource as DependencyObject, x => e.GetPosition(x))) e.Handled = true; }
 
     Eintrag[] LiedMenue(LiedGriff g) {
-        bool lieb = Lieb.Ist(Lieb.Lied(g.Datei)), eigen = Path.GetFullPath(g.Datei).StartsWith(Path.GetFullPath("Lieder/Eigene Songs"), StringComparison.OrdinalIgnoreCase); var name = Liedname(g.Datei).Replace(" - ", " – ");
+        bool lieb = Lieb.Ist(Lieb.Lied(g.Datei)), eigen = Path.GetFullPath(g.Datei).StartsWith(Klavier.Fest.Lieder, StringComparison.OrdinalIgnoreCase); var name = Liedname(g.Datei).Replace(" - ", " – ");
         return new[] { Eintrag.Kopf(name.Length > 34 ? name.Substring(0, 32) + "…" : name), Eintrag.Neu("ph-piano-keys-fill", "Üben", () => g.Oeffnen("ueben")), Eintrag.Neu("ph-metronome-fill", "Mitspielen", () => g.Oeffnen("mitspielen")), Eintrag.Neu("ph-headphones-fill", "Nur anhören", () => g.Oeffnen("hoeren")), Eintrag.Strich,
             Eintrag.Neu("st-herz", lieb ? "Kein Favorit mehr" : "Zu den Favoriten", g.HerzDrehen), eigen ? Eintrag.Neu("ph-folder-open-bold", "Im Ordner zeigen", () => Zeiger.Start("explorer.exe", "/select,\"" + Path.GetFullPath(g.Datei) + "\"")) : null }.Where(x => x != null).ToArray(); }
 

@@ -40,15 +40,8 @@ final class Auslieferung {
         return new WebResourceResponse(mime, zeichen, 206, "Partial Content", kopf, new Ausschnitt(ein, teil[0], teil[1], n));
     }
 
-    /** Adresse zu Datei. Die Umleitungen sind die aus vercel.json */
-    static String weg(String p) {
-        if (p == null || p.contains("..") || p.contains("\\") || p.contains("//")) return null;
-        switch (p) {
-            case "/": case "/spielen": case "/spielen/": return "spielen/index.html";
-            case "/board": case "/konto": case "/konto/zurueck": return "spielen/konto-seite.html";
-        }
-        return p.endsWith("/") ? p.substring(1) + "index.html" : p.substring(1);
-    }
+    /** Adresse zu Datei */
+    static String weg(String p) { return p == null || p.contains("..") || p.contains("\\") || p.contains("//") ? null : p.equals("/") || p.equals("/spielen") ? "spielen/index.html" : p.endsWith("/") ? p.substring(1) + "index.html" : p.substring(1); }
 
     /** Anfang und Ende aus „Range: bytes=a-b“, null = alles */
     static long[] teil(Map<String, String> kopf, long n) {

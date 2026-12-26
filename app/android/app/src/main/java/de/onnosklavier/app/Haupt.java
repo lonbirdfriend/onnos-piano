@@ -63,7 +63,7 @@ public final class Haupt extends Activity {
     private static final int MINDESTENS = 108; // Fassung von WebView: 100dvh und interactive-widget gibt es ab 108, das Programm selbst bräuchte 95
     private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72; private static final long ANMELDEZEIT = 3600_000;
     private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher; private SharedPreferences merk;
-    private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt;
+    private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt; private String rueckkehr;
     private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
 
     @Override protected void onCreate(Bundle alt) {
@@ -78,7 +78,7 @@ public final class Haupt extends Activity {
             @Override public boolean sichtbar() { return sichtbar; } });
         if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::zurueck);
         int f = webviewFassung(); if (f < MINDESTENS) { hinweis(getString(R.string.alt), getString(R.string.alt_tu), this::holeWebView); return; }
-        String wieder = rueckweg(getIntent()); baue(wieder != null && anmeldungLief() ? Auslieferung.HERKUNFT + wieder : null);
+        if (alt == null && istRueckkehr(getIntent()) && anmeldungLief()) rueckkehr = String.valueOf(getIntent().getData()); baue(); // Android hatte die App hinter dem Browser beendet
     }
 
     // ---------- Webseite ----------
@@ -90,9 +90,8 @@ public final class Haupt extends Activity {
         if (!starte(new Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=" + n)))) starte(new Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/apps/details?id=" + n)));
     }
 
-    /** adresse null = Startseite */
     @SuppressLint("SetJavaScriptEnabled")
-    private void baue(String adresse) {
+    private void baue() {
         rahmen.removeAllViews(); fertig = false; midi.neueSeite();
         if (BuildConfig.PROBE) WebView.setWebContentsDebuggingEnabled(true);
         try { web = new WebView(this); } catch (RuntimeException e) { Log.w("Onno", "WebView", e); hinweis(getString(R.string.alt), getString(R.string.alt_tu), this::holeWebView); return; }
@@ -101,7 +100,7 @@ public final class Haupt extends Activity {
         ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() { @Override public WebResourceResponse shouldInterceptRequest(WebResourceRequest r) { return Auslieferung.nichts(404, "Not Found"); } });
         web.setBackgroundColor(Color.TRANSPARENT); web.setAlpha(0); web.setOverScrollMode(View.OVER_SCROLL_NEVER); web.setVerticalScrollBarEnabled(false); web.setHorizontalScrollBarEnabled(false); web.setFocusableInTouchMode(true);
         web.setWebViewClient(new Seite()); web.setWebChromeClient(new Drumherum()); web.addJavascriptInterface(new Bruecke(), "OnnoNativ");
-        rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); web.requestFocus(); eigeneSeite = true; web.loadUrl(adresse == null ? Auslieferung.HERKUNFT + "/spielen/index.html" : adresse);
+        rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); web.requestFocus(); eigeneSeite = true; web.loadUrl(Auslieferung.HERKUNFT + "/spielen/index.html");
     }
     /** Startbild weg. Die Seite hat danach ihr eigenes Ladebild mit Fortschritt */
     private void zeige(WebView w) { if (w == web && w.getAlpha() == 0) w.animate().alpha(1).setDuration(200).withEndAction(() -> { if (w == web) getWindow().setBackgroundDrawableResource(R.color.nacht); }); }
@@ -115,7 +114,7 @@ public final class Haupt extends Activity {
             Log.e("Onno", "Seite beendet, abgestürzt: " + d.didCrash()); if (w != web) { w.destroy(); return true; }
             rahmen.removeView(w); w.destroy(); web = null; fertig = eigeneSeite = false; anmeldung = suche = -1; if (dateien != null) { dateien = null; } mikro = null; getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
             long t = SystemClock.elapsedRealtime(); boolean oft = abgestuerzt != 0 && t - abgestuerzt < 60_000; abgestuerzt = t; getWindow().setBackgroundDrawableResource(R.drawable.start);
-            if (oft) hinweis(getString(R.string.kaputt), getString(R.string.nochmal), () -> baue(null)); else if (sichtbar) baue(null); return true; // im Hintergrund erst beim Zurückkommen, siehe onStart
+            if (oft) hinweis(getString(R.string.kaputt), getString(R.string.nochmal), Haupt.this::baue); else if (sichtbar) baue(); return true; // im Hintergrund erst beim Zurückkommen, siehe onStart
         }
     }
 
@@ -151,14 +150,14 @@ public final class Haupt extends Activity {
             case "midi.auf": midi.auf(); antworte(nr, true, gut(midi.geht())); break;
             case "midi.sende": { String f = midi.sende(o.getString("port"), o.getJSONArray("daten")); antworte(nr, f == null, f == null ? gut(true) : JSONObject.quote(f)); break; }
             case "bluetooth": if (Build.VERSION.SDK_INT >= 31 && !darf(Manifest.permission.BLUETOOTH_CONNECT)) { suche = nr; requestPermissions(new String[] { Manifest.permission.BLUETOOTH_CONNECT }, FUNK); } else midi.suche(w -> antworte(nr, true, "{\"gut\":" + w + "}")); break;
-            case "fertig": fertig = true; if (web != null) zeige(web); ruheSagen(); antworte(nr, true, gut(true)); break;
+            case "fertig": fertig = true; if (web != null) zeige(web); ruheSagen(); antworte(nr, true, gut(true)); sagRueckkehr(); break;
             case "beenden": antworte(nr, true, gut(true)); moveTaskToBack(true); break;
             default: antworte(nr, false, JSONObject.quote("unbekannt: " + was));
         }
     }
     private static String gut(boolean g) { return "{\"gut\":" + g + "}"; }
     private void antworte(int nr, boolean gut, String wert) { if (nr >= 0) js("window.onnoAntwort&&onnoAntwort(" + nr + "," + gut + "," + sicher(wert) + ")", null); }
-    private void ereignis(String was, String wert) { js("window.onnoEreignis&&onnoEreignis('" + was + "'," + sicher(wert) + ")", null); }
+    private void ereignis(String was, String wert) { if (BuildConfig.PROBE && !was.startsWith("midi")) Log.i("Onno", "Ereignis " + was); js("window.onnoEreignis&&onnoEreignis('" + was + "'," + sicher(wert) + ")", null); }
     private static String sicher(String j) { return j.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"); }
     private void js(String t, ValueCallback<String> r) { if (web != null && eigeneSeite) web.evaluateJavascript(t, r); }
     private boolean starte(Intent i) { try { startActivity(i); return true; } catch (ActivityNotFoundException | SecurityException e) { Log.w("Onno", "Niemand dafür da: " + i.getAction()); return false; } }
@@ -178,12 +177,13 @@ public final class Haupt extends Activity {
         if (!starte(i)) { anmeldung = -1; antworte(nr, true, "null"); }
     }
     private boolean anmeldungLief() { long t = System.currentTimeMillis() - merk.getLong("anmeldung", 0); merk.edit().remove("anmeldung").apply(); return t >= 0 && t < ANMELDEZEIT; }
-    /** Weg samt Angaben aus onnosklavier://konto/zurueck?…, sonst null */
-    private static String rueckweg(Intent i) { Uri u = i == null || !Intent.ACTION_VIEW.equals(i.getAction()) || (i.getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0 ? null : i.getData(); if (u == null || !BuildConfig.SCHEMA.equals(u.getScheme()) || !"konto".equals(u.getHost()) || !"/zurueck".equals(u.getPath())) return null; String q = u.getEncodedQuery(); return "/konto/zurueck" + (q == null ? "" : "?" + q); }
+    /** onnosklavier://konto/zurueck?… */
+    private static boolean istRueckkehr(Intent i) { Uri u = i == null || !Intent.ACTION_VIEW.equals(i.getAction()) || (i.getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0 ? null : i.getData(); return u != null && BuildConfig.SCHEMA.equals(u.getScheme()) && "konto".equals(u.getHost()) && "/zurueck".equals(u.getPath()); }
+    private void sagRueckkehr() { if (rueckkehr != null && fertig) { ereignis("rueckkehr", JSONObject.quote(rueckkehr)); rueckkehr = null; } }
     @Override protected void onNewIntent(Intent i) {
-        super.onNewIntent(i); setIntent(i); if (rueckweg(i) == null) return;
+        super.onNewIntent(i); setIntent(i); if (!istRueckkehr(i)) return;
         if (anmeldung >= 0) { int n = anmeldung; anmeldung = -1; merk.edit().remove("anmeldung").apply(); antworte(n, true, JSONObject.quote(String.valueOf(i.getData()))); }
-        else if (web != null && anmeldungLief()) web.loadUrl(Auslieferung.HERKUNFT + rueckweg(i)); // die Seite wurde inzwischen neu geladen: dann den Weg der Webseite gehen
+        else if (anmeldungLief()) { rueckkehr = String.valueOf(i.getData()); sagRueckkehr(); } // die Seite wurde inzwischen neu geladen und wartet auf nichts mehr
     }
 
     // ---------- Dateien ----------
@@ -218,7 +218,7 @@ public final class Haupt extends Activity {
     private void holeTon() { tonDa = ton.requestAudioFocus(fokus) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED; }
     private final Runnable schlaf = () -> { if (web != null) { web.onPause(); web.pauseTimers(); } };
     @Override protected void onStart() {
-        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(null); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter();
+        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter();
     }
     @Override protected void onResume() {
         super.onResume(); vollbild(); if (anmeldung >= 0) { if (imBrowser) { int n = anmeldung; anmeldung = -1; antworte(n, true, "null"); } } // wieder da, ohne dass eine Antwort kam: abgebrochen

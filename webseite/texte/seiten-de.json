@@ -118,6 +118,13 @@
     ]
    },
    {
+    "h": "Die App für Handy und Tablet",
+    "p": [
+     "Lernstand, Aufnahmen und Einstellungen liegen im Speicher der App auf deinem Gerät. Löschst du die App, sind sie weg. Es gibt keine Werbung und keine Nutzungsstatistik.",
+     "Die App läuft ohne Internet. Sie verbindet sich nur, wenn du die Songs der anderen öffnest, dich anmeldest oder ein Problem meldest, und solange du angemeldet bist, um den Spielstand abzugleichen. Dafür gelten dieselben Absätze wie für den Browser. Mikrofon und Bluetooth fragt sie erst ab, wenn du sie benutzen willst."
+    ]
+   },
+   {
     "h": "Download",
     "p": [
      "Die Datei liegt bei GitHub (GitHub Inc., USA). Beim Laden erfährt GitHub dieselben Angaben, die sonst der Server dieser Seite bekommt."
@@ -139,10 +146,24 @@
     ]
    },
    {
+    "id": "konto-loeschen",
+    "h": "Konto löschen",
+    "l": [
+     "Im Programm, im Browser oder in der App: oben rechts auf „Mehr“, dann „Dein Konto“, dort „Konto löschen“. Das gilt sofort.",
+     "Ohne Programm: [auf der Kontoseite]({domain}/konto) anmelden, dann „Konto löschen“.",
+     "Kommst du nicht mehr hinein: eine E-Mail an {?impressum.email|E-Mail-Adresse}, am besten von der Adresse, mit der du angemeldet bist. Wir löschen dann innerhalb eines Monats."
+    ],
+    "p": [
+     "Das gilt für „Onnos Klavier“ („Onno’s Piano“) von {?impressum.name|Name}, egal auf welchem Gerät. Weg sind danach E-Mail-Adresse, Spielname, der Spielstand samt älteren Fassungen, deine veröffentlichten Songs, deine Sterne, deine Meldungen und die Liste der Leute, die du ausgeblendet hast.",
+     "Übrig bleibt, was wir dir nicht mehr zuordnen können: Kopien deiner Songs, die andere schon weitergebaut haben, und Texte aus „Problem melden“, denn die kommen ohne Namen an. Der Lernstand auf deinem Gerät bleibt auch, bis du ihn dort selbst löschst."
+    ]
+   },
+   {
     "h": "Veröffentlichte Songs",
     "p": [
      "Veröffentlichst du einen Song, sehen alle den Song, seinen Titel und deinen Spielnamen. Der Spielname ist aus einer Liste zusammengesetzt, dein echter Name steht nirgends. Du kannst den Song jederzeit wieder herunternehmen. Sterne zählen wir je Konto, angezeigt wird nur die Summe.",
-     "Damit niemand einen Song durch ständiges Abspielen nach oben schiebt, rechnen wir aus der IP-Adresse eine Prüfzahl aus, die nur einen Tag lang gilt und danach gelöscht wird. Die IP-Adresse selbst speichern wir dabei nicht. Dasselbe gilt, wenn du ohne Konto einen Song meldest."
+     "Damit niemand einen Song durch ständiges Abspielen nach oben schiebt, rechnen wir aus der IP-Adresse eine Prüfzahl aus, die nur einen Tag lang gilt und danach gelöscht wird. Die IP-Adresse selbst speichern wir dabei nicht. Dasselbe gilt, wenn du ohne Konto einen Song meldest.",
+     "Unter jedem Song von jemand anderem steht auch „Künstler ausblenden“. Dann siehst du von ihm nichts mehr. Mit Konto merken wir uns das am Konto, sonst nur dein Gerät. Der andere erfährt davon nichts."
     ]
    },
    {
@@ -345,7 +366,8 @@
     "h": "Wenn etwas nicht passt",
     "p": [
      "Unter jedem Song steht „Melden“. Dafür brauchst du kein Konto. Melden mehrere denselben Song, verschwindet er von allein, bis ihn jemand geprüft hat.",
-     "Was gegen die Regeln verstößt, nehmen wir herunter. Wer es immer wieder macht, kann nichts mehr zeigen. Der Spielstand bleibt davon unberührt.",
+     "Hast du von jemandem genug, tipp auf „Künstler ausblenden“. Du siehst seine Songs dann nicht mehr, und er erfährt nichts davon. Melden kannst du auch den Künstler selbst, nicht nur den Song.",
+     "Beleidigungen, Hetze und Belästigung dulden wir hier nicht. Was gegen die Regeln verstößt, nehmen wir herunter, so schnell es geht. Wer es immer wieder macht, kann nichts mehr zeigen. Der Spielstand bleibt davon unberührt.",
      "Findest du, dass wir falsch lagen, oder geht es um deine Rechte: Schreib an {?impressum.email|E-Mail-Adresse}. Das liest ein Mensch und antwortet auch."
     ]
    },

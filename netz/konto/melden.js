@@ -12,7 +12,7 @@ async function alsJpeg(c) { for (let g = .85, f = 1; ; g -= .15) { if (g < .35) 
 
 // ang: { seite: Schlüssel aus SEITEN, fassung, foto: async () => Leinwand, Bild oder Blob (wahlweise, das Programm macht es selbst), adresse }
 export function meldeProblem(k, ang = {}) {
-  const { t } = k, lager = k.staende.lager, daten = angaben({ wo: 'web', seite: ang.seite, fassung: ang.fassung, system: geraet(navigator.userAgent), groesse: `${innerWidth} × ${innerHeight}`, sprache: t.sprache }); let nr = kennung(), bild = null, kaesten = [], uhr, gesendet = false, d_zu = null;
+  const { t } = k, lager = k.staende.lager, daten = angaben({ wo: 'web', seite: ang.seite, fassung: ang.fassung, system: ang.system || geraet(navigator.userAgent), groesse: `${innerWidth} × ${innerHeight}`, sprache: t.sprache }); let nr = kennung(), bild = null, kaesten = [], uhr, gesendet = false, d_zu = null;
   const d = dialog(t('p_titel'), t, async (b, zu) => {
     const feld = h('textarea', { rows: 4, maxLength: 2000, name: 'text' }), falle = h('input', { type: 'text', name: 'webseite', tabIndex: -1, autocomplete: 'off', 'aria-hidden': 'true', class: 'ok-falle' }), platz = h('div.spalte'), geht = h('div.innen.spalte', { 'aria-live': 'polite' }), sag = meldung(), datei = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: () => { if (datei.files[0]) nimm(datei.files[0]); datei.value = ''; } });
     const merke = () => { clearTimeout(uhr); uhr = setTimeout(sichere, 400); }, sichere = async () => { clearTimeout(uhr); if (gesendet) return; try { if (!feld.value.trim() && !bild) await lager.weg(MERK); else await lager.setze(MERK, { nr, text: feld.value, bild: bild ? await alsJpeg(gemalt()) : null }); } catch { } };

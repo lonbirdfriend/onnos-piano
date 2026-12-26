@@ -20,6 +20,7 @@ for d, _, fs in os.walk(I):
         if o.startswith('motor') or o == '.' or f.endswith('.ico') or p in ('daten/update.txt',): continue
         (fern if o.startswith('daten/studio/klaenge') else hier).append((p, os.path.join(d, f)))
 hier.append(('daten/netz.txt', os.path.join(W, 'netz', 'worte.txt'))) # Texte, die im Browser anders heißen
+hier.append(('daten/app.txt', os.path.join(W, 'netz', 'worte-app.txt'))) # und in der App noch einmal anders
 # Die Klangschnipsel gibt es für den Download verkleinert als Ogg oder FLAC (klaenge-klein/studio), sonst die Originale
 zeilen, quelle = [], {}
 for p, f in fern:

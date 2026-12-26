@@ -8,6 +8,7 @@ export function midi_geht() { return typeof navigator !== 'undefined' && !!navig
 // Fertiger Satz für die Oberfläche, leer = alles gut
 export function midi_hinweis() {
   if (stand === 1 || stand === 0 && midi_geht()) return ''; const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+  if (globalThis.OnnoNativ || globalThis.webkit?.messageHandlers?.onno) return 'Dein Keyboard kommt gerade nicht an. Zieh es kurz ab und steck es wieder an.'; // in der App reicht die Hülle MIDI herein
   if (stand === 3) return 'Der Browser darf dein Keyboard nicht benutzen. Klick links neben der Adresse auf das Symbol, erlaub dort MIDI-Geräte und lade die Seite neu.'; if (stand === 4) return 'Das MIDI-System antwortet nicht. Zieh das Keyboard kurz ab, steck es wieder an und lade die Seite neu.';
   return ios ? 'Auf iPhone und iPad können Browser keine Keyboards ansprechen. Bildschirmtasten und Computertastatur gehen trotzdem.' : 'Dieser Browser kann keine Keyboards ansprechen. Nimm dafür Chrome, Edge oder Firefox. Bildschirmtasten und Computertastatur gehen auch hier.';
 }

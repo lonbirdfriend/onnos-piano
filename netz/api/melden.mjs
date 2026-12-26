@@ -12,8 +12,13 @@ export const config = { runtime: 'nodejs', maxDuration: 40, regions: ['fra1'] };
 const GROESSTE = 1200000, sag = (art, j) => new Response(JSON.stringify(j), { status: art, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
 class Fehler extends Error { constructor(art, wort) { super(wort); this.art = art; this.wort = wort; } }
 
+// Die beiden Apps: dieselbe Seite, aber aus der App heraus geladen. Sonst darf niemand von einer anderen Adresse aus
+const APPS = ['https://appassets.androidplatform.net', 'onno://app'], darf = her => ({ 'Access-Control-Allow-Origin': her, Vary: 'Origin', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' });
 export default { fetch: bearbeite };
 export async function bearbeite(anfrage) {
+  const her = anfrage.headers.get('origin'), app = APPS.includes(her); if (anfrage.method === 'OPTIONS') return new Response(null, { status: app ? 204 : 403, headers: app ? darf(her) : {} });
+  const r = await antworte(anfrage); if (app) for (const [k, v] of Object.entries(darf(her))) r.headers.set(k, v); return r; }
+async function antworte(anfrage) {
   try { return sag(200, await annehmen(anfrage, process.env)); }
   catch (e) { if (!(e instanceof Fehler)) console.error('melden:', e?.name, e?.message); return sag(e.art || 500, { wort: e.wort || 'netz' }); } } // nie den Text der Meldung ins Protokoll
 
@@ -21,7 +26,7 @@ async function annehmen(q, env) {
   if (q.method !== 'POST') throw new Fehler(405, 'unlesbar');
   const e = { repo: env.GITHUB_MELDUNGEN_REPO, token: env.GITHUB_MELDUNGEN_TOKEN, github: env.GITHUB_API || 'https://api.github.com', db: (env.KONTO_ADRESSE || '').replace(/\/+$/, ''), oeffentlich: env.KONTO_SCHLUESSEL, schluessel: env.MELDE_SCHLUESSEL }; if (!/^[\w.-]+\/[\w.-]+$/.test(e.repo || '') || !e.token || !e.db || !e.oeffentlich || !e.schluessel) throw new Fehler(503, 'aus');
   // Andere Webseiten dürfen das nicht im Namen ihrer Besucher aufrufen. Das Windows-Programm schickt keine Herkunft mit
-  const her = q.headers.get('origin'), host = q.headers.get('host') || new URL(q.url).host; if (her) { let h; try { h = new URL(her).host; } catch { } if (h !== host) throw new Fehler(403, 'unlesbar'); } if (q.headers.get('sec-fetch-site') === 'cross-site') throw new Fehler(403, 'unlesbar'); if (!/^application\/json\b/i.test(q.headers.get('content-type') || '')) throw new Fehler(415, 'unlesbar');
+  const her = q.headers.get('origin'), host = q.headers.get('host') || new URL(q.url).host, app = APPS.includes(her); if (her && !app) { let h; try { h = new URL(her).host; } catch { } if (h !== host) throw new Fehler(403, 'unlesbar'); } if (!app && q.headers.get('sec-fetch-site') === 'cross-site') throw new Fehler(403, 'unlesbar'); if (!/^application\/json\b/i.test(q.headers.get('content-type') || '')) throw new Fehler(415, 'unlesbar');
   if (+q.headers.get('content-length') > GROESSTE) throw new Fehler(413, 'zu_gross'); const roh = await lies(q); let j; try { j = JSON.parse(roh); } catch { throw new Fehler(400, 'unlesbar'); } if (!j || typeof j !== 'object' || typeof j.text !== 'string') throw new Fehler(400, 'unlesbar');
   if (j.webseite) return { ok: true, nr: null }; // Das Feld sieht kein Mensch. Wer es ausfüllt, erfährt nichts
   if (typeof j.kennung !== 'string' || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(j.kennung)) throw new Fehler(400, 'unlesbar'); if (j.text.length > LAENGE * 4) throw new Fehler(413, 'zu_gross');

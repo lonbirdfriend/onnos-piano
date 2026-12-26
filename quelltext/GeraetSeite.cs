@@ -60,7 +60,11 @@ partial class Fenster {
         if (e.Schritt == 0) {
             if (midi.Belegt) { kopf("Das Keyboard ist belegt"); satz(BelegtText(), F.Text2, 16); satz("Hier geht es dann von allein weiter.", F.Text, 20); }
             else { kopf("Kein Keyboard da?"); satz("Ausprobieren geht mit Maus und Computertastatur. Zum Üben lohnt sich ein Keyboard, ein einfaches genügt. Darauf kommt es an:", F.Text2, 10); Kaufhilfe(l); satz("Hast du schon eins? Schalt es ein und steck das USB-Kabel an. Das Programm merkt es von allein.", F.Text, 20); }
-            var ohne = Ui.Knopf("Erst mal ohne Keyboard", DeckeZu, true); ohne.HorizontalAlignment = HorizontalAlignment.Left; l.Children.Add(ohne); return; }
+            var ohne = Ui.Knopf("Erst mal ohne Keyboard", DeckeZu, true); ohne.HorizontalAlignment = HorizontalAlignment.Left;
+#if NETZ
+            if (Online.App && !midi.Belegt) { var ohneKabel = BluetoothKnopf(); ohneKabel.Margin = new Thickness(10, 0, 0, 0); l.Children.Add(Ui.Reihe(ohne, ohneKabel)); return; }
+#endif
+            l.Children.Add(ohne); return; }
         mini = new MiniTasten { Height = klein ? 84 : 100, Unten = () => tasten.Unten, Fest = e.Schritt != 3, Tief = e.Schritt == 2 ? e.Tief : -1 };
         if (e.Schritt == 3) {
             bool klar = Geraet.Bekannt; kopf(klar ? Spr.F("{0} Tasten, alles klar!", Geraet.Tasten) : Spr.T("Verbunden, los geht’s!")); satz(e.Falsch ?? (klar ? Spr.T("Der Bildschirm zeigt ab jetzt genau dein Keyboard. Der Punkt ist das mittlere C.") : NeuText()), e.Falsch != null ? F.Sonne : F.Text2, 14); l.Children.Add(mini); l.Children.Add(Ui.Rand(AnschlagWahl(), 0, 18, 0, 0)); l.Children.Add(Ui.Rand(DoppeltText(), 0, 14, 0, 22));
@@ -84,6 +88,7 @@ partial class Fenster {
 
     // ---------- Seite „Dein Keyboard“, über den Namen oben rechts ----------
 #if NETZ
+    static Button BluetoothKnopf() { return Ui.Knopf("ph-plugs-connected-fill", "Bluetooth-Keyboard verbinden", () => Online.Bluetooth()); } // Das Fenster dafür bringt die App mit
     string TastenText() { switch (Netz.TastenNein) { case "apple": return "Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran. Auf dem Bildschirm spielen geht trotzdem."; case "kann": return "Dieser Browser kommt nicht an Keyboards heran. Mit Chrome, Edge oder Firefox klappt es."; case "verboten": return "Der Browser lässt mich nicht an dein Keyboard. Klick links neben der Adresse auf das Symbol, erlaub dort MIDI-Geräte und lade die Seite neu."; case "kaputt": return "Der Browser findet gerade gar keine Keyboards. Steck deins neu ein und lade die Seite neu."; } return "Es ist gerade kein Keyboard verbunden. Fragt der Browser nach MIDI-Geräten, sag Ja."; }
     internal void TastenGefragt() { if (keyboardOffen) ZeigeKeyboard(false); }
     void ZeigeKeyboard() { ZeigeKeyboard(true); }
@@ -96,7 +101,11 @@ partial class Fenster {
         lampen.Clear(); mini = null; staerkeBalken = null; var l = Ui.Spalte(Ui.Fett("Dein Keyboard", 30)); bool da = Geraet.Da, a500 = Geraet.A500;
         l.Children.Add(Ui.Rand(Ui.Text(!da ? midi.Belegt ? BelegtText() : TastenText() : a500 ? Spr.F("{0} ist verbunden. Probier die Knöpfe aus: Kommt etwas an, leuchtet der Punkt auf.", Kurz(Geraet.Name)) : Spr.F(Geraet.Bekannt ? "{0} ist verbunden, mit {1} Tasten." : "{0} ist verbunden, vermutlich mit {1} Tasten.", Kurz(Geraet.Name), Geraet.Tasten), 16, F.Text2), 0, 4, 40, a500 ? 2 : 14)); if (a500) l.Children.Add(Ui.Rand(Ui.Text("Diese Seite passt zum Cakewalk/Roland A-500S. Onnos Klavier ist kein Produkt von Roland.", 13, F.Text2), 0, 0, 40, 14));
         if (midi.Alle.Count > 1) { var alle = midi.Alle.Distinct().ToList(); var werte = new[] { new[] { "", "Alle zusammen" } }.Concat(alle.Select(x => new[] { x, Spr.Roh(Kurz(x)) })).ToArray(); var wahl = Ui.Wahl(werte, () => alle.FirstOrDefault(Geraet.Gewaehlt) ?? "", x => { Geraet.Waehle(x, alle); midi.Erneuern(); MidiPruefen(); }); wahl.Background = F.Hoch; wahl.HorizontalAlignment = HorizontalAlignment.Left; var rolle = new WrapPanel(); rolle.Children.Add(wahl); l.Children.Add(Ui.Rand(Ui.Fett("Welches möchtest du spielen?", 14, F.Sonne), 0, 0, 0, 6)); l.Children.Add(Ui.Rand(rolle, 0, 0, 0, 16)); }
-        if (!da && !midi.Belegt) { int nr = 0; var schritte = new List<string> { "Schalt das Keyboard ein.", "Steck das USB-Kabel direkt an den Computer, nicht über einen Verteiler.", "Schließ andere Musikprogramme. Nach ein paar Sekunden steht oben rechts der Name des Keyboards." }; if (Geraet.Kannte("A-500S")) schritte.Insert(1, "Stell den kleinen Schalter ADVANCED DRIVER am Gerät auf OFF."); foreach (var t in schritte) l.Children.Add(Ui.Rand(Ui.Reihe(Nummer(++nr), Ui.Rand(Breit(Ui.Text(t, 16), 620), 14, 0, 0, 0)), 0, 5, 0, 5)); l.Children.Add(Ui.Rand(Ui.Text("Bluetooth: Windows reicht Keyboards ohne Kabel meist nicht an Programme wie dieses weiter. Mit dem USB-Kabel klappt es.", 14.5, F.Text2), 0, 10, 40, 0)); }
+        if (!da && !midi.Belegt) { int nr = 0; var schritte = new List<string> { "Schalt das Keyboard ein.", "Steck das USB-Kabel direkt an den Computer, nicht über einen Verteiler.", "Schließ andere Musikprogramme. Nach ein paar Sekunden steht oben rechts der Name des Keyboards." }; if (Geraet.Kannte("A-500S")) schritte.Insert(1, "Stell den kleinen Schalter ADVANCED DRIVER am Gerät auf OFF."); foreach (var t in schritte) l.Children.Add(Ui.Rand(Ui.Reihe(Nummer(++nr), Ui.Rand(Breit(Ui.Text(t, 16), 620), 14, 0, 0, 0)), 0, 5, 0, 5)); l.Children.Add(Ui.Rand(Ui.Text("Bluetooth: Windows reicht Keyboards ohne Kabel meist nicht an Programme wie dieses weiter. Mit dem USB-Kabel klappt es.", 14.5, F.Text2), 0, 10, 40, 0));
+#if NETZ
+            if (Online.App) { var bt = BluetoothKnopf(); bt.HorizontalAlignment = HorizontalAlignment.Left; l.Children.Add(Ui.Rand(bt, 0, 12, 0, 0)); }
+#endif
+        }
         if (da) { mini = new MiniTasten { Height = 76, Unten = () => tasten.Unten }; l.Children.Add(mini); if (!a500) l.Children.Add(Ui.Rand(Ui.Text(HerkunftText(), 14.5, F.Text2), 0, 8, 40, 0)); if (!a500 && Geraet.Dazu != "") l.Children.Add(Ui.Rand(Ui.Text(Spr.F("Dazu spielt gerade {0}. Der Bildschirm zeigt, was beide zusammen erreichen.", Kurz(Geraet.Dazu)), 14.5, F.Text2), 0, 4, 40, 0)); if (!a500) { var zahl = Ui.Knopf("ph-piano-keys-fill", Geraet.Bekannt ? "Tasten neu zählen" : "Tasten zählen", () => EinrichtenLos(true)); zahl.HorizontalAlignment = HorizontalAlignment.Left; l.Children.Add(Ui.Rand(zahl, 0, 12, 0, 0)); } l.Children.Add(Ui.Rand(AnschlagWahl(), 0, 18, 0, 0)); if (!a500) l.Children.Add(Ui.Rand(DoppeltText(), 0, 12, 0, 0)); }
         Action<string> ueber = t => l.Children.Add(Ui.Rand(Ui.Fett(t, 14, F.Sonne), 0, 18, 0, 4)); Action<string, string, string, string> zeile = (id, knopf, tut, wie) => l.Children.Add(KnopfZeile(id, knopf, tut, wie));
         if (a500) { ueber("Instrument wechseln");
@@ -107,7 +116,11 @@ partial class Fenster {
         else if (da) { ueber("Falls dein Keyboard das hat");
             zeile("pedal", "Haltepedal", "Töne halten", "Kommt etwas an, leuchtet der Punkt auf."); if (!Geraet.Gross) { zeile("rad", "Hebel oder Räder", "Ton biegen und zittern lassen", null); zeile(null, "Oktavtaste", "Höher oder tiefer spielen", "Der Bildschirm wandert mit, sobald du danach spielst."); zeile("value", "Programm + / −", "Durch die Instrumente blättern", null); }
             zeile("laut", "Lautstärkeregler", "Lautstärke", "Wenn das Keyboard ihn über USB meldet."); zeile("start", "Start", "Aufnehmen oder Song starten", null); zeile("stop", "Stopp", "Loop anhalten und wieder starten", null); }
-        ueber("Ohne Keyboard"); zeile(null, Spr.F("Tasten {0} bis {1}", PcName(0), PcName(14)), "Auf der Computertastatur spielen", "Die Leertaste startet Aufnahme oder Song. Die Maus spielt auf der Klaviatur unten.");
+        ueber("Ohne Keyboard");
+#if NETZ
+        if (Online.App) zeile(null, "Bildschirm", "Auf der Klaviatur unten spielen", "Auch mit mehreren Fingern zugleich."); else
+#endif
+        zeile(null, Spr.F("Tasten {0} bis {1}", PcName(0), PcName(14)), "Auf der Computertastatur spielen", "Die Leertaste startet Aufnahme oder Song. Die Maus spielt auf der Klaviatur unten.");
         if (!da) { ueber("Lust auf ein Keyboard?"); Kaufhilfe(l); }
         bool offen = keyboardOffen && decke.Visibility == Visibility.Visible; var m = mini; var s = staerkeBalken; Decke(l, 820); if (offen) { decke.BeginAnimation(OpacityProperty, null); decke.Opacity = 1; } mini = m; staerkeBalken = s; keyboardOffen = true;
     }

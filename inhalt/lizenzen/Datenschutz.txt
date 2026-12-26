@@ -12,11 +12,22 @@ Diese Fassung stellt von sich aus keine Verbindung ins Internet her.
 {ende}
 
 Was auf diesem Rechner gespeichert wird
+{nur direkt}
 - Spielstand, Einstellungen und gewählte Sprache: %APPDATA%\OnnosKlavier
 - Eigene Songs, Loops, Liedtexte und Klänge: im Programmordner
+{ende}
+{nur store}
+- Spielstand, Einstellungen, gewählte Sprache, eigene Songs, Loops, Liedtexte und Klänge: im Datenordner der App, %LOCALAPPDATA%\Packages\…OnnosKlavier…\LocalState
+{ende}
 - Fotos von Onnos Zimmer, wenn Sie welche machen: in Ihrem Bilderordner
 - Zwischendateien für eigene Klänge: im Ordner für temporäre Dateien
-Nichts davon bekommen wir zu sehen. Beim Deinstallieren können Sie Spielstand und eigene Songs mit löschen. Fotos bleiben, bis Sie sie selbst löschen.
+Nichts davon bekommen wir zu sehen.
+{nur direkt}
+Beim Deinstallieren können Sie Spielstand und eigene Songs mit löschen. Fotos bleiben, bis Sie sie selbst löschen.
+{ende}
+{nur store}
+Beim Deinstallieren löscht Windows den Datenordner, also auch Spielstand und eigene Songs. Was Sie behalten möchten, kopieren Sie vorher heraus. Fotos bleiben, bis Sie sie selbst löschen.
+{ende}
 
 Mikrofon
 Es läuft nur, solange im Studio ein eigener Klang aufgenommen wird, höchstens 15 Sekunden am Stück. Die Aufnahme bleibt auf diesem Rechner.

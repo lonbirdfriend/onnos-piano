@@ -20,7 +20,11 @@ static class Kaufinfo {
     public static string Datei = "daten/kauf.txt";
     static IEnumerable<string> Zeilen() { try { return File.Exists(Datei) ? File.ReadAllLines(Datei, Encoding.UTF8).Select(x => x.Trim()).Where(x => x != "" && x[0] != '#').ToList() : new List<string>(); } catch (IOException) { return new List<string>(); } catch (UnauthorizedAccessException) { return new List<string>(); } }
     static string Zeile(string k) { return Zeilen().Where(z => z.StartsWith(k + "=")).Select(z => z.Substring(k.Length + 1).Trim()).FirstOrDefault() ?? ""; }
-    public static string Hole(string k) { var en = Spr.En ? Zeile(k + "_en") : ""; return en != "" ? en : Zeile(k); }
+    public static string Hole(string k) {
+#if NETZ
+        if (Online.App && (k == "kaffee" || k == "projekt")) return ""; // Die Läden mögen keine anderen Bezahlwege, und beim Quelltext liegen Fassungen für andere Geräte
+#endif
+        var en = Spr.En ? Zeile(k + "_en") : ""; return en != "" ? en : Zeile(k); }
     public static string Kaffee { get { var a = Hole("kaffee"); return Sicher(a) ? a : ""; } } public static string Projekt { get { var a = Hole("projekt"); return Sicher(a) ? a : ""; } }
     // Nur https. Alles andere öffnet das Programm nicht
     static bool Sicher(string a) { Uri u; return Uri.TryCreate(a, UriKind.Absolute, out u) && u.Scheme == "https"; }

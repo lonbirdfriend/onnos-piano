@@ -1,0 +1,103 @@
+# Was in der Android- und iOS-App noch einmal anders heißt als im Browser (worte.txt). Gleiche Form. Nie Windows, Android, Google Play oder Browser nennen: Die Läden lesen mit
+Es ist gerade kein Keyboard verbunden. Fragt der Browser nach MIDI-Geräten, sag Ja.	Es ist gerade kein Keyboard verbunden.	No keyboard is connected right now.
+Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran. Auf dem Bildschirm spielen geht trotzdem.	Es ist gerade kein Keyboard verbunden.	No keyboard is connected right now.
+Dieser Browser kommt nicht an Keyboards heran. Mit Chrome, Edge oder Firefox klappt es.	Dieses Gerät kommt nicht an Keyboards heran. Auf dem Bildschirm spielen geht trotzdem.	This device can’t reach keyboards. Playing on the screen works all the same.
+Der Browser lässt mich nicht an dein Keyboard. Klick links neben der Adresse auf das Symbol, erlaub dort MIDI-Geräte und lade die Seite neu.	Ich komme nicht an dein Keyboard. Zieh es kurz ab und steck es wieder an.	I can’t reach your keyboard. Unplug it for a moment and plug it back in.
+Der Browser findet gerade gar keine Keyboards. Steck deins neu ein und lade die Seite neu.	Ich finde gerade gar keine Keyboards. Zieh deins kurz ab und steck es wieder an.	I can’t find any keyboards at the moment. Unplug yours and plug it back in.
+Steck das USB-Kabel direkt an den Computer, nicht über einen Verteiler.	Steck das USB-Kabel an dein Gerät. Passt der Stecker nicht, hilft ein USB-Adapter mit Datenleitung.	Plug the USB cable into your device. If it doesn’t fit, get a USB adapter that carries data.
+Schließ andere Musikprogramme. Nach ein paar Sekunden steht oben rechts der Name des Keyboards.	Schließ andere Musik-Apps. Nach ein paar Sekunden steht oben rechts der Name des Keyboards.	Close other music apps. After a few seconds the keyboard’s name appears at the top right.
+Bluetooth: Windows reicht Keyboards ohne Kabel meist nicht an Programme wie dieses weiter. Mit dem USB-Kabel klappt es.	Kann dein Keyboard Bluetooth, geht es auch ohne Kabel. Dann hier verbinden, nicht in den Einstellungen des Geräts.	If your keyboard has Bluetooth, it works without a cable too. Connect it here, not in the device’s settings.
+Bluetooth-Keyboard verbinden	Bluetooth-Keyboard verbinden	Connect a Bluetooth keyboard
+Hast du schon eins? Schalt es ein und steck das USB-Kabel an. Das Programm merkt es von allein.	Hast du schon eins? Schalt es ein und steck das USB-Kabel an. Das merkt die App von allein.	Already have one? Switch it on and plug in the USB cable. The app notices by itself.
+Ausprobieren geht mit Maus und Computertastatur. Zum Üben lohnt sich ein Keyboard, ein einfaches genügt. Darauf kommt es an:	Ausprobieren geht mit dem Finger auf dem Bildschirm. Zum Üben lohnt sich ein Keyboard, ein einfaches genügt. Darauf kommt es an:	You can try things out with a finger on the screen. For practice a keyboard is worth having, and a simple one will do. What matters:
+„{0}“ ist angesteckt, aber ein anderes Programm benutzt es gerade. Schließ andere Musikprogramme und Browser-Seiten mit Klavier, dann ist es nach ein paar Sekunden frei.	„{0}“ ist angesteckt, aber eine andere App benutzt es gerade. Schließ andere Musik-Apps, dann ist es nach ein paar Sekunden frei.	“{0}” is plugged in, but another app is using it. Close other music apps and it’ll be free in a few seconds.
+Ein anderes Programm benutzt dein Keyboard. Schließ es, dann geht es hier weiter.	Eine andere App benutzt dein Keyboard. Schließ sie, dann geht es hier weiter.	Another app is using your keyboard. Close it and we can carry on.
+Bildschirm	Bildschirm	Screen
+Auf der Klaviatur unten spielen	Auf der Klaviatur unten spielen	Play on the keys at the bottom
+Auch mit mehreren Fingern zugleich.	Auch mit mehreren Fingern zugleich.	With several fingers at once, if you like.
+Dreh den Ton am Computer lauter und schau, ob Lautsprecher oder Kopfhörer stecken.	Mach den Ton am Gerät lauter und schau, ob es stumm geschaltet ist oder Kopfhörer verbunden sind.	Turn up the device and check whether it is muted or headphones are connected.
+Mit dem Finger, der Maus oder mit {0} auf der Computertastatur.	Mit dem Finger auf dem Bildschirm.	With a finger on the screen.
+Mit der Maus oder mit {0} auf der Computertastatur.	Mit dem Finger auf dem Bildschirm.	With a finger on the screen.
+Auf der Computertastatur klingt alles gleich laut. Laut und leise geht mit einem Keyboard.	Auf dem Bildschirm klingt alles gleich laut. Laut und leise geht mit einem Keyboard.	On the screen everything is equally loud. Loud and soft take a keyboard.
+Ohne Keyboard: Mit der Maus zielen und klicken, Pfeiltaste lädt nach.	Ohne Keyboard: Zum Zielen und Schießen auf den Bildschirm tippen.	Without a keyboard: tap the screen to aim and shoot.
+Der Browser lässt mich nicht ans Mikrofon. Erlaub es links neben der Adresse und probier es noch einmal.	Ich darf nicht ans Mikrofon. Erlaub es in den Einstellungen deines Geräts bei dieser App und probier es noch einmal.	I’m not allowed to use the microphone. Allow it for this app in your device’s settings and try again.
+Das Mikrofon lässt sich nicht einschalten. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	Das Mikrofon lässt sich nicht einschalten. Schau in den Einstellungen deines Geräts bei dieser App, ob es erlaubt ist.	The microphone won’t switch on. Check in your device’s settings that this app may use it.
+Es kam gar nichts an. Schau in den Windows-Einstellungen unter Datenschutz, Mikrofon, ob es erlaubt ist.	Es kam gar nichts an. Schau in den Einstellungen deines Geräts bei dieser App, ob das Mikrofon erlaubt ist.	Nothing came through at all. Check in your device’s settings that this app may use the microphone.
+Das Mikrofon wird gerade von einem anderen Programm benutzt. Schließ das erst.	Das Mikrofon wird gerade von einer anderen App benutzt. Schließ die erst.	Another app is using the microphone. Close that first.
+Deine Aufnahmen bleiben auf diesem Computer, im Ordner „{0}“. Das Original heben wir immer auf.	Deine Aufnahmen bleiben auf diesem Gerät. Das Original heben wir immer auf.	Your recordings stay on this device. We always keep the original.
+Aus einer Tür wird ein Schlagzeug. Deine Klänge bleiben auf diesem Computer. {0}	Aus einer Tür wird ein Schlagzeug. Deine Klänge bleiben auf diesem Gerät. {0}	A door becomes a drum kit. Your sounds stay on this device. {0}
+Das alles bleibt auf diesem Computer. Nichts davon wird verschickt.	Das alles bleibt auf diesem Gerät. Verschickt wird nur, was du selbst teilst.	All of it stays on this device. Only what you share yourself gets sent.
+Klick auf dein Bild. Jeder hat eigene Sterne, Kluntjes, Zimmer und Songs. Beim Wechseln startet das Programm kurz neu.	Tipp auf dein Bild. Jeder hat eigene Sterne, Kluntjes, Zimmer und Songs. Beim Wechseln fängt alles kurz neu an.	Tap your picture. Everyone has their own stars, Kluntjes, rooms and songs. Switching starts things up again.
+Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner. Nichts davon wird verschickt, auch keine Nutzungsstatistik.	Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Gerät. Zum Server gehen sie nur, wenn du dich anmeldest oder etwas teilst. Eine Nutzungsstatistik gibt es nicht.	Progress, recordings, songs and your own sounds stay on this device. They only go to the server if you sign in or share something. There is no usage tracking.
+Diese Fassung stellt von sich aus keine Verbindung ins Internet her.	Löschst du die App, ist auch der Spielstand weg. Mit einer Anmeldung bleibt er erhalten.	Delete the app and the progress goes too. Signing in keeps it safe.
+Alles hier ist kostenlos und quelloffen.	Alles hier ist kostenlos.	Everything here is free.
+An deinen Spielstand komme ich nicht heran, ein anderes Programm hält ihn fest. Mach {0} zu und gleich wieder auf, sonst wird nichts gesichert.	An deinen Spielstand komme ich nicht heran. Mach die App zu und gleich wieder auf, sonst wird nichts gesichert.	I can’t get at your progress. Close the app and open it again, or nothing will be saved.
+Dein Spielstand ließ sich nicht sichern. Ist die Festplatte voll? Sonst fehlt beim nächsten Mal, was du zuletzt geschafft hast.\n\nNoch einmal versuchen?	Dein Spielstand ließ sich nicht sichern. Ist der Speicher voll? Sonst fehlt beim nächsten Mal, was du zuletzt geschafft hast.\n\nNoch einmal versuchen?	Your progress couldn’t be saved. Is the storage full? Otherwise the last things you did will be missing next time.\n\nTry again?
+Dein Loop ließ sich nicht sichern. Ist die Festplatte voll? Sonst ist er beim nächsten Mal weg.\n\nNoch einmal versuchen?	Dein Loop ließ sich nicht sichern. Ist der Speicher voll? Sonst ist er beim nächsten Mal weg.\n\nNoch einmal versuchen?	Your loop couldn’t be saved. Is the storage full? Otherwise it’ll be gone next time.\n\nTry again?
+Da ist etwas schiefgegangen. Meistens kannst du einfach weitermachen. Wenn nicht, schließ das Programm und öffne es neu.	Da ist etwas schiefgegangen. Meistens kannst du einfach weitermachen. Wenn nicht, mach die App zu und wieder auf.	Something went wrong. Usually you can simply carry on. If not, close the app and open it again.
+Windows macht das gerade nicht auf.	Das geht gerade nicht auf.	That won’t open right now.
+Windows lässt mich da nicht ran. Kopier die Datei erst auf den Desktop.	Da komme ich nicht ran.	I can’t get at that one.
+Dieses Windows kann solche Dateien nicht lesen. Eine WAV-Datei geht immer.	Diese Datei kann ich nicht lesen. Eine WAV-Datei geht immer.	I can’t read this file. A WAV file always works.
+Diese Sorte kennt Windows nicht. Eine WAV-Datei geht immer.	Diese Sorte kenne ich nicht. Eine WAV-Datei geht immer.	I don’t know this kind. A WAV file always works.
+{0} ist fertig, als WAV. MP3 kann dieses Windows nicht.	{0} ist fertig, als WAV.	{0} is ready, as a WAV.
+Noch einmal laden	Noch einmal sichern	Save again
+Zeigen	Noch einmal sichern	Save again
+Im Ordner zeigen	Sichern	Save
+Von deinem Computer	Von deinem Gerät	From your device
+Zieh Klänge von deinem\nComputer hierher.	Hol Klänge von\ndeinem Gerät.	Get sounds from\nyour device.
+Musik und Klänge vom Computer holen. Du kannst sie auch einfach hierherziehen.	Musik und Klänge vom Gerät holen.	Get music and sounds from your device.
+Klick den Baustein mit der rechten Maustaste an. Dann kannst du ihn höher oder tiefer machen, verdoppeln oder etwas dazuspielen.	Halt den Finger lange auf den Baustein. Dann kannst du ihn höher oder tiefer machen, verdoppeln oder etwas dazuspielen.	Press and hold the block. Then you can move it up or down, double it or play something along.
+Gut? Dann zieh ihn mit der Maus nach rechts auf die erste Spur. Eine Spur ist eine Zeile für ein Instrument.	Gut? Dann zieh ihn nach rechts auf die erste Spur. Eine Spur ist eine Zeile für ein Instrument.	Good? Then drag it to the right onto the first track. A track is a row for one instrument.
+Moin, ich bin Onno. Das ist deine Klaviatur. Drück eine Taste, am Keyboard oder hier mit der Maus.	Moin, ich bin Onno. Das ist deine Klaviatur. Drück eine Taste, am Keyboard oder hier mit dem Finger.	Moin, I’m Onno. This is your keyboard. Press a key, on yours or here with a finger.
+Der Balken oben sagt, wo er wirkt. In die Kurve klicken setzt einen Punkt, ein Rechtsklick nimmt ihn weg.	Der Balken oben sagt, wo er wirkt. In die Kurve tippen setzt einen Punkt, lange drücken nimmt ihn weg.	The bar at the top shows where it applies. Tap the curve to add a point, press and hold to remove it.
+Klick erst einen Ton an. Mit Strg ziehst du einen Rahmen um mehrere.	Tipp erst einen Ton an.	Tap a note first.
+Noch nichts kopiert. Klick einen Ton an und drück Strg+C.	Noch nichts kopiert. Tipp erst einen Ton an.	Nothing copied yet. Tap a note first.
+Noch nichts kopiert. Klick einen Baustein an und drück Strg+C.	Noch nichts kopiert. Tipp erst einen Baustein an.	Nothing copied yet. Tap a block first.
+Kopiert. Strg+V legt ihn an den Strich.	Kopiert.	Copied.
+{0} Bausteine kopiert. Strg+V legt sie an den Strich.	{0} Bausteine kopiert.	{0} blocks copied.
+{0} Ton ist dazugekommen. Strg+Z nimmt ihn wieder heraus.	{0} Ton ist dazugekommen.	{0} note added.
+{0} Töne sind dazugekommen. Strg+Z nimmt sie wieder heraus.	{0} Töne sind dazugekommen.	{0} notes added.
+Klick oder drück eine Taste	Tipp auf den Bildschirm	Tap the screen
+Das alles liegt auf diesem Computer und, weil hier jemand angemeldet ist, im Konto. Sonst sieht es niemand.	Das alles liegt auf diesem Gerät und, weil hier jemand angemeldet ist, im Konto. Sonst sieht es niemand.	All of this is on this device and, because someone is signed in here, in the account. Nobody else can see it.
+Datenschutz und Kontakt	Datenschutz und Kontakt	Privacy and contact
+Regeln, Impressum und an wen du schreiben kannst	Regeln, Impressum und an wen du schreiben kannst	Rules, legal notice and who to write to
+# Tippen statt klicken
+Bass, Akkorde und Melodien aus dem Kasten spielen dann diese Akkorde. Einzelne Takte änderst du mit einem Klick auf den Akkord über den Spuren.	Bass, Akkorde und Melodien aus dem Kasten spielen dann diese Akkorde. Einzelne Takte änderst du mit einem Tipp auf den Akkord über den Spuren.	Bass, chords and melodies from the box will then play these chords. To change a single bar, tap its chord above the tracks.
+Das Studio kann auch deine Geräusche: Klatschen, Singen, Türenknallen. Klick auf „{0}“.	Das Studio kann auch deine Geräusche: Klatschen, Singen, Türenknallen. Tipp auf „{0}“.	The Studio takes your own noises, too: clapping, singing, slamming doors. Tap “{0}”.
+Das ist ein Beat. Den spielt das Schlagzeug, und alle anderen richten sich danach. Klick drauf und hör rein.	Das ist ein Beat. Den spielt das Schlagzeug, und alle anderen richten sich danach. Tipp drauf und hör rein.	This is a beat. The drums play it, and everybody else falls in line. Tap it and have a listen.
+Das kann auch ganz anders klingen. Klick auf ein anderes Instrument und probier es aus.	Das kann auch ganz anders klingen. Tipp auf ein anderes Instrument und probier es aus.	It can sound quite different, too. Tap another instrument and try it.
+Das klingt nach dir. Heb ihn auf: Klick auf „{0}“, die kleine Diskette.	Das klingt nach dir. Heb ihn auf: Tipp auf „{0}“, die kleine Diskette.	That sounds like you. Do keep it: tap “{0}”, the little floppy disk.
+Du klickst selbst, Onno sagt wo. Aufhören geht jederzeit.	Du tippst selbst, Onno sagt wo. Aufhören geht jederzeit.	You do the tapping, Onno says where. Stop whenever you like.
+Ein Stück aus dem Lied so lange wiederholen, bis es sitzt. Klicken wechselt zwischen 4, 8 und 2 Takten und dem ganzen Lied.	Ein Stück aus dem Lied so lange wiederholen, bis es sitzt. Tippen wechselt zwischen 4, 8 und 2 Takten und dem ganzen Lied.	Repeat part of the song until it sticks. Tap to switch between 4, 8 and 2 bars and the whole song.
+Hier geht es bei null los, jeden Tag ein Häppchen. Und wer lieber selbst Musik baut, klickt auf „Studio“.	Hier geht es bei null los, jeden Tag ein Häppchen. Und wer lieber selbst Musik baut, tippt auf „Studio“.	This one starts from scratch, a small bite a day. And if you’d rather build music yourself, tap “Studio”.
+Hier oben wechselst du die Seite. Klick auf „Songs“, da liegen die Lieder.	Hier oben wechselst du die Seite. Tipp auf „Songs“, da liegen die Lieder.	This is where you change pages. Tap “Songs”; that’s where the music lives.
+Klick auf eine Kachel, du hörst es sofort. Bis zu drei passen übereinander.	Tipp auf eine Kachel, du hörst es sofort. Bis zu drei passen übereinander.	Tap a tile and hear it straight away. You can stack up to three.
+Klick erst einen Baustein im Song an.	Tipp erst einen Baustein im Song an.	Tap a block in the song first.
+Klick hinein, um ihn umzubenennen	Tipp hinein, um ihn umzubenennen	Tap to rename it
+Klick hinein, und da ist ein Ton	Tipp hinein, und da ist ein Ton	Tap in here and there’s a note
+Klick in eine Spur und zieh den Punkt nach unten: Da wird es leiser.	Tipp in eine Spur und zieh den Punkt nach unten: Da wird es leiser.	Tap in a track and drag the dot down: that’s where it gets quieter.
+Klick nimmt das nächste Mikrofon	Tippen nimmt das nächste Mikrofon	Tap for the next microphone
+Klick, und Onno schnattert nur noch in Sprechblasen.	Tipp, und Onno schnattert nur noch in Sprechblasen.	Tap, and Onno will confine himself to speech bubbles.
+Klick, und Onno schnattert wieder laut.	Tipp, und Onno schnattert wieder laut.	Tap, and Onno will chatter out loud again.
+Klick, und es ist umgeräumt.	Tipp, und es ist umgeräumt.	One tap and it’s done.
+Onnos Teestube. Klick, und du bist drin.	Onnos Teestube. Tipp, und du bist drin.	Onno’s Tea Room. One tap and you’re in.
+Rückgängig (Strg+Z)	Rückgängig	Undo
+Spiel C, D, E, F und G nach, egal in welcher Oktave. Oder klick die Krabben an.	Spiel C, D, E, F und G nach, egal in welcher Oktave. Oder tipp die Krabben an.	Play back C, D, E, F and G, in any octave you like. Or tap the crabs.
+Such dir später eins aus. Das Lied wartet, bis du die richtige Taste triffst. Noch nie gespielt? Klick auf „Lernen“.	Such dir später eins aus. Das Lied wartet, bis du die richtige Taste triffst. Noch nie gespielt? Tipp auf „Lernen“.	Pick one later. The song waits until you find the right key. Never played before? Tap “Learn”.
+Und jetzt Quatsch: Klick auf einen Effekt. Du hörst ihn sofort.	Und jetzt Quatsch: Tipp auf einen Effekt. Du hörst ihn sofort.	And now some nonsense: tap an effect and listen.
+Verdoppeln (Strg+D)	Verdoppeln	Duplicate
+Wiederherstellen (Strg+Y)	Wiederherstellen	Redo
+Wir bauen deinen ersten Song. Das hier ist ein Paket: Darin passt alles zusammen. Klick drauf und such dir eins aus.	Wir bauen deinen ersten Song. Das hier ist ein Paket: Darin passt alles zusammen. Tipp drauf und such dir eins aus.	We’re building your first song. This is a pack: everything in it goes together. Tap it and choose one.
+Zieh etwas ins Zimmer oder klick es an. Auch Onno lässt sich verschieben.	Zieh etwas ins Zimmer oder tipp es an. Auch Onno lässt sich verschieben.	Drag something into the room or tap it. Onno can be moved too, under protest.
+{0} spielt. Klick zum Wechseln.	{0} spielt. Tipp zum Wechseln.	{0} is playing. Tap to switch.
+Doppelklick	doppelt tippen	double-tap
+Klick	tippen	tap
+Töne ändern (Doppelklick)	Töne ändern (doppelt tippen)	Edit notes (double-tap)
+Strg+A		
+Strg+C		
+Strg+D		
+Strg+T		
+Strg+V		
+Strg+X		
+Strg+Z		
+Strg+Y		

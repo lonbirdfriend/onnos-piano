@@ -14,4 +14,11 @@ html,body{margin:0;height:100%;background:#0B1420;overflow:hidden;overscroll-beh
 #ort{height:100%;overflow:auto;overscroll-behavior:contain}#zu{position:absolute;right:14px;top:14px;z-index:5;width:46px;height:46px;min-height:0;padding:0;display:grid;place-items:center;background:#1E3042;color:#F3F6F8}
 #tafel .ok-seite{padding-top:26px}#tafel .ok-boardkopf{padding-right:62px}
 @media (max-width:700px),(max-height:520px){#tafel{width:100vw;height:100dvh;border-radius:0}#zu{right:8px;top:8px}}
+/* Kerbe, runde Ecken und die Leisten des Systems, sobald Tafeln bis an den Rand gehen */
+@media (max-width:700px),(max-height:520px){#ort{box-sizing:border-box;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#zu{right:calc(8px + env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top))}}
+#drehen{padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+/* Nur in der App: nichts lässt sich gedrückt halten oder markieren, was kein Text ist. Rechtstexte stehen in einer Tafel oder, zur Not, als eigene Seite */
+.app body{-webkit-touch-callout:none}.app #zu{width:48px;height:48px}
+.text{-webkit-user-select:text;user-select:text;font-size:16px}.text h2,.blatt h2{font-size:19px;margin:22px 0 6px}.text p,.text ul,.text address{margin:0 0 10px;font-style:normal}.text ul{padding-left:20px}.text a,.blatt a{color:#5CC8D7}.text .lead{color:#9DB0C1}.text summary{padding:12px 0;cursor:pointer}.text pre,.blatt pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12.5px;max-height:50vh;overflow:auto;background:#0B1420;border-radius:12px;padding:12px}
+html:has(.blatt),.blatt{height:auto;overflow:auto;user-select:text;-webkit-user-select:text}.blatt main{max-width:720px;margin:auto;padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

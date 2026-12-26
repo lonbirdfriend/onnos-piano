@@ -90,6 +90,9 @@ async function neu() {
   // Prozess beendet, Spielstand noch da
   const zahl = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const q = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); q.onsuccess = () => { a.result.close(); r(q.result); }; }; a.onerror = () => r(null); })`; const stand = await js(zahl); sh('input keyevent 3'); await warte(3500); sh('am kill ' + PAKET); await warte(1000); const weg = !sh('pidof ' + PAKET); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const stand2 = await js(zahl); ok('Spielstand noch da', !!stand2?.length && stand.every(x => stand2.includes(x)), { vorher: stand?.length, nachher: stand2?.length });
 
+  // Android beendet die App hinter dem Browser: Die Rückkehr kommt an, sobald die Seite wieder da ist
+  js(`${hu}.then(h => h.anmelden('https://example.com/?probe=3'))`).catch(() => 0); await bis(() => !inApp(), 10000); await warte(3500); sh('am kill ' + PAKET); await warte(1000); const tot = !sh('pidof ' + PAKET); adb('logcat', '-c'); sh(`am start -a android.intent.action.VIEW -d 'onnosklavier://konto/zurueck?code=spaet&zustand=1'`); await verbinde(); await da(120000); ok('Rückkehr, nachdem Android die App beendet hatte', tot && !!await bis(() => adb('logcat', '-d', '-s', 'Onno:I').includes('Ereignis rueckkehr'), 10000));
+
   // Absturz der Seite
   await js('window.__marke = 2; 0'); ruf('Page.crash').catch(() => 0); await warte(4000); await verbinde(); ok('Seite abgestürzt, App lädt sie neu', !!await da(120000) && inApp()); await warte(1000); bild('16-nach-absturz');
   sh('cmd uimode night no'); const fehler = klagen.filter(x => !/example\.com|Failed to load resource/.test(x)); for (const x of fehler.slice(0, 12)) console.log('        ' + String(x).slice(0, 400)); ok('Keine Ausnahme in der Seite', !fehler.length, fehler.length);

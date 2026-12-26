@@ -37,8 +37,7 @@ jobs:
         if: steps.web.outputs.cache-hit != 'true'
         run: bash netz/vercel.sh
       - name: Für die App zusammenstellen
-        run: |
-          if [ -f app/bau.py ]; then python3 app/bau.py; else cp -r fertig app/web; cp app/werte.json app/web/huelle.json; fi; du -sh app/web app/web/*
+        run: python3 app/bau.py && du -sh app/web app/web/*
       - name: MIDI zerlegen, ohne Android
         run: |
           mkdir -p "$RUNNER_TEMP/z"; "$JAVA_HOME_21_X64/bin/javac" -encoding UTF-8 -d "$RUNNER_TEMP/z" app/android/app/src/main/java/de/onnosklavier/app/MidiZerleger.java app/android/pruefung/ZerlegerProbe.java
@@ -68,7 +67,9 @@ jobs:
           unzip -l $A/bundle/release/app-release.aab | grep -c 'base/assets/'; unzip -l $A/bundle/release/app-release.aab | grep '_framework/.*wasm' | head -3; "$B/zipalign" -c -P 16 4 $A/apk/probe/app-probe.apk && echo '16-KB-Seiten: in Ordnung'
           grep -A3 -i 'warning\|error' ergebnis/lint-results-release.txt | head -40
       - name: Emulator vorbereiten
+        id: emu
         run: |
+          sudo rm -rf "$ANDROID_HOME/ndk" /opt/hostedtoolcache/CodeQL /usr/local/.ghcup /opt/ghc /usr/share/swift /usr/local/lib/node_modules_global; rm -rf /tmp/dotnet; df -h / | tail -1 # Wegwerfrechner von GitHub: Platz für die Systembilder
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
           S="$ANDROID_HOME/cmdline-tools/latest/bin"; yes | "$S/sdkmanager" --licenses > /dev/null || true; "$S/sdkmanager" emulator platform-tools 'system-images;android-36;google_apis;x86_64' 'system-images;android-28;default;x86_64' > /dev/null
           echo no | "$S/avdmanager" create avd -n neu -k 'system-images;android-36;google_apis;x86_64' -d pixel_7; echo no | "$S/avdmanager" create avd -n alt -k 'system-images;android-28;default;x86_64' -d pixel_2; df -h / | tail -1
@@ -76,7 +77,7 @@ jobs:
         timeout-minutes: 14
         run: bash app/android/pruefung/emulator.sh neu
       - name: Altes WebView (Android 9)
-        if: always()
+        if: always() && steps.emu.outcome == 'success'
         timeout-minutes: 6
         run: bash app/android/pruefung/emulator.sh alt
       - uses: actions/upload-artifact@v4

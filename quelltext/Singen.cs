@@ -53,7 +53,7 @@ class Liedtext {
         return z; }
     public int Bedarf { get { return Strophe(0).Sum(x => x.Sum(y => y.Vorab + 1 + y.Halte)); } }
     // ---------- Ordner und Dateien ----------
-    public static string Eigene = Path.GetFullPath("Eigene Liedtexte"); const string Mit = "daten/texte"; static readonly Encoding ansi = Encoding.GetEncoding(1252), dos = Encoding.GetEncoding(850);
+    public static string Eigene = Fest.Eigen("Eigene Liedtexte"); const string Mit = "daten/texte"; static readonly Encoding ansi = Encoding.GetEncoding(1252), dos = Encoding.GetEncoding(850);
     public static string Datei(string titel) { return Path.Combine(Eigene, titel + ".txt"); }
     public static string Lesbar(byte[] b) { if (b.Length > 2 && b[0] == 0xEF && b[1] == 0xBB && b[2] == 0xBF) b = b.Skip(3).ToArray(); if (b.Length > 1 && b[0] == 0xFF && b[1] == 0xFE) return Encoding.Unicode.GetString(b, 2, b.Length - 2); try { return new UTF8Encoding(false, true).GetString(b); } catch (ArgumentException) { } bool alt = false; for (int i = 1; i < b.Length; i++) if ((b[i] == 0x81 || b[i] == 0x84 || b[i] == 0x94) && char.IsLetter((char)b[i - 1])) alt = true; return (alt ? dos : ansi).GetString(b); } // alte Karaoke-Dateien stammen noch aus DOS
     // Der Name reicht: Was in „Eigene Liedtexte“ liegt, gewinnt gegen den mitgelieferten Text, und der gegen den Text in der Datei
