@@ -33,21 +33,97 @@ Gut zu wissen: Kostenlose Projekte schlafen ein, wenn eine Woche lang niemand ko
 
 Klappt später das Anmelden nicht und du landest auf der Startseite, stimmt fast immer etwas in dieser Liste nicht. **[Das Muster mit `*` ist nach der Anleitung geschrieben, beim ersten Anmelden aus dem Windows-Programm prüfen]**
 
-## 3. Anmelden per Mail
+## 3. E-Mail: Konto mit Passwort, Code per Mail
 
-Der eingebaute Mailversand geht nur an dich selbst und nur zweimal in der Stunde. Du brauchst einen Maildienst (SMTP), zum Beispiel den deines Domain-Anbieters.
+Zwei Wege hängen an der Post, beide einzeln einschaltbar in `KONTO_WEGE`:
 
-1. **Authentication > Emails > SMTP Settings**: Daten deines Maildienstes eintragen, Absender etwa `onno@DEINE-DOMAIN.de`.
-2. Beim Domain-Anbieter SPF, DKIM und DMARC setzen, wie es der Maildienst beschreibt. Sonst landen die Mails im Spam.
-3. **Authentication > Emails > Templates**, Vorlagen „Magic Link“ **und** „Confirm signup“ (wer neu ist, bekommt die zweite). Beide brauchen Link und Code:
+- `passwort`: Konto anlegen mit E-Mail und Passwort, „Passwort vergessen“, Passwort ändern
+- `mail`: anmelden nur mit Code, ohne Passwort
 
-   Betreff: `Anmelden bei Onnos Klavier`
-   ```html
-   <p>Moin! Hier geht es weiter:</p>
-   <p><a href="{{ .ConfirmationURL }}">Anmelden</a></p>
-   <p>Oder tippe diesen Code ein: <strong>{{ .Token }}</strong></p>
-   <p>Du wolltest dich gar nicht anmelden? Dann lösch diese Mail einfach.</p>
-   ```
+**Erst den Versand einrichten und ausprobieren, dann `passwort` in `KONTO_WEGE` eintragen.** Vorher ist davon auf der Seite nichts zu sehen. Der eingebaute Versand von Supabase schickt nur an Mitglieder deines Supabase-Teams, und nur zwei Mails in der Stunde. Alle anderen warteten vergeblich.
+
+### 3.1 Versand
+
+Einen der beiden Wege nehmen. Eingetragen wird er in Supabase unter **Authentication > Emails > SMTP Settings**, „Enable custom SMTP“ an. Das Passwort tippst du nur dort ein, es gehört in keine Datei und in keinen Chat.
+
+**a) Sofort, ohne eigene Domain: über ein Gmail-Konto**
+
+Reicht zum Ausprobieren und für eine Handvoll Leute. Empfänger sehen deine Gmail-Adresse als Absender, also lieber ein eigenes Konto dafür anlegen. Für eine private Gmail-Adresse schließt Google keinen Vertrag zur Auftragsverarbeitung ab, darum vor dem richtigen Start auf b) wechseln.
+
+1. Im Google-Konto unter **Sicherheit** die **Bestätigung in zwei Schritten** einschalten. Ohne sie gibt es keine App-Passwörter.
+2. https://myaccount.google.com/apppasswords öffnen, Name `Onnos Klavier`, **Erstellen**. Die 16 Buchstaben gleich in Supabase eintragen, sie werden nur einmal gezeigt.
+3. In Supabase:
+
+   | Feld | Wert |
+   |---|---|
+   | Sender email | die Gmail-Adresse, genau die, zu der das App-Passwort gehört |
+   | Sender name | `Onnos Klavier` |
+   | Host | `smtp.gmail.com` |
+   | Port | `465` |
+   | Username | noch einmal die ganze Gmail-Adresse |
+   | Password | das App-Passwort, ohne Leerzeichen |
+
+Gmail lässt höchstens 500 Mails am Tag hinaus. Änderst du dein Google-Passwort, verfällt das App-Passwort, dann ein neues erzeugen. Bei Firmen- und Schulkonten und mit dem „Erweiterten Sicherheitsprogramm“ gibt es keine App-Passwörter. (Quellen: support.google.com/accounts/answer/185833 und support.google.com/mail/answer/22839, gelesen am 27.12.2026)
+
+**b) Später, mit eigener Domain: über einen Versanddienst**
+
+| | Kostenlos | Gut | Weniger gut |
+|---|---|---|---|
+| **Resend** (Empfehlung) | 3.000 Mails im Monat, höchstens 100 am Tag | zählt von sich aus keine Klicks, Links bleiben unverändert | Firma in den USA, auch die Versandprotokolle liegen dort |
+| **Brevo** | 300 Mails am Tag | Firma in Frankreich, Server nach eigener Angabe in der EU | setzt im kostenlosen Tarif seinen Hinweis unter die Mails, misst Öffnen und Klicks und schreibt dafür Links um. Abschalten lässt sich das nach Auskunft des Anbieters nur in großen Tarifen |
+
+(resend.com/pricing, resend.com/docs, help.brevo.com, community.brevo.com, gelesen am 27.12.2026. Preise und Grenzen ändern sich, vor dem Anmelden noch einmal nachsehen)
+
+So geht es mit Resend:
+
+1. Konto auf resend.com anlegen, **Domains > Add Domain**, am besten eine Unterdomain wie `post.DEINE-DOMAIN.de`, Region **Ireland (eu-west-1)**.
+2. Die angezeigten DNS-Einträge (SPF und DKIM) beim Domain-Anbieter eintragen, dazu DMARC: TXT-Eintrag `_dmarc.DEINE-DOMAIN.de` mit `v=DMARC1; p=none;`. Warten, bis Resend „Verified“ zeigt.
+3. „Open Tracking“ und „Click Tracking“ aus lassen. Sonst schreibt der Dienst die Links um, und die Mail lädt ein Zählbild nach.
+4. **API Keys > Create API Key**, Berechtigung **Sending access**, nur diese Domain.
+5. In Supabase: Host `smtp.resend.com`, Port `465`, Username `resend`, Password der API-Key, Sender email `onno@` mit der Unterdomain dahinter, Sender name `Onnos Klavier`.
+
+Bei Brevo stehen Host, Port und Zugang unter **SMTP & API > SMTP**. Genommen wird der SMTP-Schlüssel, nicht der API-Schlüssel.
+
+**Datenschutz:** Der Versanddienst bekommt jede Adresse und jeden Code zu sehen, er ist dein Auftragsverarbeiter. Bei Resend gehört der Vertrag (DPA) zu den Nutzungsbedingungen, die unterschriebene Fassung liegt im Dashboard, für die USA gelten Standardvertragsklauseln und der Datenschutzrahmen. Bei Brevo ist er ein Anhang der Bedingungen. Vertrag abspeichern und den Dienst in `webseite/werte.json` bei `konto_anbieter` mit Namen und Anschrift dazuschreiben, dann steht er im Datenschutztext.
+
+### 3.2 Einstellungen in Supabase
+
+1. **Authentication > Sign In / Providers > Email**:
+   - „Enable Email provider“ an
+   - **„Confirm email“ an. Nie ausschalten.** Sonst legt jemand ein Konto auf eine fremde Adresse an, wartet, bis die richtige Person sich mit Google anmeldet, und sitzt im selben Konto. Steht `passwort` in `KONTO_WEGE`, sieht der Bau nach und bricht ab, wenn es aus ist.
+   - „Secure email change“ an
+   - Minimum password length: `8`. Bei „Password requirements“ nichts verlangen, die Seite prüft selbst auf leicht zu erratende.
+   - „Secure password change“ darf an sein. „Require current password“ auch: Die Seite schickt das alte beim Ändern mit. **[nach Quelltext von Supabase gebaut, nicht am echten Server geprüft]**
+   - Email OTP Expiration: `3600`, Email OTP Length: `6`
+2. „Allow manual linking“ aus lassen (steht bei **Sign In / Providers** weiter oben).
+3. **Authentication > Rate Limits**: Mit eigenem SMTP sind es zuerst 30 Mails in der Stunde. Für einen Tag mit Werbung höher stellen, bei Gmail und Resend nicht über das, was der Dienst am Tag hergibt.
+4. Nach dem Speichern der SMTP-Daten sind die Vorlagen bearbeitbar. Neue kostenlose Projekte (ab 3. Juni 2026) lassen sie vorher nicht ändern.
+
+### 3.3 Vorlagen
+
+**Authentication > Emails > Templates**. Die Texte liegen fertig in `netz/supabase/mails`, deutsch und englisch in einer Mail. Datei öffnen, alles kopieren, im Quelltext-Feld der Vorlage alles ersetzen, Betreff eintragen, speichern.
+
+| Vorlage in Supabase | Datei | Betreff |
+|---|---|---|
+| Confirm sign up | `bestaetigung.html` | `Onnos Klavier: {{ .Token }} ist dein Code / is your code` |
+| Magic link or OTP | `anmeldecode.html` | `Onnos Klavier: {{ .Token }} ist dein Code / is your code` |
+| Reset password | `passwort-neu.html` | `Onnos Klavier: Neues Passwort / New password` |
+| Change email address | `adresse-aendern.html` | `Onnos Klavier: Neue Adresse bestätigen / Confirm new address` |
+
+Alle vier ersetzen: Ohne `{{ .Token }}` in der Vorlage kommt kein Code an, und in den Apps geht es nur damit. „Adresse ändern“ hat auf der Seite noch keinen Knopf, die Vorlage ist nur für den Fall, dass du es im Dashboard machst.
+
+Der Code ist der sichere Weg. Der Link geht nur in dem Browser, in dem jemand angefangen hat, und manche Mailprogramme öffnen Links vorab zur Prüfung, dann ist er schon verbraucht. Fürs Windows-Programm braucht es den Link.
+
+### 3.4 Ausprobieren, dann freischalten
+
+1. Vor dem Freischalten: In Supabase unter **Authentication > Users > Add user > Send invitation** eine Mail an eine Adresse schicken, die **nicht** zu deinem Supabase-Team gehört. Kommt sie an, und nicht im Spam? Danach den Eintrag dort wieder löschen.
+2. Bei Vercel `KONTO_WEGE` auf `google,passwort` setzen (Schritt 7), neu bereitstellen.
+3. Durchspielen: Konto anlegen, abmelden, anmelden, Passwort vergessen, Passwort ändern.
+4. Danach die Apps neu bauen. Sie übernehmen die Wege von der Seite.
+
+Kommt keine Mail: In Supabase unter **Logs > Auth** steht der Grund, meist ein Tippfehler beim SMTP-Passwort.
+
+**Wie die Wege zusammenpassen:** Ein Konto hängt an der E-Mail-Adresse. Wer mit Google angefangen hat, bekommt über „Passwort vergessen“ mit derselben Adresse ein Passwort dazu und bleibt im selben Konto. Umgekehrt landet auch Google im vorhandenen Konto. Bei einer verborgenen Apple-Adresse (`…@privaterelay.appleid.com`) muss man genau diese eintippen, sie steht unter „Dein Konto“.
 
 ## 4. Google
 
@@ -60,13 +136,13 @@ Der eingebaute Mailversand geht nur an dich selbst und nur zweimal in der Stunde
    - Authorized redirect URIs: `https://PROJEKT.supabase.co/auth/v1/callback`
 6. Client-ID und Geheimnis in Supabase unter **Authentication > Sign In / Providers > Google** eintragen und einschalten.
 
-**iPhone und iPad:** Google allein nimmt Apple nicht an (Regel 4.8, es muss eine gleichwertige Anmeldung daneben stehen). Die iOS-App zeigt Google darum erst, wenn in `KONTO_WEGE` auch `apple` steht. Ist nur Google eingerichtet, gibt es dort kein Konto, alles andere geht. Android zeigt Google auch allein.
+**iPhone und iPad:** Google allein nimmt Apple nicht an (Regel 4.8, es muss eine gleichwertige Anmeldung daneben stehen). Die iOS-App zeigt Google darum erst, wenn in `KONTO_WEGE` auch `apple` steht. `passwort` und `mail` sind ein eigenes Kontosystem und dürfen dort allein stehen. Mit `google,passwort` sieht man auf dem iPhone also E-Mail und Passwort, dazu den Hinweis, dass man mit derselben Adresse über „Passwort vergessen“ in ein vorhandenes Konto kommt. Ist nur Google eingerichtet, gibt es dort kein Konto, alles andere geht. Android zeigt Google auch allein.
 
 Im Google-Fenster steht zunächst `PROJEKT.supabase.co` statt deines Namens. Das ändert sich nach der Prüfung des Brandings (dauert einige Tage) oder mit einer eigenen Domain bei Supabase (kostet).
 
 ## 5. Apple
 
-Kostet 99 US-Dollar im Jahr (Apple Developer Program). Für die iOS-App brauchst du es später sowieso, vorher kannst du Apple weglassen: `KONTO_WEGE` auf `google,mail` setzen. In der iOS-App bleibt dann nur die Anmeldung per Mail (siehe oben).
+Kostet 99 US-Dollar im Jahr (Apple Developer Program). Für die iOS-App brauchst du es später sowieso, vorher kannst du Apple weglassen: `KONTO_WEGE` auf `google,passwort` setzen. In der iOS-App bleiben dann E-Mail und Passwort (siehe oben).
 
 1. developer.apple.com > **Certificates, Identifiers & Profiles**
 2. **Identifiers**: eine **App ID** anlegen, „Sign in with Apple“ ankreuzen.
@@ -106,7 +182,7 @@ Projekt > **Settings > Environment Variables**, für Production:
 |---|---|---|
 | `KONTO_ADRESSE` | `https://PROJEKT.supabase.co` | nein |
 | `KONTO_SCHLUESSEL` | `sb_publishable_…` | nein |
-| `KONTO_WEGE` | `google,apple,mail`, nur was eingerichtet ist | nein |
+| `KONTO_WEGE` | aus `google,apple,mail,passwort`, nur was eingerichtet ist. `passwort` und `mail` erst nach Schritt 3.4 | nein |
 | `SEITE` | `https://DEINE-DOMAIN.de` | nein |
 | `GITHUB_MELDUNGEN_REPO` | `dein-name/repo-name` | nein |
 | `GITHUB_MELDUNGEN_TOKEN` | `github_pat_…` | **ja**, als „Sensitive“ |
@@ -115,6 +191,8 @@ Projekt > **Settings > Environment Variables**, für Production:
 Danach neu bereitstellen. Im Bauprotokoll steht eine Zeile „Konto: …“. Steht versehentlich der geheime Supabase-Schlüssel in `KONTO_SCHLUESSEL`, bricht der Bau mit einer Erklärung ab.
 
 Für Preview die Variablen weglassen oder ein zweites Supabase-Projekt nehmen, sonst schreiben Testfassungen in die echte Datenbank.
+
+**Apps bauen:** Dafür müssen die Werte nirgends ein zweites Mal stehen. Ist statt der `KONTO_…`-Angaben nur `KONTO_VON=https://DEINE-DOMAIN.de` gesetzt, holt `netz/konto/bauen.mjs` Adresse, öffentlichen Schlüssel, Wege und „Problem melden“ von `/konto/einstellungen.json` deiner Seite und prüft sie streng. Die Seite muss also zuerst stehen. Leitet die Adresse um (etwa auf `www.`), gleich die richtige eintragen.
 
 Alles Übrige steht schon im Projekt und braucht nichts von dir:
 
@@ -144,7 +222,9 @@ Google schickt Name und Profilbild mit. Die Seite zeigt beides nie, Supabase spe
 ## 10. Einmal alles durchprobieren
 
 - [ ] Anmelden mit Google, Apple und Mail (Link **und** Code), am Handy und am Rechner
-- [ ] Anmelden aus dem Windows-Programm
+- [ ] Konto mit Passwort anlegen, mit einer Adresse außerhalb deines Supabase-Teams. Abmelden, anmelden, Passwort vergessen, Passwort ändern: Ein zweites Gerät ist danach abgemeldet
+- [ ] Mit der Adresse deines Google-Kontos „Passwort vergessen“: Es muss derselbe Spielstand sein
+- [ ] Anmelden aus dem Windows-Programm, mit Google und über den Link aus der Mail
 - [ ] Am Handy etwas üben, am Rechner nachsehen
 - [ ] Song zeigen, von einem zweiten Konto Stern geben, melden
 - [ ] Problem mit Bild melden, Issue ansehen, Verweis zum Bild öffnen
@@ -156,7 +236,7 @@ Das sind offene Fragen, keine Antworten:
 
 - **Alter:** Ab wann darf ein Kind selbst ein Konto anlegen (Art. 8 DSGVO, in Deutschland 16, anderswo anders)? Reicht der Satz „Frag bitte erst deine Eltern“, oder braucht es eine echte Zustimmung?
 - **Datenschutztext:** Supabase, Vercel, GitHub, Google, Apple und der Maildienst müssen hinein, auch die Übermittlung in die USA. Ebenso, dass Meldetexte öffentlich auf GitHub stehen und dort nur über dich gelöscht werden können.
-- **Verträge zur Auftragsverarbeitung** mit Supabase, Vercel und dem Maildienst.
+- **Verträge zur Auftragsverarbeitung** mit Supabase, Vercel und dem Maildienst (Schritt 3.1).
 - **Vercel Hobby** ist nur für nicht gewerbliche Seiten. Zählt ein Spendenknopf dazu? **[In den Bedingungen nachlesen]**
 - **Board:** Pflichten eines Anbieters fremder Inhalte (Digital Services Act: Meldeweg, Begründung beim Sperren, Kontaktadresse), Regeln für das Board, Impressum.
 - **Rechte an geteilten Songs:** Unter welcher Lizenz stehen sie, wenn andere eine Kopie weiterbauen? Was, wenn jemand eine bekannte Melodie nachbaut?

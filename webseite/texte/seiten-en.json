@@ -140,8 +140,9 @@
    {
     "h": "Account and progress",
     "p": [
-     "An account is optional. If you create one, we store your email address, player name, sign-in method (email, Google or Apple) and your progress, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
-     "Database and sign-in are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
+     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
+     "If you sign in by email, we send you emails with codes and links, and only when someone types your address into the sign-in page. Never advertising. Our provider stores a password only as a check value that cannot be turned back into the password. So we can’t look it up for you, but you can always set a new one.",
+     "Database, sign-in and the sending of emails are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
      "If you are under 16, please ask your parents first."
     ]
    },

@@ -44,6 +44,11 @@ New versions
 They come through the Microsoft Store. Microsoft’s privacy statement applies.
 {ende}
 
+Account (optional)
+If the program offers a sign-in under “More”, it is optional. It takes place in the browser on our website, through Google, Apple or a link sent to your email address. You never enter a password for the account in this program, and none is stored on this computer.
+While you are signed in, the program syncs progress, loops and songs with the account. Recordings and sounds of your own stay here. Emails are only sent for signing in and for passwords, never as advertising. The website’s “Privacy” page lists the providers involved and explains how to delete the account.
+Legal basis: Art. 6(1)(b) GDPR.
+
 Links
 “For grown-ups” has buttons that open a website or your email program. Only when you click one does the privacy policy of that site apply. If you write to us, we use your details only to reply.
 

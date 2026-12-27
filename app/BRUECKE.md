@@ -67,7 +67,8 @@ Dazu verabredet:
 * Drucken gibt es nicht, `window.print` fehlt dort. Noten werden ein PDF und gehen über `speichern`.
 * Langes Halten (550 ms, unter 10 Punkten Bewegung) gilt als rechte Maustaste, sonst käme man am Finger nicht an die Menüs.
 * Datenschutz, Regeln, Impressum und Lizenzen liegen in der App und öffnen sich als Tafel, nicht als neue Seite.
-* iOS: Google steht nur da, wenn auch Apple eingerichtet ist. Sonst gibt es dort kein Konto, das Board lässt sich trotzdem ansehen, melden und ausblenden.
+* iOS: Google steht nur da, wenn auch Apple eingerichtet ist. E-Mail mit Passwort oder Code geht immer allein, ein Hinweis erklärt, wie man damit in ein vorhandenes Konto kommt. Bleibt gar kein Weg, gibt es dort kein Konto, das Board lässt sich trotzdem ansehen, melden und ausblenden.
+* Links aus Mails öffnen sich im normalen Browser, nicht in der App. Darum fragt die App immer nach dem Code. Kommt doch einmal jemand über den Link zurück (`rueckkehr`), geht es auch damit weiter.
 * Aus `onnosklavier:` nimmt die Seite nur `onnosklavier://konto/zurueck…` an, und nur mit dem Zustand, den sie selbst vergeben hat.
 * Dateien speichern, Teilen und fremde Adressen laufen über die Hülle.
 
@@ -79,4 +80,4 @@ python app/bau.py                        # fertig/ nach app/web/, wahlweise --vo
 node webseite/werkzeug/knips.mjs netz/probe/huelle.mjs app/web   # nachgebaute Hülle, braucht PostgreSQL
 ```
 
-`app/bau.py` schreibt `app/web/huelle.json` (Werte und Kontaktadresse) und bricht ab, wenn in `app/web/` ein Spendenlink, ein geheimer Schlüssel, eine fremde Quelle, ein Verweis auf Windows oder andere Stores oder auf das Projekt bei GitHub steht. Der öffentliche Schlüssel `sb_publishable_…` ist erlaubt. Konto und Board kommen aus `KONTO_ADRESSE`, `KONTO_SCHLUESSEL` und `KONTO_WEGE` beim Bau von `fertig/`.
+`app/bau.py` schreibt `app/web/huelle.json` (Werte und Kontaktadresse) und bricht ab, wenn in `app/web/` ein Spendenlink, ein geheimer Schlüssel, eine fremde Quelle, ein Verweis auf Windows oder andere Stores oder auf das Projekt bei GitHub steht. Der öffentliche Schlüssel `sb_publishable_…` ist erlaubt. Konto und Board kommen aus `KONTO_ADRESSE`, `KONTO_SCHLUESSEL` und `KONTO_WEGE` beim Bau von `fertig/` oder, wenn die fehlen, mit `KONTO_VON=https://…` von der eigenen Webseite.

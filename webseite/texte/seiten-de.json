@@ -140,8 +140,9 @@
    {
     "h": "Konto und Spielstand",
     "p": [
-     "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail, Google oder Apple) und deinen Spielstand, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
-     "Datenbank und Anmeldung laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Namen und Bild benutzen wir nicht.",
+     "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail mit oder ohne Passwort, Google oder Apple) und deinen Spielstand, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
+     "Meldest du dich mit E-Mail an, schicken wir dir Mails mit Codes und Links, und zwar nur, wenn jemand auf der Anmeldeseite deine Adresse eintippt. Werbung ist nie dabei. Ein Passwort liegt beim Anbieter nur als Prüfwert, aus dem es sich nicht zurückrechnen lässt. Wir können es also nicht nachsehen, nur du kannst es neu setzen.",
+     "Datenbank, Anmeldung und Mailversand laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Namen und Bild benutzen wir nicht.",
      "Bist du noch keine 16, frag bitte vorher deine Eltern."
     ]
    },

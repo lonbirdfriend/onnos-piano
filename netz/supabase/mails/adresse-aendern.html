@@ -1,0 +1,20 @@
+<div style="max-width:480px;margin:0 auto;padding:24px 16px;background:#FFFFFF;color:#16222E;font:400 16px/1.5 Arial,Helvetica,sans-serif">
+  <div lang="de">
+    <p style="margin:0 0 12px">Moin!</p>
+    <p style="margin:0 0 16px">Dein Konto soll von {{ .Email }} auf {{ .NewEmail }} umziehen.</p>
+    <p style="margin:0 0 6px">Dein Code dafür:</p>
+    <p style="margin:0 0 16px;font:700 30px/1.3 Consolas,'Courier New',monospace;letter-spacing:5px">{{ .Token }}</p>
+    <p style="margin:0 0 16px">Oder öffne diesen Link:<br><a href="{{ .ConfirmationURL }}" style="color:#B8402A;font-weight:700">Neue Adresse bestätigen</a></p>
+    <p style="margin:0;color:#5B6B79;font-size:14px">Kommt an beide Adressen eine Mail, müssen auch beide bestätigt werden. Du warst das nicht? Dann klick nichts an und ändere vorsichtshalber dein Passwort.</p>
+  </div>
+  <hr style="border:0;border-top:1px solid #D5DDE4;margin:28px 0">
+  <div lang="en">
+    <p style="margin:0 0 12px">Hello!</p>
+    <p style="margin:0 0 16px">Your account is about to move from {{ .Email }} to {{ .NewEmail }}.</p>
+    <p style="margin:0 0 6px">Your code for this:</p>
+    <p style="margin:0 0 16px;font:700 30px/1.3 Consolas,'Courier New',monospace;letter-spacing:5px">{{ .Token }}</p>
+    <p style="margin:0 0 16px">Or open this link:<br><a href="{{ .ConfirmationURL }}" style="color:#B8402A;font-weight:700">Confirm new address</a></p>
+    <p style="margin:0;color:#5B6B79;font-size:14px">If both addresses get an email, both need confirming. Wasn’t you? Click nothing, and change your password to be on the safe side.</p>
+  </div>
+  <p style="margin:28px 0 0;color:#5B6B79;font-size:14px">Onnos Klavier / Onno’s Piano<br><a href="{{ .SiteURL }}" style="color:#5B6B79">{{ .SiteURL }}</a></p>
+</div>

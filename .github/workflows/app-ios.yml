@@ -19,6 +19,7 @@ concurrency:
   cancel-in-progress: true
 env:
   TEXT: ${{ github.event.head_commit.message }}
+  KONTO_VON: https://onnos-piano.vercel.app # von dort liest netz/konto/bauen.mjs Adresse, öffentlichen Schlüssel und Wege. Eigene Variablen im Projekt gehen vor
 jobs:
   web:
     runs-on: ubuntu-24.04
@@ -33,29 +34,15 @@ jobs:
         run: |
           cd app/ios; swiftc --version; swiftc -parse App/*.swift Pruefung/*.swift
           swiftc App/UmpZerleger.swift App/Bereich.swift zerleger-probe.swift -o "$RUNNER_TEMP/probe" && "$RUNNER_TEMP/probe"
-      # Konto: Was die Webseite selbst öffentlich ausliefert (Adresse, öffentlicher Schlüssel, Wege). Eigene Variablen im Projekt gehen vor. Ob alles stimmt, prüft netz/konto/bauen.mjs
-      - name: Kontoangaben der Webseite lesen
-        if: "!contains(env.TEXT, '[ersatz]')"
-        env:
-          KONTO_VON: https://onnos-piano.vercel.app
-          EIGEN: ${{ vars.KONTO_ADRESSE }}
-          EIGEN_SCHLUESSEL: ${{ vars.KONTO_SCHLUESSEL }}
-          EIGEN_WEGE: ${{ vars.KONTO_WEGE }}
-        run: |
-          [ -n "$EIGEN" ] || curl -fsS --retry 3 --max-time 20 "$KONTO_VON/konto/einstellungen.json" -o "$RUNNER_TEMP/konto.json"
-          python3 - >> "$GITHUB_ENV" <<'P'
-          import hashlib, json, os, re, sys
-          e = os.environ; d = {'adresse': e['EIGEN'], 'schluessel': e['EIGEN_SCHLUESSEL'], 'wege': e['EIGEN_WEGE'].split(',')} if e['EIGEN'] else json.load(open(e['RUNNER_TEMP'] + '/konto.json'))
-          a, s, w = d['adresse'], d['schluessel'], ','.join(d['wege'])
-          if not (re.fullmatch(r'https://[a-z0-9.-]+', a) and re.fullmatch(r'[\w.-]+', s) and re.fullmatch(r'[a-z,]*', w)): sys.exit('Die Kontoangaben sehen nicht aus wie erwartet')
-          print('KONTO_ADRESSE=%s\nKONTO_SCHLUESSEL=%s\nKONTO_WEGE=%s\nKONTO_STAND=%s' % (a, s, w, hashlib.sha256((a + s + w).encode()).hexdigest()[:8])); print('Anmeldung über: ' + w, file=sys.stderr)
-          P
       - id: art
         env:
+          EIGEN: ${{ vars.KONTO_ADRESSE }} ${{ vars.KONTO_SCHLUESSEL }} ${{ vars.KONTO_WEGE }}
           QUELLE: ${{ hashFiles('netz/**', 'inhalt/**', 'quelltext/**', 'webseite/**', 'klaenge-klein/**', 'app/bau.py', 'app/werte.json', 'global.json') }}
         run: |
+          # Ändern sich die Kontoangaben der Webseite, wird neu gebaut
+          stand=$( (echo "$EIGEN"; curl -sS --retry 3 --max-time 20 "$KONTO_VON/konto/einstellungen.json") | sha256sum | cut -c1-8)
           a=0; case "$TEXT" in *"[aot]"*) a=1;; esac; [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] && a=1
-          k="app-web-$a-$KONTO_STAND-$QUELLE"; case "$TEXT" in *"[ersatz]"*) k="app-web-ersatz-${{ hashFiles('app/ios/ersatz.py') }}";; esac
+          k="app-web-$a-$stand-$QUELLE"; case "$TEXT" in *"[ersatz]"*) k="app-web-ersatz-${{ hashFiles('app/ios/ersatz.py') }}";; esac
           echo "aot=$a" >> "$GITHUB_OUTPUT"; echo "schluessel=$k" >> "$GITHUB_OUTPUT"; echo "$k"
       - id: da
         uses: actions/cache@v4
@@ -72,6 +59,9 @@ jobs:
         if: steps.da.outputs.cache-hit != 'true' && !contains(env.TEXT, '[ersatz]')
         env:
           AOT: ${{ steps.art.outputs.aot }}
+          KONTO_ADRESSE: ${{ vars.KONTO_ADRESSE }}
+          KONTO_SCHLUESSEL: ${{ vars.KONTO_SCHLUESSEL }}
+          KONTO_WEGE: ${{ vars.KONTO_WEGE }}
         run: bash netz/vercel.sh && python3 app/bau.py && du -sh app/web app/web/*
 
   app:

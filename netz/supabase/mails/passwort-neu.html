@@ -1,0 +1,20 @@
+<div style="max-width:480px;margin:0 auto;padding:24px 16px;background:#FFFFFF;color:#16222E;font:400 16px/1.5 Arial,Helvetica,sans-serif">
+  <div lang="de">
+    <p style="margin:0 0 12px">Moin!</p>
+    <p style="margin:0 0 16px">Du möchtest ein neues Passwort. Dieser Code gehört dazu, danach suchst du dir eins aus.</p>
+    <p style="margin:0 0 6px">Tippe ihn dort ein, wo du gerade warst:</p>
+    <p style="margin:0 0 16px;font:700 30px/1.3 Consolas,'Courier New',monospace;letter-spacing:5px">{{ .Token }}</p>
+    <p style="margin:0 0 16px">Oder öffne den Link in dem Browser, in dem du angefangen hast:<br><a href="{{ .ConfirmationURL }}" style="color:#B8402A;font-weight:700">Neues Passwort aussuchen</a></p>
+    <p style="margin:0;color:#5B6B79;font-size:14px">Der Code gilt eine Stunde. Gib ihn niemandem weiter. Du warst das nicht? Dann lösch diese Mail, dein altes Passwort gilt weiter.</p>
+  </div>
+  <hr style="border:0;border-top:1px solid #D5DDE4;margin:28px 0">
+  <div lang="en">
+    <p style="margin:0 0 12px">Hello!</p>
+    <p style="margin:0 0 16px">You’d like a new password. This code goes with it, then you get to choose one.</p>
+    <p style="margin:0 0 6px">Type it in where you left off:</p>
+    <p style="margin:0 0 16px;font:700 30px/1.3 Consolas,'Courier New',monospace;letter-spacing:5px">{{ .Token }}</p>
+    <p style="margin:0 0 16px">Or open the link in the browser you started in:<br><a href="{{ .ConfirmationURL }}" style="color:#B8402A;font-weight:700">Choose a new password</a></p>
+    <p style="margin:0;color:#5B6B79;font-size:14px">The code is valid for an hour. Keep it to yourself. Wasn’t you? Delete this email, your old password still works.</p>
+  </div>
+  <p style="margin:28px 0 0;color:#5B6B79;font-size:14px">Onnos Klavier / Onno’s Piano<br><a href="{{ .SiteURL }}" style="color:#5B6B79">{{ .SiteURL }}</a></p>
+</div>

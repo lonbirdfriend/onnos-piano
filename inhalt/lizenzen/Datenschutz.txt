@@ -44,6 +44,11 @@ Neue Fassungen
 Sie kommen über den Microsoft Store. Dafür gelten die Datenschutzhinweise von Microsoft.
 {ende}
 
+Konto (freiwillig)
+Bietet das Programm unter „Mehr“ eine Anmeldung an, ist sie freiwillig. Sie läuft im Browser über die Webseite, per Google, Apple oder über einen Link an Ihre E-Mail-Adresse. Ein Passwort für das Konto geben Sie nie in diesem Programm ein, und es wird auf diesem Rechner nicht gespeichert.
+Angemeldet gleicht das Programm Spielstand, Loops und Songs mit dem Konto ab. Aufnahmen und eigene Klänge bleiben hier. Mails kommen nur zum Anmelden und zum Passwort, nie als Werbung. Welche Anbieter beteiligt sind und wie Sie das Konto löschen, steht auf der Webseite unter „Datenschutz“.
+Grundlage: Art. 6 Abs. 1 Buchstabe b DSGVO.
+
 Links
 Unter „Für Erwachsene“ gibt es Knöpfe, die eine Internetseite oder Ihr E-Mail-Programm öffnen. Erst wenn Sie darauf klicken, gelten die Datenschutzhinweise der jeweiligen Seite. Schreiben Sie uns, benutzen wir Ihre Angaben nur für die Antwort.
 
