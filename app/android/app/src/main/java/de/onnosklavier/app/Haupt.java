@@ -128,7 +128,7 @@ public final class Haupt extends Activity {
         @Override public void onPageCommitVisible(WebView w, String u) { zeit("Seite da"); wartAufBild(w, SystemClock.elapsedRealtime() + 20_000); h.postDelayed(() -> zeige(w), 20_000); }
         @Override public boolean onRenderProcessGone(WebView w, RenderProcessGoneDetail d) {
             Log.e("Onno", "Seite beendet, abgestürzt: " + d.didCrash()); if (w != web) { w.destroy(); return true; }
-            rahmen.removeView(w); w.destroy(); web = null; fertig = eigeneSeite = false; anmeldung = suche = -1; if (dateien != null) { dateien = null; } mikro = null; getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+            rahmen.removeView(w); w.destroy(); web = null; fertig = eigeneSeite = false; anmeldung = suche = -1; speicher.vergiss(); if (dateien != null) { dateien = null; } mikro = null; getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
             long t = SystemClock.elapsedRealtime(); boolean oft = abgestuerzt != 0 && t - abgestuerzt < 60_000; abgestuerzt = t; getWindow().setBackgroundDrawableResource(R.drawable.start);
             if (oft) hinweis(getString(R.string.kaputt), getString(R.string.nochmal), Haupt.this::baue); else if (sichtbar) baue(); return true; // im Hintergrund erst beim Zurückkommen, siehe onStart
         }

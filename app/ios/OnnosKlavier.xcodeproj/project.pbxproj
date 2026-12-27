@@ -148,7 +148,7 @@
 				};
 			};
 			buildConfigurationList = 0A0000000000000000000081 /* Build configuration list for PBXProject "OnnosKlavier" */;
-			developmentRegion = de;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				de,

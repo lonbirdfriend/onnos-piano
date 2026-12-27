@@ -9,6 +9,8 @@ ws.onmessage = e => { const m = JSON.parse(e.data), p = m.params;
   if (m.id) { const o = offen.get(m.id); offen.delete(m.id); m.error ? o[1](new Error(JSON.stringify(m.error))) : o[0](m.result); }
   else if (m.method === 'Runtime.exceptionThrown') meldungen.push('FEHLER ' + (p.exceptionDetails.exception?.description || p.exceptionDetails.text) + ' ' + (p.exceptionDetails.url || ''));
   else if (m.method === 'Runtime.consoleAPICalled' && p.type !== 'debug') meldungen.push(p.type + ' ' + p.args.map(a => a.value ?? a.description).join(' '));
+  // Ein Fenster des Browsers hielte die ganze Probe an. „Seite verlassen?“ ist gewollt, alles andere ist ein Fehler
+  else if (m.method === 'Page.javascriptDialogOpening') { const weg = p.type === 'beforeunload'; if (!weg) meldungen.push('FEHLER Fenster: ' + p.message); ruf('Page.handleJavaScriptDialog', { accept: weg }).catch(() => { }); }
   else if (m.method === 'Log.entryAdded') meldungen.push('Log ' + p.entry.level + ' ' + p.entry.text + ' ' + (p.entry.url || ''));
   else if (m.method === 'Network.requestWillBeSent' && p.request) anfragen.push({ id: p.requestId, url: p.request.url, gr: 0 });
   else if (m.method === 'Network.loadingFinished') { const a = anfragen.find(x => x.id === p.requestId); if (a) a.gr = p.encodedDataLength; } };

@@ -87,7 +87,7 @@
   "titel": "Datenschutz",
   "h1": "Datenschutz",
   "entwurf": true,
-  "vor": "Kurzfassung: Keine Cookies, keine Werbung, nichts von fremden Servern. Ohne Konto bleibt alles auf deinem Gerät, außer du verschickst einen Link oder meldest ein Problem.",
+  "vor": "Kurzfassung: Keine Cookies, keine Werbung, niemand schaut dir zu. Ohne Konto bleibt alles auf deinem Gerät, außer du verschickst einen Link oder meldest ein Problem.",
   "bloecke": [
    {
     "h": "Wer verantwortlich ist",
@@ -118,7 +118,14 @@
     ]
    },
    {
-    "h": "Die App für Handy und Tablet",
+    "h": "Die Programme für Mac und Linux",
+     "p": [
+      "Lernstand, Aufnahmen und Einstellungen liegen auf deinem Rechner, in einem eigenen Bereich nur für Onno. Dort bleiben sie auch, wenn du das Programm entfernst, bis du sie löschst. Es gibt keine Werbung und keine Nutzungsstatistik, und nach Updates suchen diese Programme nicht.",
+      "Sie laufen ohne Internet. Ins Netz gehen sie nur für das Board, für Links zu Songs, fürs Konto und für Meldungen. Dafür gelten dieselben Absätze wie für den Browser. Unter Linux läuft Onno in einem Browser, der schon auf deinem Rechner ist. Für den gelten zusätzlich die Regeln seines Herstellers."
+     ]
+    },
+    {
+     "h": "Die App für Handy und Tablet",
     "p": [
      "Lernstand, Aufnahmen und Einstellungen liegen im Speicher der App auf deinem Gerät. Löschst du die App, sind sie weg. Es gibt keine Werbung und keine Nutzungsstatistik.",
      "Die App läuft ohne Internet. Sie verbindet sich nur, wenn du die Songs der anderen öffnest, einen Link zu einem Song machst, dich anmeldest oder ein Problem meldest, und solange du angemeldet bist, um den Spielstand abzugleichen. Dafür gelten dieselben Absätze wie für den Browser. Mikrofon und Bluetooth fragt sie erst ab, wenn du sie benutzen willst."
@@ -163,6 +170,7 @@
     "h": "Veröffentlichte Songs",
     "p": [
      "Veröffentlichst du einen Song, sehen alle den Song, seinen Titel und deinen Spielnamen. Der Spielname ist aus einer Liste zusammengesetzt, dein echter Name steht nirgends. Du kannst den Song jederzeit wieder herunternehmen. Sterne zählen wir je Konto, angezeigt wird nur die Summe.",
+      "Das Board liegt wie die Konten bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Öffnest du es, einen veröffentlichten oder einen verschickten Song, erfährt der Anbieter deine IP-Adresse, auch ohne Konto. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, das Interesse an einem sicheren und funktionierenden Betrieb.",
      "Damit niemand einen Song durch ständiges Abspielen nach oben schiebt, rechnen wir aus der IP-Adresse eine Prüfzahl aus, die nur einen Tag lang gilt und danach gelöscht wird. Die IP-Adresse selbst speichern wir dabei nicht. Dasselbe gilt, wenn du ohne Konto einen Song meldest.",
      "Unter jedem Song von jemand anderem steht auch „Künstler ausblenden“. Dann siehst du von ihm nichts mehr. Mit Konto merken wir uns das am Konto, sonst nur dein Gerät. Der andere erfährt davon nichts."
     ]
@@ -179,7 +187,8 @@
     "h": "Problem melden",
     "p": [
      "Was du über „Problem melden“ schreibst, wird ein öffentlich lesbarer Eintrag im Projekt bei GitHub (GitHub Inc., USA). Schreib also nichts Persönliches hinein. Vor dem Absenden siehst du genau, was mitgeht.",
-     "Ein Bild vom Bildschirm ist nur dabei, wenn du es anhängst. Es ist nicht öffentlich, wir sehen es uns an und löschen es nach 30 Tagen. Von der Meldung selbst behalten wir 180 Tage lang eine Kopie in unserer Datenbank."
+     "Ein Bild vom Bildschirm ist nur dabei, wenn du es anhängst. Es ist nicht öffentlich, wir sehen es uns an und löschen es nach 30 Tagen. Damit derselbe Fehler nicht zehnmal dort steht, merken wir uns 180 Tage lang den Tag, die Seite, die Nummer des Eintrags und aus jedem Wort eine Prüfzahl, aber nicht den Text. Gegen Unfug zählen wir einen Tag lang mit derselben Prüfzahl aus der IP-Adresse wie oben.",
+      "Steht dort „Mail öffnen“ oder „Als Mail schicken“, geht die Meldung nicht zu GitHub, sondern dein Mailprogramm geht auf. Dann bekommen nur wir sie, samt deiner Adresse, und benutzen sie nur für die Antwort und den Fehler."
     ]
    },
    {
@@ -405,7 +414,7 @@
  },
  "kosten": {
   "titel": "Was Onno kostet",
-  "beschreibung": "Dich nichts, uns ein bisschen. Hier steht, wofür, und ab wann die Apps in die Läden kommen.",
+  "beschreibung": "Dich nichts, uns ein bisschen. Hier steht, wofür, und wann die Apps in den App Store und zu Google Play kommen.",
   "h1": "Dich kostet er nichts.",
   "vor": "Und das bleibt so. Kein Abo, keine Werbung, keine Vollversion hinter der nächsten Ecke. Wir nennen das Anti-Subscription-Slop. Und wir haben noch viele coole Ideen für euch, die wir mit genug Spenden umsetzen. Auch die kosten dann nichts.",
   "kasse": {
@@ -429,7 +438,7 @@
     "seite": "In der Teekasse sind {s}. Bis das erste Jahr der Webseite bezahlt ist, fehlen {f}.",
     "play": "In der Teekasse sind {s}. Die Webseite ist bezahlt, bis zum Play Store fehlen {f}.",
     "store": "In der Teekasse sind {s}. Das reicht für den Play Store, bis zum App Store fehlen {f}.",
-    "voll": "In der Teekasse sind {s}. Damit sind die Webseite und beide Läden bezahlt. Danke!",
+    "voll": "In der Teekasse sind {s}. Damit sind die Webseite, App Store und Google Play bezahlt. Danke!",
     "stand": "Stand: {tag}."
    }
   },
@@ -451,17 +460,22 @@
      [
       "Server und Datenbank",
       "0 €",
-      "solange die kostenlosen Tarife reichen"
+      "bis etwa 2.000 neue Leute im Monat"
      ],
      [
-      "Apple, damit die App in den App Store darf",
+      "Wenn es mehr werden",
+      "etwa 45 €",
+      "im Monat, erst dann"
+     ],
+     [
+      "Entwicklerkonto bei Apple",
       "{kasse_apple} €",
-      "jedes Jahr"
+      "für den App Store, jedes Jahr"
      ],
      [
-      "Google, damit die App in den Play Store darf",
+      "Entwicklerkonto bei Google",
       "{kasse_google} €",
-      "einmal"
+      "für den Play Store, einmalig"
      ],
      [
       "Erstes Jahr zusammen",
@@ -470,7 +484,8 @@
      ]
     ],
     "p": [
-     "Apple und Google rechnen in Dollar, die Beträge sind deshalb gerundet."
+     "Apple, Google und die Server rechnen in Dollar, die Beträge sind deshalb gerundet.",
+     "Wer Onno zum ersten Mal öffnet, lädt mit allen Klängen gut 40 MB. Danach liegt alles im Browser, und jeder weitere Besuch kostet uns fast nichts. Kostenlos geht das für etwa 2.000 neue Leute im Monat und 5.000 Konten. Eine Rechnung kommt nie aus heiterem Himmel: Vorher macht die Seite Pause, und wir entscheiden. Für die 45 € im Monat passt dann ungefähr das Zehnfache hinein."
     ]
    },
    {
@@ -542,7 +557,7 @@
   "titel": "Herunterladen",
   "beschreibung": "Onnos Klavier für Windows, Mac und Linux. Kostenlos, ohne Konto, läuft auch ohne Internet.",
   "h1": "Onno zum Mitnehmen.",
-  "vor": "Im Browser läuft alles auch so. Wer ihn lieber auf dem Rechner hat, nimmt eine von diesen Fassungen. Sie sind kostenlos, brauchen kein Konto und spielen auch ohne Internet.",
+  "vor": "Im Browser läuft alles auch so. Wer ihn lieber auf dem Rechner hat, nimmt eine von diesen Fassungen. Sie sind kostenlos, brauchen kein Konto und laufen auch ohne Internet.",
   "bloecke": [
    {
     "h": "Windows",
@@ -597,7 +612,7 @@
    {
     "h": "Handy und Tablet",
     "p": [
-     "Die Apps für Android, iPhone und iPad sind gebaut. Wann sie in die Läden kommen, steht bei [Was Onno kostet](kosten.html)."
+     "Die Apps für Android, iPhone und iPad sind gebaut. Wann sie in den App Store und zu Google Play kommen, steht bei [Was Onno kostet](kosten.html)."
     ]
    }
   ]

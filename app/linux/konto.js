@@ -8,7 +8,8 @@ export async function starteKonto(ang = {}) {
   const vorWeggang = async () => { await ang.vorWeggang?.(); await fetch('/lebt/anmelden', { headers: { 'X-Onno': '1' } }).catch(() => 0); };
   const k = await echt({ ...ang, vorWeggang, songAdresse: id => seite + '/song/' + encodeURIComponent(id) }), { zeigeBoard } = k;
   k.zeigeBoard = (ort, a) => zeigeBoard(ort, { ...a, verlauf: false });
-  // Der Server nimmt Meldungen nur von der eigenen Seite an. Dort geht das Formular gleich auf
+  // Der Server nimmt Meldungen nur von der eigenen Seite an. Dort geht das Formular gleich auf. Eine Mail lässt sich auch von hier schreiben
+  if (k.meldePerMail) return k;
   k.meldeProblem = () => auf('/board?sprache=' + k.t.sprache + '#melden');
   k.problemKnopf = ort => { if (!k.meldenDa) return { weg() { } }; const w = h('span.wurzel', {}, knopf(k.t('p_titel'), k.meldeProblem, { art: 'ruhig', bild: 'fahne' })); ort.append(w); return { weg() { w.remove(); } }; };
   return k; }

@@ -66,6 +66,9 @@ static partial class Seite {
     [JSExport] static void Mikro(byte[] f) { var b = new byte[8 + f.Length]; b[1] = 1; f.CopyTo(b, 8); Sicher(() => Netz.Daten(b)); }
     [JSExport] static void Datei(string name, byte[] b) { Sicher(() => Netz.Angekommen(name, b)); }
     // Sichern, bevor die Seite zugeht oder in den Hintergrund rutscht
-    [JSExport] static void Sichern() { Sicher(() => { if (Netz.F == null) return; if (!WerSpielt.Offen) Stand.Sichern(); Platte.Schreib(); }); }
+    // Für netz/probe/speicher.mjs: was nach dem Aufräumen noch lebt, was der Aufräumer belegt, und alles zusammen
+    [JSExport] static double[] Speicher() { GC.Collect(); GC.WaitForPendingFinalizers(); GC.Collect(); return new[] { (double)GC.GetTotalMemory(true), GC.GetGCMemoryInfo().TotalCommittedBytes, System.Environment.WorkingSet }; }
+    // ganz: Die Seite geht zu. Sonst ist nur ein anderer Reiter vorn, dann läuft eine Aufnahme im Looper weiter
+    [JSExport] static void Sichern(bool ganz) { Sicher(() => { if (Netz.F == null) return; if (!WerSpielt.Offen) { Netz.F.Abmelden(ganz); Stand.Sichern(); } Platte.Schreib(); }); }
 }
 }

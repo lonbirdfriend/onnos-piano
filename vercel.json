@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": { "app-*": false } },
+  "git": {
+    "deploymentEnabled": {
+      "app-*": false
+    }
+  },
   "framework": null,
   "installCommand": "echo nichts zu installieren",
   "buildCommand": "bash netz/vercel.sh",
@@ -125,6 +129,15 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/spielen/_framework/(.*)\\.([a-z0-9]{10})\\.(wasm|js|dat)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },

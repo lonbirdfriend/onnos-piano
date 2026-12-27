@@ -40,6 +40,7 @@ It runs on the .NET runtime, MIT, dotnet.txt, https://github.com/dotnet/runtime.
 Songs and lyrics
 Almost all scores are in the public domain, CC0 or our own settings. These wish to be credited:
   Schweden - Volkstanz Nr. 1 and Nr. 3: typeset by Erik Sjölund, Mutopia Project, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
+  Piano pieces from the PDMX dataset: Phillip Long, Zachary Novack, Taylor Berg-Kirkpatrick, Julian McAuley, CC BY 4.0, https://zenodo.org/records/15571083. The scores themselves are CC0 there. Modified.
   Chopin - Nocturne Es-Dur op. 9 Nr. 2: The Fryderyk Chopin Institute, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, modified
 Details for each piece: Lieder-Quellen.txt, Mutopia-Quellen.txt and Liedtexte.txt (in German)
 

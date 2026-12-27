@@ -27,4 +27,9 @@ for s, name in ('de', w['name']), ('en', w['name_en']):
 z = os.path.join(I, 'MacOS', info['CFBundleExecutable']); shutil.copyfile(programm, z); os.chmod(z, 0o755)
 shutil.copyfile(os.path.join(O, 'klavier.icns'), os.path.join(R, 'klavier.icns')); shutil.copyfile(os.path.join(A, 'werte.json'), os.path.join(R, 'werte.json')); shutil.copyfile(os.path.join(A, 'ios', 'App', 'PrivacyInfo.xcprivacy'), os.path.join(R, 'PrivacyInfo.xcprivacy'))
 shutil.copytree(web, os.path.join(R, 'web'), copy_function=shutil.copyfile)
+# Anders als am Handy bleibt der Ordner der App nach dem Löschen liegen
+for datei, alt, neu in (('datenschutz.html', 'Löschst du die App, sind sie weg.', 'Dort bleiben sie auch, wenn du das Programm löschst, bis du sie selbst entfernst (Ordner Library/Containers in deinem Benutzerordner).'), ('en/privacy.html', 'Delete the app and they are gone.', 'They stay there even if you delete the program, until you remove them yourself (folder Library/Containers in your home folder).')):
+    f = os.path.join(R, 'web', *datei.split('/')); t = open(f, encoding='utf-8').read()
+    if t.count(alt) != 1: raise SystemExit(datei + ': Der Satz zum Löschen fehlt')
+    open(f, 'w', encoding='utf-8', newline='\n').write(t.replace(alt, neu))
 print('%s %s (%s), %.0f MB' % (kennung, fassung, nummer, sum(os.path.getsize(os.path.join(o, f)) for o, _, l in os.walk(ziel) for f in l) / 1e6))

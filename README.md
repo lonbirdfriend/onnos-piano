@@ -1,6 +1,6 @@
 # Onno’s Piano · Onnos Klavier
 
-A piano program for Windows and the browser that wants to be fun first. Plug in a keyboard, pick an instrument, play. It is free, has no ads and nothing to buy, and its source code is open.
+A piano program for the browser, Windows, Mac and Linux that wants to be fun first. Plug in a keyboard, pick an instrument, play. It is free, has no ads and nothing to buy, and its source code is open.
 
 *Deutsche Kurzfassung [weiter unten](#auf-deutsch).*
 
@@ -57,6 +57,8 @@ Accounts, song sharing and problem reports are optional. How to set them up is d
 | Folder | Contents |
 |---|---|
 | `quelltext` | program source, shared by Windows and web |
+| `app` | wrappers for Android, iOS, Mac and Linux |
+| `api` | small server functions for the website |
 | `inhalt` | songs, lessons, texts, furniture and clothes, licences, libraries |
 | `klaenge-klein` | sounds as SF3, Ogg and FLAC |
 | `netz` | web version, sound engine, accounts, database |
@@ -64,6 +66,10 @@ Accounts, song sharing and problem reports are optional. How to set them up is d
 | `werkzeug` | scripts for building, testing and packing |
 
 Names in the code are German. Most content is plain text, so you can add songs, jokes, clothes or furniture without writing code.
+
+## Your own version
+
+A copy you build yourself has no accounts, no board and does not talk to our database. If you pass on a changed version, please give it your own name, symbol and contact details: `inhalt/daten/kauf.txt`, `inhalt/daten/online.txt` and `webseite/werte.json`. Accounts then need a database of your own, see [netz/konto/EINRICHTEN.md](netz/konto/EINRICHTEN.md) (German).
 
 ## Contributing
 
@@ -85,7 +91,7 @@ If you like the program, you can [buy us a coffee](https://buymeacoffee.com/fede
 
 ## Auf Deutsch
 
-Onnos Klavier ist ein Klavierprogramm für Windows und den Browser. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung. Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine.
+Onnos Klavier ist ein Klavierprogramm für den Browser, Windows, Mac und Linux. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung. Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine.
 
 - **Installieren:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 - **Mac:** `Onnos-Klavier-Mac.dmg` öffnen und Onno in den Programme-Ordner ziehen. Ab macOS 13.3. Mehr in [app/mac/LIES.md](app/mac/LIES.md).

@@ -52,6 +52,9 @@ static class Melden {
 
     // ---------- Was mitgeht ----------
     public static string System_ { get { var v = Environment.OSVersion.Version; string s = "Windows"; try { using (var k = Microsoft.Win32.Registry.LocalMachine.OpenSubKey(@"SOFTWARE\Microsoft\Windows NT\CurrentVersion")) { int bau; if (k != null && int.TryParse(k.GetValue("CurrentBuildNumber") as string, out bau)) s = bau >= 22000 ? "Windows 11" : bau >= 10240 ? "Windows 10" : bau >= 9200 ? "Windows 8" : "Windows 7"; } } catch (System.Security.SecurityException) { } catch (UnauthorizedAccessException) { } catch (IOException) { } return s; } } // kein Rechnername, kein Benutzername
+    // Dasselbe als Mail, wenn der direkte Weg nicht geht. Windows nimmt nur kurze Adressen an, ein langer Text kommt darum in die Zwischenablage und ersatz steht in der Mail
+    public static string Brief(Meldung m) { return m.Text.Trim() + "\r\n\r\n" + string.Join(", ", Mitgeschickt(m).Where(x => x != "dein Text" && x != "das Bild").ToArray()); }
+    public static string MailAdresse(string an, string betreff, string brief, string ersatz, out bool lang) { Func<string, string> bau = x => "mailto:" + an + "?subject=" + Uri.EscapeDataString(betreff) + "&body=" + Uri.EscapeDataString(x.Replace("\r\n", "\n").Replace("\n", "\r\n")); var a = bau(brief); lang = a.Length > 1800; return lang ? bau(ersatz) : a; }
     public static List<string> Mitgeschickt(Meldung m) { var l = new List<string> { "dein Text" }; if (m.Bild != null) l.Add("das Bild"); if (m.Fassung != "") l.Add("Fassung " + m.Fassung); if (m.Seite != "") l.Add("Seite „" + char.ToUpper(m.Seite[0]) + m.Seite.Substring(1) + "“"); l.Add(System_); if (m.Groesse != "") l.Add("Fenster " + m.Groesse); return l; }
 
     // ---------- Aufheben, bis es ankommt ----------

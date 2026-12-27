@@ -57,9 +57,16 @@ partial class Fenster : Window {
         SourceInitialized += (s, e) => ((System.Windows.Interop.HwndSource)PresentationSource.FromVisual(this)).AddHook(Fensterpost);
         Closed += (s, e) => { StudioZu(); Microsoft.Win32.SystemEvents.PowerModeChanged -= wach; loop.Halt(); LoopZu(); loop.Dispose(); midi.Dispose(); klang.Dispose(); Stand.Sichern(); if (!Program.Test && !Erststart.An) { Aktuell.Laeuft(AppDomain.CurrentDomain.BaseDirectory); Aktuell.BeimBeenden(); } };
         VersteckeAn();
-        SetzeOktave(0); Wechsle("Instrumente"); Loaded += (s, e) => { KlangHorchen(); MidiPruefen(); Waehle(aktuell, false); Task.Factory.StartNew(() => klang.Vorladen(instrumente, () => titel != null || anfang != null)); Vorwaermen.Los(instrumente, () => Sparen && (titel != null || anfang != null)); if (Messung.An) TempoLauf(); else if (!Program.Test) { if (Program.Song != null && !AnfangNoetig) OnnoGleich(.3, () => SongOeffnen(Program.Song)); else AnfangOderTitel(); OnnoGleich(25, NeuesSuchen); } };
+        SetzeOktave(0); Wechsle("Instrumente"); Loaded += (s, e) => { KlangHorchen(); MidiPruefen(); Waehle(aktuell, false); Task.Factory.StartNew(() => klang.Vorladen(instrumente, () => titel != null || anfang != null)); Vorwaermen.Los(instrumente, () => Sparen && (titel != null || anfang != null)); if (Messung.An) TempoLauf(); else if (!Program.Test) { if (Program.Song != null && !AnfangNoetig) OnnoGleich(.3, () => SongOeffnen(Program.Song)); else AnfangOderTitel(); OnnoGleich(25, NeuesSuchen);
+#if !NETZ
+            Doppelstart.Horche(f => Dispatcher.BeginInvoke(new Action(() => SongVonAussen(f))));
+#endif
+        } };
     }
 
+    // Doppelt angeklickt, während das Programm offen ist. Mitten in einem Lied oder einer Aufnahme wartet er auf einen Klick
+    void SongVonAussen(string f) { if (WindowState == WindowState.Minimized) WindowState = WindowState.Maximized; Activate(); if (titel != null || anfang != null) { OnnoGleich(1, () => SongVonAussen(f)); return; }
+        Action auf = () => { if (decke.Visibility == Visibility.Visible) DeckeZu(); SongOeffnen(f); }; if (laeuft || automat != null || loop.NimmtAuf || studio != null && studio.NimmtAuf) Hinweis("ph-music-notes-fill", Spr.F("„{0}“ liegt bereit.", Path.GetFileNameWithoutExtension(f)), cGruen, "Öffnen", auf); else auf(); }
     // Höchstens einmal am Tag, und nie mitten in einem Lied stören
     void NeuesSuchen() { if (Erststart.An) return; Aktuell.Laeuft(AppDomain.CurrentDomain.BaseDirectory); int tag = Laden.TagNr(DateTime.Now); if (Stand.Hole("gesucht") == tag) return; Stand.Setze("gesucht", tag); Aktuell.Suche(neu => Dispatcher.BeginInvoke(new Action(() => NeuesDa(neu)))); }
     void NeuesDa(string neu) { if (laeuft || loop.NimmtAuf || automat != null || titel != null || anfang != null) { OnnoGleich(20, () => NeuesDa(neu)); return; } Hinweis("ph-shooting-star-fill", Spr.F("Fassung {0} ist da. Sie wird beim Schließen eingespielt.", neu), F.C("#6FD08C")); }
@@ -78,7 +85,7 @@ partial class Fenster : Window {
         var namen = namenBox = new CheckBox { Content = Spr.T("Notennamen"), IsChecked = tasten.Namen }; namen.Click += (s, e) => SetzeNamen(namen.IsChecked == true);
         Func<string, int, Button> ok = (z, d) => { var b = Ui.Knopf(z, null, () => OktavSchritt(d)); b.Width = b.Height = 32; b.Tag = new CornerRadius(10); return b; };
         oktave.TextAlignment = TextAlignment.Center; oktave.Width = 86; oktave.Cursor = Cursors.Hand; oktave.MouseLeftButtonUp += (s, e) => { SetzeOktave(0); spuerer.Setze(0); };
-        oktavLeiste = Ui.Reihe(ok("ph-minus-bold", -1), oktave, ok("ph-plus-bold", 1)); var r = Ui.Reihe(oktavLeiste, Ui.Rand(namen, 24, 0, 0, 0)); DockPanel.SetDock(r, Dock.Right); f.Children.Add(r);
+        oktavLeiste = Ui.Reihe(ok("ph-minus-bold", -1), oktave, ok("ph-plus-bold", 1)); var r = Ui.Reihe(oktavLeiste, Ui.Rand(namen, 24, 0, 0, 0), MeldeUnten()); fussRechts = r; DockPanel.SetDock(r, Dock.Right); f.Children.Add(r);
         loopLeiste = LoopLeiste(); DockPanel.SetDock(loopLeiste, Dock.Left); f.Children.Add(loopLeiste); studioLeiste = StudioLeiste(); DockPanel.SetDock(studioLeiste, Dock.Left); f.Children.Add(studioLeiste); ton.VerticalAlignment = VerticalAlignment.Center; ton.Margin = new Thickness(18, 0, 18, 0); ton.TextWrapping = TextWrapping.NoWrap; ton.TextTrimming = TextTrimming.CharacterEllipsis; f.Children.Add(ton); return f;
     }
     // Wenig Platz: nur der gewählte Reiter behält seinen Text
@@ -86,17 +93,18 @@ partial class Fenster : Window {
     void ReiterEng(bool ja) { foreach (var b in reiter.Values) b.Padding = ja ? new Thickness(9, 8, 10, 8) : new Thickness(14, 8, 16, 8); marke.Margin = new Thickness(12, 0, ja ? 10 : 26, 0); }
     void KopfPassen() {
         if (kopfLinks == null || ActualWidth < 10) return; WerKnopfZeigen(); Func<double> breit = () => { MassNeu(kopfLinks); MassNeu(kopfRechts); kopfLinks.Measure(new Size(9999, 99)); kopfRechts.Measure(new Size(9999, 99)); return kopfLinks.DesiredSize.Width + kopfRechts.DesiredSize.Width + 100; };
-        // von viel nach wenig Platz: Schriftzug, enge Reiter, kurze Reiter, Wort „Problem?“ (2), nur sein Zeichen (1), ganz ohne (0)
-        reiterKurz = false; StatusKurz(false); foreach (var x in new[] { "1002", "1001", "1101", "0002", "0001", "0101", "0100", "0011", "0111", "0110" }) { marke.Visibility = x[0] == '1' ? Visibility.Visible : Visibility.Collapsed; ReiterEng(x[1] == '1'); reiterKurz = x[2] == '1'; ReiterZeigen(); MeldeArt(x[3] - '0'); if (breit() <= ActualWidth) return; }
+        FussPassen(); meldeKnopf.Visibility = MeldenOben ? Visibility.Visible : Visibility.Collapsed;
+        // von viel nach wenig Platz: Schriftzug, enge Reiter, kurze Reiter
+        reiterKurz = false; StatusKurz(false); foreach (var x in new[] { "100", "110", "000", "010", "001", "011" }) { marke.Visibility = x[0] == '1' ? Visibility.Visible : Visibility.Collapsed; ReiterEng(x[1] == '1'); reiterKurz = x[2] == '1'; ReiterZeigen(); if (breit() <= ActualWidth) return; }
         StatusKurz(true); /* Tablet hochkant: vom Keyboard bleibt das Zeichen */ }
     void StatusKurz(bool ja) { laut.Width = ja ? 70 : 110; if (status.Children.Count > 1) status.Children[1].Visibility = ja ? Visibility.Collapsed : Visibility.Visible; }
     void ReiterZeigen() { foreach (var s in seiten) { var b = reiter[s[0]]; bool nur = reiterKurz && s[0] != tab; Ui.Beschrifte(b, s[1], nur ? null : s[0]); b.ToolTip = nur ? Ui.Text(s[0], 13, F.Dunkel) : null; } }
     UIElement fuss; CheckBox namenBox; void SetzeNamen(bool ja) { tasten.Namen = ja; namenBox.IsChecked = ja; tasten.InvalidateVisual(); if (lied != null) Zeichne(); }
-    void Zeige(UIElement e) { if (e != anfang) AnfangWeg(); HoeheMerken(); inhalt.Children.Clear(); inhalt.Children.Add(e); fuss.Visibility = lied != null && spieler != null ? Visibility.Collapsed : Visibility.Visible; OktoSetzen(lied != null && spieler != null); }
+    void Zeige(UIElement e) { if (e != anfang) AnfangWeg(); HoeheMerken(); inhalt.Children.Clear(); inhalt.Children.Add(e); var fv = fuss.Visibility; fuss.Visibility = lied != null && spieler != null ? Visibility.Collapsed : Visibility.Visible; if (fv != fuss.Visibility) KopfPassen(); OktoSetzen(lied != null && spieler != null); }
     public void Wechsle(string t) { AngebotWeg();
         if (lied != null && vorgabe == null) { gemerkt = lied; gemerktLang = langLied; } Stopp(); heute = null; bool mitLoop = t == "Instrumente" || t == "Looper", lief = (!mitLoop || tab == "Looper" && t != "Looper") && (loop.Spielt || loop.Beat != null || loop.NimmtAuf); if (lief) { loop.Halt(); LoopBild(); } if (mitLoop) loop.BeatLaut(beatLaut); if (mitLoop || t == "Studio") InstrumentZurueck(); if (tab == "Studio") StudioWeg(); tab = t; if (reiterKurz) KopfPassen(); foreach (var r in reiter) { r.Value.Background = r.Key == t ? F.Text : Brushes.Transparent; r.Value.Foreground = r.Key == t ? F.Dunkel : F.Text2; }
         HinweisWeg(); if (lief && !loop.Leer) Hinweis("ph-repeat-bold", t == "Instrumente" ? "Dein Loop macht Pause. Unten in der Leiste geht er weiter." : t == "Studio" ? Spr.F("Dein Loop macht Pause. Du findest ihn hier unter „{0}“.", TourWort("Selber machen")) : Spr.F("Dein Loop macht Pause. Im Looper geht er mit „{0}“ weiter.", TourWort("Abspielen")), F.C("#FFC857")); tasten.Ziele.Clear(); tasten.InvalidateVisual(); oktavLeiste.Visibility = t == "Songs" || t == "Lernen" ? Visibility.Collapsed : Visibility.Visible; loopLeiste.Visibility = t == "Instrumente" ? Visibility.Visible : Visibility.Collapsed; studioLeiste.Visibility = t == "Studio" ? Visibility.Visible : Visibility.Collapsed; if (t == "Songs" || t == "Lernen") SetzeOktave(0);
-        if (t == "Instrumente") ZeigeInstrumente(); else if (t == "Looper") ZeigeLooper(); else if (t == "Studio") { ZeigeStudio(); TourFragen(); } else if (t == "Songs") { if (gemerkt != null) { lied = gemerkt; langLied = gemerktLang; gemerkt = gemerktLang = null; } if (lied != null) ZeigeSpieler(); else ZeigeSongs(); } else ZeigeLektionen(); StudioTasten(); if (t == "Instrumente") { UpdateLayout(); if (Math.Abs(inhalt.ActualHeight - heldHoehe) > 1) HeldZeigen(); } // Vom Studio kommend ist die Seite erst jetzt so hoch, wie sie bleibt
+        if (t == "Instrumente") ZeigeInstrumente(); else if (t == "Looper") ZeigeLooper(); else if (t == "Studio") { ZeigeStudio(); TourFragen(); } else if (t == "Songs") { if (gemerkt != null) { lied = gemerkt; langLied = gemerktLang; gemerkt = gemerktLang = null; } if (lied != null) ZeigeSpieler(); else ZeigeSongs(); } else ZeigeLektionen(); StudioTasten(); bool voll = fussVoll; FussPassen(); if (voll != fussVoll) KopfPassen(); if (t == "Instrumente") { UpdateLayout(); if (Math.Abs(inhalt.ActualHeight - heldHoehe) > 1) HeldZeigen(); } // Vom Studio kommend ist die Seite erst jetzt so hoch, wie sie bleibt
     }
 
     // ---------- Hinweise und Fenster im Fenster ----------

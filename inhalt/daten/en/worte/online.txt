@@ -13,6 +13,12 @@ Problem melden	Report a problem
 Etwas klemmt? Zwei Sätze reichen	Something stuck? Two sentences will do
 Freiwillig. Dort steht auch, was Onno kostet und wie voll die Teekasse ist	Optional. It also shows what Onno costs and how full the tea kitty is
 Problem?	Problem?
+„{0}“ liegt bereit.	“{0}” is ready.
+Als Mail schicken	Send as email
+Problem mit Onnos Klavier	Problem with Onno’s Piano
+(Der Text liegt in der Zwischenablage, hier einfügen)	(The text is on your clipboard, please paste it here)
+Dein Mailprogramm geht auf, dort nur noch absenden. Tut sich nichts? Dann schreib uns an {0}.	Your email program should open, just press send there. Nothing happening? Write to us at {0}.
+Direkt geht es gerade nicht, aber per Mail.	It won’t go through directly just now, but email works.
 Im Browser spielen	Play in the browser
 Dasselbe Programm ohne Installation, auch auf dem Tablet	The same program, nothing to install, tablets included
 Für Windows laden	Download for Windows

@@ -19,6 +19,7 @@ for d, _, fs in os.walk(I):
         p = f if o == '.' else o + '/' + f
         if o.startswith('motor') or o == '.' or f.endswith('.ico') or p in ('daten/update.txt',): continue
         (fern if o.startswith('daten/studio/klaenge') else hier).append((p, os.path.join(d, f)))
+if not fern: fern = [('daten/studio/klaenge/' + os.path.relpath(os.path.join(d, f), os.path.join(KLEIN, 'studio')).replace('\\', '/'), os.path.join(d, f)) for d, _, fs in os.walk(os.path.join(KLEIN, 'studio')) for f in fs if f.endswith(('.ogg', '.flac'))]; fern.sort() # im Projekt liegen nur die kleinen
 hier.append(('daten/netz.txt', os.path.join(W, 'netz', 'worte.txt'))) # Texte, die im Browser anders heißen
 hier.append(('daten/app.txt', os.path.join(W, 'netz', 'worte-app.txt'))) # und in der App noch einmal anders
 # Die Klangschnipsel gibt es für den Download verkleinert als Ogg oder FLAC (klaenge-klein/studio), sonst die Originale

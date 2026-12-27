@@ -4,6 +4,7 @@
 
 # --- Titelbild
 Klick oder drück eine Taste	Click or press any key
+Tipp auf den Bildschirm	Tap the screen
 Moin!	Moin!
 Moin, {0}!	Moin, {0}!
 Kumm rin, denn kannst rutkieken.	Do come in. The view’s better from here.

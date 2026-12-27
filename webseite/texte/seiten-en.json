@@ -87,7 +87,7 @@
   "titel": "Privacy",
   "h1": "Privacy",
   "entwurf": true,
-  "vor": "In short: no cookies, no adverts, nothing from other people’s servers. Without an account, everything stays on your device unless you send a link or report a problem.",
+  "vor": "In short: no cookies, no adverts, nobody watching. Without an account, everything stays on your device unless you send a link or report a problem.",
   "bloecke": [
    {
     "h": "Who is responsible",
@@ -118,7 +118,14 @@
     ]
    },
    {
-    "h": "The app for phones and tablets",
+    "h": "The programs for Mac and Linux",
+     "p": [
+      "Progress, recordings and settings are kept on your computer, in a place of their own just for Onno. They stay there even if you remove the program, until you delete them. There are no adverts and no usage tracking, and these programs do not check for updates.",
+      "They work without the internet. They only go online for the board, links to songs, your account and reports. The same paragraphs as for the browser apply. On Linux, Onno runs in a browser that is already on your computer, so its maker’s own terms apply as well."
+     ]
+    },
+    {
+     "h": "The app for phones and tablets",
     "p": [
      "Progress, recordings and settings are kept in the app’s storage on your device. Delete the app and they are gone. There are no adverts and no usage tracking.",
      "The app works without the internet. It only connects when you open other people’s songs, make a link to a song, sign in or report a problem, and while you are signed in, to sync your progress. The same paragraphs as for the browser apply. It asks for the microphone and Bluetooth only once you want to use them."
@@ -163,6 +170,7 @@
     "h": "Published songs",
     "p": [
      "If you publish a song, everybody can see the song, its title and your player name. The player name is put together from a list, and your real name appears nowhere. You can take the song down whenever you like. Stars are counted per account, and only the total is shown.",
+      "Like the accounts, the board is run by {?konto_anbieter|name and address of the provider, server location}. When you open it, or a published or sent song, the provider sees your IP address, even without an account. The legal basis is Art. 6 (1) (f) GDPR, our interest in running a safe and working service.",
      "To stop anyone pushing a song up the list by playing it on repeat, we work out a check number from the IP address. It is only valid for one day and is then deleted. We don’t store the IP address itself. The same goes for reporting a song without an account.",
      "Under every song by someone else there is also “Block artist”. You will then see nothing more from them. With an account we keep that with the account, otherwise only your device remembers it. The other person is not told."
     ]
@@ -179,7 +187,8 @@
     "h": "Report a problem",
     "p": [
      "Whatever you write through “Report a problem” becomes a publicly readable entry in the project on GitHub (GitHub Inc., USA), so please leave out anything personal. Before it goes, you see exactly what will be sent.",
-     "A picture of the screen is only included if you attach one. It is not public. We look at it and delete it after 30 days. We keep a copy of the report itself in our database for 180 days."
+     "A picture of the screen is only included if you attach one. It is not public. We look at it and delete it after 30 days. So that the same fault doesn’t end up there ten times, we remember the date, the page, the number of the entry and a check number for each word for 180 days, but not the text. To keep nonsense out, we count for one day using the same check number from the IP address as above.",
+      "If the button says “Open email” or “Send as email”, the report does not go to GitHub. Your email program opens instead. Then only we receive it, along with your address, and we use it only to reply and to fix the fault."
     ]
    },
    {
@@ -451,17 +460,22 @@
      [
       "Servers and database",
       "€0",
-      "for as long as the free plans will have us"
+      "up to about 2,000 new people a month"
      ],
      [
-      "Apple, for letting the app into the App Store",
+      "If more of you turn up",
+      "about €45",
+      "a month, only then"
+     ],
+     [
+      "Apple developer account",
       "€{kasse_apple}",
-      "every year"
+      "for the App Store, every year"
      ],
      [
-      "Google, for letting the app into the Play Store",
+      "Google developer account",
       "€{kasse_google}",
-      "once"
+      "for the Play Store, one-off"
      ],
      [
       "First year in total",
@@ -470,7 +484,8 @@
      ]
     ],
     "p": [
-     "Apple and Google charge in dollars, so these are rounded."
+     "Apple, Google and the servers charge in dollars, so these are rounded.",
+     "Opening Onno for the first time downloads a good 40 MB, sounds included. After that it all lives in your browser, and every further visit costs us next to nothing. The free plans stretch to about 2,000 new people a month and 5,000 accounts. No bill arrives out of the blue: the site pauses first, and we decide. The €45 a month then has room for roughly ten times as many."
     ]
    },
    {
@@ -542,7 +557,7 @@
   "titel": "Download",
   "beschreibung": "Onno’s Piano for Windows, Mac and Linux. Free, no account, and it works offline.",
   "h1": "Onno to take away.",
-  "vor": "Everything runs in the browser as it is. If you’d rather have him on your computer, pick one of these. They’re free, need no account and play without the internet.",
+  "vor": "Everything runs in the browser as it is. If you’d rather have him on your computer, pick one of these. They’re free, need no account and work without the internet.",
   "bloecke": [
    {
     "h": "Windows",
@@ -597,7 +612,7 @@
    {
     "h": "Phones and tablets",
     "p": [
-     "The apps for Android, iPhone and iPad are built. When they’ll reach the shops is explained under [What Onno costs](kosten.html)."
+     "The apps for Android, iPhone and iPad are built. When they’ll reach the App Store and Google Play is explained under [What Onno costs](kosten.html)."
     ]
    }
   ]

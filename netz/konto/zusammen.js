@@ -8,7 +8,7 @@
 //   1. Nur eine Seite hat etwas geändert: Ihre Änderung gilt.
 //   2. Beide haben es geändert:
 //        Kluntjes, Kredit, Übezeit    beide Änderungen werden zusammengezählt: 100 gehabt, hier 30 verdient, dort 20 ausgegeben = 110. Nie unter 0
-//        Sterne, Lektionen, Rekorde, Gekauftes, Gezeigtes, Tage    das Höhere gilt
+//        Sterne, Lektionen, Rekorde, Gekauftes, Gezeigtes, Tage    das Höhere gilt. Fortschritt (FORTSCHRITT) auch dann, wenn nur eine Seite ihn geändert hat: Weniger wird er nur „von vorn“
 //        Einstellungen, was Onno anhat, wo ein Möbel steht         die zuletzt geänderte Seite gilt, zusammengehörige Werte immer im Ganzen
 //   3. Fehlt ein Eintrag auf einer Seite, zählt das nie als Löschen: Das Programm löscht keine Einträge, weniger heißt älter oder beschädigt. „Von vorn“ geht deshalb nur ausdrücklich.
 //   4. Keine gemeinsame Basis (Erstes Anmelden mit zwei fertigen Ständen): Enthält der eine allen Fortschritt des anderen, ist er der spätere und sein Geld gilt. Sonst sind es zwei
@@ -54,7 +54,7 @@ export function fuehreZusammen(basis, hier, dort) {
   for (const k of alle) {
     if (geldDort && SUMME.includes(k)) { if (hat(c, k)) r.stand[k] = c[k]; continue; }
     const vb = b[k] ?? 0, va = hat(a, k) ? a[k] : vb, vc = hat(c, k) ? c[k] : vb, g = art(k); if (g === 'l') { const n = gruppe(k); if (!gruppen.has(n)) gruppen.set(n, []); gruppen.get(n).push([k, vb, va, vc]); continue; }
-    const v = g === 's' ? einer === 1 ? va : einer === 2 ? vc : va + vc - vb : basis && va === vb ? vc : basis && vc === vb ? va : Math.max(va, vc);
+    const v = g === 's' ? einer === 1 ? va : einer === 2 ? vc : va + vc - vb : !faengt(k, FORTSCHRITT) && basis && va === vb ? vc : !faengt(k, FORTSCHRITT) && basis && vc === vb ? va : Math.max(va, vc);
     r.stand[k] = Math.min(MAX, g === 's' ? Math.max(0, v) : v);
   }
   for (const l of gruppen.values()) { const ha = l.some(x => x[2] !== x[1]), hc = l.some(x => x[3] !== x[1]), nimm = ha && hc || !basis ? (l.every(([k]) => !hat(a, k)) ? 3 : l.every(([k]) => !hat(c, k)) ? 2 : hierNeuer ? 2 : 3) : ha ? 2 : 3; for (const x of l) r.stand[x[0]] = x[nimm]; }

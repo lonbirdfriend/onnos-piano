@@ -30,6 +30,8 @@ export async function holeVon(von, holer = fetch) {
   if (typeof j.schluessel !== 'string' || !/^sb_publishable_[\w-]{1,200}$/.test(j.schluessel)) nein('Das ist nicht der öffentliche Schlüssel (sb_publishable_…).');
   if (!Array.isArray(j.wege) || !j.wege.length || new Set(j.wege).size !== j.wege.length || !j.wege.every(w => WEGE.includes(w))) nein('Unbekannte Anmeldewege.');
   return { adresse: j.adresse, schluessel: j.schluessel, wege: [...j.wege], melden: j.melden === true }; }
+// Die Mailadresse aus dem Impressum. Dorthin geht „Problem melden“, solange der Weg zu GitHub nicht eingerichtet ist
+export function kontakt(datei = path.join(import.meta.dirname, '../../webseite/werte.json')) { try { const m = JSON.parse(fs.readFileSync(datei, 'utf8')).impressum?.email; return typeof m === 'string' && /^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(m) ? m : ''; } catch { return ''; } }
 // Mit „passwort“ muss in Supabase „Confirm email“ an sein, sonst legt jemand ein Konto auf eine fremde Adresse an und wartet, bis die Richtige mit Google dazukommt. -> null oder der Grund
 // Und der Anmeldeserver braucht mindestens 2.198.0: Erst seitdem löschen Code und „Passwort vergessen“ ein Passwort, das jemand vor der Bestätigung gesetzt hat. „Require current password“ verrät er nicht, das steht in der Anleitung
 export const MINDESTENS = [2, 198, 0];
@@ -46,5 +48,5 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   const ziel = path.join(process.argv[2] || import.meta.dirname, 'einstellungen.json');
   try { let e = einstellungen(process.env), woher = ''; const von = (process.env.KONTO_VON || '').trim(); if (!e && von) { e = await holeVon(von); woher = ' (Angaben von ' + new URL(von).host + ')'; }
     if (e?.wege.includes('passwort')) { const x = await pruefeAnbieter(e); if (x) throw new Error(x); }
-    if (e) { fs.writeFileSync(ziel, JSON.stringify(e) + '\n'); console.log('Konto: ' + e.adresse + ', Anmeldung über ' + e.wege.join(', ') + (e.melden ? ', Problem melden an' : ', Problem melden aus') + woher); } else { fs.rmSync(ziel, { force: true }); console.log('Konto: nicht eingerichtet, die Seite läuft ohne Anmeldung.'); } } catch (e) { console.error('Konto: ' + e.message); process.exit(1); }
+    if (e) { const m = kontakt(); if (m) e.kontakt = m; fs.writeFileSync(ziel, JSON.stringify(e) + '\n'); console.log('Konto: ' + e.adresse + ', Anmeldung über ' + e.wege.join(', ') + (e.melden ? ', Problem melden an' : e.kontakt ? ', Problem melden per Mail' : ', Problem melden aus') + woher); } else { fs.rmSync(ziel, { force: true }); console.log('Konto: nicht eingerichtet, die Seite läuft ohne Anmeldung.'); } } catch (e) { console.error('Konto: ' + e.message); process.exit(1); }
 }

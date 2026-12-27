@@ -72,8 +72,8 @@ en.Abbruch=The newer version stays. Nothing has been changed.
 de.Abbruch=Die neuere Fassung bleibt. Es wurde nichts geändert.
 en.Offen=Onno’s Piano is still open. Please close it, then click “Retry”.
 de.Offen=Onnos Klavier ist noch offen. Bitte schließen und dann auf „Wiederholen“ klicken.
-en.Behalten=Keep your progress, your own songs and your own sounds on this computer?%n%nYes: everything is there again if you install the program later.%nNo: they are deleted.
-de.Behalten=Sollen Spielstand, eigene Songs und eigene Klänge auf diesem Computer bleiben?%n%nJa: Beim nächsten Installieren ist alles wieder da.%nNein: Sie werden gelöscht.
+en.Behalten=Keep your progress, your own songs and your own sounds on this computer?%n%nYes: they stay in %1. Install the program there again and everything is back.%nNo: they are deleted.
+de.Behalten=Sollen Spielstand, eigene Songs und eigene Klänge auf diesem Computer bleiben?%n%nJa: Sie bleiben in %1. Installierst du das Programm später wieder dorthin, ist alles da.%nNein: Sie werden gelöscht.
 en.Sicher=Really delete your progress, songs, loops, lyrics and sounds? This cannot be undone.
 de.Sicher=Spielstand, Songs, Loops, Liedtexte und Klänge wirklich löschen? Das lässt sich nicht rückgängig machen.
 [Messages]
@@ -222,7 +222,7 @@ procedure CurUninstallStepChanged(Schritt: TUninstallStep);
 begin
   if Schritt = usUninstall then begin
     { Voreinstellung und stilles Entfernen: behalten }
-    Loeschen := (SuppressibleMsgBox(CustomMessage('Behalten'), mbConfirmation, MB_YESNO, IDYES) = IDNO) and (SuppressibleMsgBox(CustomMessage('Sicher'), mbError, MB_YESNO or MB_DEFBUTTON2, IDNO) = IDYES);
+    Loeschen := (SuppressibleMsgBox(FmtMessage(CustomMessage('Behalten'), [ExpandConstant('{app}')]), mbConfirmation, MB_YESNO, IDYES) = IDNO) and (SuppressibleMsgBox(CustomMessage('Sicher'), mbError, MB_YESNO or MB_DEFBUTTON2, IDNO) = IDYES);
     Aufraeumen(); end;
   if Schritt = usPostUninstall then begin if Loeschen then EigenesLoeschen(); if DirExists(ExpandConstant('{app}')) then LeereOrdner(ExpandConstant('{app}'), 0); end;
 end;

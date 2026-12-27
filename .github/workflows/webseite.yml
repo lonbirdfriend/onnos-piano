@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: 22
       - name: Konto, Board, Melden und Datenbank prüfen
-        run: node netz/konto/pruefung/pruefe.mjs
+        run: node netz/konto/pruefung/pruefe.mjs && node netz/konto/pruefung/pruefe-geraet.mjs
       - name: Texte und Verweise der Webseite prüfen
         run: python3 webseite/bauen.py && python3 webseite/werkzeug/pruefe.py
   spiel:

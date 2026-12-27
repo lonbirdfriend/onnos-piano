@@ -19,6 +19,7 @@ Stand Dezember 2026. Die Regeln dazu stehen bei Apple: <https://developer.apple.
 | `ASC_KEY_P8` | der ganze Text der Datei `.p8` |
 
 7. Unter „Actions“ > „App iOS“ > „Run workflow“ das Häkchen „Signieren und zu TestFlight hochladen“ setzen. Der Lauf baut alles neu, prüft auf iPhone und iPad und lädt dann hoch. Danach liegt die Fassung nach einiger Bearbeitungszeit bei Apple in TestFlight. Damit der Knopf erscheint, muss `.github/workflows/app-ios.yml` auf dem Hauptzweig liegen.
+   Bricht das Archivieren ab, weil keine Geräte registriert sind („no devices“), unter „Certificates, Identifiers & Profiles“ > „Devices“ einmal das eigene iPhone eintragen und den Lauf wiederholen. **[noch nie ausprobiert]**
 8. Vor dem Einreichen einmal auf einem echten iPhone und einem echten iPad durchgehen, siehe Abschnitt 9.
 
 Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig „Mit Apple anmelden“ (Regel 4.8). Dafür bei Apple eine Service-ID und einen Schlüssel anlegen und in Supabase eintragen. Ohne „Mit Apple anmelden“ blendet die App Google auf iPhone und iPad aus. Dann bleibt das eigene Konto mit E-Mail und Passwort, das ist ohne Weiteres erlaubt. Welche Wege es gibt, übernimmt der Bau von der Webseite (`KONTO_WEGE` dort). Steht dort nur `google`, läuft die App ganz ohne Anmeldung. Vor dem Bau für den Laden also `passwort` freischalten, sonst in Abschnitt 7 die Sätze zu Konto und Board streichen. In Supabase muss `onnosklavier://konto/zurueck` als Rückkehradresse zugelassen sein.
@@ -186,7 +187,7 @@ Der Simulator kann das nicht zeigen:
 * Anruf und Siri während eines Lieds, Kopfhörer an und ab, Bluetooth-Kopfhörer: Der Ton kommt danach von selbst wieder
 * USB-Keyboard an- und abstecken, Bluetooth-Keyboard finden, MIDI vom Mac übers WLAN
 * Teilen auf einem iPhone mit iOS 26, quer gehalten: Im Simulator zeigt das System dort keinen Knopf zum Schließen, darum setzt die App einen eigenen rechts daneben. Prüfen, dass auf dem Gerät nicht zwei Kreuze stehen
-* Mikrofon: Onno hört ein echtes Klavier, danach ist der Ton wieder laut und kommt aus dem Lautsprecher
+* Mikrofon: im Studio etwas aufnehmen, danach ist der Ton wieder laut und kommt aus dem Lautsprecher
 * Konto anlegen und anmelden mit E-Mail und Passwort, dazu Google und Apple, falls eingerichtet, und zurück in der App
 * Ältere Geräte mit iOS 16.4: Startzeit und Speicher
 * Spielstand nach langer Pause und bei fast vollem Speicher. Er übersteht Neustarts, aber WebKit sagt keinen dauerhaften Speicher zu. Sicher ist er im freiwilligen Konto

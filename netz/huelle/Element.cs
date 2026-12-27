@@ -85,11 +85,14 @@ static class Ordnung {
         void Ins(UIElement u, int d) { while (fach.Count <= d) fach.Add(new Queue<UIElement>()); fach[d].Enqueue(u); if (d < ab) ab = d; }
         public UIElement Nimm() { if (neu.Count > 0) { foreach (var u in neu) { int d = Tiefe(u); if (d < 0) drin.Remove(u); else Ins(u, d); } neu.Clear(); }
             for (; ab < fach.Count; ) { if (fach[ab].Count == 0) { ab++; continue; } int hier = ab; var u = fach[ab].Dequeue(); int d = Tiefe(u); if (d < 0) { drin.Remove(u); continue; } if (d != hier) { Ins(u, d); continue; } drin.Remove(u); return u; } return null; } }
-    static readonly Schlange messen = new Schlange(), legen = new Schlange(); static bool laeuft; public static event EventHandler Fertig;
+    static readonly Schlange messen = new Schlange(), legen = new Schlange(); static bool laeuft; static readonly System.Collections.Generic.List<WeakReference<UIElement>> hoerer = new System.Collections.Generic.List<WeakReference<UIElement>>();
+    // Wer nach jedem Anordnen gerufen werden will. Nur lose gehalten, wie in WPF: Sonst bliebe jede alte Seite für immer im Speicher und würde weiter gefragt
+    internal static void Hoert(UIElement u) { hoerer.Add(new WeakReference<UIElement>(u)); }
+    static void Melde() { int n = 0, k = hoerer.Count; for (int i = 0; i < k; i++) { UIElement u; if (!hoerer[i].TryGetTarget(out u)) continue; hoerer[n++] = hoerer[i]; u.Angeordnet(); } hoerer.RemoveRange(n, k - n); }
     public static void Miss(UIElement u) { messen.Add(u); Leinwand.Unruhig = true; } public static void Leg(UIElement u) { legen.Add(u); Leinwand.Unruhig = true; }
     public static bool Offen { get { return messen.Count > 0 || legen.Count > 0; } }
     static int Tiefe(Visual v) { int n = 0; while (v.Eltern != null) { v = v.Eltern; n++; } return v is Wurzelbild ? n : -1; }
-    public static void Los() { if (laeuft) return; laeuft = true; try { for (int runde = 0; runde < 12; runde++) { int n = 0; while (Offen && n++ < 20000) { UIElement u; while ((u = messen.Nimm()) != null) u.NachMessen(); while (messen.Count == 0 && (u = legen.Nimm()) != null) u.NachLegen(); } FrameworkElement.GroessenMelden(); if (Offen) continue; var f = Fertig; if (f != null) f(null, EventArgs.Empty); if (!Offen) break; } } finally { laeuft = false; } }
+    public static void Los() { if (laeuft) return; laeuft = true; try { for (int runde = 0; runde < 12; runde++) { int n = 0; while (Offen && n++ < 20000) { UIElement u; while ((u = messen.Nimm()) != null) u.NachMessen(); while (messen.Count == 0 && (u = legen.Nimm()) != null) u.NachLegen(); } FrameworkElement.GroessenMelden(); if (Offen) continue; Melde(); if (!Offen) break; } } finally { laeuft = false; } }
 }
 public partial class UIElement : Visual, IInputElement, IAnimatable {
     // ---------- Aussehen ----------
@@ -111,12 +114,12 @@ public partial class UIElement : Visual, IInputElement, IAnimatable {
     internal void Vergessen() { neuMessen = neuLegen = neuMalen = true; }
     public void InvalidateMeasure() { if (misst) return; neuMessen = true; if (Eltern == null && !(this is Wurzelbild)) return; Ordnung.Miss(this); if (!gemessen) { var p = Ueber; if (p != null && !p.neuMessen) p.InvalidateMeasure(); } } public void InvalidateArrange() { neuLegen = true; Ordnung.Leg(this); } public void InvalidateVisual() { if (neuMalen && neuLegen) { Ordnung.Leg(this); return; } neuMalen = true; InvalidateArrange(); }
     public void Measure(Size s) { if (double.IsNaN(s.Width) || double.IsNaN(s.Height)) throw new InvalidOperationException("Messen mit NaN: " + GetType().Name); if (sicht == Visibility.Collapsed) { if (!gemessen || s != erlaubt) { erlaubt = s; gemessen = true; neuMessen = true; } DesiredSize = new Size(); return; }
-        if (!neuMessen && gemessen && s == erlaubt) return; erlaubt = s; gemessen = true; neuLegen = true; misst = true; Size d; try { d = MeasureCore(s); } finally { misst = false; } neuMessen = false; var alt = DesiredSize; DesiredSize = d; if (alt != d) { var p = Ueber; if (p != null && !p.misst) p.InvalidateMeasure(); } }
+        if (!neuMessen && gemessen && s == erlaubt) return; erlaubt = s; gemessen = true; neuLegen = true; misst = true; Size d; try { d = MeasureCore(s); } finally { misst = false; } neuMessen = false; var alt = DesiredSize; DesiredSize = d; var p = Ueber; if (p != null && !p.misst) { if (alt != d) p.InvalidateMeasure(); Ordnung.Leg(this); /* von Hand gemessen: Bleibt die Größe gleich, legt sonst niemand den neuen Inhalt an seinen Platz */ } }
     public void Arrange(Rect r) { if (sicht == Visibility.Collapsed) { platz = r; gelegt = true; return; } if (neuMessen || !gemessen) Measure(gemessen ? erlaubt : r.Size); if (gelegt && !neuLegen && r == platz && !neuMalen) return; platz = r; gelegt = true; neuLegen = false; var alt = RenderSize; ArrangeCore(r); FachNeu(); if (alt != RenderSize || neuMalen) { neuMalen = false; Male(); } Unruhe(); }
     internal void Male() { var dc = new DrawingContext(i => { Bild = i.Leer ? null : i; i.Fuer(this); }); OnRender(dc); dc.Close(); Unruhe(); }
     internal void NachMessen() { if (!neuMessen) return; if (gemessen) Measure(erlaubt); if (neuLegen && gelegt) Ordnung.Leg(this); } internal void NachLegen() { if (!gelegt || !neuLegen && !neuMalen) return; Arrange(platz); }
     protected virtual Size MeasureCore(Size s) { return new Size(); } protected virtual void ArrangeCore(Rect r) { Lage = new Vector(r.X, r.Y); RenderSize = r.Size; } protected virtual void OnRender(DrawingContext d) { }
-    public void UpdateLayout() { Ordnung.Los(); } public event EventHandler LayoutUpdated { add { Ordnung.Fertig += value; } remove { Ordnung.Fertig -= value; } }
+    public void UpdateLayout() { Ordnung.Los(); } EventHandler angeordnet; bool gemeldet; internal void Angeordnet() { var f = angeordnet; if (f != null) f(null, EventArgs.Empty); } public event EventHandler LayoutUpdated { add { angeordnet += value; if (!gemeldet) { gemeldet = true; Ordnung.Hoert(this); } } remove { angeordnet -= value; } }
     public Point TranslatePoint(Point p, UIElement e) { return TransformToVisual(e).Transform(p); }
 }
 interface IAnimatable { }

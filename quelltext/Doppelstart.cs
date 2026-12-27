@@ -27,6 +27,12 @@ static class Doppelstart {
             return false;
         } finally { if (nochmal) fenster(false); } }
 
+    // Ein Song wurde doppelt angeklickt, und das Programm ist schon offen: Der zweite Start reicht ihn hinüber und geht wieder
+    static string Song { get { return Person.Ordner + "-song"; } } static string Zettel { get { return System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Person.Ordner, "oeffnen.txt"); } }
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool AllowSetForegroundWindow(int wer); static EventWaitHandle song;
+    public static bool Gib(string datei) { EventWaitHandle h; if (!EventWaitHandle.TryOpenExisting(Song, out h)) return false; try { using (h) { System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(Zettel)); System.IO.File.WriteAllText(Zettel, datei, System.Text.Encoding.UTF8); AllowSetForegroundWindow(-1); h.Set(); return true; } } catch (System.IO.IOException) { return false; } catch (UnauthorizedAccessException) { return false; } }
+    public static void Horche(Action<string> da) { if (song != null) return; song = new EventWaitHandle(false, EventResetMode.AutoReset, Song); ThreadPool.RegisterWaitForSingleObject(song, (s, zu) => { try { var f = System.IO.File.ReadAllText(Zettel, System.Text.Encoding.UTF8).Trim(); System.IO.File.Delete(Zettel); if (f.EndsWith(".song", StringComparison.OrdinalIgnoreCase) && System.IO.File.Exists(f)) da(f); } catch (Exception) { } }, null, -1, false); }
+
     // Nichts aus dem Programmordner benutzen, auch keine Schrift: Was hier offen ist, ließe sich nicht austauschen
     public static FrameworkElement Bild() {
         Func<string, double, string, TextBlock> zeile = (t, g, f) => new TextBlock { Text = Spr.T(t), FontSize = g, FontFamily = new FontFamily("Segoe UI"), Foreground = (Brush)new BrushConverter().ConvertFromString(f), HorizontalAlignment = HorizontalAlignment.Center, Margin = new Thickness(0, 0, 0, 8) };

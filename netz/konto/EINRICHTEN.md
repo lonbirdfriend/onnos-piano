@@ -14,7 +14,7 @@ Ohne diese Schritte läuft die Seite trotzdem, nur ohne Anmeldung, Board und Mel
 2. **Region: Frankfurt (eu-central-1).** Das lässt sich später nicht ändern.
 3. Das Datenbank-Passwort erzeugen lassen und im Passwortspeicher ablegen.
 4. Links **SQL Editor** öffnen. Jede Datei aus `netz/supabase/migrationen` der Reihe nach hineinkopieren und mit **Run** ausführen:
-   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`, `0007_ausblenden`, `0008_song_link`. Jede genau einmal, immer die ganze Datei auf einmal. `0007` und `0008` laufen ganz oder gar nicht und brechen beim zweiten Mal ab, ohne etwas zu ändern. Ist die Datenbank schon eingerichtet, fehlen nur die letzten. Füllt jemand die Links mit Müll, hilft `netz/supabase/wahlweise/links_aufraeumen.sql`. Ohne `0008` sagt „Song teilen“ im Studio, dass Links hier noch nicht gehen, alles andere läuft. Ohne `0007` merkt sich „Künstler ausblenden“ nur das Gerät, und wer den Künstler statt des Songs meldet, landet unter „Etwas anderes“. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
+   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`, `0007_ausblenden`, `0008_song_link`, `0009_grenzen`. Jede genau einmal, immer die ganze Datei auf einmal. `0007`, `0008` und `0009` laufen ganz oder gar nicht und brechen beim zweiten Mal ab, ohne etwas zu ändern. Ist die Datenbank schon eingerichtet, fehlen nur die letzten. Füllt jemand die Links mit Müll, hilft `netz/supabase/wahlweise/links_aufraeumen.sql`. Ohne `0008` sagt „Song teilen“ im Studio, dass Links hier noch nicht gehen, alles andere läuft. Ohne `0007` merkt sich „Künstler ausblenden“ nur das Gerät, und wer den Künstler statt des Songs meldet, landet unter „Etwas anderes“. `0009` begrenzt, wie viel Platz ein Konto belegen kann, und räumt jede Nacht auf. Der Datenschutztext verlässt sich darauf. Steht in der Ausgabe „pg_cron gibt es hier nicht“, unter **Database > Extensions** „pg_cron“ einschalten und `select cron.schedule('klavier-nachts', '7 0 * * *', 'select klavier.nachts()');` ausführen. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
 5. Unter **Project Settings > Data API** nachsehen: Bei „Exposed schemas“ darf **`klavier` nicht** stehen, `public` muss stehen bleiben.
 6. Unter **Project Settings > API Keys** den **Publishable key** kopieren (fängt mit `sb_publishable_` an). Der darf öffentlich sein. Den geheimen Schlüssel (`sb_secret_…`) brauchst du nirgends.
 7. Auftragsverarbeitungsvertrag (DPA) von Supabase abschließen, zu finden bei den Rechtsdokumenten im Dashboard. **[ungeprüft]**
@@ -158,7 +158,9 @@ Kostet 99 US-Dollar im Jahr (Apple Developer Program). Für die iOS-App brauchst
 
 ## 6. „Problem melden“ (GitHub)
 
-Aus jeder Meldung wird ein Issue im Repo. Dafür bekommt der Server einen Schlüssel, der **nur Issues in diesem einen Repo** anlegen kann.
+Solange die drei Werte bei Vercel fehlen, öffnet „Problem melden“ stattdessen das Mailprogramm, mit der Adresse aus dem Impressum (`impressum.email` in `webseite/werte.json`). Es geht also auch ohne diesen Schritt, nur sortiert dann niemand Doppelte aus.
+
+Mit ihnen wird aus jeder Meldung ein Issue im Repo. Dafür bekommt der Server einen Schlüssel, der **nur Issues in diesem einen Repo** anlegen kann.
 
 1. Das Repo muss es schon geben, und unter **Settings > General > Features** muss **Issues** an sein.
 2. Auf GitHub: Profilbild > **Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token**
@@ -176,7 +178,7 @@ Aus jeder Meldung wird ein Issue im Repo. Dafür bekommt der Server einen Schlü
 
 Die Issues erscheinen unter deinem GitHub-Namen, denn das Token gehört dir. Wer das nicht möchte, legt ein eigenes GitHub-Konto dafür an.
 
-Bilder stehen nicht im Issue, weil das Repo öffentlich ist. Dort steht ein Verweis, der nur mit deinem Admin-Konto (Schritt 8) aufgeht. Nach 30 Tagen sind sie gelöscht, spätestens beim nächsten Aufruf danach. Wer es auf den Tag genau will, führt `netz/supabase/wahlweise/aufraeumen.sql` aus. **[ungeprüft]**
+Bilder stehen nicht im Issue, weil das Repo öffentlich ist. Dort steht ein Verweis, der nur mit deinem Admin-Konto (Schritt 8) aufgeht. Nach 30 Tagen sind sie gelöscht, darum kümmert sich `0009_grenzen` jede Nacht.
 
 ## 7. Vercel
 

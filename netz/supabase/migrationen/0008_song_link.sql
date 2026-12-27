@@ -240,7 +240,7 @@ begin
   select salz into s from klavier.salz where tag = current_date;
   return sha256(s || convert_to(coalesce(a, ''), 'UTF8'));
 end $$;
--- Neu: Verschicktes. So räumt auch der nächtliche Auftrag aus wahlweise/aufraeumen.sql mit auf, ohne dass man ihn ändern muss
+-- Neu: Verschicktes. So räumt auch jeder Aufruf mit auf
 create or replace function klavier.probleme_raeumen() returns void language sql security definer set search_path = '' as $$
   update klavier.problem set bild = null where bild is not null and wann < now() - interval '30 days';
   update klavier.problem set netz = null where netz is not null and tag < current_date;

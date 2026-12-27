@@ -40,6 +40,7 @@ Sie läuft auf der Laufzeit .NET, MIT, dotnet.txt, https://github.com/dotnet/run
 Lieder und Texte
 Fast alle Noten sind gemeinfrei, CC0 oder eigene Sätze. Genannt werden möchten:
   Schweden - Volkstanz Nr. 1 und Nr. 3: gesetzt von Erik Sjölund, Mutopia Project, CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
+  Klavierstücke aus dem Datensatz PDMX: Phillip Long, Zachary Novack, Taylor Berg-Kirkpatrick, Julian McAuley, CC BY 4.0, https://zenodo.org/records/15571083. Die einzelnen Noten sind dort CC0. Bearbeitet.
   Chopin - Nocturne Es-Dur op. 9 Nr. 2: The Fryderyk Chopin Institute, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, bearbeitet
 Angaben zu jedem Stück: Lieder-Quellen.txt, Mutopia-Quellen.txt und Liedtexte.txt
 

@@ -4,7 +4,7 @@ Für alle, die Onnos Klavier selbst veröffentlichen. Zum Bauen und Mitmachen re
 
 Name, Anschrift, Kontakt und Adressen stehen an einer Stelle: `inhalt/daten/kauf.txt`. Von dort kommen sie in die Bedingungen, den Datenschutz, die Anleitungen, das Programm und den Installer. Die Webseite hat ihre eigenen Angaben in `webseite/werte.json`.
 
-1. `inhalt/daten/kauf.txt` ausfüllen. Alles darin ist danach öffentlich. `quellen` ist die Seite mit den Quelltexten von FluidSynth, libsndfile, mpg123 und LAME. Die LGPL verlangt, dass man sie dort bekommt, wo es auch das Programm gibt. Am einfachsten ist ein eigener Release `quellen-1` mit den Archiven als Anhang.
+1. `inhalt/daten/kauf.txt` ausfüllen. Alles darin ist danach öffentlich. `quellen` ist die Seite mit den Quelltexten von FluidSynth, libsndfile, mpg123 und LAME. Die LGPL verlangt, dass man sie dort bekommt, wo es auch das Programm gibt. Den Release `quellen-1` mit den Archiven legt der Ablauf „Quelltexte“ (`.github/workflows/quellen.yml`) auf Knopfdruck an.
 2. `werkzeug\schluessel-anlegen.ps1` ausführen. Der öffentliche Teil landet in `inhalt/daten/update.txt` und kommt ins Projekt. Der geheime Teil landet im Ordner `.geheim` in deinem Benutzerordner und kommt nie ins Projekt. Dieses Programm braucht ein eigenes Schlüsselpaar.
 3. Bei GitHub unter Settings, Environments eine Umgebung `release` anlegen. Dort als Secret `UPDATE_SCHLUESSEL` den Inhalt der geheimen Datei eintragen, dich als „Required reviewer“ setzen und unter „Deployment branches and tags“ nur Tags `v*` zulassen. So startet keine Veröffentlichung ohne dein Ja.
 4. Unter Settings, Code security „Private vulnerability reporting“ einschalten, darauf verweist SECURITY.md.
@@ -40,7 +40,7 @@ Zum Verschenken: `werkzeug\persoenlich.ps1` macht aus dem fertigen Programmordne
 
 ## Klänge
 
-Im Projekt liegen die kleinen Klänge (`klaenge-klein`). Wer die großen Originale (`.sf2`) im Ordner `klaenge` hat, macht daraus neue kleine: `python werkzeug/klaenge-klein.py klaenge klaenge-klein --studio inhalt/daten/studio/klaenge` (Python mit numpy, dauert einige Minuten).
+Im Projekt liegen die kleinen Klänge (`klaenge-klein`), auch die fürs Studio. Wer die großen Originale hat (`.sf2` im Ordner `klaenge`, `.wav` in `inhalt/daten/studio/klaenge`), macht daraus neue kleine: `python werkzeug/klaenge-klein.py klaenge klaenge-klein --studio inhalt/daten/studio/klaenge` (Python mit numpy, dauert einige Minuten).
 
 ## Öffentliches Projekt aus dem Arbeitsstand
 

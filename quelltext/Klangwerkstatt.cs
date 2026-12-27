@@ -264,7 +264,7 @@ static class KlangAblage {
         name = Voll(name, alt); if (alt == null || zweit || !string.Equals(name, alt, StringComparison.OrdinalIgnoreCase) || !File.Exists(EigeneKlaenge.Datei(alt))) { name = EigeneKlaenge.Ablegen(fertig, name); Platz(name); roh.Schreibe(Original(name)); Notiere(name, r, EigeneKlaenge.Datei(name)); return name; }
         name = alt; string f = Path.Combine(EigeneKlaenge.Ordner, name + ".wav"), frisch = f + ".neu"; Platz(name); try {
             fertig.Schreibe(frisch); if (neu) { EigeneKlaenge.Wegwerfen(name); roh.Schreibe(Original(name)); } else if (!Gilt(name)) { Wegwerfen(name); File.Copy(f, Original(name)); }
-            Notiere(name, r, frisch, f); /* beide Fassungen: Klappt das Tauschen nicht, gehört das Original immer noch dazu */ Ablage.Versuche(() => File.Copy(frisch, f, true)); File.SetLastWriteTime(f, DateTime.Now); return name;
+            Notiere(name, r, frisch, f); /* beide Fassungen: Klappt das Tauschen nicht, gehört das Original immer noch dazu */ Ablage.Versuche(() => { if (File.Exists(f)) File.Replace(frisch, f, null, true); else File.Move(frisch, f); }); File.SetLastWriteTime(f, DateTime.Now); return name;
         } finally { try { File.Delete(frisch); } catch (IOException) { } catch (UnauthorizedAccessException) { } } }
     public static void Wegwerfen(string name) { foreach (var f in new[] { Original(name), Zettel(name) }) if (File.Exists(f)) { var weg = f; Ablage.Versuche(() => EigeneKlaenge.Korb(weg)); } }
 }

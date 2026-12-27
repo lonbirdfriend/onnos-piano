@@ -10,7 +10,7 @@ export class Supabase {
   async #hole(pfad, inhalt, zugang, mehr = {}) {
     // Der öffentliche Schlüssel steht nur im Kopf „apikey“. „Authorization“ bekommt allein der Ausweis eines Kontos
     const kopf = { apikey: this.schluessel, 'Content-Type': 'application/json' }; if (zugang) kopf.Authorization = 'Bearer ' + zugang; let r, t;
-    try { r = await this.holer(this.basis + pfad, { method: 'POST', headers: kopf, body: JSON.stringify(inhalt ?? {}), credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', ...mehr }); t = await r.text(); } catch (e) { throw new KontoFehler('netz', e); }
+    try { r = await this.holer(this.basis + pfad, { method: 'POST', headers: kopf, body: JSON.stringify(inhalt ?? {}), credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', ...(mehr.keepalive ? {} : { signal: AbortSignal.timeout?.(12000) }), ...mehr }); t = await r.text(); } catch (e) { throw new KontoFehler('netz', e); }
     let j = null; if (t) try { j = JSON.parse(t); } catch { if (r.ok) throw new KontoFehler('netz'); }
     if (r.ok) return j;
     if (r.status >= 500 || r.status === 408) throw new KontoFehler('netz', j);
@@ -37,7 +37,8 @@ export class Supabase {
   async einloesen(code, beweis) { return this.#ausweis(await this.#hole('/auth/v1/token?grant_type=pkce', { auth_code: code, code_verifier: beweis })); }
   async erneuern(a) {
     try { return this.#ausweis(await this.#hole('/auth/v1/token?grant_type=refresh_token', { refresh_token: a.erneuerung })); }
-    catch (e) { if (e.wort === 'netz' || e.wort === 'zu_oft') throw e; throw new KontoFehler('abgelaufen', e); } }
+    // Abgemeldet wird nur, wenn der Server den Ausweis ausdrücklich ablehnt. Eine Sperrseite, ein Hotelnetz oder ein angehaltenes Projekt antworten auch mit 402, 403 oder 404
+    catch (e) { throw /^(refresh_token_not_found|refresh_token_already_used|session_not_found|session_expired|user_not_found|user_banned)$/.test(e.mehr?.error_code) ? new KontoFehler('abgelaufen', e) : e.wort === 'zu_oft' ? e : new KontoFehler('netz', e); } }
   async abmelden(a) { await this.#hole('/auth/v1/logout?scope=local', {}, a.zugang); }
   ruf(name, angaben, a, mehr) { return this.#hole('/rest/v1/rpc/' + name, angaben, a?.zugang, mehr); }
 }

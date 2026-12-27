@@ -38,7 +38,7 @@ final class Speicher {
         String n = sauber(o.getString("name")); int t = o.optInt("teil"), alle = Math.max(1, o.optInt("teile", 1));
         if (datei == null || da == 0 || t <= zuletzt || !n.equals(name)) { if (!ordner.isDirectory() && !ordner.mkdirs()) throw new IOException("Zwischenspeicher"); datei = File.createTempFile("teil", null, ordner); raeume(datei); name = n; art = o.optString("art", ""); if (!art.matches("[\\w.+-]+/[\\w.+-]+")) art = "application/octet-stream"; da = 0; }
         try (OutputStream aus = new FileOutputStream(datei, true)) { aus.write(Base64.decode(o.getString("daten"), Base64.DEFAULT)); }
-        zuletzt = t; if (++da < alle) return; da = 0; this.nr = nr; a.runOnUiThread(this::frage);
+        zuletzt = t; if (++da < alle) { if (t < alle - 1) return; da = 0; datei = null; throw new IOException("Ein Teil fehlt"); } da = 0; this.nr = nr; a.runOnUiThread(this::frage);
     }
     /** Nur ein Name, kein Weg */
     static String sauber(String n) { n = n.replaceAll("[\\\\/:*?\"<>|\\p{Cntrl}]+", " ").trim(); while (n.startsWith(".")) n = n.substring(1); if (n.length() > 120) { int p = n.lastIndexOf('.'); String e = p > n.length() - 12 ? n.substring(p) : ""; n = n.substring(0, 120 - e.length()) + e; } return n.isEmpty() ? "Onno" : n; }
@@ -50,6 +50,8 @@ final class Speicher {
             Uri u = null; if (Build.VERSION.SDK_INT >= 29) { ContentValues w = new ContentValues(); w.put(MediaStore.MediaColumns.DISPLAY_NAME, name); w.put(MediaStore.MediaColumns.MIME_TYPE, art); u = a.getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, w); } ergebnis(u);
         }
     }
+    /** Die Seite fängt von vorn an und zählt ihre Fragen neu: Eine späte Antwort vom Dialog träfe die falsche */
+    synchronized void vergiss() { nr = -1; da = 0; }
     /** ziel null = abgebrochen */
     void ergebnis(Uri ziel) {
         File f; int n; synchronized (this) { f = datei; n = nr; datei = null; nr = -1; } if (f == null) return; if (ziel == null) { if (!f.delete()) Log.w("Onno", "Bleibt liegen: " + f); fertig.da(n, false); return; }

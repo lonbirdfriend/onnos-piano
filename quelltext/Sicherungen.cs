@@ -28,8 +28,8 @@ partial class Fenster {
         Task.Factory.StartNew(() => { try { if (d.Schreib(t, nr)) LoopAlteWeg(d.Ort); loop.Gesichert(nr); loopFehlt = 0; } catch (Exception) { loopFehlt++; } finally { loopSchreibt = false; } }); }
     LoopSicherung LoopDatei() { return loopDatei ?? (loopDatei = new LoopSicherung(Ablage.Frei(LoopOrdner, Sicherungsname, ".loop"))); }
     // Vor dem Öffnen eines anderen Loops und beim Beenden, sofort und nicht nebenher. false = es ging nicht
-    bool LoopSichern(string behalte = null) {
-        if (loop.NimmtAuf) loop.Fertig(); if (!LoopSicher || loop.Leer || !loop.Geaendert) return true; int nr; var t = loop.Text(out nr); if (t == null) return true;
+    bool LoopSichern(string behalte = null, bool anhalten = true) {
+        if (loop.NimmtAuf && anhalten) loop.Fertig(); if (!LoopSicher || loop.Leer || !loop.Geaendert) return true; int nr; var t = loop.Text(out nr); if (t == null) return true;
         try { if (LoopDatei().Schreib(t, nr)) LoopAlteWeg(behalte); loop.Gesichert(nr); loopFehlt = 0; return true; } catch (IOException) { return false; } catch (UnauthorizedAccessException) { return false; } }
     // Von den selbst gesicherten bleiben die letzten fünf
     static void LoopAlteWeg(string behalte) { try { foreach (var f in Directory.GetFiles(LoopOrdner, "*.loop").Where(x => automatisch.IsMatch(Path.GetFileNameWithoutExtension(x))).OrderByDescending(File.GetLastWriteTime).Skip(5)) if (f != behalte) LoopSicherung.Loesche(f); } catch (IOException) { } catch (UnauthorizedAccessException) { } }
@@ -39,6 +39,8 @@ partial class Fenster {
     static void LoopWaisen() { try { if (Directory.Exists(LoopOrdner)) foreach (var x in Directory.GetFiles(LoopOrdner, "*.loop.bak")) { var f = x.Substring(0, x.Length - 4); if (!File.Exists(f)) File.Move(x, f); } } catch (IOException) { } catch (UnauthorizedAccessException) { } }
     // Beim Schließen, solange noch jemand antworten kann. Fährt Windows herunter, wird nicht gefragt
     void LoopZuletzt() { if (Program.Test || Program.Abmeldung || Erststart.An || rechnet && !trotzdemZu) return; while (!LoopSichern() && MessageBox.Show(this, Spr.T("Dein Loop ließ sich nicht sichern. Ist die Festplatte voll? Sonst ist er beim nächsten Mal weg.\n\nNoch einmal versuchen?"), Person.Programm, MessageBoxButton.YesNo, MessageBoxImage.Warning) == MessageBoxResult.Yes) { } }
+    // Windows wird heruntergefahren: Vielleicht bleibt keine Zeit mehr für das ordentliche Schließen
+    internal void Abmelden(bool ganz = true) { try { LoopSichern(null, ganz); if (studio != null) StudioSichern(true); } catch (Exception) { } }
     void LoopZu() { bool gut = LoopSichern(); if (loopDatei != null && (gut || loop.Leer)) loopDatei.Weg(!loop.Leer); }
 
     // ---------- Studio-Songs: zwei Sekunden nach der letzten Änderung, nicht mitten im Ziehen. Alle zwanzig Sekunden sichert StudioTakt außerdem ----------
@@ -49,7 +51,7 @@ partial class Fenster {
 
     // ---------- Aufnahmen: Bis sie behalten oder weggelegt sind, liegt eine Abschrift neben den eigenen Klängen ----------
     static string AufnahmeOrt { get { return Path.Combine(EigeneKlaenge.Ordner, "Aufnahme.rettung"); } } readonly object aufnahmeZu = new object(); volatile int aufnahmeNr;
-    void AufnahmeMerken(Wav x) { if (Program.Test && !sichernProbe || x == null) return; int nr = ++aufnahmeNr; var f = AufnahmeOrt; Task.Factory.StartNew(() => { if (x.Fertig() == null) return; lock (aufnahmeZu) try { if (nr != aufnahmeNr) return; Directory.CreateDirectory(Path.GetDirectoryName(f)); x.Schreibe(f + ".neu"); File.Delete(f); File.Move(f + ".neu", f); } catch (IOException) { } catch (UnauthorizedAccessException) { } }); }
+    void AufnahmeMerken(Wav x) { if (Program.Test && !sichernProbe || x == null) return; int nr = ++aufnahmeNr; var f = AufnahmeOrt; Task.Factory.StartNew(() => { if (x.Fertig() == null) return; lock (aufnahmeZu) try { if (nr != aufnahmeNr) return; Directory.CreateDirectory(Path.GetDirectoryName(f)); x.Schreibe(f + ".neu"); if (File.Exists(f)) File.Replace(f + ".neu", f, null, true); else File.Move(f + ".neu", f); } catch (IOException) { } catch (UnauthorizedAccessException) { } }); }
     void AufnahmeWeg() { if (Program.Test && !sichernProbe) return; aufnahmeNr++; var f = AufnahmeOrt; Task.Factory.StartNew(() => { lock (aufnahmeZu) LoopSicherung.Loesche(f); }); }
     // Liegt beim Start noch eine da, wurde das Programm mittendrin beendet. Sie wird ein ganz gewöhnlicher eigener Klang
     void AufnahmeHolen() {

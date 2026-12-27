@@ -151,6 +151,7 @@ Keine davon braucht bei Play ein eigenes Formular. Eine Bluetooth-Suche ohne Sta
 
 * **Testpflicht:** Private Entwicklerkonten, die nach dem 13. November 2023 angelegt wurden, dürfen erst veröffentlichen, wenn in einem geschlossenen Test mindestens 12 Leute 14 Tage am Stück dabei waren. Danach in der Play Console den Zugang zur Produktion beantragen.
 * Kennung und Fassung stehen in `app/werte.json`. Für jeden Upload muss `nummer` größer sein als beim letzten Mal. Die Kennung lässt sich nach dem ersten Upload nie mehr ändern.
+* Das AAB ist rund 176 MB groß, weil alle Klänge dabei sind. Play misst, was ein einzelnes Gerät davon lädt. Kommen neue Klänge dazu, vor dem Hochladen in der Play-Hilfe nach der aktuellen Obergrenze sehen.
 * Der Ablauf „App Android“ auf GitHub baut das AAB. Ohne Schlüssel ist es nicht unterschrieben, Play nimmt es dann nicht an.
 * Die Kontoangaben holt der Bau von der öffentlichen Seite (`KONTO_VON` im Ablauf). Zieht sie um, muss die Adresse dort und in `app/werte.json` geändert werden.
 * Der Hochladeschlüssel wird einmal auf dem eigenen Rechner erzeugt und gut aufgehoben, nie ins Projekt gelegt:

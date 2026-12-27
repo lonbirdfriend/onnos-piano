@@ -33,6 +33,7 @@ All sound files were made smaller for this project (SF3 instead of SF2, Ogg Vorb
 Almost all scores are in the public domain, CC0 or our own settings. Every piece has an entry in `Lieder-Quellen.txt` or `Mutopia-Quellen.txt`, every lyric in `Liedtexte.txt`. These wish to be credited:
 
 - Two Swedish folk dances (“Schweden - Volkstanz Nr. 1” and “Nr. 3”): typeset by Erik Sjölund, Mutopia Project, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- Piano pieces from the [PDMX dataset](https://zenodo.org/records/15571083) (Phillip Long, Zachary Novack, Taylor Berg-Kirkpatrick, Julian McAuley; dataset [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Every score we use is listed there as CC0 without a licence conflict. Arranged for this program, piece by piece in `inhalt/lizenzen/Mutopia-Quellen.txt`
 - Chopin, Nocturne op. 9 no. 2: First Editions of Fryderyk Chopin’s Music, copyright 2017–2021 The Fryderyk Chopin Institute, https://chopinscores.org, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), converted to MIDI, tempo, dynamics and pedal added
 
 ## Icons and fonts

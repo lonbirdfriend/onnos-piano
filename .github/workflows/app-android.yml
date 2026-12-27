@@ -72,10 +72,10 @@ jobs:
       - name: Was ist drin?
         id: pakete
         run: |
-          mkdir -p ergebnis; cp app/android/app/build/reports/lint-results-release.* ergebnis/ || true; B="$ANDROID_HOME/build-tools/36.0.0"; A=app/android/app/build/outputs; ls -l $A/apk/probe/*.apk $A/bundle/release/*.aab
-          "$B/aapt2" dump badging $A/apk/probe/app-probe.apk | tee ergebnis/apk.txt; "$B/apksigner" verify --verbose $A/apk/probe/app-probe.apk | head -8; ! unzip -l $A/apk/probe/app-probe.apk | grep '\.so$'
-          unzip -l $A/bundle/release/app-release.aab | grep -c 'base/assets/'; unzip -l $A/bundle/release/app-release.aab | grep '_framework/.*wasm' | head -3; "$B/zipalign" -c -P 16 4 $A/apk/probe/app-probe.apk && echo '16-KB-Seiten: in Ordnung'
-          grep -A3 -i 'warning\|error' ergebnis/lint-results-release.txt | head -40
+          set -o pipefail; mkdir -p ergebnis; cp app/android/app/build/reports/lint-results-release.* ergebnis/ || true; B="$ANDROID_HOME/build-tools/36.0.0"; A=app/android/app/build/outputs; ls -l $A/apk/probe/*.apk $A/bundle/release/*.aab
+          "$B/aapt2" dump badging $A/apk/probe/app-probe.apk | tee ergebnis/apk.txt; "$B/apksigner" verify --verbose $A/apk/probe/app-probe.apk > ergebnis/unterschrift.txt; head -8 ergebnis/unterschrift.txt; ! unzip -l $A/apk/probe/app-probe.apk | grep '\.so$'
+          unzip -l $A/bundle/release/app-release.aab | grep -c 'base/assets/'; unzip -l $A/bundle/release/app-release.aab | grep '_framework/.*wasm' | sed -n 1,3p; "$B/zipalign" -c -P 16 4 $A/apk/probe/app-probe.apk && echo '16-KB-Seiten: in Ordnung'
+          grep -A3 -i 'warning\|error' ergebnis/lint-results-release.txt | sed -n 1,40p || true
       - name: Emulator vorbereiten
         id: emu
         run: |

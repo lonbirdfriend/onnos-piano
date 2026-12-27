@@ -35,7 +35,7 @@ namespace Klavier {
 class KontoEinstellungen { public string Adresse, Schluessel, Seite; public string Sprache = "de"; public bool Da { get { return !string.IsNullOrEmpty(Adresse) && !string.IsNullOrEmpty(Schluessel) && !string.IsNullOrEmpty(Seite); } } }
 
 // Wort: netz, abgelaufen, anmelden, abgebrochen, link_alt, anderes_konto, zu_gross, zu_viele, nochmal … dieselben wie in texte.js
-class KontoFehler : Exception { public readonly string Wort; public KontoFehler(string wort, Exception ursache = null) : base(wort, ursache) { Wort = wort; } }
+class KontoFehler : Exception { public readonly string Wort; public bool Ausweis; /* der Server lehnt den Ausweis ausdrücklich ab */ public KontoFehler(string wort, Exception ursache = null) : base(wort, ursache) { Wort = wort; } }
 
 static class Json {
     static JavaScriptSerializer S() { return new JavaScriptSerializer { MaxJsonLength = 16 * 1024 * 1024, RecursionLimit = 40 }; }
@@ -116,7 +116,7 @@ class Konto {
             using (var m = new Mutex(false, "Local\\OnnosKlavierKonto")) { bool mein = false; try { try { mein = m.WaitOne(15000); } catch (AbandonedMutexException) { mein = true; }
                 var da = Hol(); if (da != null && da.Wer == a.Wer && da.Zugang != a.Zugang && da.Bis - Jetzt() > 60) return a = da;
                 try { var x = Neu(Sende("/auth/v1/token?grant_type=refresh_token", new Dictionary<string, object> { { "refresh_token", (da != null && da.Wer == a.Wer ? da : a).Erneuerung } }, null)); Leg(x); return x; }
-                catch (KontoFehler f) { if (f.Wort == "netz" || f.Wort == "zu_viele") throw; Leg(null); throw new KontoFehler("abgelaufen", f); } } finally { if (mein) m.ReleaseMutex(); } } } }
+                catch (KontoFehler f) { if (f.Wort == "zu_viele") throw; if (!f.Ausweis) throw new KontoFehler("netz", f); /* Sperrseite, Hotelnetz oder ein angehaltenes Projekt: angemeldet bleiben */ Leg(null); throw new KontoFehler("abgelaufen", f); } } finally { if (mein) m.ReleaseMutex(); } } } }
     // Eine der Funktionen aus netz/supabase/migrationen. Nie auf dem Faden der Oberfläche
     public object Ruf(string name, Dictionary<string, object> angaben) {
 #if PROBE
@@ -135,7 +135,7 @@ class Konto {
         var ziel = new Uri(e.Adresse.TrimEnd('/') + pfad); if (ziel.Scheme != "https" && !ziel.IsLoopback) throw new KontoFehler("stoerung"); int art; string t; Netz.Hole(ziel, Json.Schreib(inhalt), new Dictionary<string, string> { { "apikey", e.Schluessel }, { "Authorization", zugang == null ? null : "Bearer " + zugang } }, 20000, out art, out t);
         object j = null; if (t != "") try { j = Json.Lies(t); } catch (KontoFehler) { if (art < 300) throw new KontoFehler("netz"); } if (art >= 200 && art < 300) return j; if (art >= 500 || art == 408 || art < 200 || art < 400) throw new KontoFehler("netz");
         string wort = Json.Text(j, "message"), er = Json.Text(j, "error_code"); if (Json.Text(j, "code") == "P0001" && wort != null && Regex.IsMatch(wort, "^[a-z_]{3,40}$")) throw new KontoFehler(wort); if (art == 429) throw new KontoFehler("zu_viele");
-        if (pfad.StartsWith("/rest/") && Json.Text(j, "code") == "PGRST202") throw new KontoFehler("fehlt"); /* diese Funktion kennt der Server noch nicht */ if (pfad.StartsWith("/rest/")) throw new KontoFehler(art == 401 || art == 403 ? "anmelden" : "stoerung"); throw new KontoFehler(er == "flow_state_not_found" || er == "flow_state_expired" ? "link_alt" : er == "user_banned" ? "gesperrt" : "anmelden_ging_nicht"); }
+        if (pfad.StartsWith("/rest/") && Json.Text(j, "code") == "PGRST202") throw new KontoFehler("fehlt"); /* diese Funktion kennt der Server noch nicht */ if (pfad.StartsWith("/rest/")) throw new KontoFehler(art == 401 || art == 403 ? "anmelden" : "stoerung"); throw new KontoFehler(er == "flow_state_not_found" || er == "flow_state_expired" ? "link_alt" : er == "user_banned" ? "gesperrt" : "anmelden_ging_nicht") { Ausweis = er != null && Regex.IsMatch(er, "^(refresh_token_not_found|refresh_token_already_used|session_not_found|session_expired|user_not_found|user_banned)$") }; }
 }
 
 // Eine JSON-Anfrage mit dem, was Windows mitbringt. Wirft „netz“, wenn niemand antwortet; eine Antwort mit Fehlernummer ist keine Ausnahme
@@ -192,9 +192,9 @@ static class Zusammen {
         int einer = basis != null ? 0 : Spaeter(a, c) ? 1 : Spaeter(c, a) ? 2 : 0; var gruppen = new Dictionary<string, List<string>>();
         bool geldDort = basis == null && summe.Any(c.ContainsKey); // ein vorhandenes Konto behält seine Kluntjes, nur ein neues übernimmt die von hier
         foreach (var k in b.Keys.Concat(c.Keys).Concat(a.Keys).Distinct()) {
-            if (geldDort && summe.Contains(k)) { if (c.ContainsKey(k)) r.Stand[k] = c[k]; continue; }
+            if (geldDort && summe.Contains(k)) { if (c.ContainsKey(k)) r.Stand[k] = c[k]; continue; } bool mehr = Faengt(k, fortschritt); // Fortschritt wird nie weniger, nur „von vorn“
             int vb = W(b, k, 0), va = W(a, k, vb), vc = W(c, k, vb); bool s = summe.Contains(k) || Faengt(k, "zeit:"); if (!s && !hoch.Contains(k) && !Faengt(k, hochs)) { var n = Gruppe(k); List<string> l; if (!gruppen.TryGetValue(n, out l)) gruppen[n] = l = new List<string>(); l.Add(k); continue; }
-            long v = s ? Math.Max(0, einer == 1 ? va : einer == 2 ? vc : (long)va + vc - vb) : basis != null && va == vb ? vc : basis != null && vc == vb ? va : Math.Max(va, vc); r.Stand[k] = (int)Math.Min(int.MaxValue, v); }
+            long v = s ? Math.Max(0, einer == 1 ? va : einer == 2 ? vc : (long)va + vc - vb) : !mehr && basis != null && va == vb ? vc : !mehr && basis != null && vc == vb ? va : Math.Max(va, vc); r.Stand[k] = (int)Math.Min(int.MaxValue, v); }
         foreach (var l in gruppen.Values) { bool ha = l.Any(k => W(a, k, W(b, k, 0)) != W(b, k, 0)), hc = l.Any(k => W(c, k, W(b, k, 0)) != W(b, k, 0)), nimmA = ha && hc || basis == null ? l.All(k => !a.ContainsKey(k)) ? false : l.All(k => !c.ContainsKey(k)) || neuer : ha; foreach (var k in l) r.Stand[k] = W(nimmA ? a : c, k, W(b, k, 0)); }
         var p = Standpaket.GleichesProfil(hier, dort) || Standpaket.GleichesProfil(dort, basis) || dort.Name == null ? hier : Standpaket.GleichesProfil(hier, basis) || hier.Name == null ? dort : neuer ? hier : dort; r.Name = p.Name; r.Farbe = p.Farbe; r.Hut = p.Hut;
 
@@ -245,7 +245,7 @@ class Cloudstand {
             for (int n = 0; n < 5; n++) {
                 int nr = (int)Json.Zahl(dort, "fassung"); var t = Json.Text(dort, "inhalt"); if (t == null) { m.Fassung = 0; m.Basis = null; }
                 else if (nr != m.Fassung) { var da = Standpaket.Lies(Json.Lies(t)); var basis = m.Offen != null && da.Kette.Contains(m.OffenMarke) ? m.Offen : m.Basis; var m2 = new Merker { Wer = m.Wer, Fassung = nr, Nr = m.Nr + 1, Basis = da }; m.Plan = m2; Leg(fach, m);
-                    aendere(p => { var jetzt = Ohne(p); var neu = Leer(jetzt) ? da : Zusammen.Fuehre(basis, jetzt, da); hier = neu; var r = Mit(neu, p); r.Stand[Marke] = m2.Nr; return r; }); m = m2; Leg(fach, m); }
+                    bool erstes = basis == null && m.Fassung == 0; aendere(p => { var jetzt = Ohne(p); if (erstes && !Leer(jetzt) && jetzt.Epoche < da.Epoche) jetzt.Epoche = da.Epoche; /* zum ersten Mal beieinander: „von vorn“ anderswo betrifft nicht, was hier unabhängig davon gespielt wurde */ var neu = Leer(jetzt) ? da : Zusammen.Fuehre(basis, jetzt, da); hier = neu; var r = Mit(neu, p); r.Stand[Marke] = m2.Nr; return r; }); m = m2; Leg(fach, m); }
                 else { var b = m.Basis; aendere(p => { var jetzt = Ohne(p); hier = b == null ? jetzt : Zusammen.Fuehre(b, jetzt, b); return Standpaket.Gleich(hier, jetzt) ? null : Mit(hier, p); }); } // fehlende Einträge sind kein Löschen, sie kommen zurück
                 var paket = Passend(hier); if (m.Basis != null && Standpaket.Gleich(paket, m.Basis)) return; paket.Geaendert = (long)(DateTime.UtcNow - new DateTime(1970, 1, 1)).TotalMilliseconds; var marke = Konto.Zufall(9); paket.Kette = Standpaket.Letzte((m.Basis == null ? paket.Kette : m.Basis.Kette).Concat(new[] { marke })); m.Offen = paket; m.OffenMarke = marke; Leg(fach, m);
                 var r2 = konto.Ruf("stand_speichern", new Dictionary<string, object> { { "p_fach", fach }, { "p_erwartet", m.Fassung }, { "p_inhalt", paket.Text() } });

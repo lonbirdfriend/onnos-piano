@@ -32,6 +32,7 @@ Die Seite braucht https oder localhost, sonst gibt es weder AudioWorklet noch Mi
 | `string klang_letzte_stoerung()` | |
 | `int klang_laeuft()` | 0, solange der Browser noch auf die erste Berührung wartet. Der Motor weckt sich bei jedem Klick und Tastendruck selbst |
 | `int klang_aufwecken()` | aus einem Klick heraus, etwa beim Vollbild. **Eine MIDI-Taste zählt für Browser nicht als Berührung**, es braucht vorher einen Klick auf der Seite |
+| `void klang_sitzung(art)` | sagt iOS, wofür der Ton da ist: `playback` für Musik (sonst schaltet der Stummschalter am iPhone sie ab), `play-and-record`, solange das Mikrofon läuft. Nachgestellt in `pruefung/iphone.mjs` |
 | `double klang_uhr()` | Sekunden der Audio-Uhr |
 | `klang_plan(double t)` | ab jetzt gelten alle Aufrufe an den Live-Motor zum Zeitpunkt `t` (Sekunden auf `klang_uhr`), auf das Sample genau. −1 = sofort. Für den Taktgeber: jeden Schritt etwa 50–100 ms voraus schreiben, danach wieder −1. Instrumentwechsel ebenso. Auf jedem Kanal bleibt die Reihenfolge der Aufrufe erhalten: Ein sofortiges Aus wartet auf das An, das dort schon geplant ist |
 | `double klang_in(double dann)` | der Zeitpunkt in `dann` Sekunden für `klang_plan`. Nicht `klang_uhr() + dann` nehmen, die Uhr springt in Schritten von 3 bis 40 ms |

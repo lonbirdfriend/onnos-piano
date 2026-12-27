@@ -14,7 +14,7 @@ BLEIBT = {'.git', 'arbeit', 'ausgabe', 'fertig', 'klaenge', 'medien', 'werbung',
 # Erzeugtes, Prüfreste, Privates. Muster auf den Pfad mit /
 WEG = re.compile(r'''(^|/)(bin|obj|node_modules|__pycache__|ausgabe|ergebnis|\.vercel|\.git|\.claude|\.geheim)/
     |(^|/)(einstellungen\.json|\.env[^/]*|dateien\.txt|Thumbs\.db|desktop\.ini|\.DS_Store)$
-    |^netz/klang/daten/|^app/web/|(^|/)(\.gradle|build|DerivedData|xcuserdata)/|(^|/)local\.properties$|\.(jks|keystore|p12|p8|mobileprovision|apk|aab|ipa)$|^klaenge-klein/(\.gitignore|studio/\.gitignore)$|^inhalt/Lieder/Eigene\ Songs/|^inhalt/Eigene\ |^inhalt/daten/(name|sprache|eigene-[^/]*)\.txt$
+    |^netz/klang/daten/|^app/web/|^inhalt/daten/studio/klaenge/|(^|/)(\.gradle|build|DerivedData|xcuserdata)/|(^|/)local\.properties$|\.(jks|keystore|p12|p8|mobileprovision|apk|aab|ipa)$|^klaenge-klein/(\.gitignore|studio/\.gitignore)$|^inhalt/Lieder/Eigene\ Songs/|^inhalt/Eigene\ |^inhalt/daten/(name|sprache|eigene-[^/]*)\.txt$
     |^werkzeug/zusammen\.py$|(^|/)geheim[^/]*$|\.(sf2|log|tmp|bak|neu|alt|orig|rej|pyc|user|suo|pfx|key|pem|snk)$''', re.I | re.X)
 TEXT = {'.cs', '.txt', '.md', '.py', '.ps1', '.sh', '.js', '.mjs', '.cjs', '.html', '.css', '.json', '.yml', '.yaml', '.xml', '.svg', '.sql', '.iss', '.csproj', '.props', '.webmanifest', '.song', '.loop', '.toml', ''}
 GRENZE = 95 * 1024 * 1024 # GitHub nimmt höchstens 100 MB je Datei

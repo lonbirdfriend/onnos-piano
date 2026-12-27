@@ -24,7 +24,7 @@ declare s text := 'melde_' || replace(gen_random_uuid()::text || gen_random_uuid
 begin insert into klavier.melde_schluessel (abdruck) values (sha256(convert_to(s, 'UTF8'))) on conflict (eins) do update set abdruck = excluded.abdruck; return s; end $$;
 create function klavier.melde_pruefe(s text) returns void language plpgsql security definer set search_path = '' as $$
 begin if not exists (select 1 from klavier.melde_schluessel where abdruck = sha256(convert_to(coalesce(s, ''), 'UTF8'))) then raise exception 'melde_schluessel'; end if; end $$;
--- Läuft bei jedem Aufruf mit. Kommt lange keiner, räumt wahlweise/aufraeumen.sql täglich auf
+-- Läuft bei jedem Aufruf mit. Kommt lange keiner, räumt klavier.nachts() aus 0009 täglich auf
 create function klavier.probleme_raeumen() returns void language sql security definer set search_path = '' as $$
   update klavier.problem set bild = null where bild is not null and wann < now() - interval '30 days';
   update klavier.problem set netz = null where netz is not null and tag < current_date;
