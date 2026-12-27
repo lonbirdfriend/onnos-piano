@@ -35,6 +35,8 @@ async function teil(name, f) { try { if (!inApp()) { sh(`am start -n ${PAKET}/.H
 // Lauteste Stelle, während eine Taste gehalten wird. adb sperrt node, darum hört die Seite schon vorher zu
 const klang = async () => { let m = 0; for (let i = 0; i < 3 && m <= 0.001; i++) { const h = js('__pegel(3500)'); await warte(200); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); m = await h; } return m; };
 // Als hätte Android den Speicher gebraucht. „am kill“ rührt den Prozess nicht an, weil das erfundene Keyboard darin läuft
+// Schaut fünfmal je Sekunde, ob auf der Leinwand etwas zu sehen ist. Wird sie neu bemessen, ist sie leer, bis das Programm wieder malt. Antwort: Millisekunden dunkel, längstes Stück, am Ende hell?
+const SCHAUER = `window.__schau = ms => new Promise(fertig => { const k = document.createElement('canvas'); k.width = k.height = 24; const x = k.getContext('2d', { willReadFrequently: true }), t0 = performance.now(); let zuletzt = t0, dunkel = 0, stueck = 0, laengstes = 0, groessen = 0, alt = ''; (function schau() { const c = document.getElementById('c'), g = c.width + 'x' + c.height; if (g !== alt) { alt = g; groessen++; } x.fillRect(0, 0, 24, 24); x.drawImage(c, 0, 0, 24, 24); const d = x.getImageData(0, 0, 24, 24).data; let hell = 0; for (let i = 0; i < d.length; i += 4) if (d[i] + d[i + 1] + d[i + 2] > 60) hell++; const jetzt = performance.now(), da = hell > 60; if (!da) { dunkel += jetzt - zuletzt; stueck += jetzt - zuletzt; laengstes = Math.max(laengstes, stueck); } else stueck = 0; zuletzt = jetzt; if (jetzt - t0 > ms) fertig({ dunkel: Math.round(dunkel), laengstes: Math.round(laengstes), groessen: groessen - 1, hell: da }); else setTimeout(schau, 200); })(); }); 0`;
 const beende = async () => { const alt = sh('pidof ' + PAKET); sh('kill -9 ' + alt); await warte(1500); return !!alt && sh('pidof ' + PAKET) !== alt; };
 async function neu() {
   sh(`pm enable ${PAKET}/.ProbeKeyboard`); const t0 = Date.now(); console.log(sh(`am start -W -n ${PAKET}/.Haupt`).replace(/\s*\n\s*/g, ' | ')); await warte(350); bild('01-start'); await verbinde();
@@ -49,6 +51,13 @@ async function neu() {
   console.log('        ' + JSON.stringify(u)); ok('Herkunft stimmt', u.ort.startsWith(H + '/spielen/')); ok('Sicherer Kontext, AudioWorklet, Mikrofon möglich', u.sicher && u.worklet === 'function' && u.mikro); ok('WASM mit richtigem Typ und Länge', u.wasm[0] === 200 && u.wasm[1] === 'application/wasm' && u.wasm[2] === u.wasm[3]); ok('inhalt.gz bleibt gepackt', u.gz[1] === 0x1F && u.gz[2] === 0x8B && u.gz[3]);
   ok('Teilstücke (Range)', u.teil[0] === 206 && u.teil[1] === 1000 && u.teil[2] && u.ende[1] === 500 && u.ende[2]); ok('Fremde Adressen sind zu, Fehlendes ist 404', u.fremd === 'zu' && u.fehlt[0] === 404); ok('Sicherheitsregeln (CSP)', /script-src 'self' 'wasm-unsafe-eval'/.test(u.csp || '')); ok('Quer auf dem Telefon', u.bild[0] > u.bild[1]);
   await js('window.__marke = 1; 0');
+
+  // Wo bleibt die Zeit beim Start? Einmal neu laden mit Profil, danach (ganz am Ende) kalte Starts
+  await teil('Startprofil', async () => {
+  await ruf('Profiler.enable'); await ruf('Profiler.setSamplingInterval', { interval: 2000 }); await ruf('Profiler.start'); const t0 = Date.now(); await ruf('Page.reload'); await warte(500); await da(120000); const ms = Date.now() - t0, { profile: pr } = await ruf('Profiler.stop'); await ruf('Profiler.disable');
+  const kn = new Map(pr.nodes.map(n => [n.id, n])), summe = {}, je = {}; pr.samples.forEach((id, i) => { const f = kn.get(id).callFrame, w = (f.url ? f.url.replace(/^.*\/([^/]+)$/, '$1').replace(/\?.*/, '') : f.functionName) || '?', dt = pr.timeDeltas[i] / 1000; summe[w] = (summe[w] || 0) + dt; const n = w + ' ' + (f.functionName || '-') + ':' + f.lineNumber; je[n] = (je[n] || 0) + dt; });
+  const oben = (o, n) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, v]) => k + ' ' + Math.round(v)).join(' | '); console.log(`        Neu laden ${ms} ms, Hauptfaden nach Datei (ms): ${oben(summe, 14)}`); console.log('        nach Funktion: ' + oben(je, 16)); await warte(1500);
+  });
 
   // Navigation nach draußen
   await teil('Navigation', async () => {
@@ -111,7 +120,11 @@ async function neu() {
   const rand = () => js(`(() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)'; document.body.append(d); const s = getComputedStyle(d), a = [parseFloat(s.paddingLeft), parseFloat(s.paddingRight), innerWidth]; d.remove(); const b = document.getElementById('c').getBoundingClientRect(); return { links: a[0], rechts: a[1], bild: [b.left, a[2] - b.right] }; })()`);
   r = await rand(); ok('Die Kerbe verdeckt nichts', (r.links > 0 || r.rechts > 0) && r.bild[0] >= r.links - 1 && r.bild[1] >= r.rechts - 1, r);
   // Tablet: kleinste Breite 800 dp
-  sh('wm size 1600x2560'); sh('wm density 320'); await warte(3000); sh('settings put system user_rotation 0'); await warte(2500); let t = await js('[innerWidth, innerHeight, window.__marke]'); bild('12-tablet-hoch'); ok('Tablet hochkant erlaubt, lädt nicht neu', t[1] > t[0] && t[2] === 1, t); sh('settings put system user_rotation 1'); await warte(2500); t = await js('[innerWidth, innerHeight, window.__marke]'); bild('13-tablet-quer'); ok('Tablet quer', t[0] > t[1] && t[2] === 1, t);
+  await js(SCHAUER); adb('logcat', '-c'); const dreh = async (tu, ms = 9000) => { const v = js(`__schau(${ms})`); await warte(300); tu(); return await v; }; let d, t;
+  d = await dreh(() => { sh('wm size 1600x2560'); sh('wm density 320'); sh('settings put system user_rotation 0'); }); t = await js('[innerWidth, innerHeight, window.__marke]'); bild('12-tablet-hoch'); ok('Tablet hochkant erlaubt, lädt nicht neu', t[1] > t[0] && t[2] === 1, t); ok('Tablet hochkant: gemalt', d.hell, d);
+  d = await dreh(() => sh('settings put system user_rotation 1')); t = await js('[innerWidth, innerHeight, window.__marke]'); bild('13-tablet-quer'); ok('Tablet quer', t[0] > t[1] && t[2] === 1, t); ok('Tablet quer: gemalt', d.hell, d); console.log('        Breite beim Drehen: ' + (adb('logcat', '-d', '-s', 'Onno:I').match(/Breite .*/g) || ['nie falsch gesehen']).join(', '));
+  // Gegenprobe: dieselbe Drehung, dazu sechsmal je 100 ms ein Pixel schmaler, wie es die Hülle in Lauf 11 tat
+  d = await dreh(() => { sh('settings put system user_rotation 0'); sh(`am start -n ${PAKET}/.Haupt --ei ruettel 6`); }); bild('13b-geruettelt'); console.log('        Gegenprobe mit sechs Eingriffen: ' + JSON.stringify(d)); d = await dreh(() => sh('settings put system user_rotation 1')); console.log('        noch einmal ohne: ' + JSON.stringify(d));
   sh('wm size reset'); sh('wm density reset'); sh('settings put system user_rotation 0'); await warte(3000); sh('cmd uimode night yes'); sh('settings put system font_scale 1.3'); await warte(2000); ok('Dunkel, große Schrift: lädt nicht neu', await js('__marke') === 1); sh('settings put system font_scale 1.0');
   });
 
@@ -148,6 +161,19 @@ async function neu() {
   // Absturz der Seite
   await teil('Absturz', async () => {
   await js('window.__marke = 2; 0'); ruf('Page.crash').catch(() => 0); await warte(4000); await verbinde(); ok('Seite abgestürzt, App lädt sie neu', !!await da(120000) && inApp()); await warte(1000); bild('17-nach-absturz');
+  });
+  await teil('Startzeit', async () => {
+  for (const art of ['kalt 1', 'kalt 2', 'kalt 3']) { sh('am force-stop ' + PAKET); await warte(4000); adb('logcat', '-c'); const t0 = Date.now(); sh(`am start -n ${PAKET}/.Haupt`); if (art === 'kalt 3') for (let i = 0; i < 6; i++) { bild('22-start-' + i); await warte(150); } await verbinde(); await da(120000); await warte(1500);
+    const z = adb('logcat', '-d', '-s', 'Onno:I').match(/Zeit .*/g) || [], n = await js(`(() => { const r = performance.getEntriesByType('resource'), f = x => [x.name.split('/').pop().split('?')[0].slice(0, 40), Math.round(x.startTime), Math.round(x.responseEnd), Math.round((x.decodedBodySize || 0) / 1024)], p = performance.getEntriesByType('paint').map(x => [x.name, Math.round(x.startTime)]); return { anzahl: r.length, laengste: r.map(f).sort((a, b) => (b[2] - b[1]) - (a[2] - a[1])).slice(0, 9), letzte: r.map(f).sort((a, b) => a[1] - b[1]).slice(-6), bild: p }; })()`);
+    console.log(`        ${art} (ms seit Prozessstart): ${z.map(x => x.slice(5)).join(', ')}`); console.log('        ' + JSON.stringify(n)); }
+  ok('Startzeit gemessen', true);
+  });
+
+  // Konto und Board aus der öffentlichen Seite. Angemeldet wird niemand
+  await teil('Konto', async () => {
+  ok('Konto ist dabei', await js('!!window.konto && !!konto.da')); await js(`konto.zeigeAnmeldung(); 0`); await warte(2500); bild('23-anmelden'); const wege = await js(`[...document.querySelectorAll('dialog[open] button')].map(x => x.textContent.trim()).filter(Boolean)`); ok('Anmelden bietet Google an', wege.some(x => /google/i.test(x)), wege);
+  await js(`[...document.querySelectorAll('dialog[open] button')].find(x => /google/i.test(x.textContent))?.click(); 0`); const wo = await bis(() => !inApp() && vorn(), 20000); await warte(9000); bild('24-google'); ok('Google öffnet sich im Browser', !!wo, wo); for (let i = 0; i < 6 && !inApp(); i++) { sh('input keyevent 4'); await warte(900); } await warte(1500); ok('Abgebrochen, App lebt', inApp() && !!await da(60000)); bild('25-abgebrochen');
+  await js(`document.querySelectorAll('dialog[open]').forEach(x => x.close()); (() => { const d = document.getElementById('tafel'); d.showModal(); konto.zeigeBoard(document.getElementById('ort'), { verlauf: false }); })(); 0`); await warte(6000); bild('26-board'); const txt = await js(`document.getElementById('ort').innerText.slice(0, 300)`); ok('Board öffnet sich', txt.length > 20, txt.replace(/\s+/g, ' ')); await js(`document.getElementById('tafel').close(); 0`);
   });
   sh('cmd uimode night no'); const fehler = klagen.filter(x => !/example\.com|Failed to load resource/.test(x)); for (const x of fehler.slice(0, 12)) console.log('        ' + String(x).slice(0, 400)); ok('Keine Ausnahme in der Seite', !fehler.length, fehler.length);
   const lc = adb('logcat', '-d', '-s', 'AndroidRuntime:E'); ok('Kein Absturz der App', !lc.includes(PAKET), lc.slice(-600)); console.log('        ' + sh('dumpsys meminfo ' + PAKET).split('\n').filter(x => /TOTAL PSS|TOTAL:/.test(x)).join(' ').trim() + ', Seite: ' + (sh('dumpsys meminfo | grep -i sandboxed_process | head -1')).trim()); }

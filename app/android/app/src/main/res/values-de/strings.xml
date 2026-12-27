@@ -9,4 +9,5 @@
     <string name="bluetooth_aus">Schalte zuerst Bluetooth ein.</string>
     <string name="bluetooth_nein">Das Keyboard hat sich nicht verbunden. Schalte es einmal aus und an und stell es nah heran.</string>
     <string name="bluetooth_da">%1$s ist verbunden.</string>
+    <string name="laedt">Lädt</string>
 </resources>

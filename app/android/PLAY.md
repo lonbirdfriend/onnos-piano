@@ -148,7 +148,7 @@ Keine davon braucht bei Play ein eigenes Formular. Eine Bluetooth-Suche ohne Sta
 
 * Kennung und Fassung stehen in `app/werte.json`. Für jeden Upload muss `nummer` größer sein als beim letzten Mal. Die Kennung lässt sich nach dem ersten Upload nie mehr ändern.
 * Der Ablauf „App Android“ auf GitHub baut das AAB. Ohne Schlüssel ist es nicht unterschrieben, Play nimmt es dann nicht an.
-* Konto und Board sind nur dabei, wenn bei GitHub unter Settings, Secrets and variables, Actions, Variables dieselben drei öffentlichen Angaben stehen wie bei Vercel: `KONTO_ADRESSE`, `KONTO_SCHLUESSEL` (der mit `sb_publishable_`), `KONTO_WEGE`. Ohne sie passen die Antworten oben zu Konto und Board nicht.
+* Die Kontoangaben holt der Bau von der öffentlichen Seite (`KONTO_VON` im Ablauf). Zieht sie um, muss die Adresse dort und in `app/werte.json` geändert werden.
 * Der Hochladeschlüssel wird einmal auf dem eigenen Rechner erzeugt und gut aufgehoben, nie ins Projekt gelegt:
   `keytool -genkeypair -keystore onno-hochladen.jks -alias onno -keyalg RSA -keysize 4096 -validity 10000`
 * Bei GitHub kommen vier Secrets dazu: `ANDROID_SCHLUESSEL` (die Datei als Base64), `ANDROID_SCHLUESSEL_PASSWORT`, `ANDROID_SCHLUESSEL_NAME` (hier `onno`) und, falls anders als das erste, `ANDROID_SCHLUESSEL_NAME_PASSWORT`.

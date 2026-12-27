@@ -48,6 +48,7 @@ import android.webkit.WebViewClient;
 import android.widget.Button;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.window.OnBackInvokedDispatcher;
 import java.util.ArrayList;
@@ -64,10 +65,10 @@ public final class Haupt extends Activity {
     private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72;
     private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher;
     private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt; private String rueckkehr;
-    private int tastatur; private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
+    private int tastatur; private ProgressBar balken; private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
 
     @Override protected void onCreate(Bundle alt) {
-        super.onCreate(alt); rahmen = new FrameLayout(this); setContentView(rahmen); rahmen.setOnApplyWindowInsetsListener(this::raender); vollbild(); ausrichtung(getResources().getConfiguration());
+        super.onCreate(alt); zeit("Fenster"); rahmen = new FrameLayout(this); setContentView(rahmen); rahmen.setOnApplyWindowInsetsListener(this::raender); vollbild(); ausrichtung(getResources().getConfiguration());
         setVolumeControlStream(AudioManager.STREAM_MUSIC); ton = getSystemService(AudioManager.class);
         fokus = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN).setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build())
             .setOnAudioFocusChangeListener(w -> { if (w == AudioManager.AUDIOFOCUS_GAIN) { tonDa = true; pruefeRuhe(); } else if (w == AudioManager.AUDIOFOCUS_LOSS || w == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) { tonDa = false; pruefeRuhe(); } }, h).build();
@@ -78,10 +79,12 @@ public final class Haupt extends Activity {
             @Override public boolean sichtbar() { return sichtbar; } });
         if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::zurueck);
         int f = webviewFassung(); if (f < MINDESTENS) { hinweis(getString(R.string.alt), getString(R.string.alt_tu), this::holeWebView); return; }
-        if (alt == null && istRueckkehr(getIntent())) rueckkehr = String.valueOf(getIntent().getData()); baue(); // aus der Anmelde-Mail, oder Android hatte die App hinter dem Browser beendet
+        if (alt == null && istRueckkehr(getIntent())) rueckkehr = String.valueOf(getIntent().getData()); baue(); zeit("WebView da"); // aus der Anmelde-Mail, oder Android hatte die App hinter dem Browser beendet
     }
 
     // ---------- Webseite ----------
+    /** Nur in der Probefassung: wie lange die App schon läuft */
+    private static void zeit(String was) { if (BuildConfig.PROBE) Log.i("Onno", "Zeit " + was + " " + (SystemClock.elapsedRealtime() - android.os.Process.getStartElapsedRealtime())); }
     private int webviewFassung() {
         try { if (WebView.getCurrentWebViewPackage() == null) return 0; Matcher m = Pattern.compile("Chrome/(\\d+)").matcher(WebSettings.getDefaultUserAgent(this)); return m.find() ? Integer.parseInt(m.group(1)) : 0; } catch (RuntimeException e) { Log.w("Onno", "WebView", e); return 0; }
     }
@@ -100,16 +103,21 @@ public final class Haupt extends Activity {
         ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() { @Override public WebResourceResponse shouldInterceptRequest(WebResourceRequest r) { return Auslieferung.nichts(404, "Not Found"); } });
         web.setBackgroundColor(Color.TRANSPARENT); web.setAlpha(0); web.setOverScrollMode(View.OVER_SCROLL_NEVER); web.setVerticalScrollBarEnabled(false); web.setHorizontalScrollBarEnabled(false); web.setFocusableInTouchMode(true);
         web.setWebViewClient(new Seite()); web.setWebChromeClient(new Drumherum()); web.addJavascriptInterface(new Bruecke(), "OnnoNativ");
-        rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); web.requestFocus(); eigeneSeite = true; web.loadUrl(Auslieferung.HERKUNFT + "/spielen/index.html");
+        legeBalken(); rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); web.requestFocus(); eigeneSeite = true; web.loadUrl(Auslieferung.HERKUNFT + "/spielen/index.html");
+    }
+    /** Ein Balken unter der Kachel des Startbilds, damit man sieht, dass es vorangeht. Er liegt unter der Seite und verschwindet mit dem Startbild */
+    private void legeBalken() {
+        float d = getResources().getDisplayMetrics().density; balken = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal); balken.setMax(100); balken.setProgressTintList(getColorStateList(R.color.abendrot)); balken.setProgressBackgroundTintList(getColorStateList(R.color.hell).withAlpha(48)); balken.setContentDescription(getString(R.string.laedt));
+        FrameLayout.LayoutParams p = new FrameLayout.LayoutParams((int) (160 * d), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER); p.topMargin = (int) (96 * d); rahmen.addView(balken, p); balken.setProgress(8);
     }
     /** Startbild weg. Die Seite hat danach ihr eigenes Ladebild mit Fortschritt */
-    private void zeige(WebView w) { if (w == web && w.getAlpha() == 0) w.animate().alpha(1).setDuration(200).withEndAction(() -> { if (w == web) getWindow().setBackgroundDrawableResource(R.color.nacht); }); }
+    private void zeige(WebView w) { if (w == web && w.getAlpha() == 0) zeit("Startbild geht"); if (w == web && w.getAlpha() == 0) w.animate().alpha(1).setDuration(200).withEndAction(() -> { if (w == web) getWindow().setBackgroundDrawableResource(R.color.nacht); if (balken != null) { rahmen.removeView(balken); balken = null; } }); }
 
     private final class Seite extends WebViewClient {
         @Override public WebResourceResponse shouldInterceptRequest(WebView w, WebResourceRequest r) { return lager.antworte(r); }
         @Override public boolean shouldOverrideUrlLoading(WebView w, WebResourceRequest r) { if (Auslieferung.eigen(r.getUrl())) return false; if (r.isForMainFrame() && r.hasGesture()) oeffne(r.getUrl().toString()); return true; }
-        @Override public void onPageStarted(WebView w, String u, android.graphics.Bitmap b) { eigeneSeite = Auslieferung.eigen(u); fertig = false; midi.neueSeite(); }
-        @Override public void onPageCommitVisible(WebView w, String u) { w.postVisualStateCallback(1, new WebView.VisualStateCallback() { @Override public void onComplete(long n) { h.postDelayed(() -> zeige(w), 60); } }); h.postDelayed(() -> zeige(w), 1500); }
+        @Override public void onPageStarted(WebView w, String u, android.graphics.Bitmap b) { eigeneSeite = Auslieferung.eigen(u); fertig = false; midi.neueSeite(); zeit("Seite beginnt"); }
+        @Override public void onPageCommitVisible(WebView w, String u) { zeit("Seite da"); w.postVisualStateCallback(1, new WebView.VisualStateCallback() { @Override public void onComplete(long n) { h.postDelayed(() -> zeige(w), 60); } }); h.postDelayed(() -> zeige(w), 1500); }
         @Override public boolean onRenderProcessGone(WebView w, RenderProcessGoneDetail d) {
             Log.e("Onno", "Seite beendet, abgestürzt: " + d.didCrash()); if (w != web) { w.destroy(); return true; }
             rahmen.removeView(w); w.destroy(); web = null; fertig = eigeneSeite = false; anmeldung = suche = -1; if (dateien != null) { dateien = null; } mikro = null; getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
@@ -122,6 +130,7 @@ public final class Haupt extends Activity {
         @Override public void onPermissionRequest(PermissionRequest r) { h.post(() -> {
             boolean ton = false; for (String x : r.getResources()) ton |= x.equals(PermissionRequest.RESOURCE_AUDIO_CAPTURE); if (!ton || !eigeneSeite || !Auslieferung.eigen(r.getOrigin())) { r.deny(); return; }
             if (darf(Manifest.permission.RECORD_AUDIO)) { r.grant(new String[] { PermissionRequest.RESOURCE_AUDIO_CAPTURE }); return; } if (mikro != null) mikro.deny(); mikro = r; requestPermissions(new String[] { Manifest.permission.RECORD_AUDIO }, MIKRO); }); }
+        @Override public void onProgressChanged(WebView w, int p) { if (balken != null && w == web) balken.setProgress(Math.max(8, p), true); }
         @Override public void onPermissionRequestCanceled(PermissionRequest r) { if (mikro == r) mikro = null; }
         @Override public boolean onShowFileChooser(WebView w, ValueCallback<Uri[]> r, FileChooserParams p) { return waehle(r, p); }
         @Override public boolean onJsAlert(WebView w, String u, String t, JsResult r) { new AlertDialog.Builder(Haupt.this).setMessage(t).setPositiveButton(android.R.string.ok, null).setOnDismissListener(d -> { r.confirm(); vollbild(); }).show(); return true; }
@@ -136,13 +145,13 @@ public final class Haupt extends Activity {
         /** Läuft in einem eigenen Faden, die Aufrufe kommen der Reihe nach. Fremde Seiten lädt das Fenster nie, geprüft wird trotzdem */
         @JavascriptInterface public void postMessage(String text) {
             if (!eigeneSeite || text == null) return; int nr = -1;
-            try { JSONObject o = new JSONObject(text); nr = o.optInt("nr", -1); String was = o.getString("was"); if (was.equals("speichern")) { speicher.teil(nr, o); return; } int n = nr; h.post(() -> { try { tu(n, was, o); } catch (Exception e) { Log.w("Onno", was, e); antworte(n, false, JSONObject.quote(String.valueOf(e.getMessage()))); } }); }
+            try { JSONObject o = new JSONObject(text); nr = o.optInt("nr", -1); String was = o.getString("was"); if (was.equals("speichern")) { speicher.teil(nr, o); return; } int n = nr; if (was.equals("info")) zeit("Frage info"); Runnable tu = () -> { try { tu(n, was, o); } catch (Exception e) { Log.w("Onno", was, e); antworte(n, false, JSONObject.quote(String.valueOf(e.getMessage()))); } }; if (was.equals("info")) h.postAtFrontOfQueue(tu); else h.post(tu); } // auf info wartet die Seite beim Start
             catch (Exception e) { Log.w("Onno", "Brücke", e); int n = nr; h.post(() -> antworte(n, false, JSONObject.quote(String.valueOf(e.getMessage())))); }
         }
     }
     private void tu(int nr, String was, JSONObject o) throws Exception {
         switch (was) {
-            case "info": antworte(nr, true, new JSONObject().put("system", "android").put("fassung", BuildConfig.VERSION_NAME).put("geraet", Build.MANUFACTURER + " " + Build.MODEL).put("midi", midi.geht()).toString()); break;
+            case "info": zeit("Antwort info"); antworte(nr, true, new JSONObject().put("system", "android").put("fassung", BuildConfig.VERSION_NAME).put("geraet", Build.MANUFACTURER + " " + Build.MODEL).put("midi", midi.geht()).toString()); break;
             case "teilen": { String t = o.optString("titel"); Intent i = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_SUBJECT, t).putExtra(Intent.EXTRA_TEXT, o.getString("adresse")); antworte(nr, true, gut(starte(Intent.createChooser(i, t.isEmpty() ? null : t)))); break; }
             case "oeffne": antworte(nr, true, gut(oeffne(o.getString("adresse")))); break;
             case "anmelden": anmelden(nr, o.getString("adresse")); break;
@@ -150,7 +159,7 @@ public final class Haupt extends Activity {
             case "midi.auf": midi.auf(); antworte(nr, true, gut(midi.geht())); break;
             case "midi.sende": { String f = midi.sende(o.getString("port"), o.getJSONArray("daten")); antworte(nr, f == null, f == null ? gut(true) : JSONObject.quote(f)); break; }
             case "bluetooth": if (Build.VERSION.SDK_INT >= 31 && !darf(Manifest.permission.BLUETOOTH_CONNECT)) { suche = nr; requestPermissions(new String[] { Manifest.permission.BLUETOOTH_CONNECT }, FUNK); } else midi.suche(w -> antworte(nr, true, "{\"gut\":" + w + "}")); break;
-            case "fertig": fertig = true; if (web != null) zeige(web); ruheSagen(); antworte(nr, true, gut(true)); sagRueckkehr(); break;
+            case "fertig": fertig = true; zeit("fertig"); if (web != null) zeige(web); ruheSagen(); antworte(nr, true, gut(true)); sagRueckkehr(); break;
             case "beenden": antworte(nr, true, gut(true)); moveTaskToBack(true); break;
             default: antworte(nr, false, JSONObject.quote("unbekannt: " + was));
         }
@@ -179,7 +188,7 @@ public final class Haupt extends Activity {
     private static boolean istRueckkehr(Intent i) { Uri u = i == null || !Intent.ACTION_VIEW.equals(i.getAction()) || (i.getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0 ? null : i.getData(); return u != null && BuildConfig.SCHEMA.equals(u.getScheme()) && "konto".equals(u.getHost()) && "/zurueck".equals(u.getPath()); }
     private void sagRueckkehr() { if (rueckkehr != null && fertig) { ereignis("rueckkehr", JSONObject.quote(rueckkehr)); rueckkehr = null; } }
     @Override protected void onNewIntent(Intent i) {
-        super.onNewIntent(i); setIntent(i); if (!istRueckkehr(i)) return;
+        super.onNewIntent(i); if (BuildConfig.PROBE && i.hasExtra("ruettel") && web != null) { WebView w = web; for (int k = 0; k < i.getIntExtra("ruettel", 0); k++) { h.postDelayed(() -> breite(w, w.getWidth() - 1), 500L * k); h.postDelayed(() -> breite(w, ViewGroup.LayoutParams.MATCH_PARENT), 500L * k + 100); } return; } setIntent(i); if (!istRueckkehr(i)) return;
         if (anmeldung >= 0) { int n = anmeldung; anmeldung = -1; antworte(n, true, JSONObject.quote(String.valueOf(i.getData()))); }
         else { rueckkehr = String.valueOf(i.getData()); sagRueckkehr(); } // niemand wartet darauf. Die Seite nimmt sie nur mit dem Zustand an, den sie selbst vergeben hat
     }
@@ -216,7 +225,7 @@ public final class Haupt extends Activity {
     private void holeTon() { tonDa = ton.requestAudioFocus(fokus) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED; }
     private final Runnable schlaf = () -> { if (web != null) { web.onPause(); web.pauseTimers(); } };
     @Override protected void onStart() {
-        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter(); pruefeBreite(3);
+        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter(); pruefeBreite(3, 0, 0);
     }
     @Override protected void onResume() {
         super.onResume(); vollbild(); if (anmeldung >= 0) { if (imBrowser) { int n = anmeldung; anmeldung = -1; antworte(n, true, "null"); } } // wieder da, ohne dass eine Antwort kam: abgebrochen
@@ -233,12 +242,12 @@ public final class Haupt extends Activity {
     // ---------- Fenster ----------
     /** Telefone quer, alles Größere, wie man es hält */
     @SuppressLint("SourceLockedOrientationActivity") private void ausrichtung(Configuration c) { int o = c.smallestScreenWidthDp < 600 ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE : ActivityInfo.SCREEN_ORIENTATION_FULL_USER; if (getRequestedOrientation() != o) setRequestedOrientation(o); }
-    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); ausrichtung(c); vollbild(); pruefeBreite(6); }
-    /** Ändert sich nur die Pixeldichte (Anzeigegröße in den Einstellungen, Falttelefone), behält WebView die alte Seitenbreite und schneidet rechts und unten ab. Ein Pixel weniger und wieder zurück, dann rechnet es neu */
-    private void pruefeBreite(int noch) {
+    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); ausrichtung(c); vollbild(); pruefeBreite(6, 0, 0); }
+    /** Ändert sich nur die Pixeldichte (Anzeigegröße in den Einstellungen, Falttelefone), behält WebView die alte Seitenbreite und schneidet rechts und unten ab. Ein Pixel weniger und wieder zurück, dann rechnet es neu. Nur, wenn es zweimal gleich falsch ist: Mitten im Drehen passt es auch kurz nicht, und jeder Eingriff leert die Leinwand */
+    private void pruefeBreite(int noch, float zuletzt, int fenster) {
         h.postDelayed(() -> { WebView w = web; if (w == null || !sichtbar || !eigeneSeite) return; w.evaluateJavascript("innerWidth*devicePixelRatio", a -> { float b; try { b = Float.parseFloat(a); } catch (RuntimeException e) { return; }
-            if (w == web && w.getWidth() > 0 && Math.abs(b - w.getWidth()) > .02f * w.getWidth()) { if (BuildConfig.PROBE) Log.i("Onno", "Breite " + b + " statt " + w.getWidth()); breite(w, w.getWidth() - 1); h.postDelayed(() -> breite(w, ViewGroup.LayoutParams.MATCH_PARENT), 100); }
-            if (noch > 1) pruefeBreite(noch - 1); }); }, 500);
+            int f = w.getWidth(); boolean falsch = w == web && f > 0 && Math.abs(b - f) > .02f * f; if (falsch && BuildConfig.PROBE) Log.i("Onno", "Breite gesehen " + b + " bei " + f); if (falsch && Math.abs(b - zuletzt) < 1 && f == fenster) { if (BuildConfig.PROBE) Log.i("Onno", "Breite berichtigt " + b + " statt " + w.getWidth()); breite(w, w.getWidth() - 1); h.postDelayed(() -> breite(w, ViewGroup.LayoutParams.MATCH_PARENT), 100); falsch = false; }
+            if (noch > 1) pruefeBreite(noch - 1, falsch ? b : 0, f); }); }, 500);
     }
     private static void breite(WebView w, int b) { ViewGroup.LayoutParams p = w.getLayoutParams(); if (p == null) return; p.width = b; w.setLayoutParams(p); }
     @Override public void onWindowFocusChanged(boolean da) { super.onWindowFocusChanged(da); if (da) vollbild(); }
