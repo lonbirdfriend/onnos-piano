@@ -71,7 +71,7 @@ partial class Studio : IDisposable {
     public static int InHarmonie(Muster mu, LNote n, int akkord) { if (!mu.Folgt) return n.M; if (mu.Art != "melodie") return Stufe(n.M, stufen[akkord]); return n.D >= .5 && !Drin(n.M, akkord) && Drin(n.M - 1, akkord) ? n.M - 1 : n.M; } // eine Melodie bleibt, nur Reibungen einen Halbton über dem Akkord lösen sich
 
     // ---------- Das Lied ----------
-    public readonly List<Baustein> Bausteine = new List<Baustein>(); public readonly List<StudioSpur> Spuren = new List<StudioSpur>(); public readonly int[] Harmonie = new int[MaxTakte]; public string Name = ""; public int Version; int angefasst, gesichert; public int Aenderung { get { return angefasst; } } public bool Geaendert { get { return angefasst != gesichert; } set { if (value) angefasst++; else gesichert = angefasst; } } public void Gesichert(int bis) { gesichert = Math.Max(gesichert, bis); } // zählt mit, damit eine Änderung während des Sicherns nicht untergeht
+    public readonly List<Baustein> Bausteine = new List<Baustein>(); public readonly List<StudioSpur> Spuren = new List<StudioSpur>(); public readonly int[] Harmonie = new int[MaxTakte]; public string Name = "", Herkunft = ""; /* Kennung des geteilten Songs, auf dem dieser aufbaut */ public int Version; int angefasst, gesichert; public int Aenderung { get { return angefasst; } } public bool Geaendert { get { return angefasst != gesichert; } set { if (value) angefasst++; else gesichert = angefasst; } } public void Gesichert(int bis) { gesichert = Math.Max(gesichert, bis); } // zählt mit, damit eine Änderung während des Sicherns nicht untergeht
     double bpm = 104; public double Bpm { get { return bpm; } } public double BereichVon = -1, BereichBis = -1, Anfang; public bool Kreis = true;
     public double Ende { get { return Bausteine.Count == 0 ? 0 : Math.Ceiling(Bausteine.Max(b => b.Ende) / Takt - 1e-6) * Takt; } }
     readonly Klang k; readonly object schloss = new object(); readonly Stopwatch uhr = Stopwatch.StartNew(); Thread faden; volatile bool ende; readonly Ablauf lauf, probe; bool spielt, will; double letzteZeit, vorlauf; public Action<string> Fehler;
@@ -209,7 +209,7 @@ partial class Studio : IDisposable {
     // Frühere Fassungen kannten nur 64 Takte. Wer nicht mehr braucht, bekommt weiter genau die, dahinter geht es in Viererschritten so weiter
     int HarmonieBis() { if (Ende > KurzTakte * Takt) return MaxTakte; for (int i = KurzTakte; i < MaxTakte; i++) if (Harmonie[i] != Harmonie[i - 4]) return MaxTakte; return KurzTakte; }
     public string Text() {
-        var r = new StringBuilder(); r.AppendLine("KlavierStudio|1|" + Z(bpm) + "|" + Rein(Name)); r.AppendLine("harmonie|" + string.Join("", Harmonie.Take(HarmonieBis()).Select(x => x.ToString()).ToArray())); TonartSchreib(r);
+        var r = new StringBuilder(); r.AppendLine("KlavierStudio|1|" + Z(bpm) + "|" + Rein(Name)); if (Herkunft != "") r.AppendLine("herkunft|" + Herkunft); r.AppendLine("harmonie|" + string.Join("", Harmonie.Take(HarmonieBis()).Select(x => x.ToString()).ToArray())); TonartSchreib(r);
         foreach (var s in Spuren) r.AppendLine("spur|" + Z(s.Laut) + "|" + (s.Stumm ? 1 : 0) + "|" + Z(s.Hall) + "|" + Z(s.Echo) + "|" + Z(s.Schweben) + "|" + Z(s.Dumpf) + "|" + (s.Mit == null ? "" : Wie(s.Mit)) + "|" + (s.Set == null ? "" : Wie(s.Set)) + (s.Solo ? "|1" : ""));
         SpurenText(r); var m = Bausteine.Select(b => b.M).Distinct().ToList(); foreach (var x in m) MusterText(r, x);
         foreach (var b in Bausteine) { r.AppendLine("block|" + b.Spur + "|" + m.IndexOf(b.M) + "|" + Z(b.Start) + "|" + Z(b.Lang) + "|" + b.Stufen); FeinText(r, b); } return r.ToString(); }
@@ -223,17 +223,17 @@ partial class Studio : IDisposable {
     // Erst alles lesen und prüfen, dann den Song ersetzen
     public void Lies(string text) {
         if (dazu != null) Halt();
-        var sp = new List<StudioSpur>(); var mu = new List<Muster>(); var bl = new List<Baustein>(); double b; string name; var h = new int[MaxTakte]; int ta; try {
-            var z = text.Split('\n').Select(x => x.TrimEnd('\r').TrimStart('\uFEFF').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierStudio") throw new FormatException(); b = Z(z[0][2], 20, 400); name = z[0][3]; ta = TonartAus(z);
+        var sp = new List<StudioSpur>(); var mu = new List<Muster>(); var bl = new List<Baustein>(); double b; string name, her; var h = new int[MaxTakte]; int ta; try {
+            var z = text.Split('\n').Select(x => x.TrimEnd('\r').TrimStart('\uFEFF').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierStudio") throw new FormatException(); b = Z(z[0][2], 20, 400); name = z[0][3]; ta = TonartAus(z); her = z.Where(x => x[0] == "herkunft" && x.Length == 2 && x[1].Length == 10 && x[1].All(c => c >= 'a' && c <= 'z' || c >= '0' && c <= '9')).Select(x => x[1]).FirstOrDefault() ?? "";
             foreach (var t in z.Skip(1)) { if (t[0] == "harmonie") { if (t[1].Length != KurzTakte && t[1].Length != MaxTakte) throw new FormatException(); for (int i = 0; i < MaxTakte; i++) { h[i] = i < t[1].Length ? t[1][i] - '0' : h[i - 4]; if (h[i] < 0 || h[i] > 5) throw new FormatException(); } }
                 else if (t[0] == "spur") { if (sp.Count >= MaxSpuren) throw new FormatException(); sp.Add(new StudioSpur { Laut = Z(t[1], 0, 2), Stumm = t[2] == "1", Hall = Z(t[3], 0, 1), Echo = Z(t[4], 0, 1), Schweben = Z(t[5], 0, 1), Dumpf = Z(t[6], 0, 1), Mit = t[7] == "" ? null : Such(t[7]), Set = t[8] == "" ? null : Such(t[8]), Solo = t.Length > 9 && t[9] == "1" }); }
                 else if (MusterLies(t, mu)) { }
                 else if (t[0] == "block") { var x = new Baustein { Spur = (int)Z(t[1], 0, MaxSpuren - 1), M = mu[(int)Z(t[2], 0, mu.Count - 1)], Start = Z(t[3], 0, 2 * MaxLang), Lang = Z(t[4], 0, 2 * MaxLang), Stufen = (int)Z(t[5], -28, 28) }; x.Lang = Math.Min(x.Lang, MaxLang - x.Start); /* frühere Fassungen konnten etwas über das Ende hinaus legen: kürzen, was ganz dahinter liegt, fällt unten weg */ bl.Add(x); } else FeinLies(t, sp, bl); }
             bl.RemoveAll(x => x.Lang < .01); /* frühere Fassungen konnten Bausteine beliebig klein teilen, solche Songs gehen auf */ if (sp.Count < MinSpuren || bl.Any(x => x.Spur >= sp.Count) || bl.Count > MaxSpuren * MaxLang * 4) throw new FormatException();
         } catch (Exception e) { if (e is FormatException || e is IndexOutOfRangeException || e is ArgumentOutOfRangeException || e is OverflowException) throw new Exception(Spr.T("Die Datei ist beschädigt.")); throw; }
-        lock (schloss) { lauf.Still(); Spuren.Clear(); Spuren.AddRange(sp); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; } Neu();
+        lock (schloss) { lauf.Still(); Spuren.Clear(); Spuren.AddRange(sp); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; Herkunft = her; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; } Neu();
     }
-    public void Leere() { Halt(); lock (schloss) { Bausteine.Clear(); Spuren.Clear(); for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); Name = ""; tonart = 0; BereichVon = BereichBis = -1; Anfang = 0; } SetzeStimmung(0); Neu(); }
+    public void Leere() { Halt(); lock (schloss) { Bausteine.Clear(); Spuren.Clear(); for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); Name = Herkunft = ""; tonart = 0; BereichVon = BereichBis = -1; Anfang = 0; } SetzeStimmung(0); Neu(); }
 
     // ---------- Als Musikdatei: ein eigener Klangmotor rechnet das ganze Lied, so schnell er kann ----------
     public byte[] AlsWav(Action<double> stand = null) {

@@ -3,6 +3,10 @@
 //   verweis(weg, zurueck, probe)      Adresse, zu der der Browser für „google“ oder „apple“ geht
 //   mailSenden(mail, zurueck, probe)  schickt Link und Code
 //   mailPruefen(mail, code)           -> Ausweis
+//   mitPasswort(mail, passwort)       -> Ausweis
+//   vergessen(mail, zurueck, probe)   schickt Link und Code für ein neues Passwort. Sagt nie, ob es die Adresse gibt
+//   vergessenPruefen(mail, code)      -> Ausweis
+//   passwort(ausweis, neu, bisher)    setzt das Passwort. Alle anderen Geräte sind danach abgemeldet
 //   einloesen(code, beweis)           -> Ausweis (PKCE)
 //   erneuern(ausweis)                 -> Ausweis
 //   abmelden(ausweis)

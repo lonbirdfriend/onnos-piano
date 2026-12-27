@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<devices>
+    <device manufacturer="Onno" product="Probeklavier" tags="probe">
+        <input-port name="hin" />
+        <output-port name="her" />
+    </device>
+</devices>

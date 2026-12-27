@@ -1,0 +1,9 @@
+{
+ "kennung": "de.onnosklavier.app",
+ "name": "Onnos Klavier",
+ "name_en": "Onno’s Piano",
+ "fassung": "1.1",
+ "nummer": 1,
+ "seite": "https://onnos-piano.vercel.app",
+ "schema": "onnosklavier"
+}

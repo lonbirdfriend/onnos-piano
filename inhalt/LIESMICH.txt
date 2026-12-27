@@ -1,16 +1,28 @@
 ﻿ONNOS KLAVIER
 
 So geht’s los
+{nur direkt}
 1. "Onnos-Klavier-Setup.exe" starten. Wer das Programm als Ordner bekommen hat: den ganzen Ordner auf den
    Computer kopieren, nicht nur die einzelne Datei.
+{ende}
+{nur store}
+1. Im Microsoft Store auf "Installieren" klicken. Um neue Fassungen kümmert sich der Store auch.
+{ende}
 2. Keyboard oder Digitalpiano einschalten und per USB direkt an den Computer anschließen. Gedacht ist das
    Programm für alle mit USB-MIDI, am besten mit 49 bis 88 Tasten. Ausprobieren geht auch ohne, mit Maus und
    Computertastatur.
+{nur direkt}
 3. "Onnos Klavier" doppelklicken, im Ordner heißt die Datei "Klavier.exe". Onno kommt angeflogen,
    ein Klick oder eine Taste, und es geht los.
+{ende}
+{nur store}
+3. "Onnos Klavier" im Startmenü anklicken. Onno kommt angeflogen, ein Klick oder eine Taste, und es geht los.
+{ende}
    Ein neues Keyboard erkennt das Programm selbst und nimmt an, wie viele Tasten es hat. Hat es mehr, merkt
    es das beim Spielen. Stimmt die Zahl nicht, oben rechts auf den Namen klicken und die Tasten zählen.
+{nur direkt}
    Falls Windows beim ersten Mal warnt: "Weitere Informationen", dann "Trotzdem ausführen".
+{ende}
 Alles läuft ohne Internet (Windows 10 oder 11).
 {nur suche}
 Gibt es Internet, sieht das Programm höchstens einmal am Tag nach, ob es eine neue Fassung gibt, und spielt
@@ -18,7 +30,9 @@ sie beim Schließen ein. Spielstand und eigene Sachen bleiben. Abschalten lässt
 "Für Erwachsene".
 {ende}
 Die Sprache lässt sich im Programm unter "Für Erwachsene" umstellen. This program also speaks English, see README.txt.
+{nur direkt}
 Ein Symbol für den Desktop legt das Programm beim ersten Start auf Wunsch an.
+{ende}
 
 Was kostet das?
 Nichts. Alles ist kostenlos und quelloffen. Keine Werbung, kein Abo, nichts zu kaufen.
@@ -74,8 +88,13 @@ seine Teestube.
 - Farbtag      Mittwochs und samstags gibt es deine Sachen im Laden auch in anderen Farben.
 - Spaziergang  Auf der Startseite ist Onno unterwegs. Orte, Wetter und Leute wechseln, je weiter er kommt.
 - Bildschirmschoner
+{nur direkt}
                Die Sonne oben rechts schickt Onno sofort los. In der Teestube unter "Serie" macht
                "Als Windows-Bildschirmschoner" ihn zum Bildschirmschoner für den ganzen Computer.
+{ende}
+{nur store}
+               Die Sonne oben rechts schickt Onno sofort los.
+{ende}
 - Spielekiste  Gibt es im Laden. Sechs kleine Spiele, gespielt mit den Klaviertasten, dem Pedal oder dem Hebel.
                Jedes kostet Kluntjes, die Reihenfolge ist egal.
                Eltern können sie unter "Für Erwachsene" für jeden Spielstand auf 10, 20 oder 30 Minuten am
@@ -85,9 +104,11 @@ seine Teestube.
                Jede Runde läuft gleich ab. Wer sie sich merkt, holt mehr Punkte.
 - Witze        Ein Vorrat ist da, drei Pakete gibt es im Laden: schlechte, okaye und “gute”.
 Und es gibt Geheimnisse. Mehr steht hier nicht.
+{nur direkt}
 Eigene Witze: eine Textdatei "eigene-witze.txt" in den Ordner "daten" legen, je Zeile ein Witz. Teile mit
 | trennen, der letzte ist die Pointe. Ein ~ macht eine kleine Kunstpause. Vorbild: "daten\witze.txt".
 Eigene Sprüche: genauso in "eigene-sprueche.txt", Aufbau wie in "daten\onno.txt".
+{ende}
 
 Mehrere Spieler
 Oben beim Fragezeichen steht "Wer spielt?". Dort bekommt jeder einen eigenen Spielstand, höchstens sechs, mit
@@ -143,10 +164,19 @@ Ein Doppelklick zeigt seine Töne. Klicken setzt einen, Ziehen verschiebt ihn, a
 Entf löscht ihn. Mitgelieferte Bausteine bleiben dabei, wie sie sind: Du änderst immer deine eigene Fassung.
 
 Eigene Songs
+{nur direkt}
 MIDI-Dateien (Endung .mid oder .kar) in den Ordner "Lieder\Eigene Songs" legen. Sie erscheinen dann bei
 "Songs". Steckt ein Liedtext darin, läuft er mit. Viele Lieder im Programm haben ihren Text schon dabei,
 bei den übrigen geht es über "Text einfügen".
 Eigene Texte liegen als Textdateien im Ordner "Eigene Liedtexte".
+{ende}
+{nur store}
+MIDI-Dateien (Endung .mid oder .kar) auf die Seite "Songs" ziehen oder dort "MIDI-Datei öffnen" anklicken.
+Steckt ein Liedtext darin, läuft er mit. Viele Lieder im Programm haben ihren Text schon dabei, bei den
+übrigen geht es über "Text einfügen".
+Dein Ordner geht bei "Songs" ganz unten auf. Beim Deinstallieren räumt Windows alles weg, auch Spielstand und
+eigene Songs. Was du behalten willst, kopier vorher heraus.
+{ende}
 
 Wenn etwas nicht klappt
 - Oben rechts steht "Keyboard anschließen": Keyboard aus- und einschalten, USB-Kabel neu einstecken, am

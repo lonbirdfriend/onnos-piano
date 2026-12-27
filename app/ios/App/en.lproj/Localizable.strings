@@ -1,0 +1,13 @@
+"Keyboard verbinden" = "Connect a keyboard";
+"Angeschlossen" = "Connected";
+"Ohne Kabel" = "Without a cable";
+"Mit USB-Kabel: anstecken, fertig. Am Lightning-Anschluss braucht es den USB-Adapter für Kameras." = "With a USB cable: plug it in, done. The Lightning port needs the USB camera adapter.";
+"Übers WLAN kannst du dich zum Beispiel vom Mac aus verbinden, im Programm Audio-MIDI-Setup." = "Over Wi-Fi you can connect from a Mac, for example, using the Audio MIDI Setup app.";
+"Noch kein Keyboard gefunden" = "No keyboard found yet";
+"Bluetooth-Keyboard suchen" = "Find a Bluetooth keyboard";
+"MIDI übers WLAN" = "MIDI over Wi-Fi";
+"Das Klavier ist stehen geblieben." = "The piano has stopped.";
+"Nochmal" = "Try again";
+"OK" = "OK";
+"Schließen" = "Close";
+"Abbrechen" = "Cancel";

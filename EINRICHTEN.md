@@ -34,7 +34,7 @@ Danach liegt `ausgabe\Onnos-Klavier-Setup.exe` bereit. Fürs Aktualisieren aus d
 
 `packen.ps1` warnt, solange Angaben fehlen. Mit `-Veroeffentlichen` bricht es dann ab. Am Ende prüft `pruefe-paket.ps1` den fertigen Ordner auf Quelltext, Geheimnisse, fremde E-Mail-Adressen, Nutzerpfade, gesperrte Namen und fehlende Lizenzen.
 
-Für den Microsoft Store: `bauen.ps1 -Fassung 1.2 -Store`. Diese Fassung sucht nie selbst nach neuen Fassungen, denn das macht der Store.
+Für den Microsoft Store: `bauen.ps1 -Fassung 1.2 -Store`. Diese Fassung sucht nie selbst nach neuen Fassungen, denn das macht der Store. Danach `packen.ps1 -Fassung 1.2` und `store.ps1`, das ergibt `ausgabe\Onnos-Klavier.msix`. Ohne Windows-SDK baut es der Ablauf „Store“ auf GitHub. Alles zum Einreichen steht in `werkzeug/store/STORE.md`.
 
 Zum Verschenken: `werkzeug\persoenlich.ps1` macht aus dem fertigen Programmordner eine Fassung mit eigenem Namen. Aufruf und Beispiel stehen oben im Skript.
 

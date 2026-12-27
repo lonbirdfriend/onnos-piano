@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vorlage für store.ps1. {name}, {herausgeber} und {herausgeber_name} kommen aus angaben.txt, {fassung} aus Klavier.exe. Texte mit ms-resource stehen in store.ps1, deutsch und englisch -->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" IgnorableNamespaces="uap rescap">
+  <Identity Name="{name}" Publisher="{herausgeber}" Version="{fassung}" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>ms-resource:Programm</DisplayName>
+    <PublisherDisplayName>{herausgeber_name}</PublisherDisplayName>
+    <Description>ms-resource:Beschreibung</Description>
+    <Logo>Bilder\StoreLogo.png</Logo>
+  </Properties>
+  <!-- Die erste Sprache gilt für alle, die weder Deutsch noch Englisch eingestellt haben. So hält es auch das Programm -->
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="de-DE" />
+  </Resources>
+  <!-- 1809 (17763) ist die älteste Fassung mit vollem MSIX. .NET Framework 4.7.2 ist dort schon dabei, mehr braucht das Programm nicht -->
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+    <DeviceCapability Name="microphone" />
+  </Capabilities>
+  <Applications>
+    <Application Id="Klavier" Executable="Klavier.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="ms-resource:Programm" Description="ms-resource:Beschreibung" BackgroundColor="#FF7A59" Square150x150Logo="Bilder\Square150x150Logo.png" Square44x44Logo="Bilder\Square44x44Logo.png">
+        <uap:DefaultTile Square71x71Logo="Bilder\Square71x71Logo.png" Wide310x150Logo="Bilder\Wide310x150Logo.png" Square310x310Logo="Bilder\Square310x310Logo.png" ShortName="ms-resource:Programm">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo" />
+            <uap:ShowOn Tile="wide310x150Logo" />
+            <uap:ShowOn Tile="square310x310Logo" />
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="song">
+            <uap:DisplayName>ms-resource:Songdatei</uap:DisplayName>
+            <uap:Logo>Bilder\Songdatei.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.song</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+</Package>

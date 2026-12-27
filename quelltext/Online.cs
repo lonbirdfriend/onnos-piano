@@ -20,7 +20,11 @@ partial class Fenster {
         Action<string, string, string, Color, Action> k = (z, t, u, c, tu) => { var tx = Ui.Spalte(Ui.Fett(t, 19), Ui.Text(u, 15, F.Text2)); tx.Width = Math.Min(400, ActualWidth - 240); var r = Ui.Reihe(new Border { Width = 52, Height = 52, CornerRadius = new CornerRadius(15), Background = F.Pinsel(c), Child = Ui.Zeichen(z, 27, F.Dunkel) }, Ui.Rand(tx, 16, 0, 10, 0));
             var b = Ui.Knopf(r, () => { DeckeZu(); tu(); }); b.HorizontalContentAlignment = HorizontalAlignment.Left; b.Padding = new Thickness(12, eng ? 7 : 10, 12, eng ? 7 : 10); b.Margin = new Thickness(0, 0, 0, 8); b.Tag = new CornerRadius(18); s.Children.Add(b); };
         // Wer nicht angemeldet ist, sieht das Konto zuerst. Von allein fragt das Programm nie danach
-        if (Online.Da && !Online.Angemeldet) { var an = Ui.Knopf("st-person", "Anmelden", () => { DeckeZu(); Online.Konto(this); }, true); an.FontSize = 16; an.VerticalAlignment = VerticalAlignment.Center; an.Margin = new Thickness(14, 0, 0, 0); var satz = Ui.Text(Laden.Geld > 0 ? Spr.F("Freiwillig. Ein neues Konto übernimmt deinen Spielstand und deine {0} Kluntjes.", Laden.Geld) : Spr.T("Freiwillig. Alles geht auch ohne Konto."), 15, F.Text2); satz.TextWrapping = TextWrapping.Wrap;
+        bool wege = true;
+#if NETZ
+        wege = Online.Wege;
+#endif
+        if (Online.Da && !Online.Angemeldet && wege) { var an = Ui.Knopf("st-person", "Anmelden", () => { DeckeZu(); Online.Konto(this); }, true); an.FontSize = 16; an.VerticalAlignment = VerticalAlignment.Center; an.Margin = new Thickness(14, 0, 0, 0); var satz = Ui.Text(Laden.Geld > 0 ? Spr.F("Freiwillig. Ein neues Konto übernimmt deinen Spielstand und deine {0} Kluntjes.", Laden.Geld) : Spr.T("Freiwillig. Alles geht auch ohne Konto."), 15, F.Text2); satz.TextWrapping = TextWrapping.Wrap;
             var reihe = new DockPanel(); DockPanel.SetDock(an, Dock.Right); reihe.Children.Add(an); reihe.Children.Add(Ui.Spalte(Ui.Fett("Spielstand mitnehmen", 19), satz)); s.Children.Add(new Border { Background = F.Hoch, CornerRadius = new CornerRadius(18), Padding = new Thickness(18, eng ? 9 : 14, 14, eng ? 9 : 14), Margin = new Thickness(0, 0, 0, eng ? 8 : 12), Child = reihe }); }
         if (Online.Da && Online.Angemeldet) k("st-person", "Dein Konto", "Dein Spielstand kommt auf jedes Gerät mit", F.C("#5CC8D7"), () => Online.Konto(this));
         k("st-person", "Wer spielt?", "Jeder bekommt einen eigenen Spielstand", F.C("#8FD6A0"), ZeigeWer);
@@ -28,6 +32,9 @@ partial class Fenster {
         if (Online.MeldenDa) k("st-melden", "Problem melden", "Etwas klemmt? Zwei Sätze reichen", cRosa, () => Online.Melden(this));
         var tasse = Kaufinfo.Kaffee; if (tasse != "") k("ph-coffee-fill", "Onno einen Tee ausgeben", "Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos", cGelb, () => EwOeffne(tasse));
         if (Online.Andere != "") k(Online.AndereBild, Online.AndereName, Online.AndereSatz, F.C("#B79CFF"), () => EwOeffne(Online.Andere));
+#if NETZ
+        if (Online.App) k("ph-book-open-text-fill", "Datenschutz und Kontakt", "Regeln, Impressum und an wen du schreiben kannst", F.C("#B79CFF"), () => Online.Rechtliches());
+#endif
         Decke(s, 620); }
     // Den Song aus dem Studio aufs Board
     void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, studio.Text(), studio.Name); }

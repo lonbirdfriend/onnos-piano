@@ -55,7 +55,7 @@ class Konto {
 
     public Konto(KontoEinstellungen e, string ordner) { this.e = e; datei = Path.Combine(ordner, "konto.dat"); a = Hol(); }
 #if PROBE
-    readonly Func<string, Dictionary<string, object>, object> nachbau; public Konto(string wer, string mail, string ordner, Func<string, Dictionary<string, object>, object> nachbau) { e = new KontoEinstellungen(); datei = Path.Combine(ordner, "konto.dat"); this.nachbau = nachbau; a = new Ausweis { Zugang = "", Erneuerung = "", Wer = wer, Mail = mail }; } // Selbsttest ohne Netz: Ein Nachbau antwortet statt des Servers
+    readonly Func<string, Dictionary<string, object>, object> nachbau; public Konto(string wer, string mail, string ordner, Func<string, Dictionary<string, object>, object> nachbau) { e = new KontoEinstellungen(); datei = Path.Combine(ordner, "konto.dat"); this.nachbau = nachbau; a = wer == null ? null : new Ausweis { Zugang = "", Erneuerung = "", Wer = wer, Mail = mail }; } // Selbsttest ohne Netz: Ein Nachbau antwortet statt des Servers
 #endif
     public bool An { get { return a != null; } } public string Mail { get { var x = a; return x == null ? null : x.Mail; } } public string Wer { get { var x = a; return x == null ? null : x.Wer; } }
 
@@ -124,11 +124,18 @@ class Konto {
 #endif
         var x = Gueltig(null); try { return Sende("/rest/v1/rpc/" + name, angaben, x.Zugang); } catch (KontoFehler f) { if (f.Wort != "anmelden") throw; return Sende("/rest/v1/rpc/" + name, angaben, Gueltig(x.Zugang).Zugang); } }
 
+    // Ohne Ausweis: nur, was die Datenbank jedem erlaubt
+    public object RufOhne(string name, Dictionary<string, object> angaben) {
+#if PROBE
+        if (nachbau != null) return nachbau(name, angaben);
+#endif
+        return Sende("/rest/v1/rpc/" + name, angaben, null); }
+
     object Sende(string pfad, Dictionary<string, object> inhalt, string zugang) {
         var ziel = new Uri(e.Adresse.TrimEnd('/') + pfad); if (ziel.Scheme != "https" && !ziel.IsLoopback) throw new KontoFehler("stoerung"); int art; string t; Netz.Hole(ziel, Json.Schreib(inhalt), new Dictionary<string, string> { { "apikey", e.Schluessel }, { "Authorization", zugang == null ? null : "Bearer " + zugang } }, 20000, out art, out t);
         object j = null; if (t != "") try { j = Json.Lies(t); } catch (KontoFehler) { if (art < 300) throw new KontoFehler("netz"); } if (art >= 200 && art < 300) return j; if (art >= 500 || art == 408 || art < 200 || art < 400) throw new KontoFehler("netz");
         string wort = Json.Text(j, "message"), er = Json.Text(j, "error_code"); if (Json.Text(j, "code") == "P0001" && wort != null && Regex.IsMatch(wort, "^[a-z_]{3,40}$")) throw new KontoFehler(wort); if (art == 429) throw new KontoFehler("zu_viele");
-        if (pfad.StartsWith("/rest/")) throw new KontoFehler(art == 401 || art == 403 ? "anmelden" : "stoerung"); throw new KontoFehler(er == "flow_state_not_found" || er == "flow_state_expired" ? "link_alt" : er == "user_banned" ? "gesperrt" : "anmelden_ging_nicht"); }
+        if (pfad.StartsWith("/rest/") && Json.Text(j, "code") == "PGRST202") throw new KontoFehler("fehlt"); /* diese Funktion kennt der Server noch nicht */ if (pfad.StartsWith("/rest/")) throw new KontoFehler(art == 401 || art == 403 ? "anmelden" : "stoerung"); throw new KontoFehler(er == "flow_state_not_found" || er == "flow_state_expired" ? "link_alt" : er == "user_banned" ? "gesperrt" : "anmelden_ging_nicht"); }
 }
 
 // Eine JSON-Anfrage mit dem, was Windows mitbringt. Wirft „netz“, wenn niemand antwortet; eine Antwort mit Fehlernummer ist keine Ausnahme

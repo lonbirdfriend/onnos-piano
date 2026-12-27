@@ -1,0 +1,9 @@
+CFBundleName = "Onno’s Piano";
+CFBundleDisplayName = "Onno’s Piano";
+NSMicrophoneUsageDescription = "Onno listens while you practise on a real piano and records your voice in the studio. The sound stays on your device.";
+NSBluetoothAlwaysUsageDescription = "This lets the app find your Bluetooth keyboard and hear which keys you play.";
+NSLocalNetworkUsageDescription = "This lets you connect a keyboard or a Mac to the piano over Wi-Fi. Only needed if you switch on “MIDI over Wi-Fi”.";
+KURZ_LERNEN = "Learn";
+KURZ_LIEDER = "Songs";
+KURZ_STUDIO = "Studio";
+KURZ_KEYBOARD = "Connect a keyboard";

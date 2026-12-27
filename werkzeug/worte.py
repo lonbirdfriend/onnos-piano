@@ -36,8 +36,8 @@ aus=set(l.rstrip('\r\n').split('\t')[0] for l in io.open(b+'/werkzeug/worte-ausn
 lit=re.compile(r'@"((?:[^"]|"")*)"|"((?:[^"\\\r\n]|\\.)*)"')
 deu=re.compile(r'[äöüßÄÖÜ]|\b(der|die|das|und|oder|nicht|ein|eine|einen|einem|ist|sind|mit|von|für|auf|zu|im|dein|deine|du|dich|dir|noch|kein|keine|hier|alle|mehr|wie|was|jetzt|Taste|Tasten|Lied|Lieder)\b')
 offen={}
-# Was nur im Browser vorkommt (#if NETZ), steht in netz/worte.txt
-aus=set(aus)|set(un(z.split('\t')[0]) for z in io.open(b+'/netz/worte.txt',encoding='utf-8-sig') if '\t' in z and z[0]!='#') if os.path.exists(b+'/netz/worte.txt') else aus
+# Was nur im Browser vorkommt (#if NETZ), steht in netz/worte.txt, was nur in der App vorkommt, in netz/worte-app.txt
+for n in ('worte.txt','worte-app.txt'): aus=set(aus)|set(un(z.split('\t')[0]) for z in io.open(b+'/netz/'+n,encoding='utf-8-sig') if '\t' in z and z[0]!='#') if os.path.exists(b+'/netz/'+n) else aus
 for f in sorted(glob.glob(b+'/quelltext/*.cs')):
     n=os.path.basename(f)
     if nur and n not in nur: continue

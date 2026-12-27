@@ -16,6 +16,8 @@ V.landen = function () { this.v[QU] = 7; this.v[KY] = 260; this.streue(0, 6); };
 V.streue = function (art, n) { for (var i = 0; i < n; i++) this.flusen.push({ art: art, x: this.p[X] + (zuf() - .5) * 70, y: this.p[Y] - 90 - zuf() * 70, vx: (zuf() - .5) * (art === 2 || art === 7 ? 330 : 110), vy: art === 0 ? -40 : art === 6 ? -60 : art === 2 || art === 7 ? -220 - zuf() * 170 : -55 - zuf() * 40, vw: (zuf() - .5) * 260, w: zuf() * 360, alt: 0, dauer: art === 0 ? 2.6 : art === 3 ? 2.4 : 1.9, gr: .8 + zuf() * .5 }); };
 V.fertig = function () { this.akt = 'steh'; var e = this.ende; this.ende = null; if (e) e(); };
 V.stelle = function (x, y) { x *= this.p[DREH] < 0 ? -1 : 1; return y < -178 ? 'hut' : x > 32 && y < -118 ? 'schnabel' : y < -120 ? 'kopf' : y > -26 ? 'fuss' : x < -22 ? 'fluegel' : 'bauch'; };
+// Bleibt er in dieser Haltung in 240 mal 244 Punkten? Dann reicht der Bühne die knappe Leinwand
+V.schmal = function () { var p = this.p; return !this.flusen.length && p[F1] < 24 && p[F2] < 17 && p[STR] < .5 && p[TASSE] < .05 && p[Y] > -3 && abs(p[NEIG]) < 8 && abs(p[KOPF]) < 13 && abs(p[KX]) < 9 && p[QU] > -.05; };
 V.schritt = function (dt) {
   var s = this, p = this.p, v = this.v, z = this.z, i, a, b, k; if (this.akt !== 'steh' || this.redet || this.versteckt || !this.leer) this.bisLeer = 3.5 + zuf() * 5; else if ((this.bisLeer -= dt) <= 0) { do a = leerlauf[zuf() * leerlauf.length | 0]; while (a === this.zuletzt); this.zuletzt = a; this.spiele(a); }
   this.uhr += dt; this.zeit += dt; var t = this.zeit, u = this.uhr, fed = 210, dae = 17, seite = this.seite;

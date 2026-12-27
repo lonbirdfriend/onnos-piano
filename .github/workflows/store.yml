@@ -1,0 +1,58 @@
+# Baut das Paket für den Microsoft Store und probiert es aus: installieren, starten, sichern, wieder lesen, entfernen, Prüfprogramm von Microsoft.
+# Veröffentlicht wird nichts. Zum Ausprobieren unterschreibt ein Zertifikat, das nur in diesem Lauf lebt. Das Paket am Lauf ist ohne Unterschrift, die setzt der Store.
+# Bei einem Push hängt das Paket nur am Lauf, wenn in der Nachricht [paket] steht: Es ist groß.
+name: Store
+on:
+  workflow_dispatch:
+    inputs:
+      fassung:
+        description: Fassung, zum Beispiel 1.1
+        default: '1.1'
+  push:
+    branches: [app-store]
+permissions:
+  contents: read
+concurrency:
+  group: store
+  cancel-in-progress: true
+jobs:
+  store:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    env:
+      FASSUNG: ${{ inputs.fassung || '1.1' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Übersetzen und packen
+        shell: powershell
+        run: |
+          if ($env:FASSUNG -notmatch '^\d+(\.\d+){1,2}$') { throw 'Die Fassung sieht so aus: 1.1' }
+          ./werkzeug/bauen.ps1 -Fassung $env:FASSUNG -Store; ./werkzeug/packen.ps1 -Fassung $env:FASSUNG; ./werkzeug/store.ps1
+      - name: Installieren, starten, sichern, lesen, entfernen
+        shell: powershell
+        timeout-minutes: 12
+        run: ./werkzeug/store/pruefen.ps1 -Aus "$env:RUNNER_TEMP\store"
+      - name: Prüfprogramm von Microsoft
+        if: ${{ !cancelled() }}
+        shell: powershell
+        timeout-minutes: 25
+        run: ./werkzeug/store/pruefen.ps1 -Aus "$env:RUNNER_TEMP\store" -Zertifizierung
+      - name: Bericht und Bilder aufheben
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: store-bericht
+          path: ${{ runner.temp }}/store
+          retention-days: 5
+          if-no-files-found: ignore
+      - name: Paket aufheben
+        if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[paket]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: Onnos-Klavier-msix
+          path: ausgabe/Onnos-Klavier.msix
+          retention-days: 5
+          compression-level: 0
+          if-no-files-found: error

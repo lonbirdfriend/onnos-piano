@@ -16,7 +16,6 @@ Im Browser spielen	Play in the browser
 Dasselbe Programm ohne Installation, auch auf dem Tablet	The same program, nothing to install, tablets included
 Für Windows laden	Download for Windows
 Zum Installieren, läuft auch ohne Internet	Installs properly and works without the internet
-Song den anderen zeigen	Show others your song
 Gerade kein Netz. Dein Spielstand liegt auf diesem Rechner und geht später mit.	No connection right now. Your progress is safe on this computer and will catch up later.
 Bitte melde dich noch einmal an.	Please sign in again.
 Dafür brauchst du ein Konto.	You need an account for this.
@@ -107,3 +106,37 @@ Der Text steht danach für alle lesbar im Internet. Bitte keine Namen, Adressen 
 Was ist los?	What is wrong?
 Spielstand mitnehmen	Take your progress with you
 Freiwillig. Ein neues Konto übernimmt deinen Spielstand und deine {0} Kluntjes.	Optional. A new account takes over your progress and your {0} Kluntjes.
+# Song teilen (Teilen.cs, TeilenWindows.cs). Dieselben Sätze im Browser: netz/konto/teiltexte.js
+Song teilen	Share your song
+Teilen	Share
+Song teilen: Link verschicken, auf dem Board zeigen oder als Musikdatei	Share your song: send a link, show it on the board or save a music file
+Hör mal: „{0}“. Läuft direkt im Browser, und du kannst weiterbauen.	Have a listen: “{0}”. It runs right in your browser, and you can carry on building.
+Hör mal, hab ich weitergebaut: „{0}“. Läuft direkt im Browser, und du kannst weiterbauen.	Have a listen, I took this one further: “{0}”. It runs right in your browser, and you can carry on building.
+Hör mal, hab ich selbst gebaut: „{0}“. Läuft direkt im Browser, und du kannst weiterbauen.	Have a listen, I built this myself: “{0}”. It runs right in your browser, and you can carry on building.
+Die Zwischenablage ist gerade belegt. Versuch es gleich noch einmal.	The clipboard is busy right now. Please try again in a moment.
+Gerade kein Netz. Als Musikdatei geht es auch ohne.	No connection right now. A music file works without one.
+Links gehen hier noch nicht. Als Musikdatei geht es immer.	Links don’t work here yet. A music file always does.
+Gerade sind sehr viele Links unterwegs. Versuch es morgen noch einmal.	Rather a lot of links are going out today. Please try again tomorrow.
+Dieser Song passt nicht zu den Regeln und lässt sich nicht verschicken.	This song does not fit the rules and cannot be sent.
+Dieses Konto darf keine Songs mehr verschicken.	This account can no longer send songs.
+Darin steckt eine eigene Aufnahme: {0}. Die bleibt bei dir, darum gibt es keinen Link. Als Musikdatei geht es.	It contains a recording of your own: {0}. That stays with you, so there is no link. A music file is fine.
+Schick jemandem einen Link. Ein Konto brauchst du dafür nicht.	Send someone a link. You don’t need an account for that.
+Text dazu	Message
+Wer den Link hat, kann den Song hören und eine Kopie weiterbauen. Er bleibt online, bis ihn zwölf Monate lang niemand öffnet oder du ihn abschaltest. Es gelten die Regeln.	Anyone with the link can listen to the song and build on a copy. It stays online until nobody has opened it for twelve months, or until you switch it off. Subject to the rules.
+Link machen	Make a link
+Allen auf dem Board zeigen	Show everyone on the board
+Als Musikdatei speichern	Save as a music file
+Deine Links ({0})	Your links ({0})
+Dein Link ist da	Your link is ready
+Text und Link kopieren	Copy message and link
+Kopiert. Jetzt nur noch einfügen.	Copied. Now paste it somewhere.
+Nur Link kopieren	Copy link only
+Link kopiert.	Link copied.
+WhatsApp	WhatsApp
+E-Mail	Email
+Link wieder abschalten	Switch the link off
+Der Link ist abgeschaltet.	The link has been switched off.
+Diesen Link hast du angemeldet verschickt. Melde dich an, dann kannst du ihn abschalten.	You sent this link while signed in. Sign in and you can switch it off.
+Deine Links	Your links
+Von diesem Rechner aus verschickt. Abgeschaltet heißt gelöscht, dann führt der Link ins Leere.	Sent from this computer. Switched off means deleted. The link then leads nowhere.
+Abschalten	Switch off

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mit kommt nur der Spielstand (IndexedDB der Seite). Der Ausweis fürs Konto liegt im Local Storage und bleibt auf dem Gerät -->
+<data-extraction-rules>
+    <cloud-backup><include domain="root" path="app_webview/Default/IndexedDB" /></cloud-backup>
+    <device-transfer><include domain="root" path="app_webview/Default/IndexedDB" /></device-transfer>
+</data-extraction-rules>

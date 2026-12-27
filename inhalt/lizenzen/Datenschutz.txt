@@ -12,11 +12,22 @@ Diese Fassung stellt von sich aus keine Verbindung ins Internet her.
 {ende}
 
 Was auf diesem Rechner gespeichert wird
+{nur direkt}
 - Spielstand, Einstellungen und gewählte Sprache: %APPDATA%\OnnosKlavier
 - Eigene Songs, Loops, Liedtexte und Klänge: im Programmordner
+{ende}
+{nur store}
+- Spielstand, Einstellungen, gewählte Sprache, eigene Songs, Loops, Liedtexte und Klänge: im Datenordner der App, %LOCALAPPDATA%\Packages\…OnnosKlavier…\LocalState
+{ende}
 - Fotos von Onnos Zimmer, wenn Sie welche machen: in Ihrem Bilderordner
 - Zwischendateien für eigene Klänge: im Ordner für temporäre Dateien
-Nichts davon bekommen wir zu sehen. Beim Deinstallieren können Sie Spielstand und eigene Songs mit löschen. Fotos bleiben, bis Sie sie selbst löschen.
+Nichts davon bekommen wir zu sehen, solange Sie es nicht selbst teilen.
+{nur direkt}
+Beim Deinstallieren können Sie Spielstand und eigene Songs mit löschen. Fotos bleiben, bis Sie sie selbst löschen.
+{ende}
+{nur store}
+Beim Deinstallieren löscht Windows den Datenordner, also auch Spielstand und eigene Songs. Was Sie behalten möchten, kopieren Sie vorher heraus. Fotos bleiben, bis Sie sie selbst löschen.
+{ende}
 
 Mikrofon
 Es läuft nur, solange im Studio ein eigener Klang aufgenommen wird, höchstens 15 Sekunden am Stück. Die Aufnahme bleibt auf diesem Rechner.
@@ -32,6 +43,15 @@ Abschalten: im Programm unter „Für Erwachsene“, Abschnitt „Datenschutz“
 Neue Fassungen
 Sie kommen über den Microsoft Store. Dafür gelten die Datenschutzhinweise von Microsoft.
 {ende}
+
+Konto (freiwillig)
+Bietet das Programm unter „Mehr“ eine Anmeldung an, ist sie freiwillig. Sie läuft im Browser über die Webseite, per Google, Apple oder über einen Link an Ihre E-Mail-Adresse. Ein Passwort für das Konto geben Sie nie in diesem Programm ein, und es wird auf diesem Rechner nicht gespeichert.
+Angemeldet gleicht das Programm Spielstand, Loops und Songs mit dem Konto ab. Aufnahmen und eigene Klänge bleiben hier. Mails kommen nur zum Anmelden und zum Passwort, nie als Werbung. Welche Anbieter beteiligt sind und wie Sie das Konto löschen, steht auf der Webseite unter „Datenschutz“.
+Grundlage: Art. 6 Abs. 1 Buchstabe b DSGVO.
+
+Songs als Link verschicken
+Machen Sie im Studio unter „Teilen“ aus einem Song einen Link, geht der Song mit seinem Titel an den Server der Webseite, auch ohne Konto. Jeder mit dem Link kann ihn hören und eine Kopie weiterbauen, Ihr Name steht nicht dabei. Songs mit eigenen Aufnahmen lassen sich nicht verschicken. Der Link gilt, bis Sie ihn abschalten oder ihn zwölf Monate lang niemand öffnet. Zum Abschalten merkt sich dieser Rechner einen zufälligen Schlüssel.
+Grundlage: Art. 6 Abs. 1 Buchstabe b DSGVO. Einzelheiten stehen auf der Webseite unter „Datenschutz“.
 
 Links
 Unter „Für Erwachsene“ gibt es Knöpfe, die eine Internetseite oder Ihr E-Mail-Programm öffnen. Erst wenn Sie darauf klicken, gelten die Datenschutzhinweise der jeweiligen Seite. Schreiben Sie uns, benutzen wir Ihre Angaben nur für die Antwort.

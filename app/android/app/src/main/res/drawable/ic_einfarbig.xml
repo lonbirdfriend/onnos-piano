@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Für eingefärbte Symbole. Die schwarzen Tasten sind ausgespart -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="18.8" android:translateY="20.3" android:scaleX="1.1" android:scaleY="1.1">
+        <path android:fillColor="#000" android:pathData="M12,24h8.5v15h3.5v13H12zM27.5,24h8v15h2.5v13H26V39h1.5zM42.5,24H52v28H40V39h2.5z" />
+        <path android:strokeColor="#000" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,18C15,8 24,8 32,17C40,8 49,8 56,18" />
+    </group>
+</vector>

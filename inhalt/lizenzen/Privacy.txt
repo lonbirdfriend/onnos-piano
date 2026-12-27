@@ -12,11 +12,22 @@ This version never connects to the internet by itself.
 {ende}
 
 What is stored on this computer
+{nur direkt}
 - Progress, settings and chosen language: %APPDATA%\OnnosKlavier
 - Your own songs, loops, lyrics and sounds: in the program folder
+{ende}
+{nur store}
+- Progress, settings, chosen language, your own songs, loops, lyrics and sounds: in the app’s data folder, %LOCALAPPDATA%\Packages\…OnnosKlavier…\LocalState
+{ende}
 - Photos of Onno’s room, if you take any: in your Pictures folder
 - Working files for your own sounds: in the folder for temporary files
-We never see any of it. When you uninstall the program, you can have your progress and your own songs deleted too. Photos stay until you delete them yourself.
+We never see any of it unless you share it yourself.
+{nur direkt}
+When you uninstall the program, you can have your progress and your own songs deleted too. Photos stay until you delete them yourself.
+{ende}
+{nur store}
+When you uninstall the app, Windows deletes the data folder, including your progress and your own songs. Copy anything you want to keep beforehand. Photos stay until you delete them yourself.
+{ende}
 
 Microphone
 It is on only while you record a sound of your own in the Studio, for no more than 15 seconds at a time. The recording stays on this computer.
@@ -32,6 +43,15 @@ To turn it off: in the program under “For grown-ups”, section “Privacy”.
 New versions
 They come through the Microsoft Store. Microsoft’s privacy statement applies.
 {ende}
+
+Account (optional)
+If the program offers a sign-in under “More”, it is optional. It takes place in the browser on our website, through Google, Apple or a link sent to your email address. You never enter a password for the account in this program, and none is stored on this computer.
+While you are signed in, the program syncs progress, loops and songs with the account. Recordings and sounds of your own stay here. Emails are only sent for signing in and for passwords, never as advertising. The website’s “Privacy” page lists the providers involved and explains how to delete the account.
+Legal basis: Art. 6(1)(b) GDPR.
+
+Sending songs as a link
+If you turn a song into a link under “Share” in the Studio, the song and its title go to the website’s server, with or without an account. Anyone with the link can listen to it and build on a copy; your name is not shown. Songs with your own recordings cannot be sent. The link works until you switch it off or nobody has opened it for twelve months. This computer keeps a random key for switching it off.
+Legal basis: Art. 6(1)(b) GDPR. The website’s “Privacy” page has the details.
 
 Links
 “For grown-ups” has buttons that open a website or your email program. Only when you click one does the privacy policy of that site apply. If you write to us, we use your details only to reply.

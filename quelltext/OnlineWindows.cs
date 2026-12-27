@@ -37,8 +37,11 @@ static class Online {
     public static string Seite { get { return e.Seite ?? ""; } } public static string Mail { get { return konto == null ? "" : konto.Mail ?? ""; } }
     public static string Andere { get { return Seite == "" ? "" : Seite + "/spielen/" + (Spr.En ? "?sprache=en" : ""); } } public const string AndereBild = "ph-desktop-bold", AndereName = "Im Browser spielen", AndereSatz = "Dasselbe Programm ohne Installation, auch auf dem Tablet";
     public static void Board(Fenster f) { f.Oeffne_("/board"); } public static void Konto(Fenster f) { f.ZeigeKonto(); } public static void Melden(Fenster f) { Fenster.MeldeSeite = Seite; f.ZeigeMelden(); }
+    public static void Teilen(Fenster f, string text, string titel, bool unberuehrt) { f.ZeigeTeilen(text, titel, unberuehrt); } public static string Ordner { get { return ordner; } }
     public static void Zeigen(Fenster f, string text, string titel) { f.ZeigeVeroeffentlichen(text, titel); } public static void Vollbild(bool ja) { var f = System.Windows.Application.Current == null ? null : System.Windows.Application.Current.Windows.OfType<Fenster>().FirstOrDefault(); if (f != null) f.VollSetzen(ja); }
     public static object Ruf(string name, Dictionary<string, object> angaben) { var k = konto; if (k == null) throw new KontoFehler("anmelden"); return k.Ruf(name, angaben); } // nie auf dem Faden der Oberfläche
+    // Was auch ohne Konto geht. Ist jemand angemeldet, gehört es zu seinem Konto. Ist der Ausweis abgelaufen, geht es eben ohne
+    public static object RufOffen(string name, Dictionary<string, object> angaben) { var k = konto; if (k == null) throw new KontoFehler("fehlt"); if (k.An) try { return k.Ruf(name, angaben); } catch (KontoFehler x) { if (x.Wort != "abgelaufen" && x.Wort != "anmelden") throw; } return k.RufOhne(name, angaben); }
 
     // ---------- An- und Abmelden ----------
     public static bool Wartet; static int anmeldung; public static Action<string> Oeffner; // Oeffner: Der Selbsttest macht keinen Browser auf

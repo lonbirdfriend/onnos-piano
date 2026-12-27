@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8 bis 11, sonst wie sicherung.xml -->
+<full-backup-content>
+    <include domain="root" path="app_webview/Default/IndexedDB" />
+</full-backup-content>

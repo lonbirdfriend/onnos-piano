@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Onno" parent="Grund">
+        <item name="android:windowSplashScreenBackground">@color/nacht</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/kachel</item>
+    </style>
+</resources>

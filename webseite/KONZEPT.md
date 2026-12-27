@@ -15,7 +15,7 @@ Ein kleiner Planet mit einer Klaviatur um den Bauch. Onno geht darauf spazieren,
 ## Aufbau
 
 - `quelle/` wird beim Bauen zu **zwei** Dateien. `skript/start.js` (`klang.js`, `start.js`) ist die Seite: Scrollen, Knöpfe, Klang, Himmel. `skript/buehne.js` (`vogel.js`, `zeichner.js`, `planet.js`, `buehne.js`) ist die Welt und läuft in einem eigenen Arbeiter mit OffscreenCanvas, damit Scrollen und Zeichnen sich nie im Weg stehen. Kann ein Browser das nicht oder steht `?pruef` in der Adresse, läuft die Bühne in der Seite.
-- Der Himmel besteht aus fertigen CSS-Lagen. Beim Scrollen ändern sich nur Deckkraft und Lage, nie ein Verlauf.
+- Der Himmel ist eine kleine Leinwand mit 64 x 192 Punkten, groß gezogen und nur beim Scrollen neu gemalt. Bildschirmgroße Verläufe übereinander brachten Firefox ins Stocken.
 - Vor dem ersten Bild misst die Bühne, welche Auflösung und Kantenglättung das Gerät schafft, und zeichnet jeden Halt einmal unsichtbar vor.
 - `vorlage/`, `texte/`, `werte.json`, `kurz.json` → `python bauen.py`. Danach `python werkzeug/pruefe.py`.
 - Ansehen: `python -m http.server 8791` in diesem Ordner. Verweise zeigen auf Ordner, deshalb nicht per Doppelklick.
