@@ -1,8 +1,8 @@
 // Die Seite „Dein Konto“, für die Moderation dazu die Liste der gemeldeten Songs. Und die Seite, die das Windows-Programm zum Anmelden öffnet
 import { dauer, dialog, frage, fuege, h, hinweis, knopf, leere, meldung, zeichen } from './ui.js';
 import { farbe, name } from './namen.js';
-import { anmelden, namenWahl, wege } from './dialog.js';
-import { Anmeldung } from './anmeldung.js';
+import { aenderePasswort, anmelden, namenWahl, wege } from './dialog.js';
+import { Anmeldung, guteMail } from './anmeldung.js';
 
 export function kontoseite(k, ort) {
   const { t } = k, wurzel = h('section.wurzel.seite.enge'); ort.append(wurzel); let ab = [], lauf = 0, bald, gezeigt = false;
@@ -11,6 +11,7 @@ export function kontoseite(k, ort) {
     if (!k.anmeldung?.an) { wurzel.append(h('div.karte', {}, h('p', {}, t(k.anmeldung && !k.ohneWege ? 'an_text' : 'ohne_text')), k.anmeldung && !k.ohneWege && h('div.reihe', {}, knopf(t('anmelden'), () => anmelden(k), { art: 'haupt', bild: 'person' })))); return; }
     const wer = k.anmeldung.wer, namen = h('div.karte'), stand = h('div.karte'), weg = h('div'), mod = h('div');
     wurzel.append(h('p.leise', { style: 'margin-top:6px' }, t('k_angemeldet', wer.mail), h('br'), h('span.klein', {}, t('k_nur_du'))), namen, stand,
+      k.einstellungen.wege.includes('passwort') && h('div.karte', {}, h('div.zeile', {}, h('div', {}, h('h3', {}, t('pw')), h('p.leise.klein', {}, t('k_pw_text'))), knopf(t('k_name_anders'), () => { aenderePasswort(k); }, { 'aria-label': t('k_pw_anders') }))),
       h('div.karte', {}, h('h3', {}, t('k_daten')), h('div.reihe', {}, knopf(t('k_laden'), daten), knopf(t('k_loeschen'), loeschen), k.seiten.datenschutz && h('a.klein', { href: k.seiten.datenschutz }, t('datenschutz')))), weg, h('div.reihe', { style: 'margin-top:18px' }, knopf(t('abmelden'), ab_)), mod);
     // Künstlername
     const malName = ich => { leere(namen).append(h('div.zeile', {}, h('div', {}, h('h3', {}, t('k_name')), ich.name ? h('p', { style: 'display:flex;gap:9px;align-items:center;font-size:20px;font-weight:600;margin-top:6px' }, h('span.punkt', { style: 'background:' + farbe(ich.name) }), name(ich.name, t.sprache)) : ''), knopf(t(ich.name ? 'k_name_anders' : 'k_name_neu'), async () => { const n = await namenWahl(k); if (n) { k.vergissIch(); malName(await k.ich()); } })), h('p.leise.klein', {}, t('k_name_text'))); if (ich.gesperrt) namen.append(h('p.warnung', {}, t.fehler({ wort: 'gesperrt' }))); };
@@ -39,8 +40,9 @@ async function probleme(k, ort) { const { t } = k; let l; try { l = await k.ruf(
 const problemBild = (k, id, danach) => dialog(k.t('a_bild'), k.t, async (b, zu) => { const { t } = k; try { const p = await k.ruf('problem_bild', { p_id: id }), roh = Uint8Array.from(atob(p.bild), c => c.charCodeAt(0)), u = URL.createObjectURL(new Blob([roh], { type: 'image/jpeg' })); b.append(h('p.leise', {}, `${t('a_issue', p.nr)} · ${new Date(p.wann).toLocaleString(t.sprache, { dateStyle: 'medium', timeStyle: 'short' })}`), h('img.problembild', { src: u, alt: '', onload: () => URL.revokeObjectURL(u) }), h('div.reihe', {}, knopf(t('a_bild_weg'), async () => { try { await k.ruf('problem_bild_weg', { p_id: id }); zu(); danach?.(); } catch (e) { hinweis(t.fehler(e)); } }))); } catch (e) { b.append(h('p', {}, t.fehler(e))); } }, { schmal: false });
 
 // /konto/programm?port=…&probe=…&zustand=…  Zurück geht es immer und nur an 127.0.0.1
+// Ein Passwort wird hier nie abgefragt: Der Anbieter gäbe dafür gleich den fertigen Ausweis heraus, und der müsste durch die Adresszeile zum Programm. Der Link aus der Mail bringt nur einen Einmalcode, mit dem allein das Programm etwas anfangen kann (PKCE)
 export function windowsseite(k, ort) {
   const { t } = k, a = Anmeldung.windowsAnfrage(), b = h('div.spalte'), wurzel = h('section.wurzel.seite', { style: 'max-width:460px' }, h('div.karte', {}, h('h2', {}, t('w_titel')), b)); ort.append(wurzel);
   if (!k.anmeldung) b.append(h('p', {}, t('ohne_titel') + '. ' + t('ohne_text'))); else if (!a) b.append(h('p', {}, t('w_falsch')));
-  else wege(k, b, { vorweg: [h('p.leise', {}, t('w_text'))], los: w => { location.assign(k.anmeldung.windowsVerweis(w, a)); }, senden: async m => { m = m.trim(); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m)) throw { wort: 'mail_falsch' }; await k.anmeldung.anbieter.mailSenden(m, a.zurueck, a.probe); return m; }, mailText: t('w_mail') });
+  else wege(k, b, { vorweg: [h('p.leise', {}, t('w_text')), k.einstellungen.wege.includes('passwort') && h('p.leise', {}, t('w_pw'))], los: w => { location.assign(k.anmeldung.windowsVerweis(w, a)); }, programm: { senden: async m => { m = guteMail(m); await k.anmeldung.anbieter.mailSenden(m, a.zurueck, a.probe); return m; } } });
   return { weg() { wurzel.remove(); } }; }

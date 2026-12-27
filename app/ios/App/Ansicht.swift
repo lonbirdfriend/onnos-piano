@@ -114,7 +114,7 @@ final class Ansicht: UIViewController {
     func zeige(_ v: UIViewController) { oberste.present(v, animated: true) }
     func teile(_ dinge: [Any], titel: String, _ fertig: @escaping (Bool) -> Void) {
         let x = Teilen(dinge, titel: titel, fertig)
-        teilen?.schliesse(); teilen = x
+        teilen?.schliesse(bewegt: false); teilen = x
         x.zeige(auf: oberste)
     }
     private weak var teilen: Teilen?

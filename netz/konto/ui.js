@@ -17,6 +17,20 @@ export function zeichen(n, gr = 22) { const [g, d] = Z[n]; return svg('svg', { v
 export function knopf(text, tu, { art = '', bild = null, ...ang } = {}) {
   const b = h('button.knopf' + (art ? '.' + art : ''), { type: 'button', ...ang }, bild && zeichen(bild), text && h('span', {}, text));
   b.addEventListener('click', async e => { if (b.dataset.rechnet) return; const r = tu(e); if (r instanceof Promise) { b.dataset.rechnet = 1; b.setAttribute('aria-busy', 'true'); try { await r; } finally { delete b.dataset.rechnet; b.removeAttribute('aria-busy'); } } }); return b; }
+// Ein Formular mit richtigem Sendeknopf: Enter sendet aus jedem Feld, und der Passwortspeicher des Browsers erkennt es. Geprüft wird selbst, damit die Meldungen in der Sprache der Seite kommen
+export function formular(kinder, text, tu) {
+  const b = h('button.knopf.haupt', { type: 'submit' }, h('span', {}, text)), f = h('form.spalte', { method: 'post', noValidate: true, onsubmit: async e => { e.preventDefault(); if (b.dataset.rechnet) return; b.dataset.rechnet = 1; b.setAttribute('aria-busy', 'true'); try { await tu(); } finally { delete b.dataset.rechnet; b.removeAttribute('aria-busy'); } } }, kinder, b); return f; }
+let feldNr = 0; const beschriftet = (text, e, drum = e, hilfe) => { const id = e.id = 'ok-f' + ++feldNr, hi = hilfe && h('p.leise.klein', { id: id + 'h' }, hilfe); if (hi) e.setAttribute('aria-describedby', id + 'h'); return h('div.feld', {}, h('label', { for: id }, text), drum, hi); };
+// falsch(): rot umranden, vorlesen lassen, hinspringen
+const mitFehler = f => Object.assign(f, { falsch() { f.e.setAttribute('aria-invalid', 'true'); f.e.focus(); f.e.addEventListener('input', () => f.e.removeAttribute('aria-invalid'), { once: true }); } });
+export const mailfeld = (t, wert = '') => { const e = h('input', { type: 'email', autocomplete: 'email', inputmode: 'email', autocapitalize: 'none', spellcheck: 'false', maxLength: 200, required: true, name: 'mail', value: wert }); return mitFehler({ e, drin: beschriftet(t('mail'), e) }); };
+// neu: Der Browser darf ein neues Passwort vorschlagen, sonst setzt er das gespeicherte ein
+export function passwortfeld(t, { neu = false, text = t('pw'), hilfe = null } = {}) {
+  const e = h('input', { type: 'password', autocomplete: neu ? 'new-password' : 'current-password', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', maxLength: 200, required: true, name: neu ? 'neues-passwort' : 'passwort' }), auge = h('button.auge', { type: 'button', 'aria-label': t('pw_zeigen_lang'), onclick: () => zeig(e.type === 'password') }, t('pw_zeigen'));
+  const zeig = ja => { e.type = ja ? 'text' : 'password'; auge.textContent = t(ja ? 'pw_verbergen' : 'pw_zeigen'); auge.setAttribute('aria-label', t(ja ? 'pw_verbergen_lang' : 'pw_zeigen_lang')); };
+  return mitFehler({ e, drin: beschriftet(text, e, h('div.geheim', {}, e, auge), hilfe), zu: () => zeig(false) }); }
+// Damit der Passwortspeicher weiß, zu welcher Adresse ein neues Passwort gehört. Für niemanden zu sehen
+export const werIstDas = mail => h('input.falle', { type: 'email', autocomplete: 'username', name: 'mail', value: mail, readOnly: true, tabIndex: -1, 'aria-hidden': 'true' });
 // Meldung unter einem Formular, wird vorgelesen
 export function meldung() { const e = h('p.meldung', { role: 'status' }); e.sag = (t, gut) => { e.textContent = t || ''; e.classList.toggle('ok-gut', !!gut); }; return e; }
 

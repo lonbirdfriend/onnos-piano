@@ -113,8 +113,11 @@ final class Pruefung: XCTestCase {
         warte(180, { $0 == "da" }); bild("neustart-en")
         let z = try ende(20)
         XCTAssertEqual(z["gemerkt"] as? String, "da"); XCTAssertEqual(z["gelesen"] as? Int, 300_000); XCTAssertFalse((z["dateien"] as? [Any] ?? []).isEmpty, "Kein Spielstand")
-        // Dateien aus anderen Apps, das Fenster für Keyboards, Teilen, und was passiert, wenn iOS den Prozess der Seite beendet
-        app.terminate()
+    }
+
+    // Dateien aus anderen Apps, das Fenster für Keyboards, Teilen, und was passiert, wenn iOS den Prozess der Seite beendet
+    func testTeilen() {
+        if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
         starte(Self.kopf + """
         await t('da', async () => { while (!(window.kern && document.documentElement.classList.contains('da'))) await warte(100); return true; }, 170000);
         /* erst jetzt, huelle.js setzt onnoAntwort beim Laden */ let n = 90000; const alt = window.onnoAntwort, da = new Map(); window.onnoAntwort = (m, g, w) => da.has(m) ? da.get(m)([g, w]) : alt(m, g, w); const H = (was, a) => new Promise(j => { da.set(++n, j); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: n, was, ...a })); }), b64 = b => btoa(String.fromCharCode(...b));
@@ -122,24 +125,24 @@ final class Pruefung: XCTestCase {
         await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
         await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
         const gib = () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); };
-        await ios({ was: 'probeblick', popover: true }); await stand('popover'); await t('popover', gib, 25000); r.blick1 = await ios({ was: 'probeblick', popover: false }); await warte(1500);
-        await stand('teilen'); await t('teilen', gib, 40000); r.blick2 = await ios({ was: 'probeblick' }); await warte(1500);
+        for (const o of ['teilen', 'nochmal']) { await stand(o); await t(o, gib, 30000); await stand(o + '-zu'); await warte(5000); r[o + '_verlauf'] = await ios({ was: 'probeblick' }); }
         /* Das Fenster verschwindet, ohne dass sich das System meldet */ await t('weg', () => { const p = H('teilen', { adresse: 'https://example.com/', titel: 'x' }); warte(2500).then(() => ios({ was: 'probeweg' })); return p; }, 12000);
         await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await warte(3000); await ios({ was: 'probeabsturz' }); return null;
         """)
         for o in ["bild-mid", "bild-kurz"] { warte(180, { $0 == o }); bild(o) }
         warte(20, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
-        for o in ["popover", "teilen"] {
+        for o in ["teilen", "nochmal"] {
             guard warte(40, { $0 == o || $0.hasPrefix("absturz") }) == o else { continue }
             let liste = app.otherElements["ActivityListView"].firstMatch; _ = liste.waitForExistence(timeout: 8); sleep(2); bild(o)
-            // Ein Knopf, wo es einen gibt, sonst daneben tippen, zuletzt wischen
+            // Ein Knopf, wo es einen gibt, sonst daneben tippen. Einmal muss reichen, alles Weitere dient nur der Suche
             let kreuz = app.buttons.matching(NSPredicate(format: "identifier == 'header.closeButton' OR label IN {'Close', 'Schließen'}")).firstMatch
-            for w in 1...3 where stand == o {
-                print("ERGEBNIS \(o) \(w): Liste \(liste.exists), Knopf \(kreuz.exists ? "\(kreuz.label) \(kreuz.frame)" : "keiner")")
-                if w == 1, kreuz.exists { kreuz.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() } else if w == 1, o == "teilen", UIDevice.current.userInterfaceIdiom == .phone { tippe(0.954, 0.095) } else if w < 3 { tippe(0.02, 0.5) } else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.98))) }
+            var tipps = 0
+            while stand == o, tipps < 3 {
+                tipps += 1; print("ERGEBNIS \(o) \(tipps): Liste \(liste.exists), Knopf \(kreuz.exists ? "\(kreuz.label) \(kreuz.frame)" : "keiner")")
+                if kreuz.exists { kreuz.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() } else { tippe(0.04, 0.5) }
                 sleep(2)
             }
-            if stand == o { bild(o + "-offen") }
+            XCTAssertEqual(tipps, 1, "\(o): So oft tippen, bis das Fenster zu ist"); XCTAssertFalse(liste.exists, "\(o): Das Fenster steht noch")
         }
         let s = warte(65, { $0.hasPrefix("absturz") }); print("ERGEBNIS Dateien: \(s)"); XCTAssertTrue(s.contains("\"teilen\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"weg\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"unfug\":false"), s)
         let bis = Date() + 60; while Date() < bis, stand != "NEU GELADEN" { usleep(300_000) }

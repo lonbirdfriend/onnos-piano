@@ -1,6 +1,9 @@
 // Beim Bau auf Vercel: macht aus den Umgebungsvariablen die Datei einstellungen.json. Fehlen sie, entsteht keine, und das Programm läuft ohne Konto
 //   node netz/konto/bauen.mjs [Zielordner]
+// Ohne KONTO_ADRESSE und KONTO_SCHLUESSEL, aber mit KONTO_VON=https://deine-seite.de, kommen die Angaben von der eigenen Webseite (<KONTO_VON>/konto/einstellungen.json, dort steht nur Öffentliches).
+// So bauen die App-Abläufe mit denselben Angaben, ohne dass sie irgendwo ein zweites Mal stehen
 import fs from 'fs'; import path from 'path';
+const WEGE = ['google', 'apple', 'mail', 'passwort'];
 export function einstellungen(env) {
   const adresse = (env.KONTO_ADRESSE || '').trim().replace(/\/+$/, ''), schluessel = (env.KONTO_SCHLUESSEL || '').trim(); if (!adresse && !schluessel) return null;
   let u; try { u = new URL(adresse); } catch { throw new Error('KONTO_ADRESSE ist keine Adresse. Sie sieht so aus: https://abcdefgh.supabase.co'); }
@@ -9,12 +12,33 @@ export function einstellungen(env) {
   let rolle = ''; if (schluessel.startsWith('eyJ')) try { rolle = JSON.parse(Buffer.from(schluessel.split('.')[1], 'base64url')).role; } catch { }
   if (/^sb_secret_/.test(schluessel) || rolle && rolle !== 'anon') throw new Error('In KONTO_SCHLUESSEL steht der GEHEIME Schlüssel. Bitte den öffentlichen nehmen („Publishable key“, fängt mit sb_publishable_ an) und den geheimen in Supabase sofort erneuern.');
   if (!/^sb_publishable_[\w-]+$/.test(schluessel) && rolle !== 'anon') throw new Error('KONTO_SCHLUESSEL sieht nicht wie der öffentliche Schlüssel aus („Publishable key“, fängt mit sb_publishable_ an).');
-  const wege = (env.KONTO_WEGE || 'google,apple,mail').split(',').map(x => x.trim()).filter(Boolean); for (const w of wege) if (!['google', 'apple', 'mail'].includes(w)) throw new Error('KONTO_WEGE kennt nur google, apple und mail.');
+  const wege = (env.KONTO_WEGE || 'google,apple,mail').split(',').map(x => x.trim()).filter(Boolean); for (const w of wege) if (!WEGE.includes(w)) throw new Error('KONTO_WEGE kennt nur google, apple, mail und passwort.');
   // „Problem melden“ gibt es nur, wenn alles dafür da ist. Hier steht nur ja oder nein, die Werte selbst bleiben auf dem Server
   const da = ['GITHUB_MELDUNGEN_REPO', 'GITHUB_MELDUNGEN_TOKEN', 'MELDE_SCHLUESSEL'].filter(x => (env[x] || '').trim()); if (da.length && da.length < 3) throw new Error('Für „Problem melden“ fehlt noch etwas. Da ist nur: ' + da.join(', '));
   return { adresse, schluessel, wege, melden: da.length === 3 };
 }
+// -> dieselbe Form wie oben, oder null, wenn es dort kein Konto gibt (404). Alles andere bricht ab, denn eine App ohne Konto soll niemand aus Versehen bauen
+export async function holeVon(von, holer = fetch) {
+  const nein = x => { throw new Error('KONTO_VON: ' + x); }; let u; try { u = new URL(String(von).trim()); } catch { nein('Das ist keine Adresse. Sie sieht so aus: https://deine-seite.de'); }
+  if (u.protocol !== 'https:' || u.pathname !== '/' || u.search || u.hash || u.username || u.password || u.port) nein('Die Adresse muss mit https:// anfangen und nach dem Namen aufhören.');
+  const ort = u.origin + '/konto/einstellungen.json'; let r, t; try { r = await holer(ort, { redirect: 'manual', signal: AbortSignal.timeout(20000), headers: { Accept: 'application/json' } }); if (r.status === 404) return null; t = r.ok ? await r.text() : ''; } catch (e) { nein(ort + ' ist nicht zu erreichen (' + (e.cause?.code || e.message) + ').'); }
+  if (r.status >= 300 && r.status < 400) nein(ort + ' leitet woandershin. Bitte gleich die richtige Adresse eintragen.'); if (!r.ok) nein(ort + ' antwortet mit ' + r.status + '.');
+  let j; try { if (t.length > 5000) throw 0; j = JSON.parse(t); } catch { nein(ort + ' enthält etwas anderes als die Kontoangaben.'); }
+  // Supabase selbst, oder eine eigene Domain dafür unter dem Namen der Seite: konto.deine-seite.de
+  const eigen = u.hostname.replace(/^www\./, ''), m = /^https:\/\/([a-z0-9](?:[a-z0-9.-]*[a-z0-9])?)$/.exec(j?.adresse ?? '')?.[1];
+  if (!m || !/^[a-z0-9-]+\.supabase\.co$/.test(m) && !(m.endsWith('.' + eigen) && !eigen.endsWith('.vercel.app'))) nein('Die Adresse des Kontoservers sieht nicht aus wie erwartet.');
+  if (typeof j.schluessel !== 'string' || !/^sb_publishable_[\w-]{1,200}$/.test(j.schluessel)) nein('Das ist nicht der öffentliche Schlüssel (sb_publishable_…).');
+  if (!Array.isArray(j.wege) || !j.wege.length || new Set(j.wege).size !== j.wege.length || !j.wege.every(w => WEGE.includes(w))) nein('Unbekannte Anmeldewege.');
+  return { adresse: j.adresse, schluessel: j.schluessel, wege: [...j.wege], melden: j.melden === true }; }
+// Mit „passwort“ muss in Supabase „Confirm email“ an sein, sonst legt jemand ein Konto auf eine fremde Adresse an und wartet, bis die Richtige mit Google dazukommt. -> null oder der Grund
+export async function pruefeAnbieter(e, holer = fetch) {
+  let j; try { const r = await holer(e.adresse + '/auth/v1/settings', { headers: { apikey: e.schluessel }, signal: AbortSignal.timeout(15000) }); if (!r.ok) return null; j = await r.json(); } catch { return null; } // nicht erreichbar ist kein Grund, den Bau aufzuhalten
+  if (j.mailer_autoconfirm === true) return 'In Supabase ist „Confirm email“ aus. Bitte unter Authentication > Sign In / Providers > Email wieder einschalten, erst dann darf „passwort“ in KONTO_WEGE stehen.';
+  if (j.external?.email === false) return 'In Supabase ist die Anmeldung per E-Mail aus. Bitte unter Authentication > Sign In / Providers > Email einschalten oder „passwort“ aus KONTO_WEGE nehmen.'; return null; }
+
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   const ziel = path.join(process.argv[2] || import.meta.dirname, 'einstellungen.json');
-  try { const e = einstellungen(process.env); if (e) { fs.writeFileSync(ziel, JSON.stringify(e) + '\n'); console.log('Konto: ' + e.adresse + ', Anmeldung über ' + e.wege.join(', ') + (e.melden ? ', Problem melden an' : ', Problem melden aus')); } else { fs.rmSync(ziel, { force: true }); console.log('Konto: nicht eingerichtet, die Seite läuft ohne Anmeldung.'); } } catch (e) { console.error('Konto: ' + e.message); process.exit(1); }
+  try { let e = einstellungen(process.env), woher = ''; const von = (process.env.KONTO_VON || '').trim(); if (!e && von) { e = await holeVon(von); woher = ' (Angaben von ' + new URL(von).host + ')'; }
+    if (e?.wege.includes('passwort')) { const x = await pruefeAnbieter(e); if (x) throw new Error(x); }
+    if (e) { fs.writeFileSync(ziel, JSON.stringify(e) + '\n'); console.log('Konto: ' + e.adresse + ', Anmeldung über ' + e.wege.join(', ') + (e.melden ? ', Problem melden an' : ', Problem melden aus') + woher); } else { fs.rmSync(ziel, { force: true }); console.log('Konto: nicht eingerichtet, die Seite läuft ohne Anmeldung.'); } } catch (e) { console.error('Konto: ' + e.message); process.exit(1); }
 }
