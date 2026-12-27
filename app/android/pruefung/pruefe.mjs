@@ -115,6 +115,12 @@ async function neu() {
   sh('wm size reset'); sh('wm density reset'); sh('settings put system user_rotation 0'); await warte(3000); sh('cmd uimode night yes'); sh('settings put system font_scale 1.3'); await warte(2000); ok('Dunkel, große Schrift: lädt nicht neu', await js('__marke') === 1); sh('settings put system font_scale 1.0');
   });
 
+  // Nur die Dichte ändert sich, wie bei der Anzeigegröße in den Einstellungen: einmal vor aller Augen, einmal im Hintergrund
+  await teil('Anzeigegröße', async () => {
+  const passt = () => js('[innerWidth, Math.round(innerWidth * devicePixelRatio), devicePixelRatio, window.__marke]'), gut = x => Math.abs(x[1] - B) < B * .02 && x[3] === 1; await js(`kern.Sag('geh\\0Instrumente'); 0`); adb('logcat', '-c');
+  sh('wm density 540'); await warte(7000); let g = await passt(); bild('20-dichte'); ok('Größere Anzeige: Seite passt, lädt nicht neu', gut(g) && g[2] > 3, g); sh('input keyevent 3'); await warte(1500); sh('wm density reset'); await warte(1500); sh(`am start -n ${PAKET}/.Haupt`); await warte(7000); g = await passt(); bild('21-dichte-zurueck'); ok('Im Hintergrund zurückgestellt: Seite passt', gut(g) && g[2] < 3, g); console.log('        nachgeholfen: ' + (adb('logcat', '-d', '-s', 'Onno:I').match(/Breite .*/g) || ['nie']).join(', '));
+  });
+
   // Hintergrund: auch länger, als die Seite sichern darf
   await teil('Hintergrund', async () => {
   await js('__ereignisse.length = 0'); const c0 = (await js('__uhren()'))[0]; sh('input keyevent 3'); await warte(14000); sh(`am start -n ${PAKET}/.Haupt`); await warte(2000); const e = (await js('__ereignisse')).map(x => x[0]).filter(x => /ruhe|weiter/.test(x)); ok('Hintergrund und zurück', await js('__marke') === 1 && e[0] === 'ruhe' && e.at(-1) === 'weiter', e); sh(`input swipe ${Math.round(B * .5)} ${Math.round(HO * .82)} ${Math.round(B * .5)} ${Math.round(HO * .82)} 700`); await js(`kern.Sag('geh\\0Instrumente'); 0`); await warte(1500); p = await klang(); ok('Danach klingt es wieder', p > 0.001, { pegel: p, vorher: c0, jetzt: await js('__uhren()') }); bild('15-wieder-da');

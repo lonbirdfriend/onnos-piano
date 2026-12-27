@@ -216,7 +216,7 @@ public final class Haupt extends Activity {
     private void holeTon() { tonDa = ton.requestAudioFocus(fokus) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED; }
     private final Runnable schlaf = () -> { if (web != null) { web.onPause(); web.pauseTimers(); } };
     @Override protected void onStart() {
-        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter();
+        super.onStart(); sichtbar = true; h.removeCallbacks(schlaf); if (web == null && webviewFassung() >= MINDESTENS) baue(); if (web != null) { web.onResume(); web.resumeTimers(); } holeTon(); pruefeRuhe(); midi.weiter(); pruefeBreite(3);
     }
     @Override protected void onResume() {
         super.onResume(); vollbild(); if (anmeldung >= 0) { if (imBrowser) { int n = anmeldung; anmeldung = -1; antworte(n, true, "null"); } } // wieder da, ohne dass eine Antwort kam: abgebrochen
@@ -233,7 +233,14 @@ public final class Haupt extends Activity {
     // ---------- Fenster ----------
     /** Telefone quer, alles Größere, wie man es hält */
     @SuppressLint("SourceLockedOrientationActivity") private void ausrichtung(Configuration c) { int o = c.smallestScreenWidthDp < 600 ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE : ActivityInfo.SCREEN_ORIENTATION_FULL_USER; if (getRequestedOrientation() != o) setRequestedOrientation(o); }
-    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); ausrichtung(c); vollbild(); }
+    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); ausrichtung(c); vollbild(); pruefeBreite(6); }
+    /** Ändert sich nur die Pixeldichte (Anzeigegröße in den Einstellungen, Falttelefone), behält WebView die alte Seitenbreite und schneidet rechts und unten ab. Ein Pixel weniger und wieder zurück, dann rechnet es neu */
+    private void pruefeBreite(int noch) {
+        h.postDelayed(() -> { WebView w = web; if (w == null || !sichtbar || !eigeneSeite) return; w.evaluateJavascript("innerWidth*devicePixelRatio", a -> { float b; try { b = Float.parseFloat(a); } catch (RuntimeException e) { return; }
+            if (w == web && w.getWidth() > 0 && Math.abs(b - w.getWidth()) > .02f * w.getWidth()) { if (BuildConfig.PROBE) Log.i("Onno", "Breite " + b + " statt " + w.getWidth()); breite(w, w.getWidth() - 1); h.postDelayed(() -> breite(w, ViewGroup.LayoutParams.MATCH_PARENT), 100); }
+            if (noch > 1) pruefeBreite(noch - 1); }); }, 500);
+    }
+    private static void breite(WebView w, int b) { ViewGroup.LayoutParams p = w.getLayoutParams(); if (p == null) return; p.width = b; w.setLayoutParams(p); }
     @Override public void onWindowFocusChanged(boolean da) { super.onWindowFocusChanged(da); if (da) vollbild(); }
     /** Randlos ohne Leisten. Um Kerben und Kameralöcher macht die Seite selbst einen Bogen (safe-area-inset in spielen.css) */
     @SuppressWarnings("deprecation")
