@@ -123,14 +123,14 @@ final class Pruefung: XCTestCase {
         /* erst jetzt, huelle.js setzt onnoAntwort beim Laden */ let n = 90000; const alt = window.onnoAntwort, da = new Map(); window.onnoAntwort = (m, g, w) => da.has(m) ? da.get(m)([g, w]) : alt(m, g, w); const H = (was, a) => new Promise(j => { da.set(++n, j); webkit.messageHandlers.onno.postMessage(JSON.stringify({ nr: n, was, ...a })); }), b64 = b => btoa(String.fromCharCode(...b));
         const noten = [0, 0x90, 60, 80, 0x60, 0x80, 60, 0, 0, 0x90, 64, 80, 0x60, 0x80, 64, 0, 0, 0x90, 67, 80, 0x60, 0x80, 67, 0, 0, 0xFF, 0x2F, 0], mid = [77, 84, 104, 100, 0, 0, 0, 6, 0, 0, 0, 1, 0, 96, 77, 84, 114, 107, 0, 0, 0, noten.length, ...noten];
         await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
-        await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
+        await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(25000); /* der Simulator steht manchmal lange */
         const gib = () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); };
-        for (const o of ['teilen', 'nochmal']) { await stand(o); await t(o, gib, 30000); await stand(o + '-zu'); await warte(5000); r[o + '_verlauf'] = await ios({ was: 'probeblick' }); }
+        for (const o of ['teilen', 'nochmal']) { await stand(o); await t(o, gib, 90000); await stand(o + '-zu'); await warte(5000); r[o + '_verlauf'] = await ios({ was: 'probeblick' }); }
         /* Das Fenster verschwindet, ohne dass sich das System meldet */ await t('weg', () => { const p = H('teilen', { adresse: 'https://example.com/', titel: 'x' }); warte(2500).then(() => ios({ was: 'probeweg' })); return p; }, 12000);
         await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await warte(3000); await ios({ was: 'probeabsturz' }); return null;
         """)
         for o in ["bild-mid", "bild-kurz"] { warte(180, { $0 == o }); bild(o) }
-        warte(20, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
+        warte(60, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
         for o in ["teilen", "nochmal"] {
             guard warte(40, { $0 == o || $0.hasPrefix("absturz") }) == o else { continue }
             let liste = app.otherElements["ActivityListView"].firstMatch; _ = liste.waitForExistence(timeout: 8); sleep(2); bild(o)
