@@ -11,19 +11,43 @@ const knapp = () => typeof navigator !== 'undefined' && (navigator.deviceMemory 
 // ---------- Start ----------
 export async function klang_start(ort = './') {
   basis = new URL(ort, typeof document === 'undefined' ? import.meta.url : document.baseURI).href; verzeichnis = await (await fetch(basis + 'daten/verzeichnis.json')).json(); const A = globalThis.AudioContext || globalThis.webkitAudioContext; if (!A) { sage('ausgang', 'Dieser Browser kann keinen Ton ausgeben.'); return 0; }
-  try { ctx = new A({ sampleRate: 48000, latencyHint: 'interactive' }); } catch { try { ctx = new A({ latencyHint: 'interactive' }); } catch { return 0; } }
-  try { if (!ctx.audioWorklet) throw new Error('kein AudioWorklet (die Seite braucht https)'); await ctx.audioWorklet.addModule(basis + 'synth.js'); } catch (e) { sage('ausgang', String(e.message || e)); ctx.close(); ctx = null; return 0; }
-  knoten = new AudioWorkletNode(ctx, 'onno-klang', { numberOfInputs: 0, outputChannelCount: [2], processorOptions: { kanaele: 224 } }); knoten.onprocessorerror = () => sage('ausgang', 'Der Tonfaden ist stehen geblieben.');
-  const tor = new MessageChannel(); lader = new Worker(basis + 'lader.js', { type: 'module' }); lader.postMessage(['start', basis + 'daten/', tor.port1, knapp() ? 160e6 : 500e6], [tor.port1]); knoten.port.postMessage(['tor', tor.port2], [tor.port2]);
-  lader.onmessage = e => { const m = e.data; if (m[0] === 'spielbar' || m[0] === 'ganz') { const k = m[1] + '|' + m[2] + '|' + m[3], z = zustand.get(k) || { stand: 0, w: [] }; z.stand = Math.max(z.stand, m[0] === 'ganz' ? 2 : 1); zustand.set(k, z); z.w = z.w.filter(([ab, ja]) => z.stand >= ab ? (ja(1), false) : true); } else if (m[0] === 'fehler') { sage('klang', m[1] + ': ' + m[2]); for (const z of zustand.values()) for (const w of z.w.splice(0)) w[1](0); } else if (m[0] === 'meldung') sage('netz', m[1]); };
-  knoten.port.onmessage = e => { const m = e.data; if (m[0] === 'pegel') { pegel[0] = m[1]; pegel[1] = m[2]; zahlen.stimmen = m[3]; zahlen.verworfen = m[5]; zahlen.gemessen = performance.now(); } else if (m[0] === 'fehlt') lader.postMessage(['dringend', m[1], m[2]]); };
+  if (!await ausgang(A)) return 0; setInterval(wache, 1000);
   // Browser geben erst nach einer Berührung Ton. iOS hält ihn außerdem an, wenn die Seite in den Hintergrund geht
-  const wach = () => { geste = performance.now(); if (ctx && ctx.state !== 'running') ctx.resume().catch(() => { }); }; for (const a of ['pointerdown', 'pointerup', 'touchend', 'keydown']) addEventListener(a, wach, { capture: true, passive: true }); document.addEventListener('visibilitychange', () => { if (!document.hidden && geste && ctx.state !== 'running') ctx.resume().catch(() => { }); }); return 1;
+  const wach = () => { geste = performance.now(); if (!ctx || ctx.state === 'running') { wartetSeit = 0; return; } if (!wartetSeit) wartetSeit = geste; else if (geste - wartetSeit > 4000) { wartetSeit = geste; erneuere('hört nicht auf die Berührung'); return; } ctx.resume().catch(() => { }); }; for (const a of ['pointerdown', 'pointerup', 'touchend', 'keydown']) addEventListener(a, wach, { capture: true, passive: true });
+  document.addEventListener('visibilitychange', () => { lader.postMessage(['takt', document.hidden && imHintergrund ? 100 : 0]); steht = 0; if (!document.hidden && geste && ctx.state !== 'running') ctx.resume().catch(() => { }); }); return 1;
+}
+// Ein Ausgang samt Tonfaden und Lade-Worker. Auch zum Ersetzen, wenn der alte nicht mehr will
+let wartetSeit = 0, steht = 0, uhrAlt = -1, zuletztNeu = -1e9, erneuert = 0, imHintergrund = null, versatz = NaN, versatzAlt = 0, erneuernGerade = false, pause = 10000;
+async function ausgang(A) {
+  let c, k; try { c = new A({ sampleRate: 48000, latencyHint: 'interactive' }); } catch { try { c = new A({ latencyHint: 'interactive' }); } catch { return false; } }
+  try { if (!c.audioWorklet) throw new Error('kein AudioWorklet (die Seite braucht https)'); await c.audioWorklet.addModule(basis + 'synth.js'); k = new AudioWorkletNode(c, 'onno-klang', { numberOfInputs: 0, outputChannelCount: [2], processorOptions: { kanaele: 224 } }); } catch (e) { sage('ausgang', String(e.message || e)); c.close().catch(() => { }); return false; }
+  ctx = c; knoten = k; versatz = NaN; steht = wartetSeit = 0; uhrAlt = -1; k.onprocessorerror = () => { if (k === knoten) erneuere('Der Tonfaden ist stehen geblieben.'); }; c.onerror = () => { if (c === ctx) erneuere('Der Ausgang ist weg.'); };
+  const tor = new MessageChannel(); if (!lader) { lader = new Worker(basis + 'lader.js', { type: 'module' }); lader.onmessage = vomLader; } lader.postMessage(['start', basis + 'daten/', tor.port1, knapp() ? 160e6 : 500e6], [tor.port1]); k.port.postMessage(['tor', tor.port2], [tor.port2]);
+  k.port.onmessage = e => { const m = e.data; if (k !== knoten) return; if (m[0] === 'pegel') { pegel[0] = m[1]; pegel[1] = m[2]; zahlen.stimmen = m[3]; zahlen.verworfen = m[5]; zahlen.last = m[6]; zahlen.gemessen = performance.now(); } else if (m[0] === 'fehlt') lader.postMessage(['dringend', m[1], m[2]]); else if (m[0] === 'gestolpert') sage('ausgang', 'Der Tonfaden ist gestolpert und macht weiter: ' + m[1]); };
+  // Unterbrochen (Anruf, Kopfhörer, anderes Programm) und wieder frei: von selbst weiter, soweit der Browser das ohne Berührung zulässt
+  c.onstatechange = () => { if (c !== ctx) return; versatz = NaN; if (c.state === 'running') { wartetSeit = 0; const g = lebender(); if (g && g.nach) stelleHer(g); } else if (c.state === 'closed') erneuere('Der Ausgang ist zu.'); else if (!document.hidden && geste) setTimeout(() => { if (c === ctx && c.state !== 'running') c.resume().catch(() => { }); }, 200); }; return true;
+}
+function vomLader(e) { const m = e.data; if (m[0] === 'takt') { knoten.port.postMessage(['lebt']); if (document.hidden && imHintergrund) imHintergrund(); } else if (m[0] === 'spielbar' || m[0] === 'ganz') { const k = m[1] + '|' + m[2] + '|' + m[3], z = zustand.get(k) || { stand: 0, w: [] }; z.stand = Math.max(z.stand, m[0] === 'ganz' ? 2 : 1); zustand.set(k, z); z.w = z.w.filter(([ab, ja]) => z.stand >= ab ? (ja(1), false) : true); } else if (m[0] === 'fehler') { sage('klang', m[1] + ': ' + m[2]); for (const z of zustand.values()) for (const w of z.w.splice(0)) w[1](0); } else if (m[0] === 'meldung') sage('netz', m[1]); }
+const lebender = () => { for (const d of dinge.values()) if (d instanceof Geraet && d.lebt) return d; return null; };
+// Jede Sekunde: Der Tonfaden erfährt, dass die Seite noch lebt. Und die Uhr des Ausgangs muss laufen; nach dem Ruhezustand oder einem Gerätewechsel sagt mancher Browser „running“ und spielt trotzdem nichts
+function wache() {
+  if (!ctx) return; if (ctx.state === 'running') knoten.port.postMessage(['lebt']); if (document.hidden || ctx.state !== 'running') { steht = 0; uhrAlt = -1; return; } const t = ctx.currentTime; if (t !== uhrAlt) { if (uhrAlt > 0 && performance.now() - zuletztNeu > 30000) pause = 10000; uhrAlt = t; steht = 0; return; }
+  if (++steht === 2) { const c = ctx; c.suspend().then(() => c.resume()).catch(() => { }); } else if (steht >= 5) { steht = 0; erneuere('Die Uhr steht.'); }
+}
+// Neuer Ausgang, neuer Tonfaden, dieselben Klänge und Regler. Hilft es nicht, liegt es am Gerät: dann immer seltener
+async function erneuere(grund) {
+  if (erneuernGerade || performance.now() - zuletztNeu < pause) return; erneuernGerade = true; if (zuletztNeu > 0) pause = Math.min(6e5, pause * 3); zuletztNeu = performance.now(); sage('ausgang', 'Der Ton fängt neu an: ' + grund); const alt = ctx, altK = knoten, g = lebender();
+  try { if (!await ausgang(globalThis.AudioContext || globalThis.webkitAudioContext)) return; erneuert++; try { altK.port.onmessage = null; altK.disconnect(); if (alt.state !== 'closed') alt.close().catch(() => { }); } catch { }
+    for (const [n, id] of kennungen) if (dateien.has(n)) gibDatei(id, dateien.get(n)); lader.postMessage(['nochmal']); if (g && g.lebt) { knoten.connect(ctx.destination); g.stapel.length = 0; g.folge.fill(0); g.alle = 0; g.nach = true; if (ctx.state !== 'running') await ctx.resume().catch(() => { }); if (g.nach && !stumm()) stelleHer(g); } } finally { erneuernGerade = false; }
 }
 export function klang_meldung(f) { meldung = f; } export function klang_letzte_stoerung() { return stoerung; }
 export function klang_laeuft() { return ctx && ctx.state === 'running' ? 1 : 0; }
 export function klang_aufwecken() { geste = performance.now(); if (ctx && ctx.state !== 'running') ctx.resume().catch(() => { }); return klang_laeuft(); }
 export function klang_uhr() { return ctx ? ctx.currentTime : 0; }
+// Der Zeitpunkt in so vielen Sekunden, auf klang_uhr(). Die springt in Schritten von 3 bis 40 ms; hier zählt die Uhr der Seite, sonst wackelte jeder Ton um einen solchen Schritt
+export function klang_in(dann) { if (!ctx) return 0; const j = performance.now() / 1000, v = ctx.currentTime - j; if (!(versatz - v < .25)) versatz = v; else versatz = Math.max(v, versatz - (j - versatzAlt) * .005); versatzAlt = j; return j + versatz + dann; }
+export function klang_hintergrund(f) { imHintergrund = f; } // wird gerufen, solange die Seite verdeckt ist, etwa zehnmal in der Sekunde: Dann gibt es keine Bilder mehr, die den Takt vorgeben
+export function klang_last() { return zahlen.last || 0; } export function klang_erneuert() { return erneuert; }
 export function klang_plan(t) { plan = t; } // Sekunden auf klang_uhr(), -1 = sofort. Gilt für alle folgenden Aufrufe an den Live-Motor
 export function klang_verzug() { return ctx ? (ctx.outputLatency || 0) + (ctx.baseLatency || 0) + 128 / ctx.sampleRate : 0; }
 export function klang_pegel(seite) { return zahlen.gemessen && performance.now() - zahlen.gemessen < 200 ? pegel[seite ? 1 : 0] : 0; }
@@ -34,29 +58,36 @@ export function new_fluid_settings() { return neu({ art: 'einst', 'synth.gain': 
 const setze = (s, n, v) => { const e = dinge.get(s); if (!e) return -1; e[n] = v; return 0; };
 export function fluid_settings_setstr(s, n, v) { return setze(s, n, v); } export function fluid_settings_setint(s, n, v) { return setze(s, n, v); } export function fluid_settings_setnum(s, n, v) { return setze(s, n, v); }
 // lebt: am Lautsprecher. sonst Rechnen im Speicher (motor) oder Mitschrift für den Export (schrift)
-class Geraet { constructor(e) { this.einst = { kanaele: e['synth.midi-channels'], stimmen: e['synth.polyphony'], laut: e['synth.gain'] }; this.lebt = false; this.motor = null; this.schrift = null; this.vorher = []; this.zeit = 0; this.kan = new Map(); this.baenke = new Map(); this.stapel = []; this.cc = new Map(); this.hallAus = e['synth.reverb.active'] === 0; } }
+class Geraet { constructor(e) { this.einst = { kanaele: e['synth.midi-channels'], stimmen: e['synth.polyphony'], laut: e['synth.gain'] }; this.lebt = false; this.motor = null; this.schrift = null; this.vorher = []; this.zeit = 0; this.kan = new Map(); this.baenke = new Map(); this.stapel = []; this.cc = new Map(); this.formen = new Map(); this.biege = new Map(); this.filter = 0; this.nach = false; this.folge = new Float64Array(e['synth.midi-channels'] || 224); this.alle = 0; this.hallAus = e['synth.reverb.active'] === 0; } }
 export function new_fluid_synth(s) { return neu(new Geraet(dinge.get(s) || {})); }
 export function delete_fluid_synth(y) { const g = dinge.get(y); if (g && g.lebt) delete_fluid_audio_driver(g.treiber); dinge.delete(y); }
-export function new_fluid_audio_driver(s, y) { const g = dinge.get(y); if (!g || !knoten || g.motor || g.schrift) return 0; for (const d of dinge.values()) if (d instanceof Geraet && d !== g && d.lebt) return 0; g.lebt = true; knoten.connect(ctx.destination); const v = g.vorher; g.vorher = []; sende(g, -1, 9, 0, g.einst.laut, 0, 0); for (const e of v) tu(g, ...e); spuele(g); return g.treiber = neu({ art: 'treiber', y }); }
+export function new_fluid_audio_driver(s, y) { const g = dinge.get(y); if (!g || !knoten || g.motor || g.schrift) return 0; for (const d of dinge.values()) if (d instanceof Geraet && d !== g && d.lebt) return 0; g.lebt = true; knoten.connect(ctx.destination); const v = g.vorher; g.vorher = []; g.nach = true; for (const e of v) merke(g, ...e); if (!stumm()) stelleHer(g); for (const e of g.kan) lader.postMessage(['waehle', e[0], ...e[1]]); return g.treiber = neu({ art: 'treiber', y }); }
 export function delete_fluid_audio_driver(d) { const t = dinge.get(d); if (!t) return; const g = dinge.get(t.y); dinge.delete(d); if (g && g.lebt) { fluid_synth_all_sounds_off(t.y, -1); spuele(g); g.lebt = false; knoten.disconnect(); } }
 function sende(g, zeit, art, k, a, b, c) { g.stapel.push(zeit, art, k, a, b, c); if (art === 1 || art === 2 || g.stapel.length > 600) spuele(g); else if (!g.gleich) { g.gleich = true; queueMicrotask(() => { g.gleich = false; spuele(g); }); } }
 function spuele(g) { if (g.stapel.length) { const f = Float64Array.from(g.stapel); g.stapel.length = 0; knoten.port.postMessage(f, [f.buffer]); } }
-function tu(g, art, k, a = 0, b = 0, c = 0) { if (g.lebt) { sende(g, plan, art, k, a, b, c); if (art === 6) lader.postMessage(['waehle', k, a, b, c]); } else if (g.motor) g.motor.tu(art, k, a, b, c); else if (g.schrift) g.schrift.push(g.zeit, art, k, a, b, c); else g.vorher.push([art, k, a, b, c]); return 0; }
+// Was ein Kanal gerade eingestellt hat. Damit lässt sich ein neuer Tonfaden herrichten, und solange der Ausgang ruht, staut sich nichts
+function merke(g, art, k, a, b, c) { switch (art) { case 3: if (a < 120) g.cc.set(k * 128 + a, b); break; case 4: g.formen.set(k * 64 + a, b); break; case 5: g.biege.set(k, a); break; case 6: g.kan.set(k, [a, b, c]); break; case 9: g.einst.laut = a; break; case 10: g.filter = a; } }
+const stumm = () => ctx.state !== 'running' && performance.now() - geste > 700;
+function stelleHer(g) { g.nach = false; g.stapel.length = 0; const s = (...x) => sende(g, -1, ...x); s(8, -1, 0, 0, 0); s(9, 0, g.einst.laut, 0, 0); if (g.filter) s(10, 0, g.filter, 0, 0); for (const [k, p] of g.kan) s(6, k, ...p); for (const [n, v] of g.cc) s(3, n >> 7, n & 127, v, 0); for (const [n, v] of g.formen) s(4, n >> 6, n & 63, v, 0); for (const [k, v] of g.biege) s(5, k, v, 0, 0); spuele(g); }
+// Auf jedem Kanal kommt alles in der Reihenfolge an, in der es gerufen wurde. Ein Aus für einen Ton, der erst in 50 ms anfängt, käme sonst vor dem An, und der Ton klänge für immer
+function reihe(g, k) { let t = plan; const j = ctx.currentTime, b = Math.max(g.alle, k < 0 ? g.folge.reduce((x, y) => x > y ? x : y, 0) : g.folge[k] || 0); if (b > j - 1 && b > t) t = b; if (t >= 0) { if (k < 0) g.alle = t; else g.folge[k] = t; } return t; }
+function tu(g, art, k, a = 0, b = 0, c = 0) { if (g.lebt) { merke(g, art, k, a, b, c); if (art === 6) lader.postMessage(['waehle', k, a, b, c]); if (stumm()) g.nach = true; else { if (g.nach) stelleHer(g); sende(g, reihe(g, k), art, k, a, b, c); } } else if (g.motor) g.motor.tu(art, k, a, b, c); else if (g.schrift) g.schrift.push(g.zeit, art, k, a, b, c); else g.vorher.push([art, k, a, b, c]); return 0; }
 const G = y => { const g = dinge.get(y); return g instanceof Geraet ? g : null; };
 // Klänge liegen im Verzeichnis oder wurden mit klang_datei hineingegeben. Die Kennung gilt für alle Motoren
 const kennungen = new Map(), namen = new Map();
-export function klang_datei(name, bytes) { const b = bytes.slice ? bytes.slice() : new Uint8Array(bytes); dateien.set(name, b); const id = kennungen.get(name); if (id) { namen.get(id).presets = null; if (knoten) knoten.port.postMessage(['datei', id, b]); } return b.length; }
+export function klang_datei(name, bytes) { const b = bytes.slice ? bytes.slice() : new Uint8Array(bytes); dateien.set(name, b); const id = kennungen.get(name); if (id) { namen.get(id).presets = null; gibDatei(id, b); } return b.length; }
+function gibDatei(id, b) { if (knoten) { const x = b.slice(); knoten.port.postMessage(['datei', id, x], [x.buffer]); } }
 export function klang_datei_weg(name) { dateien.delete(name); const id = kennungen.get(name); if (id) { kennungen.delete(name); namen.delete(id); if (knoten) knoten.port.postMessage(['weg', id]); } }
 export function fluid_synth_sfload(y, name, reset) {
-  const b = dateien.get(name), n = kurz(name); if (!b && !verzeichnis[n]) return -1; const s = b ? name : n; let id = kennungen.get(s); if (id) return id; id = kennungen.size ? Math.max(...kennungen.values()) + 1 : 1; kennungen.set(s, id); namen.set(id, { name: s, presets: null }); if (b) { if (knoten) knoten.port.postMessage(['datei', id, b.slice()]); } else if (lader) lader.postMessage(['bank', id, n]); return id;
+  const b = dateien.get(name), n = kurz(name); if (!b && !verzeichnis[n]) return -1; const s = b ? name : n; let id = kennungen.get(s); if (id) return id; id = kennungen.size ? Math.max(...kennungen.values()) + 1 : 1; kennungen.set(s, id); namen.set(id, { name: s, presets: null }); if (b) gibDatei(id, b); else if (lader) lader.postMessage(['bank', id, n]); return id;
 }
 function hatPreset(id, bank, prog) { const n = namen.get(id); if (!n) return false; if (!n.presets) { if (dateien.has(n.name)) { const b = Bank.ausDatei(dateien.get(n.name)); n.presets = new Set(b ? [...b.presets.keys()].map(k => (k >> 8) + '/' + (k & 255)) : []); } else n.presets = new Set(verzeichnis[n.name].presets.map(p => p[0] + '/' + p[1])); } return n.presets.has(bank + '/' + prog); }
 export function fluid_synth_program_select(y, k, sf, bank, prog) { const g = G(y); if (!g || !hatPreset(sf, bank, prog)) return -1; g.kan.set(k, [sf, bank, prog]); return tu(g, 6, k, sf, bank, prog); }
 export function fluid_synth_get_program(y, k) { const g = G(y); return g && g.kan.get(k) || [0, 0, 0]; }
 export function fluid_synth_pin_preset(y, sf, bank, prog) { if (!hatPreset(sf, bank, prog)) return -1; if (lader && !dateien.has(namen.get(sf).name)) lader.postMessage(['fest', sf, bank, prog]); return 0; }
-export function fluid_synth_noteon(y, k, t, v) { const g = G(y); if (!g || k < 0 || k >= g.einst.kanaele || t < 0 || t > 127 || v < 0 || v > 127) return -1; if (g.lebt && ctx.state !== 'running' && performance.now() - geste > 700) return 0; /* noch stumm: nichts anstauen */ return tu(g, v ? 1 : 2, k, t, v); }
+export function fluid_synth_noteon(y, k, t, v) { const g = G(y); if (!g || k < 0 || k >= g.einst.kanaele || t < 0 || t > 127 || v < 0 || v > 127) return -1; return tu(g, v ? 1 : 2, k, t, v); }
 export function fluid_synth_noteoff(y, k, t) { const g = G(y); return g ? tu(g, 2, k, t) : -1; }
-export function fluid_synth_cc(y, k, c, v) { const g = G(y); if (!g || c < 0 || c > 127 || v < 0 || v > 127) return -1; g.cc.set(k * 128 + c, v); return tu(g, 3, k, c, v); }
+export function fluid_synth_cc(y, k, c, v) { const g = G(y); if (!g || c < 0 || c > 127 || v < 0 || v > 127) return -1; if (!g.lebt) g.cc.set(k * 128 + c, v); return tu(g, 3, k, c, v); }
 export function fluid_synth_get_cc(y, k, c) { const g = G(y), v = g && g.cc.get(k * 128 + c); return v !== undefined ? v : c === 7 ? 100 : c === 10 ? 64 : c === 11 ? 127 : 0; }
 export function fluid_synth_set_gen(y, k, n, v) { const g = G(y); return g ? tu(g, 4, k, n, v) : -1; }
 export function fluid_synth_pitch_bend(y, k, v) { const g = G(y); return g && v >= 0 && v <= 16383 ? tu(g, 5, k, v) : -1; }
@@ -65,7 +96,7 @@ export function fluid_synth_all_sounds_off(y, k) { const g = G(y); return g ? tu
 export function fluid_synth_set_gain(y, v) { const g = G(y); if (g) { g.einst.laut = v; tu(g, 9, 0, v); } }
 export function fluid_synth_set_custom_filter(y, art, wie) { const g = G(y); return g && art === 2 ? tu(g, 10, 0, 1) : -1; } // nur der Hochpass, mehr braucht das Programm nicht
 export function fluid_synth_get_active_voice_count(y) { const g = G(y); return !g ? 0 : g.motor ? g.motor.stimmen.length : zahlen.stimmen; }
-export function fluid_synth_get_cpu_load() { return 0; } export function fluid_set_log_function() { return 0; } // der Tonfaden misst seine Last nicht
+export function fluid_synth_get_cpu_load() { return 100 * klang_last(); } export function fluid_set_log_function() { return 0; }
 
 // ---------- Rechnen ohne Lautsprecher ----------
 // Holt alles, was die Kanäle dieses Motors gerade gewählt haben. Danach rechnet fluid_synth_write_float ohne Lücken

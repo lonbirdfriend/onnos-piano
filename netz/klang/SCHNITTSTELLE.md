@@ -21,7 +21,7 @@ Die Seite braucht https oder localhost, sonst gibt es weder AudioWorklet noch Mi
 | `mikro.js` | Tonfaden für das Mikrofon |
 | `midi.js` | Keyboards |
 | `klaenge.py` | macht `daten/` aus `klaenge-klein/*.sf3` |
-| `pruefung/` | Vergleich mit FluidSynth, Randfälle, Last, Browserlauf |
+| `pruefung/` | Vergleich mit FluidSynth, Randfälle, Last, Browserlauf; `faden.mjs` und `haenger.mjs`: bleibt etwas hängen? |
 
 ## Start und Zustand (`motor.js`)
 
@@ -33,10 +33,16 @@ Die Seite braucht https oder localhost, sonst gibt es weder AudioWorklet noch Mi
 | `int klang_laeuft()` | 0, solange der Browser noch auf die erste Berührung wartet. Der Motor weckt sich bei jedem Klick und Tastendruck selbst |
 | `int klang_aufwecken()` | aus einem Klick heraus, etwa beim Vollbild. **Eine MIDI-Taste zählt für Browser nicht als Berührung**, es braucht vorher einen Klick auf der Seite |
 | `double klang_uhr()` | Sekunden der Audio-Uhr |
-| `klang_plan(double t)` | ab jetzt gelten alle Aufrufe an den Live-Motor zum Zeitpunkt `t` (Sekunden auf `klang_uhr`), auf das Sample genau. −1 = sofort. Für den Taktgeber: jeden Schritt etwa 50–100 ms voraus schreiben, danach wieder −1. Instrumentwechsel ebenso |
+| `klang_plan(double t)` | ab jetzt gelten alle Aufrufe an den Live-Motor zum Zeitpunkt `t` (Sekunden auf `klang_uhr`), auf das Sample genau. −1 = sofort. Für den Taktgeber: jeden Schritt etwa 50–100 ms voraus schreiben, danach wieder −1. Instrumentwechsel ebenso. Auf jedem Kanal bleibt die Reihenfolge der Aufrufe erhalten: Ein sofortiges Aus wartet auf das An, das dort schon geplant ist |
+| `double klang_in(double dann)` | der Zeitpunkt in `dann` Sekunden für `klang_plan`. Nicht `klang_uhr() + dann` nehmen, die Uhr springt in Schritten von 3 bis 40 ms |
+| `klang_hintergrund(f)` | wird etwa zehnmal in der Sekunde gerufen, solange die Seite verdeckt ist, auch wenn der Browser ihre Uhren bremst |
 | `double klang_verzug()` | Verzögerung bis zum Lautsprecher in Sekunden, soweit der Browser sie nennt |
 | `double klang_pegel(int seite)` | ersetzt `Pegelmesser.Lies`: 0 links, 1 rechts, 0 bis 1. Nur der Ton des Programms, nicht der des ganzen Rechners |
 | `int klang_verworfen()` | Töne, die nicht rechtzeitig geladen waren |
+| `double klang_last()` | Auslastung des Tonfadens, 1 = kommt gerade noch mit |
+| `int klang_erneuert()` | so oft wurde der Ausgang ersetzt |
+
+**Wenn es hakt**, hilft sich der Motor selbst: Hält der Browser den Ausgang an (Anruf, Kopfhörer, Sperre), staut sich nichts, und danach werden Klänge und Regler neu gesetzt. Steht die Audio-Uhr fünf Sekunden, obwohl der Browser „running“ sagt, oder ist der Tonfaden tot, kommt ein neuer Ausgang mit denselben Klängen, erst nach zehn Sekunden wieder und dann immer seltener. Ein Fehler oder eine kaputte Zahl im Tonfaden beendet nur, was gerade klingt. Über 80 % Auslastung klingen weniger Stimmen zugleich. Meldet sich die Seite sechs Sekunden nicht, lässt der Tonfaden alle Töne los.
 
 ## `libfluidsynth-3`
 
@@ -56,7 +62,7 @@ int  fluid_synth_all_notes_off(int y, int kanal)            int  fluid_synth_all
 int  fluid_synth_set_custom_filter(int y, int 2, int 2)     // nur der Hochpass je Kanal (Generatoren 61, 62)
 int  fluid_synth_get_active_voice_count(int y)              int  fluid_synth_get_cc(int y, int kanal, int regler)
 int[] fluid_synth_get_program(int y, int kanal)             // {sf, bank, programm} statt out
-int  fluid_set_log_function(...)                            double fluid_synth_get_cpu_load(int y)                      // tun nichts
+int  fluid_set_log_function(...)   // tut nichts              double fluid_synth_get_cpu_load(int y)                      // Prozent, wie klang_last
 ```
 
 * `synth.midi-channels`, `synth.polyphony`, `synth.gain` und `synth.reverb.active` werden beachtet. Hall und Chorus sind fest auf die Werte des Programms gestellt (Raum .5, Dämpfung .2, Breite .8, Pegel .7; Chorus 3, .6, .2, 4.25). `audio.driver` und Puffergrößen entscheidet der Browser.
@@ -65,7 +71,7 @@ int  fluid_set_log_function(...)                            double fluid_synth_g
 * `program_select` lädt im Hintergrund und kehrt sofort zurück. Ein Ton, dessen Probe noch fehlt, wartet bis 150 ms und setzt dann ein; danach wird er verworfen und zieht seine Probe beim Laden vor. Wird die Taste vorher losgelassen, klingt er mindestens 10 ms.
 * `new_fluid_defsfloader`, `fluid_sfloader_set_callbacks`, `fluid_synth_add_sfloader`: nicht nötig, `Klein.Anmelden` in der Webfassung auslassen.
 * Nur ein Motor kann am Lautsprecher hängen, ein zweiter Treiber liefert 0.
-* `noteon` tut nichts, solange der Browser den Ton noch sperrt, sonst käme beim ersten Klick alles auf einmal.
+* Solange der Browser den Ton noch sperrt, merkt sich der Motor nur Klänge und Regler. Töne verfallen, sonst käme beim ersten Klick alles auf einmal.
 
 ## Rechnen ohne Lautsprecher
 

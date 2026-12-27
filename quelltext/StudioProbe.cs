@@ -9,10 +9,18 @@ using System.Windows.Controls;
 
 namespace Klavier {
 partial class Fenster {
+#if NETZ
+    static IEnumerable<double> ProbeSchleife(Func<bool> tu) { while (tu()) yield return 5; }
+#endif
     void ProbeStudio(Action<string, bool> ok, Action<string> foto) {
         var ordner = Path.Combine(Path.GetTempPath(), "klavier-studio-" + Process.GetCurrentProcess().Id); var altOrdner = EigeneKlaenge.Ordner; EigeneKlaenge.Ordner = ordner; Action decken = () => { decke.BeginAnimation(OpacityProperty, null); decke.Opacity = 1; }; Func<Func<bool>, int, bool> bis = (f, ms) => { var u = Stopwatch.StartNew(); while (!f() && u.ElapsedMilliseconds < ms) Warte(15); return f(); };
         Wechsle("Looper"); loop.Leeren(); loop.SetzeTempo(150); SetzeBeat("Pop"); Waehle(instrumente[0], false); Warte(200); LoopKnopf(); Spiel(60, 300); Spiel(64, 300); LoopKnopf();
         Wechsle("Studio"); ok("Klänge vom Studio sind geladen", bis(() => studio.Bereit, 20000)); Warte(100); foto("studio");
+#if NETZ // Im Browser läuft der Taktgeber im selben Faden wie die Oberfläche. Er darf weder über sich selbst noch über einen Fehler stolpern
+        int schritte = 0; bool zuEnde = false; var schleife = new Thread(() => ProbeSchleife(() => { schritte++; Dispatcher.Invoke(new Action(() => { }), System.Windows.Threading.DispatcherPriority.Background); return !zuEnde; })); schleife.Start(); bis(() => schritte > 20, 3000); ok("Wartet der Taktgeber selbst auf die Oberfläche, läuft er danach weiter: " + schritte + " Schritte", schritte > 20 && schleife.IsAlive); zuEnde = true; ok("und hört auf, wenn er soll", bis(() => !schleife.IsAlive, 2000));
+        double stand = 0; int rufe = 0; Taktvorsprung.Takt(ref stand, .002, () => { rufe++; throw new InvalidOperationException("Probe: ein Fehler im Taktgeber, der hier so sein soll"); }); Taktvorsprung.Takt(ref stand, .002, () => { rufe++; return true; }); ok("Ein Fehler hält Studio und Looper nicht für immer an, der nächste Takt kommt", rufe > 20 && !Taktvorsprung.Drin && Stopwatch.Fest < 0);
+        string klage = null; new Thread(() => Studio.MitKlage(ProbeSchleife(() => { throw new Exception("Probe"); }), e => klage = e.Message)).Start(); ok("Geht beim Rechnen einer Musikdatei etwas schief, erfährt es die Seite", bis(() => klage == "Probe", 2000));
+#endif
         // Kasten: alles lesbar, nichts außerhalb
         var alle = StudioKasten.Alle(instrumente); ok(alle.Count + " fertige Bausteine in " + StudioKasten.Stile.Length + " Stilen, alle in ganzen Takten", alle.Count >= 24 && alle.All(m => m.Lang % 4 == 0 && m.Noten.Count > 0 && m.Noten.All(n => n.T >= 0 && n.T + n.D <= m.Lang + 1e-6)) && alle.Select(m => m.Id).Distinct().Count() == alle.Count);
         var weisse = new HashSet<int> { 0, 2, 4, 5, 7, 9, 11 }; ok("Alle Bausteine bleiben in jeder Harmonie auf den weißen Tasten", alle.Where(m => m.Folgt).All(m => m.Noten.All(n => Enumerable.Range(0, 6).All(a => weisse.Contains(Studio.InHarmonie(m, n, a) % 12)))));

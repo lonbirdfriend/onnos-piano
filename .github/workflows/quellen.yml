@@ -1,0 +1,29 @@
+# Legt die Quelltexte der LGPL-Bibliotheken als Release „quellen-1“ ab. Die LGPL verlangt sie dort, wo es auch das Programm gibt.
+# Einmal von Hand starten, sobald das Projekt öffentlich ist. Danach in inhalt/daten/kauf.txt eintragen: quellen=<Projektadresse>/releases/tag/quellen-1
+name: Quelltexte der Bibliotheken
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quellen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Holen
+        run: |
+          mkdir q; cd q; hole() { curl -fsSL --retry 4 --retry-delay 5 -o "$1" "$2"; }
+          hole fluidsynth-2.6.4.tar.gz https://github.com/FluidSynth/fluidsynth/archive/refs/tags/v2.6.4.tar.gz
+          hole libsndfile-1.2.2.tar.xz https://github.com/libsndfile/libsndfile/releases/download/1.2.2/libsndfile-1.2.2.tar.xz
+          hole mpg123-1.31.3.tar.bz2 https://www.mpg123.de/download/mpg123-1.31.3.tar.bz2
+          hole lame-3.100.tar.gz https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
+          for f in *.tar.*; do tar -tf "$f" >/dev/null || { echo "Kein gültiges Archiv: $f"; exit 1; }; done
+          sha256sum *.tar.* | tee SHA256SUMS.txt
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s\n' 'Quelltexte der Bibliotheken unter LGPL 2.1, die im Windows-Programm stecken: FluidSynth, libsndfile, mpg123 und LAME. Zum Spielen braucht man sie nicht.' '' 'Source code of the LGPL 2.1 libraries inside the Windows program: FluidSynth, libsndfile, mpg123 and LAME. You don’t need these to play.' > text.md
+          gh release create quellen-1 q/* -R "$GITHUB_REPOSITORY" --title 'Quelltexte der Bibliotheken / Library sources' --notes-file text.md --latest=false

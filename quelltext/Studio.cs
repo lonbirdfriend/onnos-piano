@@ -78,7 +78,7 @@ partial class Studio : IDisposable {
     readonly Dictionary<string, int> kanal = new Dictionary<string, int>(); readonly bool[] bereit = new bool[EchoAb * 3]; int laedt; Task kette; Instrument probeMit; double probeBpm;
     public Studio(Klang k) { this.k = k; lauf = new Ablauf(k) { Bereit = x => bereit[x], Schlag = Leuchte, Rate = x => rate[x], Dauer = x => dauer[x], Tempo = () => bpm }; probe = new Ablauf(k) { Bereit = x => bereit[x], Rate = x => rate[x], Dauer = x => dauer[x], Tempo = () => bpm }; for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); lauf.Spuren = Spuren.ToList(); SetzeStimmung(0); Fein.Filter(k); }
     internal bool OhneUhr; /* der Selbsttest gibt den Takt selbst vor */ public void Los() { if (faden != null || OhneUhr) return; faden = new Thread(Lauf) { IsBackground = true, Priority = ThreadPriority.Highest }; faden.Start(); }
-    public bool Spielt { get { return spielt || will; } } public bool Wartet { get { return will; } } public bool Bereit { get { return laedt == 0; } } public double Pos { get { lock (schloss) return spielt ? vorlauf > 0 ? lauf.Pos - vorlauf : Gehoert(lauf.Pos) : Anfang; } } public double Vorlauf { get { return vorlauf; } }
+    public bool Spielt { get { return spielt || will; } } public bool Wartet { get { return will; } } public bool Bereit { get { return laedt == 0; } } public double Pos { get { lock (schloss) return spielt ? vorlauf > 0 ? lauf.Pos - vorlauf + Math.Min(0, Seitdem) : Gehoert(lauf.Pos) : Anfang; } } public double Vorlauf { get { lock (schloss) return spielt ? VorlaufGehoert : vorlauf; } }
 
     // Womit ein Baustein wirklich klingt
     public Instrument Klingt(Muster m, int spur) { if (m.Art == "loop") return LoopKlaenge.Da(m.Mit, m.Lang, bpm); var s = spur >= 0 && spur < Spuren.Count ? Spuren[spur] : null; return s == null ? m.Mit : m.Beat ? s.Set ?? m.Mit : m.Fest ? m.Mit : s.Mit ?? m.Mit; }
@@ -143,9 +143,10 @@ partial class Studio : IDisposable {
     // ---------- Abspielen ----------
     double startZeit;
 #if NETZ // Der Browser rechnet ein Stück voraus. Zu sehen und zu treffen ist, was gerade klingt
+    double VorlaufGehoert { get { double s = Math.Min(0, Seitdem); return vorlauf > 0 ? vorlauf - s : aufnahme != null ? Math.Max(0, aufStart - lauf.Pos - s) : 0; } }
     double Gehoert(double p) { double s = Seitdem; if (s >= 0) return p; if (uhr.Elapsed.TotalSeconds <= startZeit) return Anfang; p += s; return p >= lauf.Von ? p : lauf.Kreis ? Math.Max(lauf.Von, p + lauf.Bis - lauf.Von) : lauf.Von; }
 #else
-    static double Gehoert(double p) { return p; }
+    double VorlaufGehoert { get { return vorlauf; } } static double Gehoert(double p) { return p; }
 #endif
     void Grenzen() { bool ber = BereichBis > BereichVon && BereichVon >= 0; if (aufnahme != null) { lauf.Von = aufStart; lauf.Bis = aufStart + aufnahme.Lang; lauf.Kreis = false; return; } if (dazu != null) { lauf.Von = dazuVon; lauf.Bis = dazuVon + dazuLang; lauf.Kreis = true; return; } lauf.Von = ber ? BereichVon : 0; lauf.Bis = ber ? BereichBis : Math.Max(Takt, Ende); lauf.Kreis = Kreis || ber; if (ber && spielt && lauf.Pos > lauf.Bis) lauf.Stelle(lauf.Von); }
     public void SetzeBereich(double von, double bis) { lock (schloss) { BereichVon = von; BereichBis = bis; if (bis > von) { Anfang = von; if (spielt && dazu == null && (lauf.Pos < von || lauf.Pos >= bis)) { lauf.Still(); lauf.Stelle(von); } } Grenzen(); } Version++; }
@@ -186,7 +187,7 @@ partial class Studio : IDisposable {
     public void NimmAuf(Instrument i, double start, int takte) {
         Los(); Halt(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
         lock (schloss) { aufStart = Math.Max(0, Math.Min(MaxLang - takte * Takt, start)); aufnahme = new Muster { Id = Muster.NeueId(), Name = i.Name, Mit = i, Lang = takte * Takt }; offen.Clear(); gehalten.Clear(); Anfang = aufStart; vorlauf = Takt; Grenzen(); will = true; } Version++; }
-    double AufPos { get { return will ? -9 : vorlauf > 0 ? -vorlauf : lauf.Pos - aufStart + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
+    double AufPos { get { return will ? -9 : vorlauf > 0 ? -vorlauf + Math.Min(0, Seitdem) : lauf.Pos - aufStart + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
     // Vom Keyboard gemeldet, siehe Klang.Mitschnitt
     public void Hoert(int typ, int a, int b) {
         lock (schloss) { FrageHoert(typ, a, b); if (typ == 11 && a == 64) { pedal = b >= 64; if (!pedal && aufnahme != null) { foreach (var t in gehalten) Los(t); gehalten.Clear(); } else if (!pedal) DazuPedal(); return; } if (aufnahme == null) { DazuHoert(typ, a, b); return; } double p = AufPos;
@@ -242,7 +243,8 @@ partial class Studio : IDisposable {
     Studio(Studio s) { var neu = new Dictionary<Muster, Muster>(); foreach (var m in s.Bausteine.Select(b => b.M).Distinct()) { var n = m.Kopie(); n.Id = m.Id; n.Sorte = m.Sorte; n.Paket = m.Paket; neu[m] = n; } Bausteine.AddRange(s.Bausteine.Select(b => new Baustein { M = neu[b.M], Spur = b.Spur, Stufen = b.Stufen, Start = b.Start, Lang = b.Lang, Fein = b.Fein })); foreach (var x in s.Spuren) { var y = x.Kopie(); y.Stumm = x.Stumm; y.Solo = x.Solo; Spuren.Add(y); } s.Harmonie.CopyTo(Harmonie, 0); bpm = s.bpm; tonart = s.tonart; Name = s.Name; }
 #if NETZ
     // fertig: Nummer der Musikdatei auf der Seite oder ein Fehler
-    public void AlsDatei(Action<double> stand, Func<bool> ab, Action<int, string> fertig) { Studio2 t; LoopKlaenge.Warten = true; try { t = new Studio2(this); } finally { LoopKlaenge.Warten = false; } new Thread(() => t.Schreib(stand, ab, fertig)).Start(); }
+    public void AlsDatei(Action<double> stand, Func<bool> ab, Action<int, string> fertig) { Studio2 t; LoopKlaenge.Warten = true; try { t = new Studio2(this); } finally { LoopKlaenge.Warten = false; } new Thread(() => MitKlage(t.Schreib(stand, ab, fertig), e => fertig(0, e.Message))).Start(); }
+    internal static IEnumerable<double> MitKlage(IEnumerable<double> l, Action<Exception> klage) { using (var e = l.GetEnumerator()) while (true) { double w; try { if (!e.MoveNext()) yield break; w = e.Current; } catch (Exception x) { klage(x); yield break; } yield return w; } } // sonst stünde „Musikdatei entsteht“ für immer da
 #endif
     class Studio2 {
         readonly SEr[] f; readonly List<StudioSpur> spuren; readonly Teil[] teile; readonly double bpm, bis;

@@ -31,6 +31,12 @@ foreach ($f in Get-ChildItem "$prog\daten" -Recurse -File -Filter *.txt | Where-
 [IO.File]::WriteAllText("$prog\daten\fassung.txt", "$Fassung`n", $utf8)
 $u = [regex]::Replace([IO.File]::ReadAllText("$prog\daten\update.txt"), '(?m)^quelle=.*$', "quelle=$Quelle"); [IO.File]::WriteAllText("$prog\daten\update.txt", $u, $utf8)
 if ($projekt -and -not (Hole-Angabe $daten 'projekt')) { $u = [regex]::Replace([IO.File]::ReadAllText("$prog\daten\kauf.txt"), '(?m)^projekt=.*$', "projekt=$projekt"); [IO.File]::WriteAllText("$prog\daten\kauf.txt", $u, $utf8) }
+# Konto und Board: Die Adresse und den öffentlichen Schlüssel von Supabase gibt die Webseite selbst heraus (konto/einstellungen.json). So stehen sie nirgends im Projekt. Klappt das nicht, gibt es das Programm eben ohne Konto
+$seite = ((Lies-Zeilen "$daten\online.txt") -match '^seite=https://') -replace '^seite=', '' | Select-Object -First 1
+if ($seite -and -not ((Lies-Zeilen "$daten\online.txt") -match '^konto_schluessel=.')) { try { [Net.ServicePointManager]::SecurityProtocol = 'Tls12'; $k = (Invoke-WebRequest "$seite/konto/einstellungen.json" -UseBasicParsing -TimeoutSec 30).Content | ConvertFrom-Json
+        if ($k.adresse -notmatch '^https://[a-z0-9.-]+$' -or $k.schluessel -notmatch '^sb_publishable_[\w-]+$') { throw 'die Seite nennt kein eingerichtetes Konto' }
+        $u = [regex]::Replace([regex]::Replace([IO.File]::ReadAllText("$prog\daten\online.txt"), '(?m)^konto_adresse=.*$', "konto_adresse=$($k.adresse)"), '(?m)^konto_schluessel=.*$', "konto_schluessel=$($k.schluessel)"); [IO.File]::WriteAllText("$prog\daten\online.txt", $u, $utf8); Write-Host "Konto: $($k.adresse)"
+    } catch { if ($Veroeffentlichen) { throw "Konto nicht eingetragen: $_" }; Write-Warning "Programm ohne Konto: $_" } }
 
 # ---------- Texte: {name} einsetzen, {nur suche} … {ende} auswählen. Dieselben Regeln wie in Rechtstexte.cs ----------
 $gilt = @(if ($Quelle) { 'suche' } else { 'ohnesuche' }) + $(if ($bau.Store) { 'store' } else { 'direkt' }); $bom = New-Object Text.UTF8Encoding $true; $eigene = 'Bedingungen', 'Terms', 'Datenschutz', 'Privacy', 'Sicherheit', 'Security', 'Fremdteile', 'Third-Party'

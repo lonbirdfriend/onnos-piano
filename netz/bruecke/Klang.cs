@@ -14,9 +14,12 @@ sealed class Stopwatch {
     public bool IsRunning { get { return an >= 0; } } public TimeSpan Elapsed { get { return TimeSpan.FromTicks((long)((sum + (an < 0 ? 0 : Nun - an)) * 1e7)); } } public long ElapsedMilliseconds { get { return (long)Elapsed.TotalMilliseconds; } }
 }
 static class Taktvorsprung {
-    public static bool Verdeckt; static double Weit { get { return Verdeckt ? 1.3 : .07; } } internal static double GeplantBis; internal static bool Drin;
+    // Bleibt der eine Faden länger hängen als geplant ist (Zeichnen, Sichern, Aufräumen), fehlen Töne. Wo das vorkommt, wird eine Weile etwas weiter voraus geplant
+    public static bool Verdeckt; static double stockt, zuletzt; internal static double Weit { get { return Verdeckt ? 1.3 : Math.Max(.07, Math.Min(.2, stockt * 1.2 + .02)); } } internal static bool Drin; static string geklagt;
+    static void Miss(double j) { double l = j - zuletzt; zuletzt = j; if (Verdeckt || l > 2) return; stockt = Math.Max(l, stockt * Math.Exp(-l / 8)); }
     // Holt auf, bis so weit voraus gerechnet ist. bis: der Stand dieser Schleife, 0 = neu
-    public static void Takt(ref double bis, double schritt, Func<bool> tu) { double j = Stopwatch.Jetzt, ziel = j + Weit; if (bis < j) bis = j; try { Drin = true; while (bis < ziel) { Stopwatch.Fest = bis; if (!tu()) { bis = 0; break; } bis += schritt; } } finally { Drin = false; Stopwatch.Fest = -1; } }
+    public static void Takt(ref double bis, double schritt, Func<bool> tu) { double j = Stopwatch.Jetzt; Miss(j); double ziel = j + Weit; if (bis < j) bis = j; try { Drin = true; while (bis < ziel) { Stopwatch.Fest = bis; if (!tu()) { bis = 0; break; } bis += schritt; } }
+        catch (Exception e) { bis = 0; var t = e.ToString(); if (t != geklagt) Leinwand.B.Sag("fehler", geklagt = t); } /* sonst wäre die Schleife zu Ende, und Studio oder Looper stünden für immer */ finally { Drin = false; Stopwatch.Fest = -1; } }
 }
 static class Fs {
     public delegate void LogFn(int stufe, string text, IntPtr daten); sealed class Stumm { public double Rest; } static readonly Dictionary<IntPtr, Stumm> stumm = new Dictionary<IntPtr, Stumm>(); // Motoren ohne Lautsprecher schreiben nur mit
@@ -28,8 +31,8 @@ static class Fs {
     static int Tu(IntPtr y, int art, int kan, double a = 0, double b = 0, double c = 0) {
         if (Schon(y, art, kan, a, b)) return 0; if (art == 6) gewaehlt[(long)y << 16 | (long)kan] = new[] { (int)a, (int)b, (int)c };
         Stumm s; if (stumm.TryGetValue(y, out s)) { if (s.Rest > 0) { B.KlangTu((int)y, 0, 0, 0, s.Rest, 0, 0); s.Rest = 0; } B.KlangTu((int)y, 0, art, kan, a, b, c); return 0; }
-        // Wer sofort etwas ändert, während Looper oder Studio schon Töne voraus geplant haben, kommt hinter diese: Sonst käme das Aus vor dem An. Nur die eigenen Tasten (Kanal 0) warten nie
-        double in_ = 0; if (Taktvorsprung.Drin) { in_ = Stopwatch.Vor; Taktvorsprung.GeplantBis = Math.Max(Taktvorsprung.GeplantBis, Stopwatch.Jetzt + in_); } else if (kan != 0) in_ = Math.Max(0, Taktvorsprung.GeplantBis - Stopwatch.Jetzt + .0005); B.KlangTu((int)y, in_, art, kan, a, b, c); return 0; }
+        // Wer sofort etwas ändert, während Looper oder Studio schon Töne voraus geplant haben, kommt auf demselben Kanal hinter diese: Sonst käme das Aus vor dem An. Darauf achtet der Motor (reihe in klang/motor.js)
+        B.KlangTu((int)y, Taktvorsprung.Drin ? Stopwatch.Vor : 0, art, kan, a, b, c); return 0; }
     public static bool SetDllDirectory(string p) { return true; } public static IntPtr fluid_set_log_function(int stufe, LogFn f, IntPtr daten) { return IntPtr.Zero; }
     public static IntPtr new_fluid_settings() { return (IntPtr)(int)B.Klang("einst", 0, 0, 0, null); } public static int fluid_settings_setstr(IntPtr s, string n, string v) { return 0; } public static int fluid_settings_setint(IntPtr s, string n, int v) { return (int)B.Klang("stell", (int)s, v, 0, n); } public static int fluid_settings_setnum(IntPtr s, string n, double v) { return (int)B.Klang("stell", (int)s, v, 0, n); }
     public static bool NurSchreiben; public static IntPtr new_fluid_synth(IntPtr s) { var y = (IntPtr)(int)B.Klang("motor", (int)s, 0, 0, null); if (NurSchreiben) Mitschrift(y); return y; } public static IntPtr new_fluid_audio_driver(IntPtr s, IntPtr y) { return (IntPtr)(int)B.Klang("treiber", (int)s, (int)y, 0, null); } public static void delete_fluid_audio_driver(IntPtr d) { B.Klang("treiberweg", (int)d, 0, 0, null); } public static void delete_fluid_synth(IntPtr y) { if (!stumm.Remove(y)) B.Klang("motorweg", (int)y, 0, 0, null); }

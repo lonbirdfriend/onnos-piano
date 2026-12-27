@@ -19,4 +19,4 @@ python werkzeug/worte.py .                      # every German text has an Engli
 
 **AI.** You may use it, much of this project was made that way. Check the result yourself and say so in the pull request.
 
-**Licence.** By contributing you agree that your work is published under the licence of this project (see `LICENSE`), and you confirm that you have the right to do so.
+**Licence.** By contributing you agree that your work is published under the licence of this project (see `LICENSE`), and you confirm that you have the right to do so. You also allow the maintainer to publish it as part of the official apps in the App Store, Google Play and the Microsoft Store, because the terms of those stores do not go well with the licence otherwise.
