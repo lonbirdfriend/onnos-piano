@@ -28,11 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Kontoangaben von der öffentlichen Seite # dieselben, die dort jeder Browser bekommt. Der Bau prüft, dass es der öffentliche Schlüssel ist
-        run: |
-          curl -fsS --retry 3 -m 30 "$KONTO_VON/konto/einstellungen.json" -o "$RUNNER_TEMP/konto.json"
-          node -e 'const k = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")); for (const [n, w] of [["ADRESSE", k.adresse], ["SCHLUESSEL", k.schluessel], ["WEGE", k.wege.join(",")]]) { if (!/^[\w:\/.,-]+$/.test(w)) throw new Error("KONTO_" + n); console.log("KONTO_" + n + "=" + w); }' "$RUNNER_TEMP/konto.json" >> "$GITHUB_ENV"
-          echo "KONTO_STAND=$(sha256sum "$RUNNER_TEMP/konto.json" | cut -c1-12)" >> "$GITHUB_ENV"
+      - name: Stand der Kontoangaben # netz/konto/bauen.mjs holt sie beim Webbau selbst von KONTO_VON. Hier nur ein Abdruck, damit nach einer Änderung neu gebaut wird
+        run: echo "KONTO_STAND=$(curl -fsS --retry 3 -m 30 "$KONTO_VON/konto/einstellungen.json" | sha256sum | cut -c1-12)" >> "$GITHUB_ENV"
       - name: Webfassung schon gebaut?
         id: web
         uses: actions/cache/restore@v4

@@ -65,7 +65,7 @@ public final class Haupt extends Activity {
     private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72;
     private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher;
     private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt; private String rueckkehr;
-    private int tastatur; private ProgressBar balken; private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
+    private int tastatur; private ProgressBar balken; private FrameLayout vorhang; private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
 
     @Override protected void onCreate(Bundle alt) {
         super.onCreate(alt); zeit("Fenster"); rahmen = new FrameLayout(this); setContentView(rahmen); rahmen.setOnApplyWindowInsetsListener(this::raender); vollbild(); ausrichtung(getResources().getConfiguration());
@@ -101,23 +101,31 @@ public final class Haupt extends Activity {
         WebSettings s = web.getSettings(); s.setJavaScriptEnabled(true); s.setDomStorageEnabled(true); s.setMediaPlaybackRequiresUserGesture(false); s.setUseWideViewPort(true); s.setSupportZoom(false); s.setTextZoom(100); // das Programm misst seine Schrift selbst
         s.setAllowFileAccess(false); s.setAllowContentAccess(false); s.setGeolocationEnabled(false); s.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() { @Override public WebResourceResponse shouldInterceptRequest(WebResourceRequest r) { return Auslieferung.nichts(404, "Not Found"); } });
-        web.setBackgroundColor(Color.TRANSPARENT); web.setAlpha(0); web.setOverScrollMode(View.OVER_SCROLL_NEVER); web.setVerticalScrollBarEnabled(false); web.setHorizontalScrollBarEnabled(false); web.setFocusableInTouchMode(true);
+        web.setBackgroundColor(getColor(R.color.nacht)); web.setOverScrollMode(View.OVER_SCROLL_NEVER); web.setVerticalScrollBarEnabled(false); web.setHorizontalScrollBarEnabled(false); web.setFocusableInTouchMode(true);
         web.setWebViewClient(new Seite()); web.setWebChromeClient(new Drumherum()); web.addJavascriptInterface(new Bruecke(), "OnnoNativ");
-        legeBalken(); rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); web.requestFocus(); eigeneSeite = true; web.loadUrl(Auslieferung.HERKUNFT + "/spielen/index.html");
+        rahmen.addView(web, new FrameLayout.LayoutParams(-1, -1)); legeVorhang(); web.requestFocus(); eigeneSeite = true; web.loadUrl(Auslieferung.HERKUNFT + "/spielen/index.html");
     }
-    /** Ein Balken unter der Kachel des Startbilds, damit man sieht, dass es vorangeht. Er liegt unter der Seite und verschwindet mit dem Startbild */
-    private void legeBalken() {
-        float d = getResources().getDisplayMetrics().density; balken = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal); balken.setMax(100); balken.setProgressTintList(getColorStateList(R.color.abendrot)); balken.setProgressBackgroundTintList(getColorStateList(R.color.hell).withAlpha(48)); balken.setContentDescription(getString(R.string.laedt));
-        FrameLayout.LayoutParams p = new FrameLayout.LayoutParams((int) (160 * d), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER); p.topMargin = (int) (96 * d); rahmen.addView(balken, p); balken.setProgress(8);
+    /** Das Startbild noch einmal über der Seite, mit einem Balken unter der Kachel. Die Seite malt darunter schon: Wäre sie stattdessen durchsichtig, malte sie gar nicht, und nach dem Startbild bliebe es sekundenlang dunkel */
+    private void legeVorhang() {
+        float d = getResources().getDisplayMetrics().density; vorhang = new FrameLayout(this); vorhang.setBackgroundResource(R.drawable.start); vorhang.setClickable(true); vorhang.setFocusable(false); rahmen.addView(vorhang, new FrameLayout.LayoutParams(-1, -1));
+        balken = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal); balken.setMax(100); balken.setProgressTintList(getColorStateList(R.color.abendrot)); balken.setProgressBackgroundTintList(getColorStateList(R.color.hell).withAlpha(48)); balken.setContentDescription(getString(R.string.laedt));
+        FrameLayout.LayoutParams p = new FrameLayout.LayoutParams((int) (160 * d), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER); p.topMargin = (int) (96 * d); vorhang.addView(balken, p); balken.setProgress(8);
     }
-    /** Startbild weg. Die Seite hat danach ihr eigenes Ladebild mit Fortschritt */
-    private void zeige(WebView w) { if (w == web && w.getAlpha() == 0) zeit("Startbild geht"); if (w == web && w.getAlpha() == 0) w.animate().alpha(1).setDuration(200).withEndAction(() -> { if (w == web) getWindow().setBackgroundDrawableResource(R.color.nacht); if (balken != null) { rahmen.removeView(balken); balken = null; } }); }
+    /** Wartet, bis die Seite wirklich etwas gemalt hat (ihr eigenes Ladebild mit Fortschritt). Nach zwanzig Sekunden geht der Vorhang auf jeden Fall weg */
+    private void wartAufBild(WebView w, long bis) {
+        if (w != web || vorhang == null) return; if (SystemClock.elapsedRealtime() > bis) { zeige(w); return; }
+        w.evaluateJavascript("performance.getEntriesByName('first-contentful-paint').length", a -> { if (w != web || vorhang == null) return; if ("1".equals(a)) w.postVisualStateCallback(1, new WebView.VisualStateCallback() { @Override public void onComplete(long n) { zeige(w); } }); else h.postDelayed(() -> wartAufBild(w, bis), 100); });
+    }
+    private void zeige(WebView w) {
+        if (w != web || vorhang == null) return; View v = vorhang; vorhang = null; balken = null; zeit("Startbild geht"); getWindow().setBackgroundDrawableResource(R.color.nacht);
+        v.animate().alpha(0).setDuration(200).withEndAction(() -> rahmen.removeView(v));
+    }
 
     private final class Seite extends WebViewClient {
         @Override public WebResourceResponse shouldInterceptRequest(WebView w, WebResourceRequest r) { return lager.antworte(r); }
         @Override public boolean shouldOverrideUrlLoading(WebView w, WebResourceRequest r) { if (Auslieferung.eigen(r.getUrl())) return false; if (r.isForMainFrame() && r.hasGesture()) oeffne(r.getUrl().toString()); return true; }
         @Override public void onPageStarted(WebView w, String u, android.graphics.Bitmap b) { eigeneSeite = Auslieferung.eigen(u); fertig = false; midi.neueSeite(); zeit("Seite beginnt"); }
-        @Override public void onPageCommitVisible(WebView w, String u) { zeit("Seite da"); w.postVisualStateCallback(1, new WebView.VisualStateCallback() { @Override public void onComplete(long n) { h.postDelayed(() -> zeige(w), 60); } }); h.postDelayed(() -> zeige(w), 1500); }
+        @Override public void onPageCommitVisible(WebView w, String u) { zeit("Seite da"); wartAufBild(w, SystemClock.elapsedRealtime() + 20_000); h.postDelayed(() -> zeige(w), 20_000); }
         @Override public boolean onRenderProcessGone(WebView w, RenderProcessGoneDetail d) {
             Log.e("Onno", "Seite beendet, abgestürzt: " + d.didCrash()); if (w != web) { w.destroy(); return true; }
             rahmen.removeView(w); w.destroy(); web = null; fertig = eigeneSeite = false; anmeldung = suche = -1; if (dateien != null) { dateien = null; } mikro = null; getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
