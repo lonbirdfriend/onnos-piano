@@ -71,6 +71,7 @@ jobs:
           [ -n "$ANDROID_SCHLUESSEL_NAME_PASSWORT" ] || unset ANDROID_SCHLUESSEL_NAME_PASSWORT
           c=0; "$RUNNER_TEMP/gradle-$GRADLE/bin/gradle" -p app/android --no-daemon --console=plain :app:assembleProbe :app:bundleRelease :app:lintRelease || c=$?; rm -f "$RUNNER_TEMP/schluessel"; exit $c
       - name: Was ist drin?
+        id: pakete
         run: |
           mkdir -p ergebnis; cp app/android/app/build/reports/lint-results-release.* ergebnis/ || true; B="$ANDROID_HOME/build-tools/36.0.0"; A=app/android/app/build/outputs; ls -l $A/apk/probe/*.apk $A/bundle/release/*.aab
           "$B/aapt2" dump badging $A/apk/probe/app-probe.apk | tee ergebnis/apk.txt; "$B/apksigner" verify --verbose $A/apk/probe/app-probe.apk | head -8; ! unzip -l $A/apk/probe/app-probe.apk | grep '\.so$'
@@ -99,7 +100,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 5
       - uses: actions/upload-artifact@v4
-        if: env.PAKETE == 'true'
+        if: ${{ !cancelled() && env.PAKETE == 'true' && steps.pakete.outcome == 'success' }} # auch wenn der Emulator zu langsam war. Der Lauf bleibt dann trotzdem rot
         with:
           name: onnos-klavier-android
           path: |
