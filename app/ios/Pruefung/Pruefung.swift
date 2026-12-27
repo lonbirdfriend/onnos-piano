@@ -121,21 +121,27 @@ final class Pruefung: XCTestCase {
         const noten = [0, 0x90, 60, 80, 0x60, 0x80, 60, 0, 0, 0x90, 64, 80, 0x60, 0x80, 64, 0, 0, 0x90, 67, 80, 0x60, 0x80, 67, 0, 0, 0xFF, 0x2F, 0], mid = [77, 84, 104, 100, 0, 0, 0, 6, 0, 0, 0, 1, 0, 96, 77, 84, 114, 107, 0, 0, 0, noten.length, ...noten];
         await ios({ was: 'probedatei', name: 'Probe Lied.mid', daten: b64(mid) }); await warte(5000); await stand('bild-mid'); await warte(2500); void onnoIos.geh('Studio'); await warte(2500); await stand('bild-kurz'); await warte(2500);
         await t('fenster', () => H('bluetooth', {})); await stand('fenster'); await warte(5000);
-        await stand('teilen'); await t('teilen', () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); }, 60000);
+        const gib = () => { H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 1, teile: 2, daten: btoa('Moin ') }); return H('speichern', { name: 'Probe Ü.txt', art: 'text/plain', teil: 2, teile: 2, daten: btoa('Onno') }); };
+        await ios({ was: 'probeblick', popover: true }); await stand('popover'); await t('popover', gib, 25000); r.blick1 = await ios({ was: 'probeblick', popover: false }); await warte(1500);
+        await stand('teilen'); await t('teilen', gib, 40000); r.blick2 = await ios({ was: 'probeblick' }); await warte(1500);
+        /* Das Fenster verschwindet, ohne dass sich das System meldet */ await t('weg', () => { const p = H('teilen', { adresse: 'https://example.com/', titel: 'x' }); warte(2500).then(() => ios({ was: 'probeweg' })); return p; }, 12000);
         await t('unfug', () => H('oeffne', { adresse: 'javascript:alert(1)' }).then(x => x[0])); await warte(500); await stand('absturz ' + JSON.stringify(r)); await warte(3000); await ios({ was: 'probeabsturz' }); return null;
         """)
         for o in ["bild-mid", "bild-kurz"] { warte(180, { $0 == o }); bild(o) }
         warte(20, { $0 == "fenster" }); sleep(1); bild("keyboards"); app.navigationBars.buttons.firstMatch.tap()
-        warte(20, { $0 == "teilen" }); _ = app.otherElements["ActivityListView"].firstMatch.waitForExistence(timeout: 8); sleep(2); bild("teilen")
-        // Zu geht es je nach System und Gerät anders. Offen heißt: Liste noch da. Ist sie weg und die Seite wartet weiter, liegt der Fehler in der App
-        let liste = app.otherElements["ActivityListView"].firstMatch, kreuz = app.buttons.matching(NSPredicate(format: "identifier == 'header.closeButton' OR label IN {'Close', 'Schließen', 'Fertig', 'Done'}")).firstMatch
-        for w in 1...4 where stand == "teilen" {
-            print("ERGEBNIS Teilen \(w): Liste \(liste.exists), Knopf \(kreuz.exists ? "\(kreuz.label) \(kreuz.frame) \(kreuz.isHittable)" : "keiner"), Fenster \(app.frame)")
-            if kreuz.exists, w < 3 { kreuz.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() } else if w % 2 == 1 { tippe(0.02, 0.5) } else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.98))) }
-            sleep(2)
+        for o in ["popover", "teilen"] {
+            guard warte(40, { $0 == o || $0.hasPrefix("absturz") }) == o else { continue }
+            let liste = app.otherElements["ActivityListView"].firstMatch; _ = liste.waitForExistence(timeout: 8); sleep(2); bild(o)
+            // Ein Knopf, wo es einen gibt, sonst daneben tippen, zuletzt wischen
+            let kreuz = app.buttons.matching(NSPredicate(format: "identifier == 'header.closeButton' OR label IN {'Close', 'Schließen'}")).firstMatch
+            for w in 1...3 where stand == o {
+                print("ERGEBNIS \(o) \(w): Liste \(liste.exists), Knopf \(kreuz.exists ? "\(kreuz.label) \(kreuz.frame)" : "keiner")")
+                if w == 1, kreuz.exists { kreuz.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() } else if w == 1, o == "teilen", UIDevice.current.userInterfaceIdiom == .phone { tippe(0.954, 0.095) } else if w < 3 { tippe(0.02, 0.5) } else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.98))) }
+                sleep(2)
+            }
+            if stand == o { bild(o + "-offen") }
         }
-        if stand == "teilen" { print("ERGEBNIS Teilen Knöpfe: \(app.buttons.allElementsBoundByIndex.prefix(25).map { $0.identifier + "|" + $0.label })"); bild("teilen-offen") }
-        let s = warte(65, { $0.hasPrefix("absturz") }); print("ERGEBNIS Dateien: \(s)"); XCTAssertTrue(s.contains("\"teilen\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"unfug\":false"), s)
+        let s = warte(65, { $0.hasPrefix("absturz") }); print("ERGEBNIS Dateien: \(s)"); XCTAssertTrue(s.contains("\"teilen\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"weg\":[true,{\"gut\":false}]"), s); XCTAssertTrue(s.contains("\"unfug\":false"), s)
         let bis = Date() + 60; while Date() < bis, stand != "NEU GELADEN" { usleep(300_000) }
         XCTAssertEqual(stand, "NEU GELADEN"); sleep(8); bild("nach-absturz")
     }

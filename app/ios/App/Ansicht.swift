@@ -113,18 +113,11 @@ final class Ansicht: UIViewController {
     }
     func zeige(_ v: UIViewController) { oberste.present(v, animated: true) }
     func teile(_ dinge: [Any], titel: String, _ fertig: @escaping (Bool) -> Void) {
-        let v = UIActivityViewController(activityItems: dinge, applicationActivities: nil)
-        v.title = titel
-        v.excludedActivityTypes = [.saveToCameraRoll, .assignToContact, .addToReadingList] // „In Dateien sichern“ bleibt. Für die Fotosammlung bräuchte es eine Erlaubnis
-        var einmal: ((Bool) -> Void)? = fertig
-        v.completionWithItemsHandler = { [weak v] art, ja, _, _ in
-            // Bricht jemand nur eine der Möglichkeiten ab, bleibt das Fenster offen und meldet sich später noch einmal
-            if !ja, art != nil, let v, v.presentingViewController != nil, !v.isBeingDismissed { return }
-            einmal?(ja); einmal = nil
-        }
-        if let p = v.popoverPresentationController { p.sourceView = view; p.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1); p.permittedArrowDirections = [] }
-        zeige(v)
+        let x = Teilen(dinge, titel: titel, fertig)
+        teilen?.schliesse(); teilen = x
+        x.zeige(auf: oberste)
     }
+    private weak var teilen: Teilen?
     fileprivate func frage(_ text: String, _ knoepfe: [(String, UIAlertAction.Style, (UIAlertController) -> Void)], feld: String? = nil) {
         let a = UIAlertController(title: nil, message: text, preferredStyle: .alert)
         if let feld { a.addTextField { $0.text = feld } }
@@ -169,7 +162,7 @@ extension Ansicht: WKNavigationDelegate, WKDownloadDelegate {
     // iOS hat den Prozess der Seite beendet, meist weil der Speicher knapp war. Der Spielstand ist gesichert, also neu laden
     func webViewWebContentProcessDidTerminate(_ w: WKWebView) {
         guard w === web else { dismiss(animated: true); return }
-        bruecke.vonVorn(); seiteDa = false; zeigeStartbild()
+        teilen?.schliesse(); bruecke.vonVorn(); seiteDa = false; zeigeStartbild()
         let jetzt = Date()
         abstuerze = abstuerze.filter { jetzt.timeIntervalSince($0) < 60 } + [jetzt]
         if hinten || UIApplication.shared.applicationState == .background { neuLaden = true } else if abstuerze.count > 3 { kaputt() } else { laden() }

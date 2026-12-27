@@ -71,6 +71,8 @@ final class Bruecke: NSObject, WKScriptMessageHandler, WKScriptMessageHandlerWit
         case "probedatei":
             if let z = try? Ablage.platz(a["name"] as? String ?? ""), let d = Data(base64Encoded: a["daten"] as? String ?? ""), (try? d.write(to: z)) != nil { ansicht?.oeffne([z]) }
             antwort(true, nil)
+        case "probeblick": Teilen.alsPopover = a["popover"] as? Bool ?? false; antwort(Teilen.blick, nil)
+        case "probeweg": ansicht?.dismiss(animated: true); antwort(true, nil)
         case "probeabsturz": antwort(true, nil); web?.perform(NSSelectorFromString("_killWebContentProcessAndResetState"))
         case "probekeyboard": antwort(Int(midi.probekeyboard()), nil)
         case "probeton": antwort(Int(midi.probeton((a["worte"] as? [Int] ?? []).map { UInt32(truncatingIfNeeded: $0) })), nil)

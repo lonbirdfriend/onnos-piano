@@ -21,7 +21,7 @@ Stand Dezember 2026. Die Regeln dazu stehen bei Apple: <https://developer.apple.
 7. Unter „Actions“ > „App iOS“ > „Run workflow“ das Häkchen „Signieren und zu TestFlight hochladen“ setzen. Der Lauf baut alles neu, prüft auf iPhone und iPad und lädt dann hoch. Danach liegt die Fassung nach einiger Bearbeitungszeit bei Apple in TestFlight. Damit der Knopf erscheint, muss `.github/workflows/app-ios.yml` auf dem Hauptzweig liegen.
 8. Vor dem Einreichen einmal auf einem echten iPhone und einem echten iPad durchgehen, siehe Abschnitt 9.
 
-Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig „Mit Apple anmelden“ (Regel 4.8). Dafür bei Apple eine Service-ID und einen Schlüssel anlegen und in Supabase eintragen. Ohne das zeigt die App nur die Anmeldung per E-Mail-Code, das ist erlaubt. In Supabase muss `onnosklavier://konto/zurueck` als Rückkehradresse zugelassen sein.
+Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig „Mit Apple anmelden“ (Regel 4.8). Dafür bei Apple eine Service-ID und einen Schlüssel anlegen und in Supabase eintragen. Ohne „Mit Apple anmelden“ blendet die App Google auf iPhone und iPad aus. Dann bleibt das eigene Konto mit E-Mail und Passwort (in Arbeit), das ist ohne Weiteres erlaubt. Solange es das noch nicht gibt und die Webseite nur Google anbietet, läuft die App ganz ohne Anmeldung; dann in Abschnitt 7 die Sätze zu Konto und Board streichen. In Supabase muss `onnosklavier://konto/zurueck` als Rückkehradresse zugelassen sein.
 
 ## 2. Name und Texte
 
@@ -155,11 +155,13 @@ Vorschlag für die Reihenfolge: Lied mit leuchtender Taste, Lernweg, Studio, Loo
 >
 > Local network permission is only requested if the user switches on "MIDI over Wi-Fi".
 >
-> User-generated content: the board shows songs (note data only, no audio, no chat). Every song can be reported, every artist can be blocked, titles are filtered before publishing, and users accept the board rules before their first upload. Reports are handled within 24 hours. Contact address: in the app under "Privacy and contact".
+> User-generated content: the board shows songs (note data only, no audio, no chat). Every song can be reported, every artist can be blocked, titles are filtered before publishing, and users accept the board rules before their first upload. Reports are handled promptly, usually within one day. Contact address: in the app under "Privacy and contact".
 >
-> Test account: (E-Mail und Weg zum Code hier eintragen)
+> Test account: (E-Mail) / (Passwort)
 
-Zum Testkonto: Die Anmeldung läuft über einen Code per E-Mail. Die Prüfer kommen an kein Postfach, also in Supabase eine Prüfadresse mit festem Code hinterlegen („Test OTP“) und beides hier eintragen. Ob die Zusage „24 Stunden“ stimmt, entscheidet der Betreiber; sonst den Satz ändern.
+Zum Testkonto: In der App ein eigenes Konto mit E-Mail und Passwort anlegen, die Adresse bestätigen und beides nur in App Store Connect eintragen, nie ins Projekt. Vorher selbst einmal damit anmelden.
+
+**Vom Betreiber zu bestätigen:** „promptly, usually within one day“ (zeitnah, in der Regel innerhalb eines Tages) ist ein Vorschlag. Passt das nicht, den Satz ändern.
 
 ## 8. Prüfliste vor dem Einreichen
 
@@ -179,6 +181,6 @@ Der Simulator kann das nicht zeigen:
 * USB-Keyboard an- und abstecken, Bluetooth-Keyboard finden, MIDI vom Mac übers WLAN
 * **Teilen auf einem iPhone mit iOS 26, quer gehalten: Lässt sich das Fenster ohne Auswahl wieder schließen?** Im Simulator (26.5) fehlte der Knopf, und weder Tippen daneben noch Wischen half. Mit iOS 27.2 geht es. Vor dem Einreichen klären
 * Mikrofon: Onno hört ein echtes Klavier, danach ist der Ton wieder laut und kommt aus dem Lautsprecher
-* Anmelden mit Google, Apple und E-Mail, zurück in der App
+* Konto anlegen und anmelden mit E-Mail und Passwort, dazu Google und Apple, falls eingerichtet, und zurück in der App
 * Ältere Geräte mit iOS 16.4: Startzeit und Speicher
 * Spielstand nach langer Pause und bei fast vollem Speicher. Er übersteht Neustarts, aber WebKit sagt keinen dauerhaften Speicher zu. Sicher ist er im freiwilligen Konto
