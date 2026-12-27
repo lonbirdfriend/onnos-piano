@@ -32,9 +32,13 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: fertig
-          key: web-aot-${{ hashFiles('netz/**', 'webseite/**', 'quelltext/**', 'inhalt/**', 'klaenge-klein/**', 'global.json', 'api/**') }}
+          key: web-aot-${{ vars.KONTO_ADRESSE != '' && vars.KONTO_WEGE || 'ohne' }}-${{ hashFiles('netz/**', 'webseite/**', 'quelltext/**', 'inhalt/**', 'klaenge-klein/**', 'global.json', 'api/**') }}
       - name: Webfassung bauen wie bei Vercel
         if: steps.web.outputs.cache-hit != 'true'
+        env: # öffentliche Angaben wie bei Vercel (Settings, Variables). Fehlen sie, hat die App keine Anmeldung und kein Board
+          KONTO_ADRESSE: ${{ vars.KONTO_ADRESSE }}
+          KONTO_SCHLUESSEL: ${{ vars.KONTO_SCHLUESSEL }}
+          KONTO_WEGE: ${{ vars.KONTO_WEGE }}
         run: bash netz/vercel.sh
       - name: Webfassung merken # gleich hier, sonst fehlt sie, wenn später etwas scheitert
         if: steps.web.outputs.cache-hit != 'true'
