@@ -12,7 +12,9 @@ using IO = System.IO;
 namespace Klavier {
 static partial class Netz {
     // ---------- Texte: daten/netz.txt, Deutsch wie im Quelltext, dann Deutsch und Englisch für den Browser. In der App gilt davor daten/app.txt ----------
-    static Dictionary<string, string> worte; public static Dictionary<string, string> Worte { get { if (worte != null) return worte; var w = new Dictionary<string, string>(); foreach (var d in Online.App ? new[] { "daten/netz.txt", "daten/app.txt" } : new[] { "daten/netz.txt" }) if (IO.File.Exists(d)) foreach (var z in IO.File.ReadAllLines(d, Encoding.UTF8)) { var t = z.Split('\t'); if (t.Length > 2 && z[0] != '#') w[t[0].Replace("\\n", "\n")] = t[Spr.En ? 2 : 1].Replace("\\n", "\n"); } return worte = w; } }
+    static Dictionary<string, string> worte; public static Dictionary<string, string> Worte { get { if (worte != null) return worte; var w = new Dictionary<string, string>(); foreach (var d in Online.App ? new[] { "daten/netz.txt", "daten/app.txt" } : new[] { "daten/netz.txt" }) if (IO.File.Exists(d)) foreach (var z in IO.File.ReadAllLines(d, Encoding.UTF8)) { var t = z.Split('\t'); if (t.Length > 2 && z[0] != '#' && !(Online.Rechner && d == "daten/app.txt" && NurFinger(t[0], t[1]))) w[t[0].Replace("\\n", "\n")] = t[Spr.En ? 2 : 1].Replace("\\n", "\n"); } if (Online.Rechner) foreach (var c in "ACDTVXYZ") w["Strg+" + c] = "Cmd+" + c; return worte = w; } }
+    // Auf dem Mac gibt es Maus und Tasten. Was app.txt nur wegen des Fingers anders sagt, gilt dort nicht
+    static bool NurFinger(string k, string v) { return Regex.IsMatch(k, @"[Kk]lick|Maus|[Tt]astatur|Leertaste|Entf|\(Esc\)|Pfeiltaste|hierher|Strg") && !Regex.IsMatch(k, "Browser|Windows") && (!k.Contains("Strg") || v.Contains("Tipp")); }
     // Die 16 Klaviertasten der Computertastatur in der Reihenfolge der Töne, wie sie hier heißen
     public static string Buchstaben = "AWSEDFTGZHUJKOLP";
     public static Action Zwischendurch; // ruft die Seite zwischen den Bildern alle paar Millisekunden auf

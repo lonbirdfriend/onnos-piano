@@ -52,7 +52,18 @@ partial class Fenster {
         VerInstrument(i.Name);
         var alt = aktuell; aktuell = i; if (melden) OnnoInstrument(i.Name); int nr = ++wahlNr; tasten.Farbe = F.Gruppe(i.Gruppe); tasten.InvalidateVisual(); if (melden && tab != "Looper" && (tab != "Instrumente" || held == null || held.Visibility != Visibility.Visible)) Hinweis(i.Symbol, i.Name, F.Gruppe(i.Gruppe));
         if (tab == "Instrumente") { if (anfang == null && filter != "Alle" && i.Gruppe != filter) { filter = "Alle"; ZeigeInstrumente(); } else { Male(alt); Male(i); HeldZeigen(); Button b; if (melden && kacheln.TryGetValue(i, out b)) b.BringIntoView(); } } else if (tab == "Looper") DuSpielst();
-        Task.Factory.StartNew(() => { lock (klang) if (nr == wahlNr) { if (!geladen) klang.Waehle(i); loop.Bereit(loop.Neu); } }).ContinueWith(t => { klangDa = true; if (t.IsFaulted) Hinweis("ph-x-bold", t.Exception.InnerException.Message, F.C("#FF5D6C")); }, TaskScheduler.FromCurrentSynchronizationContext());
+        Task.Factory.StartNew(() => { lock (klang) if (nr == wahlNr) { if (!geladen) klang.Waehle(i); loop.Bereit(loop.Neu); } }).ContinueWith(t => { klangDa = true; if (t.IsFaulted) Hinweis("ph-x-bold", t.Exception.InnerException.Message, F.C("#FF5D6C"));
+#if NETZ
+            else if (!Program.Test && anfang == null && alt != null) KlangKommt(i, nr);
+#endif
+        }, TaskScheduler.FromCurrentSynchronizationContext());
     }
+#if NETZ
+    // Im Browser kommt jeder Klang erst aus dem Netz. Dauert das spürbar, steht es da, und auch, wenn er da ist
+    System.Windows.Threading.DispatcherTimer klangUhr;
+    void KlangKommt(Instrument i, int nr) {
+        if (klangUhr != null) klangUhr.Stop(); int n = 0; var u = klangUhr = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromMilliseconds(400) };
+        u.Tick += (s, e) => { if (nr != wahlNr) { u.Stop(); return; } if (klang.Da(0)) { u.Stop(); if (n > 0) Hinweis(i.Symbol, i.Name, F.Gruppe(i.Gruppe)); return; } if (n++ % 8 == 0) Hinweis(i.Symbol, Spr.F("{0} lädt noch einen Moment …", Spr.T(i.Name)), F.Gruppe(i.Gruppe)); if (n > 150) u.Stop(); }; u.Start(); }
+#endif
 }
 }

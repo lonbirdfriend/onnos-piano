@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote, parse_qs
 HIER = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); W = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else HIER); sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf8'); faul = []
 def lies(p):
     with open(p, encoding='utf8') as f: return f.read()
-seiten = [os.path.join(o, d) for o, x, l in os.walk(W) for d in l if d.endswith('.html') and not {'vorlage', 'werkzeug', 'spielen', 'entwurf'} & set(os.path.relpath(o, W).split(os.sep))]
+seiten = [os.path.join(o, d) for o, x, l in os.walk(W) for d in l if d.endswith('.html') and d != '404.html' and not {'vorlage', 'werkzeug', 'spielen', 'entwurf'} & set(os.path.relpath(o, W).split(os.sep))]
 def ziel(seite, v): u = urlsplit(html.unescape(v)); p = os.path.normpath(os.path.join(os.path.dirname(seite), unquote(u.path))) if u.path else seite; return (os.path.join(p, 'index.html') if os.path.isdir(p) else p), u
 sperr = os.path.join(HIER, '..', 'arbeit', 'sperrliste.txt'); verboten = re.compile('|'.join(z.strip() for z in lies(sperr).splitlines() if z.strip() and z[0] != '#'), re.I) if os.path.exists(sperr) else None  # Namen, die hier nicht stehen sollen
 werte = json.loads(lies(os.path.join(HIER, 'werte.json'))); eigen = [x for x in list(werte['impressum'].values()) + [werte['domain'], werte['repo']] if x]
@@ -15,7 +15,7 @@ for s in seiten:
     r = t
     for x in eigen: r = r.replace(html.escape(x), '')
     if verboten and verboten.search(r): faul.append(k + ': Wort aus der Sperrliste')
-    for r in re.findall(r'\{\{|\{%|\{!|\{\w+\}', re.sub(r'<script.*?</script>|data-maus="[^"]*"', '', t, flags=re.S)): faul.append(k + ': Platzhalterrest ' + r)
+    for r in re.findall(r'\{\{|\{%|\{!|\{\w+\}', re.sub(r'<script.*?</script>|data-(?:maus|worte)="[^"]*"', '', t, flags=re.S)): faul.append(k + ': Platzhalterrest ' + r)
     if '<img alt' in t or re.search(r'<img(?![^>]*\bsrc="[^"]+")', t): faul.append(k + ': Bild ohne Quelle')
     if len(re.findall('<h1', t)) != (0 if k.startswith('w' + os.sep) else 1): faul.append(k + ': Zahl der h1')
     for a, v in re.findall(r'\b(href|src)="([^"]*)"', t):

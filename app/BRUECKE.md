@@ -1,6 +1,6 @@
 # Die Apps: eine Hülle, eine Brücke
 
-Android- und iOS-App sind dünne eigene Hüllen (Java, Swift) um dieselbe Webfassung, die auch auf der Seite läuft. Programm, Inhalte und Klänge liegen vollständig in der App, sie startet und spielt ohne Internet. Fremde Bibliotheken braucht keine der beiden.
+Die Programme für Android, iOS und Mac sind dünne eigene Hüllen (Java, Swift) um dieselbe Webfassung, die auch auf der Seite läuft. Programm, Inhalte und Klänge liegen vollständig in der App, sie startet und spielt ohne Internet. Fremde Bibliotheken braucht keine davon.
 
 | Ordner | Inhalt |
 |---|---|
@@ -9,6 +9,7 @@ Android- und iOS-App sind dünne eigene Hüllen (Java, Swift) um dieselbe Webfas
 | `app/rechtstexte.json` | Datenschutz und Lizenzen, wie sie in der App stehen (deutsch, englisch) |
 | `app/android/` | Gradle-Projekt, Paket `de.onnosklavier.app` |
 | `app/ios/` | Xcode-Projekt, dieselbe Kennung |
+| `app/mac/` | Mac-Programm, nimmt einen Teil der Dateien aus `app/ios/App`, siehe `app/mac/LIES.md` |
 | `netz/spielen/huelle.js` | die Webseite der Brücke. Außerhalb der App tut sie nichts |
 
 ## Herkunft (Origin)
@@ -16,7 +17,7 @@ Android- und iOS-App sind dünne eigene Hüllen (Java, Swift) um dieselbe Webfas
 Sie darf sich nie ändern, sonst sind alle Spielstände weg. Darum hängt sie nicht an der Webadresse:
 
 * Android: `https://appassets.androidplatform.net/` (von Google dafür reserviert), beantwortet von `shouldInterceptRequest`
-* iOS: `onno://app/`, beantwortet von `WKURLSchemeHandler`
+* iOS und Mac: `onno://app/`, beantwortet von `WKURLSchemeHandler`
 
 Dahinter liegt `app/web/` mit demselben Aufbau wie die Webseite: `/spielen/`, `/klang/`, `/konto/`, Rechtstexte. Start ist `/spielen/index.html`. `/api/…` gibt es dort nicht, solche Aufrufe gehen an `seite` aus `app/werte.json`.
 
@@ -25,13 +26,13 @@ Dahinter liegt `app/web/` mit demselben Aufbau wie die Webseite: `/spielen/`, `/
 Seite an Hülle, immer ein JSON-Text `{"nr":7,"was":"teilen", …}`:
 
 * Android: `window.OnnoNativ.postMessage(text)` (`addJavascriptInterface`, nur für die eigene Herkunft)
-* iOS: `webkit.messageHandlers.onno.postMessage(text)`
+* iOS und Mac: `webkit.messageHandlers.onno.postMessage(text)`. Auf dem Mac steht vorher `window.onnoArt = "mac"`
 
 Hülle an Seite: `window.onnoAntwort(nr, gut, wert)` und `window.onnoEreignis(was, wert)`, `wert` ist JSON.
 
 | was | Angaben | Antwort |
 |---|---|---|
-| `info` | | `{"system":"android"\|"ios","fassung":"1.1","geraet":"…","midi":true}` |
+| `info` | | `{"system":"android"\|"ios"\|"mac","fassung":"1.1","geraet":"…","midi":true}` |
 | `speichern` | `name`, `art` (MIME), `teil`, `teile`, `daten` (Base64, höchstens 512 KB je Teil) | nach dem letzten Teil `{"gut":true}`, abgebrochen `{"gut":false}`. Öffnet den Speichern- oder Teilen-Dialog des Systems |
 | `teilen` | `titel`, `adresse`, wahlweise `text` | `{"gut":…}`. `adresse` ist immer nur die Adresse. `text` ist die Botschaft dazu (Song verschicken); eine Hülle, die ihn nicht kennt, übergeht ihn |
 | `oeffne` | `adresse` (nur `https:` und `mailto:`) | außerhalb der App öffnen |
@@ -41,14 +42,16 @@ Hülle an Seite: `window.onnoAntwort(nr, gut, wert)` und `window.onnoEreignis(wa
 | `midi.sende` | `port`, `daten` (Zahlenliste) | |
 | `bluetooth` | | Suche nach Bluetooth-Keyboards öffnen |
 | `fertig` | | das Programm ist da, Startbild weg |
-| `beenden` | | App in den Hintergrund (nur Android) |
+| `beenden` | | App in den Hintergrund (Android), Programm zu (Mac) |
+| `vollbild` | `an` | nur Mac |
 
 | Ereignis | Wert |
 |---|---|
 | `midi.ports` | `[{"id":"…","name":"…","art":"input"\|"output"}]`, vollständig bei jeder Änderung |
 | `midi.daten` | `[port, zeit in ms (performance.now-Maß, 0 = jetzt), [bytes]]` |
 | `zurueck` | Zurück-Geste bei Android. Die Seite schließt, was offen ist, oder antwortet mit `beenden` |
-| `ruhe`, `weiter` | App geht in den Hintergrund oder kommt zurück |
+| `ruhe`, `weiter` | App geht in den Hintergrund oder kommt zurück. Der Mac schickt nur `ruhe`, kurz vor dem Beenden |
+| `vollbild` | `true` oder `false`, nur Mac, auch wenn jemand den grünen Knopf nimmt |
 | `rueckkehr` | volle Adresse `onnosklavier://konto/zurueck?…`, wenn niemand mehr auf die Antwort von `anmelden` wartet: Verweis aus der Anmelde-Mail, oder Android hatte die App hinter dem Browser beendet. Erst nach `fertig` schicken |
 
 Dazu verabredet:
@@ -62,7 +65,7 @@ Dazu verabredet:
 
 * Kein Spendenlink, kein Verweis auf andere Kaufwege, kein Windows-Download.
 * Anmelden über das Browserfenster des Systems. Google sperrt eingebettete Ansichten.
-* Kein Service Worker, kein „Zurück zur Webseite“, kein Knopf für Vollbild.
+* Kein Service Worker, kein „Zurück zur Webseite“, kein Knopf für Vollbild (den gibt es nur auf dem Mac).
 * `navigator.requestMIDIAccess` wird durch die Brücke ersetzt, gleiche Schnittstelle. `netz/klang/midi.js` merkt davon nichts.
 * Drucken gibt es nicht, `window.print` fehlt dort. Noten werden ein PDF und gehen über `speichern`.
 * Langes Halten (550 ms, unter 10 Punkten Bewegung) gilt als rechte Maustaste, sonst käme man am Finger nicht an die Menüs.

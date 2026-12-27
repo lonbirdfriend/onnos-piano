@@ -103,6 +103,6 @@ partial class Studio {
         if (!l.Any(x => x.T > v - 1e-3 && x.T < v + h - 1e-3 || !beat && x.T < v && x.T + x.D > v + .02)) { var erster = l.Where(x => x.T >= v && x.T < z).ToList(); if (erster.Count == 0) return l; von = v + Math.Floor((erster[0].T - v) / h + 1e-3) * h; } // da ist gerade Pause: dann das erste Stück, in dem etwas klingt
         foreach (var x in l) { double ende = x.T + x.D; if (x.T < v - 1e-3) { var a = x; if (ende > v && !beat) a.D = v - x.T; neu.Add(a); } if (x.T >= z - 1e-6) { neu.Add(x); continue; }
             if (x.T < von - 1e-3) { if (!beat && ende > von + .02) { var m = Ab(x, von); m.D = Math.Min(m.D, h); drin.Add(m); } } else if (x.T < von + h - 1e-3) { var m = x; m.D = Math.Min(m.D, von + h - x.T); drin.Add(m); } if (!beat && ende > z + .05) neu.Add(Ab(x, z)); }
-        for (int r = 0; v + r * h < z - .02 && r < 4000; r++) foreach (var x in drin) { var m = x; m.T = v + r * h + (x.T - von); if (m.T > z - .02) continue; m.D = Math.Max(.05, Math.Min(m.D, z - m.T) - (aufn ? 0 : .01)); m.Schnitt = aufn; neu.Add(m); } return neu.OrderBy(x => x.T).ToList(); }
+        for (int r = 0; v + r * h < z - .02 && r < 4000 && neu.Count < Studio.HoechstToene; r++) /* so viel braucht kein echter Song */ foreach (var x in drin) { var m = x; m.T = v + r * h + (x.T - von); if (m.T > z - .02) continue; m.D = Math.Max(.05, Math.Min(m.D, z - m.T) - (aufn ? 0 : .01)); m.Schnitt = aufn; neu.Add(m); } return neu.OrderBy(x => x.T).ToList(); }
 }
 }

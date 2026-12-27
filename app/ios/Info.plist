@@ -53,7 +53,7 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
-	<key>NSMicrophoneUsageDescription</key><string>Onno hört zu, wenn du auf einem echten Klavier übst, und nimmt im Studio deine Stimme auf. Der Ton bleibt auf dem Gerät.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Damit nimmst du im Studio eigene Klänge auf, zum Beispiel deine Stimme. Die Aufnahme bleibt auf dem Gerät.</string>
 	<key>NSBluetoothAlwaysUsageDescription</key><string>Damit findet die App dein Bluetooth-Keyboard und hört, welche Tasten du spielst.</string>
 	<key>NSLocalNetworkUsageDescription</key><string>Damit kannst du ein Keyboard oder einen Mac übers WLAN mit dem Klavier verbinden. Nur nötig, wenn du „MIDI übers WLAN“ einschaltest.</string>
 	<key>NSBonjourServices</key>

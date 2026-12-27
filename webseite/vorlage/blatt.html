@@ -7,18 +7,21 @@
 <header class="kopf"><a class="marke" href="{{adr('')}}">{% nimm moewe.html %}<b>{{t.marke}}</b></a><a class="sprache" hreflang="{{andere}}" lang="{{andere}}" href="{{adr(seite, andere)}}" title="{{t.andere_sprache}}">{{t.andere_kurz}}</a></header>
 <main class="inhalt">
 <h1>{{b.h1}}</h1>
-<div class="blattonno" aria-hidden="true"><span>{{n.onno_wort[blattname]}}</span><img src="{{wurzel}}bild/onno-steht.svg" alt="" width="180" height="246"></div>
+<div class="blattonno{% if b.get('fragen') or b.get('buchsen') %} quer{% end %}" aria-hidden="true"><span>{{n.onno_wort[blattname]}}</span><img src="{{wurzel}}bild/onno-steht.svg" alt="" width="180" height="246"></div>
 {% if b.get('entwurf') %}<p class="entwurf"><mark>{{n.entwurf}}</mark></p>{% end %}
 {% if b.get('vor') %}<p class="lead">{{b.vor}}</p>{% end %}
+{% if b.get('kasse') and w.kaffee_adresse %}{% nimm kasse.html %}{% end %}
 {% if b.get('buchsen') %}{% nimm buchsen.html %}{% end %}
 {% if b.get('fragen') %}<div class="fragen">{% for x in b.fragen %}<details><summary>{{x.f}}</summary><p>{!satz(x.a)!}</p></details>{% end %}</div>{% end %}
-{% for x in b.bloecke %}{% if not x.get('wenn') or hat(x.wenn) %}
+{% for x in b.bloecke %}{% if (not x.get('wenn') or hat(x.wenn)) and not (x.get('ohne') and hat(x.ohne)) %}
 <section{% if x.get('id') %} id="{{x.id}}"{% end %}>{% if x.get('h') %}<h2>{{x.h}}</h2>{% end %}
 {% if x.get('adresse') %}<address>{% for z in x.adresse %}{!satz(z)!}<br>{% end %}</address>{% end %}
+{% if x.get('kosten') %}<table class="kosten">{% for z in x.kosten %}<tr><th scope="row">{{z[0]}}{% if z[2] %}<small>{{z[2]}}</small>{% end %}</th><td>{{fuell(z[1])}}</td></tr>{% end %}</table>{% end %}
 {% if x.get('l') %}{% if x.get('zahlen') %}<ol>{% for z in x.l %}<li>{!satz(z)!}</li>{% end %}</ol>{% else %}<ul>{% for z in x.l %}<li>{!satz(z)!}</li>{% end %}</ul>{% end %}{% end %}
 {% for z in x.get('p') or [] %}<p>{!satz(z)!}</p>{% end %}
 </section>{% end %}{% end %}
 <p class="tat heim"><a class="knopf" href="{{spielen}}">{{t.spielen}}</a><a class="leise" href="{{adr('')}}">{{n.zurueck}}</a></p>
 </main>
 <footer class="fuss">{% nimm fuss.html %}</footer>
+{% if b.get('kasse') and w.kaffee_adresse %}<script src="{{wurzel}}skript/kasse.js?{{marke['skript/kasse.js']}}" defer></script>{% end %}
 </body></html>

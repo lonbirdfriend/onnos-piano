@@ -14,15 +14,18 @@ export function passwortWahl(k, kasten, a, art, fertig, wort) {
   const { t } = k, pw = passwortfeld(t, { neu: true, hilfe: t('pw_hilfe') }), sag = meldung(); if (wort) sag.sag(t.fehler({ wort }));
   leere(kasten); fuege(kasten, [h('h3', {}, t(art === 'neu' ? 'np_neu' : 'np_titel')), h('p.leise', {}, t('np_text', a.mail)), formular([werIstDas(a.mail), pw.drin, sag], t('np_knopf'), async () => { sag.sag(''); pw.zu(); try { fertig(await k.anmeldung.setzePasswort(a, pw.e.value)); } catch (e) { sag.sag(t.fehler(e)); amFeld(e.wort, null, pw); } })]); pw.e.focus(); }
 
-// „Schau in dein Postfach“: Code eintippen, noch einmal schicken. Ohne Codefeld beim Windows-Programm, dort zählt nur der Link
+// „Schau in dein Postfach“: Code eintippen, noch einmal schicken. Beim Windows-Programm zählt der Link. Eine neue Adresse bekommt aber erst eine Mail nur mit Code (bestaetigung.html, ohne Link, damit niemand
+// ein von Fremden vorbereitetes Konto mit einem Klick bestätigt). Der Code bestätigt sie, der Ausweis dazu wird gleich weggeworfen, und dann kommt die Mail mit dem Link
 export function postSeite(k, kasten, { art, mail, passwort = null, seit = Date.now(), weiter, fertig, zurueck, programm = null }) {
   const { t } = k, A = k.anmeldung, sag = meldung(), WARTE = 60; let a = null, uhr;
   if (art === 'neu' && passwort) A.halte(mail, passwort); // öffnet jemand den Link in einem zweiten Reiter, geht es auch von hier aus weiter
   const zeit = () => { const n = Math.ceil(WARTE - (Date.now() - seit) / 1000); neu.disabled = n > 0; neu.lastChild.textContent = n > 0 ? t('mail_nochmal_in', n) : t('mail_nochmal'); if (n <= 0 || !neu.isConnected) clearInterval(uhr); }, los = () => { clearInterval(uhr); uhr = setInterval(zeit, 1000); zeit(); };
   const neu = knopf(t('mail_nochmal'), async () => { sag.sag(''); try { if (programm) await programm.senden(mail); else await A.schicke(art, mail, { weiter, nochmal: true }); a = null; seit = Date.now(); los(); sag.sag(t('mail_nochmal_da'), true); } catch (e) { sag.sag(t.fehler(e)); } }, { art: 'ruhig' });
   const unten = h('div.reihe.mitte', {}, neu, knopf(t('mail_neu'), zurueck, { art: 'ruhig' })), kopf = [h('h3', {}, t('mail_da')), h('p.leise', {}, t(programm ? 'w_mail' : art === 'vergessen' ? 'pv_da_text' : 'mail_da_text', mail))], spam = h('p.leise.klein', {}, t('mail_spam'));
-  leere(kasten); if (programm) { fuege(kasten, [kopf, sag, spam, unten]); los(); return; }
+  leere(kasten);
   const feld = h('input.code', { inputmode: 'numeric', autocomplete: 'one-time-code', maxLength: 12, 'aria-label': t('code'), placeholder: '······', name: 'code' });
+  if (programm) { const erst = h('div.spalte', {}, h('p.leise', {}, t('w_erst')), formular([feld], t('weiter'), async () => { sag.sag(''); try { const x = await A.pruefe('mail', mail, feld.value); A.anbieter.abmelden(x).catch(() => { }); erst.remove(); await programm.senden(mail); seit = Date.now(); los(); sag.sag(t('w_bestaetigt'), true); } catch (e) { sag.sag(t.fehler(e)); } }));
+    fuege(kasten, [kopf, erst, sag, spam, unten]); los(); return; }
   fuege(kasten, [kopf, formular([feld, sag], t(art === 'mail' ? 'code_knopf' : 'weiter'), async () => {
     sag.sag(''); try {
       a ||= await A.pruefe(art, mail, feld.value); if (art === 'mail') { await A.nimm(a); return fertig(); } if (art === 'vergessen' || !passwort) return passwortWahl(k, kasten, a, art, fertig);
@@ -30,7 +33,7 @@ export function postSeite(k, kasten, { art, mail, passwort = null, seit = Date.n
     catch (e) { sag.sag(t.fehler(e)); if (e.wort === 'code_falsch') { feld.select(); feld.focus(); } } }), spam, unten]); los(); feld.focus(); }
 
 // Der gemeinsame Teil: alle Wege, die eingerichtet sind. los(weg) für Google und Apple. programm: { senden(mail) } für das Windows-Programm, dort gibt es nur den Link per Mail
-// fertig(wie) kommt, wenn jemand angemeldet ist. wie = „bleibt“: Das Konto hatte schon ein Passwort, und das gilt weiter
+// fertig(wie) kommt, wenn jemand angemeldet ist. wie = „bleibt“: Das neue Passwort wurde nicht gespeichert
 export function wege(k, kasten, { los, weiter, fertig, vorweg = [], programm = null }) {
   const { t } = k, A = k.anmeldung, w = k.einstellungen.wege, mitPw = w.includes('passwort') && !programm, mitCode = w.includes('mail') || !!programm && w.includes('passwort'), marken = w.includes('google') || w.includes('apple'), sag = meldung(); let mail = programm && A.wer?.mail || '', feld, pw;
   const fange = f => async () => { sag.sag(''); pw?.zu(); try { await f(); } catch (e) { sag.sag(t.fehler(e)); amFeld(e.wort, feld, pw); } }, merk = () => { mail = feld.e.value; }, post = (art, mehr) => postSeite(k, kasten, { art, mail, weiter, fertig, programm, zurueck: () => anfang(art === 'neu' ? 'neu' : 'an'), ...mehr });
@@ -52,7 +55,7 @@ export function wege(k, kasten, { los, weiter, fertig, vorweg = [], programm = n
   // Wer zwischendurch im Postfach war und die Seite neu öffnen musste, macht beim Code weiter
   const o = !programm && A.offenePost; if (o && (o.art === 'mail' ? mitCode : mitPw)) { mail = o.mail; post(o.art, { seit: o.seit }); } else anfang(); }
 
-const sagWie = (k, wie) => { if (wie === 'bleibt') hinweis(k.t('np_bleibt')); };
+const sagWie = (k, wie) => { if (wie === 'bleibt') dialog(k.t('np_bleibt_titel'), k.t, (b, zu) => fuege(b, [h('p', {}, k.t('np_bleibt')), h('div.reihe', {}, knopf(k.t('zu'), () => zu(), { art: 'haupt' }))])); };
 // -> true, wenn jemand angemeldet ist. Google und Apple verlassen die Seite und kommen über den Rückweg wieder
 export async function anmelden(k, { weiter, warum } = {}) {
   const { t } = k; if (k.anmeldung?.an) return true;

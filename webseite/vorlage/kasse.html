@@ -1,0 +1,11 @@
+<figure class="kasse" data-ziele="{{kasse.play}},{{kasse.store}}" data-worte="{{json.dumps(b.kasse.worte, ensure_ascii=False)}}">
+<svg viewBox="0 0 {{kasse.tasten * 10}} 46" role="img" aria-label="{{fuell(b.kasse.bild)}}">
+<defs><clipPath id="weiss">{% for i in range(kasse.tasten) %}<path d="M{{i * 10 + .4}} .4h9.200v43.200a2 2 0 0 1-2 2h-5.200a2 2 0 0 1-2-2z"/>{% end %}</clipPath></defs>
+<g clip-path="url(#weiss)"><path fill="#FFFDF6" d="M0 0h{{kasse.tasten * 10}}v46H0z"/><rect class="tee" width="{{kasse.tasten * 10}}" height="46" fill="#FF7A59"/></g>
+<g fill="none" stroke="#0F1D2E" stroke-width=".8">{% for i in range(kasse.tasten) %}<path d="M{{i * 10 + .4}} .4h9.200v43.200a2 2 0 0 1-2 2h-5.200a2 2 0 0 1-2-2z"/>{% end %}</g>
+<g fill="#0F1D2E">{% for i in range(kasse.tasten - 1) %}{% if i % 7 not in (2, 6) %}<path d="M{{i * 10 + 7}} 0h6v26a1.500 1.500 0 0 1-1.500 1.500h-3a1.500 1.500 0 0 1-1.500-1.500z"/>{% end %}{% end %}</g>
+</svg>
+<div class="marken">{% for m, g in zip(b.kasse.marken, (kasse.play, kasse.store)) %}<p style="width:{{round(g * 100 / kasse.store, 3)}}%"><b>{{m[0] % g}}</b> {{m[1]}}</p>{% end %}</div>
+<figcaption aria-live="polite"></figcaption>
+<p class="tat"><a class="knopf" href="{{w.kaffee_adresse}}" rel="noopener">{{t.abflug.kaffee}}</a></p>
+</figure>

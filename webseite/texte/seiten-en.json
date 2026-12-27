@@ -87,7 +87,7 @@
   "titel": "Privacy",
   "h1": "Privacy",
   "entwurf": true,
-  "vor": "In short: no cookies, no adverts, nothing from other people’s servers. Without an account, everything stays on your device.",
+  "vor": "In short: no cookies, no adverts, nothing from other people’s servers. Without an account, everything stays on your device unless you send a link or report a problem.",
   "bloecke": [
    {
     "h": "Who is responsible",
@@ -133,14 +133,14 @@
    {
     "h": "Playing in the browser",
     "p": [
-     "Without an account, everything stays in your browser: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
+     "Without an account, everything stays in your browser unless you send a link or report a problem: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
      "The browser asks separately before it lets us near a microphone or a connected keyboard, and only once you want to use one. Whatever you record stays on the device. Songs with your own recordings can be neither shown nor sent."
     ]
    },
    {
     "h": "Account and progress",
     "p": [
-     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
+     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, including the name you typed under “Who’s playing?”, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
      "If you sign in by email, we send you emails with codes and links, and only when someone types your address into the sign-in page. Never advertising. Our provider stores a password only as a check value that cannot be turned back into the password. So we can’t look it up for you, but you can always set a new one.",
      "Database, sign-in and the sending of emails are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
      "If you are under 16, please ask your parents first."
@@ -179,7 +179,7 @@
     "h": "Report a problem",
     "p": [
      "Whatever you write through “Report a problem” becomes a publicly readable entry in the project on GitHub (GitHub Inc., USA), so please leave out anything personal. Before it goes, you see exactly what will be sent.",
-     "A picture of the screen is only included if you attach one. It is not public. We look at it and delete it after 30 days."
+     "A picture of the screen is only included if you attach one. It is not public. We look at it and delete it after 30 days. We keep a copy of the report itself in our database for 180 days."
     ]
    },
    {
@@ -192,7 +192,8 @@
    {
     "h": "Buy me a coffee",
     "p": [
-     "The link leads to another company’s site. They only learn that you exist if you click it. Their own privacy notice applies there."
+     "The link leads to another company’s site. They only learn that you exist if you click it. Their own privacy notice applies there.",
+     "For the [tea kitty](kosten.html), our server asks Buy Me a Coffee how much has come in. With each contribution it also sends the details you entered there. Our server only adds up the amounts and stores none of it. Nothing about visitors to this site is passed on."
     ]
    },
    {
@@ -283,7 +284,9 @@
   "datenschutz": "I saw nothing.",
   "lizenzen": "The hat is mine, though.",
   "fragen": "Do ask. I know anyway.",
-  "regeln": "I didn’t make the rules. I merely enforce them."
+  "regeln": "I didn’t make the rules. I merely enforce them.",
+  "kosten": "I was told there’d be biscuits.",
+  "laden": "I don’t do windows. I do do Windows."
  },
  "fragen": {
   "titel": "Questions and answers",
@@ -300,11 +303,11 @@
    },
    {
     "f": "What age is it for?",
-    "a": "Children who can read, and everybody after that. The gull talks to all of them the same way."
+    "a": "Anyone from 13 up, including adults who always meant to. The gull talks to all of them the same way."
    },
    {
     "f": "Is it really free?",
-    "a": "Yes. There’s nothing to buy and nothing to unlock, now or later. If it makes you happy, you can [buy Onno a cup of tea]({kaffee_adresse}), but you needn’t."
+    "a": "Yes. There’s nothing to buy and nothing to unlock, now or later. If it makes you happy, you can [buy Onno a cup of tea]({kaffee_adresse}), but you needn’t. What it costs us is written down [here](kosten.html)."
    },
    {
     "f": "Do I need an account?",
@@ -316,7 +319,7 @@
    },
    {
     "f": "Does it run on a Mac, a tablet or a phone?",
-    "a": "In the browser, yes, best on a computer or a tablet held sideways. On a computer, Chrome, Edge and Firefox can talk to a keyboard on a cable. On iPhone and iPad, a browser can’t reach keyboards, so there you play on the screen. If you’d rather install something, there’s a version for Windows {windows}."
+    "a": "In the browser, yes, best on a computer or a tablet held sideways. On a computer, Chrome, Edge and Firefox can talk to a keyboard on a cable. On iPhone and iPad, a browser can’t reach keyboards, so there you play on the screen. If you’d rather install something, have a look here: [Download](laden.html)."
    },
    {
     "f": "Does it replace piano lessons?",
@@ -332,7 +335,7 @@
    },
    {
     "f": "Who’s behind it?",
-    "a": "It’s a small private project. The program and this website were built with AI. Where the sounds, songs and pictures come from is listed on the licences page."
+    "a": "It all began as a Christmas present for my little cousin. We liked it so much that we just kept building. It’s a small private project. The program and this website were built with AI. Where the sounds, songs and pictures come from is listed on the licences page."
    },
    {
     "f": "Does the gull ever stop talking?",
@@ -381,7 +384,7 @@
    {
     "h": "If something is not right",
     "p": [
-     "There is a “Report” button under every song, including sent ones. You don’t need an account for it. If several people report the same song, it disappears by itself until somebody has had a look.",
+     "There is a “Report” button under every song, including sent ones. You don’t need an account for it. If several signed-in people report the same song, it disappears by itself until somebody has had a look.",
      "If you have had enough of somebody, choose “Block artist”. You no longer see their songs, and they are not told. You can also report the artist, not just the song.",
      "Insults, hate and harassment are not tolerated here. Anything that breaks the rules is taken down as quickly as we can. Anyone who keeps at it can no longer show songs. Their progress is not affected.",
      "If you think we got it wrong, or your rights are involved, write to {?impressum.email|email address}. A person reads it, and answers too."
@@ -396,6 +399,199 @@
    {
     "p": [
      "Last updated: {stand}"
+    ]
+   }
+  ]
+ },
+ "kosten": {
+  "titel": "What Onno costs",
+  "beschreibung": "You: nothing. Us: a little. Here’s what for, and when the apps reach the stores.",
+  "h1": "He costs you nothing.",
+  "vor": "And it stays that way. No subscription, no ads, no full version lurking behind the next lesson. We call it anti-subscription slop. We’ve also got plenty more ideas for you, and with enough donations we’ll build them. Those will be free as well.",
+  "kasse": {
+   "bild": "The tea kitty drawn as a keyboard with {kasse_tasten} white keys, each worth €10. First goal €{kasse_play}, second goal €{kasse_store}.",
+   "marken": [
+    [
+     "€%d",
+     "Play Store"
+    ],
+    [
+     "€%d",
+     "App Store"
+    ]
+   ],
+   "worte": {
+    "leer": "The tea kitty is empty. Onno is pretending not to look.",
+    "play": "There’s {s} in the tea kitty. {f} to go until the Play Store.",
+    "store": "There’s {s} in the tea kitty. That covers the Play Store, with {f} to go until the App Store.",
+    "voll": "There’s {s} in the tea kitty. Both stores are paid for. Thank you!",
+    "stand": "As of {tag}."
+   }
+  },
+  "bloecke": [
+   {
+    "h": "How it all began",
+    "p": [
+     "It all began as a Christmas present for my little cousin. We liked it so much that we just kept building. And since it started out as a present, it’s staying one."
+    ]
+   },
+   {
+    "h": "What it costs us",
+    "kosten": [
+     [
+      "Web addresses",
+      "€{kasse_adressen}",
+      "every year"
+     ],
+     [
+      "Apple, for letting the app into the App Store",
+      "€{kasse_apple}",
+      "every year"
+     ],
+     [
+      "Google, for letting the app into the Play Store",
+      "€{kasse_google}",
+      "once"
+     ],
+     [
+      "Servers and database",
+      "€0",
+      "for as long as the free plans will have us"
+     ],
+     [
+      "First year in total",
+      "€{kasse_summe}",
+      ""
+     ]
+    ],
+    "p": [
+     "Apple and Google charge in dollars, so these are rounded."
+    ]
+   },
+   {
+    "h": "When the apps reach the stores",
+    "p": [
+     "Each white key is €10. One octave covers Android, three cover the lot."
+    ]
+   },
+   {
+    "l": [
+     "At €{kasse_play} we sign Onno up for the Play Store. Free, same as here.",
+     "At €{kasse_store} the first year in the App Store is paid for too. We’re paying Apple’s fee up front anyway, so the iPhone app won’t fail for want of tea.",
+     "Anything beyond that goes towards next year, since the addresses and Apple would like paying every year. The rest goes into new ideas."
+    ]
+   },
+   {
+    "p": [
+     "The goals are on the cautious side: after fees, roughly 80% of a cup of tea arrives, and there’s a {kasse_puffer}% cushion on top."
+    ]
+   },
+   {
+    "ohne": "tester_gruppe",
+    "id": "testen",
+    "h": "Wanted: people with Android",
+    "p": [
+     "Before Google lets a new app into the Play Store, at least twelve people have to test it for two weeks without a break. The more the merrier.",
+     "Joining in means installing it, playing now and then, and tapping “Report a problem” in the app when something sticks. All you need is an Android phone or tablet and a Google account.",
+     "Fancy it? [Drop us a line](mailto:{impressum.email}?subject=Testing%20Onno)."
+    ]
+   },
+   {
+    "wenn": "tester_gruppe",
+    "ohne": "tester_link",
+    "id": "testen",
+    "h": "Wanted: people with Android",
+    "p": [
+     "Before Google lets a new app into the Play Store, at least twelve people have to test it for two weeks without a break. The more the merrier.",
+     "Joining in means installing it, playing now and then, and tapping “Report a problem” in the app when something sticks. All you need is an Android phone or tablet and a Google account.",
+     "Fancy it? [Join the test group]({tester_gruppe}). When it starts, you’ll get an email with the link there."
+    ]
+   },
+   {
+    "wenn": "tester_link",
+    "id": "testen",
+    "h": "Wanted: people with Android",
+    "p": [
+     "Before Google lets a new app into the Play Store, at least twelve people have to test it for two weeks without a break. The more the merrier. It’s running now."
+    ]
+   },
+   {
+    "wenn": "tester_link",
+    "zahlen": true,
+    "l": [
+     "[Join the test group]({tester_gruppe}) with your Google account.",
+     "With the same account, [accept the test]({tester_link}) and install Onno from there.",
+     "Keep it for at least 14 days and play now and then. If something sticks, tap “Report a problem” in the app."
+    ]
+   },
+   {
+    "h": "What you get for a cup of tea",
+    "p": [
+     "Nothing. It’s all in there already, including for people who never give a penny. The tea is a gift to a private individual, not a charitable donation."
+    ]
+   }
+  ]
+ },
+ "laden": {
+  "titel": "Download",
+  "beschreibung": "Onno’s Piano for Windows, Mac and Linux. Free, no account, and it works offline.",
+  "h1": "Onno to take away.",
+  "vor": "Everything runs in the browser as it is. If you’d rather have him on your computer, pick one of these. They’re free, need no account and play without the internet.",
+  "bloecke": [
+   {
+    "h": "Windows",
+    "wenn": "laden",
+    "p": [
+     "[Download for Windows]({laden}). Runs on Windows {windows}.",
+     "Windows may warn you during installation, because not many people have the program yet. Click “More info”, then “Run anyway”."
+    ]
+   },
+   {
+    "h": "Windows",
+    "ohne": "laden",
+    "p": [
+     "Coming soon. It’s finished and merely waiting to be released."
+    ]
+   },
+   {
+    "h": "Mac",
+    "wenn": "mac",
+    "p": [
+     "[Download for Mac]({mac}). Runs on macOS 13.3 or later, on Apple silicon and Intel."
+    ]
+   },
+   {
+    "wenn": "mac_fremd",
+    "p": [
+     "Apple hasn’t met the program yet, and macOS will say so the first time you open it. Click “Done”, go to “Privacy & Security” in System Settings, scroll down and choose “Open Anyway”."
+    ]
+   },
+   {
+    "h": "Mac",
+    "ohne": "mac",
+    "p": [
+     "Coming soon. Until then, Onno runs in the browser on a Mac. Chrome, Edge and Firefox will even talk to your keyboard."
+    ]
+   },
+   {
+    "h": "Linux",
+    "wenn": "linux",
+    "p": [
+     "[Package for Debian, Ubuntu and Mint]({linux_deb}) or [archive for everything else]({linux}). Unpack the archive and start “onnos-klavier”. There’s no need to install it.",
+     "Onno opens his window in a browser you already have. Chromium or Chrome works best."
+    ]
+   },
+   {
+    "h": "Linux",
+    "ohne": "linux",
+    "p": [
+     "Coming soon. Until then, Onno runs in the browser."
+    ]
+   },
+   {
+    "h": "Phones and tablets",
+    "p": [
+     "The apps for Android, iPhone and iPad are built. When they’ll reach the shops is explained under [What Onno costs](kosten.html)."
     ]
    }
   ]

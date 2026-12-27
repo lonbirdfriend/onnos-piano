@@ -86,7 +86,7 @@ class Notenzeile : FrameworkElement {
 
 // Der Loop als Kreis: je Spur ein Ring, je Ton ein Bogen, der Zeiger läuft herum
 class LoopRing : FrameworkElement {
-    readonly Looper l; DrawingGroup bild; int stand = -1; double groesse; public double Loch = .36; // Anteil der Mitte, der frei bleibt
+    readonly Looper l; DrawingGroup bild; int stand = -1; double groesse, gelocht; public double Loch = .36; // Anteil der Mitte, der frei bleibt
     public LoopRing(Looper l) { this.l = l; IsHitTestVisible = false; }
     static Point P(double m, double r, double x) { double a = (x - .25) * 2 * Math.PI; return new Point(m + r * Math.Cos(a), m + r * Math.Sin(a)); }
     static void Bogen(DrawingContext d, Pen s, double m, double r, double von, double lang) {
@@ -94,8 +94,8 @@ class LoopRing : FrameworkElement {
     static Pen Stift(Brush b, double dicke) { var p = new Pen(b, dicke) { StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round }; p.Freeze(); return p; }
     protected override void OnRender(DrawingContext d) {
         double g = Math.Min(ActualWidth, ActualHeight), m = g / 2; if (g < 4) return; var spuren = l.Spuren; double innen = m * Loch, breite = (m * .94 - innen) / Looper.MaxSpuren;
-        if (l.Version != stand || g != groesse || bild == null) {
-            stand = l.Version; groesse = g; bild = new DrawingGroup(); using (var c = bild.Open()) for (int i = 0; i < Looper.MaxSpuren; i++) {
+        if (l.Version != stand || g != groesse || Loch != gelocht || bild == null) {
+            stand = l.Version; groesse = g; gelocht = Loch; bild = new DrawingGroup(); using (var c = bild.Open()) for (int i = 0; i < Looper.MaxSpuren; i++) {
                 double r = innen + breite * (i + .5); bool da = i < spuren.Count; c.DrawEllipse(null, new Pen(da ? F.Hoch : Brushes.Transparent, Math.Max(1, breite * .62)), new Point(m, m), r, r); if (!da) { c.DrawEllipse(null, new Pen(F.B("#34495E"), 1), new Point(m, m), r, r); continue; } if (l.Laenge <= 0) continue;
                 var f = F.Gruppe(spuren[i].Mit.Gruppe); var st = Stift(F.Pinsel(spuren[i].Stumm ? F.Misch(f, F.cFlaeche, .72) : f), Math.Max(1.5, breite * .5)); foreach (var n in l.Noten(spuren[i])) Bogen(c, st, m, r, n.T / l.Laenge, Math.Max(.004, Math.Min(.98, n.D / l.Laenge) - breite * .5 / (2 * Math.PI * r)));
             } bild.Freeze();

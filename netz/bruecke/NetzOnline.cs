@@ -6,9 +6,9 @@ using System.Windows.Media;
 
 namespace Klavier {
 static class Online {
-    public static bool Da, MeldenDa, Angemeldet, IstVoll; public static bool MitVollbild { get { return !App; } }
-    // In der Android- oder iOS-App (netz/spielen/huelle.js sagt es vor dem Start): kein Vollbild, kein Verweis auf andere Fassungen, kein Spendenlink. Wege: Es gibt dort einen Weg, sich anzumelden
-    public static readonly bool App = !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("KLAVIER_HUELLE")); public static bool Wege = true;
+    public static bool Da, MeldenDa, Angemeldet, IstVoll; public static bool MitVollbild { get { return !App || Rechner; } }
+    // In der Android- oder iOS-App (netz/spielen/huelle.js sagt es vor dem Start): kein Vollbild, kein Verweis auf andere Fassungen, kein Spendenlink. Rechner: die App auf dem Mac, mit Maus, Tasten und Vollbild. Wege: Es gibt dort einen Weg, sich anzumelden
+    public static readonly bool App = !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("KLAVIER_HUELLE")), Rechner = Environment.GetEnvironmentVariable("KLAVIER_HUELLE") == "mac"; public static bool Wege = true;
     public static void Bluetooth() { Leinwand.B.Sag("bluetooth", ""); } public static void Rechtliches() { Leinwand.B.Sag("rechtliches", ""); }
     static void S(string was) { Leinwand.B.Sag("tafel", was); }
     public static void Board(Fenster f) { S("board"); } public static void Konto(Fenster f) { S("konto"); } public static void Melden(Fenster f) { S("melden\u0001" + f.WoGerade); }
@@ -29,5 +29,5 @@ partial class Fenster {
         bool nichts = tab == "Studio" && decke.Visibility != System.Windows.Visibility.Visible && lied == null && effektVon == null && noten == null && (strahl == null || strahl.Gewaehlt == null);
         bool r = !nichts && System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, true, false, System.Windows.Input.ModifierKeys.None); if (!nichts) System.Windows.Eingabe.Taste(System.Windows.Input.Key.Escape, false, false, System.Windows.Input.ModifierKeys.None); if (r) return true;
         if (tour != null) { TourSpaeter(); return true; } if (tab != "Instrumente") { Wechsle("Instrumente"); return true; } return false; }
-    internal void OnlineNeu() { if (tab == "Studio") ZeigeStudio(); } internal void Sage(string t) { Hinweis("ph-check-bold", t, cGruen); } internal void Warne(string t) { Hinweis("ph-x-bold", t, cGelb); } internal string WoGerade { get { return tab == "Studio" ? "studio" : tab == "Looper" ? "looper" : tab == "Instrumente" ? "instrumente" : tab == "Songs" ? "lieder" : "lernen"; } } internal string StudioText { get { return studio == null || studio.Bausteine.Count == 0 ? "" : studio.Text(); } } internal string StudioTitel { get { return studio == null ? "" : studio.Name; } } }
+    internal void OnlineNeu() { KopfPassen(); if (tab == "Studio") ZeigeStudio(); } internal void Sage(string t) { Hinweis("ph-check-bold", t, cGruen); } internal void Warne(string t) { Hinweis("ph-x-bold", t, cGelb); } internal string WoGerade { get { return tab == "Studio" ? "studio" : tab == "Looper" ? "looper" : tab == "Instrumente" ? "instrumente" : tab == "Songs" ? "lieder" : "lernen"; } } internal string StudioText { get { return studio == null || studio.Bausteine.Count == 0 ? "" : studio.Text(); } } internal string StudioTitel { get { return studio == null ? "" : studio.Name; } } }
 }

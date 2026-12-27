@@ -69,3 +69,38 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --latest --title "Onnos Klavier · Onno’s Piano ${TAG#v}" --generate-notes ausgabe/Onnos-Klavier-Setup.exe ausgabe/aktualisierung.zip ausgabe/aktualisierung.zip.sig
+
+  # ---------- Mac: läuft nebenher. Geht dort etwas schief, erscheint die neue Fassung für Windows trotzdem ----------
+  mac:
+    uses: ./.github/workflows/app-mac.yml
+    with:
+      fassung: ${{ github.ref_name }}
+    secrets: inherit
+  mac-anhaengen:
+    needs: [veroeffentlichen, mac]
+    if: ${{ always() && needs.veroeffentlichen.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - if: needs.mac.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: onnos-klavier-mac
+          path: mac
+      - name: An das Release hängen
+        run: |
+          # Ist der Mac gescheitert, kommt die letzte Mac-Fassung mit. Sonst liefe der Verweis auf der Webseite ins Leere
+          mkdir -p mac; if [ ! -f mac/Onnos-Klavier-Mac.dmg ]; then
+            echo "::warning::Keine neue Mac-Fassung. Gesucht wird die letzte"
+            for t in $(gh release list --exclude-drafts --exclude-pre-releases --limit 10 --json tagName --jq '.[].tagName'); do
+              [ "$t" = "$TAG" ] || gh release download "$t" --pattern 'Onnos-Klavier-Mac.dmg*' --dir mac --clobber 2>/dev/null || continue
+              [ -f mac/Onnos-Klavier-Mac.dmg ] && break
+            done; fi
+          if [ ! -f mac/Onnos-Klavier-Mac.dmg ]; then echo "::warning::Es gibt noch gar keine Mac-Fassung"; exit 0; fi
+          cd mac; if [ -f Onnos-Klavier-Mac.dmg.sha256 ]; then sha256sum -c Onnos-Klavier-Mac.dmg.sha256; fi; gh release upload "$TAG" Onnos-Klavier-Mac.dmg* --clobber

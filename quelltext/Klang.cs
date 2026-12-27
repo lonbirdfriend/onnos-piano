@@ -146,6 +146,9 @@ partial class Klang : IDisposable {
             geladen[datei] = id; return id;
         }
     }
+#if NETZ
+    public bool Da(int kanal) { return Fs.Da(synth, kanal); }
+#endif
     public void Waehle(Instrument i) {
         WaehleAuf(0, i, 1); karte = i.Karte();
     }

@@ -130,6 +130,7 @@ def main():
     print('%s: %.0f MB (Klänge %.0f, Programm %.0f, Inhalte %.0f), %d Dateien' % (nach, groesse(nach), groesse(os.path.join(nach, 'klang')), groesse(os.path.join(nach, 'spielen', '_framework')), groesse(os.path.join(nach, 'spielen')) - groesse(os.path.join(nach, 'spielen', '_framework')), sum(len(f) for _, _, f in os.walk(nach))))
     print('Konto: %s' % (', '.join(konto.get('wege', [])) if konto else 'nicht eingerichtet (KONTO_ADRESSE, KONTO_SCHLUESSEL, KONTO_WEGE beim Bau), die App läuft ohne Anmeldung'))
     if konto and 'google' in konto.get('wege', []) and 'apple' not in konto['wege']: print('Hinweis: „Mit Apple anmelden“ fehlt in KONTO_WEGE. Auf iPhone und iPad fällt Google darum weg')
+    if not konto and os.environ.get('CI'): raise SystemExit('Ohne Kontoangaben hätte die App weder Anmeldung noch Board. KONTO_VON im Ablauf prüfen') # auf dem eigenen Rechner ist das zum Ausprobieren in Ordnung
     if schlecht: raise SystemExit('%d Einwände. So geht das nicht in die Läden' % len(schlecht))
 if __name__ == '__main__':
     try: sys.stdout.reconfigure(encoding='utf-8')

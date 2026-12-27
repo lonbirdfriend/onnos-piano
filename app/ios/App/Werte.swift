@@ -1,4 +1,8 @@
+#if os(macOS)
+import AppKit
+#else
 import UIKit
+#endif
 import WebKit
 
 // Feste Angaben. Kennung, Fassung und Rückkehr-Schema kommen aus app/werte.json
@@ -18,8 +22,12 @@ enum Werte {
 }
 
 enum Farbe {
+    #if os(macOS)
+    static let nacht = NSColor(srgbRed: 11 / 255, green: 20 / 255, blue: 32 / 255, alpha: 1)
+    #else
     static let nacht = UIColor(named: "Nacht") ?? .black
     static let akzent = UIColor(named: "AccentColor") ?? .orange
+    #endif
 }
 
 func wort(_ s: String) -> String { NSLocalizedString(s, comment: "") }

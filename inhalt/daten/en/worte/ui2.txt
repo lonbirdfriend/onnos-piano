@@ -178,6 +178,7 @@ Leg erst einen Baustein auf eine Spur.	Put a block on a track first.
 Gespeichert als {0}.	Saved as {0}.
 Speichern ging nicht. {0}	Couldn’t save. {0}
 Der Song ließ sich nicht öffnen. {0}	The song wouldn’t open. {0}
+Er hat zu viele Töne.	It has too many notes.
 Die Datei ist beschädigt.	The file is damaged.
 Deine Songs	Your songs
 Hier ist noch nichts. Speicher einen Song, dann findest du ihn hier wieder.	Nothing here yet. Save a song and this is where you’ll find it.

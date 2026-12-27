@@ -50,7 +50,6 @@ static class Schoner {
     public static bool Einrichten() { try { Process.Start(new ProcessStartInfo("rundll32.exe", "desk.cpl,InstallScreenSaver " + Path.GetFullPath(Datei)) { UseShellExecute = false }); return true; } catch (Exception) { return false; } }
 }
 partial class Fenster {
-    Button spazierKnopf; Button SpazierKnopf() { spazierKnopf = Ui.Knopf("ph-sun-fill", null, () => RuheStart(true)); spazierKnopf.Width = spazierKnopf.Height = 38; spazierKnopf.Background = F.Flaeche; spazierKnopf.Margin = new Thickness(14, 0, -8, 0); spazierKnopf.ToolTip = Ui.Text("Onno geht spazieren, als Bildschirmschoner", 13, F.Dunkel); return spazierKnopf; }
     UIElement SchonerKnoepfe() {
         var r = new WrapPanel { Margin = new Thickness(0, 10, 0, 0) }; Action<string, string, Action> k = (z, t, a) => { var b = Ui.Knopf(z, t, a); b.FontSize = 14; b.Margin = new Thickness(0, 0, 8, 8); r.Children.Add(b); }; k("ph-sun-fill", "Jetzt losgehen", () => RuheStart(true));
         if (Schoner.Da) k("ph-desktop-bold", "Als Windows-Bildschirmschoner", () => { if (Schoner.Einrichten()) Hinweis("ph-sun-fill", "Gleich kommt ein Fenster von Windows. Mit OK übernimmt Onno.", F.C("#6FD08C")); else Hinweis("ph-x-bold", "Windows macht das Fenster gerade nicht auf. Probier es später noch einmal.", F.C("#FF5D6C")); }); return r; }

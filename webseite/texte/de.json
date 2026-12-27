@@ -10,7 +10,7 @@
  "ton_aus": "Ton aus",
  "teilen_alt": "Onno, eine Möwe mit Mütze und Ringelshirt, spaziert über einen kleinen Planeten mit einer Klaviatur um den Bauch.",
  "spielen": "Im Browser spielen",
- "windows": "Für Windows laden",
+ "windows": "Herunterladen",
  "titelbild": {
   "h": [
    "Dieses Klavier",
@@ -90,18 +90,21 @@
    "Kostet nichts.",
    "Auch später nicht."
   ],
-  "handy": "Für Windows gibt es das auch zum Installieren.",
+  "handy": "Zum Installieren gibt es das auch.",
+  "stempel": "Anti-Subscription-Slop",
   "kaffee": "Onno einen Tee ausgeben",
   "repo": "Quelltext"
  },
  "fuss": {
   "wo": "Weitere Seiten",
+  "laden": "Herunterladen",
+  "kosten": "Was Onno kostet",
   "fragen": "Fragen",
   "keyboard": "Kabelhilfe",
   "impressum": "Impressum",
   "datenschutz": "Datenschutz",
   "lizenzen": "Lizenzen und Quellen",
-  "satz": "Programm und Webseite sind mit KI gebaut. Diese Seite setzt keine Cookies und lädt nichts von fremden Servern.",
+  "satz": "Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine. Programm und Webseite sind mit KI gebaut. Diese Seite setzt keine Cookies und lädt nichts von fremden Servern.",
   "board": "Songs der anderen",
   "melden": "Problem melden",
   "regeln": "Regeln fürs Board"

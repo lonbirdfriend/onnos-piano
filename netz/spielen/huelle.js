@@ -1,5 +1,5 @@
-// Die Seite der Brücke zur Android- und iOS-App (Vertrag: app/BRUECKE.md). onno.js lädt diese Datei als Erstes. Im Browser gibt es keine Hülle, dann ist „huelle“ null und hier passiert nichts
-const nativ = globalThis.OnnoNativ, apfel = globalThis.webkit?.messageHandlers?.onno, art = nativ ? 'android' : apfel ? 'ios' : null;
+// Die Seite der Brücke zur App für Android, iOS und Mac (Vertrag: app/BRUECKE.md). onno.js lädt diese Datei als Erstes. Im Browser gibt es keine Hülle, dann ist „huelle“ null und hier passiert nichts
+const nativ = globalThis.OnnoNativ, apfel = globalThis.webkit?.messageHandlers?.onno, art = nativ ? 'android' : apfel ? globalThis.onnoArt || 'ios' : null; // onnoArt setzt die Hülle auf dem Mac
 export const huelle = art ? baue() : null;
 
 function baue() {
@@ -20,7 +20,7 @@ function baue() {
     for (let i = 0; i < teile; i++) { const a = { name, art: typ, teil: i + 1, teile, daten: b64(b.subarray(i * TEIL, (i + 1) * TEIL)) }; if (i === teile - 1) return !!(await H.ruf('speichern', a))?.gut; H.sag('speichern', a); if (i % 4 === 3) await warte(0); } });
   H.teile = async (titel, adresse, text) => !!(await H.ruf('teilen', { titel, adresse, ...(text ? { text } : {}) }))?.gut; // text darf eine Hülle übergehen
   H.anmelden = adresse => H.ruf('anmelden', { adresse }).then(a => typeof a === 'string' && a.startsWith('onnosklavier://konto/zurueck') ? a : null);
-  H.wach = an => H.sag('wach', { an: !!an });
+  H.wach = an => H.sag('wach', { an: !!an }); if (art === 'mac') H.vollbild = an => H.sag('vollbild', { an: !!an });
   // Fremde Adressen gehen nach außen, die mitgelieferten Texte öffnen sich hier als Tafel: In der App gibt es keinen Weg zurück von einer anderen Seite
   H.oeffne = async adresse => { const u = new URL(adresse, location.href); if (u.protocol === location.protocol && u.host === location.host) { if (/\.html$/.test(u.pathname) && !u.pathname.startsWith('/spielen/')) return zeigeText(u); return; } if (u.protocol === 'https:' || u.protocol === 'mailto:') H.sag('oeffne', { adresse: u.href }); };
   document.addEventListener('click', e => { const a = e.target.closest?.('a[href]'); if (!a || e.defaultPrevented) return; if (a.getAttribute('href').startsWith('#')) return; e.preventDefault(); H.oeffne(a.href); });

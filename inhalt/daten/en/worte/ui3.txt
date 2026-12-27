@@ -573,6 +573,8 @@ Dahinter liegt schon ein Baustein.	There’s already a block right after it.
 Jetzt gehört er dir: Was du an seinen Tönen änderst, ändert nur ihn.	It’s yours now: change its notes and nothing else changes.
 Kopiert. Strg+V legt ihn dahin, wo die Maus ist.	Copied. Ctrl+V puts it where the mouse is.
 {0} Bausteine kopiert. Strg+V legt sie dahin, wo die Maus ist.	{0} blocks copied. Ctrl+V puts them where the mouse is.
+Kopiert.	Copied.
+{0} Bausteine kopiert.	{0} blocks copied.
 Hier ist kein Platz dafür.	There’s no room for it here.
 {0} gewählt	{0} selected
 Verdoppeln (Strg+D)	Duplicate (Ctrl+D)
@@ -628,3 +630,5 @@ Es wurde kein Lautsprecher oder Kopfhörer gefunden.	No speakers or headphones w
 Klangdatei fehlt: {0}	Sound file missing: {0}
 Instrument fehlt in {0}	Instrument missing in {0}
 Rauf und runter	Up and down
+Da war schon etwas. Es liegt jetzt bei Takt {0}.	Something was already there. It’s now at bar {0}.
+{0} lädt noch einen Moment …	{0} is still loading …

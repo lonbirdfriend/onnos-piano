@@ -151,6 +151,6 @@ partial class Fenster {
             var b = Ui.Knopf(Ui.Reihe(Ui.Zeichen("ph-music-notes-fill", 20, F.Akzent), Ui.Rand(info, 13, 0, 0, 0)), () => { DeckeZu(); HinweisWeg(); BeispielLaden(f, n); }); b.HorizontalContentAlignment = HorizontalAlignment.Left; b.Padding = new Thickness(14, 9, 12, 9); b.Width = 428; b.Margin = new Thickness(0, 0, 8, 8); b.Tag = new CornerRadius(14); zwei.Children.Add(b); } } catch (IOException) { } bei.Margin = new Thickness(0, 3, 0, 0); s.Children.Add(bei); }
     void SongOeffnen(string f) { if (tab != "Studio") Wechsle("Studio"); if (string.Equals(Path.GetDirectoryName(Path.GetFullPath(f)), Path.GetFullPath(SongOrdner), StringComparison.OrdinalIgnoreCase)) { StudioLade(f); return; } var b = BeispielDateien().FirstOrDefault(x => Path.GetFullPath(x.Key) == Path.GetFullPath(f)); BeispielLaden(f, b.Value ?? Path.GetFileNameWithoutExtension(f)); }
     // Ein Beispiel wird zum eigenen Song: Gespeichert wird nie in die Vorlage
-    void BeispielLaden(string f, string name) { StudioLade(f); studioDatei = null; studio.Name = name; unberuehrt = studio.Text(); StudioNeu(); }
+    void BeispielLaden(string f, string name) { if (!StudioLade(f, true)) return; studioDatei = null; studio.Name = name; unberuehrt = studio.Text(); StudioNeu(); }
 }
 }

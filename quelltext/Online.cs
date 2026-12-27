@@ -11,9 +11,13 @@ using System.Windows.Threading;
 
 namespace Klavier {
 partial class Fenster {
-    Button onlineKnopf, vollKnopf; UIElement OnlineKnoepfe() {
+    Button onlineKnopf, vollKnopf, meldeKnopf;
+    // „Problem?“ oben: 2 mit Wort, 1 nur das Zeichen, 0 weg. Es steht auch unter dem Fragezeichen und hinter der Person
+    void MeldeArt(int wie) { meldeKnopf.Visibility = Online.MeldenDa && wie > 0 ? Visibility.Visible : Visibility.Collapsed; Ui.Beschrifte(meldeKnopf, "st-melden", wie == 2 ? "Problem?" : null); meldeKnopf.Width = wie == 2 ? double.NaN : 38; meldeKnopf.Padding = wie == 2 ? new Thickness(13, 0, 15, 0) : new Thickness(0); }
+    UIElement OnlineKnoepfe() {
         onlineKnopf = Ui.Knopf("st-person", null, ZeigeOnline); onlineKnopf.Width = onlineKnopf.Height = 38; onlineKnopf.Background = F.Flaeche; onlineKnopf.Margin = new Thickness(14, 0, -8, 0); onlineKnopf.ToolTip = Ui.Text("Songs der anderen, Konto, Problem melden", 13, F.Dunkel);
-        if (!Online.MitVollbild) return onlineKnopf; vollKnopf = Ui.Knopf("st-voll", null, () => Online.Vollbild(!Online.IstVoll)); vollKnopf.Width = vollKnopf.Height = 38; vollKnopf.Background = F.Flaeche; vollKnopf.Margin = new Thickness(14, 0, -8, 0); VollbildNeu(); return Ui.Reihe(vollKnopf, onlineKnopf); }
+        meldeKnopf = Ui.Knopf("st-melden", null, () => Online.Melden(this)); meldeKnopf.Width = meldeKnopf.Height = 38; meldeKnopf.Background = F.Flaeche; meldeKnopf.Margin = new Thickness(14, 0, -8, 0); meldeKnopf.ToolTip = Ui.Text("Problem melden", 13, F.Dunkel); MeldeArt(1);
+        if (!Online.MitVollbild) return Ui.Reihe(meldeKnopf, TourKnopf(), WerKnopf(), onlineKnopf); vollKnopf = Ui.Knopf("st-voll", null, () => Online.Vollbild(!Online.IstVoll)); vollKnopf.Width = vollKnopf.Height = 38; vollKnopf.Background = F.Flaeche; vollKnopf.Margin = new Thickness(14, 0, -8, 0); VollbildNeu(); return Ui.Reihe(meldeKnopf, TourKnopf(), vollKnopf, WerKnopf(), onlineKnopf); }
     internal void VollbildNeu() { if (vollKnopf == null) return; Ui.Beschrifte(vollKnopf, Online.IstVoll ? "st-klein" : "st-voll", null); vollKnopf.ToolTip = Ui.Text(Online.IstVoll ? "Vollbild verlassen (F11)" : "Vollbild (F11)", 13, F.Dunkel); }
     internal void ZeigeOnline() {
         bool eng = ActualHeight < 640; var s = Ui.Spalte(Ui.Rand(Ui.Fett("Mehr", 26), 0, 0, 44, eng ? 8 : 14));
@@ -30,7 +34,7 @@ partial class Fenster {
         k("st-person", "Wer spielt?", "Jeder bekommt einen eigenen Spielstand", F.C("#8FD6A0"), ZeigeWer);
         if (Online.Da) k("ph-music-notes-fill", "Songs der anderen", "Anhören, Sterne geben, selbst einen zeigen", cGruen, () => Online.Board(this));
         if (Online.MeldenDa) k("st-melden", "Problem melden", "Etwas klemmt? Zwei Sätze reichen", cRosa, () => Online.Melden(this));
-        var tasse = Kaufinfo.Kaffee; if (tasse != "") k("ph-coffee-fill", "Onno einen Tee ausgeben", "Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos", cGelb, () => EwOeffne(tasse));
+        var tasse = Kaufinfo.Kasse; if (tasse != "") k("ph-coffee-fill", "Onno einen Tee ausgeben", "Freiwillig. Dort steht auch, was Onno kostet und wie voll die Teekasse ist", cGelb, () => EwOeffne(tasse));
         if (Online.Andere != "") k(Online.AndereBild, Online.AndereName, Online.AndereSatz, F.C("#B79CFF"), () => EwOeffne(Online.Andere));
 #if NETZ
         if (Online.App) k("ph-book-open-text-fill", "Datenschutz und Kontakt", "Regeln, Impressum und an wen du schreiben kannst", F.C("#B79CFF"), () => Online.Rechtliches());
@@ -40,12 +44,12 @@ partial class Fenster {
     void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, studio.Text(), studio.Name); }
     // Ein Song vom Board: als Kopie ins Studio. Der eigene kommt vorher unter „Deine Songs“
     internal void SongVomBoard(string titel, string text) {
-        DeckeZu(); if (tab != "Studio") Wechsle("Studio"); try { studio.Halt(); SongRetten(); studio.Merke(); studio.Lies(text); studioDatei = null; studio.Name = EigeneKlaenge.Sauber(titel); studio.Anfang = 0; studio.SetzeBereich(-1, -1); unberuehrt = studio.Text(); if (kasten == "spur") kasten = "fertig"; strahl.SpurWahl = -1; strahl.Gewaehlt = null; BlockZeigen(null); StudioLinksZeigen(); StudioNeu(); strahl.Passe(); FehlendesMelden(); }
+        DeckeZu(); if (tab != "Studio") Wechsle("Studio"); try { studio.Halt(); SongRetten(); studio.Merke(); studio.Lies(text, true); studioDatei = null; studio.Name = EigeneKlaenge.Sauber(titel); studio.Anfang = 0; studio.SetzeBereich(-1, -1); unberuehrt = studio.Text(); if (kasten == "spur") kasten = "fertig"; strahl.SpurWahl = -1; strahl.Gewaehlt = null; BlockZeigen(null); StudioLinksZeigen(); StudioNeu(); strahl.Passe(); FehlendesMelden(); }
         catch (Exception e) { Hinweis("ph-x-bold", Spr.F("Der Song ließ sich nicht öffnen. {0}", e.Message), cRot); } }
     // Nur anhören, ohne das Studio anzufassen. stand bekommt die Sekunden, am Ende einmal -1
     Studio hoerSong; DispatcherTimer hoerWerk; internal void HoerZu() { if (hoerWerk != null) hoerWerk.Stop(); hoerWerk = null; if (hoerSong != null) { hoerSong.Halt(); hoerSong.Dispose(); hoerSong = null; } }
     internal void Hoere(string text, Action<double> stand) {
-        HoerZu(); if (studio != null) studio.Halt(); loop.Halt(); StudioPakete.Alle(instrumente); var s = hoerSong = new Studio(klang) { Such = StudioSuch }; try { s.Lies(text); } catch (Exception) { HoerZu(); stand(-1); return; } s.Kreis = false; s.Los(); s.Spiele(); var u = hoerWerk = new DispatcherTimer { Interval = TimeSpan.FromSeconds(.2) };
+        HoerZu(); if (studio != null) studio.Halt(); loop.Halt(); StudioPakete.Alle(instrumente); var s = hoerSong = new Studio(klang) { Such = StudioSuch }; try { s.Lies(text, true); } catch (Exception) { HoerZu(); stand(-1); return; } s.Kreis = false; s.Los(); s.Spiele(); var u = hoerWerk = new DispatcherTimer { Interval = TimeSpan.FromSeconds(.2) };
         u.Tick += (o, e) => { if (hoerSong != s) { u.Stop(); return; } if (!s.Spielt) { HoerZu(); stand(-1); return; } if (!s.Wartet) stand(s.Pos * 60 / s.Bpm); }; u.Start(); }
 }
 }

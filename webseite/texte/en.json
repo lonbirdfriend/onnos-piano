@@ -10,7 +10,7 @@
  "ton_aus": "Sound off",
  "teilen_alt": "Onno, a gull in a cap and a striped jersey, strolls across a small planet with a piano keyboard round its middle.",
  "spielen": "Play in your browser",
- "windows": "Download for Windows",
+ "windows": "Download",
  "titelbild": {
   "h": [
    "Learn the piano.",
@@ -90,18 +90,21 @@
    "It’s free.",
    "It’ll stay that way."
   ],
-  "handy": "There’s a version to install on Windows, too.",
+  "handy": "There’s a version to install, too.",
+  "stempel": "Anti-subscription slop",
   "kaffee": "Buy Onno a cup of tea",
   "repo": "Source code"
  },
  "fuss": {
   "wo": "More pages",
+  "laden": "Download",
+  "kosten": "What Onno costs",
   "fragen": "Questions",
   "keyboard": "Cable help",
   "impressum": "Legal notice",
   "datenschutz": "Privacy",
   "lizenzen": "Licences and sources",
-  "satz": "The program and this website were built with AI. This site sets no cookies and loads nothing from other people’s servers.",
+  "satz": "It all began as a Christmas present for a little cousin. The program and this website were built with AI. This site sets no cookies and loads nothing from other people’s servers.",
   "board": "Other people’s songs",
   "melden": "Report a problem",
   "regeln": "Board rules"

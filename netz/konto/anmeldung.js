@@ -6,7 +6,7 @@ import { KontoFehler } from './anbieter.js';
 import { nacheinander } from './lager.js';
 import { pruefePasswort } from './passwort.js';
 
-const AUSWEIS = 'onno-ausweis', OFFEN = 'onno-anmeldung', STUNDE = 3600e3;
+const AUSWEIS = 'onno-ausweis', OFFEN = 'onno-anmeldung', FRIST = 1800e3; // so lange gilt ein Code, wie „Email OTP Expiration“ in Supabase
 export const zufall = n => b64(crypto.getRandomValues(new Uint8Array(n)));
 const b64 = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 export const probeZu = async beweis => b64(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(beweis))));
@@ -55,7 +55,7 @@ export class Anmeldung {
     this.#merke(OFFEN, offen); return mail; }
   mailSenden(mail, weiter) { return this.schicke('mail', mail, { weiter }); }
   // Worauf gerade gewartet wird. Am Handy räumt das System die Seite gern weg, während jemand in sein Postfach schaut
-  get offenePost() { const o = this.#lies(OFFEN); return o?.mail && Date.now() - o.seit < STUNDE ? { mail: o.mail, art: o.art, seit: o.seit } : null; }
+  get offenePost() { const o = this.#lies(OFFEN); return o?.mail && Date.now() - o.seit < FRIST ? { mail: o.mail, art: o.art, seit: o.seit } : null; }
   verwirf() { if (this.#lies(OFFEN)?.mail) this.#merke(OFFEN, null); this.lassLos(); }
   // -> Ausweis, der noch nicht gilt. Erst nimm oder setzePasswort meldet an
   async pruefe(art, mail, code) { code = (code || '').replace(/\D/g, ''); if (code.length < 6 || code.length > 10) throw new KontoFehler('code_falsch'); return this.anbieter[art === 'vergessen' ? 'vergessenPruefen' : 'mailPruefen'](mail, code); }
@@ -63,7 +63,8 @@ export class Anmeldung {
 
   // ---------- Passwort ----------
   async mitPasswort(mail, passwort) { mail = guteMail(mail); if (!passwort) throw new KontoFehler('passwort_fehlt'); await this.nimm(await this.anbieter.mitPasswort(mail, passwort)); }
-  // Setzt das Passwort und meldet mit diesem Ausweis an. -> „bleibt“, wenn das Konto schon eins hatte und der Anbieter das alte dafür sehen will. Angemeldet ist man dann trotzdem
+  // Setzt das Passwort und meldet mit diesem Ausweis an. -> „bleibt“, wenn der Anbieter erst das bisherige sehen will (in Supabase „Require current password“, soll aus sein).
+  // Das trifft auch neue Konten, denn /otp legt sie mit einem Zufallspasswort an. Angemeldet ist man trotzdem, gespeichert ist das Passwort nicht
   async setzePasswort(a, passwort) {
     const w = pruefePasswort(passwort, a.mail); if (w) throw new KontoFehler(w); let wie = 'gesetzt';
     await this.#tausche(a, async () => { try { await this.anbieter.passwort(a, passwort); } catch (e) { if (e.wort === 'passwort_bisher') wie = 'bleibt'; else if (e.wort !== 'passwort_gleich') throw e; } }); return wie; }
@@ -91,11 +92,11 @@ export class Anmeldung {
   // Auf der Rückkehrseite aufrufen. Liefert den Weg, auf den es weitergeht. Der Code verschwindet als Erstes aus Adresszeile und Verlauf
   async rueckkehr(adresse = location.href) {
     if (this.fenster && !adresse.startsWith(this.rueckweg)) throw new KontoFehler('anmelden_ging_nicht');
-    const u = new URL(adresse), p = u.searchParams, o = this.#lies(OFFEN); if (!this.fenster) globalThis.history?.replaceState?.(null, '', u.pathname); this.#merke(OFFEN, null);
+    const u = new URL(adresse), p = u.searchParams, o = this.#lies(OFFEN), unsere = !!o && p.get('zustand') === o.zustand; if (!this.fenster) globalThis.history?.replaceState?.(null, '', u.pathname);
+    if (unsere) this.#merke(OFFEN, null); // erst wenn der Zufallswert stimmt. Sonst könnte jeder fremde Verweis hierher eine laufende Anmeldung abbrechen
     if (p.get('error') || p.get('error_code')) throw new KontoFehler(p.get('error_code') === 'otp_expired' ? 'link_alt' : p.get('error') === 'access_denied' ? 'abgebrochen' : 'anmelden_ging_nicht');
     const code = p.get('code'); if (!code) throw new KontoFehler('anmelden_ging_nicht');
-    if (!o) throw new KontoFehler('link_anderer_browser'); if (Date.now() - o.seit > STUNDE) throw new KontoFehler('link_alt');
-    if (p.get('zustand') !== o.zustand) throw new KontoFehler('anmelden_ging_nicht');
+    if (!o) throw new KontoFehler('link_anderer_browser'); if (!unsere) throw new KontoFehler('anmelden_ging_nicht'); if (Date.now() - o.seit > FRIST) throw new KontoFehler('link_alt');
     const a = await this.anbieter.einloesen(code, o.beweis); await this.#nachDemLink(a, o.art); if (this.wer?.konto !== a.konto) await this.nimm(a); return innererWeg(o.weiter);
   }
 

@@ -118,7 +118,7 @@ partial class Fenster {
             zeile("laut", "Lautstärkeregler", "Lautstärke", "Wenn das Keyboard ihn über USB meldet."); zeile("start", "Start", "Aufnehmen oder Song starten", null); zeile("stop", "Stopp", "Loop anhalten und wieder starten", null); }
         ueber("Ohne Keyboard");
 #if NETZ
-        if (Online.App) zeile(null, "Bildschirm", "Auf der Klaviatur unten spielen", "Auch mit mehreren Fingern zugleich."); else
+        if (Online.App && !Online.Rechner) zeile(null, "Bildschirm", "Auf der Klaviatur unten spielen", "Auch mit mehreren Fingern zugleich."); else
 #endif
         zeile(null, Spr.F("Tasten {0} bis {1}", PcName(0), PcName(14)), "Auf der Computertastatur spielen", "Die Leertaste startet Aufnahme oder Song. Die Maus spielt auf der Klaviatur unten.");
         if (!da) { ueber("Lust auf ein Keyboard?"); Kaufhilfe(l); }

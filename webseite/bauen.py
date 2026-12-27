@@ -33,7 +33,7 @@ def baue(vorlage, name, umgebung):
     try: exec(compile('\n'.join(zeilen), name, 'exec'), u); aus = []; u['_f'](aus.append)
     except Exception as e: raise SystemExit('%s: %s: %s' % (name, type(e).__name__, e))
     return re.sub(r'\n\s*\n+', '\n', ''.join(aus)).strip() + '\n'
-SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html'}
+SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html', 'kosten.html': 'costs.html', 'laden.html': 'download.html'}
 QUELLEN = {'start': ('klang', 'start'), 'buehne': ('vogel', 'zeichner', 'planet', 'buehne')}  # werden in dieser Reihenfolge zu skript/start.js und skript/buehne.js
 PFAD = {'start': "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');\n", 'buehne': "self.ONNO=self.ONNO||{};ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"}
 def main():
@@ -42,7 +42,11 @@ def main():
     if arg.probe:
         with open(arg.probe, encoding='utf8') as f: w.update(json.load(f))
     ohne = arg.ohne.split(','); dom = w['domain'].rstrip('/') + '/'; geschrieben = []
+    k = w['teekasse']; ziel_ab = lambda s: int(-(-s * (100 + k['puffer']) // ((100 - k['abzug']) * 10)) * 10)  # Ziel so hoch, dass nach Gebühren und mit Puffer genug ankommt
+    k['play'] = ziel_ab(k['adressen'] + k['google']); k['summe'] = k['adressen'] + k['google'] + k['apple']; k['store'] = ziel_ab(k['summe']); k['tasten'] = k['store'] // 10; w.update({'kasse_' + x: y for x, y in k.items()})
     laden = '' if 'laden' in ohne else w['download_adresse'] or (w['repo'].rstrip('/') + '/releases/latest/download/' + w['download_datei'] if w['repo'] else '')
+    for x, d in (('mac', 'mac_datei'), ('linux', 'linux_datei'), ('linux_deb', 'linux_deb_datei')): w[x] = w['repo'].rstrip('/') + '/releases/latest/download/' + w[d] if w['repo'] and x not in ohne else ''
+    w['laden'] = laden; w['zumladen'] = laden or w['mac'] or w['linux']; w['mac_fremd'] = w['mac'] and not w['mac_beglaubigt']
     if 'repo' in ohne: w['repo'] = ''
     def schreibe(pfad, text):
         p = os.path.join(ziel, *pfad.split('/')); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -54,22 +58,24 @@ def main():
     skript = {n: PFAD[n] + '\n'.join('\n'.join(z for z in lies('quelle', q + '.js').split('\n') if z.strip() and not z.strip().startswith('//')) for q in l) + '\n' for n, l in QUELLEN.items()}
     for n in skript: schreibe('skript/%s.js' % n, skript[n])
     welt = lies('quelle', 'welt.js').split('\n', 1)[1]; schreibe('skript/welt.js', welt)
-    marke = {'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript['start'].encode('utf8')).hexdigest()[:8], 'skript/buehne.js': hashlib.md5(skript['buehne'].encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
+    kasse = lies('quelle', 'kasse.js').split('\n', 1)[1]; schreibe('skript/kasse.js', kasse)
+    marke = {'skript/kasse.js': hashlib.md5(kasse.encode('utf8')).hexdigest()[:8], 'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript['start'].encode('utf8')).hexdigest()[:8], 'skript/buehne.js': hashlib.md5(skript['buehne'].encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
     texte = {s: daten('texte', s + '.json') for s in ('de', 'en')}; nur = {s: daten('texte', 'seiten-%s.json' % s) for s in ('de', 'en')}
     adresse = {'de': {k: k for k in SEITEN}, 'en': {k: 'en/' + v for k, v in SEITEN.items()}}
     def umgebung(s, seite):
         t = pack(texte[s]); en = s == 'en'; wurzel = '../' * adresse[s][seite].count('/')
         def adr(k, sprache=s): return (wurzel + adresse[sprache][k]) or './'
         def fuell(x):
-            r = {k: w[k + '_en'] if en and w.get(k + '_en') else v for k, v in w.items()}; r['geraete'] = ', '.join(w['getestete_keyboards']); return re.sub(r'\{(\w+)\}', lambda m: str(r[m.group(1)]), x)
+            r = {k: w[k + '_en'] if en and w.get(k + '_en') else v for k, v in w.items()}; r['geraete'] = ', '.join(w['getestete_keyboards']); return re.sub(r'(?<=[\d}]) (?=[€%])', '\u00a0', re.sub(r'\{(\w+)\}', lambda m: str(r[m.group(1)]), x))
         def wert(k):  # „impressum.name“
+            if en and w.get(k + '_en'): return w[k + '_en']
             z = w
             for teil in k.split('.'): z = z.get(teil, '') if isinstance(z, dict) else ''
             return z
         def satz(x):  # Verweise als [Wort](ziel), Lücken als {?schluessel|was hier fehlt}
             x = html.escape(x, quote=False); x = re.sub(r'\{\?([\w.]+)\|([^}]*)\}', lambda m: html.escape(str(wert(m.group(1)))) if wert(m.group(1)) else '<mark>[' + m.group(2) + ']</mark>', x)
             x = re.sub(r'\{impressum\.(\w+)\}', lambda m: html.escape(w['impressum'].get(m.group(1) + '_en') if en and w['impressum'].get(m.group(1) + '_en') else w['impressum'][m.group(1)]), x)
-            return re.sub(r'\[([^\]<>]+)\]\(([^)]+)\)', lambda m: '<a href="%s">%s</a>' % (m.group(2) if m.group(2).startswith('http') else adr(m.group(2)), m.group(1)), fuell(x))
+            return re.sub(r'\[([^\]<>]+)\]\(([^)]+)\)', lambda m: '<a href="%s">%s</a>' % (m.group(2) if m.group(2).startswith(('http', 'mailto:')) else adr(m.group(2)), m.group(1)), fuell(x))
         def szene(nr, alt):  # fertiges Bild für alle ohne WebGL, quer und hochkant
             q = '%sbild/planet-%d' % (wurzel, nr); return '<picture class="rueckfall"><source media="(max-aspect-ratio: 9/10)" srcset="%s-hoch.webp"><img src="%s-quer.webp" alt="%s" width="1600" height="1000" loading="lazy"></picture>' % (q, q, html.escape(alt, quote=True))
         spielen = wurzel + (w['spielen_en'] if en else w['spielen']); bild = dom + 'bild/teilen-%s.jpg' % s
@@ -79,7 +85,7 @@ def main():
         if w['repo']: haupt['sameAs'] = [w['repo']]
         schema = ld({'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', '@id': dom + '#seite', 'name': t.marke, 'url': dom, 'inLanguage': ['de', 'en']}, haupt]})
         def frageschema(l): return ld({'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': s, 'mainEntity': [{'@type': 'Question', 'name': x['f'], 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', html.unescape(satz(x['a'])))}} for x in l]})
-        return dict(t=t, w=pack(w), n=pack(nur[s]), s=s, andere='de' if en else 'en', wurzel=wurzel, seite=seite, adr=adr, fuell=fuell, satz=satz, hat=wert, szene=szene, spielen=spielen, laden=laden, schema=schema, frageschema=frageschema, dom=dom, adresse=adresse, marke=marke, json=json, enumerate=enumerate)
+        return dict(t=t, w=pack(w), n=pack(nur[s]), s=s, andere='de' if en else 'en', wurzel=wurzel, seite=seite, adr=adr, fuell=fuell, satz=satz, hat=wert, szene=szene, spielen=spielen, laden=laden, schema=schema, frageschema=frageschema, dom=dom, adresse=adresse, marke=marke, json=json, enumerate=enumerate, kasse=pack(w['teekasse']))
     start, blatt = lies('vorlage', 'start.html'), lies('vorlage', 'blatt.html'); entwuerfe = set()
     for s in ('de', 'en'):
         schreibe(adresse[s][''] + 'index.html', baue(start, 'start.html', umgebung(s, '')))
@@ -108,6 +114,7 @@ def main():
         x = z['sprache']; url = '../../' + wohin + '?' + '&'.join('%s=%s' % (f, z[f]) for f in ('utm_source', 'utm_medium', 'utm_campaign', 'utm_content')); t = texte[x]
         werte = dict(s=x, marke=t['marke'], kanon=dom + wohin, titel=html.escape(t['titel']), text=html.escape(re.sub(r'\{(\w+)\}', lambda m: str(w[m.group(1)]), t['beschreibung'])), bild=dom + 'bild/teilen-%s.jpg' % x, url=html.escape(url), weiter='On to Onno’s Piano' if x == 'en' else 'Weiter zu Onnos Klavier')
         schreibe('w/%s/index.html' % k, lies('vorlage', 'kurz.html') % werte)
+    schreibe('404.html', lies('vorlage', '404.html'))
     # ---- Suchmaschinen ----
     schreibe('robots.txt', 'User-agent: *\nDisallow: /w/\n\nSitemap: %ssitemap.xml\n' % dom)
     orte = [(adresse['de'][x], adresse['en'][x]) for x in SEITEN if x not in entwuerfe]

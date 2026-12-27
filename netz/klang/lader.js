@@ -14,6 +14,7 @@ onmessage = async e => {
     case 'bank': { const n = kurz(m[2]); nummern.set(n, m[1]); namen.set(m[1], n); bank(m[1]).catch(x => melde('fehler', n, String(x.message || x))); break; }
     case 'waehle': { const [, k, nr, b, p] = m, n = namen.get(nr); if (n) { gewaehlt.set(k, schluessel(n, b, p)); lade(nr, b, p, 1); } else gewaehlt.delete(k); break; }
     case 'fest': { const n = namen.get(m[1]); if (n) { fest.add(schluessel(n, m[2], m[3])); lade(m[1], m[2], m[3], 4); } break; }
+    case 'gesehen': melde('gesehen', performance.getEntriesByType('resource').map(x => x.name)); break; // für den Offline-Vorrat (spielen/onno.js)
     case 'dringend': { const n = namen.get(m[1]); if (n) lager.dringend(n, m[2]); break; }
   }
 };

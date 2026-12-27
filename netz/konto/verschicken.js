@@ -7,7 +7,7 @@ import { herkunftAus, pruefeSong } from './songdatei.js';
 const MERK = 'onno-links', gut = id => /^[a-z0-9]{10}$/.test(id);
 function lies() { try { const j = JSON.parse(localStorage.getItem(MERK) || '{}'), l = (Array.isArray(j.links) ? j.links : []).filter(x => x && gut(x.id)); return { schluessel: /^[\w-]{32,64}$/.test(j.schluessel) ? j.schluessel : null, links: l }; } catch { return { schluessel: null, links: [] }; } }
 function schreib(m) { try { localStorage.setItem(MERK, JSON.stringify(m)); return true; } catch { return false; } }
-function schluessel() { const m = lies(); if (!m.schluessel) { m.schluessel = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(24)))).replace(/\+/g, '-').replace(/\//g, '_'); schreib(m); } return m.schluessel; }
+export function schluessel() { const m = lies(); if (!m.schluessel) { m.schluessel = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(24)))).replace(/\+/g, '-').replace(/\//g, '_'); if (!schreib(m) || lies().schluessel !== m.schluessel) throw { wort: 'platte' }; } return m.schluessel; } // erst merken, dann verschicken: Ein Link, den niemand mehr abschalten kann, darf nicht entstehen
 const dazu = l => { const m = lies(); m.links = [l, ...m.links.filter(x => x.id !== l.id)].slice(0, 200); schreib(m); }, weg = id => { const m = lies(); m.links = m.links.filter(x => x.id !== id); schreib(m); };
 export const deineLinks = () => lies().links;
 
@@ -16,8 +16,12 @@ export const linkZu = (k, id) => { const u = new URL(k.songAdresse(id), location
 const zusammen = (text, url) => (text.trim() + '\n' + url).trim();
 export const wege = (titel, text, url) => ({ whatsapp: 'https://wa.me/?text=' + encodeURIComponent(zusammen(text, url)), mail: 'mailto:?subject=' + encodeURIComponent(titel) + '&body=' + encodeURIComponent(zusammen(text, url).replace(/\n/g, '\r\n')) });
 async function kopiere(k, was, gutText, feld) { try { await navigator.clipboard.writeText(was); hinweis(gutText); } catch { feld.focus(); feld.select(); } } // ohne Zwischenablage wenigstens markieren
+// null: abgeschaltet. Sonst der Satz, warum nicht. „nicht_da“ sagt der Server auch, wenn der Link einem Konto gehört, das hier gerade nicht angemeldet ist. Darum danach nachsehen, ob es ihn noch gibt
 export async function schalteAb(k, l) {
-  if (l.konto && !k.angemeldet) return k.t('v_konto'); try { await k.ruf('song_abschalten', { p_id: l.id, p_schluessel: lies().schluessel }, false); } catch (e) { if (e.wort !== 'nicht_da') return k.t.fehler(e); } weg(l.id); return null; } // „nicht_da“: schon weg
+  if (l.konto && !k.angemeldet) return k.t('v_konto');
+  try { await k.ruf('song_abschalten', { p_id: l.id, p_schluessel: lies().schluessel }, false); } catch (e) {
+    if (e.wort !== 'nicht_da') return k.t.fehler(e); let da = true; try { await k.holeSong(l.id); } catch (x) { if (x.wort !== 'nicht_da') return k.t.fehler(x); da = false; } if (da) return k.t(k.angemeldet ? 'v_anderes' : 'v_konto'); }
+  weg(l.id); return null; }
 
 // ang: { titel, unberuehrt: am Song wurde nichts geändert, musikdatei(): speichern, board(): aufs Board. Fehlt eins, fehlt der Knopf }
 export function verschicke(k, text, { titel, unberuehrt = false, musikdatei = null, board = null } = {}) {
@@ -33,7 +37,7 @@ export function verschicke(k, text, { titel, unberuehrt = false, musikdatei = nu
       const feld = h('input', { type: 'text', maxLength: 40, value: titel, autocomplete: 'off', name: 'titel', enterkeyhint: 'done' }), bot = h('textarea.kurz', { maxLength: 300, rows: 3 }), sag = meldung(); let eigen = false; bot.value = wort(titel);
       bot.addEventListener('input', () => { eigen = true; }); feld.addEventListener('input', () => { if (!eigen) bot.value = wort(feld.value.trim()); });
       const ja = knopf(t('v_ja'), async () => { sag.sag(''); try {
-          const r = await k.ruf('song_verschicken', { p_titel: feld.value, p_datei: s.datei, p_schluessel: schluessel() }, false); if (!gut(r?.id)) throw { wort: 'stoerung' }; const l = { id: r.id, titel: r.titel, sekunden: r.sekunden, wann: Date.now(), konto: !!r.meiner }; dazu(l); if (b.isConnected) fertig(l, bot.value);
+          const r = await k.ruf('song_verschicken', { p_titel: feld.value, p_datei: s.datei, p_schluessel: schluessel() }, false); if (r?.fehler) throw { wort: r.fehler }; if (!gut(r?.id)) throw { wort: 'stoerung' }; const l = { id: r.id, titel: r.titel, sekunden: r.sekunden, wann: Date.now(), konto: !!r.meiner }; dazu(l); if (b.isConnected) fertig(l, bot.value);
         } catch (e) { sag.sag(e.mehr?.code === 'PGRST202' ? t('v_aus') : e.wort === 'netz' ? t('v_netz') : t.fehler(e)); } }, { art: 'haupt', bild: 'teilen' }); // PGRST202: der Server kennt 0008 noch nicht
       const satz = h('p.leise.klein', {}, t('v_sicher'), ' ', k.seiten.regeln ? h('a', { href: k.seiten.regeln, target: '_blank', rel: 'noopener' }, t('regeln')) : t('regeln'), '.');
       b.append(h('form.spalte.teilform', { onsubmit: e => { e.preventDefault(); ja.click(); } }, h('p.leise', {}, t('v_text')), h('label.feld', {}, h('span', {}, t('z_song')), feld), h('label.feld', {}, h('span', {}, t('v_wort')), bot), satz, sag, ja), ...rest.filter(Boolean)); oben(); };

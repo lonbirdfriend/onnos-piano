@@ -7,12 +7,12 @@
   "outputDirectory": "fertig",
   "redirects": [
     {
-      "source": "/:seite(impressum|datenschutz|regeln|fragen|lizenzen|keyboard)",
+      "source": "/:seite(impressum|datenschutz|regeln|fragen|lizenzen|keyboard|kosten|laden)",
       "destination": "/:seite.html",
       "permanent": false
     },
     {
-      "source": "/en/:seite(legal|privacy|rules|questions|licences|keyboard)",
+      "source": "/en/:seite(legal|privacy|rules|questions|licences|keyboard|costs|download)",
       "destination": "/en/:seite.html",
       "permanent": false
     },
@@ -24,6 +24,16 @@
     {
       "source": "/en",
       "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/testen",
+      "destination": "/kosten.html#testen",
+      "permanent": false
+    },
+    {
+      "source": "/test",
+      "destination": "/en/costs.html#testen",
       "permanent": false
     },
     {

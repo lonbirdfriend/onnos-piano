@@ -21,7 +21,9 @@ final class Midi {
             if kunde == 0, MIDIClientCreateWithBlock("Onnos Klavier" as CFString, &kunde, { [weak self] _ in DispatchQueue.main.async { self?.schauBald() } }) != noErr { kunde = 0; return false }
             if ein == 0, MIDIInputPortCreateWithProtocol(kunde, "Eingang" as CFString, ._1_0, &ein, { [weak self] liste, quelle in self?.angekommen(liste, quelle) }) != noErr { ein = 0; return false }
             if aus == 0, MIDIOutputPortCreate(kunde, "Ausgang" as CFString, &aus) != noErr { aus = 0 }
+            #if !os(macOS) // dort stellt man das Netzwerk im Audio-MIDI-Setup ein
             NotificationCenter.default.addObserver(forName: Notification.Name(MIDINetworkNotificationSessionDidChange), object: nil, queue: .main) { [weak self] _ in self?.schauBald() }
+            #endif
             an = true
         }
         schau()
@@ -61,8 +63,10 @@ final class Midi {
         var weg: Int32 = 0, nr: Int32 = 0
         guard e != 0, MIDIObjectGetIntegerProperty(e, kMIDIPropertyUniqueID, &nr) == noErr else { return nil }
         if MIDIObjectGetIntegerProperty(e, kMIDIPropertyOffline, &weg) == noErr, weg != 0 { return nil }
+        #if !os(macOS)
         // Der Netzwerkanschluss ist immer da. Als Keyboard zählt er erst, wenn am anderen Ende jemand ist
         if Self.text(e, kMIDIPropertyDriverOwner).contains("RTP"), MIDINetworkSession.default().connections().isEmpty { return nil }
+        #endif
         return nr
     }
     private static func text(_ e: MIDIEndpointRef, _ was: CFString) -> String {
@@ -106,11 +110,13 @@ final class Midi {
         return MIDISend(aus, z, l) == noErr
     }
 
+    #if !os(macOS)
     // Aus, bis jemand es im Fenster „Keyboards“ einschaltet. Vorher fragt das System auch nicht nach dem lokalen Netz
     static var netz: Bool {
         get { MIDINetworkSession.default().isEnabled }
         set { let n = MIDINetworkSession.default(); n.connectionPolicy = newValue ? .anyone : .noOne; n.isEnabled = newValue }
     }
+    #endif
 
     #if DEBUG
     // Ein erfundenes Keyboard zum Prüfen. Eine echte virtuelle Quelle erlaubt iOS nur Apps, die auch im Hintergrund klingen (sonst -10844), darum geht es gleich in den Empfang

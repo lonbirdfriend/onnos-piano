@@ -13,6 +13,8 @@ What is in it:
 
 The program speaks German and English. It works with any keyboard or digital piano that has USB MIDI. A mouse and a computer keyboard are enough to try it out. It was developed with a Roland A-500S (49 keys), other sizes have only been tested with simulated input.
 
+It all began as a Christmas present for a little cousin. We liked it so much that we just kept building.
+
 **This program was built with AI.** The code, the drawings and much of the text were made with the help of AI. A human decided what went in and what did not.
 
 ## Play
@@ -81,7 +83,7 @@ If you like the program, you can [buy us a coffee](https://buymeacoffee.com/fede
 
 ## Auf Deutsch
 
-Onnos Klavier ist ein Klavierprogramm für Windows und den Browser. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung.
+Onnos Klavier ist ein Klavierprogramm für Windows und den Browser. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung. Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine.
 
 - **Installieren:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 - **Selbst bauen:** `werkzeug\bauen.ps1 -Fassung 0.1`, danach `werkzeug\packen.ps1 -Fassung 0.1`. Der Compiler steckt schon in Windows.

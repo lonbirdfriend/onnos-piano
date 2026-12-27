@@ -29,11 +29,12 @@ class Boardsong {
     public static Boardsong Pruefe(string text) {
         var r = new Boardsong(); var z = (text ?? "").TrimStart('\uFEFF').Split('\n').Select(x => x.TrimEnd('\r')).Where(x => x != "").ToList(); var kopf = z.Count == 0 ? new string[0] : z[0].Split('|'); if (kopf.Length < 4 || kopf[0] != "KlavierStudio") { r.Wort = "unlesbar"; return r; }
         Func<string[], int, string> t = (x, i) => i < x.Length ? x[i] : ""; Action<string> auf = n => { if (!r.Aufnahmen.Contains(n)) r.Aufnahmen.Add(n); }; Action<string> klang = k => { if (k.StartsWith("~")) auf(Regex.Replace(k.Substring(1), " \\(Schnipsel\\)$", "")); }; Func<string, double> zahl = x => { double d; return double.TryParse(x, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out d) ? d : 0; };
-        int bloecke = 0, noten = 0; double ende = 0; foreach (var x in z.Select(y => y.Split('|'))) switch (x[0]) {
-            case "muster": klang(t(x, 5)); if ((t(x, 2) == "klang" || t(x, 2) == "loop") && !Regex.IsMatch(t(x, 5), "^[~§]")) auf(t(x, 6)); break; case "spur": klang(t(x, 7)); klang(t(x, 8)); break; case "fein": foreach (var y in x) if (y.StartsWith("mit=")) klang(y.Substring(4)); break;
-            case "n": noten++; break; case "block": bloecke++; ende = Math.Max(ende, zahl(t(x, 3)) + zahl(t(x, 4))); break; }
+        int bloecke = 0, noten = 0, harmonie = 0; double ende = 0, toene = 0, letzte = 0; var muster = new List<double[]>(); /* Länge, Töne */ foreach (var x in z.Select(y => y.Split('|'))) switch (x[0]) {
+            case "muster": muster.Add(new[] { Math.Max(.25, zahl(t(x, 4))), 0 }); klang(t(x, 5)); if ((t(x, 2) == "klang" || t(x, 2) == "loop") && !Regex.IsMatch(t(x, 5), "^[~§]")) auf(t(x, 6)); break; case "spur": klang(t(x, 7)); klang(t(x, 8)); break; case "fein": foreach (var y in x) if (y.StartsWith("mit=")) klang(y.Substring(4)); else if (y.StartsWith("tempo=") && zahl(y.Substring(6)) > 1.5) toene += letzte; break;
+            case "harmonie": harmonie = Regex.IsMatch(t(x, 1), "^([0-5]{64}|[0-5]{192})\\z") ? 1 : 2; break;
+            case "n": noten++; if (muster.Count > 0) muster[muster.Count - 1][1]++; break; case "block": { bloecke++; double an = zahl(t(x, 3)), lang = zahl(t(x, 4)), nr = zahl(t(x, 2)); ende = Math.Max(ende, an + lang); letzte = nr >= 0 && nr < muster.Count ? Math.Ceiling(Math.Max(0, Math.Min(lang, Studio.MaxLang - an)) / muster[(int)nr][0]) * muster[(int)nr][1] : 0; toene += letzte; break; } }
         r.Titel = Regex.Replace(kopf[3], "\\s+", " ").Trim(); r.Datei = string.Join("\n", z.Where(x => !Regex.IsMatch(x, "^(datei|herkunft)\\|")).ToArray()) + "\n"; var her = z.FirstOrDefault(x => Regex.IsMatch(x, "^herkunft\\|[a-z0-9]{10}$")); if (her != null) r.Herkunft = her.Substring(9); double bpm = zahl(kopf[2]); if (bpm <= 0) bpm = 104;
-        r.Wort = r.Aufnahmen.Count > 0 ? "eigene_aufnahme" : bloecke == 0 || noten == 0 || ende * 60 / bpm < 4 ? "zu_kurz" : Encoding.UTF8.GetByteCount(r.Datei) > Hoechstens ? "zu_gross" : null; return r; }
+        r.Wort = r.Aufnahmen.Count > 0 ? "eigene_aufnahme" : bloecke == 0 || noten == 0 || ende * 60 / bpm < 4 ? "zu_kurz" : harmonie != 1 ? "unlesbar" : Encoding.UTF8.GetByteCount(r.Datei) > Hoechstens || toene > Studio.HoechstToene || noten > 12000 || muster.Count > 1000 || bloecke > 3000 ? "zu_gross" : null; return r; }
 }
 
 partial class Fenster {
@@ -71,7 +72,7 @@ partial class Fenster {
         s.Children.Add(Ui.Rand(Absatz("Künstlername, deine Daten und „Konto löschen“ findest du auf der Webseite. Beim Abmelden bleibt dein Spielstand auf diesem Rechner."), 0, 16, 0, 0)); s.Children.Add(KontoKnoepfe(Ui.Knopf("Konto auf der Webseite", () => Oeffne_("/konto")), Ui.Knopf("Abmelden", () => Online.Abmelden(this)))); }
     internal void KontoFertig(bool ja) {
         var n = nachAnmelden; bool offen = KontoOffen; if (ja) nachAnmelden = null; if (ja && offen && n != null) { n(); return; } KontoNeu(); if (ja) Hinweis("ph-check-bold", "Du bist angemeldet. Dein Spielstand kommt jetzt auf jedes Gerät mit.", cGruen); else if (!offen) Hinweis("st-person", Spr.Roh(OnlineSatz(Online.Wort)), cGelb); }
-    internal void KontoAbgelaufen() { if (!KontoOffen && !laeuft) Hinweis("st-person", "Dein Konto ist abgemeldet. Unter „Mehr“ kannst du dich wieder anmelden.", cGelb); }
+    internal void KontoAbgelaufen() { if (!KontoOffen && !laeuft) Hinweis("st-person", "Dein Konto ist abgemeldet. Über das Personen-Symbol oben rechts kannst du dich wieder anmelden.", cGelb); }
 
     // Zusatz zum Datenschutz für Erwachsene. Der erste Satz dort gilt nur ohne Konto, darum wird er ersetzt
     void EwOnline(StackPanel s) {

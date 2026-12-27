@@ -1,0 +1,162 @@
+# Baut und prüft das Programm für den Mac (app/mac) und packt Onnos-Klavier-Mac.dmg. Läuft auf dem Zweig app-mac, von Hand und bei jeder Veröffentlichung, denn macOS-Minuten sind teuer.
+# Ohne Geheimnisse kommt eine Fassung ohne Apple-Konto heraus, mit ihnen eine beglaubigte. Welche das sind, steht in app/mac/LIES.md
+name: App Mac
+on:
+  push:
+    branches: [app-mac]
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      fassung:
+        description: Zum Beispiel v1.2
+        type: string
+        required: true
+    secrets:
+      MAC_ZERTIFIKAT:
+        required: false
+      MAC_ZERTIFIKAT_KENNWORT:
+        required: false
+      ASC_KEY_ID:
+        required: false
+      ASC_ISSUER_ID:
+        required: false
+      ASC_KEY_P8:
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: app-mac-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  TAG: ${{ inputs.fassung }}
+  KONTO_VON: https://onnos-piano.vercel.app # wie in app-ios.yml
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      schluessel: ${{ steps.art.outputs.schluessel }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Swift lesen, bevor ein Mac anläuft
+        run: |
+          i=app/ios/App; for d in "" "-D PRUEFUNG"; do swiftc -parse $d app/mac/App/*.swift $i/Bereich.swift $i/Midi.swift $i/UmpZerleger.swift $i/Webdateien.swift $i/Werte.swift; done
+          swiftc -parse app/mac/pruefung/keyboard.swift; bash -n app/mac/bau.sh; python3 -c "import ast; [ast.parse(open(f, encoding='utf-8').read()) for f in ('app/mac/buendel.py', 'app/mac/pruefung/pruefe.py')]"
+      - id: art
+        env:
+          EIGEN: ${{ vars.KONTO_ADRESSE }} ${{ vars.KONTO_SCHLUESSEL }} ${{ vars.KONTO_WEGE }}
+          QUELLE: ${{ hashFiles('netz/**', 'inhalt/**', 'quelltext/**', 'webseite/**', 'klaenge-klein/**', 'app/bau.py', 'app/werte.json', 'global.json') }}
+        run: |
+          # Derselbe Schlüssel wie in app-ios.yml
+          stand=$( (echo "$EIGEN"; curl -sS --retry 3 --max-time 20 "$KONTO_VON/konto/einstellungen.json") | sha256sum | cut -c1-8)
+          a=0; if [ -n "$TAG" ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then a=1; fi
+          k="app-web-$a-$stand-$QUELLE"; echo "aot=$a" >> "$GITHUB_OUTPUT"; echo "schluessel=$k" >> "$GITHUB_OUTPUT"; echo "$k"
+      - id: da
+        uses: actions/cache@v4
+        with:
+          path: app/web
+          key: ${{ steps.art.outputs.schluessel }}
+      - if: steps.da.outputs.cache-hit != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Webfassung bauen
+        if: steps.da.outputs.cache-hit != 'true'
+        env:
+          AOT: ${{ steps.art.outputs.aot }}
+          KONTO_ADRESSE: ${{ vars.KONTO_ADRESSE }}
+          KONTO_SCHLUESSEL: ${{ vars.KONTO_SCHLUESSEL }}
+          KONTO_WEGE: ${{ vars.KONTO_WEGE }}
+        run: bash netz/vercel.sh && python3 app/bau.py && du -sh app/web
+
+  app:
+    needs: web
+    runs-on: macos-26
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: app
+      - name: Webfassung holen
+        uses: actions/cache/restore@v4
+        with:
+          path: app/web
+          key: ${{ needs.web.outputs.schluessel }}
+          fail-on-cache-miss: true
+      - name: Prüffassung bauen
+        id: bau
+        run: |
+          xcodebuild -version; mkdir -p "$RUNNER_TEMP/bilder"
+          if [ -n "$TAG" ]; then f="${TAG#v}"; echo "FASSUNG=$f" >> "$GITHUB_ENV"; echo "NUMMER=$f" >> "$GITHUB_ENV"; else echo "NUMMER=$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"; fi
+          bash app/mac/bau.sh pruefung; xcrun swiftc -O app/mac/pruefung/keyboard.swift -o "$RUNNER_TEMP/keyboard"
+      - name: Lädt, klingt, hört ein Keyboard, sichert?
+        id: pruefen
+        timeout-minutes: 14
+        run: python3 app/mac/pruefung/pruefe.py klavier "app/mac/build/pruefung/Onnos Klavier.app" "$RUNNER_TEMP/keyboard" "$RUNNER_TEMP/bilder"
+
+      # ---------- Zum Weitergeben. Entsteht auch, wenn die Prüfung etwas fand: So zeigt ein teurer Lauf möglichst viel ----------
+      - name: Zertifikat einrichten
+        id: zertifikat
+        if: success() || (failure() && steps.pruefen.outcome == 'failure')
+        env:
+          ZERTIFIKAT: ${{ secrets.MAC_ZERTIFIKAT }}
+          KENNWORT: ${{ secrets.MAC_ZERTIFIKAT_KENNWORT }}
+        run: |
+          if [ -z "$ZERTIFIKAT" ]; then echo "Kein Zertifikat, also ohne Apple-Konto. Siehe app/mac/LIES.md"; exit 0; fi
+          k="$RUNNER_TEMP/onno.keychain-db"; p="$(openssl rand -hex 16)"; trap 'rm -f "$RUNNER_TEMP/z.p12"' EXIT; printf '%s' "$ZERTIFIKAT" | base64 --decode > "$RUNNER_TEMP/z.p12"
+          security create-keychain -p "$p" "$k"; security set-keychain-settings -lut 7200 "$k"; security unlock-keychain -p "$p" "$k"
+          security import "$RUNNER_TEMP/z.p12" -P "$KENNWORT" -f pkcs12 -k "$k" -T /usr/bin/codesign; security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$p" "$k" > /dev/null
+          security list-keychains -d user -s "$k" "$HOME/Library/Keychains/login.keychain-db"
+          s="$(security find-identity -v -p codesigning "$k" | sed -n 's/.*"\(Developer ID Application: .*\)".*/\1/p' | head -1)"
+          if [ -z "$s" ]; then echo "::error::In MAC_ZERTIFIKAT steckt kein gültiges Zertifikat „Developer ID Application“"; exit 1; fi
+          echo "SIGNATUR=$s" >> "$GITHUB_ENV"
+      - name: Fertige Fassung bauen und packen
+        id: dmg
+        if: (success() || failure()) && steps.zertifikat.outcome == 'success'
+        run: bash app/mac/bau.sh fertig
+      - name: Von Apple beglaubigen lassen
+        id: apple
+        if: (success() || failure()) && steps.dmg.outcome == 'success' && env.SIGNATUR != ''
+        timeout-minutes: 25
+        env:
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+          KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          for x in KEY_ID ISSUER KEY_P8; do [ -n "${!x}" ] || { echo "::error::Es fehlt noch ein Geheimnis: ASC_$x. Siehe app/mac/LIES.md"; exit 1; }; done
+          s="$RUNNER_TEMP/schluessel"; mkdir -m 700 "$s"; trap 'rm -rf "$s"' EXIT; printf '%s\n' "$KEY_P8" > "$s/k.p8"; d=app/mac/build/Onnos-Klavier-Mac.dmg; wer=(--key "$s/k.p8" --key-id "$KEY_ID" --issuer "$ISSUER")
+          xcrun notarytool submit "$d" "${wer[@]}" --wait --timeout 20m --output-format json > "$RUNNER_TEMP/apple.json" || true; cat "$RUNNER_TEMP/apple.json"; echo
+          lies() { python3 -c 'import json, sys; print(json.load(open(sys.argv[1])).get(sys.argv[2], ""))' "$RUNNER_TEMP/apple.json" "$1"; }
+          if [ "$(lies status)" != Accepted ]; then xcrun notarytool log "$(lies id)" "${wer[@]}" || true; echo "::error::Apple hat die Fassung nicht beglaubigt"; exit 1; fi
+          xcrun stapler staple "$d"; xcrun stapler validate "$d"; spctl --assess --type open --context context:primary-signature --verbose=2 "$d"
+      - name: Startet, was im dmg steckt?
+        id: start
+        if: (success() || failure()) && steps.dmg.outcome == 'success'
+        timeout-minutes: 6
+        run: |
+          python3 app/mac/pruefung/pruefe.py dmg app/mac/build/Onnos-Klavier-Mac.dmg "$RUNNER_TEMP/bilder"
+          cd app/mac/build; shasum -a 256 Onnos-Klavier-Mac.dmg | tee Onnos-Klavier-Mac.dmg.sha256
+      - name: Aufräumen
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/onno.keychain-db" 2>/dev/null || true
+          cp ~/Library/Logs/DiagnosticReports/OnnosKlavier* "$RUNNER_TEMP/bilder/" 2>/dev/null || true; ls "$RUNNER_TEMP/bilder" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-mac
+          path: ${{ runner.temp }}/bilder
+          if-no-files-found: ignore
+          retention-days: 5
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.dmg.outcome == 'success'
+        with:
+          name: onnos-klavier-mac
+          path: |
+            app/mac/build/Onnos-Klavier-Mac.dmg
+            app/mac/build/Onnos-Klavier-Mac.dmg.sha256
+          retention-days: 14
+          compression-level: 0

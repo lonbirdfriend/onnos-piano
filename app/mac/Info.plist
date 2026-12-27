@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>de</string>
+	<key>CFBundleExecutable</key><string>OnnosKlavier</string>
+	<key>CFBundleIconFile</key><string>klavier</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleSupportedPlatforms</key>
+	<array><string>MacOSX</string></array>
+	<key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+	<key>LSHasLocalizedDisplayName</key><true/>
+	<key>LSMinimumSystemVersion</key><string>13.3</string>
+	<key>LSMultipleInstancesProhibited</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSSupportsAutomaticTermination</key><false/>
+	<key>NSSupportsSuddenTermination</key><false/>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>NSMicrophoneUsageDescription</key><string>Damit nimmst du im Studio eigene Klänge auf, zum Beispiel deine Stimme. Die Aufnahme bleibt auf dem Mac.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key><string>Damit findet Onnos Klavier dein Bluetooth-Keyboard und hört, welche Tasten du spielst.</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key><string>Viewer</string>
+			<key>CFBundleURLName</key><string>KENNUNG.konto</string>
+			<key>CFBundleURLSchemes</key><array><string>SCHEMA</string></array>
+		</dict>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key><string>MIDI</string>
+			<key>CFBundleTypeRole</key><string>Viewer</string>
+			<key>LSHandlerRank</key><string>Alternate</string>
+			<key>LSItemContentTypes</key><array><string>public.midi-audio</string></array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key><string>Onno-Song</string>
+			<key>CFBundleTypeRole</key><string>Editor</string>
+			<key>LSHandlerRank</key><string>Owner</string>
+			<key>LSItemContentTypes</key><array><string>KENNUNG.song</string></array>
+		</dict>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key><string>KENNUNG.song</string>
+			<key>UTTypeDescription</key><string>Onno-Song</string>
+			<key>UTTypeConformsTo</key><array><string>public.data</string></array>
+			<key>UTTypeTagSpecification</key>
+			<dict><key>public.filename-extension</key><array><string>song</string></array></dict>
+		</dict>
+	</array>
+</dict>
+</plist>

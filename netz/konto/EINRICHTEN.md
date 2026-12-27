@@ -14,7 +14,7 @@ Ohne diese Schritte läuft die Seite trotzdem, nur ohne Anmeldung, Board und Mel
 2. **Region: Frankfurt (eu-central-1).** Das lässt sich später nicht ändern.
 3. Das Datenbank-Passwort erzeugen lassen und im Passwortspeicher ablegen.
 4. Links **SQL Editor** öffnen. Jede Datei aus `netz/supabase/migrationen` der Reihe nach hineinkopieren und mit **Run** ausführen:
-   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`, `0007_ausblenden`, `0008_song_link`. Jede genau einmal. Ist die Datenbank schon eingerichtet, fehlen nur die letzten. Ohne `0008` sagt „Song teilen“ im Studio, dass Links hier noch nicht gehen, alles andere läuft. Ohne `0007` merkt sich „Künstler ausblenden“ nur das Gerät, und wer den Künstler statt des Songs meldet, landet unter „Etwas anderes“. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
+   `0001_grundlage`, `0002_spielstand`, `0003_board`, `0004_woerter`, `0005_beispiele`, `0006_probleme`, `0007_ausblenden`, `0008_song_link`. Jede genau einmal, immer die ganze Datei auf einmal. `0007` und `0008` laufen ganz oder gar nicht und brechen beim zweiten Mal ab, ohne etwas zu ändern. Ist die Datenbank schon eingerichtet, fehlen nur die letzten. Füllt jemand die Links mit Müll, hilft `netz/supabase/wahlweise/links_aufraeumen.sql`. Ohne `0008` sagt „Song teilen“ im Studio, dass Links hier noch nicht gehen, alles andere läuft. Ohne `0007` merkt sich „Künstler ausblenden“ nur das Gerät, und wer den Künstler statt des Songs meldet, landet unter „Etwas anderes“. Kommt eine Warnung zu „destructive“ oder „RLS“, ist das in Ordnung. **[ungeprüft auf Supabase selbst, geprüft mit PostgreSQL 15]**
 5. Unter **Project Settings > Data API** nachsehen: Bei „Exposed schemas“ darf **`klavier` nicht** stehen, `public` muss stehen bleiben.
 6. Unter **Project Settings > API Keys** den **Publishable key** kopieren (fängt mit `sb_publishable_` an). Der darf öffentlich sein. Den geheimen Schlüssel (`sb_secret_…`) brauchst du nirgends.
 7. Auftragsverarbeitungsvertrag (DPA) von Supabase abschließen, zu finden bei den Rechtsdokumenten im Dashboard. **[ungeprüft]**
@@ -93,11 +93,15 @@ Bei Brevo stehen Host, Port und Zugang unter **SMTP & API > SMTP**. Genommen wir
    - **„Confirm email“ an. Nie ausschalten.** Sonst legt jemand ein Konto auf eine fremde Adresse an, wartet, bis die richtige Person sich mit Google anmeldet, und sitzt im selben Konto. Steht `passwort` in `KONTO_WEGE`, sieht der Bau nach und bricht ab, wenn es aus ist.
    - „Secure email change“ an
    - Minimum password length: `8`. Bei „Password requirements“ nichts verlangen, die Seite prüft selbst auf leicht zu erratende.
-   - „Secure password change“ darf an sein. „Require current password“ auch: Die Seite schickt das alte beim Ändern mit. **[nach Quelltext von Supabase gebaut, nicht am echten Server geprüft]**
-   - Email OTP Expiration: `3600`, Email OTP Length: `6`
+   - **„Require current password“ aus.** Supabase legt jedes neue Konto zuerst mit einem Zufallspasswort an. Ist der Schalter an, will es genau das sehen, wenn jemand sein eigenes setzt, und kein neues Konto bekommt sein Passwort. Die Seite fragt beim Ändern selbst nach dem bisherigen.
+   - **„Secure password change“ an.** Wer länger als 24 Stunden angemeldet ist, kann das Passwort dann nicht ohne neue Anmeldung ändern. Die Seite meldet dafür immer frisch an.
+   - Email OTP Expiration: `1800` (halbe Stunde), Email OTP Length: `6`. Kürzer wird knapp, wenn eine Mail trödelt. Die Zeit steht auch in den Vorlagen.
+
+   (Nachgelesen im Quelltext von Supabase Auth 2.200.0 am 27.12.2026, am echten Server noch nicht durchgespielt.)
 2. „Allow manual linking“ aus lassen (steht bei **Sign In / Providers** weiter oben).
 3. **Authentication > Rate Limits**: Mit eigenem SMTP sind es zuerst 30 Mails in der Stunde. Für einen Tag mit Werbung höher stellen, bei Gmail und Resend nicht über das, was der Dienst am Tag hergibt.
 4. Nach dem Speichern der SMTP-Daten sind die Vorlagen bearbeitbar. Neue kostenlose Projekte (ab 3. Juni 2026) lassen sie vorher nicht ändern.
+5. Der Anmeldeserver braucht mindestens Fassung **2.198.0**. Erst seitdem wird ein Passwort gelöscht, das jemand Fremdes vor der Bestätigung gesetzt hat. Der Bau prüft das und „Confirm email“, sobald `passwort` in `KONTO_WEGE` steht. „Require current password“ und die Vorlagen kann er nicht sehen, die musst du selbst prüfen.
 
 ### 3.3 Vorlagen
 
@@ -110,15 +114,15 @@ Bei Brevo stehen Host, Port und Zugang unter **SMTP & API > SMTP**. Genommen wir
 | Reset password | `passwort-neu.html` | `Onnos Klavier: Neues Passwort / New password` |
 | Change email address | `adresse-aendern.html` | `Onnos Klavier: Neue Adresse bestätigen / Confirm new address` |
 
-Alle vier ersetzen: Ohne `{{ .Token }}` in der Vorlage kommt kein Code an, und in den Apps geht es nur damit. „Adresse ändern“ hat auf der Seite noch keinen Knopf, die Vorlage ist nur für den Fall, dass du es im Dashboard machst.
+Alle vier ersetzen: Ohne `{{ .Token }}` in der Vorlage kommt kein Code an, und in den Apps geht es nur damit. **In „Confirm sign up“ steht mit Absicht kein Link, bitte keinen einbauen:** Sonst könnte jemand mit einer fremden Adresse ein Konto vorbereiten, und ein Klick der richtigen Person gäbe es frei. „Adresse ändern“ hat auf der Seite noch keinen Knopf, die Vorlage ist nur für den Fall, dass du es im Dashboard machst.
 
-Der Code ist der sichere Weg. Der Link geht nur in dem Browser, in dem jemand angefangen hat, und manche Mailprogramme öffnen Links vorab zur Prüfung, dann ist er schon verbraucht. Fürs Windows-Programm braucht es den Link.
+Der Code ist der sichere Weg. Der Link geht nur in dem Browser, in dem jemand angefangen hat, und manche Mailprogramme öffnen Links vorab zur Prüfung, dann ist er schon verbraucht. Fürs Windows-Programm braucht es den Link. Bei einer neuen Adresse kommen dort darum zwei Mails: erst der Code zum Eintippen, dann der Link.
 
 ### 3.4 Ausprobieren, dann freischalten
 
 1. Vor dem Freischalten: In Supabase unter **Authentication > Users > Add user > Send invitation** eine Mail an eine Adresse schicken, die **nicht** zu deinem Supabase-Team gehört. Kommt sie an, und nicht im Spam? Danach den Eintrag dort wieder löschen.
 2. Bei Vercel `KONTO_WEGE` auf `google,passwort` setzen (Schritt 7), neu bereitstellen.
-3. Durchspielen: Konto anlegen, abmelden, anmelden, Passwort vergessen, Passwort ändern.
+3. Durchspielen: Konto anlegen, abmelden, **mit dem neuen Passwort anmelden**, Passwort vergessen, Passwort ändern. Meldet die Seite „Passwort nicht gespeichert“, ist „Require current password“ noch an.
 4. Danach die Apps neu bauen. Sie übernehmen die Wege von der Seite.
 
 Kommt keine Mail: In Supabase unter **Logs > Auth** steht der Grund, meist ein Tippfehler beim SMTP-Passwort.

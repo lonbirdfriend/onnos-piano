@@ -11,7 +11,8 @@ Dein Spielstand kommt auf jedes Gerät mit	Your progress follows you to every de
 Freiwillig. Alles geht auch ohne Konto.	Optional. Everything works without an account too.
 Problem melden	Report a problem
 Etwas klemmt? Zwei Sätze reichen	Something stuck? Two sentences will do
-Freiwillig, über Buy Me a Coffee. Alles hier bleibt kostenlos	Optional, through Buy Me a Coffee. Everything here stays free
+Freiwillig. Dort steht auch, was Onno kostet und wie voll die Teekasse ist	Optional. It also shows what Onno costs and how full the tea kitty is
+Problem?	Problem?
 Im Browser spielen	Play in the browser
 Dasselbe Programm ohne Installation, auch auf dem Tablet	The same program, nothing to install, tablets included
 Für Windows laden	Download for Windows
@@ -59,7 +60,7 @@ Sterne, Lektionen, Kluntjes, Zimmer, Loops und Songs gehen mit. Aufnahmen und ei
 Künstlername, deine Daten und „Konto löschen“ findest du auf der Webseite. Beim Abmelden bleibt dein Spielstand auf diesem Rechner.	Your artist name, your data and “Delete account” are on the website. If you sign out, your progress stays on this computer.
 Konto auf der Webseite	Account on the website
 Du bist angemeldet. Dein Spielstand kommt jetzt auf jedes Gerät mit.	You are signed in. Your progress now follows you to every device.
-Dein Konto ist abgemeldet. Unter „Mehr“ kannst du dich wieder anmelden.	Your account has been signed out. You can sign in again under “More”.
+Dein Konto ist abgemeldet. Über das Personen-Symbol oben rechts kannst du dich wieder anmelden.	Your account has been signed out. You can sign in again with the person icon at the top right.
 Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner, und eine Nutzungsstatistik gibt es nicht. Nur wer sich unter „Mehr“ anmeldet, nimmt Spielstand, Name, Bild, Loops und Songs in sein Konto mit. Aufnahmen und eigene Klänge bleiben auch dann hier.	Progress, recordings, songs and your own sounds stay on this computer, and there are no usage statistics. Only signing in under “More” copies progress, name, picture, loops and songs to an account. Recordings and your own sounds stay here even then.
 Hier ist gerade jemand angemeldet. Darum gleicht das Programm den Spielstand alle paar Minuten mit dem Konto ab. Abmelden geht unter „Mehr“.	Someone is signed in here, so the program syncs progress with the account every few minutes. You can sign out under “More”.
 Hier ist gerade niemand angemeldet. Das Konto ist freiwillig.	Nobody is signed in here. The account is optional.
@@ -118,11 +119,14 @@ Gerade kein Netz. Als Musikdatei geht es auch ohne.	No connection right now. A m
 Links gehen hier noch nicht. Als Musikdatei geht es immer.	Links don’t work here yet. A music file always does.
 Gerade sind sehr viele Links unterwegs. Versuch es morgen noch einmal.	Rather a lot of links are going out today. Please try again tomorrow.
 Dieser Song passt nicht zu den Regeln und lässt sich nicht verschicken.	This song does not fit the rules and cannot be sent.
+Diesen Link hast du mit einem anderen Konto verschickt. Melde dich mit dem an, dann kannst du ihn abschalten.	You sent this link from another account. Sign in with that one and you can switch it off.
+Du hast schon sehr viele Links. Schalt ein paar alte ab, dann passt wieder einer.	You already have a great many links. Switch off a few old ones and there will be room again.
+Deine Linkliste lässt sich gerade nicht lesen oder speichern. Ohne sie ließe sich der Link nie wieder abschalten.	Your list of links can’t be read or saved right now. Without it you could never switch the link off again.
 Dieses Konto darf keine Songs mehr verschicken.	This account can no longer send songs.
 Darin steckt eine eigene Aufnahme: {0}. Die bleibt bei dir, darum gibt es keinen Link. Als Musikdatei geht es.	It contains a recording of your own: {0}. That stays with you, so there is no link. A music file is fine.
 Schick jemandem einen Link. Ein Konto brauchst du dafür nicht.	Send someone a link. You don’t need an account for that.
 Text dazu	Message
-Wer den Link hat, kann den Song hören und eine Kopie weiterbauen. Er bleibt online, bis ihn zwölf Monate lang niemand öffnet oder du ihn abschaltest. Es gelten die Regeln.	Anyone with the link can listen to the song and build on a copy. It stays online until nobody has opened it for twelve months, or until you switch it off. Subject to the rules.
+Wer den Link hat, kann den Song hören und eine Kopie weiterbauen. Er bleibt online, bis ihn zwölf Monate lang niemand öffnet oder du ihn abschaltest. Mit „Link machen“ nimmst du die Regeln an.	Anyone with the link can listen to the song and build on a copy. It stays online until nobody has opened it for twelve months, or until you switch it off. By choosing “Make a link” you accept the rules.
 Link machen	Make a link
 Allen auf dem Board zeigen	Show everyone on the board
 Als Musikdatei speichern	Save as a music file

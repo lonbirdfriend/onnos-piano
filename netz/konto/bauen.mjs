@@ -31,8 +31,14 @@ export async function holeVon(von, holer = fetch) {
   if (!Array.isArray(j.wege) || !j.wege.length || new Set(j.wege).size !== j.wege.length || !j.wege.every(w => WEGE.includes(w))) nein('Unbekannte Anmeldewege.');
   return { adresse: j.adresse, schluessel: j.schluessel, wege: [...j.wege], melden: j.melden === true }; }
 // Mit „passwort“ muss in Supabase „Confirm email“ an sein, sonst legt jemand ein Konto auf eine fremde Adresse an und wartet, bis die Richtige mit Google dazukommt. -> null oder der Grund
-export async function pruefeAnbieter(e, holer = fetch) {
-  let j; try { const r = await holer(e.adresse + '/auth/v1/settings', { headers: { apikey: e.schluessel }, signal: AbortSignal.timeout(15000) }); if (!r.ok) return null; j = await r.json(); } catch { return null; } // nicht erreichbar ist kein Grund, den Bau aufzuhalten
+// Und der Anmeldeserver braucht mindestens 2.198.0: Erst seitdem löschen Code und „Passwort vergessen“ ein Passwort, das jemand vor der Bestätigung gesetzt hat. „Require current password“ verrät er nicht, das steht in der Anleitung
+export const MINDESTENS = [2, 198, 0];
+export async function pruefeAnbieter(e, holer = fetch, pause = 2000) {
+  const hole = async was => { for (let i = 0; ; i++) try { const r = await holer(e.adresse + '/auth/v1/' + was, { headers: { apikey: e.schluessel }, signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(String(r.status)); return await r.json(); } catch (x) { if (i >= 2) throw x; await new Promise(g => setTimeout(g, pause)); } };
+  let j, f; try { j = await hole('settings'); f = await hole('health'); } catch { return 'Supabase antwortet gerade nicht, darum lässt sich die Anmeldung nicht prüfen. Bitte später noch einmal bauen. Die bisherige Seite bleibt solange stehen.'; }
+  const v = /^v?(\d+)\.(\d+)\.(\d+)/.exec(f?.version ?? '')?.slice(1).map(Number), d = v && v.map((x, i) => x - MINDESTENS[i]).find(x => x);
+  if (!v || typeof j?.mailer_autoconfirm !== 'boolean') return 'Supabase nennt seine Fassung oder „Confirm email“ nicht mehr wie gewohnt. Bitte netz/konto/bauen.mjs (pruefeAnbieter) anpassen oder „passwort“ solange aus KONTO_WEGE nehmen.';
+  if (d < 0) return 'Der Anmeldeserver von Supabase ist zu alt (' + f.version + ', gebraucht wird ' + MINDESTENS.join('.') + '). Bitte in Supabase unter Project Settings > Infrastructure aktualisieren, erst dann darf „passwort“ in KONTO_WEGE stehen.';
   if (j.mailer_autoconfirm === true) return 'In Supabase ist „Confirm email“ aus. Bitte unter Authentication > Sign In / Providers > Email wieder einschalten, erst dann darf „passwort“ in KONTO_WEGE stehen.';
   if (j.external?.email === false) return 'In Supabase ist die Anmeldung per E-Mail aus. Bitte unter Authentication > Sign In / Providers > Email einschalten oder „passwort“ aus KONTO_WEGE nehmen.'; return null; }
 

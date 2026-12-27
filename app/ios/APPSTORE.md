@@ -58,7 +58,7 @@ Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig
 > Einen Beat anwerfen, etwas darüber spielen, übereinanderlegen. Im Studio baust du daraus ganze Songs, nimmst deine Stimme auf und gibst das Ergebnis als Musikdatei weiter.
 >
 > DEIN KEYBOARD
-> Schließ ein Keyboard oder E-Piano mit USB-Kabel an oder verbinde es über Bluetooth. Am echten Klavier hört Onno über das Mikrofon zu.
+> Schließ ein Keyboard oder E-Piano mit USB-Kabel an oder verbinde es über Bluetooth.
 >
 > OHNE INTERNET, OHNE KONTO
 > Alle Lektionen, Lieder und Klänge stecken in der App. Ein Konto ist freiwillig: Damit liegt dein Spielstand auf mehreren Geräten, und du kannst eigene Songs auf dem Board zeigen.
@@ -84,7 +84,7 @@ Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig
 > Start a beat, play over it, stack it up. In the studio you turn it into whole songs, record your voice and share the result as a music file.
 >
 > YOUR KEYBOARD
-> Connect a keyboard or digital piano with a USB cable or over Bluetooth. At a real piano, Onno listens through the microphone.
+> Connect a keyboard or digital piano with a USB cable or over Bluetooth.
 >
 > NO INTERNET, NO ACCOUNT
 > All lessons, songs and sounds are inside the app. An account is optional: it keeps your progress on several devices and lets you show your own songs on the board.
@@ -102,7 +102,8 @@ Soll die Anmeldung mit Google in der App erscheinen, verlangt Apple gleichwertig
 | Contact Info > Email Address | nur mit freiwilligem Konto |
 | Identifiers > User ID | Kontonummer und ausgedachter Spielname |
 | User Content > Gameplay Content | Spielstand im Konto |
-| User Content > Other User Content | Songs auf dem Board, Sterne |
+| User Content > Other User Content | Songs auf dem Board und per Link, Sterne |
+| Contact Info > Name | nur mit freiwilligem Konto: der Name, den jemand bei „Wer spielt?“ eintippt, und was Google oder Apple mitschicken |
 | User Content > Customer Support | „Problem melden“, auf Wunsch mit Bild vom Bildschirm |
 
 Nicht erhoben: Audio (Aufnahmen bleiben auf dem Gerät, das Board lehnt Songs mit Aufnahmen ab), Standort, Kontakte, Werbekennung, Nutzungsdaten, Absturzberichte.
@@ -111,7 +112,8 @@ Nicht erhoben: Audio (Aufnahmen bleiben auf dem Gerät, das Board lehnt Songs mi
 
 | Frage | Antwort |
 |---|---|
-| Gewalt, Sex, Drogen, Grusel, Schimpfwörter, Glücksspiel, Wettbewerbe um Preise | nein, keine |
+| Gewalt in Zeichentrick oder Fantasie (Cartoon or Fantasy Violence) | **selten (infrequent)**: In „Deichhuhn“ wird auf Hühner aus dem Comic geschossen, ohne Blut, ohne Menschen |
+| Andere Gewalt, Sex, Drogen, Grusel, Schimpfwörter, Glücksspiel, Wettbewerbe um Preise | nein, keine |
 | Lootboxen / Zufallsgewinne gegen Geld | nein. Münzen kann man nur erspielen, nicht kaufen |
 | User-Generated Content | **ja**, das Board |
 | Social Media (Nutzerinhalte in einer Liste für viele, mit Sternen) | **ja** |
@@ -136,26 +138,30 @@ Ergebnis voraussichtlich **13+**, wegen des Boards.
 
 PNG oder JPG ohne Transparenz, quer, je 3 bis 10 Stück, deutsch und englisch:
 
-* iPhone groß: 2868 × 1320 (iPhone 17 Pro Max im Simulator)
-* iPad 13 Zoll: 2752 × 2064 (iPad Pro 13-inch im Simulator)
+* iPhone groß: 2868 × 1320, fertig in `ausgabe/laden-bilder/apple-iphone/{de,en}/`
+* iPad 13 Zoll: 2752 × 2064, fertig in `ausgabe/laden-bilder/apple-ipad/{de,en}/`
 
-Vorschlag für die Reihenfolge: Lied mit leuchtender Taste, Lernweg, Studio, Looper, Instrumente, „Keyboard verbinden“. Nur echte Bilder aus der App nehmen (Regel 2.3.3).
+Neu machen: `python app/bau.py`, dann `node webseite/werkzeug/knips.mjs app/ladenbilder.mjs`. Die Bilder liegen nicht im Repo.
+
+Die Reihenfolge steht im Dateinamen: Lied mit leuchtender Taste, Lernweg, Studio, Looper, Instrumente, Lektion. Nur echte Bilder aus der App nehmen (Regel 2.3.3).
 
 ## 7. Hinweise für die Prüfer (englisch ins Feld „Notes“ kopieren)
 
 > Onno's Piano is a complete piano course and small music studio. All lessons, songs, sounds and code ship inside the app; it runs fully offline, no code is downloaded. Please try it in airplane mode.
 >
-> No account is needed. Everything except the online board and cloud save works without signing in. The optional account can be deleted in the app under Account > Delete account; this also removes published songs.
+> No account is needed. Everything except cloud save and publishing on the board works without signing in; the board can be browsed by anyone. The optional account can be deleted in the app under More > Your account > Delete account; this also removes published songs.
 >
 > Native features you may want to look at:
 > - CoreMIDI: plug in any USB MIDI keyboard, or long-press the app icon and choose "Connect a keyboard" for Bluetooth MIDI and MIDI over Wi-Fi. Without a keyboard, use the on-screen keys.
-> - Microphone: only asked for when you choose to play along on an acoustic piano or record your voice in the studio. Audio stays on the device.
+> - Microphone: only asked for when you record a sound of your own in the studio. Audio stays on the device.
 > - Files: open a .mid file from the Files app with Onno's Piano; export songs as audio through the share sheet.
 > - Home screen quick actions, iPad windowing in any size.
 >
+> One of the small games shows cartoon chickens being shot at. No blood, no people.
+>
 > Local network permission is only requested if the user switches on "MIDI over Wi-Fi".
 >
-> User-generated content: the board shows songs (note data only, no audio, no chat). Every song can be reported, every artist can be blocked, titles are filtered before publishing, and users accept the board rules before their first upload. Reports are handled promptly, usually within one day. Contact address: in the app under "Privacy and contact".
+> User-generated content: the board shows songs (note data only, no audio, no chat). Every song can be reported, every artist can be blocked, titles are filtered before publishing, and users accept the board rules before their first upload. Songs can also be sent as a link, without an account. The page behind it has a Report button. The sender can switch the link off, which deletes the song. Links nobody opens for twelve months are deleted. Reports are handled promptly, usually within one day. Contact address: in the app under "Privacy and contact".
 >
 > Test account: (E-Mail) / (Passwort)
 

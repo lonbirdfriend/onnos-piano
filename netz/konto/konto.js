@@ -45,7 +45,7 @@ export async function starteKonto(ang = {}) {
     async abmelden({ behalten = true, ohneCloud = false } = {}) { ich = null; await staende.abmelden({ behalten, ohneCloud }); } };
   k.ausgeblendet = new Ausblenden(k.ruf, { anmeldung, ablage: { getItem: localeLies, setItem: localeSchreib } });
   anmeldung?.horche(() => { ich = null; }); if (anmeldung) anmeldung.vorher = async () => { await ang.vorWeggang?.(); }; if (anmeldung) anmeldung.fragePasswort = (a, art) => fragePasswort(k, a, art); if (anmeldung?.an) staende.gleicheAb();
-  k.meldenDa = !!e?.melden; const mitAllem = a => ({ foto: ang.foto, fassung: ang.fassung, system: huelle && `App, ${huelle.art === 'ios' ? 'iOS' : 'Android'}`, adresse: ang.meldeAdresse, ...a });
+  k.meldenDa = !!e?.melden; const mitAllem = a => ({ foto: ang.foto, fassung: ang.fassung, system: huelle && `App, ${{ ios: 'iOS', mac: 'Mac' }[huelle.art] || 'Android'}`, adresse: ang.meldeAdresse, ...a });
   Object.defineProperty(k, 'angemeldet', { get: () => !!anmeldung?.an });
   return Object.assign(k, {
     da: !!anmeldung,

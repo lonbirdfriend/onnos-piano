@@ -33,7 +33,7 @@ def main():
     shutil.rmtree(Z, ignore_errors=True); os.makedirs(Z)
     # Solange das Projekt nicht öffentlich ist oder noch keine Fassung hat, bleiben die Verweise darauf weg. Danach kommen sie beim nächsten Bau von selbst
     w = json.load(open(os.path.join(W, 'webseite', 'werte.json'), encoding='utf-8')); laden = w['download_adresse'] or (w['repo'].rstrip('/') + '/releases/latest/download/' + w['download_datei'] if w['repo'] else '')
-    ohne = [k for k, x in (('repo', w['repo']), ('laden', laden)) if x and not da(x)]; print('Noch nicht erreichbar, Verweis bleibt weg: ' + ', '.join(ohne) if ohne else 'Verweise auf Projekt und Windows-Fassung führen zum Ziel')
+    ohne = [k for k, x in (('repo', w['repo']), ('laden', laden), *((x, w['repo'] and w['repo'].rstrip('/') + '/releases/latest/download/' + w[x + '_datei']) for x in ('mac', 'linux', 'linux_deb'))) if x and not da(x)]; print('Noch nicht erreichbar, Verweis bleibt weg: ' + ', '.join(ohne) if ohne else 'Verweise auf Projekt und Windows-Fassung führen zum Ziel')
     if 'laden' in ohne: laden = ''
     tu('Startseite', py, os.path.join(W, 'webseite', 'bauen.py'), '--ziel', Z, '--ohne', ','.join(ohne))
     S = os.path.join(Z, 'spielen'); leg(os.path.join(N, 'spielen'), S); leg(os.path.join(N, 'seite'), S, ('.js',)); leg(os.path.join(N, 'konto'), os.path.join(Z, 'konto'), ('.js', '.css')); leg(os.path.join(N, 'klang'), os.path.join(Z, 'klang'), ('.js',))

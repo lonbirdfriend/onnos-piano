@@ -26,6 +26,8 @@ static class Kaufinfo {
 #endif
         var en = Spr.En ? Zeile(k + "_en") : ""; return en != "" ? en : Zeile(k); }
     public static string Kaffee { get { var a = Hole("kaffee"); return Sicher(a) ? a : ""; } } public static string Projekt { get { var a = Hole("projekt"); return Sicher(a) ? a : ""; } }
+    // Die Seite „Was Onno kostet“ mit der Teekasse, ohne eigene Webseite gleich der Kaffee
+    public static string Kasse { get { var w = Zeile("webseite").TrimEnd('/'); return Kaffee == "" || !Sicher(w) ? Kaffee : w + (Spr.En ? "/en/costs.html" : "/kosten.html"); } }
     // Nur https. Alles andere öffnet das Programm nicht
     static bool Sicher(string a) { Uri u; return Uri.TryCreate(a, UriKind.Absolute, out u) && u.Scheme == "https"; }
     public static string Kontakt { get { var a = Hole("kontakt"); return Sicher(a) || Regex.IsMatch(a, "^[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+$") ? a : ""; } }

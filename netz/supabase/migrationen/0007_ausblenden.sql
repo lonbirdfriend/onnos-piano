@@ -1,5 +1,7 @@
 -- Künstler ausblenden: Wer jemanden ausblendet, sieht dessen Songs nicht mehr. Der andere erfährt davon nichts. Dazu Meldegrund 6: nicht der Song, der Mensch dahinter.
 -- Verlangt von Apple (Richtlinie 1.2) und Google (Nutzerinhalte) für alles, wo Leute etwas zeigen können. Ohne diese Datei läuft alles weiter, dann merkt sich nur das Gerät, wer ausgeblendet ist
+begin; -- alles oder nichts
+do $$ begin if to_regclass('klavier.ausgeblendet') is not null then raise exception '0007 ist hier schon gelaufen. Nichts geändert'; end if; end $$;
 create table klavier.ausgeblendet (
   nr    bigint generated always as identity unique, -- damit lässt es sich zurücknehmen, ohne je eine Kontokennung nach außen zu geben
   konto uuid not null references klavier.konto (id) on delete cascade,
@@ -87,3 +89,5 @@ end $$;
 
 revoke all on function klavier.weg(uuid), public.konto_ausgeblendet(), public.konto_ausblenden(text), public.konto_wieder_zeigen(bigint) from public, anon, authenticated;
 grant execute on function public.konto_ausgeblendet(), public.konto_ausblenden(text), public.konto_wieder_zeigen(bigint) to authenticated;
+notify pgrst, 'reload schema'; -- damit Supabase die neuen Funktionen gleich kennt
+commit;

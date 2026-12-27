@@ -87,7 +87,7 @@ partial class Studio : IDisposable {
     readonly Dictionary<Instrument, int[]> karten = new Dictionary<Instrument, int[]>(); int[] Karte(Instrument i) { int[] x; if (!karten.TryGetValue(i, out x)) karten[i] = x = i.Karte(); return x; }
     // Alle Töne der Reihe nach, schon mit Kanal, Harmonie und Verschiebung
     public SEr[] Toene(Func<Baustein, Instrument, int> kanalVon) {
-        var l = new List<SEr>(); foreach (var b in Bausteine) { bool loop = b.M.Art == "loop"; double fuer = loop && !LoopKlaenge.Passt(b.M.Mit, b.M.Lang, bpm) ? -1 : bpm; var i = Klingt(b); if (i.Datei == null || i.Fehlt) continue; int ka = kanalVon(b, i); if (ka < 0) continue; var t = FeinToene(b, i, ka); l.AddRange(loop ? t.Select(x => { x.Fuer = fuer; return x; }) : t); } return l.OrderBy(x => x.T).ToArray(); }
+        var l = new List<SEr>(); foreach (var b in Bausteine) { if (l.Count > 12 * HoechstToene) break; bool loop = b.M.Art == "loop"; double fuer = loop && !LoopKlaenge.Passt(b.M.Mit, b.M.Lang, bpm) ? -1 : bpm; var i = Klingt(b); if (i.Datei == null || i.Fehlt) continue; int ka = kanalVon(b, i); if (ka < 0) continue; var t = FeinToene(b, i, ka); l.AddRange(loop ? t.Select(x => { x.Fuer = fuer; return x; }) : t); } return l.OrderBy(x => x.T).ToArray(); }
     // Ein Muster allein, durch eine Spur geschickt: links und rechts, 48 kHz. Für den Selbsttest
     public float[][] Einzeln(Muster m, StudioSpur sp, double sek, double lang) { int n = (int)(sek * 48000) / 240 * 240; float[] l = new float[n], r = new float[n]; using (var kl = new Klang(false)) { kl.Laut(.6); foreach (int c in new[] { 40, 40 + EchoAb }) kl.WaehleAuf(c, m.Mit, 1); Effekte(kl, 40, sp, m.Mit); var a = new Ablauf(kl) { F = Toene(m, m.Mit, 0, lang, 0, 40, 0).OrderBy(x => x.T).ToArray(), Spuren = new List<StudioSpur> { sp }, Bis = lang }; a.Stelle(0); for (int i = 0; i < n; i += 240) { a.Vor(.005 * 104 / 60); Fs.fluid_synth_write_float(kl.Synth, 240, l, i, 1, r, i, 1); } Fs.delete_fluid_synth(kl.Synth); } return new[] { l, r }; }
     IEnumerable<SEr> Toene(Muster m, Instrument i, double start, double lang, int um, int kan, int spur) {
@@ -220,8 +220,9 @@ partial class Studio : IDisposable {
     // Eigene Bausteine für sich, in denselben Zeilen wie im Song
     public static string EigeneText(List<Muster> l) { var r = new StringBuilder(); r.AppendLine("KlavierBausteine|1"); foreach (var x in l) MusterText(r, x); return r.ToString(); }
     public List<Muster> EigeneLies(string text) { var mu = new List<Muster>(); var z = text.Split('\n').Select(x => x.TrimEnd('\r').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierBausteine") throw new FormatException(); foreach (var t in z.Skip(1)) MusterLies(t, mu); return mu; }
-    // Erst alles lesen und prüfen, dann den Song ersetzen
-    public void Lies(string text) {
+    // Erst alles lesen und prüfen, dann den Song ersetzen. fremd: Datei oder Song von woanders, dann gilt dieselbe Grenze wie auf dem Server. Eigenes darf mehr, sonst käme jemand nicht mehr an seinen Song
+    public const int HoechstToene = 40000;
+    public void Lies(string text, bool fremd = false) {
         if (dazu != null) Halt();
         var sp = new List<StudioSpur>(); var mu = new List<Muster>(); var bl = new List<Baustein>(); double b; string name, her; var h = new int[MaxTakte]; int ta; try {
             var z = text.Split('\n').Select(x => x.TrimEnd('\r').TrimStart('\uFEFF').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierStudio") throw new FormatException(); b = Z(z[0][2], 20, 400); name = z[0][3]; ta = TonartAus(z); her = z.Where(x => x[0] == "herkunft" && x.Length == 2 && x[1].Length == 10 && x[1].All(c => c >= 'a' && c <= 'z' || c >= '0' && c <= '9')).Select(x => x[1]).FirstOrDefault() ?? "";
@@ -230,6 +231,8 @@ partial class Studio : IDisposable {
                 else if (MusterLies(t, mu)) { }
                 else if (t[0] == "block") { var x = new Baustein { Spur = (int)Z(t[1], 0, MaxSpuren - 1), M = mu[(int)Z(t[2], 0, mu.Count - 1)], Start = Z(t[3], 0, 2 * MaxLang), Lang = Z(t[4], 0, 2 * MaxLang), Stufen = (int)Z(t[5], -28, 28) }; x.Lang = Math.Min(x.Lang, MaxLang - x.Start); /* frühere Fassungen konnten etwas über das Ende hinaus legen: kürzen, was ganz dahinter liegt, fällt unten weg */ bl.Add(x); } else FeinLies(t, sp, bl); }
             bl.RemoveAll(x => x.Lang < .01); /* frühere Fassungen konnten Bausteine beliebig klein teilen, solche Songs gehen auf */ if (sp.Count < MinSpuren || bl.Any(x => x.Spur >= sp.Count) || bl.Count > MaxSpuren * MaxLang * 4) throw new FormatException();
+            // Ein paar Zeilen reichen für Milliarden Töne: viele Töne in einem winzigen Baustein, der sich über den ganzen Song wiederholt
+            if (bl.Sum(x => Math.Ceiling(x.Lang / x.M.Lang) * x.M.Noten.Count * (x.Fein != null && x.Fein.Tempo > 1.5 ? 2 : 1)) > (fremd ? HoechstToene : 10 * HoechstToene)) throw new Exception(Spr.T("Er hat zu viele Töne."));
         } catch (Exception e) { if (e is FormatException || e is IndexOutOfRangeException || e is ArgumentOutOfRangeException || e is OverflowException) throw new Exception(Spr.T("Die Datei ist beschädigt.")); throw; }
         lock (schloss) { lauf.Still(); Spuren.Clear(); Spuren.AddRange(sp); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; Herkunft = her; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; } Neu();
     }

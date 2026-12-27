@@ -47,7 +47,7 @@ Kategorie: weder Spiel noch soziales Netz, sondern **Hilfsprogramm, Produktivit�
 | Alkohol, Tabak, Drogen | Nein, nichts wird gezeigt oder beworben | Tee zählt nicht. In alten Volksliedern kommt Wein als Wort vor. Fragt der Bogen ausdrücklich nach Erwähnungen: Ja, selten |
 | Glücksspiel, auch gespielt | Nein | Die Spielekiste sind Geschicklichkeitsspiele, nichts wird gesetzt |
 | Käufe im Programm, Zufallskäufe | Nein | Spielwährung gibt es nur fürs Üben |
-| Nutzer reden miteinander oder zeigen sich Inhalte | **Ja, sie zeigen sich Inhalte** | Mit freiwilligem Konto lässt sich ein eigener Song mit Titel und ausgedachtem Namen auf dem Board zeigen. Kein Chat, keine Kommentare, keine Bilder, keine Aufnahmen. Songs und Künstler lassen sich auf dem Board melden und ausblenden, die Regeln bestätigt man vor dem Veröffentlichen |
+| Nutzer reden miteinander oder zeigen sich Inhalte | **Ja, sie zeigen sich Inhalte** | Mit freiwilligem Konto lässt sich ein eigener Song mit Titel und ausgedachtem Namen auf dem Board zeigen. Songs gehen auch per Link hinaus, ohne Konto. Kein Chat, keine Kommentare, keine Bilder, keine Aufnahmen. Songs und Künstler lassen sich auf dem Board melden und ausblenden, die Regeln bestätigt man vor dem Veröffentlichen |
 | Standort wird geteilt | Nein | |
 | Freier Zugang ins Internet | Nein | Verweise gehen im gewöhnlichen Browser auf |
 
@@ -87,7 +87,7 @@ Am schönsten ist ein Keyboard oder Digitalpiano mit USB-MIDI, am besten mit 49 
 WAS ES KOSTET
 Nichts. Keine Werbung, kein Abo, nichts zu kaufen. Wer mag, kann freiwillig einen Tee ausgeben. Im Programm ändert das nichts.
 
-Ein Konto brauchst du nicht, Internet auch nicht. Was du spielst und aufnimmst, bleibt auf deinem Computer. Wer mag, legt sich ein kostenloses Konto an: Dann liegt der Spielstand auf jedem Gerät, und eigene Songs dürfen aufs Board. Wenn du das Programm deinstallierst, räumt Windows auch deine eigenen Songs mit weg. Was du behalten willst, sicherst du vorher.
+Ein Konto brauchst du nicht, Internet auch nicht. Was du spielst und aufnimmst, bleibt auf deinem Computer, solange du es nicht teilst oder dich anmeldest. Wer mag, legt sich ein kostenloses Konto an: Dann liegt der Spielstand auf jedem Gerät, und eigene Songs dürfen aufs Board. Wenn du das Programm deinstallierst, räumt Windows auch deine eigenen Songs mit weg. Was du behalten willst, sicherst du vorher.
 
 Das Programm spricht Deutsch und Englisch. Onno spricht außerdem ein bisschen Platt, das lässt sich nicht abstellen.
 
@@ -169,7 +169,7 @@ Ideally a keyboard or digital piano with USB MIDI and 49 to 88 keys. The program
 WHAT IT COSTS
 Nothing. No adverts, no subscription, nothing to buy. If you insist, you may buy Onno a cup of tea. It changes nothing in the program.
 
-No account is needed and no internet either. What you play and record stays on your computer. If you like, a free account keeps your progress on every device and lets you put your own songs on the board. If you uninstall the program, Windows clears away your own songs as well, so copy anything you’re fond of first.
+No account is needed and no internet either. What you play and record stays on your computer unless you share it or sign in. If you like, a free account keeps your progress on every device and lets you put your own songs on the board. If you uninstall the program, Windows clears away your own songs as well, so copy anything you’re fond of first.
 
 The program speaks English and German. Onno also speaks a little Low German. This cannot be switched off.
 
@@ -258,6 +258,8 @@ Files ending in .song are songs made in the Studio. Double-clicking one opens it
 The app never updates itself, updates come from the Store. There are no in-app purchases. The currency in the game-like part (Kluntjes) can only be earned by practising and cannot be bought. A button ("Buy Onno a cup of tea", under the person icon and under "For grown-ups") opens buymeacoffee.com in the default browser for a voluntary donation. Nothing is unlocked or given in return.
 
 One of the small games shows cartoon chickens being shot at. No blood, no people.
+
+Songs can also be sent as a link, without an account. The page behind it has a Report button. The sender can switch the link off, which deletes the song. Links nobody opens for twelve months are deleted.
 
 If you run the Windows App Certification Kit: the optional "Blocked executables" test reports names such as "cmd" or "reg" in .sf3, .ogg and .flac files. These are three-letter coincidences in compressed audio. Process.Start is used to open web links, to show a folder in Explorer and to restart the app after a language change.
 ```

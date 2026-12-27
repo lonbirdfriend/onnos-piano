@@ -1,0 +1,16 @@
+ONNOS KLAVIER
+
+1. Zieh „Onnos Klavier“ auf den Ordner daneben („Programme“).
+2. Öffne es dort. Beim ersten Mal sagt macOS, dass es das Programm nicht überprüfen konnte. Klick auf „Fertig“, nicht auf „In den Papierkorb legen“.
+3. Öffne die Systemeinstellungen, links „Datenschutz & Sicherheit“, und scroll nach unten zu „Sicherheit“. Dort steht das Programm. Klick auf „Dennoch öffnen“ und gib dein Passwort ein. Der Knopf bleibt etwa eine Stunde nach dem Versuch stehen.
+
+Danach geht es immer mit einem Doppelklick. Der Umweg ist nötig, weil dieses Programm noch nicht bei Apple angemeldet ist.
+
+
+ONNO’S PIANO
+
+1. Drag “Onnos Klavier” onto the folder next to it (“Applications”).
+2. Open it there. The first time, macOS says it could not check the app. Click “Done”, not “Move to Trash”.
+3. Open System Settings, choose “Privacy & Security” on the left and scroll down to “Security”. The app is listed there. Click “Open Anyway” and enter your password. The button stays for about an hour after you tried.
+
+After that, a double click is enough. The detour is needed because this app is not registered with Apple yet.
