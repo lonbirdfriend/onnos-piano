@@ -409,8 +409,12 @@
   "h1": "Dich kostet er nichts.",
   "vor": "Und das bleibt so. Kein Abo, keine Werbung, keine Vollversion hinter der nächsten Ecke. Wir nennen das Anti-Subscription-Slop. Und wir haben noch viele coole Ideen für euch, die wir mit genug Spenden umsetzen. Auch die kosten dann nichts.",
   "kasse": {
-   "bild": "Die Teekasse als Klaviatur mit {kasse_tasten} weißen Tasten, jede steht für 10 €. Erstes Ziel {kasse_play} €, zweites Ziel {kasse_store} €.",
+   "bild": "Die Teekasse als Klaviatur mit {kasse_tasten} weißen Tasten, jede steht für 10 €. Die Ziele: {kasse_seite} € für die Webseite, {kasse_play} € für den Play Store, {kasse_store} € für den App Store dazu.",
    "marken": [
+    [
+     "%d €",
+     "Webseite"
+    ],
     [
      "%d €",
      "Play Store"
@@ -422,9 +426,10 @@
    ],
    "worte": {
     "leer": "Noch liegt nichts in der Teekasse. Onno guckt schon.",
-    "play": "In der Teekasse sind {s}. Bis zum Play Store fehlen {f}.",
+    "seite": "In der Teekasse sind {s}. Bis das erste Jahr der Webseite bezahlt ist, fehlen {f}.",
+    "play": "In der Teekasse sind {s}. Die Webseite ist bezahlt, bis zum Play Store fehlen {f}.",
     "store": "In der Teekasse sind {s}. Das reicht für den Play Store, bis zum App Store fehlen {f}.",
-    "voll": "In der Teekasse sind {s}. Damit sind beide Läden bezahlt. Danke!",
+    "voll": "In der Teekasse sind {s}. Damit sind die Webseite und beide Läden bezahlt. Danke!",
     "stand": "Stand: {tag}."
    }
   },
@@ -444,6 +449,11 @@
       "jedes Jahr"
      ],
      [
+      "Server und Datenbank",
+      "0 €",
+      "solange die kostenlosen Tarife reichen"
+     ],
+     [
       "Apple, damit die App in den App Store darf",
       "{kasse_apple} €",
       "jedes Jahr"
@@ -452,11 +462,6 @@
       "Google, damit die App in den Play Store darf",
       "{kasse_google} €",
       "einmal"
-     ],
-     [
-      "Server und Datenbank",
-      "0 €",
-      "solange die kostenlosen Tarife reichen"
      ],
      [
       "Erstes Jahr zusammen",
@@ -471,13 +476,14 @@
    {
     "h": "Ab wann Onno in den App Store und Play Store kommt",
     "p": [
-     "Jede weiße Taste sind 10 €. Eine Oktave reicht für Android, drei für alles."
+     "Jede weiße Taste sind 10 €. Vier reichen für die Webseite, eine Oktave für Android, drei für alles."
     ]
    },
    {
     "l": [
-     "Ab {kasse_play} € melden wir Onno im Play Store an. Kostenlos, wie hier.",
-     "Ab {kasse_store} € ist auch das erste Jahr im App Store bezahlt. Die Gebühr für Apple legen wir sowieso aus, an der Teekasse scheitert die App fürs iPhone also nicht.",
+     "Ab {kasse_seite} € ist das erste Jahr der Webseite bezahlt, also die Adressen. Server und Datenbank kosten uns im Moment nichts.",
+     "Ab {kasse_play} € melden wir Onno im Play Store an. Kostenlos, wie hier. Google will dann zuerst sehen, dass mindestens zwölf Leute ihn zwei Wochen lang testen. Danach prüft Google selbst, meist bis zu einer Woche. Rechne insgesamt mit gut einem Monat.",
+     "Ab {kasse_store} € ist auch das erste Jahr im App Store bezahlt. Die Gebühr für Apple legen wir sowieso aus, an der Teekasse scheitert die App fürs iPhone also nicht. Apple prüft oft in ein bis zwei Tagen, bei einer neuen App auch mal länger. Gefällt ihnen etwas nicht, bessern wir nach und stellen uns wieder hinten an.",
      "Was darüber liegt, geht ins nächste Jahr, denn Adressen und Apple wollen jedes Jahr wieder Geld. Der Rest geht in neue Ideen."
     ]
    },

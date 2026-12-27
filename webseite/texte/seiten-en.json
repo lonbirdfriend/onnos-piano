@@ -409,8 +409,12 @@
   "h1": "He costs you nothing.",
   "vor": "And it stays that way. No subscription, no ads, no full version lurking behind the next lesson. We call it anti-subscription slop. We’ve also got plenty more ideas for you, and with enough donations we’ll build them. Those will be free as well.",
   "kasse": {
-   "bild": "The tea kitty drawn as a keyboard with {kasse_tasten} white keys, each worth €10. First goal €{kasse_play}, second goal €{kasse_store}.",
+   "bild": "The tea kitty drawn as a keyboard with {kasse_tasten} white keys, each worth €10. The goals: €{kasse_seite} for the website, €{kasse_play} for the Play Store, €{kasse_store} for the App Store as well.",
    "marken": [
+    [
+     "€%d",
+     "Website"
+    ],
     [
      "€%d",
      "Play Store"
@@ -422,9 +426,10 @@
    ],
    "worte": {
     "leer": "The tea kitty is empty. Onno is pretending not to look.",
-    "play": "There’s {s} in the tea kitty. {f} to go until the Play Store.",
+    "seite": "There’s {s} in the tea kitty. {f} to go until the website’s first year is paid for.",
+    "play": "There’s {s} in the tea kitty. The website is paid for, with {f} to go until the Play Store.",
     "store": "There’s {s} in the tea kitty. That covers the Play Store, with {f} to go until the App Store.",
-    "voll": "There’s {s} in the tea kitty. Both stores are paid for. Thank you!",
+    "voll": "There’s {s} in the tea kitty. The website and both stores are paid for. Thank you!",
     "stand": "As of {tag}."
    }
   },
@@ -444,6 +449,11 @@
       "every year"
      ],
      [
+      "Servers and database",
+      "€0",
+      "for as long as the free plans will have us"
+     ],
+     [
       "Apple, for letting the app into the App Store",
       "€{kasse_apple}",
       "every year"
@@ -452,11 +462,6 @@
       "Google, for letting the app into the Play Store",
       "€{kasse_google}",
       "once"
-     ],
-     [
-      "Servers and database",
-      "€0",
-      "for as long as the free plans will have us"
      ],
      [
       "First year in total",
@@ -471,13 +476,14 @@
    {
     "h": "When Onno reaches the App Store and Google Play",
     "p": [
-     "Each white key is €10. One octave covers Android, three cover the lot."
+     "Each white key is €10. Four cover the website, one octave covers Android, three cover the lot."
     ]
    },
    {
     "l": [
-     "At €{kasse_play} we sign Onno up for the Play Store. Free, same as here.",
-     "At €{kasse_store} the first year in the App Store is paid for too. We’re paying Apple’s fee up front anyway, so the iPhone app won’t fail for want of tea.",
+     "At €{kasse_seite} the website’s first year is paid for, meaning the addresses. Servers and database cost us nothing at the moment.",
+     "At €{kasse_play} we sign Onno up for the Play Store. Free, same as here. Google then wants to see at least twelve people test him for two weeks. After that Google has a look of its own, usually for up to a week. Allow a good month in all.",
+     "At €{kasse_store} the first year in the App Store is paid for too. We’re paying Apple’s fee up front anyway, so the iPhone app won’t fail for want of tea. Apple’s review often takes a day or two, sometimes longer for a new app. If they don’t like something, we fix it and rejoin the queue.",
      "Anything beyond that goes towards next year, since the addresses and Apple would like paying every year. The rest goes into new ideas."
     ]
    },

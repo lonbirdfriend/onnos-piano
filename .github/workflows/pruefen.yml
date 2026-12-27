@@ -11,6 +11,7 @@ permissions:
   contents: read
 jobs:
   bauen:
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }} # solange das Projekt privat ist, nur auf Knopfdruck: Die Freiminuten sind knapp, und jeder abgelehnte Lauf schickt eine Mail
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4

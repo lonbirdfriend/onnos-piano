@@ -43,7 +43,7 @@ def main():
         with open(arg.probe, encoding='utf8') as f: w.update(json.load(f))
     ohne = arg.ohne.split(','); dom = w['domain'].rstrip('/') + '/'; geschrieben = []
     k = w['teekasse']; ziel_ab = lambda s: int(-(-s * (100 + k['puffer']) // ((100 - k['abzug']) * 10)) * 10)  # Ziel so hoch, dass nach Gebühren und mit Puffer genug ankommt
-    k['play'] = ziel_ab(k['adressen'] + k['google']); k['summe'] = k['adressen'] + k['google'] + k['apple']; k['store'] = ziel_ab(k['summe']); k['tasten'] = k['store'] // 10; w.update({'kasse_' + x: y for x, y in k.items()})
+    k['seite'] = ziel_ab(k['adressen']); k['play'] = ziel_ab(k['adressen'] + k['google']); k['summe'] = k['adressen'] + k['google'] + k['apple']; k['store'] = ziel_ab(k['summe']); k['tasten'] = k['store'] // 10; w.update({'kasse_' + x: y for x, y in k.items()})
     laden = '' if 'laden' in ohne else w['download_adresse'] or (w['repo'].rstrip('/') + '/releases/latest/download/' + w['download_datei'] if w['repo'] else '')
     for x, d in (('mac', 'mac_datei'), ('linux', 'linux_datei'), ('linux_deb', 'linux_deb_datei')): w[x] = w['repo'].rstrip('/') + '/releases/latest/download/' + w[d] if w['repo'] and x not in ohne else ''
     w['laden'] = laden; w['zumladen'] = laden or w['mac'] or w['linux']; w['mac_fremd'] = w['mac'] and not w['mac_beglaubigt']

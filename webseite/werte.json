@@ -14,7 +14,7 @@
  "download_adresse": "",
  "fassung": "1.1",
  "kaffee_adresse": "https://buymeacoffee.com/federbox",
- "_teekasse": "Laufende Kosten in Euro, eher zu hoch als zu niedrig. abzug = Gebühren in Prozent, puffer = Aufschlag in Prozent. bauen.py rechnet daraus die beiden Ziele, aufgerundet auf 10 Euro. Den Stand holt netz/api/tasse.mjs",
+ "_teekasse": "Laufende Kosten in Euro, eher zu hoch als zu niedrig. abzug = Gebühren in Prozent, puffer = Aufschlag in Prozent. bauen.py rechnet daraus die drei Ziele (Webseite, Play Store, alles), aufgerundet auf 10 Euro. Den Stand holt netz/api/tasse.mjs",
  "teekasse": {"adressen": 25, "google": 25, "apple": 99, "abzug": 20, "puffer": 10},
  "_tester": "Für den Test vor dem Play Store: Adresse der Google-Gruppe und der Testlink aus der Play Console. Ohne Gruppe steht auf der Kostenseite die Mailadresse, mit Gruppe sammeln sich Leute dort von allein, mit Testlink können sie sofort loslegen",
  "tester_gruppe": "",

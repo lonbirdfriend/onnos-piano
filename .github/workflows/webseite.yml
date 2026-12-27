@@ -13,6 +13,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   konto:
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }} # solange das Projekt privat ist, nur auf Knopfdruck: Die Freiminuten sind knapp, und jeder abgelehnte Lauf schickt eine Mail
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -27,6 +28,7 @@ jobs:
       - name: Texte und Verweise der Webseite prüfen
         run: python3 webseite/bauen.py && python3 webseite/werkzeug/pruefe.py
   spiel:
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }} # solange das Projekt privat ist, nur auf Knopfdruck: Die Freiminuten sind knapp, und jeder abgelehnte Lauf schickt eine Mail
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
