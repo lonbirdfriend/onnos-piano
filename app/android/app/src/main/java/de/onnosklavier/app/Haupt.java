@@ -64,10 +64,10 @@ public final class Haupt extends Activity {
     private static final int DATEIEN = 61, MIKRO = 71, FUNK = 72;
     private final Handler h = new Handler(Looper.getMainLooper()); private FrameLayout rahmen; private WebView web; private Auslieferung lager; private Midi midi; private Speicher speicher;
     private volatile boolean eigeneSeite, sichtbar; private boolean fertig, still = true, tonDa, imBrowser; private int anmeldung = -1, suche = -1; private long abgestuerzt; private String rueckkehr;
-    private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
+    private int tastatur; private ValueCallback<Uri[]> dateien; private PermissionRequest mikro; private AudioManager ton; private AudioFocusRequest fokus;
 
     @Override protected void onCreate(Bundle alt) {
-        super.onCreate(alt); rahmen = new FrameLayout(this); setContentView(rahmen); vollbild(); ausrichtung(getResources().getConfiguration());
+        super.onCreate(alt); rahmen = new FrameLayout(this); setContentView(rahmen); rahmen.setOnApplyWindowInsetsListener(this::raender); vollbild(); ausrichtung(getResources().getConfiguration());
         setVolumeControlStream(AudioManager.STREAM_MUSIC); ton = getSystemService(AudioManager.class);
         fokus = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN).setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build())
             .setOnAudioFocusChangeListener(w -> { if (w == AudioManager.AUDIOFOCUS_GAIN) { tonDa = true; pruefeRuhe(); } else if (w == AudioManager.AUDIOFOCUS_LOSS || w == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) { tonDa = false; pruefeRuhe(); } }, h).build();
@@ -242,6 +242,19 @@ public final class Haupt extends Activity {
         if (Build.VERSION.SDK_INT >= 30) { getWindow().setDecorFitsSystemWindows(false); WindowInsetsController k = getWindow().getInsetsController(); if (k != null) { k.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE); k.hide(WindowInsets.Type.systemBars()); } }
         else getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
     }
+    // Bildschirmtastatur: Sie liegt über der Seite (interactive-widget=overlays-content), das Bild wird also nicht kleiner. Quer auf dem Telefon verdeckt sie gut die Hälfte, darum rückt die Seite hoch, bis das Feld zu sehen ist
+    private static final String FELD = "(()=>{const e=document.activeElement;if(!e||!/^(INPUT|TEXTAREA)$/.test(e.tagName))return '';const r=e.getBoundingClientRect(),d=devicePixelRatio;return r.top*d+' '+r.bottom*d})()";
+    @SuppressWarnings("deprecation")
+    private WindowInsets raender(View v, WindowInsets i) {
+        int t; if (Build.VERSION.SDK_INT >= 30) { t = i.getInsets(WindowInsets.Type.ime()).bottom; i = new WindowInsets.Builder(i).setInsets(WindowInsets.Type.ime(), android.graphics.Insets.NONE).build(); } else { t = i.getSystemWindowInsetBottom(); if (t < 120 * getResources().getDisplayMetrics().density) t = 0; } // die Seite selbst soll nicht auch noch rücken
+        if (t != tastatur) { tastatur = t; h.removeCallbacks(rutsch); rutsch.run(); } return v.onApplyWindowInsets(i);
+    }
+    private final Runnable rutsch = new Runnable() { @Override public void run() {
+        WebView w = web; if (w == null) return; if (tastatur == 0) { rutsche(w, 0); return; } h.postDelayed(this, 400); // das Feld kann wechseln, solange die Tastatur offen ist
+        w.evaluateJavascript(FELD, a -> { if (w != web || tastatur == 0) return; String[] z = a == null ? new String[0] : a.replace("\"", "").split(" "); if (z.length != 2) return; float d = getResources().getDisplayMetrics().density;
+            try { float oben = Float.parseFloat(z[0]), unten = Float.parseFloat(z[1]); rutsche(w, -Math.max(0, Math.min(unten + 16 * d - (w.getHeight() - tastatur), oben - 8 * d))); } catch (NumberFormatException e) { Log.w("Onno", "Feld " + a); } });
+    } };
+    private void rutsche(WebView w, float y) { if (Math.abs(w.getTranslationY() - y) < 2) return; if (BuildConfig.PROBE) Log.i("Onno", "Tastatur " + tastatur + ", Seite rückt " + Math.round(y)); w.animate().translationY(y).setDuration(150); }
     /** Eine Meldung statt der Seite */
     private void hinweis(String text, String knopf, Runnable tu) {
         rahmen.removeAllViews(); getWindow().setBackgroundDrawableResource(R.color.nacht); float d = getResources().getDisplayMetrics().density; LinearLayout l = new LinearLayout(this); l.setOrientation(LinearLayout.VERTICAL); l.setGravity(Gravity.CENTER); l.setPadding((int) (32 * d), (int) (24 * d), (int) (32 * d), (int) (24 * d));

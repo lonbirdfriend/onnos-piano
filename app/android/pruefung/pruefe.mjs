@@ -97,6 +97,14 @@ async function neu() {
   await js(`kern.Sag('geh\\0Studio'); 0`); await warte(3000); bild('10-studio'); const vorher = (await ereignisse('zurueck')).length; sh('input keyevent 4'); await warte(1200); ok('Zurück kommt bei der Seite an', (await ereignisse('zurueck')).length === vorher + 1, vorn()); bild('11-zurueck'); let n = 0; for (; n < 6 && inApp(); n++) { sh('input keyevent 4'); await warte(1000); } console.log(`        nach ${n + 1}-mal Zurück im Hintergrund: ${!inApp()}`); sh(`am start -n ${PAKET}/.Haupt`); await warte(1500); ok('Danach ist alles noch da', await js('__marke') === 1);
   });
 
+  // Bildschirmtastatur: ein Feld ganz unten muss über ihr zu sehen sein, das Suchfeld im Studio auch
+  await teil('Tastatur', async () => {
+  sh('settings put secure show_ime_with_hard_keyboard 1'); await js(`(() => { const e = window.__f = document.createElement('input'); e.setAttribute('style', 'position:fixed;left:40%;bottom:12px;width:220px;height:36px;z-index:99;font-size:16px'); document.body.append(e); })(); 0`); const k5 = await js('devicePixelRatio * (innerHeight - 30)'), x5 = await js('devicePixelRatio * innerWidth * .4 + 200'); adb('logcat', '-c');
+  sh(`input tap ${Math.round(x5)} ${Math.round(k5)}`); await warte(4000); sh('input text Moin'); await warte(1500); bild('18-tastatur'); let z = adb('logcat', '-d', '-s', 'Onno:I').match(/Tastatur (\d+), Seite rückt (-?\d+)/); ok('Seite rückt über die Tastatur', !!z && +z[1] > 0 && +z[2] < 0 && await js('__f.value') === 'Moin', z?.[0] || 'nichts gemeldet, Tastatur offen: ' + /mInputShown=true/.test(sh('dumpsys input_method')));
+  sh('input keyevent 4'); await warte(1500); z = adb('logcat', '-d', '-s', 'Onno:I').match(/Tastatur 0, Seite rückt (-?\d+)/); ok('Und wieder zurück', !!z && +z[1] === 0 && inApp(), z?.[0]); await js('__f.remove(); 0');
+  await js(`kern.Sag('geh\\0Studio'); 0`); await warte(2500); sh(`input tap ${Math.round(B * .19)} ${Math.round(HO * .42)}`); await warte(3500); bild('19-suche'); if (/mInputShown=true/.test(sh('dumpsys input_method'))) { sh('input keyevent 4'); await warte(1000); }
+  });
+
   // Drehen
   await teil('Drehen', async () => {
   sh('settings put system accelerometer_rotation 0'); for (const x of [3, 0, 1]) { sh('settings put system user_rotation ' + x); await warte(1500); } const g = await js('[innerWidth, innerHeight, window.__marke]'); ok('Drehen: bleibt quer, lädt nicht neu', g[0] > g[1] && g[2] === 1, g);
@@ -114,7 +122,11 @@ async function neu() {
 
   // Prozess beendet, Spielstand noch da
   await teil('Prozess', async () => {
-  const zahl = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const q = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); q.onsuccess = () => { a.result.close(); r(q.result); }; }; a.onerror = () => r(null); })`; const stand = await js(zahl); sh('input keyevent 3'); await warte(1500); sh(`input swipe ${HO / 2} ${B * .8} ${HO / 2} ${B * .2} 200`); await warte(2000); bild('16-symbol'); sh('input keyevent 3'); await warte(1500); const weg = await beende(); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const stand2 = await js(zahl); ok('Spielstand noch da', !!stand2?.length && stand.every(x => stand2.includes(x)), { vorher: stand?.length, nachher: stand2?.length });
+  const liste = `new Promise(r => { const a = indexedDB.open('onno-dateien'); a.onsuccess = () => { const l = [], q = a.result.transaction('dateien').objectStore('dateien').openCursor(); q.onsuccess = () => { const c = q.result; if (c) { l.push([c.key, c.value.b?.length ?? c.value.b?.byteLength ?? -1, c.value.zeit]); c.continue(); } else { a.result.close(); r(l); } }; }; a.onerror = () => r(null); })`;
+  sh('input keyevent 3'); await warte(1500); sh(`input swipe ${HO / 2} ${B * .8} ${HO / 2} ${B * .2} 200`); await warte(2000); bild('16-symbol'); sh('input keyevent 3'); await warte(1500);
+  const vor = await js(liste); await js(`new Promise((r, n) => { const a = indexedDB.open('pruefung', 1); a.onupgradeneeded = () => a.result.createObjectStore('x'); a.onsuccess = () => { const t = a.result.transaction('x', 'readwrite', { durability: 'relaxed' }); t.objectStore('x').put('Moin', 1); t.oncomplete = () => r(1); t.onerror = n; }; })`); // gerade noch geschrieben, dann ist der Prozess weg
+  const weg = await beende(); sh(`am start -W -n ${PAKET}/.Haupt`); await verbinde(); ok('Prozess beendet, startet neu', weg && !!await da(120000)); const nach = await js(liste), da2 = await js(`new Promise(r => { const a = indexedDB.open('pruefung', 1); a.onupgradeneeded = () => a.result.createObjectStore('x'); a.onsuccess = () => { const q = a.result.transaction('x').objectStore('x').get(1); q.onsuccess = () => { a.result.close(); r(q.result); }; }; })`);
+  ok('Eben Geschriebenes überlebt', da2 === 'Moin', String(da2)); ok('Spielstand noch da', !!vor?.length && vor.every(x => nach?.some(y => y[0] === x[0])), { vorher: vor, nachher: nach });
   });
 
   // Android beendet die App hinter dem Browser: Die Rückkehr kommt an, sobald die Seite wieder da ist
