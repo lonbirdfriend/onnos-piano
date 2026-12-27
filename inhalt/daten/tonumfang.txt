@@ -299,7 +299,6 @@ Taler, Taler, du musst wandern.mid|1<;:98765432;FEDCBA@?>=<;FEDCBA@?>=<
 Tarantella Napoletana.mid|87654?>=<;:9NMLKJKJIRQPONMLKJKJIRQPO
 Tauchgang bei den Quallen.mid|?>=<;:9887A@SRQPONMLMLMTSRQPONMLMLMT
 Te Deum, Prélude (Charpentier).mid|=<;:987654?>UTSRQPONMLWVUTSRQPONMLWV
-Teestunde.mid|87654?>=<;:9NMLKJIHGFEDCNMLKJIHGFEDC
 The Entertainer (leichter gesetzt).mid|;:9:CBA@?>=<RQPOONONVUTSRQPOONONVUTS
 The Irish Washerwoman (Jig).mid|=<;<;:98A@?>UTSRQPONYXWVUTSRQPONYXWV
 The Red Flag.mid|6A@?>=<;:987LKJIHGHGPONMLKJIHGHGPONM

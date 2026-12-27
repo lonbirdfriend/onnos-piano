@@ -129,7 +129,6 @@ Schnee auf dem Watt.mid|132|mittel
 Sommernacht.mid|112|mittel
 Sonntag, kurz nach zehn.mid|72|leicht
 Tauchgang bei den Quallen.mid|71|mittel
-Teestunde.mid|61|leicht
 Verfolgungsjagd überm Deich.mid|75|schwer
 Wendeltreppe.mid|110|schwer
 Zauberschule, erster Tag.mid|76|leicht

@@ -571,8 +571,8 @@ Tipp: Die rechte Maustaste kann hier noch viel mehr.	Tip: the right mouse button
 Dahinter liegt schon ein Baustein.	There’s already a block right after it.
 {0} (meins)	{0} (mine)
 Jetzt gehört er dir: Was du an seinen Tönen änderst, ändert nur ihn.	It’s yours now: change its notes and nothing else changes.
-Kopiert. Strg+V legt ihn an den Strich.	Copied. Ctrl+V puts it at the line.
-{0} Bausteine kopiert. Strg+V legt sie an den Strich.	{0} blocks copied. Ctrl+V puts them at the line.
+Kopiert. Strg+V legt ihn dahin, wo die Maus ist.	Copied. Ctrl+V puts it where the mouse is.
+{0} Bausteine kopiert. Strg+V legt sie dahin, wo die Maus ist.	{0} blocks copied. Ctrl+V puts them where the mouse is.
 Hier ist kein Platz dafür.	There’s no room for it here.
 {0} gewählt	{0} selected
 Verdoppeln (Strg+D)	Duplicate (Ctrl+D)

@@ -33,6 +33,8 @@ partial class Fenster {
         else if (strg && e.Key == Key.D) BlockKopie(); else if (strg && e.Key == Key.S) StudioSpeichern(); else if (weg) BlockWeg(); else if (e.Key == Key.Escape && effektVon != null) EffekteZu(); else if (e.Key == Key.Escape) { strahl.Waehle(null); studio.ProbeAus(); } else if (!FeinTaste(e, strg)) return; e.Handled = true; }
     // Beim Strich: solange der Song läuft, ist das die Stelle, die gerade klingt
     double Strichstelle { get { return Math.Max(0, studio.Spielt ? studio.Pos : studio.Anfang); } }
+    // Strg+V: dort, wo die Maus über den Spuren steht, sonst beim Strich
+    void EinfuegenHier() { if (strahl.ZeigerDa) Einfuegen(Math.Max(0, strahl.Zeit(strahl.Zeiger.Value)), strahl.Spur(strahl.Zeiger.Value)); else Einfuegen(Strichstelle, -1, !studio.Spielt); }
     // Rollt nur so weit wie nötig, damit der Rest vom Song nicht wegspringt
     void InsBild(Baustein b) { var o = strahl.Ort(b); double breit = strahl.ActualWidth - strahl.Kopf; if (o.X >= strahl.Kopf - 1 && o.X <= strahl.ActualWidth - Math.Min(o.Width, 120)) return; strahl.Ab = o.X < strahl.Kopf || o.Width > breit - 40 ? Math.Max(0, b.Start - 4) : b.Ende + 4 - breit / strahl.Schlag; strahl.Halte(); }
 }

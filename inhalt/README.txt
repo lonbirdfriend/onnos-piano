@@ -128,8 +128,8 @@ The program knows the buttons of this keyboard exactly. Onno’s Piano is not a 
 On the computer
 - The letter keys A to L play notes, the space bar starts recording or the song. If no keyboard is connected,
   the letters are shown on the keys.
-- In the Studio the space bar always plays the song and stops it. Ctrl+C, X and V copy, cut and paste at the
-  line, Ctrl+D duplicates, Del deletes, Ctrl+Z and Y go back and forward again.
+- In the Studio the space bar always plays the song and stops it. Ctrl+C, X and V copy, cut and paste where
+  the mouse is, Ctrl+D duplicates, Del deletes, Ctrl+Z and Y go back and forward again.
 
 Listening in the Studio
 While the song is stopped, a block you click plays on its own. Another click stops it.

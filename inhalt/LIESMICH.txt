@@ -126,7 +126,7 @@ Am Computer
 - Buchstabentasten A bis L spielen Töne, die Leertaste startet Aufnahme oder Song. Ist kein Keyboard
   angesteckt, stehen die Buchstaben auf den Tasten.
 - Im Studio spielt die Leertaste immer den Song ab und hält ihn an. Strg+C, X und V kopieren, schneiden aus und
-  fügen beim Strich ein, Strg+D verdoppelt, Entf löscht, Strg+Z und Y gehen zurück und wieder vor.
+  fügen dort ein, wo die Maus ist, Strg+D verdoppelt, Entf löscht, Strg+Z und Y gehen zurück und wieder vor.
 
 Anhören im Studio
 Steht der Song, spielt ein angeklickter Baustein sich allein vor. Noch ein Klick hält ihn an.

@@ -7,6 +7,16 @@
   "outputDirectory": "fertig",
   "redirects": [
     {
+      "source": "/:seite(impressum|datenschutz|regeln|fragen|lizenzen|keyboard)",
+      "destination": "/:seite.html",
+      "permanent": false
+    },
+    {
+      "source": "/en/:seite(legal|privacy|rules|questions|licences|keyboard)",
+      "destination": "/en/:seite.html",
+      "permanent": false
+    },
+    {
       "source": "/spielen",
       "destination": "/spielen/",
       "permanent": false
