@@ -1,0 +1,19 @@
+ONNOS KLAVIER FÜR LINUX
+
+Starten, ohne etwas zu installieren:   ./onnos-klavier
+Ins Startmenü aufnehmen:               ./einrichten.sh      (ohne sudo)
+Wieder entfernen:                      ~/.local/lib/onnos-klavier/entfernen.sh
+
+Gebraucht werden Python 3.8 oder neuer (ist fast überall schon da) und ein Browser. Onno öffnet damit ein eigenes
+Fenster. Am besten sind Chromium und Google Chrome, es gehen auch Edge, Brave, Vivaldi und Firefox. Internet braucht
+es nur für Konto, Songs der anderen und „Problem melden“.
+
+Keyboard per USB anstecken und „Erlauben“ wählen, wenn das Fenster nach MIDI-Geräten fragt. Taucht es nicht auf,
+kommt ein Browser aus Snap oder Flatpak manchmal nicht heran. Mit einem Browser aus der Paketverwaltung oder dem
+.deb von Google klappt es eher.
+
+Der Spielstand liegt in ~/.local/share/onnos-klavier, bei Browsern aus Snap oder Flatpak in deren eigenem Ordner.
+Jeder Browser hat seinen eigenen. Onno nimmt darum immer denselben. „./onnos-klavier --liste“ zeigt, welche da sind,
+„--browser NAME“ nimmt einen anderen.
+
+Lizenz: AGPL-3.0, siehe LICENSE. Fremde Bestandteile: THIRD-PARTY-NOTICES.md und der Ordner lizenzen.

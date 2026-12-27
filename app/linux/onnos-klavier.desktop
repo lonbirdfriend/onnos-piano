@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Onno’s Piano
+Name[de]=Onnos Klavier
+GenericName=Piano lessons
+GenericName[de]=Klavier lernen
+Comment=Learn the piano with Onno, free of charge
+Comment[de]=Klavier lernen mit Onno, kostenlos
+Exec=onnos-klavier
+Icon=onnos-klavier
+Terminal=false
+Categories=Education;Music;AudioVideo;Audio;Midi;
+Keywords=piano;keyboard;midi;lessons;songs;
+Keywords[de]=Klavier;Keyboard;MIDI;lernen;Lieder;Noten;
+StartupNotify=false
+StartupWMClass=onnos-klavier

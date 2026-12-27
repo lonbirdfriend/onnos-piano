@@ -1,0 +1,79 @@
+# Linux-Pakete bauen und mit einem echten Chrome ausprobieren. Läuft auf dem Zweig app-linux, auf Knopfdruck und aus veroeffentlichen.yml.
+# Veröffentlicht wird hier nichts. Die Pakete (rund 340 MB) werden nur aufgehoben, wenn sie jemand braucht: Knopfdruck, Veröffentlichung oder [pakete] in der Commit-Nachricht
+name: App Linux
+on:
+  push:
+    branches: [app-linux]
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      fassung:
+        type: string
+        required: true
+permissions:
+  contents: read
+env:
+  KONTO_VON: https://onnos-piano.vercel.app
+  FASSUNG: ${{ inputs.fassung }}
+  PAKETE: ${{ inputs.fassung != '' || github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[pakete]') }}
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Stand der Kontoangaben # wie in app-android.yml, der Webbau wird geteilt
+        run: echo "KONTO_STAND=$(curl -fsS --retry 3 -m 30 "$KONTO_VON/konto/einstellungen.json" | sha256sum | cut -c1-12)" >> "$GITHUB_ENV"
+      - name: Webfassung schon gebaut?
+        id: web
+        uses: actions/cache/restore@v4
+        with:
+          path: fertig
+          key: web-aot-${{ env.KONTO_STAND }}-${{ hashFiles('netz/**', 'webseite/**', 'quelltext/**', 'inhalt/**', 'klaenge-klein/**', 'global.json', 'api/**') }}
+      - name: Webfassung bauen wie bei Vercel
+        if: steps.web.outputs.cache-hit != 'true'
+        run: bash netz/vercel.sh
+      - name: Webfassung merken
+        if: steps.web.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: fertig
+          key: ${{ steps.web.outputs.cache-primary-key }}
+      - name: Packen
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"; f="${FASSUNG#v}"
+          python3 app/linux/packen.py ${f:+--fassung "$f"}
+      - name: Starter und Pakete prüfen
+        run: python3 app/linux/pruefung.py ausgabe/linux
+      - name: Installieren und mit Chrome starten
+        run: |
+          sudo dpkg -i ausgabe/linux/onnos-klavier_all.deb; onnos-klavier --liste; mkdir -p ergebnis; port=$((28437 + $(id -u) % 100))
+          Xvfb :7 -screen 0 1366x768x24 > /dev/null 2>&1 & export DISPLAY=:7; sleep 2
+          onnos-klavier --browser chrome > ergebnis/starter.txt 2>&1 & s=$!
+          da() { curl -s -m 3 "http://127.0.0.1:$port/lebt/wer" | grep -o '"offen": [0-9]*' | grep -o '[0-9]*$' || echo 0; }
+          for i in $(seq 60); do [ "$(da)" = 1 ] && break; sleep 1; done; [ "$(da)" = 1 ] || { cat ergebnis/starter.txt; echo 'Kein Fenster'; exit 1; }
+          sleep 15; onnos-klavier --browser chrome; for i in $(seq 20); do [ "$(da)" = 2 ] && break; sleep 1; done; [ "$(da)" = 2 ] || { echo 'Kein zweites Fenster'; exit 1; }
+          kill -0 "$s"; pkill -TERM -o -f 'user-data-dir=.*onnos-klavier/chrome'; for i in $(seq 30); do kill -0 "$s" 2> /dev/null || break; sleep 1; done; ! kill -0 "$s" 2> /dev/null || { echo 'Der Starter hört nicht auf'; exit 1; }
+          wait "$s"; sudo dpkg -r onnos-klavier; ! command -v onnos-klavier
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pruefung-linux
+          path: ergebnis
+          if-no-files-found: ignore
+          retention-days: 5
+      - uses: actions/upload-artifact@v4
+        if: ${{ env.PAKETE == 'true' }}
+        with:
+          name: onnos-klavier-linux
+          path: |
+            ausgabe/linux/Onnos-Klavier-Linux.tar.gz
+            ausgabe/linux/onnos-klavier_all.deb
+            ausgabe/linux/Onnos-Klavier-Linux.sha256
+          compression-level: 0
+          retention-days: 5

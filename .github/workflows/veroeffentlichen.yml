@@ -104,3 +104,26 @@ jobs:
             done; fi
           if [ ! -f mac/Onnos-Klavier-Mac.dmg ]; then echo "::warning::Es gibt noch gar keine Mac-Fassung"; exit 0; fi
           cd mac; if [ -f Onnos-Klavier-Mac.dmg.sha256 ]; then sha256sum -c Onnos-Klavier-Mac.dmg.sha256; fi; gh release upload "$TAG" Onnos-Klavier-Mac.dmg* --clobber
+
+  # ---------- Linux: genauso nebenher. Scheitert es, lässt sich dieser Teil einzeln wiederholen ----------
+  linux:
+    uses: ./.github/workflows/app-linux.yml
+    with:
+      fassung: ${{ github.ref_name }}
+  linux-anhaengen:
+    needs: [veroeffentlichen, linux]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: onnos-klavier-linux
+          path: linux
+      - name: An das Release hängen
+        run: cd linux && sha256sum -c Onnos-Klavier-Linux.sha256 && gh release upload "$TAG" Onnos-Klavier-Linux.tar.gz onnos-klavier_all.deb Onnos-Klavier-Linux.sha256 --clobber
