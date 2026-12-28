@@ -140,3 +140,4 @@ Ich höre deinem Klavier zu. Spiel einfach los.	I’m listening to your piano. J
 Ein echtes Klavier ohne Kabel geht auch: Dann hört das Mikrofon zu.	A real piano with no cable works too: the microphone listens instead.
 Das Mikrofon hört deinem Klavier zu. Was du spielst, zählt in Songs und Übungen.	The microphone is listening to your piano. What you play counts in songs and exercises.
 Das Mikrofon läuft nur, solange im Studio ein eigener Klang aufgenommen wird oder das Programm deinem Klavier zuhört, weil du es eingeschaltet hast. Beim Zuhören wird nichts gespeichert.	The microphone only runs while you are recording a sound of your own in the studio, or while the program is listening to your piano because you switched that on. Listening saves nothing.
+Alles da: jedes Stück, jeder Hut, jedes Zimmer.	It's all here: every item, every hat, every room.
