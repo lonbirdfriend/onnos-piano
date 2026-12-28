@@ -20,5 +20,4 @@ mkdir -p "$daten/icons/hicolor/scalable/apps"; cp "$ziel/symbole/onnos-klavier.s
 # In „Exec“ gelten eigene Regeln für Sonderzeichen im Pfad: erst die der Anführungszeichen, dann die der Datei selbst
 pfad=$(printf '%s' "$ziel/onnos-klavier" | sed -e 's/[\\"`$]/\\&/g' -e 's/\\/\\\\/g' -e 's/%/%%/g')
 while IFS= read -r z || [ -n "$z" ]; do case $z in Exec=*) printf 'Exec="%s"\n' "$pfad" ;; *) printf '%s\n' "$z" ;; esac; done < "$ziel/onnos-klavier.desktop" > "$daten/applications/onnos-klavier.desktop"
-if command -v update-desktop-database >/dev/null 2>&1; then update-desktop-database -q "$daten/applications" || :; fi
 sag 'Fertig. Onnos Klavier steht jetzt im Startmenü. Entfernen: ~/.local/lib/onnos-klavier/entfernen.sh' 'Done. Onno’s Piano is in your applications menu now. To remove it: ~/.local/lib/onnos-klavier/entfernen.sh'
