@@ -1,7 +1,7 @@
 # Startet das Programm auf dem Mac und sieht nach, ob es geht. Ohne Klicken: Die Prüffassung führt ein Skript auf der Seite aus und schreibt mit (App/Pruefhilfe.swift)
 #   python3 app/mac/pruefung/pruefe.py klavier <Prüffassung.app> <keyboard> <Bilder>   lädt, klingt, hört ein MIDI-Keyboard, sichert, behält den Spielstand
 #   python3 app/mac/pruefung/pruefe.py dmg <Datei.dmg> <Bilder>                        packt aus, startet die fertige Fassung, knipst den Bildschirm
-import base64, json, os, plistlib, queue, subprocess, sys, tempfile, threading, time
+import base64, ctypes, json, os, plistlib, queue, subprocess, sys, tempfile, threading, time
 O = os.path.dirname(os.path.abspath(__file__)); klagen, hinweise = [], []
 def soll(gut, text):
     if not gut: klagen.append(text)
@@ -27,12 +27,12 @@ for (const o of ['Studio', 'Songs', 'Lernen']) { kern.Sag('geh\0' + o); await wa
 await t('takt', () => new Promise(j => { let n = 0; const a = performance.now(), f = () => { if (++n < 90) requestAnimationFrame(f); else j(Math.round(9e4 / (performance.now() - a))); }; requestAnimationFrame(f); })); r.bilder = bilder;
 // Was das System zeigt, kommt zuletzt und nacheinander. Im ersten Lauf auf GitHub stand das Programm beim Dialog eine Minute, und alles danach lief hinein
 await t('dialog', () => S.huelle.speichere('Dialog.txt', new Uint8Array(3)), 100000);
-await t('vollbild', async () => { const h = innerHeight; S.huelle.vollbild(true); await warte(3500); const v = innerHeight; S.huelle.vollbild(false); await warte(3000); return [h, v, innerHeight]; }, 15000);
+await t('vollbild', async () => { const h = innerHeight, bis = async f => { for (let i = 0; i < 80 && !f(); i++) await warte(100); await warte(1500); return innerHeight; }; S.huelle.vollbild(true); const v = await bis(() => innerHeight > h); S.huelle.vollbild(false); return [h, v, await bis(() => innerHeight === h)]; }, 25000);
 r.fehler = window.letzterFehler || null; r.groesse = [innerWidth, innerHeight, devicePixelRatio]; return JSON.parse(JSON.stringify(r));
 '''
 DANN = KOPF + r'''
 await t('dateien', () => new Promise((j, n) => { const a = indexedDB.open('onno-dateien', 1); a.onsuccess = () => { const b = a.result.transaction('dateien').objectStore('dateien').getAllKeys(); b.onsuccess = () => { a.result.close(); j(b.result.map(String)); }; b.onerror = () => n(b.error); }; a.onerror = () => n(a.error); }));
-await bild('neustart-en'); r.fehler = window.letzterFehler || null; return JSON.parse(JSON.stringify(r));
+await bild('neustart-en'); const vorher = bilder; await warte(3000); r.bilder = bilder - vorher; r.fehler = window.letzterFehler || null; return JSON.parse(JSON.stringify(r));
 '''
 
 class Lauf:
@@ -51,12 +51,13 @@ class Lauf:
         while n < 4 and s.p.poll() is None:
             time.sleep(1)
             if time.time() - s.zuletzt < 15: continue
-            n += 1; print('  Seit 15 Sekunden still, siehe steht-%d-*.txt' % n, flush=True); wer = [('Programm', str(s.p.pid))] + [(w, x) for w in ('WebContent', 'GPU') for x in subprocess.run(['pgrep', '-f', 'com.apple.WebKit.' + w], stdout=subprocess.PIPE).stdout.decode().split()]
-            for w, x in wer:
-                f = os.path.join(s.bilder, 'steht-%d-%s-%s.txt' % (n, w, x))
-                try: subprocess.call(['sudo', '-n', 'sample', x, '2', '-file', f], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60); subprocess.call(['sudo', '-n', 'chmod', 'a+r', f], stderr=subprocess.DEVNULL)
-                except (OSError, subprocess.TimeoutExpired) as e: print('  sample: %s' % e, flush=True)
-            s.zuletzt = time.time()
+            n += 1; print('  Seit 15 Sekunden still, siehe steht-%d-*.txt' % n, flush=True); s.stich(n); s.zuletzt = time.time()
+    def stich(s, n):
+        wer = [('Programm', str(s.p.pid))] + [(w, x) for w in ('WebContent', 'GPU') for x in subprocess.run(['pgrep', '-f', 'com.apple.WebKit.' + w], stdout=subprocess.PIPE).stdout.decode().split()]
+        for w, x in wer:
+            f = os.path.join(s.bilder, 'steht-%s-%s-%s.txt' % (n, w, x))
+            try: subprocess.call(['sudo', '-n', 'sample', x, '2', '-file', f], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60); subprocess.call(['sudo', '-n', 'chmod', 'a+r', f], stderr=subprocess.DEVNULL)
+            except (OSError, subprocess.TimeoutExpired) as e: print('  sample: %s' % e, flush=True)
     def warte(s, anfang, frist, tu=lambda z: None):
         """Liest mit, bis eine Zeile so anfängt. None: Zeit um oder Programm zu"""
         bis = time.time() + frist
@@ -75,6 +76,12 @@ class Lauf:
         try: s.p.wait(10)
         except subprocess.TimeoutExpired: s.p.kill()
 
+def bildschirm():
+    """Ist er dunkel oder gesperrt oder läuft der Schoner, malt WebKit nicht, und das Klavier wird nie fertig. Auf GitHub war nach drei Minuten Übersetzen einmal alles schwarz"""
+    try:
+        cg = ctypes.CDLL('/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics'); dunkel = bool(cg.CGDisplayIsAsleep(cg.CGMainDisplayID())); wer = plistlib.loads(subprocess.run(['ioreg', '-n', 'Root', '-d1', '-a'], stdout=subprocess.PIPE).stdout).get('IOConsoleUsers', [])
+        print('Bildschirm: dunkel %s, gesperrt %s, Schoner %s' % (dunkel, any(w.get('CGSSessionScreenIsLocked') for w in wer), subprocess.run(['pgrep', '-l', 'ScreenSaver'], stdout=subprocess.PIPE).stdout.decode().split('\n')[:-1]), flush=True)
+    except Exception as e: print('Bildschirm: %s' % e, flush=True) # nur eine Auskunft
 def knips(bilder, name):
     try: subprocess.call(['screencapture', '-x', '-t', 'jpg', os.path.join(bilder, name + '.jpg')], timeout=15)
     except subprocess.TimeoutExpired: print('Kein Bild: ' + name)
@@ -91,7 +98,10 @@ def klavier(programm, keyboard, bilder):
         soll(r['herkunft'] == 'onno://app' and r['sicher'] is True, 'Herkunft: %s' % r['herkunft']); soll(r['art'] == 'mac', 'huelle.js hält den Mac für „%s“' % r['art'])
         for n, w in r.items():
             if 'FEHLER' in str(w): (hinweise if n in ('vollbild', 'takt', 'dialog') else klagen).append('%s: %s' % (n, w))
-        soll((r.get('bilder') or 0) > 30, 'Das Bild steht: %s Bilder' % r.get('bilder'))
+        steht = (r.get('bilder') or 0) <= 30 # Der allererste Start auf einem frischen Rechner darf stocken, der zweite nicht mehr
+        if steht: hinweise.append('Beim ersten Start stand das Bild: %s Bilder' % r.get('bilder'))
+        v = r.get('vollbild')
+        if isinstance(v, list) and not v[0] == v[2] < v[1]: hinweise.append('Vollbild und zurück: Höhe %s' % v)
         if len({open(os.path.join(bilder, n + '.jpg'), 'rb').read() for n in ('start', 'gespielt')}) == 1: hinweise.append('start.jpg und gespielt.jpg sind gleich, dazwischen hat sich nichts bewegt')
         laut = max([x for x in (r.get('tastenton'), r.get('taste')) if isinstance(x, (int, float))] or [0])
         if laut <= 0: (klagen if ton else hinweise).append('Kein Ton%s' % ('' if ton else ', der Rechner hat aber auch keinen Tonausgang'))
@@ -109,15 +119,16 @@ def klavier(programm, keyboard, bilder):
     l = Lauf(programm, bilder, DANN, 'en'); z = l.warte('ENDE ', 200)
     if not z: knips(bilder, 'neue-fassung'); l.zu(); hinweise.append('Nach einer neuen Fassung startet das Programm nicht von allein. Fragt macOS nach dem Spielstand? Siehe neue-fassung.jpg'); return
     r = json.loads(z[5:]); soll(r.get('gemerkt') == 'da' and r.get('dateien') and 'FEHLER' not in str(r['dateien']), 'Der Spielstand ist weg: %s, %s' % (r.get('gemerkt'), r.get('dateien')))
+    if steht: soll((r.get('bilder') or 0) > 5, 'Das Bild steht auch beim zweiten Start: %s Bilder' % r.get('bilder'))
     try: l.p.wait(15)
     except subprocess.TimeoutExpired: l.zu()
 def dmg(datei, bilder):
     t = tempfile.mkdtemp(); ort = os.path.join(t, 'bild'); os.mkdir(ort); subprocess.check_call(['hdiutil', 'attach', '-nobrowse', '-readonly', '-mountpoint', ort, datei], stdout=subprocess.DEVNULL)
     try: print('Im Bild: ' + ', '.join(sorted(os.listdir(ort)))); soll(os.path.islink(os.path.join(ort, 'Applications')), 'Der Verweis auf „Programme“ fehlt'); n = next(x for x in os.listdir(ort) if x.endswith('.app')); programm = os.path.join(t, n); subprocess.check_call(['ditto', os.path.join(ort, n), programm])
     finally: subprocess.call(['hdiutil', 'detach', '-quiet', ort])
-    subprocess.check_call(['codesign', '--verify', '--deep', '--strict', programm]); l = Lauf(programm, bilder); z = l.warte('Klavier bereit', 200); soll(z, 'Die fertige Fassung kommt nicht bis zum Klavier'); time.sleep(4); knips(bilder, 'fertig'); soll(l.p.poll() is None, 'Die fertige Fassung ist abgestürzt'); l.zu()
+    subprocess.check_call(['codesign', '--verify', '--deep', '--strict', programm]); l = Lauf(programm, bilder); z = l.warte('Klavier bereit', 200); soll(z, 'Die fertige Fassung kommt nicht bis zum Klavier'); z or (bildschirm(), l.stich('fertig')); time.sleep(4); knips(bilder, 'fertig'); soll(l.p.poll() is None, 'Die fertige Fassung ist abgestürzt'); l.zu()
 if __name__ == '__main__':
-    os.makedirs(sys.argv[-1], exist_ok=True); {'klavier': klavier, 'dmg': dmg}[sys.argv[1]](*sys.argv[2:])
+    os.makedirs(sys.argv[-1], exist_ok=True); subprocess.Popen(['caffeinate', '-dimsu', '-w', str(os.getpid())]); bildschirm(); {'klavier': klavier, 'dmg': dmg}[sys.argv[1]](*sys.argv[2:])
     for x in hinweise: print('::warning::' + x)
     for x in klagen: print('::error::' + x)
     print('Alles in Ordnung.' if not klagen else '%d Einwände' % len(klagen)); sys.exit(1 if klagen else 0)

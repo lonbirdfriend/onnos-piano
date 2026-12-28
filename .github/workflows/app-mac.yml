@@ -90,6 +90,8 @@ jobs:
       - name: Prüffassung bauen
         id: bau
         run: |
+          caffeinate -dimsu -t 3000 > /dev/null 2>&1 & # Geht der Schoner an, malt WebKit nicht, und die Prüfung am Ende wartet vergeblich
+          defaults -currentHost write com.apple.screensaver idleTime 0
           xcodebuild -version; mkdir -p "$RUNNER_TEMP/bilder"
           if [ -n "$TAG" ]; then f="${TAG#v}"; echo "FASSUNG=$f" >> "$GITHUB_ENV"; echo "NUMMER=$f" >> "$GITHUB_ENV"; else echo "NUMMER=$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"; fi
           bash app/mac/bau.sh pruefung; xcrun swiftc -O app/mac/pruefung/keyboard.swift -o "$RUNNER_TEMP/keyboard"

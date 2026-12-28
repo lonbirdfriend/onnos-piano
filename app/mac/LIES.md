@@ -50,4 +50,4 @@ Beim Wechsel von der Fassung ohne Konto zur beglaubigten kann macOS einmal frage
 
 ## Prüfen
 
-`pruefung/pruefe.py` startet die Prüffassung: Lädt sie, klingt sie, kommt ein erfundenes CoreMIDI-Keyboard an, wird gesichert, ist der Spielstand nach einer neuen Fassung noch da? Bilder liegen danach im Artefakt `bilder-mac`. Nicht geprüft werden Mikrofon, echtes Bluetooth, Teilen und Anmelden, denn dafür muss jemand klicken.
+`pruefung/pruefe.py` startet die Prüffassung: Lädt sie, klingt sie, kommt ein erfundenes CoreMIDI-Keyboard an, wird gesichert, ist der Spielstand nach einer neuen Fassung noch da? Bilder liegen danach im Artefakt `bilder-mac`. Steht etwas länger als 15 Sekunden, liegt dort auch ein `steht-….txt`, in dem steht, woran es hing. Auf GitHub läuft das auf einem Intel-Rechner, denn solche mit Apple-Chip sind dort oft nicht zu haben. Gebaut wird für beide, gestartet nur die Intel-Fassung. Nicht geprüft werden Mikrofon, echtes Bluetooth, Teilen und Anmelden, denn dafür muss jemand klicken.
