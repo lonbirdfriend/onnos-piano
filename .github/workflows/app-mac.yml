@@ -90,20 +90,11 @@ jobs:
       - name: Prüffassung bauen
         id: bau
         run: |
-          caffeinate -dimsu -t 3000 > /dev/null 2>&1 & # Geht der Schoner an, malt WebKit nicht, und die Prüfung am Ende wartet vergeblich
-          defaults -currentHost write com.apple.screensaver idleTime 0
           xcodebuild -version; mkdir -p "$RUNNER_TEMP/bilder"
           if [ -n "$TAG" ]; then f="${TAG#v}"; echo "FASSUNG=$f" >> "$GITHUB_ENV"; echo "NUMMER=$f" >> "$GITHUB_ENV"; else echo "NUMMER=$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"; fi
           bash app/mac/bau.sh pruefung; xcrun swiftc -O app/mac/pruefung/keyboard.swift -o "$RUNNER_TEMP/keyboard"
-      - name: Lädt, klingt, hört ein Keyboard, sichert?
-        id: pruefen
-        timeout-minutes: 14
-        run: python3 app/mac/pruefung/pruefe.py klavier "app/mac/build/pruefung/Onnos Klavier.app" "$RUNNER_TEMP/keyboard" "$RUNNER_TEMP/bilder"
-
-      # ---------- Zum Weitergeben. Entsteht auch, wenn die Prüfung etwas fand: So zeigt ein teurer Lauf möglichst viel ----------
       - name: Zertifikat einrichten
         id: zertifikat
-        if: success() || (failure() && steps.pruefen.outcome == 'failure')
         env:
           ZERTIFIKAT: ${{ secrets.MAC_ZERTIFIKAT }}
           KENNWORT: ${{ secrets.MAC_ZERTIFIKAT_KENNWORT }}
@@ -118,7 +109,6 @@ jobs:
           echo "SIGNATUR=$s" >> "$GITHUB_ENV"
       - name: Fertige Fassung bauen und packen
         id: dmg
-        if: (success() || failure()) && steps.zertifikat.outcome == 'success'
         run: bash app/mac/bau.sh fertig
       - name: Von Apple beglaubigen lassen
         id: apple
@@ -142,6 +132,12 @@ jobs:
         run: |
           python3 app/mac/pruefung/pruefe.py dmg app/mac/build/Onnos-Klavier-Mac.dmg "$RUNNER_TEMP/bilder"
           cd app/mac/build; shasum -a 256 Onnos-Klavier-Mac.dmg | tee Onnos-Klavier-Mac.dmg.sha256
+      # Erst nach der fertigen Fassung: Zweimal war danach der ganze Bildschirm schwarz, und das nächste Programm wurde nie fertig. Läuft auch, wenn vorher etwas schiefging, damit ein Lauf möglichst viel zeigt
+      - name: Lädt, klingt, hört ein Keyboard, sichert?
+        id: pruefen
+        if: (success() || failure()) && steps.bau.outcome == 'success'
+        timeout-minutes: 14
+        run: python3 app/mac/pruefung/pruefe.py klavier "app/mac/build/pruefung/Onnos Klavier.app" "$RUNNER_TEMP/keyboard" "$RUNNER_TEMP/bilder"
       - name: Aufräumen
         if: always()
         run: |

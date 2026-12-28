@@ -1,7 +1,7 @@
 # Startet das Programm auf dem Mac und sieht nach, ob es geht. Ohne Klicken: Die Prüffassung führt ein Skript auf der Seite aus und schreibt mit (App/Pruefhilfe.swift)
 #   python3 app/mac/pruefung/pruefe.py klavier <Prüffassung.app> <keyboard> <Bilder>   lädt, klingt, hört ein MIDI-Keyboard, sichert, behält den Spielstand
 #   python3 app/mac/pruefung/pruefe.py dmg <Datei.dmg> <Bilder>                        packt aus, startet die fertige Fassung, knipst den Bildschirm
-import base64, ctypes, json, os, plistlib, queue, subprocess, sys, tempfile, threading, time
+import base64, json, os, plistlib, queue, subprocess, sys, tempfile, threading, time
 O = os.path.dirname(os.path.abspath(__file__)); klagen, hinweise = [], []
 def soll(gut, text):
     if not gut: klagen.append(text)
@@ -27,7 +27,8 @@ for (const o of ['Studio', 'Songs', 'Lernen']) { kern.Sag('geh\0' + o); await wa
 await t('takt', () => new Promise(j => { let n = 0; const a = performance.now(), f = () => { if (++n < 90) requestAnimationFrame(f); else j(Math.round(9e4 / (performance.now() - a))); }; requestAnimationFrame(f); })); r.bilder = bilder;
 // Was das System zeigt, kommt zuletzt und nacheinander. Im ersten Lauf auf GitHub stand das Programm beim Dialog eine Minute, und alles danach lief hinein
 await t('dialog', () => S.huelle.speichere('Dialog.txt', new Uint8Array(3)), 100000);
-await t('vollbild', async () => { const h = innerHeight, bis = async f => { for (let i = 0; i < 80 && !f(); i++) await warte(100); await warte(1500); return innerHeight; }; S.huelle.vollbild(true); const v = await bis(() => innerHeight > h); S.huelle.vollbild(false); return [h, v, await bis(() => innerHeight === h)]; }, 25000);
+await t('vollbild', async () => { const h = innerHeight, ab = performance.now(), l = [], alt = window.onnoEreignis; window.onnoEreignis = (was, x) => { if (was === 'vollbild') l.push([Math.round(performance.now() - ab), x]); return alt(was, x); };
+  const bis = async f => { for (let i = 0; i < 80 && !f(); i++) await warte(100); await warte(1500); return innerHeight; }; S.huelle.vollbild(true); const v = await bis(() => l.length > 0); await stand('vollbild'); S.huelle.vollbild(false); return [h, v, await bis(() => l.length > 1), l]; }, 25000);
 r.fehler = window.letzterFehler || null; r.groesse = [innerWidth, innerHeight, devicePixelRatio]; return JSON.parse(JSON.stringify(r));
 '''
 DANN = KOPF + r'''
@@ -76,12 +77,6 @@ class Lauf:
         try: s.p.wait(10)
         except subprocess.TimeoutExpired: s.p.kill()
 
-def bildschirm():
-    """Ist er dunkel oder gesperrt oder läuft der Schoner, malt WebKit nicht, und das Klavier wird nie fertig. Auf GitHub war nach drei Minuten Übersetzen einmal alles schwarz"""
-    try:
-        cg = ctypes.CDLL('/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics'); dunkel = bool(cg.CGDisplayIsAsleep(cg.CGMainDisplayID())); wer = plistlib.loads(subprocess.run(['ioreg', '-n', 'Root', '-d1', '-a'], stdout=subprocess.PIPE).stdout).get('IOConsoleUsers', [])
-        print('Bildschirm: dunkel %s, gesperrt %s, Schoner %s' % (dunkel, any(w.get('CGSSessionScreenIsLocked') for w in wer), subprocess.run(['pgrep', '-l', 'ScreenSaver'], stdout=subprocess.PIPE).stdout.decode().split('\n')[:-1]), flush=True)
-    except Exception as e: print('Bildschirm: %s' % e, flush=True) # nur eine Auskunft
 def knips(bilder, name):
     try: subprocess.call(['screencapture', '-x', '-t', 'jpg', os.path.join(bilder, name + '.jpg')], timeout=15)
     except subprocess.TimeoutExpired: print('Kein Bild: ' + name)
@@ -90,7 +85,7 @@ def klavier(programm, keyboard, bilder):
     ton = 'coreaudio_device_output' in subprocess.run(['system_profiler', 'SPAudioDataType', '-json'], stdout=subprocess.PIPE).stdout.decode('utf-8', 'replace'); print('Tonausgang: %s' % ton)
     def tu(z):
         if z.startswith('STAND spiel ') and midi == 'DA': k.stdin.write((z.split()[-1] + '\n').encode()); k.stdin.flush()
-        if z == 'STAND dialog': knips(bilder, 'dialog')
+        if z in ('STAND dialog', 'STAND vollbild'): knips(bilder, z[6:])
     l = Lauf(programm, bilder, ERST); time.sleep(2); knips(bilder, 'startbild'); z = l.warte('ENDE ', 420, tu)
     if not z: knips(bilder, 'haengt'); l.zu(); klagen.append('Das Programm hat nicht geantwortet, Rückgabe %s' % l.p.poll()); k.kill(); return
     r = json.loads(z[5:]); soll(isinstance(r.get('da'), int), 'Das Programm lädt nicht: %s' % (r.get('fehler') or r.get('da')))
@@ -126,9 +121,9 @@ def dmg(datei, bilder):
     t = tempfile.mkdtemp(); ort = os.path.join(t, 'bild'); os.mkdir(ort); subprocess.check_call(['hdiutil', 'attach', '-nobrowse', '-readonly', '-mountpoint', ort, datei], stdout=subprocess.DEVNULL)
     try: print('Im Bild: ' + ', '.join(sorted(os.listdir(ort)))); soll(os.path.islink(os.path.join(ort, 'Applications')), 'Der Verweis auf „Programme“ fehlt'); n = next(x for x in os.listdir(ort) if x.endswith('.app')); programm = os.path.join(t, n); subprocess.check_call(['ditto', os.path.join(ort, n), programm])
     finally: subprocess.call(['hdiutil', 'detach', '-quiet', ort])
-    subprocess.check_call(['codesign', '--verify', '--deep', '--strict', programm]); l = Lauf(programm, bilder); z = l.warte('Klavier bereit', 200); soll(z, 'Die fertige Fassung kommt nicht bis zum Klavier'); z or (bildschirm(), l.stich('fertig')); time.sleep(4); knips(bilder, 'fertig'); soll(l.p.poll() is None, 'Die fertige Fassung ist abgestürzt'); l.zu()
+    subprocess.check_call(['codesign', '--verify', '--deep', '--strict', programm]); l = Lauf(programm, bilder); z = l.warte('Klavier bereit', 200); soll(z, 'Die fertige Fassung kommt nicht bis zum Klavier'); z or l.stich('fertig'); time.sleep(4); knips(bilder, 'fertig'); soll(l.p.poll() is None, 'Die fertige Fassung ist abgestürzt'); l.zu()
 if __name__ == '__main__':
-    os.makedirs(sys.argv[-1], exist_ok=True); subprocess.Popen(['caffeinate', '-dimsu', '-w', str(os.getpid())]); bildschirm(); {'klavier': klavier, 'dmg': dmg}[sys.argv[1]](*sys.argv[2:])
+    os.makedirs(sys.argv[-1], exist_ok=True); {'klavier': klavier, 'dmg': dmg}[sys.argv[1]](*sys.argv[2:])
     for x in hinweise: print('::warning::' + x)
     for x in klagen: print('::error::' + x)
     print('Alles in Ordnung.' if not klagen else '%d Einwände' % len(klagen)); sys.exit(1 if klagen else 0)
