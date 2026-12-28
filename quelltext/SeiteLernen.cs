@@ -163,16 +163,16 @@ partial class Fenster {
         else if (s.Art == "frei") { if (!s.Ziel.Any(x => x % 12 == m % 12)) { Daneben(m); return; } Getroffen(); if (++pos >= s.Anzahl) Weiter(); else ZeigeSchritt(); }
         else if (s.Art == "egal") { if (m % 12 == s.Ziel[0] % 12) { pos = 1; Getroffen(); Weiter(); } else Daneben(m); }
         else if (s.Art == "folge") { if (m != s.Ziel[pos]) { Daneben(m); return; } Getroffen(); if (++pos >= s.Ziel.Length) Weiter(); else ZeigeSchritt(); }
-        else if (s.Art == "akkord") { if (!s.Ziel.Contains(m)) { Daneben(m); return; } Getroffen(); if (tasten.IsMouseCaptured) halten.Add(m); if (s.Ziel.All(x => tasten.Unten.Contains(x) || halten.Contains(x))) Weiter(); else ZeigeSchritt(); } // mit der Maus nacheinander
+        else if (s.Art == "akkord") { if (!s.Ziel.Contains(m)) { Daneben(m); return; } Getroffen(); if (tasten.IsMouseCaptured || Lauscht) halten.Add(m); if (s.Ziel.All(x => tasten.Unten.Contains(x) || halten.Contains(x))) Weiter(); else ZeigeSchritt(); } // mit der Maus nacheinander
         else if (s.Art == "konzert") { }
         else { if (m != s.Ziel[pos]) { Daneben(m); return; } irr = 0;
-            if (s.Art == "legato" && pos > 0 && !tasten.Unten.Contains(s.Ziel[pos - 1]) && jetzt - losZeit > 45) { VonNeuem("Da war eine kleine Lücke. Halt die Taste unten, bis der nächste Ton klingt."); return; }
-            if (s.Art == "staccato" && pos > 0 && s.Ziel[pos - 1] != m && tasten.Unten.Contains(s.Ziel[pos - 1])) { VonNeuem("Der Ton davor klang noch. Tipp die Taste nur kurz an."); return; }
+            if (s.Art == "legato" && pos > 0 && !tasten.Unten.Contains(s.Ziel[pos - 1]) && jetzt - losZeit > (Lauscht ? 400 : 45)) { VonNeuem("Da war eine kleine Lücke. Halt die Taste unten, bis der nächste Ton klingt."); return; }
+            if (s.Art == "staccato" && pos > 0 && s.Ziel[pos - 1] != m && !Lauscht && tasten.Unten.Contains(s.Ziel[pos - 1])) { VonNeuem("Der Ton davor klang noch. Tipp die Taste nur kurz an."); return; }
             tonZeit = jetzt; if (s.Art == "lauter" || s.Art == "leiser") { werte.Add(staerke); if (pos == s.Ziel.Length - 1 && (s.Art == "lauter" ? staerke - werte[0] : werte[0] - staerke) < 25 && !GleichLaut()) { VonNeuem("Der Unterschied darf noch größer sein. Trau dich!"); return; } }
             schrittText = null; if (++pos < s.Ziel.Length) { ZeigeSchritt(); return; } if (s.Art != "staccato") Weiter(); else ZeigeSchritt(); }
     }
     long losZeit;
-    void TasteLos(int m) { if (automat != null) { automat.TonAus(m); return; } losZeit = uhrwerk.ElapsedMilliseconds; if (lektion == null || wartet || lied != null || note != null || nr >= lektion.S.Length) return; var s = lektion.S[nr]; if (s.Art != "staccato" || pos == 0 || m != s.Ziel[pos - 1]) return; if (losZeit - tonZeit > 260) VonNeuem("Das war noch zu lang. Kürzer!"); else if (pos >= s.Ziel.Length) Weiter(); }
+    void TasteLos(int m) { if (automat != null) { automat.TonAus(m); return; } losZeit = uhrwerk.ElapsedMilliseconds; if (lektion == null || wartet || lied != null || note != null || nr >= lektion.S.Length) return; var s = lektion.S[nr]; if (s.Art != "staccato" || pos == 0 || m != s.Ziel[pos - 1]) return; if (losZeit - tonZeit > (Lauscht ? 700 : 260)) VonNeuem("Das war noch zu lang. Kürzer!"); else if (pos >= s.Ziel.Length) Weiter(); }
 
     // ---------- Noten lesen ----------
     static readonly int[] violin = { 60, 62, 64, 65, 67, 69, 71, 72, 74, 76, 77, 79, 81 }, bass = { 40, 41, 43, 45, 47, 48, 50, 52, 53, 55, 57, 59, 60 };

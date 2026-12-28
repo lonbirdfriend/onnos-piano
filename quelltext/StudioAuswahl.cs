@@ -28,8 +28,8 @@ partial class Zeitstrahl {
     bool RueberMehr(Point p) {
         if (zug == 0) { bool k = p.X < Kopf && p.X >= KnopfLinks && p.Y < Lineal + Akkordzeile; if (k != ueberKurve) { ueberKurve = k; ToolTip = k ? Ui.Text(Kurven ? "Verläufe ausblenden" : "Lautstärkeverläufe zeichnen", 13, F.Dunkel) : null; InvalidateVisual(); } if (Kurven && p.X >= Kopf && SpurBei(p.Y) >= 0) { Cursor = PunktBei(p, SpurBei(p.Y)) >= 0 ? Cursors.SizeAll : Cursors.Cross; return true; } return false; }
         if (zug == 7) { rahmen = p; InvalidateVisual(); return true; } if (zug == 9) { KurveRueber(p); return true; } if (zug != 8) return false;
-        if (!gruppeZieht) { if ((p - ab).Length <= 4) return true; gruppeZieht = true; Vorher(); if (Waehlt != null) Waehlt(null); }
-        Rand(p); double t = Raste(B(p.X) - abB, gruppeMin); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))), ds = sp - SpurBei(ab.Y); if (Passt(t, ds)) { gruppeT = t; gruppeS = ds; } else if (Passt(t, gruppeS)) gruppeT = t; else if (Passt(gruppeT, ds)) gruppeS = ds; InvalidateVisual(); return true; }
+        if (!gruppeZieht) { if ((p - ab).Length <= 4) return true; gruppeZieht = true; Vorher(); if (Waehlt != null) Waehlt(null); InvalidateVisual(); }
+        Rand(p); double altT = gruppeT; int altS = gruppeS; double t = Raste(B(p.X) - abB, gruppeMin); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))), ds = sp - SpurBei(ab.Y); if (Passt(t, ds)) { gruppeT = t; gruppeS = ds; } else if (Passt(t, gruppeS)) gruppeT = t; else if (Passt(gruppeT, ds)) gruppeS = ds; if (altT != gruppeT || altS != gruppeS) InvalidateVisual(); return true; }
     bool Passt(double t, int ds) { return Auswahl.All(b => b.Start + t >= -1e-6 && b.Ende + t <= Studio.MaxLang + 1e-6 && b.Spur + ds >= 0 && b.Spur + ds < s.Spuren.Count && !s.Bausteine.Any(x => !Auswahl.Contains(x) && x.Spur == b.Spur + ds && x.Start < b.Ende + t - 1e-6 && x.Ende > b.Start + t + 1e-6)); }
     bool HochMehr(Point p) {
         bool strgk = strgKlick; strgKlick = false; if (strgk && zug == 1) { var b = gezogen; zug = 0; gezogen = null; ReleaseMouseCapture(); var l = Alle; if (!l.Remove(b)) l.Add(b); WaehleMehr(l); return true; }
@@ -42,7 +42,7 @@ partial class Zeitstrahl {
 
     // ---------- Verläufe ----------
     double KurveY(int sp, double v) { return Y(sp) + 7 + (1 - v) * Math.Max(4, Zeile - 14); }
-    int PunktBei(Point p, int sp) { var l = s.Spuren[sp].Kurve; if (l == null) return -1; int best = -1; double weit = 11; for (int i = 0; i < l.Length; i++) { double w = (new Point(X(l[i][0]), KurveY(sp, l[i][1])) - p).Length; if (w < weit) { weit = w; best = i; } } return best; }
+    int PunktBei(Point p, int sp) { var l = s.Spuren[sp].Kurve; if (l == null) return -1; int best = -1; double weit = Daumen.Mass(11, 18); for (int i = 0; i < l.Length; i++) { double w = (new Point(X(l[i][0]), KurveY(sp, l[i][1])) - p).Length; if (w < weit) { weit = w; best = i; } } return best; }
     double KurveWert(int sp, double y) { return Math.Max(0, Math.Min(1, 1 - (y - Y(sp) - 7) / Math.Max(4, Zeile - 14))); }
     double KurveZeit(double x) { double r = Strg ? .25 : 1; return Math.Max(0, Math.Min(Studio.MaxLang, Math.Round(B(x) / r) * r)); }
     // Beim ersten Punkt kommen Anfang und Ende dazu, damit nur hier etwas leiser wird und nicht die ganze Spur

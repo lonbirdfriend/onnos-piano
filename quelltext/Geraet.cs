@@ -30,6 +30,7 @@ static partial class Ton {
 
 static class Geraet {
     // Von und Bis: was die Tasten erreichen, mit einem zweiten Keyboard (Dazu) beide zusammen. Roh: der Name, wie Windows ihn nennt
+    public const string Mikro = "Klavier am Mikrofon"; public static bool IstMikro { get { return Da && Name == Mikro; } } // LauscherSeite.cs
     public static string Name = "", Roh = "", Dazu = ""; public static Wie Herkunft; public static Lerner Lerner; static int eigenVon = 36, eigenBis = 84, dazuVon, dazuBis;
     public static bool Da, Bekannt = true, Hebel; public static int Von = 36, Bis = 84, Anschlag; // Anschlag: 0 normal, 1 leicht, 2 schwer
     public static readonly int[] Groessen = { 25, 32, 37, 49, 61, 73, 76, 88 };
@@ -50,7 +51,7 @@ static class Geraet {
     public static bool Gewaehlt(string name) { return Stand.Hole("geraet:nur:" + Schluessel(name).Substring(7)) == 1; }
     public static void Waehle(string name, IEnumerable<string> alle) { foreach (var x in alle) Stand.Setze("geraet:nur:" + Schluessel(x).Substring(7), x == name ? 1 : 0); }
     // Bei mehreren Geräten zuerst das, das schon gezählt ist oder das man kennt, zuletzt Pads, Nebenanschlüsse und Software. Sobald eins gespielt wird, gilt das
-    public static string Gemeint(List<string> namen) { return namen.OrderBy(x => IstA500(x) ? 0 : IstPads(x) ? 8 : NurSoftware(x) ? 7 : IstNeben(x) ? 6 : Stand.Hat(Schluessel(x) + ":von") ? 1 : Modelle.Name(Sauber(x)) != null ? 2 : Stand.Hat(Schluessel(x) + ":gelernt") || Stand.Hat(Schluessel(x) + ":auskunft") ? 3 : Schaetze(x) > 0 ? 4 : 5).First(); }
+    public static string Gemeint(List<string> namen) { return namen.OrderBy(x => x == Mikro ? -1 : IstA500(x) ? 0 : IstPads(x) ? 8 : NurSoftware(x) ? 7 : IstNeben(x) ? 6 : Stand.Hat(Schluessel(x) + ":von") ? 1 : Modelle.Name(Sauber(x)) != null ? 2 : Stand.Hat(Schluessel(x) + ":gelernt") || Stand.Hat(Schluessel(x) + ":auskunft") ? 3 : Schaetze(x) > 0 ? 4 : 5).First(); }
     public static bool Kannte(string name) { return Stand.Hat(Schluessel(name) + ":da"); }
 
     // Übliche Lage der tiefsten Taste, je nachdem, wie viele es sind (60 ist das mittlere C)
@@ -66,7 +67,7 @@ static class Geraet {
     public static bool Nimm(string name) {
         int v = Von, b = Bis; Roh = name ?? ""; Name = Sauber(name); Da = Name != ""; Dazu = ""; gleich = 0; if (!Da) { Lerner = null; return false; } var k = Schluessel(Name); Stand.Setze(k + ":da", 1); Anschlag = Stand.Hole(k + ":anschlag"); Hebel = A500 || Stand.Hole(k + ":hebel") == 1; Herkunft = Bestimme(Name, out eigenVon, out eigenBis); Bekannt = Herkunft >= Wie.Auskunft; Neu(); Gelten(); return v != Von || b != Bis; }
     static Wie Bestimme(string name, out int von, out int bis) {
-        var k = Schluessel(name); int[] x; von = 36; bis = 84; if (IstA500(name)) return Wie.Modell; if (Stand.Hat(k + ":von")) { von = Stand.Hole(k + ":von"); bis = Stand.Hole(k + ":bis"); if (bis - von >= 7 && von >= 0 && bis <= 127) return Wie.Hand; }
+        var k = Schluessel(name); int[] x; von = 36; bis = 84; if (IstA500(name)) return Wie.Modell; if (name == Mikro) { von = Lauscher.Tief; bis = Lauscher.Hoch; return Wie.Modell; } if (Stand.Hat(k + ":von")) { von = Stand.Hole(k + ":von"); bis = Stand.Hole(k + ":bis"); if (bis - von >= 7 && von >= 0 && bis <= 127) return Wie.Hand; }
         x = Modelle.Name(name); if (x != null && x[1] > 0) { von = x[0]; bis = von + x[1] - 1; return Wie.Modell; } foreach (var w in new[] { "auskunft", "gelernt" }) { int z = Stand.Hole(k + ":" + w), n = z & 255; if (n < 8 || (z >> 8) + n > 128) continue; von = z >> 8; bis = von + n - 1; return w == "auskunft" ? Wie.Auskunft : Wie.Gelernt; }
         int s = Schaetze(name); if (s == 0) { von = 36; bis = 84; return Wie.Angenommen; } von = Tiefste(s); bis = von + s - 1; return Wie.Name; } // 49 ist mit Absicht wenig: Zu viele angenommene Tasten könnte man nicht spielen, zu wenige fallen beim Spielen auf
     // Gelernt wird nur, wo es etwas zu lernen gibt. Steht die Größe im Namen, braucht es erdrückende Beweise

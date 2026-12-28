@@ -154,7 +154,7 @@ Die Reihenfolge steht im Dateinamen: Lied mit leuchtender Taste, Lernweg, Studio
 >
 > Native features you may want to look at:
 > - CoreMIDI: plug in any USB MIDI keyboard, or long-press the app icon and choose "Connect a keyboard" for Bluetooth MIDI and MIDI over Wi-Fi. Without a keyboard, use the on-screen keys.
-> - Microphone: only asked for when you record a sound of your own in the studio. Audio stays on the device.
+> - Microphone: only asked for when you record a sound of your own in the studio, or tap the keyboard name at the top and choose "Piano by microphone" so the app can follow an acoustic piano. Audio is analysed on the device and never leaves it.
 > - Files: open a .mid file from the Files app with Onno's Piano; export songs as audio through the share sheet.
 > - Home screen quick actions, iPad windowing in any size.
 >

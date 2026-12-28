@@ -9,14 +9,14 @@ using System.Windows.Media;
 
 namespace Klavier {
 // Der Baustein in groß. Der farbige Balken oben ist die Strecke, auf der der Effekt wirkt, darunter liegt seine Kurve
-class EffektFeld : FrameworkElement {
+partial class EffektFeld : FrameworkElement {
     public Baustein B; public double Ab, Zeig; /* der Ausschnitt, den man sieht, Zeig 0 = alles */ double Sicht { get { return Zeig > 0 ? Math.Min(Zeig, B.Lang) : B.Lang; } } public Effekt E; public Color Farbe; public Action Vorher, Nachher; public Action<Effekt> Neu; const double L = 9, Balken = 22; readonly DrawingVisual strich = new DrawingVisual(); int zug, punkt = -1, unter = -1; /* zug: 1 Anfang, 2 Ende, 3 alles, 4 Punkt; unter: Punkt unter der Maus */ double griff; internal bool TestStrg;
     public EffektFeld() { AddVisualChild(strich); strich.Opacity = 0; ClipToBounds = true; Focusable = false; } protected override int VisualChildrenCount { get { return 1; } } protected override Visual GetVisualChild(int i) { return strich; }
     double Je { get { return Math.Max(1, ActualWidth - 2 * L) / Sicht; } } public double X(double q) { return L + (q - Ab) * Je; } double Q(double x) { return (x - L) / Je + Ab; } double KH { get { return ActualHeight - Balken - 18; } } public double Y(double v) { return Balken + 9 + (1 - v) * KH; } double V(double y) { return Math.Max(0, Math.Min(1, 1 - (y - Balken - 9) / KH)); }
     double PX(int i) { return X(E.Von + E.Kurve[i][0] * (E.Bis - E.Von)); } double XZu(double x) { return (Fein(Q(x)) - E.Von) / (E.Bis - E.Von); }
     // Auf Sechzehntel, mit Strg freier. In ganz kurzen Bausteinen von allein feiner
     double Fein(double q) { double r = B.Lang <= 1 ? .0625 : B.Lang <= 4 ? .125 : .25; if (TestStrg || (Keyboard.Modifiers & ModifierKeys.Control) != 0) r /= 4; return Math.Round(q / r) * r; }
-    public int PunktBei(Point p) { if (!E.Art.Kurvig) return -1; int best = -1; double weit = 13; for (int i = 0; i < E.Kurve.Length; i++) { double w = (new Point(PX(i), Y(E.Kurve[i][1])) - p).Length; if (w < weit) { weit = w; best = i; } } return best; }
+    public int PunktBei(Point p) { if (!E.Art.Kurvig) return -1; int best = -1; double weit = Daumen.Mass(13, 20); for (int i = 0; i < E.Kurve.Length; i++) { double w = (new Point(PX(i), Y(E.Kurve[i][1])) - p).Length; if (w < weit) { weit = w; best = i; } } return best; }
     protected override HitTestResult HitTestCore(PointHitTestParameters p) { return new PointHitTestResult(this, p.HitPoint); }
     protected override void OnRender(DrawingContext d) {
         double w = ActualWidth, h = ActualHeight; if (w < 40 || h < 50 || E == null) return; var f = B.Fein; double te = f == null ? 1 : f.Tempo; var c = F.C(E.Art.Farbe); var pin = F.Pinsel(c); double a = X(E.Von), z = X(E.Bis); d.DrawRoundedRectangle(F.B("#111D2A"), null, new Rect(0, 0, w, h), 9, 9);
@@ -40,7 +40,7 @@ class EffektFeld : FrameworkElement {
     // ---------- Maus, wieder mit Punkten, damit der Selbsttest dieselben Wege geht ----------
     protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(e.GetPosition(this), e.ClickCount); } protected override void OnMouseMove(MouseEventArgs e) { if (!Program.Test) Rueber(e.GetPosition(this)); } protected override void OnMouseLeftButtonUp(MouseButtonEventArgs e) { e.Handled = true; Hoch(); }
     protected override void OnMouseRightButtonDown(MouseButtonEventArgs e) { e.Handled = true; Rechts(e.GetPosition(this)); } protected override void OnLostMouseCapture(MouseEventArgs e) { if (zug != 0) Hoch(); } protected override void OnMouseLeave(MouseEventArgs e) { if (zug == 0 && unter >= 0) { unter = -1; InvalidateVisual(); } }
-    int BalkenTeil(Point p) { double a = X(E.Von), z = X(E.Bis); if (p.X < a - 7 || p.X < a + 9 && p.X < (a + z) / 2) return 1; return p.X > z + 7 || p.X > z - 9 ? 2 : 3; }
+    int BalkenTeil(Point p) { double a = X(E.Von), z = X(E.Bis), g = Math.Max(9, Math.Min(Daumen.Mass(9, 18), (z - a) / 3)); if (p.X < a - 7 || p.X < a + g && p.X < (a + z) / 2) return 1; return p.X > z + 7 || p.X > z - g ? 2 : 3; }
     public void Runter(Point p, int klicks) {
         if (p.Y < Balken) { zug = BalkenTeil(p); griff = Q(p.X) - E.Von; Vorher(); CaptureMouse(); if (p.X < X(E.Von) - 7 || p.X > X(E.Bis) + 7) Rueber(p); InvalidateVisual(); return; } if (!E.Art.Kurvig) return; int n = PunktBei(p); if (n >= 0 && klicks == 2) { Weg(n); return; }
         if (n < 0) { if (p.X < X(E.Von) || p.X > X(E.Bis) || E.Kurve.Length >= Effekt.Punkte) return; Vorher(); Setze(E.PunktDazu(XZu(p.X), V(p.Y), out n)); } else Vorher(); punkt = n; zug = 4; CaptureMouse(); InvalidateVisual(); }

@@ -8,7 +8,7 @@ using System.Windows.Media;
 
 namespace Klavier {
 class RegalTeil { public string Titel, Schluessel, Symbol; public Color Farbe; public bool Zu, Klappbar, ZeigePaket, Dazu; public List<Muster> M = new List<Muster>(); }
-class Regal : FrameworkElement {
+partial class Regal : FrameworkElement {
     struct Ort { public Rect R; public Muster M; public RegalTeil T; } readonly List<Ort> orte = new List<Ort>(); List<RegalTeil> teile = new List<RegalTeil>(); double hoehe; public double Ab, Ziel; public bool Gross, Klein; public string Leer = "";
     public Func<Muster, bool> Liebling = m => false; public Func<Muster, double> Spielt = m => 0; public Action<Muster> Hoeren, Stern; public Action<Muster, bool> Plus; public Action<Muster, double, double> Menue; public Action<RegalTeil> Klappt; public Action<Muster, Point, double> Zieht; public Action<Muster> Losgelassen; public Action Abgebrochen;
     readonly DrawingVisual oben = new DrawingVisual(); int unter = -1, knopf = -1, griffKnopf = -1; Point? maus; Ort griff; /* beim Drücken ganz gemerkt: Die Liste wird mitten im Zug neu gefüllt, eine Nummer zeigte danach auf einen anderen Baustein */ bool zieht, balken; Point ab; double balkenAb; string obenBild = ""; public int Gemalt;
@@ -25,7 +25,7 @@ class Regal : FrameworkElement {
     void Halte() { Ziel = Math.Max(0, Math.Min(Max, Ziel)); Ab = Math.Max(0, Math.Min(Max, Ab)); InvalidateVisual(); obenBild = null; }
     int Bei(Point p) { if (p.X > ActualWidth - 11) return -1; double y = p.Y + Ab; for (int i = Erster(Ab); i < orte.Count; i++) { if (orte[i].R.Y > y) break; if (orte[i].R.Contains(new Point(p.X, y))) return i; } return -1; }
     int Erster(double y) { int a = 0, b = orte.Count; while (a < b) { int c = (a + b) / 2; if (orte[c].R.Bottom < y) a = c + 1; else b = c; } return Math.Max(0, a - 6); }
-    int KnopfBei(int i, Point p) { if (i < 0 || orte[i].M == null) return -1; double r = orte[i].R.Right - p.X, y = p.Y + Ab - orte[i].R.Y; if (Gross && y < 30) return -1; return r < 4 ? 0 : r < 32 ? 0 : r < 60 ? 1 : -1; } // 0 Plus, 1 Stern
+    int KnopfBei(int i, Point p) { if (i < 0 || orte[i].M == null) return -1; double r = orte[i].R.Right - p.X, y = p.Y + Ab - orte[i].R.Y; if (Gross && y < 30) return -1; if (Daumen.Da) return r < Math.Min(Daumen.Mass(32, 34), Math.Max(32, orte[i].R.Width * .4)) ? 0 : -1; return r < 4 ? 0 : r < 32 ? 0 : r < 60 ? 1 : -1; } // 0 Plus, 1 Stern. Den Stern sieht man nur unter der Maus, mit dem Finger steht er im Menü
     static bool Gleich(Ort a, Ort b) { return a.M == null || b.M == null ? a.M == b.M && a.T.Schluessel == b.T.Schluessel : a.M.Id == b.M.Id && a.T.Dazu == b.T.Dazu; }
     static readonly Brush matt = F.B("#4D0B1420"), fest = F.B("#FF0B1420"), schwarz = F.B("#B00B1420");
     static void Zeichen(DrawingContext d, string n, double x, double y, double gr, Brush b) { var g = F.Form(n); var r = g.Bounds; if (r.IsEmpty) return; double f = gr / Math.Max(r.Width, r.Height); d.PushTransform(new MatrixTransform(f, 0, 0, f, x - (r.X + r.Width / 2) * f, y - (r.Y + r.Height / 2) * f)); d.DrawGeometry(b, null, g); d.Pop(); }
@@ -55,7 +55,7 @@ class Regal : FrameworkElement {
     public void Runter(Point p) { ab = p; if (p.X > ActualWidth - 11 && Max > 1) { balken = true; balkenAb = Ab; double bh = Math.Max(24, ActualHeight * ActualHeight / hoehe), by = Ab / Max * (ActualHeight - bh); if (p.Y < by || p.Y > by + bh) { Ziel = Ab = balkenAb = Math.Max(0, Math.Min(Max, (p.Y - bh / 2) / (ActualHeight - bh) * Max)); } InvalidateVisual(); return; } int i = Bei(p); griff = i < 0 ? new Ort() : orte[i]; griffKnopf = KnopfBei(i, p); zieht = false; }
     public void Rueber(Point p, Func<Point> imFenster) {
         if (balken) { double bh = Math.Max(24, ActualHeight * ActualHeight / hoehe); Ab = Ziel = Math.Max(0, Math.Min(Max, balkenAb + (p.Y - ab.Y) / Math.Max(1, ActualHeight - bh) * Max)); InvalidateVisual(); return; }
-        if (griff.M != null) { if (!zieht && (p - ab).Length > 5 && griffKnopf < 0) zieht = true; if (zieht) Zieht(griff.M, imFenster(), Math.Min(ab.X - griff.R.X, 60)); return; } maus = p; }
+        if (griff.M != null) { if (!zieht && (p - ab).Length > 5 && (griffKnopf < 0 || Daumen.Da)) zieht = true; if (zieht) Zieht(griff.M, imFenster(), Math.Min(ab.X - griff.R.X, 60)); return; } maus = p; }
     public void Hoch(Point p) { if (balken) { balken = false; InvalidateVisual(); return; } var o = griff; griff = new Ort(); if (o.T == null) return; if (zieht) { zieht = false; Losgelassen(o.M); return; } int i = Bei(p); if (i < 0 || !Gleich(orte[i], o)) return; if (o.M == null) { if (o.T.Klappbar) Klappt(o.T); return; } int k = KnopfBei(i, p); if (k == 0) Plus(o.M, o.T.Dazu); else if (k == 1) { Stern(o.M); obenBild = null; InvalidateVisual(); } else Hoeren(o.M); }
     public void Rolle(double um) { Ziel = Math.Max(0, Math.Min(Max, Ziel + um)); if (Program.Test) { Ab = Ziel; InvalidateVisual(); } }
     protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(e.GetPosition(this)); CaptureMouse(); }

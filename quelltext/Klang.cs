@@ -165,9 +165,9 @@ partial class Klang : IDisposable {
     public void TasteAus(int m, int t) { int p; if (!Lasse(m, t, out p)) return; Aus(0, t); var a = Mitschnitt; if (a != null) a(8, p, 0); }
     public void MeinRegler(int c, int v) { Regler(0, c, v); var a = Mitschnitt; if (a != null) a(11, c, v); }
     public void MeinRad(int v) { Biege(0, v); var a = Mitschnitt; if (a != null) a(14, v & 127, v >> 7); }
-    public Action<int, int> Horcher; // nur für den Selbsttest
+    public Action<int, int> Horcher; /* nur für den Selbsttest */ public readonly int[] Eigen = new int[128]; public volatile int EigenSchlag; // wann welcher Ton zuletzt aus dem Lautsprecher kam, für LauscherSeite.cs
     // Ohne Lautsprecher bleibt es still: Der Motor rechnet dann nicht, die Töne stauten sich und knallten später alle zugleich los
-    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (t >= 0 && t < 128) Fs.fluid_synth_noteon(synth, k, t, v); }
+    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; if (k == 9) EigenSchlag = letzterTon; else if (t >= 0 && t < 128) Eigen[t] = letzterTon; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (t >= 0 && t < 128) Fs.fluid_synth_noteon(synth, k, t, v); }
     public void Aus(int k, int t) { if (t >= 0 && t < 128) Fs.fluid_synth_noteoff(synth, k, t); }
     public void Formen(int k, int g, float v) { Fs.fluid_synth_set_gen(synth, k, g, v); } // Klangformung je Kanal: 8 Filter, 34 Einschwingen, 38 Ausklingen
     public void Regler(int k, int c, int v) { Fs.fluid_synth_cc(synth, k, c, v); }
@@ -191,7 +191,7 @@ partial class MidiEingang : IDisposable {
     static int midiInGetNumDevs() { return Tasten.Namen.Count; } static int midiInGetDevCaps(IntPtr id, ref Caps c, int gr) { c.name = Tasten.Namen[(int)id]; return 0; } static int midiInOpen(out IntPtr h, int id, Rueckruf r, IntPtr inst, int flags) { return Tasten.Oeffne(out h, id, (a, b, c, d, e) => r(a, b, c, d, e)); } static int midiInStart(IntPtr h) { return 0; } static int midiInReset(IntPtr h) { return 0; } static int midiInClose(IntPtr h) { return Tasten.Zu(h); }
 #endif
     readonly List<IntPtr> offen = new List<IntPtr>(); readonly Rueckruf rueck; string bekannt = null; bool[] auf = new bool[0];
-    public Action<int, int, int> Nachricht; public List<string> Namen = new List<string>(); public bool Belegt; public bool Abgegeben;
+    public Action<int, int, int> Nachricht; public List<string> Namen = new List<string>(); public bool Belegt; public bool Abgegeben, Mikro; /* Mikro: Das Mikrofon hört zu und zählt als Gerät */
     // Alle: was angesteckt ist, Zu: davon gerade von einem anderen Programm benutzt. Gewollt: nur dieses Gerät öffnen, null = alle. Quelle: von wem die letzte Nachricht kam
     public List<string> Alle = new List<string>(), Zu = new List<string>(); public Func<List<string>, string> Gewollt; volatile int takt; readonly object einzeln = new object(); [ThreadStatic] static int status_; int seit; volatile Dictionary<IntPtr, string> wer = new Dictionary<IntPtr, string>(); /* wird nur im Ganzen ersetzt, der MIDI-Faden liest mit */
     public bool MitTakt { get { return takt != 0 && Environment.TickCount - takt < 1000; } } // schickt laufend einen Takt: Dann gehören Start und Stopp zur eigenen Begleitautomatik des Keyboards
@@ -206,8 +206,8 @@ partial class MidiEingang : IDisposable {
     public bool Pruefe() {
         if (Abgegeben) return false; if (Program.Test) return PruefeProbe(); // der Selbsttest fasst das echte Keyboard nicht an
         int n = midiInGetNumDevs(); var l = new List<string>(); for (int i = 0; i < n; i++) l.Add(Name(i));
-        var nur = Gewollt == null ? null : Gewollt(l); var jetzt = string.Join("\n", l.ToArray()) + "\n>" + nur; bool gleich = jetzt == bekannt; if (gleich && !Belegt) return false;
-        if (!gleich) { Schliesse(); Namen.Clear(); auf = new bool[n]; seit = Environment.TickCount; } bool neu = !gleich, vorher = Belegt; Belegt = false; bekannt = jetzt; Alle = l; Zu = new List<string>();
+        var nur = Gewollt == null ? null : Gewollt(l); var jetzt = string.Join("\n", l.ToArray()) + "\n>" + nur + (Mikro ? "\n+" : ""); bool gleich = jetzt == bekannt; if (gleich && !Belegt) return false;
+        if (!gleich) { Schliesse(); Namen.Clear(); auf = new bool[n]; seit = Environment.TickCount; } bool neu = !gleich, vorher = Belegt; Belegt = false; bekannt = jetzt; Alle = l; Zu = new List<string>(); if (neu && Mikro) Namen.Add(Geraet.Mikro);
         for (int i = 0; i < n; i++) { if (auf[i] || nur != null && l[i] != nur) continue; IntPtr h; if (midiInOpen(out h, i, rueck, IntPtr.Zero, 0x30000) == 0) { wer = new Dictionary<IntPtr, string>(wer) { { h, l[i] } }; Lausche(h); midiInStart(h); offen.Add(h); Namen.Add(l[i]); auf[i] = neu = true; } else { Belegt = true; Zu.Add(l[i]); } } // belegte Geräte später noch einmal versuchen, die anderen in Ruhe lassen
         return neu || vorher != Belegt;
     }
@@ -218,6 +218,6 @@ partial class MidiEingang : IDisposable {
     public void Dispose() { Schliesse(); }
     // Für den Selbsttest: vorgetäuschte Geräte, davon belegte
     public static string[] Probe = { "A-500S" }, ProbeZu = { }; string probeAlt;
-    bool PruefeProbe() { var l = new List<string>(Probe); var nur = Gewollt == null ? null : Gewollt(l); var j = string.Join("\n", Probe) + "|" + string.Join("\n", ProbeZu) + "|" + nur; if (j == probeAlt) return false; probeAlt = j; Alle = l; Zu = l.FindAll(x => Array.IndexOf(ProbeZu, x) >= 0); Belegt = Zu.Count > 0; Namen = l.FindAll(x => !Zu.Contains(x) && (nur == null || x == nur)); seit = Environment.TickCount - 9999; return true; }
+    bool PruefeProbe() { var l = new List<string>(Probe); var nur = Gewollt == null ? null : Gewollt(l); var j = string.Join("\n", Probe) + "|" + string.Join("\n", ProbeZu) + "|" + nur + Mikro; if (j == probeAlt) return false; probeAlt = j; Alle = l; Zu = l.FindAll(x => Array.IndexOf(ProbeZu, x) >= 0); Belegt = Zu.Count > 0; Namen = l.FindAll(x => !Zu.Contains(x) && (nur == null || x == nur)); if (Mikro) Namen.Add(Geraet.Mikro); seit = Environment.TickCount - 9999; return true; }
 }
 }

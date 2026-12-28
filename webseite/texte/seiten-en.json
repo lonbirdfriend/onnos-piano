@@ -141,7 +141,7 @@
     "h": "Playing in the browser",
     "p": [
      "Without an account, everything stays in your browser unless you send a link or report a problem: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
-     "The browser asks separately before it lets us near a microphone or a connected keyboard, and only once you want to use one. Whatever you record stays on the device. Songs with your own recordings can be neither shown nor sent."
+     "The browser asks separately before it lets us near a microphone or a connected keyboard, and only once you want to use one. Whatever you record stays on the device. If you let the microphone listen to your piano, the program recognises the notes right there in your browser. None of it is saved or sent. Songs with your own recordings can be neither shown nor sent."
     ]
    },
    {
@@ -304,7 +304,7 @@
   "fragen": [
    {
     "f": "Do I need a keyboard?",
-    "a": "To try it out, a mouse and your computer keyboard will do. It gets properly enjoyable with a music keyboard that has a USB or MIDI socket. The program recognises any MIDI keyboard by itself. We haven’t tested every model, there are too many. It needn’t be an expensive one. The one in the cupboard is fine."
+    "a": "To try it out, a mouse and your computer keyboard will do. It gets properly enjoyable with a music keyboard that has a USB or MIDI socket. The program recognises any MIDI keyboard by itself. We haven’t tested every model, there are too many. It needn’t be an expensive one. The one in the cupboard is fine. And if you own a real piano, switch on “Piano by microphone” at the top right and the program listens. It is very good at single notes and mostly right about full chords."
    },
    {
     "f": "I can’t read music. Is that a problem?",

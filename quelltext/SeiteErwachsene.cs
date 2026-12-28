@@ -75,7 +75,7 @@ partial class Fenster {
 
     // ---------- Datenschutz: nur, was im Code auch so steht. Einziger Netzzugriff ist Aktuell.Suche ----------
     UIElement EwDatenschutz() {
-        var t = EwTeil("Datenschutz", EwText("Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner. Nichts davon wird verschickt, auch keine Nutzungsstatistik."), EwText("Das Mikrofon läuft nur, solange im Studio ein eigener Klang aufgenommen wird, höchstens 15 Sekunden am Stück.")); var s = (StackPanel)t.Child;
+        var t = EwTeil("Datenschutz", EwText("Spielstand, Aufnahmen, Songs und eigene Klänge bleiben auf diesem Rechner. Nichts davon wird verschickt, auch keine Nutzungsstatistik."), EwText("Das Mikrofon läuft nur, solange im Studio ein eigener Klang aufgenommen wird oder das Programm deinem Klavier zuhört, weil du es eingeschaltet hast. Beim Zuhören wird nichts gespeichert.")); var s = (StackPanel)t.Child;
 #if !NETZ
         if (Online.MeldenDa) EwOnline(s); // was mit Konto und „Problem melden“ dazukommt, OnlineSeiten.cs
 #endif

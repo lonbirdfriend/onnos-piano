@@ -140,7 +140,7 @@ Google fragt außerdem nach Zugangsdaten für den Teil mit Konto. Dafür ein eig
 | Berechtigung | Wofür | Wird gefragt |
 |---|---|---|
 | `INTERNET` | Konto, Spielstand, Board, Problem melden | nein |
-| `RECORD_AUDIO` | Eigene Klänge im Studio | beim ersten Benutzen |
+| `RECORD_AUDIO` | Eigene Klänge im Studio, einem echten Klavier zuhören | beim ersten Benutzen |
 | `MODIFY_AUDIO_SETTINGS` | verlangt WebView fürs Mikrofon | nein |
 | `BLUETOOTH_CONNECT` (ab Android 12) | Keyboard über Bluetooth verbinden | bei der Suche danach |
 | `BLUETOOTH`, `BLUETOOTH_ADMIN` (nur bis Android 11) | dasselbe auf alten Geräten | nein |

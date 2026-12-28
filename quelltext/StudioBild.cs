@@ -42,7 +42,7 @@ partial class Zeitstrahl : FrameworkElement {
     // Jedes Bild beim Abspielen: nur den Strich schieben, am Rand weiterblättern
     public void Strich() {
         double p = s.Pos, h = Lineal + Akkordzeile + Zeile * s.Spuren.Count; if (h != strichHoehe) { strichHoehe = h; using (var d = strich.RenderOpen()) { d.DrawRectangle(F.Text, null, new Rect(-1, 6, 2, Math.Max(1, h - 6))); d.DrawGeometry(F.Text, null, F.G("M-7 2 H7 V9 L0 17 L-7 9 Z")); } }
-        if (s.Spielt && zug == 0 && geist == null) { double x0 = X(p); if (x0 > ActualWidth - 30 || x0 < Kopf - 2 && p >= 0) { Ab = Math.Max(0, Math.Floor(p / 4) * 4 - (x0 < Kopf ? 0 : 0)); Halte0(); } }
+        if (s.Spielt && zug == 0 && geist == null && !Daumen.Rollt) { double x0 = X(p); if (x0 > ActualWidth - 30 || x0 < Kopf - 2 && p >= 0) { Ab = Math.Max(0, Math.Floor(p / 4) * 4 - (x0 < Kopf ? 0 : 0)); Halte0(); } }
         double x = X(p); strich.Offset = new Vector(Math.Round(x), 0); strich.Opacity = x < Kopf - 1 || x > ActualWidth + 8 ? 0 : 1; }
     // Klingt ein Baustein allein, läuft in ihm ein eigener kleiner Strich. Der große bleibt, wo er ist
     public void SoloStrich() {
@@ -86,7 +86,7 @@ partial class Zeitstrahl : FrameworkElement {
     // Bausteine ab einem Takt rasten auf ganze Takte, kürzere auf Schläge. Mit Strg geht es feiner
     double Raste(double b, double lang) { double r = (Keyboard.Modifiers & ModifierKeys.Control) != 0 ? .5 : lang >= 4 ? 4 : 1; return Math.Round(b / r) * r; }
     Baustein Bei(Point p) { if (p.X < Kopf) return null; int sp = SpurBei(p.Y); if (sp < 0) return null; double b = B(p.X); return s.Bausteine.FirstOrDefault(x => x.Spur == sp && b >= x.Start && b < x.Ende); }
-    bool AmRand(Baustein b, double x) { double r = X(b.Ende); return r - x < Math.Min(12, b.Lang * Schlag * .3); }
+    bool AmRand(Baustein b, double x) { double r = X(b.Ende); return r - x < Math.Min(Daumen.Mass(12, b == Gewaehlt ? 26 : 12), b.Lang * Schlag * (Daumen.Da && b == Gewaehlt ? .4 : .3)); }
     protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(e.GetPosition(this), e.ClickCount); }
     // Mit Punkten statt Ereignissen, damit der Selbsttest dieselben Wege geht
     public void Runter(Point p, int klicks) {
@@ -101,9 +101,9 @@ partial class Zeitstrahl : FrameworkElement {
     protected override void OnMouseMove(MouseEventArgs e) { if (!Program.Test) Rueber(e.GetPosition(this)); } // im Selbsttest stört sonst die echte Maus
     public void Rueber(Point p) {
         Zeiger = p; if (RueberMehr(p)) return; if (zug == 0) { var b = Bei(p); int ku = p.X >= Kopf ? -1 : p.Y < Lineal + Akkordzeile ? -2 : SpurBei(p.Y), au = p.X >= Kopf && p.Y >= Lineal && p.Y < Lineal + Akkordzeile ? (int)Math.Floor(B(p.X) / 4) : -1; Cursor = b != null ? AmRand(b, p.X) ? Cursors.SizeWE : Cursors.SizeAll : ku != -1 || au >= 0 || p.Y < Lineal ? Cursors.Hand : Cursors.Arrow; if (b != unter || ku != kopfUnter || au != akkordUnter) { unter = b; kopfUnter = ku; akkordUnter = au; InvalidateVisual(); } return; }
-        if (zug == 1 && (p - ab).Length > 4) { zug = 2; Vorher(); if (Waehlt != null) Waehlt(null); }
-        if (zug == 2) { Rand(p); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))); double st = s.Platz(sp, Math.Max(0, Raste(B(p.X) - griff, gezogen.Lang)), gezogen.Lang, gezogen); if (st >= 0 && (sp != zielSpur || st != zielStart)) { zielSpur = sp; zielStart = st; } InvalidateVisual(); }
-        else if (zug == 3) { Rand(p); double r = (Keyboard.Modifiers & ModifierKeys.Control) != 0 ? .5 : 1, l = Math.Round((B(p.X) - gezogen.Start) / r) * r; l = Math.Min(s.Hoechstens(gezogen), Math.Max(Math.Min(r, gezogen.M.Lang), l)); if (l != gezogen.Lang) { gezogen.Lang = l; InvalidateVisual(); } }
+        if (zug == 1 && (p - ab).Length > 4) { zug = 2; Vorher(); if (Waehlt != null) Waehlt(null); InvalidateVisual(); }
+        if (zug == 2) { Rand(p); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))); double st = s.Platz(sp, Math.Max(0, Raste(B(p.X) - griff, gezogen.Lang)), gezogen.Lang, gezogen); if (st >= 0 && (sp != zielSpur || st != zielStart)) { zielSpur = sp; zielStart = st; InvalidateVisual(); } } // neu malen nur, wenn er wirklich springt
+        else if (zug == 3) { Rand(p); double r = (Keyboard.Modifiers & ModifierKeys.Control) != 0 ? .5 : 1, l = Math.Round((Daumen.Da ? langVorher + B(p.X) - abB : B(p.X) - gezogen.Start) / r) * r; l = Math.Min(s.Hoechstens(gezogen), Math.Max(Math.Min(r, gezogen.M.Lang), l)); if (l != gezogen.Lang) { gezogen.Lang = l; InvalidateVisual(); } }
         else if (zug == 4 && Math.Abs(p.X - ab.X) > 6) { double a = Math.Max(0, Math.Floor(Math.Min(abB, B(p.X)) / 4) * 4), b = Math.Min(Studio.MaxLang, Math.Ceiling(Math.Max(abB, B(p.X)) / 4) * 4); if (a != s.BereichVon || b != s.BereichBis) { s.SetzeBereich(a, b); InvalidateVisual(); Strich(); } }
         else if (zug == 5) UebersichtBei(p.X); else if (zug == 6) LautBei(p.X); }
     // Am Rand weiterrollen, solange der Baustein dort gehalten wird: je Bild ein Stück, nicht je Mausbewegung
@@ -122,16 +122,16 @@ partial class Zeitstrahl : FrameworkElement {
     protected override void OnMouseWheel(MouseWheelEventArgs e) { if ((Keyboard.Modifiers & ModifierKeys.Control) != 0) Zoome(e.Delta > 0 ? 1.18 : 1 / 1.18, e.GetPosition(this).X); else { Ab -= e.Delta / 120.0 * 60 / Schlag; Halte(); } e.Handled = true; }
     // Ein Muster aus dem Kasten schwebt über dem Zeitstrahl. Liefert, ob es hier landen kann
     public bool Schwebt(Muster m, Point p, double griffX) { bool drin = m != null && p.X >= Kopf - 20 && p.X < ActualWidth + 10 && p.Y > 0 && p.Y < ActualHeight; if (!drin) { if (geist != null) { geist = null; InvalidateVisual(); } return false; }
-        if (geist == null) ab = p; geist = m; Rand(p); this.griffX = griffX; double lang = Studio.Standard(m); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))); double st = s.Platz(sp, Math.Max(0, Raste(B(p.X - griffX), lang)), lang); zielSpur = st < 0 ? -1 : sp; zielStart = st; InvalidateVisual(); return st >= 0; }
+        var alt = geist; int altSpur = zielSpur; double altStart = zielStart; if (geist == null) ab = p; geist = m; Rand(p); this.griffX = griffX; double lang = Studio.Standard(m); int sp = SpurBei(Math.Max(Lineal + Akkordzeile, Math.Min(Lineal + Akkordzeile + Zeile * s.Spuren.Count - 1, p.Y))); double st = s.Platz(sp, Math.Max(0, Raste(B(p.X - griffX), lang)), lang); zielSpur = st < 0 ? -1 : sp; zielStart = st; if (alt != geist || altSpur != zielSpur || altStart != zielStart) InvalidateVisual(); return st >= 0; }
     public Baustein LegeAb() { var m = geist; geist = null; InvalidateVisual(); if (m == null || zielSpur < 0) return null; double lang = Studio.Standard(m), st = s.Platz(zielSpur, zielStart, lang); if (st < 0) return null; Vorher(); var b = new Baustein { M = m, Spur = zielSpur, Start = st, Lang = lang }; s.Bausteine.Add(b); s.Neu(); Waehle(b); Nachher(); return b; }
 }
 
 // Ein Muster im Kasten: anklicken zum Hören, ziehen in den Song. Rechts bis zu drei kleine Knöpfe
-class Kachel : FrameworkElement {
+partial class Kachel : FrameworkElement {
     public Muster M; public string[] Knoepfe = { "ph-plus-bold" }; public string[] Tipps = { "In den Song legen" }; public Action Hoeren; public Action<int> Knopf; public Action<Point, double> Zieht; public Action Losgelassen, Abgebrochen; public Func<double> Stand; readonly Color farbe; bool gedrueckt, zieht, drueber; int unter = -1; Point ab;
     public Kachel(Muster m) { M = m; farbe = StudioPakete.Farbe(m); Height = 46; Cursor = Cursors.Hand; }
     protected override HitTestResult HitTestCore(PointHitTestParameters p) { return new PointHitTestResult(this, p.HitPoint); }
-    int KnopfBei(Point p) { int i = (int)Math.Floor((ActualWidth - 3 - p.X) / 28); return i >= 0 && i < Knoepfe.Length && p.X < ActualWidth ? Knoepfe.Length - 1 - i : -1; }
+    int KnopfBei(Point p) { int i = (int)Math.Floor((ActualWidth - 3 - p.X) / (Knoepfe.Length == 1 ? Math.Min(Daumen.Mass(28, 34), Math.Max(28, ActualWidth * .4)) : 28)); return i >= 0 && i < Knoepfe.Length && p.X < ActualWidth ? Knoepfe.Length - 1 - i : -1; }
     protected override void OnRender(DrawingContext d) {
         double w = ActualWidth, h = ActualHeight, rechts = Knoepfe.Length * 28 + 4; if (w < 30) return; StudioBild.Block(d, new Rect(0, 0, w, h), M, farbe, (w - rechts - 14) / M.Lang, M.Lang, Anzeige.Von(M), false, 1, 8); double st = Stand == null ? 0 : Stand(); if (st > 0) { d.DrawRoundedRectangle(null, new Pen(F.Text, 2.5), new Rect(1, 1, w - 2, h - 2), 8, 8); d.DrawRoundedRectangle(F.Text, null, new Rect(5, h - 5, Math.Max(3, (w - 10) * Math.Min(1, st)), 3), 1.5, 1.5); }
         for (int i = 0; i < Knoepfe.Length; i++) { double x = w - 3 - (Knoepfe.Length - i) * 28 + 14; if (drueber || Knoepfe.Length > 1) d.DrawEllipse(F.B(i == unter ? "#FF0B1420" : "#4D0B1420"), null, new Point(x, h / 2), 12.5, 12.5); var g = F.Form(Knoepfe[i]); var r = g.Bounds; if (r.IsEmpty) continue; double f = 13 / Math.Max(r.Width, r.Height); d.PushTransform(new MatrixTransform(f, 0, 0, f, x - (r.X + r.Width / 2) * f, h / 2 - (r.Y + r.Height / 2) * f)); d.DrawGeometry(drueber || Knoepfe.Length > 1 ? F.Text : F.Dunkel, null, g); d.Pop(); } }

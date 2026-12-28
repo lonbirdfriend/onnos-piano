@@ -53,10 +53,10 @@ public enum PowerModes { Resume = 1, StatusChange, Suspend } public class PowerM
 namespace System.Windows {
 // Der Takt. Breite und Höhe in Einheiten des Programms, Masse = Bildpunkte je Einheit
 static class Laufzeit {
-    public static double Breite = 1280, Hoehe = 860, Masse = 1, KleinsteBreite = 900, KleinsteHoehe = 520; static bool schaut = true;
+    public static double Breite = 1280, Hoehe = 860, Masse = 1, Klein = 1, KleinsteBreite = 900, KleinsteHoehe = 520; static bool schaut = true;
     // Auf kleinen Schirmen wird alles gemeinsam kleiner, bis das kleinste Fenster des Programms hineinpasst
     public static double Zoom(double cssB, double cssH) { return Math.Min(1, Math.Min(cssB / KleinsteBreite, cssH / KleinsteHoehe)); }
-    public static void Groesse(double cssB, double cssH, double dichte) { double z = Math.Max(.2, Zoom(cssB, cssH)); Masse = z * dichte; Breite = cssB / z; Hoehe = cssH / z; if (Math.Abs(FrameworkElement.Punkte - Masse) > 1e-6) { FrameworkElement.Punkte = Masse; foreach (var w in Wurzelbild.Alle) AllesNeu(w); } Leinwand.Alles = Leinwand.Unruhig = true; GroesseNeu(); }
+    public static void Groesse(double cssB, double cssH, double dichte) { double z = Math.Max(.2, Zoom(cssB, cssH)); Klein = z; Masse = z * dichte; Breite = cssB / z; Hoehe = cssH / z; if (Math.Abs(FrameworkElement.Punkte - Masse) > 1e-6) { FrameworkElement.Punkte = Masse; foreach (var w in Wurzelbild.Alle) AllesNeu(w); } Leinwand.Alles = Leinwand.Unruhig = true; GroesseNeu(); }
     static void AllesNeu(Visual v) { var u = v as UIElement; if (u != null) u.Vergessen(); for (int i = 0; i < v.KinderZahl; i++) AllesNeu(v.Kind(i)); }
     public static void GroesseNeu() { foreach (var w in Wurzelbild.Alle.OfType<Window>().ToArray()) { bool ganz = w == Wurzelbild.Haupt; if (ganz) { w.Width = w.Height = double.NaN; w.MinWidth = w.MinHeight = 0; var s = new Size(Breite, Hoehe); w.Measure(s); w.Arrange(new Rect(s)); } else { w.Measure(new Size(Breite, Hoehe)); var d = w.DesiredSize; w.Arrange(new Rect(new Point(Math.Max(0, (Breite - d.Width) / 2), Math.Max(0, (Hoehe - d.Height) / 2)), d)); } } foreach (var p in Wurzelbild.Alle.OfType<Controls.Primitives.PopupWurzel>().ToArray()) p.P.Lege(); }
     // Ein Bild. Gibt zurück, wie viele Sekunden bis zum nächsten nötigen Bild Zeit sind (0 = gleich wieder)

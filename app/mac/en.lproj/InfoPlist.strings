@@ -1,2 +1,2 @@
-NSMicrophoneUsageDescription = "This lets you record your own sounds in the studio, such as your voice. The recording stays on your Mac.";
+NSMicrophoneUsageDescription = "This lets the app listen to your piano, or record your own sounds in the studio. Everything stays on your Mac.";
 NSBluetoothAlwaysUsageDescription = "This lets Onno’s Piano find your Bluetooth keyboard and hear which keys you play.";

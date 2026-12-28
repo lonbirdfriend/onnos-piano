@@ -52,6 +52,8 @@ def main():
     S = os.path.join(Z, 'spielen'); leg(os.path.join(N, 'spielen'), S); leg(os.path.join(N, 'seite'), S, ('.js',)); leg(os.path.join(N, 'konto'), os.path.join(Z, 'konto'), ('.js', '.css')); leg(os.path.join(N, 'klang'), os.path.join(Z, 'klang'), ('.js',))
     # Die Adresse des Windows-Programms steht nur in webseite/werte.json
     f = os.path.join(S, 'saetze.js'); t = open(f, encoding='utf-8').read()
+    if t.count("fassung: '1.0'") != 2: raise SystemExit('saetze.js: fassung fehlt')
+    t = t.replace("fassung: '1.0'", time.strftime("fassung: '1.0.%m%d.%H%M'", time.gmtime())) # Tag und Uhrzeit (UTC) des Baus, damit in „Problem melden“ steht, welche Fassung es war
     if t.count("windows: ''") != 2: raise SystemExit('saetze.js: windows fehlt')
     open(f, 'w', encoding='utf-8', newline='\n').write(t.replace("windows: ''", 'windows: ' + json.dumps(laden)))
     daten = os.path.join(N, 'klang', 'daten')
