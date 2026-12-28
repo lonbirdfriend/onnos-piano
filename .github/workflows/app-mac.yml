@@ -47,11 +47,12 @@ jobs:
       - id: art
         env:
           EIGEN: ${{ vars.KONTO_ADRESSE }} ${{ vars.KONTO_SCHLUESSEL }} ${{ vars.KONTO_WEGE }}
+          SCHNELL: ${{ contains(github.event.head_commit.message, '[pakete]') }} # zum Weitergeben, wie in app-linux.yml. Sonst geht es ohne die lange Übersetzung
           QUELLE: ${{ hashFiles('netz/**', 'inhalt/**', 'quelltext/**', 'webseite/**', 'klaenge-klein/**', 'app/bau.py', 'app/werte.json', 'global.json') }}
         run: |
           # Derselbe Schlüssel wie in app-ios.yml
           stand=$( (echo "$EIGEN"; curl -sS --retry 3 --max-time 20 "$KONTO_VON/konto/einstellungen.json") | sha256sum | cut -c1-8)
-          a=0; if [ -n "$TAG" ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then a=1; fi
+          a=0; if [ -n "$TAG" ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$SCHNELL" = true ]; then a=1; fi
           k="app-web-$a-$stand-$QUELLE"; echo "aot=$a" >> "$GITHUB_OUTPUT"; echo "schluessel=$k" >> "$GITHUB_OUTPUT"; echo "$k"
       - id: da
         uses: actions/cache@v4
@@ -73,7 +74,7 @@ jobs:
 
   app:
     needs: web
-    runs-on: macos-26
+    runs-on: macos-26-intel # Rechner mit Apple-Chip (macos-26) gibt GitHub gerade oft nicht her, der Lauf bricht dann nach 15 Minuten Warten ab. Übersetzt wird hier trotzdem für beide, gestartet nur die Intel-Fassung
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
