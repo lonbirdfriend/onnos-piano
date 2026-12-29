@@ -12,7 +12,7 @@ Mit den vier Wörtern von den anderen	With the four words you were given
 Kurz für die Erwachsenen	A quick word for the grown-ups
 Wer den Link oder die vier Wörter hat, kann anklopfen. Rein kommt nur, wen ihr reinlasst.	Anyone with the link or the four words can knock. Only the people you let in get in.
 Im Raum gibt es nur Musik und ein paar Zeichen zum Tippen. Keinen Chat, keine Namen, keine Aufnahmen.	A room holds music and a few signs to tap. No chat, no names, no recordings.
-Das läuft verschlüsselt über einen Dienst im Internet. Mitlesen kann er nicht, und gespeichert wird nichts.	It runs encrypted through a service on the internet. The service can’t read along, and nothing is stored.
+Alles läuft verschlüsselt übers Internet, gespeichert wird nichts. Sind die drei Wörter auf beiden Geräten gleich, liest niemand heimlich mit.	Everything is sent encrypted over the internet, and nothing is stored. If the three words match on both devices, nobody is secretly reading along.
 Gebt Link und Wörter nur Leuten, die ihr kennt.	Only give the link and the words to people you know.
 Die Räume machen gerade Pause. Versuch es später noch einmal.	The rooms are having a break. Try again later.
 Räume brauchen Windows 10 oder neuer. Im Browser geht es auch hier.	Rooms need Windows 10 or newer. In the browser they work here too.
@@ -27,7 +27,7 @@ Sie stehen bei dem, der den Raum aufgemacht hat. Tipp auf den Anfangsbuchstaben.
 Klopf, klopf …	Knock, knock …
 Wir schauen, ob jemand da ist.	Let’s see if anyone is in.
 Angeklopft!	You’ve knocked!
-Gleich macht jemand auf. Fragt jemand, wer da ist, dann sag diese zwei Wörter:	Someone will open up in a moment. If they ask who’s there, say these two words:
+Gleich macht jemand auf. Fragt jemand, wer da ist, dann sag diese drei Wörter:	Someone will open up in a moment. If they ask who’s there, say these three words:
 Die Tür geht auf …	The door is opening …
 Einen Augenblick, die Musik kommt gleich.	One moment, the music is on its way.
 Verbindung …	Connecting …
@@ -66,7 +66,7 @@ An meine Spuren dürfen alle	Everyone may use my tracks
 Dann können die anderen dort auch tippen und bauen.	Then the others can tap and build there too.
 Gehst du, passt der Nächste auf die Tür auf.	If you leave, the next one minds the door.
 {0} möchte rein.	{0} would like to come in.
-Dort steht: {0}, {1}	Their two words: {0}, {1}
+Dort steht: {0}, {1}, {2}	Their three words: {0}, {1}, {2}
 Reinlassen	Let in
 Nimm die!	Take this one!
 Du!	You!
@@ -158,3 +158,10 @@ Durchatmen	Breather
 Finale	Finale
 Vorspiel	Prelude
 Mitte	Middle
+Die vier Wörter gelten nur eine Viertelstunde. Der Link geht noch.	The four words only last a quarter of an hour. The link still works.
+Neue Wörter	New words
+Hier war es lange still. Gleich geht der Raum zu.	It’s been quiet in here for a while. The room will close soon.
+Wir sind noch da	We’re still here
+An der Tür war zu viel los. Jetzt ist sie zu.	Too much going on at the door. It’s shut now.
+Eine Stunde lang war es still. Der Raum ist zu.	It was quiet for an hour. The room is closed.
+An dieser Tür antwortet noch jemand anders. Lass dir neue Wörter geben.	Someone else is answering at this door too. Ask for new words.

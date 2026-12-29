@@ -1,0 +1,36 @@
+// Selbsttest: die Tür der Räume, und was geschieht, wenn der Wirt oder der ganze Dienst plötzlich weg ist
+#if PROBE
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace Klavier {
+partial class Fenster {
+    void ProbeRaumTuer(Action<string, bool> ok) {
+        const string A1 = "\u0001"; var echt = Raum.Heute; try {
+            var tag = new DateTime(2030, 5, 1, 13, 58, 0, DateTimeKind.Utc); var l = RaumZuDritt(true); double start = rNetz.Zeit; Raum.Heute = () => tag.AddSeconds(rNetz.Zeit - start); var w = l[0]; w.R.NeueWorte(); RaumVor(1); var link = w.R.Link; var code = w.R.Code;
+            // Wer die Tür kennt und dazwischensitzt: dieselbe Festlegung, aber ein anderer Schlüssel
+            var g = Kind(true, 3); string klopf = null, zeig = null, kan = null; byte[] sch = null; g.L.Dreh = t => { if (t.StartsWith("klopf")) klopf = t; if (t.StartsWith("zeig")) { zeig = t; return null; } return t; }; g.R.Klopfe(link, null); RaumVor(1.5); kan = g.L.Kanaele.Keys.First(); sch = g.L.Kanaele[kan][0]; ok("Klopfen verrät noch keinen Schlüssel, nur eine Festlegung", klopf != null && zeig != null && !klopf.Contains(g.R.Pub) && w.R.Klopfende.Count == 1 && w.R.Klopfende[0].Pub == null);
+            var z = zeig.Split('\u0001'); var fremd = Raum.Zufall(65); fremd[0] = 4; var boese = new Probeleitung(rNetz); boese.Auf(kan, sch); boese.Sende(kan, sch, "zeig" + A1 + z[1] + A1 + Convert.ToBase64String(fremd) + A1 + z[3]); RaumVor(1); ok("Ein anderer Schlüssel als der festgelegte wird nicht angenommen", w.R.Klopfende[0].Pub == null); g.L.Dreh = null; RaumVor(7); ok("Beide sehen dieselben drei Wörter, und beide Schlüssel stecken darin", w.R.Klopfende[0].Merkmal != null && w.R.Klopfende[0].Merkmal.SequenceEqual(g.R.Merkmal));
+            boese.Sende(kan, sch, "hoert" + A1 + z[1] + A1 + Convert.ToBase64String(fremd) + A1 + Convert.ToBase64String(Raum.Zufall(16))); RaumVor(1); ok("Antwortet an der Tür noch jemand, geht niemand hinein", g.R.Wo == Raum.Ort.Vorbei && g.R.Grund == "zwei"); rKinder.Remove(g); g.R.Dispose(); boese.Dispose(); RaumVor(16);
+            // Die vier Wörter gelten eine Viertelstunde, auch über die volle Stunde hinweg
+            RaumVor(600); var h = Dazu(true, w, true); ok("Um 14:08 führen die Wörter von 13:58 noch hinein", h.R.Wo == Raum.Ort.Drin && h.L.Gerechnet.Distinct().Count() == 2); RaumVor(320); ok("Nach einer Viertelstunde gelten sie nicht mehr, der Link schon", w.R.Code == null && w.R.TuerAuf && w.R.Link == link); var sp = Kind(true, 5); sp.R.Klopfe(null, code); RaumVor(30); ok("Dahinter ist dann niemand", sp.R.Grund == "niemand"); rKinder.Remove(sp); sp.R.Dispose(); w.R.NeueWorte(); RaumVor(1); ok("Auf Knopfdruck gibt es neue", w.R.Code != null && !w.R.Code.SequenceEqual(code) && w.R.Link == link); var n = Dazu(true, w, true); ok("und die gehen", n.R.Wo == Raum.Ort.Drin); ok("In einer anderen Stunde führen dieselben Wörter an eine andere Tür", w.L.Gerechnet.Distinct().Count() >= 2);
+            // Jemand schüttet die Tür zu
+            w.Log.Clear(); w.L.Flut(kanalDerTuer(w)); RaumVor(3); ok("Wird die Tür zugeschüttet, geht sie zu, und der Raum merkt nichts davon", !w.R.TuerAuf && w.Log.Contains("flut") && rKinder.All(k => k.R.Wo == Raum.Ort.Drin && k.R.Anzahl == rKinder.Count)); w.R.SetzeTuer(true); RaumVor(1); ok("Mit neuen Wörtern geht sie wieder auf", w.R.TuerAuf && w.R.Code != null); } finally { Raum.Heute = echt; } RaumFertig(); }
+    static string kanalDerTuer(Spielkind w) { return w.L.Kanaele.Keys.First(k => k != w.R.ProbeKanal); }
+
+    void ProbeRaumWeg(Action<string, bool> ok) {
+        // Der Wirt klappt den Rechner zu. Bis der Nächste übernimmt, geht bei den anderen alles weiter
+        var l = RaumZuDritt(true); var w = l[0]; var a = l[1]; var b = l[2]; w.S.P.Starte(0); RaumVor(10); rKinder.Remove(w); w.L.Steht = false; w.Schlaeft = true; RaumVor(2); var zwei = new[] { a, b }; double ab = rNetz.Zeit;
+        int sp = Enumerable.Range(0, 16).First(i => a.R.Besitz[i] == a.R.Ich), re = Enumerable.Range(0, 11).First(r => a.S.P.Kachel(sp, r) != null && r != a.S.P.An(sp)); a.S.P.Tippe(sp, re); RaumVor(1.5); ok("Wirt weg: Kacheln gehen", zwei.All(k => k.S.P.An(sp) == re)); a.S.P.Griff("filter", -.4); RaumVor(2); ok("Regler gehen", Math.Abs(b.S.P.Filter + .4) < .01); a.S.Spuren[sp].Laut = .44; a.S.Regle(); RaumVor(2.5); ok("Umbauen geht", Math.Abs(b.S.Spuren[sp].Laut - .44) < .001);
+        b.S.P.Griff("tempo", 122); RaumVor(3); ok("Das Tempo geht", zwei.All(k => Math.Abs(k.S.Bpm - 122) < .01) && Auseinander(zwei) < .03); int knall = 0; var wann = new List<double>(); foreach (var k in zwei) { var x = k; x.S.P.Eingeschlagen = () => { knall++; wann.Add(x.S.P.Rechnet); }; } a.S.P.Griff("drop", 1); RaumVor(1); bool beide = zwei.All(k => k.S.P.Droppt); a.S.P.Griff("drop", 0); RaumVor(4); ok("Der Drop geht, und beide schlagen auf demselben Schlag ein", beide && knall == 2 && wann.Max() - wann.Min() < .001);
+        a.R.Gib("tanzen"); b.S.P.Starte(1); RaumVor(4.5); ok("Szenen und Zeichen gehen", zwei.All(k => k.S.P.AktuelleSzene == 1) && b.Log.Any(x => x.EndsWith("tanzen -1"))); ok("Bis dahin hat noch niemand übernommen, " + (rNetz.Zeit - ab).ToString("0") + " s", !a.R.BinWirt || rNetz.Zeit - ab > 18); double dt = 0; while (!a.R.BinWirt && dt < 30) { RaumVor(.5); dt += .5; } RaumVor(3); ok("Dann passt der Nächste auf, und es klingt weiter", a.R.BinWirt && b.R.Wirt == a.R.Ich && zwei.All(k => k.S.P.Klingt) && Auseinander(zwei) < .03 && Gleich(zwei)); w.R.Dispose(); w.S.Dispose(); RaumFertig();
+        // Dem Dienst ist es zu viel: Er trennt alle auf einmal, und jeder kommt zu seiner Zeit wieder
+        l = RaumZuDritt(true); w = l[0]; while (rKinder.Count < 8) Dazu(true, w, true); w.S.P.Starte(0); RaumVor(10); for (int runde = 0; runde < 3; runde++) { foreach (var k in rKinder) { k.L.Stille = .2; k.L.Steht = false; } bool klingt = true; double weit = 0; for (int i = 0; i < 80; i++) { if (i % 10 == 0) foreach (var k in rKinder) { k.S.P.Griff("hall", (i % 50) / 50.0); k.R.Gib("winken"); } RaumVor(.1); klingt &= rKinder.All(k => k.S.P.Klingt); } weit = Auseinander(rKinder); rNetz.Briefe = rNetz.Zustellungen = 0; for (int i = 0; i < rKinder.Count; i++) { RaumVor(.7); rKinder[i].L.Steht = true; } RaumVor(12); double je = (rNetz.Briefe + rNetz.Zustellungen) / 17.6; ok("Alle getrennt: Es klingt überall weiter, " + (weit * 1000).ToString("0.0") + " ms genau. Beim Wiederkommen " + je.ToString("0") + " Zustellungen je Sekunde", klingt && weit < .03 && je < 45); }
+        RaumVor(40); ok("Danach sind alle acht wieder beisammen, mit demselben Wirt", w.R.BinWirt && rKinder.All(k => k.R.Wirt == w.R.Ich && k.R.Anzahl == 8 && k.S.P.Klingt) && Gleich(rKinder)); RaumFertig();
+        // Eine Stunde lang rührt sich niemand
+        l = RaumZuDritt(true); w = l[0]; a = l[1]; RaumVor(3310); ok("Kurz vor einer stillen Stunde fragt der Raum nach", rKinder.All(k => k.Log.Contains("still") && k.R.Wo == Raum.Ort.Drin)); a.R.Wach(); RaumVor(600); ok("Ein Tipp, und er bleibt offen", rKinder.All(k => k.R.Wo == Raum.Ort.Drin && k.R.Anzahl == 3)); RaumVor(3200); ok("Sonst geht er freundlich zu", rKinder.All(k => k.R.Wo == Raum.Ort.Vorbei && k.R.Grund == "still")); RaumFertig(); }
+}
+}
+#endif
