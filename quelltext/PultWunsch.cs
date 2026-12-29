@@ -86,7 +86,7 @@ partial class Fenster {
         var p = pubHalle.Parent as Panel; if (p != null) p.Children.Remove(pubHalle); var r = pubHalle.Parent as Decorator; if (r != null) r.Child = null; var c = pubHalle.Parent as ContentControl; if (c != null) c.Content = null; PublikumGroesse(); return pubHalle; }
     // Auf kleinen Schirmen ist das Brett wichtiger
     static double PublikumHoch(double hoch) { return hoch >= 900 ? 128 : hoch >= 800 ? 110 : hoch >= 700 ? 92 : hoch >= 620 ? 76 : hoch >= 560 ? 62 : 0; }
-    void PublikumGroesse() { double h = Stand.Hole("djpubweg") > 0 ? 0 : PublikumHoch(ActualHeight); var v = h > 0 ? Visibility.Visible : Visibility.Collapsed; if (pubHalle.Visibility != v) pubHalle.Visibility = v; if (h > 0 && pubHalle.Height != h) pubHalle.Height = h; }
+    void PublikumGroesse() { double h = Stand.Hole("djpubweg") > 0 ? 0 : DjMengeHoch(); var v = h > 0 ? Visibility.Visible : Visibility.Collapsed; if (pubHalle.Visibility != v) pubHalle.Visibility = v; if (h > 0 && pubHalle.Height != h) pubHalle.Height = h; }
     void PublikumMenue(Point p) { bool an = !wuensche.Aus; var w = Eintrag.Neu("ph-hand-waving-fill", "Tiere wünschen sich was", () => WuenscheAn(!an)); w.An = an; Kontext.Zeige(pubMehr, p, w, Eintrag.Neu("ph-pause-fill", "Publikum ausblenden", () => { PublikumZeigen(false); Hinweis("ph-pause-fill", "Das Publikum macht Pause. Unter „Auftritt“ holst du es zurück.", F.C("#FFC857"), "Zurückholen", () => PublikumZeigen(true)); })); }
     void WuenscheAn(bool an) { wuensche.Aus = !an; Stand.Setze("djwunschlos", an ? 0 : 1); }
     void PublikumZeigen(bool ja) { Stand.Setze("djpubweg", ja ? 0 : 1); if (pubHalle != null) PublikumGroesse(); }

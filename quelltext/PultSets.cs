@@ -1,4 +1,4 @@
-﻿// DJ-Set, fertige Sets: lesen, bauen, aus einem Paket erfinden und eine Zeile neu würfeln. Das Auswahlfenster steht in PultSetsSeite.cs, die Messwerkzeuge in PultSetsProbe.cs
+// DJ-Set, fertige Sets: lesen, bauen, aus einem Paket erfinden und eine Zeile neu würfeln. Das Auswahlfenster steht in PultSetsSeite.cs, die Messwerkzeuge in PultSetsProbe.cs
 //
 // Ein fertiges Set liegt als kleine Textdatei in daten/sets. Darin stehen nur die Namen der Bausteine aus den Paketen, keine Noten:
 //   set|Name|Symbol|#Farbe|Tempo|Stimmung|Satz

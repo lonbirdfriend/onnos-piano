@@ -1,4 +1,4 @@
-﻿// DJ-Set: das Fenster „Sets“ mit den fertigen Sets, zum Reinhören und Auflegen, dazu ein neues Set aus jedem Paket und der Würfel für eine Zeile. Was in den Sets steckt, weiß PultSets.cs
+// DJ-Set: das Fenster „Sets“ mit den fertigen Sets, zum Reinhören und Auflegen, dazu ein neues Set aus jedem Paket und der Würfel für eine Zeile. Was in den Sets steckt, weiß PultSets.cs
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -46,7 +46,7 @@ partial class Fenster {
         if (djAuflegen != null) { if (!djAuflegen(t, Spr.T(f.Name))) return; } else { if (djSichern != null) djSichern(); dj.Merke(); try { dj.Lies(t, true); } catch (Exception e) { dj.Lies(alt); Hinweis("ph-x-bold", Spr.F("Das Set ließ sich nicht öffnen. {0}", e.Message), cRot); return; } dj.Geaendert = true; DjNeu(); }
         Hinweis(f.Symbol, sagt, f.Farbe, leer ? null : "Zurück", leer ? (Action)null : () => { dj.Halt(); dj.Merke(); dj.Lies(alt); DjNeu(); }); if (!Program.Test) pult.Starte(0); }
     void PaketAuflegen(Paket p) { SetAuflegen(StudioSets.AusPaket(p, zufall), Spr.F(new[] { "{0}, frisch gemischt. Tipp auf die Kacheln.", "Ein neues Set aus {0}. Viel Spaß!" }[zufall.Next(2)], Spr.T(p.Name))); }
-    void BrettLeeren() { SetHoerAus(); DeckeZu(); DjAn(); if (dj.Bausteine.Count == 0) return; var alt = dj.Text(); dj.Halt(); if (djSichern != null) djSichern(); dj.Merke(); dj.Leere(); DjNeu(); Hinweis("ph-plus-bold", "Alles frei. Leg los!", cGelb, "Zurück", () => { dj.Merke(); dj.Lies(alt); DjNeu(); }); }
+    void BrettLeeren() { SetHoerAus(); DeckeZu(); DjAn(); if (dj.Bausteine.Count > 0) DjLeeren(); }
 
     // ---------- Eine Zeile würfeln ----------
     void ZeileWuerfeln(int reihe) {

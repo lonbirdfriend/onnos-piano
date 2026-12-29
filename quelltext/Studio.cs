@@ -82,7 +82,7 @@ partial class Studio : IDisposable {
 
     // Womit ein Baustein wirklich klingt
     public Instrument Klingt(Muster m, int spur) { if (m.Art == "loop") return LoopKlaenge.Da(m.Mit, m.Lang, bpm); var s = spur >= 0 && spur < Spuren.Count ? Spuren[spur] : null; return s == null ? m.Mit : m.Beat ? s.Set ?? m.Mit : m.Fest ? m.Mit : s.Mit ?? m.Mit; }
-    public Instrument Klingt(Baustein b) { return FeinInstrument(b, Klingt(b.M, b.Spur)); }
+    public Instrument Klingt(Baustein b) { return FeinInstrument(b, Klingt(b.M, IstTaste(b) ? -1 : b.Spur)); }
     static int Taste(int ton, Instrument i, int[] karte) { int t = ton - i.Lage; while (t < 0) t += 12; while (t > 127) t -= 12; return karte[t]; }
     readonly Dictionary<Instrument, int[]> karten = new Dictionary<Instrument, int[]>(); int[] Karte(Instrument i) { int[] x; if (!karten.TryGetValue(i, out x)) karten[i] = x = i.Karte(); return x; }
     // Alle Töne der Reihe nach, schon mit Kanal, Harmonie und Verschiebung
@@ -129,7 +129,7 @@ partial class Studio : IDisposable {
     // Eine Spur, auf der an dieser Stelle Platz ist: am liebsten eine, auf der schon dasselbe Instrument spielt, sonst eine leere
     public int Spurfuer(Muster m, double start, double lang) { var l = Enumerable.Range(0, Spuren.Count).Where(s => Frei(s, start, lang)).ToList(); foreach (var s in l) if (Bausteine.Any(b => b.Spur == s && Klingt(b).Name == m.Mit.Name)) return s; foreach (var s in l) if (Bausteine.All(b => b.Spur != s)) return s; return l.Count > 0 ? l[l.Count - 1] : -1; }
     public IEnumerable<Muster> Eigene { get { return Bausteine.Select(b => b.M).Where(m => m.Eigen && !m.IstKlang).GroupBy(m => m.Id).Select(g => g.First()); } }
-    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr); foreach (var b in Bausteine) if (b.Spur > nr) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
+    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr && !IstTaste(b)); foreach (var b in Bausteine) if (b.Spur > nr && !IstTaste(b)) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
     public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } if (P != null) P.Wirken(); } Version++; Geaendert = true; }
 
     // ---------- Rückgängig: Der ganze Song als Text, dazu die Datei, zu der er gehört ----------
