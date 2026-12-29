@@ -86,6 +86,8 @@ class Wandel {
     void Schlagnoten() {
         var l = Einsaetze; if (l.Count == 0) return; bool frei = Schlaege <= 0; var s = l.Select(x => x.Platz).ToArray(); SchlagLang = frei ? Takte(s.Last() + .25) : Schlaege;
         var laut = new double[3]; for (int i = 0; i < l.Count; i++) laut[l[i].Trommel] = Math.Max(laut[l[i].Trommel], l[i].Kraft); double ganz = laut.Max(); var da = new Dictionary<int, LNote>();
+        // Ein Sechzehntel vor der Eins: Gibt es keine Eins, war sie das, nur zu früh. Sonst ist es ein Auftakt und gehört ans Ende vom Kreis
+        if (!frei) { bool eins = s.Any(x => Math.Abs(x) < .01); for (int i = 0; i < l.Count; i++) if (Math.Abs(s[i] + .25) < .01) s[i] = eins ? SchlagLang - .25 : 0; }
         for (int i = 0; i < l.Count; i++) { if (s[i] < -.01 || s[i] > SchlagLang - .01) continue; int tr = l[i].Trommel; if (EinKlang) { double p = s[i] % 4; tr = Math.Abs(p % 1) > .01 ? 2 : (int)Math.Round(p) % 2; } double db = 20 * Math.Log10(l[i].Kraft / (EinKlang ? ganz : Math.Sqrt(laut[l[i].Trommel] * ganz))); int k = (int)Math.Round(Math.Max(48, Math.Min(118, 108 + 2.4 * db))), wo = (int)Math.Round(s[i] * 4) * 100 + trommeln[tr]; LNote n; if (da.TryGetValue(wo, out n)) n.V = Math.Max(n.V, k); else da[wo] = new LNote { T = s[i], D = .25, M = trommeln[tr], V = k }; }
         Schlag = da.Values.OrderBy(n => n.T).ThenBy(n => n.M).ToList(); }
 

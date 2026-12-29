@@ -5,7 +5,8 @@ Gleich geht’s los …	Here we go …
 Ich höre mir das an …	Let me listen …
 Ich nehme auf!	Recording!
 Fragt dein Gerät nach dem Mikrofon? Dann sag Ja.	Is your device asking for the microphone? Say yes.
-Bei 1 bist du dran.	You start after 1.
+Nach der 4 bist du dran.	You start after 4.
+Jetzt!	Now!
 Lass los, wenn du fertig bist.	Let go when you’re done.
 Tipp noch einmal, wenn du fertig bist.	Tap again when you’re done.
 Sing, klopf oder mach Quatsch im Takt.	Sing, tap or be silly in time.
