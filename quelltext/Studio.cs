@@ -20,7 +20,7 @@ class Muster {
     public Muster Kopie() { return new Muster { Id = NeueId(), Name = Name, Art = Art, Lang = Lang, Mit = Mit, Folgt = Folgt, Noten = Noten.Select(n => new LNote { T = n.T, D = n.D, M = n.M, V = n.V }).ToList() }; }
     internal System.Windows.Media.Geometry Bild; // für die Anzeige, siehe StudioBild.cs
 }
-class Baustein { public Fein Fein; internal string Kanal; /* siehe StudioFein.cs */ public Muster M; public int Spur, Stufen; public double Start, Lang; public double Ende { get { return Start + Lang; } } }
+class Baustein { public Fein Fein; internal string Kanal; /* siehe StudioFein.cs */ public Muster M; public int Spur, Stufen; public bool Einmal; /* nur im DJ-Set, siehe Pult.cs */ public double Start, Lang; public double Ende { get { return Start + Lang; } } }
 partial class StudioSpur { public double Laut = .8, Hall = .15, Echo, Schweben, Dumpf; public bool Stumm, Solo; public Instrument Mit, Set; } // Mit und Set: Instrument und Schlagzeug für die ganze Spur, null = wie im Baustein
 struct SEr { public double Echo, Rein, Rate; public bool Fahne, Schnitt; /* siehe Effekt.cs. Rein: so viele Schläge der Aufnahme sind schon vorbei, Schnitt: setzt mitten im Klang neu an, Fahne: klingt nur als Echo */ public double T, D, Zug, Fuer; public int K, Ton, V, Spur; public Fein Fein; } // Zug: über 0 heißt ein Klang am Stück, und so viel schneller läuft er höher oder tiefer gelegt. Fuer: Loop, gestreckt für dieses Tempo, -1 = wird noch gerechnet
 
@@ -97,17 +97,17 @@ partial class Studio : IDisposable {
 
     // Nach jeder Änderung: Kanäle verteilen, fehlende Klänge laden, Töne neu aufschreiben. Was gerade läuft, läuft weiter
     public void Neu() {
-        Version++; Enge = Platzmacher(); LoopsHolen(); Verteile();
+        Version++; if (schlaeft) return; Enge = Platzmacher(); LoopsHolen(); Verteile();
         Bereite(); Regle();
     }
     // Ein Loop ist ein einziger langer Ton. Finge er im falschen Tempo an, bliebe er bis zu seinem Ende daneben, deshalb wartet das Abspielen, aber höchstens drei Sekunden
     volatile bool loopsDa = true; double loopsBpm, loopsBis; void LoopsHolen() { loopsBpm = bpm; loopsDa = LoopKlaenge.Bestelle(Bausteine.Select(b => b.M).Where(m => m.Art == "loop"), bpm); }
     void LoopsAbwarten() { if (loopsBpm != bpm && HatLoops) Neu(); loopsBis = uhr.Elapsed.TotalSeconds + 3; }
     // Die Liste der Spuren gehört der Oberfläche. Der Klangfaden bekommt zusammen mit den neuen Tönen seine eigene, die sich nie mehr ändert
-    void Bereite() { int ka; var f = Toene((b, i) => kanal.TryGetValue(Schluessel(b, i), out ka) ? ka : -1); /* ein Loop kann gerade erst fertig geworden sein, dann ruft er gleich noch einmal */ var teile = Abschnitte(kanal); var sp = Spuren.ToList(); var mit = probeFolgt ? MitToene() : null; lock (schloss) { lauf.Neu(f); lauf.Spuren = sp; lauf.Teile = teile; Grenzen(); if (mit != null && probeFolgt) probe.Neu(mit); } }
+    void Bereite() { int ka; Func<Baustein, Instrument, int> wo = (b, i) => kanal.TryGetValue(Schluessel(b, i), out ka) ? ka : -1; var pf = P == null ? null : P.Fassungen(wo); if (P != null) P.NotiereText(); var f = P != null ? null : Toene(wo); /* ein Loop kann gerade erst fertig geworden sein, dann ruft er gleich noch einmal */ var teile = Abschnitte(kanal); var sp = Spuren.ToList(); var mit = probeFolgt ? MitToene() : null; lock (schloss) { if (P != null) P.Bereite(pf, teile, kanal); else { lauf.Neu(f); lauf.Spuren = sp; lauf.Teile = teile; Grenzen(); } if (mit != null && probeFolgt) probe.Neu(mit); } }
     static string Schluessel(int spur, Instrument i) { return spur + "|" + i.Name + "|" + i.Datei + "|" + i.Pegel; }
     readonly double[] rate = new double[EchoAb * 3], dauer = new double[EchoAb * 3]; void Masse(int kan, Instrument i) { rate[kan] = i.Gruppe == EigeneKlaenge.Gruppe ? KlangDatei.Rate(i.Datei) : 0; dauer[kan] = i.Sek; } // für Klänge, die mittendrin einsetzen
-    void Lade(int kan, Instrument i, Baustein b) { Hinten(() => { k.WaehleAuf(kan, i, 1); k.WaehleAuf(kan + EchoAb, i, 1); Masse(kan, i); bereit[kan] = bereit[kan + EchoAb] = true; lock (schloss) { var l = lauf.Spuren; int s = b.Spur; if (s < l.Count) { Effekte(k, kan, l[s], i, b.Fein); lauf.Vergiss(kan); } } }); } // steht die Spur dort noch nicht, stellt Regle am Ende von Neu die Regler
+    void Lade(int kan, Instrument i, Baustein b) { Hinten(() => { k.WaehleAuf(kan, i, 1); k.WaehleAuf(kan + EchoAb, i, 1); Masse(kan, i); bereit[kan] = bereit[kan + EchoAb] = true; lock (schloss) { var l = P == null ? lauf.Spuren : Spuren.ToList(); int s = b.Spur; if (s < l.Count) { Effekte(k, kan, Gewirkt(b, l[s]), i, Gewirkt(b.Fein)); Vergessen(kan); } } }); } // steht die Spur dort noch nicht, stellt Regle am Ende von Neu die Regler
     // Klänge laden kann dauern und läuft deshalb nebenher, immer eins nach dem anderen
     void Hinten(Action a) { Interlocked.Increment(ref laedt); Action b = () => { try { lock (k) a(); } catch (Exception e) { var f = Fehler; if (f != null) f(e.Message); } finally { Interlocked.Decrement(ref laedt); } }; kette = kette == null ? Task.Factory.StartNew(b) : kette.ContinueWith(t => b()); }
     // Regler einer Spur auf alle ihre Kanäle legen
@@ -129,8 +129,8 @@ partial class Studio : IDisposable {
     // Eine Spur, auf der an dieser Stelle Platz ist: am liebsten eine, auf der schon dasselbe Instrument spielt, sonst eine leere
     public int Spurfuer(Muster m, double start, double lang) { var l = Enumerable.Range(0, Spuren.Count).Where(s => Frei(s, start, lang)).ToList(); foreach (var s in l) if (Bausteine.Any(b => b.Spur == s && Klingt(b).Name == m.Mit.Name)) return s; foreach (var s in l) if (Bausteine.All(b => b.Spur != s)) return s; return l.Count > 0 ? l[l.Count - 1] : -1; }
     public IEnumerable<Muster> Eigene { get { return Bausteine.Select(b => b.M).Where(m => m.Eigen && !m.IstKlang).GroupBy(m => m.Id).Select(g => g.First()); } }
-    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr); foreach (var b in Bausteine) if (b.Spur > nr) b.Spur--; Spuren.RemoveAt(nr); } Neu(); }
-    public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); lauf.Still(x => l.Contains(x) || l.Contains(x - EchoAb)); } } Version++; Geaendert = true; }
+    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr); foreach (var b in Bausteine) if (b.Spur > nr) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
+    public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } if (P != null) P.Wirken(); } Version++; Geaendert = true; }
 
     // ---------- Rückgängig: Der ganze Song als Text, dazu die Datei, zu der er gehört ----------
     class Gemerkt { public string Text; public SongDatei Datei; } public SongDatei Datei;
@@ -153,9 +153,9 @@ partial class Studio : IDisposable {
     public void SetzeKreis(bool ja) { lock (schloss) { Kreis = ja; Grenzen(); } }
     public void Springe(double p) { lock (schloss) { Anfang = Math.Max(0, Math.Min(MaxLang, p)); if (spielt) { lauf.Still(); lauf.Stelle(Anfang); lauf.Fertig = false; if (Anfang >= lauf.Bis || dazu != null && Anfang < lauf.Von) lauf.Stelle(lauf.Von); } } }
     public void Spiele() { Los(); ProbeAus(); LoopsAbwarten(); lock (schloss) { vorlauf = 0; Grenzen(); if (Anfang >= lauf.Bis - 1e-6 || Anfang < lauf.Von) Anfang = lauf.Von; will = true; } }
-    public void Halt() { DazuSchluss(); lock (schloss) { will = spielt = false; vorlauf = 0; aufnahme = null; offen.Clear(); lauf.Still(); if (probeFolgt) MitAus(); } Version++; }
+    public void Halt() { DazuSchluss(); lock (schloss) { will = spielt = false; vorlauf = 0; aufnahme = null; offen.Clear(); lauf.Still(); if (P != null) P.Halt(); if (probeFolgt) MitAus(); } Version++; }
     void Schritt() { // im Schloss
-        double z = uhr.Elapsed.TotalSeconds, d = Math.Min(.5, z - letzteZeit) * bpm / 60; letzteZeit = z; // nach dem Ruhezustand nicht alles nachholen
+        double z = uhr.Elapsed.TotalSeconds, d = Math.Min(.5, z - letzteZeit) * bpm / 60; letzteZeit = z; if (P != null) { P.Schritt(z, d); return; } // nach dem Ruhezustand nicht alles nachholen
         bool start = false; if (will && laedt == 0 && (loopsDa || z > loopsBis)) { will = false; spielt = start = true; startZeit = z; lauf.Stelle(Anfang); d = 1e-9; if (vorlauf > 0) Klick(true); }
         if (!probeFolgt && probeWill && laedt == 0 && (!spielt || vorlauf > 0 || Math.Floor(lauf.Pos) != Math.Floor(lauf.Pos + d) || lauf.Pos % 1 < .03)) { probeWill = false; probeAn = true; probe.Stelle(probe.Von); }
         if (!probeFolgt && probeAn) { probe.Vor(d); if (probe.Fertig && !probe.Klingt) probeAn = false; }
@@ -190,7 +190,7 @@ partial class Studio : IDisposable {
     double AufPos { get { return will ? -9 : vorlauf > 0 ? -vorlauf + Math.Min(0, Seitdem) : lauf.Pos - aufStart + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
     // Vom Keyboard gemeldet, siehe Klang.Mitschnitt
     public void Hoert(int typ, int a, int b) {
-        lock (schloss) { FrageHoert(typ, a, b); if (typ == 11 && a == 64) { pedal = b >= 64; if (!pedal && aufnahme != null) { foreach (var t in gehalten) Los(t); gehalten.Clear(); } else if (!pedal) DazuPedal(); return; } if (aufnahme == null) { DazuHoert(typ, a, b); return; } double p = AufPos;
+        if (schlaeft) return; lock (schloss) { if (P != null) { P.Hoert(typ, a, b); return; } FrageHoert(typ, a, b); if (typ == 11 && a == 64) { pedal = b >= 64; if (!pedal && aufnahme != null) { foreach (var t in gehalten) Los(t); gehalten.Clear(); } else if (!pedal) DazuPedal(); return; } if (aufnahme == null) { DazuHoert(typ, a, b); return; } double p = AufPos;
             if (typ == 9) { Los(a); gehalten.Remove(a); if (p < -.3) return; double t = Math.Max(0, Math.Round(p * 4) / 4); if (t > aufnahme.Lang - .2) return; offen[a] = new LNote { T = t, Ab = p, M = a, V = b }; }
             else if (typ == 8) { if (pedal) gehalten.Add(a); else Los(a); } } }
     void Los(int taste) { LNote n; if (!offen.TryGetValue(taste, out n)) return; offen.Remove(taste); n.D = Math.Max(.25, Math.Round((AufPos - n.Ab) * 4) / 4); n.D = Math.Min(n.D, aufnahme.Lang - n.T); n.Ab = 0; n.M = Geschrieben(n.M + aufnahme.Mit.Lage, aufnahme); aufnahme.Noten.RemoveAll(x => x.M == n.M && x.T == n.T); foreach (var x in aufnahme.Noten) if (x.M == n.M && x.T < n.T && x.T + x.D > n.T) x.D = n.T - x.T; aufnahme.Noten.Add(n); }
@@ -212,7 +212,7 @@ partial class Studio : IDisposable {
         var r = new StringBuilder(); r.AppendLine("KlavierStudio|1|" + Z(bpm) + "|" + Rein(Name)); if (Herkunft != "") r.AppendLine("herkunft|" + Herkunft); r.AppendLine("harmonie|" + string.Join("", Harmonie.Take(HarmonieBis()).Select(x => x.ToString()).ToArray())); TonartSchreib(r);
         foreach (var s in Spuren) r.AppendLine("spur|" + Z(s.Laut) + "|" + (s.Stumm ? 1 : 0) + "|" + Z(s.Hall) + "|" + Z(s.Echo) + "|" + Z(s.Schweben) + "|" + Z(s.Dumpf) + "|" + (s.Mit == null ? "" : Wie(s.Mit)) + "|" + (s.Set == null ? "" : Wie(s.Set)) + (s.Solo ? "|1" : ""));
         SpurenText(r); var m = Bausteine.Select(b => b.M).Distinct().ToList(); foreach (var x in m) MusterText(r, x);
-        foreach (var b in Bausteine) { r.AppendLine("block|" + b.Spur + "|" + m.IndexOf(b.M) + "|" + Z(b.Start) + "|" + Z(b.Lang) + "|" + b.Stufen); FeinText(r, b); } return r.ToString(); }
+        foreach (var b in Bausteine) { r.AppendLine("block|" + b.Spur + "|" + m.IndexOf(b.M) + "|" + Z(b.Start) + "|" + Z(b.Lang) + "|" + b.Stufen); FeinText(r, b); } if (P != null) P.Schreibe(r); return r.ToString(); }
     static void MusterText(StringBuilder r, Muster x) { r.AppendLine("muster|" + x.Id + "|" + x.Art + "|" + (x.Folgt ? 1 : 0) + "|" + Z(x.Lang) + "|" + Wie(x.Mit) + "|" + Rein(x.Name)); foreach (var n in x.Noten) r.AppendLine("n|" + Z(n.T) + "|" + Z(n.D) + "|" + n.M + "|" + n.V); }
     bool MusterLies(string[] t, List<Muster> mu) {
         if (t[0] == "muster") { if (!new[] { "beat", "bass", "akkorde", "melodie", "eigen", "klang", "loop" }.Contains(t[2]) || t[1] == "") throw new FormatException(); mu.Add(new Muster { Id = t[1], Art = t[2], Folgt = t[3] == "1", Lang = Z(t[4], .25, MaxLang), Mit = Angeglichen(t[1], Such(t[5])), Name = t[6] }); return true; }
@@ -232,11 +232,11 @@ partial class Studio : IDisposable {
                 else if (t[0] == "block") { var x = new Baustein { Spur = (int)Z(t[1], 0, MaxSpuren - 1), M = mu[(int)Z(t[2], 0, mu.Count - 1)], Start = Z(t[3], 0, 2 * MaxLang), Lang = Z(t[4], 0, 2 * MaxLang), Stufen = (int)Z(t[5], -28, 28) }; x.Lang = Math.Min(x.Lang, MaxLang - x.Start); /* frühere Fassungen konnten etwas über das Ende hinaus legen: kürzen, was ganz dahinter liegt, fällt unten weg */ bl.Add(x); } else FeinLies(t, sp, bl); }
             bl.RemoveAll(x => x.Lang < .01); /* frühere Fassungen konnten Bausteine beliebig klein teilen, solche Songs gehen auf */ if (sp.Count < MinSpuren || bl.Any(x => x.Spur >= sp.Count) || bl.Count > MaxSpuren * MaxLang * 4) throw new FormatException();
             // Ein paar Zeilen reichen für Milliarden Töne: viele Töne in einem winzigen Baustein, der sich über den ganzen Song wiederholt
-            if (bl.Sum(x => Math.Ceiling(x.Lang / x.M.Lang) * x.M.Noten.Count * (x.Fein != null && x.Fein.Tempo > 1.5 ? 2 : 1)) > (fremd ? HoechstToene : 10 * HoechstToene)) throw new Exception(Spr.T("Er hat zu viele Töne."));
+            if (bl.Sum(x => Math.Ceiling(x.Lang / x.M.Lang) * x.M.Noten.Count * (x.Fein != null && x.Fein.Tempo > 1.5 ? 2 : 1)) > (fremd ? HoechstToene : 10 * HoechstToene)) throw new Exception(Spr.T("Er hat zu viele Töne.")); if (P != null) { Pult.Ordne(bl, z); P.Lies(z); }
         } catch (Exception e) { if (e is FormatException || e is IndexOutOfRangeException || e is ArgumentOutOfRangeException || e is OverflowException) throw new Exception(Spr.T("Die Datei ist beschädigt.")); throw; }
         lock (schloss) { lauf.Still(); Spuren.Clear(); Spuren.AddRange(sp); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; Herkunft = her; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; } Neu();
     }
-    public void Leere() { Halt(); lock (schloss) { Bausteine.Clear(); Spuren.Clear(); for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); Name = Herkunft = ""; tonart = 0; BereichVon = BereichBis = -1; Anfang = 0; } SetzeStimmung(0); Neu(); }
+    public void Leere() { Halt(); lock (schloss) { Bausteine.Clear(); Spuren.Clear(); for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); Name = Herkunft = ""; if (P != null) P.Geleert(); tonart = 0; BereichVon = BereichBis = -1; Anfang = 0; } SetzeStimmung(0); Neu(); }
 
     // ---------- Als Musikdatei: ein eigener Klangmotor rechnet das ganze Lied, so schnell er kann ----------
     public byte[] AlsWav(Action<double> stand = null) {
@@ -263,7 +263,9 @@ partial class Studio : IDisposable {
                 Fein.Filter(k); foreach (var x in teile.GroupBy(x => x.K).Select(x => x.First())) { k.WaehleAuf(x.K, x.Mit, 1); k.WaehleAuf(x.K + EchoAb, x.Mit, 1); Effekte(k, x.K, spuren[x.Spur], x.Mit, x.Fein); } k.Laut(.5); try { var a = new Ablauf(k) { F = f, Spuren = spuren, Teile = teile, Bis = bis, Tempo = () => bpm }; a.Stelle(0); int still = 0, danach = 0; float[] l = new float[happen], r = new float[happen];
                 while (danach < 80 && still < 5) { for (int i = 0; i < happen; i += fein) { a.Vor(fein / (double)rate * bpm / 60); Fs.fluid_synth_write_float(k.Synth, fein, l, i, 1, r, i, 1); } var s = new float[happen * 2]; double laut = 0; for (int i = 0; i < happen; i++) { s[2 * i] = l[i]; s[2 * i + 1] = r[i]; laut = Math.Max(laut, Math.Max(Math.Abs(l[i]), Math.Abs(r[i]))); } spitze = Math.Max(spitze, laut); stuecke.Add(s); if (a.Fertig) { danach++; still = laut < .004 && !a.Klingt ? still + 1 : 0; } if (stand != null && stuecke.Count % 10 == 0) stand(Math.Min(1, a.Pos / bis)); }
                 } finally { Fs.delete_fluid_synth(k.Synth); } }
-            var o = new MemoryStream(); double g = 1; Begrenzer.Rechne(stuecke, spitze); using (var w = new BinaryWriter(o)) { Wav.Kopf(w, rate, 2, stuecke.Count * happen); var puffer = new byte[happen * 4]; for (int n = 0; n < stuecke.Count; n++) { var s = stuecke[n]; int rest = Math.Max(0, n - (stuecke.Count - 5)); for (int i = 0; i < s.Length; i++) { int v = (int)(s[i] * g * 32767 * (1 - (n >= stuecke.Count - 5 ? (rest + i / (double)s.Length) / 5 : 0))); puffer[2 * i] = (byte)v; puffer[2 * i + 1] = (byte)(v >> 8); } w.Write(puffer); stuecke[n] = null; } w.Flush(); return o.ToArray(); } }
+            return AlsWav(stuecke, spitze); }
+        internal static byte[] AlsWav(List<float[]> stuecke, double spitze) {
+            const int rate = 48000, happen = 4800; var o = new MemoryStream(); double g = 1; Begrenzer.Rechne(stuecke, spitze); using (var w = new BinaryWriter(o)) { Wav.Kopf(w, rate, 2, stuecke.Count * happen); var puffer = new byte[happen * 4]; for (int n = 0; n < stuecke.Count; n++) { var s = stuecke[n]; int rest = Math.Max(0, n - (stuecke.Count - 5)); for (int i = 0; i < s.Length; i++) { int v = (int)(s[i] * g * 32767 * (1 - (n >= stuecke.Count - 5 ? (rest + i / (double)s.Length) / 5 : 0))); puffer[2 * i] = (byte)v; puffer[2 * i + 1] = (byte)(v >> 8); } w.Write(puffer); stuecke[n] = null; } w.Flush(); return o.ToArray(); } }
     }
     public void Dispose() { ende = true; if (faden != null) faden.Join(200); }
 }

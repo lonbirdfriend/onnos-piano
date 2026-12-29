@@ -14,7 +14,7 @@ using System.Windows.Shapes;
 namespace Klavier {
 partial class Fenster {
     public static string MeldeSeite = "", MeldeTest; static string MeldeOrdner { get { return MeldeTest ?? (Program.Test ? System.IO.Path.GetTempPath() : System.IO.Path.GetDirectoryName(Erststart.Stand)); } } // MeldeTest: der Selbsttest nimmt einen eigenen Ordner
-    string MeldeWo { get { return tab == "Studio" ? "studio" : tab == "Looper" ? "looper" : tab == "Instrumente" ? "instrumente" : tab == "Songs" ? "lieder" : "lernen"; } }
+    string MeldeWo { get { return tab == "Studio" || tab == "DJ-Set" ? "studio" : tab == "Looper" ? "looper" : tab == "Instrumente" ? "instrumente" : tab == "Songs" ? "lieder" : "lernen"; } }
 
     // Dieselbe Liste wie in Melden.cs, in der Sprache des Programms
     static string MeldeTeile(Meldung m) { return string.Join(", ", Melden.Mitgeschickt(m).Select(x => { foreach (var v in new[] { "Fassung ", "Fenster " }) if (x.StartsWith(v)) return Spr.F(v + "{0}", x.Substring(v.Length)); return x.StartsWith("Seite ") ? Spr.F("Seite „{0}“", Spr.T(x.Substring(7).TrimEnd('“'))) : x.StartsWith("Windows") ? x : Spr.T(x); }).ToArray()); }

@@ -125,7 +125,7 @@ partial class Fenster {
     void Spruch_(string gruppe, string knopf, Action tu, Action danach, bool vonSelbst) { if (!Spruch.Alle.ContainsKey(gruppe)) return; var o = stube ?? onno; if (!o.Frei(() => Spruch_(gruppe, knopf, tu, danach, vonSelbst), vonSelbst)) return; var s = Spruch.Naechster(gruppe); onnoLetzt = Jetzt; KleideAn(o.V); o.Nebenbei = Beilaeufig(gruppe); o.Sag(Fuelle(s.Text), s.Klein, s.Haltung, danach, 0, knopf, tu); }
 
     // Leertaste und Enter blättern weiter, solange Onno redet. Wo die Leertaste schon etwas tut, bleibt ihm nur Enter
-    bool LeertasteBelegt { get { return lied != null || tab == "Studio" || tab == "Looper" || loop.NimmtAuf || loop.Spielt || loop.Wartet; } }
+    bool LeertasteBelegt { get { return lied != null || tab == "Studio" || tab == "DJ-Set" || tab == "Looper" || loop.NimmtAuf || loop.Spielt || loop.Wartet; } }
     bool RedeTaste(KeyEventArgs e) {
         if (e.Key != Key.Space && e.Key != Key.Enter || Keyboard.Modifiers != ModifierKeys.None || automat != null || Keyboard.FocusedElement is TextBox) return false; var o = stube ?? onno; if (o == null || !o.Spricht) return false;
         if (stube == null && (decke.Visibility == Visibility.Visible || e.Key == Key.Space && LeertasteBelegt)) return false; e.Handled = true; if (!e.IsRepeat) o.Klick(); return true; }

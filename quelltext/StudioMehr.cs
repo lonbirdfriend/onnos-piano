@@ -13,7 +13,7 @@ partial class Studio {
     public void Einstellen(int kan, StudioSpur s, Instrument i) { Effekte(k, kan, s, i); }
     // ---------- Solo ----------
     public static bool Schweigt(List<StudioSpur> l, int n) { if (n < 0 || n >= l.Count) return false; if (l[n].Stumm) return true; if (l[n].Solo) return false; for (int i = 0; i < l.Count; i++) if (l[i].Solo) return true; return false; }
-    public void SetzeSolo(int nr, bool ja) { lock (schloss) { Spuren[nr].Solo = ja; if (ja) Spuren[nr].Stumm = false; var l = new HashSet<int>(kanal.Where(x => { int s = int.Parse(x.Key.Substring(0, x.Key.IndexOf('|'))); return Schweigt(Spuren, s); }).Select(x => x.Value)); lauf.Still(x => l.Contains(x) || l.Contains(x - EchoAb)); } Version++; Geaendert = true; }
+    public void SetzeSolo(int nr, bool ja) { lock (schloss) { Spuren[nr].Solo = ja; if (ja) Spuren[nr].Stumm = false; var l = new HashSet<int>(kanal.Where(x => { if (x.Key[0] == 't') return false; int s = int.Parse(x.Key.Substring(0, x.Key.IndexOf('|'))); return Schweigt(Spuren, s); }).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); if (P != null) P.Wirken(); } Version++; Geaendert = true; }
     // ---------- Lichter: Jeder Ton lässt seine Spur aufleuchten, danach klingt das Licht ab ----------
     readonly float[] licht = new float[MaxSpuren]; readonly double[] lichtZeit = new double[MaxSpuren]; void Leuchte(int spur, int v) { if (spur < 0 || spur >= MaxSpuren) return; licht[spur] = Math.Max((float)Licht(spur), v / 127f); lichtZeit[spur] = uhr.Elapsed.TotalSeconds; }
     public double Licht(int spur) { if (spur < 0 || spur >= MaxSpuren || !spielt) return 0; return licht[spur] * Math.Exp(-(uhr.Elapsed.TotalSeconds - lichtZeit[spur]) * 5); }

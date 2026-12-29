@@ -83,7 +83,7 @@ partial class Ablauf {
 
 partial class Studio {
     // ---------- Kanäle ----------
-    static string Schluessel(Baustein b, Instrument i) { var s = Schluessel(b.Spur, i); return b.Fein == null || !b.Fein.Eigen ? s : s + "|#" + b.Fein.Siegel; }
+    static string Schluessel(Baustein b, Instrument i) { var s = Schluessel(b.Spur, i); if (IstTaste(b)) s = "t" + s; return b.Fein == null || !b.Fein.Eigen ? s : s + "|#" + b.Fein.Siegel; }
     static string Grund(string s) { int p = s.IndexOf("|#"); return p < 0 ? s : s.Substring(0, p); }
     internal static void Stelle(Klang k, int kan, StudioSpur s, Teil t) { Effekte(k, kan, s, t.Mit, t.Fein); }
     public int KanaeleBelegt { get { return kanal.Values.Distinct().Count(); } } public int KanaeleGeteilt { get { return kanal.Count - KanaeleBelegt; } }
@@ -91,22 +91,22 @@ partial class Studio {
         var brauche = new Dictionary<string, Baustein>(); foreach (var b in Bausteine) { var i = Klingt(b); if (i.Datei != null) { var s = Schluessel(b, i); if (!brauche.ContainsKey(s)) brauche[s] = b; } }
         // Nur an einem Regler gedreht: Der Baustein behält seinen Kanal, dann ist die Änderung sofort zu hören
         foreach (var x in brauche) { var b = x.Value; int c; if (b.Kanal != null && b.Kanal != x.Key && !kanal.ContainsKey(x.Key) && !brauche.ContainsKey(b.Kanal) && Grund(b.Kanal) == Grund(x.Key) && kanal.TryGetValue(b.Kanal, out c) && kanal.Values.Count(y => y == c) == 1) { kanal.Remove(b.Kanal); kanal[x.Key] = c; } }
-        foreach (var x in brauche) x.Value.Kanal = x.Key; Action<string> los = x => { int alt = kanal[x]; kanal.Remove(x); if (kanal.ContainsValue(alt)) return; lock (schloss) lauf.Still(y => y == alt || y == alt + EchoAb); bereit[alt] = bereit[alt + EchoAb] = false; };
+        foreach (var x in brauche) x.Value.Kanal = x.Key; Action<string> los = x => { int alt = kanal[x]; kanal.Remove(x); if (kanal.ContainsValue(alt)) return; lock (schloss) Stille(y => y == alt || y == alt + EchoAb); bereit[alt] = bereit[alt + EchoAb] = false; };
         bool eng = kanal.Values.Distinct().Count() < kanal.Count; if (eng || brauche.Keys.Any(x => !kanal.ContainsKey(x)) && kanal.Count + brauche.Keys.Count(x => !kanal.ContainsKey(x)) > Kanaele * 2 / 3) foreach (var x in kanal.Keys.Where(x => !brauche.ContainsKey(x)).ToList()) los(x);
         if (eng) { int platz = Kanaele - kanal.Values.Distinct().Count(); foreach (var x in kanal.Where(x => x.Key.Contains("|#") && kanal.Any(y => y.Value == x.Value && y.Key != x.Key)).Select(x => x.Key).Take(platz).ToList()) kanal.Remove(x); }
         foreach (var x in brauche.Where(x => !kanal.ContainsKey(x.Key)).OrderBy(x => x.Key.Contains("|#") ? 1 : 0).ToList()) {
-            var i = Klingt(x.Value); int frei = Frei(kanal); if (frei < 0) { var g = Grund(x.Key); var gleich = kanal.Keys.FirstOrDefault(y => Grund(y) == g); if (gleich != null) { kanal[x.Key] = kanal[gleich]; continue; } // teilen
-                foreach (var y in kanal.Keys.Where(y => y.Contains("|#")).ToList()) { var gy = Grund(y); int c = kanal[y]; var andere = kanal.Keys.FirstOrDefault(z => z != y && Grund(z) == gy && kanal[z] != c); if (andere == null) continue; int neu = kanal[andere]; los(y); kanal[y] = neu; frei = Frei(kanal); if (frei >= 0) break; } } // ein Instrument geht vor, Feinheiten rücken zusammen
+            var i = Klingt(x.Value); int frei = Frei(kanal, P == null ? Kanaele : Kanaele - Pult.Gaeste); if (frei < 0) { var g = Grund(x.Key); var gleich = kanal.Keys.FirstOrDefault(y => Grund(y) == g); if (gleich != null) { kanal[x.Key] = kanal[gleich]; continue; } // teilen
+                foreach (var y in kanal.Keys.Where(y => y.Contains("|#")).ToList()) { var gy = Grund(y); int c = kanal[y]; var andere = kanal.Keys.FirstOrDefault(z => z != y && Grund(z) == gy && kanal[z] != c); if (andere == null) continue; int neu = kanal[andere]; los(y); kanal[y] = neu; frei = Frei(kanal, P == null ? Kanaele : Kanaele - Pult.Gaeste); if (frei >= 0) break; } } // ein Instrument geht vor, Feinheiten rücken zusammen
             if (frei < 0) { kanal[x.Key] = ErsterKanal; continue; } kanal[x.Key] = frei; Lade(frei, i, x.Value); } }
-    static int Frei(Dictionary<string, int> k) { for (int i = ErsterKanal; i < ErsterKanal + Kanaele; i++) if (!k.ContainsValue(i)) return i; return -1; }
+    static int Frei(Dictionary<string, int> k, int zahl = Kanaele) { for (int i = ErsterKanal; i < ErsterKanal + zahl; i++) if (!k.ContainsValue(i)) return i; return -1; }
     // Dieselbe Aufteilung für die Musikdatei, dort immer frisch
     static Dictionary<string, int> VerteileFest(Studio s) { var r = new Dictionary<string, int>(); foreach (var x in s.Bausteine.Where(b => s.Klingt(b).Datei != null).Select(b => Schluessel(b, s.Klingt(b))).Distinct().OrderBy(x => x.Contains("|#") ? 1 : 0)) { int f = Frei(r); if (f < 0) { var g = Grund(x); var gleich = r.Keys.FirstOrDefault(y => Grund(y) == g); f = gleich == null ? ErsterKanal + Kanaele - 1 : r[gleich]; } r[x] = f; } return r; }
     Teil[] Abschnitte(Dictionary<string, int> k) {
         var l = new List<Teil>(); foreach (var b in Bausteine) { var i = Klingt(b); int c; if (i.Datei == null || !k.TryGetValue(Schluessel(b, i), out c)) continue; var t = new Teil { Von = b.Start, Bis = b.Ende, K = c, Spur = b.Spur, Fein = b.Fein, Mit = i, Geteilt = k.Values.Count(x => x == c) > 1 }; if (b.Fein != null && b.Fein.Ab > 0 && Fein.Aufnahme(b.M)) { int ton = b.M.Noten.Count > 0 ? b.M.Noten[0].M : 60; t.Proben = (int)(b.Fein.Ab % b.M.Lang * 60 / bpm * KlangDatei.Rate(i.Datei) * Math.Pow(2, (Stufe(ton, b.Stufen) - ton) / 12.0)); } l.Add(t); t.B = b; t.BVon = b.Start; t.BBis = b.Ende;
             if (b.Fein != null && b.Fein.Effekte != null && Fein.Aufnahme(b.M)) foreach (var x in FeinToene(b, i, c)) if (!x.Fahne) l.Add(new Teil { Von = x.T, Bis = b.Ende, BVon = b.Start, BBis = b.Ende, B = b, K = c, Spur = b.Spur, Fein = b.Fein, Mit = i, Geteilt = t.Geteilt, Schnitt = x.Schnitt, Proben = t.Proben + (int)(x.Rein * 60 / bpm * KlangDatei.Rate(i.Datei) * x.Zug) }); } return l.OrderBy(t => t.Von).ToArray(); }
     // Regler einer Spur und Feinheiten auf alle Kanäle legen
-    void RegleAlle() { lock (schloss) { foreach (var g in Bausteine.Select(b => new { b, i = Klingt(b) }).Where(x => x.i.Datei != null).GroupBy(x => Schluessel(x.b, x.i))) { int c; if (!kanal.TryGetValue(g.Key, out c)) continue; lauf.Vergiss(c); var x = g.First(); if (bereit[c] && x.b.Spur < Spuren.Count) Effekte(k, c, Spuren[x.b.Spur], x.i, x.b.Fein); } } }
-    void TempoFolgt() { if (Bausteine.Any(b => b.Fein != null && (b.Fein.Ab > 0 || b.Fein.Effekte != null) && b.M.IstKlang)) lauf.Teile = Abschnitte(kanal); }
+    void RegleAlle() { lock (schloss) { foreach (var g in Bausteine.Select(b => new { b, i = Klingt(b) }).Where(x => x.i.Datei != null).GroupBy(x => Schluessel(x.b, x.i))) { int c; if (!kanal.TryGetValue(g.Key, out c)) continue; Vergessen(c); var x = g.First(); if (bereit[c] && x.b.Spur < Spuren.Count) Effekte(k, c, Gewirkt(x.b, Spuren[x.b.Spur]), x.i, Gewirkt(x.b.Fein)); } } }
+    void TempoFolgt() { if (Bausteine.Any(b => b.Fein != null && (b.Fein.Ab > 0 || b.Fein.Effekte != null) && b.M.IstKlang)) { var t = Abschnitte(kanal); if (P == null) lauf.Teile = t; else P.Teilen(t); } }
 
     // ---------- Töne ----------
     Instrument FeinInstrument(Baustein b, Instrument i) { var f = b.Fein; if (f == null) return i; if (f.Mit != null && !b.M.IstKlang) i = f.Mit; return f.Rueck && Fein.Aufnahme(b.M) ? KlangDatei.Rueckwaerts(i) : i; }
@@ -123,7 +123,7 @@ partial class Studio {
     void ProbeSchlicht() { lock (schloss) probe.Frisch(Probekanal); Effekte(k, Probekanal, new StudioSpur { Laut = .8, Hall = 0 }, probeMit ?? new Instrument()); }
 
     // ---------- Umbauen ----------
-    public Baustein Zweiter(Baustein b) { return new Baustein { M = b.M, Spur = b.Spur, Start = b.Start, Lang = b.Lang, Stufen = b.Stufen, Fein = b.Fein }; }
+    public Baustein Zweiter(Baustein b) { return new Baustein { Einmal = b.Einmal, M = b.M, Spur = b.Spur, Start = b.Start, Lang = b.Lang, Stufen = b.Stufen, Fein = b.Fein }; }
     // Teilt an einer Stelle. Der hintere Teil spielt da weiter, wo der vordere aufhört
     public Baustein Teile(Baustein b, double t, bool immer = false) {
         if (!immer && !Teilbar(b, t)) return null; var n = Zweiter(b); double ende = b.Ende, tempo = b.Fein == null ? 1 : b.Fein.Tempo; bool am = Fein.Aufnahme(b.M); if (am) tempo = 1; double ab = ((t - b.Start) * tempo + (b.Fein == null ? 0 : b.Fein.Ab)) % b.M.Lang; if (ab < 1e-6 || b.M.Lang - ab < 1e-6) ab = 0;

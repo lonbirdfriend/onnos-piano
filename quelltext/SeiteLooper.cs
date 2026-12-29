@@ -26,7 +26,7 @@ partial class Fenster {
         else if (!loop.Aufnehmen(aktuell)) Hinweis("ph-repeat-bold", "Alle sechs Spuren sind voll. Lösch eine, dann geht es weiter.", F.C("#FFC857"));
         else { var s = loop.Neu; Task.Factory.StartNew(() => { lock (klang) loop.Bereit(s); }); if (tab == "Looper") HinweisWeg(); else Hinweis("ph-record-fill", loop.Wartet ? "Spiel los! Die Aufnahme beginnt mit deinem ersten Ton." : Spr.F("Spur {0} nimmt auf.", loop.Spuren.Count), F.C("#FF5D6C")); } LoopBild();
     }
-    void StoppKnopf() { if (loop.NimmtAuf) LoopKnopf(); else if (lied != null) { VorspielAus(); VonVorn(); } else if (tab == "Studio") StudioSpiel(); else if (tab != "Instrumente" && tab != "Looper") return; else if (loop.Spielt || loop.Beat != null) { loop.Halt(); LoopBild(); } else LoopAbspielen(); }
+    void StoppKnopf() { if (loop.NimmtAuf) LoopKnopf(); else if (lied != null) { VorspielAus(); VonVorn(); } else if (tab == "Studio") StudioSpiel(); else if (tab == "DJ-Set") DjSpiel(); else if (tab != "Instrumente" && tab != "Looper") return; else if (loop.Spielt || loop.Beat != null) { loop.Halt(); LoopBild(); } else LoopAbspielen(); }
     void LoopAbspielen() { if (lied != null) return; loop.Spiele(); LoopBild(); }
     void SpielKnopf() { if (loop.NimmtAuf) loop.Fertig(); if (loop.Spielt) loop.Halt(); else loop.Spiele(); LoopBild(); }
     void LoopZurueck() { if (loop.NimmtAuf) { loop.Zurueck(); Hinweis("ph-arrow-counter-clockwise-bold", "Aufnahme verworfen.", F.C("#FFC857")); LoopBild(); } else if (!loop.Leer) SpurWeg(loop.Spuren.Last()); }
