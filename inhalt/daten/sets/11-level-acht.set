@@ -1,0 +1,8 @@
+set|Level acht|gamepad|#A8DB3A|150|Heimweh|Springen, sammeln, weiterhüpfen.
+szene|Intro|4|-|pixel:Laufband leise|pixel:Kästchen klopfen|-|pixel:Krümel leise|-|-
+szene|Strophe|8|-|pixel:Laufband|pixel:Tickende Kiste|pixel:Dreieck hüpft|pixel:Kurzer Dienstweg|pixel:Kleiner Held Frage+Kleiner Held Antwort|-
+szene|Refrain|8|-|pixel:Laufband voll|pixel:Kieselweg|pixel:Dreieck Refrain|pixel:Krümel Refrain|pixel:Kleiner Held Refrain|glitzerpop:Zerhacktes Ju-hi
+szene|Pause|4|-|pixel:Treppe hoch|-|-|pixel:Schwebende Insel|pixel:Echo im Brunnen|pixel:Rauschen lernt Treppe
+szene|Drop|8|-|pixel:Laufband Refrain|pixel:Hände im Takt|pixel:Dreieck rennt|pixel:Refrain auf Anschlag|pixel:Großer Endkampf|synthwave:Roboter summt
+szene|Schluss|4|-|pixel:Fledermaus leise|pixel:Blech am Morgen|pixel:Taucherglocke|pixel:Speicherpunkt|pixel:Wolkenlied|-
+tasten|pixel:Sprungfeder|pixel:Taler in der Ritze|pixel:Kasse voll|pixel:Stufe geschafft|pixel:Kiste in die Luft|pixel:Aua, Kaktus|pixel:Automat sagt Ja|fundstuecke:Stimme: Level up

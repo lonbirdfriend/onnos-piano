@@ -2,7 +2,7 @@
 //
 // Wem gehört was?
 // - Jedem Spielstand für sich: alles in stand.txt (Lieder, Lektionen, Serie, Übezeit, Kluntjes, Laden, Zimmer, Kleidung, Geheimnisse, gezeigte Hinweise und Rundgänge,
-//   ansicht:*, passt:*, einst:* wie Lautstärke, Instrument und Notennamen), dazu die Ordner „Eigene Loops“, „Eigene Studio-Songs“ und „Eigene Klänge“, denn Songs spielen diese Aufnahmen.
+//   ansicht:*, passt:*, einst:* wie Lautstärke, Instrument und Notennamen), dazu die Ordner „Eigene Loops“, „Eigene Studio-Songs“, „Eigene Sets“ und „Eigene Klänge“, denn Songs spielen diese Aufnahmen.
 // - Dem Computer, also allen gemeinsam:
 //     suche:aus, gesucht                 Suche nach neuen Fassungen: Es gibt nur ein Programm, gefragt wird höchstens einmal am Tag
 //     grafik, grafiktag, spartitel       was der Rechner schafft, nicht wer davor sitzt
@@ -32,7 +32,7 @@ class Spielstand {
 
 class Profilordner {
     public const int Hoechstens = 6, Namenslaenge = 16; const string Zettel = "profil.txt", Zeiger = "aktiv.txt", Sammel = "Spielstände", Gemeinsam = "gemeinsam.txt";
-    public static readonly string[] Eigenes = { "Eigene Loops", "Eigene Studio-Songs", "Eigene Klänge" }; static readonly string[] fassungen = { "", ".neu", ".bak" }, teile = { "", ".bak", ".tag", ".neu", ".defekt" };
+    public static readonly string[] Eigenes = { "Eigene Loops", "Eigene Studio-Songs", "Eigene Sets", "Eigene Klänge" }; static readonly string[] fassungen = { "", ".neu", ".bak" }, teile = { "", ".bak", ".tag", ".neu", ".defekt" };
     readonly string wurzel, programm; public Profilordner(string wurzel, string programm) { this.wurzel = wurzel; this.programm = programm; } // wurzel null: Selbsttest ohne eigenen Ordner, es gibt genau einen und nichts wird geschrieben
 
     // ---------- Lesen ----------

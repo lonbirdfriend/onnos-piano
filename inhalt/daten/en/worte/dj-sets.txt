@@ -1,0 +1,83 @@
+# DJ-Set: die fertigen Sets und das Fenster „Sets“
+Welches Set soll es sein?	Which set would you like?
+Kreis: reinhören. Karte: auflegen.	Circle: listen. Card: put it on.
+Kreis: reinhören. Karte: auflegen. Was gerade auf dem Brett liegt, wird vorher gesichert.	Circle: listen. Card: put it on. Whatever is on the board gets saved first.
+Deine Sets	Your sets
+Fertige Sets	Ready-made sets
+Aus einem Paket	From a pack
+Ein Tipp, und ein neues Set liegt auf. Jedes Mal ein anderes.	One tap and a new set is on the board. A different one every time.
+Ganz von vorn	From scratch
+Leeres Brett	Empty board
+Aufs Brett legen	Put it on the board
+Reinhören	Have a listen
+{0} liegt auf. Tipp auf die Kacheln.	{0} is on. Tap the tiles.
+{0}, frisch gemischt. Tipp auf die Kacheln.	{0}, freshly mixed. Tap the tiles.
+Ein neues Set aus {0}. Viel Spaß!	A new set from {0}. Have fun!
+Alles frei. Leg los!	All clear. Off you go!
+Hier liegt nur Eigenes, das bleibt.	Only your own things here, they stay.
+Neu gemischt.	Shuffled.
+Und jetzt so.	Now like this.
+Mal was anderes.	Something different.
+Das Set ließ sich nicht öffnen. {0}	The set could not be opened. {0}
+# Szenen
+Intro	Intro
+Strophe	Verse
+Drop	Drop
+Schluss	Finish
+# Namen und Sätze
+Dachparty	Roof party
+Klavier, Klatschen, Sonne. Tipp einfach los.	Piano, claps, sunshine. Just start tapping.
+Nachtschicht	Night shift
+Vier Schläge und kaum Licht. Der Boden macht mit.	Four beats and hardly any light. The floor joins in.
+Regen und Kakao	Rain and cocoa
+Für Sofas und langsame Sonntage.	For sofas and slow Sundays.
+Regenrennen	Rain race
+Schnelle Füße, langsame Wolken.	Fast feet, slow clouds.
+Neonküste	Neon coast
+Fenster runter, Meer rechts, alle Ampeln grün.	Windows down, sea on the right, every light green.
+Limo im Schatten	Lemonade in the shade
+Hüfte locker, Füße im Sand, Eiswürfel im Glas.	Loose hips, feet in the sand, ice in the glass.
+Die Halle hüpft	The hall is hopping
+Alle Hände hoch, und dann bitte Hey.	Hands up everyone, and then a hey, please.
+Kapuze auf	Hood up
+Der Kopf nickt, der Rest bleibt cool.	Your head nods, the rest stays cool.
+Schwere Schuhe	Heavy shoes
+Ganz viel Platz, und dann kommt der Bass.	Lots of space, and then comes the bass.
+Deck drei tanzt	Deck three dances
+Akkordeon trifft Lautsprecher. Festhalten.	Accordion meets speakers. Hold tight.
+Level acht	Level eight
+Springen, sammeln, weiterhüpfen.	Jump, collect, keep hopping.
+Barfuß bis zehn	Barefoot till ten
+Warmer Abend, viele Trommeln, keiner will heim.	Warm night, lots of drums, nobody goes home.
+# Kacheln aus Frage und Antwort
+Nachtbus	Night bus
+Blinklicht	Blinker
+Notausgang	Fire exit
+Limonade	Lemonade
+Nachbarskatze	Next door’s cat
+Regentram	Rainy tram
+Glühwürmchen	Fireflies
+Papierflieger	Paper plane
+Eisblume	Ice flower
+Straßenkatze	Alley cat
+Schneefuchs	Arctic fox
+Papierboot	Paper boat
+Bäckerduft	Bakery smell
+Fernlicht	Full beam
+Münztelefon	Payphone
+Leuchtschrift	Neon sign
+Dachrinne	Gutter
+Hut ab	Hats off
+Leuchtfeuer	Beacon
+Weit draußen	Far out
+Kaugummi	Bubblegum
+Pausengong	Playtime bell
+Letzter Bus	Last bus
+Nachbar klopft	Neighbour at the door
+Hymne	Anthem
+Nur zwei Töne	Just two notes
+Kleiner Held	Little hero
+Kellerlicht	Cellar light
+Wimpernschlag	Blink
+Dämpfer auf	Muted
+Wolke sieben	Cloud nine

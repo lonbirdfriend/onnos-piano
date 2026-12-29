@@ -165,3 +165,13 @@ Wir sind noch da	We’re still here
 An der Tür war zu viel los. Jetzt ist sie zu.	Too much going on at the door. It’s shut now.
 Eine Stunde lang war es still. Der Raum ist zu.	It was quiet for an hour. The room is closed.
 An dieser Tür antwortet noch jemand anders. Lass dir neue Wörter geben.	Someone else is answering at this door too. Ask for new words.
+Reinhören geht im Raum nicht, da läuft schon eure Musik.	You can’t listen in while you’re in a room. Your own music is playing.
+{0} sucht hier das Set aus.	{0} picks the set in here.
+Ja, für alle	Yes, for everyone
+Lieber nicht	Better not
+Ein anderes Set für alle?	A different set for everyone?
+Dann liegt bei allen etwas anderes auf dem Brett, auch auf den Spuren der anderen.	Everyone’s board will change, including the other players’ tracks.
+Das Brett ist leer, bei allen.	The board is empty, for everyone.
+Das neue Set liegt bei allen auf.	The new set is on everyone’s board.
+Dein Mitschnitt wartet auf dich, bis du den Raum verlässt.	Your recording will wait for you until you leave the room.
+Dein Mitschnitt aus dem Raum ist noch da.	Your recording from the room is still here.

@@ -147,7 +147,7 @@
    {
     "h": "Account and progress",
     "p": [
-     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, including the name you typed under “Who’s playing?”, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
+     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, including the name you typed under “Who’s playing?”, so it follows you from one device to another. That includes your studio songs and your DJ sets, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
      "If you sign in by email, we send you emails with codes and links, and only when someone types your address into the sign-in page. Never advertising. Our provider stores a password only as a check value that cannot be turned back into the password. So we can’t look it up for you, but you can always set a new one.",
      "Database, sign-in and the sending of emails are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
      "If you are under 16, please ask your parents first."
@@ -337,6 +337,14 @@
    {
     "f": "Does it run on a Mac, a tablet or a phone?",
     "a": "In the browser, yes, best on a computer or a tablet held sideways. On a computer, Chrome, Edge and Firefox can talk to a keyboard on a cable. On iPhone and iPad, a browser can’t reach keyboards, so there you play on the screen. If you’d rather install something, have a look here: [Download](laden.html)."
+   },
+   {
+    "f": "What is the DJ set?",
+    "a": "A board full of tiles. Each one is a short piece of music. Tap it and it plays along in time until you tap it off again. Ready-made sets are waiting for you. Your own notes and recordings fit in too. And if you like, you can take it all home as a song."
+   },
+   {
+    "f": "How safe are the rooms for children?",
+    "a": "There is no chat, no field for names and no list of open rooms. Everyone is an animal, and all you can send are fixed signs such as waving or clapping. To get in you need the link or the four picture words, and then the host has to let you in. The host can also show anyone the door. Sound recordings, files and text you typed stay on your device. What the program cannot know is whether the crab really is your friend. So only give the link to people you know."
    },
    {
     "f": "Does it replace piano lessons?",

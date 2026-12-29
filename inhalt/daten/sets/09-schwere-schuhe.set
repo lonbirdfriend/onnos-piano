@@ -1,0 +1,8 @@
+set|Schwere Schuhe|ph-fire-fill|#3DA5D9|140|Geheimnisvoll|Ganz viel Platz, und dann kommt der Bass.
+szene|Intro|4|-|trap:Parkdeck leise|trap:Glasmurmeln|-|trap:Mondlicht Fläche|-|-
+szene|Strophe|8|-|trap:Parkdeck|trap:Zappelhut|trap:Wummer treibend|trap:Zupfnacht|trap:Eisblume Frage+Eisblume Antwort|-
+szene|Refrain|8|-|trap:Parkdeck voll|trap:Schatten klatscht|trap:Wummer Refrain|trap:Mondlicht Refrain|trap:Eisblume Refrain|trap:Flackerstimme
+szene|Pause|4|-|trap:Aufzug nach oben|-|-|trap:Kalte Finger|dubstep:Spieluhr ohne Kind|trap:Hi-Hat-Spirale
+szene|Drop|8|-|dubstep:Schleppkahn Refrain|trap:Kühlschrank|dubstep:Unterdeck Refrain|dubstep:Tiefgrund Refrain|dubstep:Letzter Bus Refrain|dubstep:Jo-Ei-Oh mit Knoten
+szene|Schluss|4|-|trap:Nachtlinie leise|trap:Münzwurf|trap:Zeitlupe|trap:Rabenflug Fläche|trap:Drei Blinzler|-
+tasten|dubstep:Kurzer Quak|dubstep:Bagger knurrt|dubstep:Blechdose hat Meinung|dubstep:Gummiente im Getriebe|dubstep:Trockenes Hä|trap:Dunkle Glocke|trap:Großer Auftritt|trap:Hey von allen

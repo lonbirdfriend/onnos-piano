@@ -147,7 +147,7 @@
    {
     "h": "Konto und Spielstand",
     "p": [
-     "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail mit oder ohne Passwort, Google oder Apple) und deinen Spielstand samt dem Namen, den du bei „Wer spielt?“ eingetippt hast, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
+     "Ein Konto ist freiwillig. Legst du eins an, speichern wir E-Mail-Adresse, Spielname, Anmeldeweg (E-Mail mit oder ohne Passwort, Google oder Apple) und deinen Spielstand samt dem Namen, den du bei „Wer spielt?“ eingetippt hast, damit er auf mehreren Geräten liegt. Dazu gehören auch deine Studio-Songs und deine DJ-Sets, aber keine Aufnahmen vom Mikrofon. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO. Ältere Fassungen des Spielstands heben wir bis zu 90 Tage auf, falls mal etwas schiefgeht. Löschst du das Konto, ist alles weg.",
      "Meldest du dich mit E-Mail an, schicken wir dir Mails mit Codes und Links, und zwar nur, wenn jemand auf der Anmeldeseite deine Adresse eintippt. Werbung ist nie dabei. Ein Passwort liegt beim Anbieter nur als Prüfwert, aus dem es sich nicht zurückrechnen lässt. Wir können es also nicht nachsehen, nur du kannst es neu setzen.",
      "Datenbank, Anmeldung und Mailversand laufen bei {?konto_anbieter|Name und Anschrift des Anbieters, Serverstandort}. Bei der Anmeldung über Google oder Apple erfährt der jeweilige Anbieter, dass du dich hier anmeldest. Er schickt uns deine E-Mail-Adresse und je nach Einstellung auch deinen Namen und dein Bild. Namen und Bild benutzen wir nicht.",
      "Bist du noch keine 16, frag bitte vorher deine Eltern."
@@ -337,6 +337,14 @@
    {
     "f": "Läuft das auf Mac, Tablet oder Handy?",
     "a": "Im Browser ja, am besten am Rechner oder auf dem Tablet quer. Ein Keyboard am Kabel verstehen am Rechner Chrome, Edge und Firefox. Auf iPhone und iPad kommt ein Browser nicht an Keyboards heran, da spielst du auf dem Bildschirm. Wer lieber etwas installiert, wird hier fündig: [Herunterladen](laden.html)."
+   },
+   {
+    "f": "Was ist das DJ-Set?",
+    "a": "Ein Brett voller Kacheln. Jede ist ein kurzes Stück Musik. Du tippst sie an, und sie läuft im Takt mit, bis du sie wieder austippst. Fertige Sets liegen schon da. Eigene Töne und Aufnahmen passen auch hinein. Wer mag, nimmt am Ende alles als Song mit."
+   },
+   {
+    "f": "Wie sicher sind die Räume für Kinder?",
+    "a": "Es gibt keinen Chat, kein Namensfeld und keine Liste offener Räume. Jeder ist ein Tier, und sagen kann man sich nur feste Zeichen wie Winken oder Klatschen. Hinein kommt nur, wer den Link oder die vier Bildwörter hat und wen dann der Gastgeber hereinlässt. Er kann jeden auch wieder hinausbitten. Tonaufnahmen, Dateien und eigener Text bleiben auf dem Gerät. Was das Programm nicht wissen kann: ob hinter der Krabbe wirklich die Freundin sitzt. Den Link also nur Leuten geben, die ihr kennt."
    },
    {
     "f": "Ersetzt das den Klavierunterricht?",

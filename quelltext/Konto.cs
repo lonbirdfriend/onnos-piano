@@ -152,22 +152,23 @@ static class Netz {
 // Dasselbe Standpaket wie in zusammen.js
 class Standpaket {
     public int Epoche; public long Geaendert; public Dictionary<string, int> Stand = new Dictionary<string, int>(); public string Name; public int Farbe; public string Hut = ""; // Name null: kein Profil
-    public Dictionary<string, string> Dateien = new Dictionary<string, string>(); public List<string> Ausgelassen = new List<string>(), Kette = new List<string>(); // Dateien: „Eigene Studio-Songs/x.song“ und „Eigene Loops/x.loop“
-    public Standpaket Kopie() { return new Standpaket { Epoche = Epoche, Geaendert = Geaendert, Stand = new Dictionary<string, int>(Stand), Name = Name, Farbe = Farbe, Hut = Hut, Dateien = new Dictionary<string, string>(Dateien), Ausgelassen = new List<string>(Ausgelassen), Kette = new List<string>(Kette) }; }
+    public Dictionary<string, string> Dateien = new Dictionary<string, string>(); public List<string> Ausgelassen = new List<string>(), Kette = new List<string>(); // Dateien: „Eigene Studio-Songs/x.song“, „Eigene Loops/x.loop“ und „Eigene Sets/x.set“
+    public bool Sets = true; // Kennt dieses Paket „Eigene Sets“? Fassungen vor dem DJ-Set lassen sie beim Sichern weg, das heißt dann nicht „gelöscht“
+    public Standpaket Kopie() { return new Standpaket { Epoche = Epoche, Geaendert = Geaendert, Stand = new Dictionary<string, int>(Stand), Name = Name, Farbe = Farbe, Hut = Hut, Dateien = new Dictionary<string, string>(Dateien), Ausgelassen = new List<string>(Ausgelassen), Kette = new List<string>(Kette), Sets = Sets }; }
 
-    // Aus dem Netz darf nur in diese beiden Ordner geschrieben werden, und nur diese Sorten. Was Windows sonst noch besonders behandelt (CON, NUL …), fällt auch weg
-    static readonly Regex pfad = new Regex("^Eigene (Studio-Songs/[^/\\\\:*?\"<>|\\x00-\\x1f]+\\.song|Loops/[^/\\\\:*?\"<>|\\x00-\\x1f]+\\.loop)\\z"), schief = new Regex("/[. ]|[. ]\\.(song|loop)\\z"), geraet = new Regex("/(con|prn|aux|nul|com\\d|lpt\\d)(\\.|\\z)", RegexOptions.IgnoreCase);
+    // Aus dem Netz darf nur in diese drei Ordner geschrieben werden, und nur diese Sorten. Was Windows sonst noch besonders behandelt (CON, NUL …), fällt auch weg
+    static readonly Regex pfad = new Regex("^Eigene (Studio-Songs/[^/\\\\:*?\"<>|\\x00-\\x1f]+\\.song|Loops/[^/\\\\:*?\"<>|\\x00-\\x1f]+\\.loop|Sets/[^/\\\\:*?\"<>|\\x00-\\x1f]+\\.set)\\z"), schief = new Regex("/[. ]|[. ]\\.(song|loop|set)\\z"), geraet = new Regex("/(con|prn|aux|nul|com\\d|lpt\\d)(\\.|\\z)", RegexOptions.IgnoreCase);
     public static bool GuterPfad(string p) { return p != null && p.Length < 160 && pfad.IsMatch(p) && !schief.IsMatch(p) && !geraet.IsMatch(p); }
 
     public static Standpaket Lies(object j) {
-        var st = Json.Objekt(Json.Hol(j, "stand")); if (st == null || Json.Zahl(j, "format") != 1) throw new KontoFehler("unlesbar"); var r = new Standpaket { Epoche = (int)Math.Max(0, Math.Min(int.MaxValue - 1, Json.Zahl(j, "epoche"))), Geaendert = Json.Zahl(j, "geaendert") };
+        var st = Json.Objekt(Json.Hol(j, "stand")); if (st == null || Json.Zahl(j, "format") != 1) throw new KontoFehler("unlesbar"); var r = new Standpaket { Epoche = (int)Math.Max(0, Math.Min(int.MaxValue - 1, Json.Zahl(j, "epoche"))), Geaendert = Json.Zahl(j, "geaendert"), Sets = Json.Zahl(j, "sets") == 1 };
         foreach (var x in st) { long n; if (x.Key != "" && x.Key.IndexOfAny(new[] { '\r', '\n' }) < 0 && Json.Ganz(x.Value, out n) && Math.Abs(n) <= int.MaxValue) r.Stand[x.Key] = (int)n; }
         var p = Json.Objekt(Json.Hol(j, "profil")); if (p != null) { r.Name = Kurz(Json.Text(p, "name"), 16); r.Farbe = (int)Json.Zahl(p, "farbe"); r.Hut = Kurz(Json.Text(p, "hut"), 40); }
         var d = Json.Objekt(Json.Hol(j, "dateien")); if (d != null) foreach (var x in d) if (GuterPfad(x.Key) && x.Value is string) r.Dateien[x.Key] = (string)x.Value;
         r.Ausgelassen = Liste(Json.Hol(j, "ausgelassen")).Where(GuterPfad).ToList(); r.Kette = Letzte(Liste(Json.Hol(j, "kette")).Where(x => x.Length < 40)); return r; }
     static string Kurz(string t, int n) { t = t ?? ""; return t.Length > n ? t.Substring(0, n) : t; } static IEnumerable<string> Liste(object o) { var l = o as IEnumerable; return l == null || o is string ? new string[0] : l.OfType<string>(); }
     public static List<string> Letzte(IEnumerable<string> l) { var a = l.Distinct().ToList(); return a.Count > 12 ? a.GetRange(a.Count - 12, 12) : a; }
-    public Dictionary<string, object> Feld() { return new Dictionary<string, object> { { "format", 1 }, { "epoche", Epoche }, { "geaendert", Geaendert }, { "stand", Stand }, { "profil", Name == null ? null : new Dictionary<string, object> { { "name", Name }, { "farbe", Farbe }, { "hut", Hut ?? "" } } }, { "dateien", Dateien }, { "ausgelassen", Ausgelassen }, { "kette", Kette } }; }
+    public Dictionary<string, object> Feld() { return new Dictionary<string, object> { { "format", 1 }, { "epoche", Epoche }, { "geaendert", Geaendert }, { "stand", Stand }, { "profil", Name == null ? null : new Dictionary<string, object> { { "name", Name }, { "farbe", Farbe }, { "hut", Hut ?? "" } } }, { "dateien", Dateien }, { "ausgelassen", Ausgelassen }, { "kette", Kette }, { "sets", Sets ? 1 : 0 } }; }
     public string Text() { return Json.Schreib(Feld()); }
     string Wer { get { return Name == null ? null : Name + "\n" + Farbe + "\n" + Hut; } }
     public static bool GleichesProfil(Standpaket a, Standpaket b) { return (a == null ? null : a.Wer) == (b == null ? null : b.Wer); }
@@ -186,8 +187,9 @@ static class Zusammen {
     static int W(Dictionary<string, int> d, string k, int sonst) { int v; return d.TryGetValue(k, out v) ? v : sonst; } static string D(Dictionary<string, string> d, string k) { string v; return d.TryGetValue(k, out v) ? v : null; }
     static bool Spaeter(Dictionary<string, int> a, Dictionary<string, int> b) { int n = 0; foreach (var x in b) { if (x.Value <= 0 || !Faengt(x.Key, fortschritt)) continue; if (W(a, x.Key, 0) < x.Value) return false; n++; } return n > 0 || W(b, "muenzen", 0) <= 0; }
 
+    static bool IstSet(string k) { return k.EndsWith(".set", StringComparison.Ordinal); }
     public static Standpaket Fuehre(Standpaket basis, Standpaket hier, Standpaket dort) {
-        var kette = Standpaket.Letzte(dort.Kette.Concat(hier.Kette)); if (hier.Epoche != dort.Epoche) { var g = (hier.Epoche > dort.Epoche ? hier : dort).Kopie(); g.Kette = kette; return g; } if (basis != null && basis.Epoche != hier.Epoche) basis = null;
+        var kette = Standpaket.Letzte(dort.Kette.Concat(hier.Kette)); if (hier.Epoche != dort.Epoche) { bool h = hier.Epoche > dort.Epoche; var g = (h ? hier : dort).Kopie(); g.Kette = kette; if (!g.Sets) foreach (var x in (h ? dort : hier).Dateien) if (IstSet(x.Key)) g.Dateien[x.Key] = x.Value; g.Sets = true; return g; } if (basis != null && basis.Epoche != hier.Epoche) basis = null;
         var b = basis == null ? new Dictionary<string, int>() : basis.Stand; Dictionary<string, int> a = hier.Stand, c = dort.Stand; bool neuer = hier.Geaendert >= dort.Geaendert; var r = new Standpaket { Epoche = hier.Epoche, Geaendert = Math.Max(hier.Geaendert, dort.Geaendert), Kette = kette };
         int einer = basis != null ? 0 : Spaeter(a, c) ? 1 : Spaeter(c, a) ? 2 : 0; var gruppen = new Dictionary<string, List<string>>();
         bool geldDort = basis == null && summe.Any(c.ContainsKey); // ein vorhandenes Konto behält seine Kluntjes, nur ein neues übernimmt die von hier
@@ -200,8 +202,8 @@ static class Zusammen {
 
         Dictionary<string, string> db = basis == null ? new Dictionary<string, string>() : basis.Dateien, da = hier.Dateien, dc = dort.Dateien;
         foreach (var k in dc.Keys.Concat(da.Keys).Distinct()) { string x = D(da, k), y = D(dc, k), z = D(db, k), v;
-            if (x == y) v = x; else if (x == null) v = z != null && y == z && !hier.Ausgelassen.Contains(k) ? null : y; else if (y == null) v = z != null && x == z && !dort.Ausgelassen.Contains(k) ? null : x; else if (x == z) v = y; else if (y == z) v = x;
-            else { v = neuer ? x : y; var alt = neuer ? y : x; if (!k.EndsWith("/Zuletzt.song", StringComparison.Ordinal)) { int i = k.LastIndexOf('.'), n = 2; string name, da2; do { name = k.Substring(0, i) + " " + n++ + k.Substring(i); da2 = D(r.Dateien, name) ?? D(da, name) ?? D(dc, name); } while (da2 != null && da2 != alt); r.Dateien[name] = alt; } }
+            if (x == y) v = x; else if (x == null) v = z != null && y == z && !hier.Ausgelassen.Contains(k) && (hier.Sets || !IstSet(k)) ? null : y; else if (y == null) v = z != null && x == z && !dort.Ausgelassen.Contains(k) && (dort.Sets || !IstSet(k)) ? null : x; else if (x == z) v = y; else if (y == z) v = x;
+            else { v = neuer ? x : y; var alt = neuer ? y : x; if (!k.EndsWith("/Zuletzt.song", StringComparison.Ordinal) && !k.EndsWith("/Zuletzt.set", StringComparison.Ordinal)) { int i = k.LastIndexOf('.'), n = 2; string name, da2; do { name = k.Substring(0, i) + " " + n++ + k.Substring(i); da2 = D(r.Dateien, name) ?? D(da, name) ?? D(dc, name); } while (da2 != null && da2 != alt); r.Dateien[name] = alt; } }
             if (v != null) r.Dateien[k] = v; }
         r.Ausgelassen = hier.Ausgelassen.Concat(dort.Ausgelassen).Where(k => !r.Dateien.ContainsKey(k)).Distinct().OrderBy(k => k, StringComparer.Ordinal).ToList(); return r; }
 }

@@ -103,17 +103,18 @@ partial class Fenster {
         ja = Ui.Knopf("st-teilen", "Zeigen", los, true); feld.KeyDown += (o, e) => { if (e.Key == Key.Enter) { e.Handled = true; los(); } }; s.Children.Add(KontoKnoepfe(ja, Ui.Knopf("Regeln lesen", () => Oeffne_(Spr.En ? "/en/rules.html" : "/regeln.html")), Ui.Knopf("Abbrechen", DeckeZu))); UpdateLayout(); feld.Focus(); feld.CaretIndex = feld.Text.Length; }
 
     // ---------- Was der Abgleich vom Fenster braucht (Online.Eins) ----------
-    static Action<string> onlineKorb; internal Standort OnlineOrt(Spielstand s, bool offen) { if (offen && !Program.Test && Dispatcher.CheckAccess() && IsLoaded) { Uebezeit.Ablegen(); EinstellungenMerken(); } var o = offen ? Standort.Jetzt(s, SongOrdner, LoopOrdner) : Standort.Zu(s); if (onlineKorb != null) o.Korb = onlineKorb; return o; }
-    const string zuletztSong = "Eigene Studio-Songs/Zuletzt.song"; static bool ZuletztGleich(Standpaket a, Standpaket b) { string x, y; a.Dateien.TryGetValue(zuletztSong, out x); b.Dateien.TryGetValue(zuletztSong, out y); return x == y; }
+    static Action<string> onlineKorb; internal Standort OnlineOrt(Spielstand s, bool offen) { if (offen && !Program.Test && Dispatcher.CheckAccess() && IsLoaded) { Uebezeit.Ablegen(); EinstellungenMerken(); } var o = offen ? Standort.Jetzt(s, SongOrdner, LoopOrdner, SetOrdner) : Standort.Zu(s); if (onlineKorb != null) o.Korb = onlineKorb; return o; }
+    const string zuletztSong = "Eigene Studio-Songs/Zuletzt.song"; static bool ZuletztGleich(Standpaket a, Standpaket b, string was = zuletztSong) { string x, y; a.Dateien.TryGetValue(was, out x); b.Dateien.TryGetValue(was, out y); return x == y; }
     // Nur in einer Pause: nie mitten im Lied, in einer Aufnahme, einer Lektion oder über einer offenen Seite. Der Song im Studio wird nie unter den Händen ausgetauscht
     internal bool OnlineFrei(Standpaket neu, Standpaket alt) {
         if (laeuft || loop.NimmtAuf || loop.Spielt || loop.Beat != null || titel != null || anfang != null || tour != null || ruhe != null || tippt != null || UebungLaeuft || decke.Visibility == Visibility.Visible && !KontoOffen || Mouse.LeftButton == MouseButtonState.Pressed || Suchfeld.Aktiv != null) return false;
-        if (studio == null) return true; if (studio.Spielt || studio.NimmtAuf || studio.Dazu != null) return false; return ZuletztGleich(neu, alt) || tab != "Studio" && !studio.Geaendert; }
+        if (!DjOnlineFrei(neu, alt)) return false; if (studio == null) return true; if (studio.Spielt || studio.NimmtAuf || studio.Dazu != null) return false; return ZuletztGleich(neu, alt) || tab != "Studio" && !studio.Geaendert; }
     // Manches steht schon auf der Seite oder ist gemerkt. Das wird hier nachgezogen
     internal void OnlineFrisch(Spielstand s, bool offen, bool dazu, Standpaket neu, Standpaket alt) {
         Profile.Neu(); if (dazu) { Stand.Teile(); if (Spielzeit.Grenze != 0) Spielzeit.Stelle(s.Kennung, Spielzeit.Grenze); if (!laeuft) Hinweis("st-person", Spr.F("„{0}“ ist aus deinem Konto dazugekommen.", s.Anzeige), cGruen); } WerKnopfNeu();
         if (offen) {
             if (studio != null && !ZuletztGleich(neu, alt)) { studio.Halt(); studio.BauId = null; notenVon = null; if (kasten == "spur") kasten = "fertig"; StudioHolen(); }
+            DjOnlineFrisch(neu, alt);
             int a; if (neu.Stand.Any(x => x.Key.StartsWith("einst:") && !(alt.Stand.TryGetValue(x.Key, out a) && a == x.Value))) EinstellungenGelten();
             angebot = null; SichtNeu(); drinnen = Stand.Hole("drinnen") == 1; muenzZahl.Text = Laden.Geld.ToString(); FlammeZeigen(); if (onno != null) KleideAn(onno.V); RaumLaden();
             if (tab == "Instrumente") ZeigeInstrumente(); else if (tab == "Songs" && lied == null && (songFeld == null || songFeld.Text == "")) ZeigeSongs(); else if (tab == "Lernen" && dieseSeite == "lernen") ZeigeLektionen(); }

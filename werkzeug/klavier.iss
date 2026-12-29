@@ -135,7 +135,7 @@ begin Result := InApp(Verweis(ExpandConstant(Datei))); end;
 { Was dem Menschen gehört. Dieselbe Liste wie Eigen() in quelltext\Aktuell.cs }
 function IstEigen(R: String): Boolean;
 begin
-  Result := (Pos('Lieder/Eigene Songs/', R) = 1) or (Pos('Eigene Loops/', R) = 1) or (Pos('Eigene Liedtexte/', R) = 1) or (Pos('Eigene Klänge/', R) = 1) or (Pos('Eigene Studio-Songs/', R) = 1) or (Pos('extras/', R) = 1) or (Pos('daten/eigene-', R) = 1) or (Pos('..', R) > 0) or (Pos(':', R) > 0);
+  Result := (Pos('Lieder/Eigene Songs/', R) = 1) or (Pos('Eigene Loops/', R) = 1) or (Pos('Eigene Liedtexte/', R) = 1) or (Pos('Eigene Klänge/', R) = 1) or (Pos('Eigene Studio-Songs/', R) = 1) or (Pos('Eigene Sets/', R) = 1) or (Pos('extras/', R) = 1) or (Pos('daten/eigene-', R) = 1) or (Pos('..', R) > 0) or (Pos(':', R) > 0);
 end;
 function Pfad(R: String): String;
 begin StringChangeEx(R, '/', '\', True); Result := ExpandConstant('{app}\') + R; end;
@@ -215,7 +215,7 @@ begin
 end;
 procedure EigenesLoeschen();
 begin
-  DelTree(ExpandConstant('{app}\Lieder\Eigene Songs'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Loops'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Liedtexte'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Klänge'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Studio-Songs'), True, True, True);
+  DelTree(ExpandConstant('{app}\Lieder\Eigene Songs'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Loops'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Liedtexte'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Klänge'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Studio-Songs'), True, True, True); DelTree(ExpandConstant('{app}\Eigene Sets'), True, True, True);
   WegMit('daten\eigene-*'); WegMit('daten\*.meins'); DelTree(ExpandConstant('{userappdata}\{#Eigen}'), True, True, True);
 end;
 procedure CurUninstallStepChanged(Schritt: TUninstallStep);

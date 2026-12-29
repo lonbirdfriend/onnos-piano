@@ -9,9 +9,15 @@ static class RaumGabe {
     // Beim Wirt. Danach steht in raum.Besitz, was wem gehört
     public static void Gib(Raum raum, Studio s, List<Instrument> instrumente, int nr) {
         var p = s.P; int voll = Enumerable.Range(0, s.Spuren.Count).Count(i => Voll(s, i)), reihen = Math.Max(3, p.Letzte + 1); var paket = Passt(s, instrumente); int neu = 0;
-        for (int k = 0; k < 2; k++) { int sp = Platz(raum, s, nr); if (sp < 0) break; raum.GibSpur(sp, nr); if (Voll(s, sp)) continue; neu++; var sorte = Fehlt(s, voll + k, sp); var l = Muster(paket, sorte); if (l.Count == 0) l = Muster(paket, "melodie"); if (l.Count == 0) continue;
-            var schon = new HashSet<string>(s.Bausteine.Select(b => b.M.Id)); l = l.OrderBy(m => schon.Contains(m.Id) ? 1 : 0).ToList(); for (int r = 0; r < Math.Min(reihen, Studio.Pult.Reihen); r++) if (s.Spuren.Count <= 8 || (r + sp) % 2 == 0) p.Lege(l[r / 2 % l.Count], sp, r); s.Spuren[sp].Laut = sorte == "akkorde" ? .55 : sorte == "beat" || sorte == "bass" ? .8 : .65; s.Spuren[sp].Hall = sorte == "beat" || sorte == "bass" ? .1 : .3; }
+        for (int k = 0; k < 2; k++) { int sp = Platz(raum, s, nr); if (sp < 0) break; raum.GibSpur(sp, nr); if (Voll(s, sp)) continue; neu++; Leg(s, paket, sp, voll + k, reihen); }
         s.Neu(); }
+    // Der Wirt tauscht das Set: Auf den Spuren der anderen, die dabei leer blieben, liegt danach wieder etwas Passendes
+    public static void Fuelle(Raum raum, Studio neu, List<Instrument> instrumente) {
+        while (neu.Spuren.Count < Studio.MaxSpuren && Enumerable.Range(neu.Spuren.Count, Studio.MaxSpuren - neu.Spuren.Count).Any(i => raum.Besitz[i] >= 0 && raum.Besitz[i] != raum.Ich)) neu.Spuren.Add(new StudioSpur()); int voll = Enumerable.Range(0, neu.Spuren.Count).Count(i => Voll(neu, i)), reihen = Math.Max(3, neu.P.Letzte + 1), n = 0; var paket = Passt(neu, instrumente);
+        for (int sp = 0; sp < neu.Spuren.Count; sp++) if (raum.Besitz[sp] >= 0 && raum.Besitz[sp] != raum.Ich && !Voll(neu, sp)) Leg(neu, paket, sp, voll + n++, reihen); neu.Neu(); }
+    static void Leg(Studio s, Paket paket, int sp, int wievielte, int reihen) {
+        var p = s.P; var sorte = Fehlt(s, wievielte, sp); var l = Muster(paket, sorte); if (l.Count == 0) l = Muster(paket, "melodie"); if (l.Count == 0) return;
+        var schon = new HashSet<string>(s.Bausteine.Select(b => b.M.Id)); l = l.OrderBy(m => schon.Contains(m.Id) ? 1 : 0).ToList(); for (int r = 0; r < Math.Min(reihen, Studio.Pult.Reihen); r++) if (s.Spuren.Count <= 8 || (r + sp) % 2 == 0) p.Lege(l[r / 2 % l.Count], sp, r); s.Spuren[sp].Laut = sorte == "akkorde" ? .55 : sorte == "beat" || sorte == "bass" ? .8 : .65; s.Spuren[sp].Hall = sorte == "beat" || sorte == "bass" ? .1 : .3; }
     static bool Voll(Studio s, int spur) { return s.Bausteine.Any(b => b.Spur == spur && Studio.Pult.Reihe(b) < Studio.Pult.Reihen); }
     // Was jemand dagelassen hat, was leer ist, was noch Platz hat. Sind alle sechzehn verteilt, gibt ab, wer die meisten hat
     static int Platz(Raum raum, Studio s, int nr) {

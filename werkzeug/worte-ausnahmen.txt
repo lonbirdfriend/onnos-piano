@@ -365,3 +365,10 @@ Raum hört	RaumFunk.cs, Name eines Fadens
 Anfang,Strophe,Refrain,Pause,Drop,Ende,Intro,Aufbau,Brücke,Zwischenspiel,Höhepunkt,Ruhig,Voll,Leise,Laut,Nur Schlagzeug,Alles zusammen,Schluss,Los geht’s,Mehr,Tanzen,Durchatmen,Finale,Vorspiel,Mitte,Beat,Bass,Akkorde,Melodie,Trommeln,Stimme,Effekte,Schlagzeug,Klang,Dazu,Anlauf,Atempause,Beats,Percussion,Melodien	RaumStuecke.cs, erlaubte Namen, einzeln übersetzt
 mit=~	RaumStuecke.cs, Zeile im Song
 laut,seite,ein,aus,hall,echo,schweben,farbe,zufall,wuerfel,dauer,tempo,ab,rueck	RaumStuecke.cs, Feinheiten
+dj-auf	StudioKasten.cs, Name eines Zeichens
+dj-zu	StudioKasten.cs, ebenso
+mehr	SeitePult.cs, Name einer Ansicht
+, Tasten
+Tür
+ Lied
+ Fläche

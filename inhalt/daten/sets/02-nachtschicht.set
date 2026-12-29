@@ -1,0 +1,8 @@
+set|Nachtschicht|vintage-robot|#7C5CFF|130|Geheimnisvoll|Vier Schläge und kaum Licht. Der Boden macht mit.
+szene|Intro|4|-|techno:Keller leise|techno:Klackerkette|-|techno:Nebel Fläche|-|-
+szene|Strophe|8|-|techno:Keller|techno:Uhrwerk|techno:Gummiball treibend|techno:Glaspuls|techno:Nachtbus Frage+Nachtbus Antwort|-
+szene|Refrain|8|-|techno:Keller voll|techno:Shaker-Dauerlauf|techno:Gummiball Refrain|techno:Leuchtröhre|techno:Nachtbus Refrain|trance:Silben im Wind
+szene|Pause|4|-|trance:Vier Takte Geduld|-|-|techno:Flutlicht|trance:Sternbild|hardstyle:Anlauf mit Ansage
+szene|Drop|8|-|techno:Keller Refrain|techno:Tackerkolonne|techno:Förderband|techno:Nebel Refrain|techno:Notausgang Refrain|techno:Robo sagt Budabu
+szene|Schluss|4|-|techno:Halle leise|techno:Ventilator|techno:Tiefgarage|techno:Grubenlampe Fläche|techno:Morgens um sechs|-
+tasten|techno:Laserstrahl|techno:Lagerhallen-Akkord|techno:Sprungfeder|techno:Blechtor-Akkord|techno:Dampf ablassen|synthwave:Neon-Schlag|eurodance:Plattenwisch|trap:Hey von allen

@@ -40,7 +40,7 @@ partial class Fenster {
     // Beim Schließen, solange noch jemand antworten kann. Fährt Windows herunter, wird nicht gefragt
     void LoopZuletzt() { if (Program.Test || Program.Abmeldung || Erststart.An || rechnet && !trotzdemZu) return; while (!LoopSichern() && MessageBox.Show(this, Spr.T("Dein Loop ließ sich nicht sichern. Ist die Festplatte voll? Sonst ist er beim nächsten Mal weg.\n\nNoch einmal versuchen?"), Person.Programm, MessageBoxButton.YesNo, MessageBoxImage.Warning) == MessageBoxResult.Yes) { } }
     // Windows wird heruntergefahren: Vielleicht bleibt keine Zeit mehr für das ordentliche Schließen
-    internal void Abmelden(bool ganz = true) { try { LoopSichern(null, ganz); if (studio != null) StudioSichern(true); } catch (Exception) { } }
+    internal void Abmelden(bool ganz = true) { try { LoopSichern(null, ganz); if (studio != null) StudioSichern(true); DjSichern(true); } catch (Exception) { } }
     void LoopZu() { bool gut = LoopSichern(); if (loopDatei != null && (gut || loop.Leer)) loopDatei.Weg(!loop.Leer); }
 
     // ---------- Studio-Songs: zwei Sekunden nach der letzten Änderung, nicht mitten im Ziehen. Alle zwanzig Sekunden sichert StudioTakt außerdem ----------
