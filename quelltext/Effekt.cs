@@ -70,7 +70,7 @@ partial class Ablauf {
     static double Plus(double a, double b) { return 1 - (1 - a) * (1 - b); } static double Sinus(double x) { return Math.Sin(2 * Math.PI * x); }
     // Alle Effekte eines Kanals an dieser Stelle. laut gilt für Ton und Echo, trocken nur für den Ton. Hinter dem Baustein bleibt stehen, was zuletzt war, damit der Nachklang nicht springt
     void Effekte(int c, StudioSpur s, Teil t, double p, ref double laut, ref double trocken) {
-        var f = t.Fein; var l = f == null ? null : f.Effekte; if (l == null) { if (bunt[c]) { bunt[c] = false; Unklar(c); Studio.Stelle(k, c, s, t); } return; } bunt[c] = true; p = Math.Min(p, t.BBis); double q = p - t.BVon, dumpf = 0, duenn = 0, reso = 0, ton = 0, seite = f.Seite, hall = Plus(s.Hall, f.Hall), schweb = Plus(s.Schweben, f.Schweben);
+        var f = t.Fein; var l = f == null ? null : f.Effekte; if (l == null) { if (bunt[c]) { bunt[c] = false; Unklar(c); Studio.Stelle(k, c, s, t); } return; } bunt[c] = true; if (f.Statt != null) s = Statt.Auf(s, f); p = Math.Min(p, t.BBis); double q = p - t.BVon, dumpf = 0, duenn = 0, reso = 0, ton = 0, seite = f.Seite, hall = Plus(s.Hall, f.Hall), schweb = Plus(s.Schweben, f.Schweben);
         for (int i = 0; i < l.Length; i++) { var e = l[i]; double v = e.Wert(q); if (v <= 0) continue; double u = e.Teil > 0 ? p / e.Teil : 0, ph = u - Math.Floor(u); switch (e.Art.Id) {
                 case "dumpf": dumpf = Plus(dumpf, v); break; case "duenn": duenn = Plus(duenn, v); break; case "wobble": dumpf = Plus(dumpf, v * (.5 + .5 * Math.Cos(2 * Math.PI * ph))); reso = Math.Max(reso, 110 * v); break;
                 case "hacken": { double r = Math.Min(.12, .03 / e.Teil); trocken *= 1 - v * (ph < .5 ? Math.Max(0, 1 - ph / r) * .5 : Math.Min(1, (ph - .5) / r)); break; } // weiche Kanten, sonst knackst es
@@ -82,7 +82,7 @@ partial class Ablauf {
         if (Anders(gHall, c, hall, .008)) { double he = Math.Min(1, hall + .2); k.Regler(c, 91, (int)(127 * hall)); k.Regler(c + Studio.EchoAb, 91, (int)(127 * he)); Beide(c, 16, hall * 520, he * 520); } if (Anders(gSchweb, c, schweb, .008)) { foreach (int x in Zwei) k.Regler(c + x, 93, (int)(127 * schweb)); Beide(c, 15, schweb * 900, schweb * 900); } }
     static readonly int[] Zwei = { 0, Studio.EchoAb };
     // Wie laut das erste Echo eines Tons ist, 0 = keins. Der Echokanal steht so laut, wie der stärkste Echoeffekt es braucht, schwächere Stellen schlagen leiser an
-    static double Echokraft(SEr n, StudioSpur sp) { double fest = n.Fein == null ? sp.Echo : Plus(sp.Echo, n.Fein.Echo), jetzt = Plus(fest, n.Echo); if (jetzt <= .02) return 0; double voll = n.Fein == null ? fest : Plus(fest, n.Fein.EchoEffekt); return .8 * (.15 + .7 * jetzt) / (.15 + .7 * voll); }
+    static double Echokraft(SEr n, StudioSpur sp) { if (n.Fein != null && n.Fein.Statt != null) sp = Statt.Auf(sp, n.Fein); double fest = n.Fein == null ? sp.Echo : Plus(sp.Echo, n.Fein.Echo), jetzt = Plus(fest, n.Echo); if (jetzt <= .02) return 0; double voll = n.Fein == null ? fest : Plus(fest, n.Fein.EchoEffekt); return .8 * (.15 + .7 * jetzt) / (.15 + .7 * voll); }
 }
 
 partial class Studio {

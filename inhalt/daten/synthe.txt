@@ -1,0 +1,2 @@
+# Die Werksklänge vom Synthesizer, zwei je Klangart. Name|Bild|Pegel|Ersatz in früheren Fassungen|Beschreibung (quelltext/SynthForm.cs)
+Deichgrollen|ph-wave-sine-bold|1|Synth-Bass|1;art=bass;welle=saege

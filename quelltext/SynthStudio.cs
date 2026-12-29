@@ -1,0 +1,36 @@
+// Selbst gebaute Klänge im Studio: im Song mitspeichern, ohne Lücke wechseln, und das Pumpen mit der großen Trommel
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace Klavier {
+partial class Studio {
+    // ---------- Speichern: Die Beschreibung steht im Song, sonst klänge er anderswo anders. „^Name“ ist ein eigener Klang ----------
+    void SyntheText(StringBuilder r) {
+        var l = new Dictionary<string, Instrument>(); Action<Instrument> da = i => { if (i != null && i.Kennung != null && i.Kennung.StartsWith(SynthWerk.Marke, StringComparison.Ordinal)) l[i.Kennung] = i; }; foreach (var s in Spuren) { da(s.Mit); da(s.Set); } foreach (var b in Bausteine) { da(b.M.Mit); if (b.Fein != null) da(b.Fein.Mit); }
+        foreach (var i in l.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => x.Value)) r.AppendLine(SynthWerk.Zeile(i)); for (int i = 0; i < Spuren.Count; i++) { var t = Spuren[i].ReglerText(i); if (t != null) r.AppendLine(t); } }
+    Dictionary<string, Instrument> mitgebracht; // nur beim Lesen: was im Song selbst beschrieben ist
+    Instrument Finde(string n) { Instrument i; if (n.StartsWith(SynthWerk.Marke, StringComparison.Ordinal)) return mitgebracht != null && mitgebracht.TryGetValue(n, out i) ? i : SynthWerk.Hole(n.Substring(1)) ?? Such(n); return Such(n); }
+    void SyntheLies(string[][] z) { var d = new Dictionary<string, Instrument>(); foreach (var t in z) if (t[0] == "synth" || t[0] == "trommeln") { var i = SynthWerk.AusZeile(t); d[i.Kennung] = i; } mitgebracht = d; }
+
+    // ---------- Wechseln ohne Lücke: Solange der neue Klang noch gebaut wird, spielt der vorige weiter ----------
+    readonly List<string> ausgedient = new List<string>(); readonly int[] vergabe = new int[EchoAb]; const int Ausgediente = 3;
+    Dictionary<string, int> Vorgaenger(Dictionary<string, Baustein> brauche) { var r = new Dictionary<string, int>(); foreach (var b in Bausteine) { if (b.Kanal == null) continue; var i = Klingt(b); if (i.Synth == null || i.Datei == null) continue; var s = Schluessel(b, i); int c; if (b.Kanal != s && !r.ContainsKey(s) && !kanal.ContainsKey(s) && kanal.TryGetValue(b.Kanal, out c)) r[s] = c; } return r; }
+    void Umleiten(Dictionary<string, int> vorher) { foreach (var x in vorher) { int c; if (!kanal.TryGetValue(x.Key, out c) || c == x.Value) continue; int alt = x.Value; if (!bereit[alt] && lauf.Um[alt] >= 0) alt = lauf.Um[alt]; lauf.Um[c] = alt; } }
+    // Klänge, an denen gerade gebastelt wurde, blieben sonst alle liegen. Die letzten paar bleiben, damit nichts abreißt
+    void Ausmustern(Dictionary<string, Baustein> brauche, Action<string> los) { ausgedient.RemoveAll(x => brauche.ContainsKey(x) || !kanal.ContainsKey(x)); foreach (var x in kanal.Keys) if (!brauche.ContainsKey(x) && x.Contains("synth-") && !ausgedient.Contains(x)) ausgedient.Add(x); while (ausgedient.Count > Ausgediente) { var x = ausgedient[0]; ausgedient.RemoveAt(0); int c = kanal[x]; los(x); if (kanal.ContainsValue(c)) continue; int v = ++vergabe[c]; Hinten(() => { if (vergabe[c] != v) return; k.Raeume(c); k.Raeume(c + EchoAb); }); } }
+}
+
+partial class Ablauf {
+    // Dieser Kanal lädt noch, solange spielt jener. -1 = keiner
+    public readonly int[] Um = Enumerable.Repeat(-1, Studio.EchoAb).ToArray(); int Bereiter(int kan) { int b = kan >= Studio.EchoAb ? Studio.EchoAb : 0, i = kan - b; if (i < 0 || i >= Um.Length || Um[i] < 0 || !Bereit(Um[i] + b)) return -1; return Um[i] + b; }
+    // ---------- Pumpen: Mit jeder großen Trommel macht die Spur Platz und atmet wieder auf. Ohne Trommel im Song atmet sie auf jedem Schlag ----------
+    // Wer live spielt, kann selbst sagen, wie viele Schläge die letzte große Trommel her ist
+    public Func<double, double> SeitTrommel; double[] tritte; SEr[] trittVon; const double Atem = .8;
+    double Seit(double p) {
+        var f = SeitTrommel; if (f != null) return f(p); if (trittVon != alle) { trittVon = alle; var beat = new HashSet<int>(Teile.Where(t => t.B != null && t.B.M.Beat).Select(t => t.K)); tritte = alle.Where(n => (n.Ton == 35 || n.Ton == 36) && beat.Contains(n.K)).Select(n => n.T).Distinct().ToArray(); }
+        if (tritte.Length == 0) return p - Math.Floor(p + 1e-9); int i = Array.BinarySearch(tritte, p + 1e-9); if (i < 0) i = ~i - 1; return i < 0 ? 99 : p - tritte[i]; }
+    double Atme(StudioSpur s, Fein f, double p) { double staerke = f != null && f.Statt != null ? f.Statt.Pumpen ?? s.Pumpen : s.Pumpen; if (staerke < .004) return 1; double x = Math.Max(0, 1 - Seit(p) / Atem); return 1 - .9 * staerke * x * x; }
+}
+}

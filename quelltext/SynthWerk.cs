@@ -1,0 +1,50 @@
+// Die Werksklänge (daten/synthe.txt), selbst gebaute Klänge und was beim Teilen aus ihnen wird
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Text;
+
+namespace Klavier {
+static class SynthWerk {
+    public const string Marke = "^", Gruppe = "Synthesizer", Endung = ".klang"; static List<Instrument> alle; static readonly Dictionary<string, string> ersatz = new Dictionary<string, string>();
+    // Name|Symbol|Pegel|Ersatz für frühere Fassungen|Beschreibung
+    public static List<Instrument> Alle { get { if (alle != null) return alle; var l = new List<Instrument>(); foreach (var z in File.ReadAllLines("daten/synthe.txt", Encoding.UTF8)) { if (z.Trim() == "" || z[0] == '#') continue; var t = z.Split('|'); var i = Mach(t[0], Synth.Lies(t[4])); i.Kennung = null; i.Gruppe = Gruppe; i.Symbol = t[1]; i.Pegel = float.Parse(t[2], CultureInfo.InvariantCulture); ersatz[t[0]] = t[3]; l.Add(i); } return alle = l; } }
+    static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "ph-lightning-fill", "ph-star-fill", "st-glocke", "ph-shooting-star-fill" };
+    public static string Symbol(string art) { return symbole[Math.Max(0, Array.IndexOf(Synth.Arten, art))]; }
+    // Ein eigener Klang als gewöhnliches Instrument. Wer nur an den Reglern dreht, behält dieselbe Klangdatei
+    public static Instrument Mach(string name, Synth s) { var i = new Instrument { Gruppe = EigeneSynthe, Name = name, Kennung = Marke + name, Symbol = Symbol(s.Art), Synth = s, Lage = (int)s[Synth.Lage], Pegel = 1 }; if (s.Aufnahme == null || SynthAufnahme.Da(s.Aufnahme)) i.Datei = SynthBau.Datei(s); return i; }
+    public const string EigeneSynthe = "Selbst gebaut"; // eigenes Fach, sonst hielte das Studio sie für Aufnahmen
+    public static string Sauber(string s) { return EigeneKlaenge.Sauber(s).Replace(Marke, "").Trim(); }
+    public static string Zeile(Instrument i) { return i.Synth != null ? "synth|" + i.Name + "|" + i.Synth.Text() : SynthTrommeln.Zeile(i); }
+    public static Instrument AusZeile(string[] t) { if (t.Length < 3 || t[1].Trim() == "") throw new FormatException(); return t[0] == "synth" ? Mach(t[1], Synth.Lies(t[2])) : SynthTrommeln.AusZeile(t); }
+
+    // ---------- Ablage neben den eigenen Aufnahmen: eine kleine Textdatei je Klang ----------
+    static string Datei(string name) { return Path.Combine(EigeneKlaenge.Ordner, name + Endung); }
+    public static List<string> Namen { get { try { return Directory.Exists(EigeneKlaenge.Ordner) ? Directory.GetFiles(EigeneKlaenge.Ordner, "*" + Endung).OrderByDescending(File.GetLastWriteTime).Select(Path.GetFileNameWithoutExtension).ToList() : new List<string>(); } catch (IOException) { return new List<string>(); } } }
+    public static string Frei(string name) { var n = Sauber(name); if (n == "") n = Spr.T("Klang", "name"); var f = n; for (int i = 2; File.Exists(Datei(f)); i++) f = n + " " + i; return f; }
+    public static void Ablegen(Instrument i) { Directory.CreateDirectory(EigeneKlaenge.Ordner); File.WriteAllText(Datei(i.Name), "KlavierKlang|1\n" + Zeile(i) + "\n", new UTF8Encoding(false)); }
+    public static void Weg(string name) { File.Delete(Datei(name)); }
+    // null = gibt es nicht oder ist kaputt
+    public static Instrument Hole(string name) { try { var f = Datei(name); if (Sauber(name) != name || !File.Exists(f)) return null; var z = File.ReadAllLines(f, Encoding.UTF8); if (z.Length < 2 || !z[0].StartsWith("KlavierKlang|", StringComparison.Ordinal)) return null; return AusZeile(z[1].Split('|')); } catch (FormatException) { return null; } catch (IOException) { return null; } catch (ArgumentException) { return null; } }
+
+    // ---------- Teilen: Der Server kennt nur Namen. Ein selbst gedrehter Klang wird zum ähnlichsten Werksklang ----------
+    static readonly int[] zeiten = { Synth.An, Synth.Ab, Synth.Aus, Synth.KAb };
+    static double Abstand(Synth a, Synth b) {
+        double d = a.Art == b.Art ? 0 : 6; Func<Synth, double> hell = s => SynthBau.Hinter(s, 1000, 0); d += .25 * Math.Abs(hell(a) - hell(b)); if (a.Welle != b.Welle) d += SynthBau.Klingend.Contains(a.Welle) != SynthBau.Klingend.Contains(b.Welle) ? 3 : 1;
+        Func<Synth, double> fc = s => Math.Log(s[Synth.Filter] * Math.Pow(2, Math.Max(0, s[Synth.KTief]) / 2400), 2); d += .8 * Math.Abs(fc(a) - fc(b)); foreach (int z in zeiten) d += .35 * Math.Abs(Math.Log(a[z] / b[z], 2)); d += 3 * Math.Abs(a[Synth.Rest] - b[Synth.Rest]) + 1.5 * Math.Abs(a[Synth.WTief] - b[Synth.WTief]) + (a[Synth.WTief] > .05 && b[Synth.WTief] > .05 && a.Ziel != b.Ziel ? 1 : 0) + .04 * Math.Abs(a[Synth.Guete] - b[Synth.Guete]); return d; }
+    public static Instrument Naechster(Synth s) { return Alle.OrderBy(i => Abstand(s, i.Synth)).First(); }
+    // Für Fassungen, die noch keine Synths kennen: das gewöhnliche Instrument, das am ehesten passt
+    public static string Ersatz(Instrument i) { if (i.Synth == null) return i.Name; var w = i.Kennung == null ? i : Naechster(i.Synth); var a = Alle; string e; return ersatz.TryGetValue(w.Name, out e) ? e : "Flügel"; }
+    // Der Song, wie ihn der Server annimmt. verloren: was dabei wegfällt, in Worten für den Hinweis
+    public static string Teilbar(string text, List<string> verloren) {
+        if (text == null) return null; var z = text.Split('\n'); var neu = new Dictionary<string, string>(); Action<string> weg = w => { if (verloren != null && !verloren.Contains(w)) verloren.Add(w); };
+        foreach (var x in z) { var t = x.TrimEnd('\r').Split('|'); if (t[0] != "synth" && t[0] != "trommeln" || t.Length < 3) continue; string n; try { n = t[0] == "synth" ? Naechster(Synth.Lies(t[2])).Name : "Pop-Schlagzeug"; } catch (FormatException) { n = Alle[0].Name; } neu[Marke + t[1]] = n; }
+        if (neu.Count > 0) weg(Spr.T("Deine selbst gebauten Klänge werden zu den Klängen, die ihnen am ähnlichsten sind.")); Func<string, string> um = n => { string e; return !n.StartsWith(Marke, StringComparison.Ordinal) ? n : neu.TryGetValue(n, out e) ? e : Alle[0].Name; };
+        var r = new List<string>(); foreach (var x in z) { var ende = x.EndsWith("\r") ? "\r" : ""; var t = x.TrimEnd('\r').Split('|'); switch (t[0]) {
+                case "synth": case "trommeln": continue; case "regler": weg(Spr.T("Klangregler und Pumpen stehen wieder in der Mitte.")); continue; case "muster": if (t.Length > 5) t[5] = um(t[5]); break; case "spur": for (int i = 7; i < Math.Min(9, t.Length); i++) t[i] = um(t[i]); break;
+                case "fein": { int vor = t.Length; t = t.Where((y, i) => i == 0 || !Statt.Kennt(y.Split('=')[0])).Select(y => y.StartsWith("mit=") ? "mit=" + um(y.Substring(4)) : y).ToArray(); if (t.Length < vor) weg(Spr.T("Was nur in einem Teil anders klingen sollte, klingt überall gleich.")); if (t.Length < 2) continue; break; } }
+            r.Add(string.Join("|", t) + ende); } return string.Join("\n", r.ToArray()); }
+}
+}
