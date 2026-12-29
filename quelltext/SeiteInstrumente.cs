@@ -54,7 +54,7 @@ partial class Fenster {
         if (tab == "Instrumente") { if (anfang == null && filter != "Alle" && i.Gruppe != filter) { filter = "Alle"; ZeigeInstrumente(); } else { Male(alt); Male(i); HeldZeigen(); Button b; if (melden && kacheln.TryGetValue(i, out b)) b.BringIntoView(); } } else if (tab == "Looper") DuSpielst();
         Task.Factory.StartNew(() => { lock (klang) if (nr == wahlNr) { if (!geladen) klang.Waehle(i); loop.Bereit(loop.Neu); } }).ContinueWith(t => { klangDa = true; if (t.IsFaulted) Hinweis("ph-x-bold", t.Exception.InnerException.Message, F.C("#FF5D6C"));
 #if NETZ
-            else if (!Program.Test && anfang == null && alt != null) KlangKommt(i, nr);
+            else if (!Program.Test && anfang == null && alt != null && alt != i) KlangKommt(i, nr); // beim Start ist es dasselbe wie vorher, das muss niemand gemeldet bekommen
 #endif
         }, TaskScheduler.FromCurrentSynchronizationContext());
     }

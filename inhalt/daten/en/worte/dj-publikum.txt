@@ -58,7 +58,7 @@ Im Studio weiterbauen	Carry on in the studio
 Publikum und Wünsche	Audience and wishes
 Tiere wünschen sich was	Animals make wishes
 Publikum ausblenden	Hide the audience
-Das Publikum macht Pause. Unter „Auftritt“ holst du es zurück.	The audience is having a break. You can fetch it back under “Show”.
+Das Publikum macht Pause. Unter „Mehr“ holst du es zurück.	The audience is having a break. You can fetch it back under “More”.
 Nimm mal eine andere Szene	Try another scene, perhaps
 Mal nur Schlagzeug	Just the drums, please
 Halt mal den Drop gedrückt	Do press and hold the drop

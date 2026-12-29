@@ -118,7 +118,7 @@ partial class Studio : IDisposable {
 
     // ---------- Ändern ----------
     public void SetzeTempo(double b) { if (double.IsNaN(b)) return; lock (schloss) { Schritt(); bpm = Math.Max(50, Math.Min(MaxBpm, b)); TempoFolgt(); if (MitVeraltet) { probe.Still(); probeAn = false; probeWill = true; } } }
-    public void SetzeStimmung(int nr) { for (int i = 0; i < MaxTakte; i++) Harmonie[i] = Stimmungen[nr].Value[i % 4]; }
+    public void SetzeStimmung(int nr) { for (int i = 0; i < MaxTakte; i++) Harmonie[i] = Folge(nr)[i % 4]; }
     public int Stimmung { get { for (int n = 0; n < Stimmungen.Length; n++) if (Enumerable.Range(0, MaxTakte).All(i => Harmonie[i] == Stimmungen[n].Value[i % 4])) return n; return -1; } }
     // Sucht auf der Spur die nächste freie Stelle; -1 = kein Platz
     public double Platz(int spur, double start, double lang, Baustein ohne = null) {
