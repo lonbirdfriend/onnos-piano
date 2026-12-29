@@ -36,7 +36,7 @@ Wer steht am Pult?	Who is at the decks?
 Eigener Name	Your own name
 Wer schaltet um?	Who changes the scenes?
 Ich schalte selbst	I do
-Von allein	They change by themselves
+Von allein	On their own
 In dieser Reihenfolge	In this order
 Szene dazu	Add a scene
 Szene {0}	Scene {0}
