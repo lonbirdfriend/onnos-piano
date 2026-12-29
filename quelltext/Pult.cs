@@ -50,7 +50,7 @@ partial class Studio {
         void SzeneSchieb(int ab, int um) { foreach (var b in s.Bausteine) if (Reihe(b) >= ab && Reihe(b) < Reihen) b.Start += um * Fach; var we = Weiter.Select(x => x % 100 < ab ? x : x + um).Where(x => x % 100 < Reihen).ToList(); Weiter.Clear(); foreach (var x in we) Weiter.Add(x); lock (s.schloss) { for (int i = 0; i < MaxSpuren; i++) { if (an[i] >= ab) an[i] += um; if (soll[i] >= ab) soll[i] += um; } if (szene >= ab) szene += um; } if (um > 0) for (int i = Reihen - 1; i >= Math.Max(1, ab); i--) Szenen[i] = Szenen[i - 1]; else for (int i = ab - 1; i < Reihen - 1; i++) Szenen[i] = Szenen[i + 1]; }
 
         // ---------- An und aus ----------
-        double schlag, stotterVon; int szene = -1; double szeneSeit; public int AktuelleSzene { get { return szene; } }
+        double schlag, stotterVon; int szene = -1; double szeneSeit; public int AktuelleSzene { get { return szene; } } public double SzenenStand { get { lock (s.schloss) return szene < 0 || !s.spielt || szeneSeit > 1e9 ? 0 : Math.Max(0, Math.Min(1, (Schlag - szeneSeit) / (Szenen[szene].Takte * Takt))); } }
         public double Schlag { get { lock (s.schloss) return !s.spielt ? 0 : Math.Max(0, schlag + Math.Min(.5, s.Seitdem)); } } // zu hören ist gerade dieser
         public double Rechnet { get { return schlag; } } // so weit ist schon vorausgerechnet
         public int An(int spur) { return an[spur]; } public int Soll(int spur) { return soll[spur]; } public double Wann(int spur) { return wann[spur]; } // Soll: -2 nichts, -1 aus, sonst die Szene
