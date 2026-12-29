@@ -93,10 +93,10 @@ partial class Studio {
                 if (Stotter > 0 && Math.Abs((schlag - stotterVon) / Stotter - Math.Round((schlag - stotterVon) / Stotter)) < 1e-6 && x > 0) { for (int i = 0; i < MaxSpuren; i++) { var b = an[i] < 0 ? null : Kachel(i, an[i]); if (b != null && !b.Einmal) { l[i].Still(); Stelle(i, b); } } etwas = true; }
                 if (Auto && szene >= 0 && szeneSoll < 0 && schlag >= szeneSeit + Szenen[szene].Takte * Takt - 1e-9) { int n = szene + 1; while (n < Reihen && !HatWas(n)) n++; if (n < Reihen) Starte(n, schlag); else { AllesAus(schlag); szeneSeit = double.MaxValue / 4; AutoFertig = true; } etwas = true; }
                 if (nimmt != null && schlag >= nimmtVon + nimmt.Lang - 1e-9) Fertig(); if (x <= 0 && !etwas) break; }
-            if (!anker && !haelt && !Klickt && nimmt == null && !schneidet && szeneSoll < 0 && !an.Any(x => x >= 0) && !soll.Any(x => x != -2) && !l.Any(x => x.Klingt) && spaeter.Count == 0) { s.spielt = false; schlag = 0; szene = -1; dropSeit = -1; Stotter = 0; s.Version++; } // nichts klingt mehr: Der nächste Tipp fängt sofort an
+            if (!anker && !haelt && !Bleibt && nimmt == null && !schneidet && szeneSoll < 0 && !an.Any(x => x >= 0) && !soll.Any(x => x != -2) && !l.Any(x => x.Klingt) && spaeter.Count == 0) { s.spielt = false; schlag = 0; szene = -1; dropSeit = -1; Stotter = 0; s.Version++; } // nichts klingt mehr: Der nächste Tipp fängt sofort an
             if (start) s.letzteZeit = Math.Max(s.letzteZeit, s.uhr.Elapsed.TotalSeconds);
         }
-        public volatile bool AutoFertig, Klickt; public double Leise = 1; // Leise: solange das Mikrofon zuhört, siehe PultKlang.cs
+        public volatile bool AutoFertig, Klickt, Bleibt; public double Leise = 1; // Leise: solange das Mikrofon zuhört, siehe PultKlang.cs
 
         // ---------- Für alle Spuren zusammen ----------
         public double Filter { get; private set; } public double Hall { get; private set; } public double Echo { get; private set; } public double Blende { get; private set; } public double Stotter { get; private set; } // Filter -1 dumpf bis 1 dünn, Blende -1 links bis 1 rechts
