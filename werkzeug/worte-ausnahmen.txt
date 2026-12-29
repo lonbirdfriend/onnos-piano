@@ -360,3 +360,6 @@ Das ging nicht. Versuch es im Programm noch einmal.	Konto.cs, ebenso
 A-Za-z0-9ÄÖÜäöüß	Melden.cs, Muster
 ([A-Za-z]:[\\/]{1,2}(?:Users|Benutzer|Dokumente und Einstellungen)[\\/]{1,2})[^\\/\n"<>|:]{1,60}	Melden.cs, Muster
 ._%+-]{1,64} (?:at|ät) [	Melden.cs, Muster
+dj-auf	StudioKasten.cs, Name eines Zeichens
+dj-zu	StudioKasten.cs, ebenso
+mehr	SeitePult.cs, Name einer Ansicht

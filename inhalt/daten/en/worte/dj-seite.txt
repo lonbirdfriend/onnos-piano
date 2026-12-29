@@ -1,0 +1,152 @@
+# Die Seite DJ-Set: Brett, Pult, Kasten, Sichern, Anlernen
+DJ-Set	DJ set
+Set	Set
+Sets	Sets
+Eigene Sets	My sets
+Tipp mich an	Tap me
+Und mich dazu	And me too
+Und jetzt alles auf einmal	Now all of it at once
+Alles aus	All off
+Neue Zeile	New row
+Szene {0}	Scene {0}
+{0} Takt	{0} bar
+{0} Takte	{0} bars
+4 Takte	4 bars
+Anfang	Intro
+Strophe	Verse
+Anlauf	Build-up
+Refrain	Chorus
+Atempause	Breather
+dumpf	muffled
+dünn	thin
+Wisch hier herum	Swipe around here
+Drop	Drop
+Halten baut Spannung auf. Loslassen, und alles ist wieder da.	Hold to build it up. Let go and everything comes back.
+Tempo, Tonart, Hängenbleiben und mehr	Tempo, key, stutter and more
+So schnell läuft dein Set. Tippen zum Ändern.	How fast your set runs. Tap to change it.
+Neues Set	New set
+Speichern, öffnen, neu anfangen	Save, open, start again
+Fertige Sets und deine eigenen	Ready-made sets and your own
+Noch einmal (Strg+Y)	Redo (Ctrl+Y)
+Strg+S	Ctrl+S
+Bühne: Alles ist fest, nichts kann verrutschen	Stage: everything is locked, nothing can slip
+Bühne frei. Jetzt kann nichts mehr verrutschen.	Curtain up. Nothing can slip now.
+Das Schloss ist zu. Mach es oben auf, dann kannst du bauen.	The lock is on. Open it at the top, then you can build.
+Du kannst wieder bauen.	You can build again.
+Mit anderen zusammen spielen	Play together with others
+Auftritt	Show
+Spiel vor Publikum	Play for an audience
+Publikum zeigen	Show the audience
+Diese Spur spielt gerade jemand anders.	Somebody else is playing this track right now.
+Mitschneiden	Record
+Mitschnitt	Record
+Nimmt auf, was du am Pult machst	Records what you do at the desk
+Rechnet, {0} %	Working, {0}%
+Läuft mit. Tipp jetzt eine Kachel an.	Recording. Now tap a tile.
+Da war noch nichts zu hören. Tipp eine Kachel an und schneid noch mal mit.	There was nothing to hear yet. Tap a tile and record again.
+Im Kasten!	Got it!
+Was soll daraus werden?	What should it become?
+Zum Anhören und Verschicken	To listen to and send
+Im Studio weiterbauen	Keep building in the Studio
+Als Song mit allen Spuren	As a song with every track
+Hier ist dein Auftritt als Song.	Here is your show as a song.
+Mein Auftritt	My show
+Einen Moment, dein Auftritt wird gerechnet. Du kannst so lange weiterspielen.	One moment, your show is being worked out. You can keep playing.
+Abgebrochen.	Cancelled.
+Noch einmal laden	Download again
+Aussuchen	Choose
+Aufnehmen	Record
+Einfügen	Paste
+Datei	File
+Raster	Grid
+Noten	Notes
+Vorige Kachel läuft hier weiter	The tile before keeps playing here
+Den anderen zeigen	Show the others
+Selbst aufnehmen	Record it yourself
+Taste {0}	Pad {0}
+{0} nehmen	Take {0}
+Meine und Favoriten	Mine and favourites
+Favorit	Favourite
+Passt gut dazu	Goes well with it
+Hier liegen deine Klänge und alles mit Stern.	Your sounds live here, and everything with a star.
+Tipp etwas an, dann hörst du es.	Tap something to hear it.
+Tipp auf ein leeres Feld und such dir was aus.	Tap an empty tile and choose something.
+Welche Datei?	Which file?
+Die Datei ließ sich nicht öffnen.	The file could not be opened.
+Alle Instrumente	All instruments
+Los	Go
+Gleich bist du dran	Nearly your turn
+Es zählt vier vor, dann bist du dran. Danach läuft es gleich im Kreis.	It counts in four, then it is your turn. After that it loops straight away.
+Läuft! Klingt gut?	It's running! Sounds good?
+Noch was dazu	Add some more
+Die Töne bleiben, neue kommen dazu	The notes stay, new ones join in
+Von vorn, das alte ist dann weg	From the start, the old take goes
+Zurück zum Pult	Back to the desk
+Zum Pult	To the desk
+Tauschen	Swap
+Kopiert. Tipp auf ein leeres Feld und dann auf „Einfügen“.	Copied. Tap an empty tile, then “Paste”.
+Lauter	Louder
+Dumpfer	Duller
+Heller	Brighter
+Mehr Hall	More reverb
+Klang	Sound
+Anderes Instrument	Another instrument
+Nur einmal spielen	Play only once
+Im Kreis spielen	Play in a loop
+Weg	Gone
+Weg ist sie.	Gone.
+Name	Name
+Wie heißt die Zeile?	What is the row called?
+Akkorde in dieser Zeile	Chords in this row
+Akkorde fürs ganze Set	Chords for the whole set
+Diese Akkorde gelten fürs ganze Set	These chords are for the whole set
+Wie im ganzen Set	Same as the whole set
+Würfeln	Roll the dice
+Zeile löschen	Delete row
+Die Zeile ist weg.	The row is gone.
+Instrument	Instrument
+Ein Instrument für die ganze Spur	One instrument for the whole track
+Dumpf	Dull
+Allein	Solo
+Alle Kacheln dieser Spur wegnehmen	Take away every tile on this track
+Die Spur ist leer.	The track is empty.
+Diese Spur wegnehmen	Remove this track
+Die Spur ist weg.	The track is gone.
+Alle Töne	All notes
+An und aus	On and off
+Schneller	Faster
+Langsamer	Slower
+Tippen	Tap
+Tipp im Takt mit, dann stimmt das Tempo	Tap along to the beat to set the tempo
+Hängenbleiben, solange du hältst	Stutter while you hold
+Platte anhalten	Stop the record
+Überblenden	Crossfade
+links	left
+rechts	right
+immer	always
+Kacheln wechseln auf den nächsten	Tiles change on the next
+sofort	now
+Schlag	beat
+Tonart und Akkorde	Key and chords
+Und sonst	And also
+Von allein weiter	Move on by itself
+Eine Zeile nach der anderen, ohne dass du tippst	One row after the other, no tapping needed
+Tickt auf jedem Schlag, nur für dich	Ticks on every beat, just for you
+Tasten anlernen	Teach your keys
+Dein Keyboard steuert das Brett	Your keyboard controls the board
+Tipp an, was du steuern willst.	Tap what you want to control.
+Jetzt am Keyboard die Taste drücken oder den Regler drehen.	Now press the key or turn the knob on your keyboard.
+Sitzt! Tipp das Nächste an, oder du bist fertig.	Got it! Tap the next one, or you're done.
+Alles vergessen	Forget all
+Vergessen. Tipp an, was du steuern willst.	Forgotten. Tap what you want to control.
+Deine Sets	Your sets
+Leeres Brett	Empty board
+Das Set vom Anfang	The set from the start
+Ein leeres Brett. Das alte Set ist noch da:	An empty board. The old set is still there:
+Leg erst etwas aufs Brett.	Put something on the board first.
+Wie heißt dein Set?	What is your set called?
+Mein Set	My set
+Dein Set lässt sich gerade nicht sichern. Ist die Festplatte voll?	Your set can't be saved right now. Is the disk full?
+Dein letztes Set war beschädigt. Die kaputte Datei heißt jetzt „{0}“, weggeworfen ist nichts.	Your last set was damaged. The broken file is now called “{0}”, nothing was thrown away.
+Das Set ließ sich nicht öffnen. {0}	The set could not be opened. {0}
+Hier ist noch nichts. Speichere ein Set, dann findest du es hier wieder.	Nothing here yet. Save a set and you'll find it here.

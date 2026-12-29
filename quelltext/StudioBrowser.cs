@@ -80,7 +80,7 @@ partial class Fenster {
     static string SorteName(Muster m) { int i = Array.IndexOf(StudioPakete.Sorten, StudioPakete.Sorte(m)); return i < 0 ? "" : Spr.T(StudioPakete.SortenNamen[i]); }
 
     // ---------- Aufbau der linken Seite ----------
-    static readonly string[] sortenZeichen = { "drum-kit", "djembe", "lightning-trio", "guitar-bass-head", "piano-keys", "ph-music-notes-fill", "bright-explosion" };
+    internal static readonly string[] sortenZeichen = { "drum-kit", "djembe", "lightning-trio", "guitar-bass-head", "piano-keys", "ph-music-notes-fill", "bright-explosion" };
     UIElement BrowserBauen() {
         if (Pakete.Count == 0) return new Border(); var p = PaketJetzt; if (p == null && !paketWahl.StartsWith("*")) { p = ErstesPaket; paketWahl = p.Kurz; } if (paketWahl.StartsWith("*ordner:") && !EigeneOrdner.Contains(paketWahl.Substring(8))) { paketWahl = "*eigen"; } bool gr = regalGross, eigen = paketWahl.StartsWith("*eigen") || paketWahl.StartsWith("*ordner");
 #if NETZ

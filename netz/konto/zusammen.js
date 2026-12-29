@@ -13,9 +13,10 @@
 //   3. Fehlt ein Eintrag auf einer Seite, zählt das nie als Löschen: Das Programm löscht keine Einträge, weniger heißt älter oder beschädigt. „Von vorn“ geht deshalb nur ausdrücklich.
 //   4. Keine gemeinsame Basis (Erstes Anmelden mit zwei fertigen Ständen): Enthält der eine allen Fortschritt des anderen, ist er der spätere und sein Geld gilt. Sonst sind es zwei
 //      verschiedene, dann werden die Kluntjes zusammengezählt. Lieber einmal zu viel als still etwas verloren.
-//   5. Dateien: Beide haben denselben Song verschieden geändert, dann bleiben beide, der ältere bekommt eine Zahl an den Namen. „Zuletzt.song“ ist nur der offene Song, da gilt der neuere.
+//   5. Dateien: Beide haben denselben Song verschieden geändert, dann bleiben beide, der ältere bekommt eine Zahl an den Namen. „Zuletzt.song“ und „Zuletzt.set“ sind nur das gerade Offene, da gilt das neuere.
+//      „sets: 1“ heißt, die Fassung kennt „Eigene Sets“. Ältere lassen sie beim Sichern weg, dann heißt „fehlt“ nicht „gelöscht“.
 
-export const LEER = () => ({ format: 1, epoche: 0, geaendert: 0, stand: {}, profil: null, dateien: {}, ausgelassen: [], kette: [] });
+export const LEER = () => ({ format: 1, epoche: 0, geaendert: 0, stand: {}, profil: null, dateien: {}, ausgelassen: [], kette: [], sets: 1 });
 const MAX = 2147483647, SUMME = ['muenzen', 'muenzen:alle', 'kredit'], SUMMEN = ['zeit:'];
 const HOCH = ['anfang', 'anfang:pos', 'willkommen', 'onno:da', 'rechtsklick', 'startgeld', 'postgeld', 'studio', 'zimmer', 'gesagt', 'kiste'], HOCHS = ['song:', 'lektion:', 'tr:', 'rekord:', 'best:', 'tag:', 'hutda:', 'geheim:', 'tour:', 'hab:', 'herz:', 'gesagt:', 'zuletzt:'];
 const FORTSCHRITT = ['song:', 'lektion:', 'tr:', 'rekord:', 'best:', 'tag:', 'hab:', 'hutda:'];
@@ -33,19 +34,20 @@ export const schreibStand = w => Object.entries(w).map(([k, v]) => k + '=' + v +
 
 const eigen = Object.hasOwn;
 export function pruefePaket(p) {
-  if (!p || typeof p !== 'object' || p.format !== 1 || !p.stand || typeof p.stand !== 'object') throw new Error('unlesbar'); const r = LEER(); r.epoche = Number.isInteger(p.epoche) && p.epoche > 0 ? p.epoche : 0; r.kette = (Array.isArray(p.kette) ? p.kette : []).filter(x => typeof x === 'string' && x.length < 40).slice(-12); r.geaendert = Number.isFinite(p.geaendert) ? p.geaendert : 0;
+  if (!p || typeof p !== 'object' || p.format !== 1 || !p.stand || typeof p.stand !== 'object') throw new Error('unlesbar'); const r = LEER(); r.sets = p.sets === 1 ? 1 : 0; r.epoche = Number.isInteger(p.epoche) && p.epoche > 0 ? p.epoche : 0; r.kette = (Array.isArray(p.kette) ? p.kette : []).filter(x => typeof x === 'string' && x.length < 40).slice(-12); r.geaendert = Number.isFinite(p.geaendert) ? p.geaendert : 0;
   for (const [k, v] of Object.entries(p.stand)) if (Number.isInteger(v) && Math.abs(v) <= MAX && k && !/[\r\n]/.test(k)) r.stand[k] = v;
   if (p.profil && typeof p.profil === 'object') r.profil = { name: String(p.profil.name ?? '').slice(0, 16), farbe: p.profil.farbe | 0, hut: String(p.profil.hut ?? '').slice(0, 40) };
   for (const [k, v] of Object.entries(p.dateien || {})) if (guterPfad(k) && typeof v === 'string') r.dateien[k] = v;
   r.ausgelassen = (Array.isArray(p.ausgelassen) ? p.ausgelassen : []).filter(guterPfad); return r; }
-// Ein Paket kommt aus dem Netz: Es darf nur in diese beiden Ordner schreiben und nur diese Sorten
-export const guterPfad = p => typeof p === 'string' && p.length < 160 && /^Eigene (Studio-Songs\/[^/\\:*?"<>|\u0000-\u001f]+\.song|Loops\/[^/\\:*?"<>|\u0000-\u001f]+\.loop)$/.test(p) && !/\/[. ]|[. ]\.(song|loop)$/.test(p);
+// Ein Paket kommt aus dem Netz: Es darf nur in diese drei Ordner schreiben und nur diese Sorten
+export const guterPfad = p => typeof p === 'string' && p.length < 160 && /^Eigene (Studio-Songs\/[^/\\:*?"<>|\u0000-\u001f]+\.song|Loops\/[^/\\:*?"<>|\u0000-\u001f]+\.loop|Sets\/[^/\\:*?"<>|\u0000-\u001f]+\.set)$/.test(p) && !/\/[. ]|[. ]\.(song|loop|set)$/.test(p);
 
 function spaeter(a, b) { // a enthält allen Fortschritt von b
   let gemeinsam = 0; for (const [k, v] of Object.entries(b)) { if (v <= 0 || !faengt(k, FORTSCHRITT)) continue; if ((a[k] ?? 0) < v) return false; gemeinsam++; } return gemeinsam > 0 || !(b.muenzen > 0); }
 
+const istSet = k => k.endsWith('.set');
 export function fuehreZusammen(basis, hier, dort) {
-  const kette = [...new Set([...dort.kette, ...hier.kette])].slice(-12); if (hier.epoche !== dort.epoche) return { ...structuredClone(hier.epoche > dort.epoche ? hier : dort), kette }; if (basis && basis.epoche !== hier.epoche) basis = null;
+  const kette = [...new Set([...dort.kette, ...hier.kette])].slice(-12); if (hier.epoche !== dort.epoche) { const h = hier.epoche > dort.epoche, g = structuredClone(h ? hier : dort); if (!g.sets) for (const [k, v] of Object.entries((h ? dort : hier).dateien)) if (istSet(k)) g.dateien[k] = v; return { ...g, kette, sets: 1 }; } if (basis && basis.epoche !== hier.epoche) basis = null;
   const b = basis?.stand ?? {}, a = hier.stand, c = dort.stand, hierNeuer = hier.geaendert >= dort.geaendert, r = LEER(), hat = eigen; r.geaendert = Math.max(hier.geaendert, dort.geaendert);
   const einer = basis ? 0 : spaeter(a, c) ? 1 : spaeter(c, a) ? 2 : 0; // ohne Basis: 1 hier ist der spätere, 2 dort, 0 zwei verschiedene
   // Kluntjes nimmt nur ein neues Konto mit. Hat das Konto schon welche, gelten seine, und nur Songs und Fortschritt kommen dazu. Mit Basis (dasselbe Konto hat hier weitergespielt) zählt beides
@@ -61,12 +63,12 @@ export function fuehreZusammen(basis, hier, dort) {
   const pb = JSON.stringify(basis?.profil ?? null), pa = JSON.stringify(hier.profil ?? null), pc = JSON.stringify(dort.profil ?? null);
   r.profil = pa === pc || pc === pb || !dort.profil ? hier.profil : pa === pb || !hier.profil ? dort.profil : hierNeuer ? hier.profil : dort.profil;
 
-  const db = basis?.dateien ?? {}, da = hier.dateien, dc = dort.dateien, weg = (p, seite, k) => !hat(seite, k) && !p.ausgelassen.includes(k), ohne = new Set();
+  const db = basis?.dateien ?? {}, da = hier.dateien, dc = dort.dateien, weg = (p, seite, k) => !hat(seite, k) && !p.ausgelassen.includes(k) && (!!p.sets || !istSet(k)), ohne = new Set();
   for (const k of new Set([...Object.keys(dc), ...Object.keys(da)])) {
     const x = da[k], y = dc[k], z = db[k]; let v;
     if (x === y) v = x; else if (x === undefined) v = z !== undefined && y === z && weg(hier, da, k) ? undefined : y; else if (y === undefined) v = z !== undefined && x === z && weg(dort, dc, k) ? undefined : x;
     else if (x === z) v = y; else if (y === z) v = x;
-    else { v = hierNeuer ? x : y; const alt = hierNeuer ? y : x; if (!k.endsWith('/Zuletzt.song')) { const p = k.lastIndexOf('.'); let n = 2, name; do name = `${k.slice(0, p)} ${n++}${k.slice(p)}`; while ((hat(da, name) || hat(dc, name) || hat(r.dateien, name)) && (r.dateien[name] ?? da[name] ?? dc[name]) !== alt); r.dateien[name] = alt; } }
+    else { v = hierNeuer ? x : y; const alt = hierNeuer ? y : x; if (!/\/Zuletzt\.(song|set)$/.test(k)) { const p = k.lastIndexOf('.'); let n = 2, name; do name = `${k.slice(0, p)} ${n++}${k.slice(p)}`; while ((hat(da, name) || hat(dc, name) || hat(r.dateien, name)) && (r.dateien[name] ?? da[name] ?? dc[name]) !== alt); r.dateien[name] = alt; } }
     if (v !== undefined) r.dateien[k] = v; }
   for (const p of [hier, dort]) for (const k of p.ausgelassen) if (!hat(r.dateien, k)) ohne.add(k); r.ausgelassen = [...ohne].sort(); r.epoche = hier.epoche; r.kette = kette;
   return r;

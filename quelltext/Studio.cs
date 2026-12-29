@@ -82,7 +82,7 @@ partial class Studio : IDisposable {
 
     // Womit ein Baustein wirklich klingt
     public Instrument Klingt(Muster m, int spur) { if (m.Art == "loop") return LoopKlaenge.Da(m.Mit, m.Lang, bpm); var s = spur >= 0 && spur < Spuren.Count ? Spuren[spur] : null; return s == null ? m.Mit : m.Beat ? s.Set ?? m.Mit : m.Fest ? m.Mit : s.Mit ?? m.Mit; }
-    public Instrument Klingt(Baustein b) { return FeinInstrument(b, Klingt(b.M, b.Spur)); }
+    public Instrument Klingt(Baustein b) { return FeinInstrument(b, Klingt(b.M, IstTaste(b) ? -1 : b.Spur)); }
     static int Taste(int ton, Instrument i, int[] karte) { int t = ton - i.Lage; while (t < 0) t += 12; while (t > 127) t -= 12; return karte[t]; }
     readonly Dictionary<Instrument, int[]> karten = new Dictionary<Instrument, int[]>(); int[] Karte(Instrument i) { int[] x; if (!karten.TryGetValue(i, out x)) karten[i] = x = i.Karte(); return x; }
     // Alle Töne der Reihe nach, schon mit Kanal, Harmonie und Verschiebung
@@ -129,7 +129,7 @@ partial class Studio : IDisposable {
     // Eine Spur, auf der an dieser Stelle Platz ist: am liebsten eine, auf der schon dasselbe Instrument spielt, sonst eine leere
     public int Spurfuer(Muster m, double start, double lang) { var l = Enumerable.Range(0, Spuren.Count).Where(s => Frei(s, start, lang)).ToList(); foreach (var s in l) if (Bausteine.Any(b => b.Spur == s && Klingt(b).Name == m.Mit.Name)) return s; foreach (var s in l) if (Bausteine.All(b => b.Spur != s)) return s; return l.Count > 0 ? l[l.Count - 1] : -1; }
     public IEnumerable<Muster> Eigene { get { return Bausteine.Select(b => b.M).Where(m => m.Eigen && !m.IstKlang).GroupBy(m => m.Id).Select(g => g.First()); } }
-    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr); foreach (var b in Bausteine) if (b.Spur > nr) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
+    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr && !IstTaste(b)); foreach (var b in Bausteine) if (b.Spur > nr && !IstTaste(b)) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
     public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } if (P != null) P.Wirken(); } Version++; Geaendert = true; }
 
     // ---------- Rückgängig: Der ganze Song als Text, dazu die Datei, zu der er gehört ----------
@@ -230,7 +230,7 @@ partial class Studio : IDisposable {
                 else if (t[0] == "spur") { if (sp.Count >= MaxSpuren) throw new FormatException(); sp.Add(new StudioSpur { Laut = Z(t[1], 0, 2), Stumm = t[2] == "1", Hall = Z(t[3], 0, 1), Echo = Z(t[4], 0, 1), Schweben = Z(t[5], 0, 1), Dumpf = Z(t[6], 0, 1), Mit = t[7] == "" ? null : Such(t[7]), Set = t[8] == "" ? null : Such(t[8]), Solo = t.Length > 9 && t[9] == "1" }); }
                 else if (MusterLies(t, mu)) { }
                 else if (t[0] == "block") { var x = new Baustein { Spur = (int)Z(t[1], 0, MaxSpuren - 1), M = mu[(int)Z(t[2], 0, mu.Count - 1)], Start = Z(t[3], 0, 2 * MaxLang), Lang = Z(t[4], 0, 2 * MaxLang), Stufen = (int)Z(t[5], -28, 28) }; x.Lang = Math.Min(x.Lang, MaxLang - x.Start); /* frühere Fassungen konnten etwas über das Ende hinaus legen: kürzen, was ganz dahinter liegt, fällt unten weg */ bl.Add(x); } else FeinLies(t, sp, bl); }
-            bl.RemoveAll(x => x.Lang < .01); /* frühere Fassungen konnten Bausteine beliebig klein teilen, solche Songs gehen auf */ if (sp.Count < MinSpuren || bl.Any(x => x.Spur >= sp.Count) || bl.Count > MaxSpuren * MaxLang * 4) throw new FormatException();
+            bl.RemoveAll(x => x.Lang < .01); /* frühere Fassungen konnten Bausteine beliebig klein teilen, solche Songs gehen auf */ if (sp.Count < MinSpuren || bl.Any(x => x.Spur >= sp.Count && !(P != null && x.Start >= Pult.TastenReihe * Pult.Fach - 1e-6)) || bl.Count > MaxSpuren * MaxLang * 4) throw new FormatException();
             // Ein paar Zeilen reichen für Milliarden Töne: viele Töne in einem winzigen Baustein, der sich über den ganzen Song wiederholt
             if (bl.Sum(x => Math.Ceiling(x.Lang / x.M.Lang) * x.M.Noten.Count * (x.Fein != null && x.Fein.Tempo > 1.5 ? 2 : 1)) > (fremd ? HoechstToene : 10 * HoechstToene)) throw new Exception(Spr.T("Er hat zu viele Töne.")); if (P != null) { Pult.Ordne(bl, z); P.Lies(z); }
         } catch (Exception e) { if (e is FormatException || e is IndexOutOfRangeException || e is ArgumentOutOfRangeException || e is OverflowException) throw new Exception(Spr.T("Die Datei ist beschädigt.")); throw; }
