@@ -11,6 +11,8 @@ What is in it:
 - 55 instruments, a looper with beats, and a studio with about 2,900 blocks for building your own songs
 - Onno, an East Frisian seagull with opinions. He lives in a tea room you can furnish. Practising earns Kluntjes, his play money. Real money cannot buy them
 
+**The DJ set** is a board of tiles, each one a short piece of music. Tap a tile and it plays along in time. Twelve ready-made sets are included, any pack can be turned into a new one with one tap, and you can add your own notes and recordings. In a room up to eight people play on the same board, each on their own device. There is no chat, no names and no list of rooms: everyone is an animal, and whoever opened the room decides who comes in.
+
 The program speaks German and English. It works with any keyboard or digital piano that has USB MIDI. An acoustic piano works too: switch on “Piano by microphone” and the program listens, on your device only. A mouse and a computer keyboard are enough to try it out. It was developed with a Roland A-500S (49 keys), other sizes have only been tested with simulated input.
 
 It all began as a Christmas present for a little cousin. We liked it so much that we just kept building.
@@ -92,6 +94,8 @@ If you like the program, you can [buy us a coffee](https://buymeacoffee.com/fede
 ## Auf Deutsch
 
 Onnos Klavier ist ein Klavierprogramm für den Browser, Windows, Mac und Linux. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung. Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine.
+
+Neu ist **das DJ-Set**: ein Brett voller Kacheln, jede ein kurzes Stück Musik. Antippen, und sie läuft im Takt mit. Zwölf fertige Sets liegen bereit, aus jedem Paket wird mit einem Tipp ein neues, und eigene Töne und Aufnahmen passen auch hinein. In einem Raum spielen bis zu acht Leute auf demselben Brett, jeder auf seinem Gerät. Es gibt keinen Chat, keine Namen und keine Liste der Räume: Jeder ist ein Tier, und wer den Raum aufgemacht hat, lässt die anderen herein.
 
 - **Installieren:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 - **Mac:** `Onnos-Klavier-Mac.dmg` öffnen und Onno in den Programme-Ordner ziehen. Ab macOS 13.3. Mehr in [app/mac/LIES.md](app/mac/LIES.md).
