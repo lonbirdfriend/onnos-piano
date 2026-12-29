@@ -15,7 +15,8 @@ export function einstellungen(env) {
   const wege = (env.KONTO_WEGE || 'google,apple,mail').split(',').map(x => x.trim()).filter(Boolean); for (const w of wege) if (!WEGE.includes(w)) throw new Error('KONTO_WEGE kennt nur google, apple, mail und passwort.');
   // „Problem melden“ gibt es nur, wenn alles dafür da ist. Hier steht nur ja oder nein, die Werte selbst bleiben auf dem Server
   const da = ['GITHUB_MELDUNGEN_REPO', 'GITHUB_MELDUNGEN_TOKEN', 'MELDE_SCHLUESSEL'].filter(x => (env[x] || '').trim()); if (da.length && da.length < 3) throw new Error('Für „Problem melden“ fehlt noch etwas. Da ist nur: ' + da.join(', '));
-  return { adresse, schluessel, wege, melden: da.length === 3, ...((env.RAEUME || '').trim() === 'aus' ? { raum: false } : {}) }; // RAEUME=aus schaltet die gemeinsamen Räume ab
+  const raeume = (env.RAEUME || 'an').trim().toLowerCase(); if (!['an', 'aus'].includes(raeume)) throw new Error('RAEUME kennt nur an und aus.'); // ein Notschalter, der sich verschreibt, soll auffallen
+  return { adresse, schluessel, wege, melden: da.length === 3, ...(raeume === 'aus' ? { raum: false } : {}) }; // RAEUME=aus schaltet die gemeinsamen Räume ab
 }
 // -> dieselbe Form wie oben, oder null, wenn es dort kein Konto gibt (404). Alles andere bricht ab, denn eine App ohne Konto soll niemand aus Versehen bauen
 export async function holeVon(von, holer = fetch) {
