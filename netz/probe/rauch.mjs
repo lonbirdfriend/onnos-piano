@@ -5,7 +5,7 @@ export default async s => {
   const da = async () => { for (let i = 0; i < 300; i++) { try { if (await s.js('document.documentElement.classList.contains("da") && !!window.kern')) return true; } catch { } await s.warte(200); } return false; };
   const takt = () => s.js('new Promise(r=>{let n=0,a=performance.now(),l=0,v=a;const f=t=>{l=Math.max(l,t-v);v=t;if(++n<90)requestAnimationFrame(f);else r([Math.round(90000/(performance.now()-a)),Math.round(l)])};requestAnimationFrame(f)})');
   await s.groesse(1366, 768); await s.geh(A + '/', 2500); await s.bild('start'); ok('Startseite', (await s.js('document.title')).length > 5); await s.geh(A + '/board', 1500); await s.bild('board');
-  for (const [sprache, orte] of [['de', ['Instrumente', 'Looper', 'Studio', 'Songs', 'Lernen']], ['en', ['Instrumente', 'Studio', 'Lernen']]]) {
+  for (const [sprache, orte] of [['de', ['Instrumente', 'Looper', 'Studio', 'DJ-Set', 'Songs', 'Lernen']], ['en', ['Instrumente', 'Studio', 'DJ-Set', 'Lernen']]]) {
     const t0 = Date.now(); await s.geh(A + '/spielen/?sprache=' + sprache, 200); const ja = await da(); ok(`Spiel startet (${sprache}) nach ${((Date.now() - t0) / 1000).toFixed(1)} s`, ja); if (!ja) { await s.bild('haengt-' + sprache); break; }
     await s.warte(800); await s.klick(683, 700); await s.warte(1500);
     for (const o of orte) { const t = await s.js(`(()=>{const a=performance.now();kern.Sag("geh\\0${o}");return new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(Math.round(performance.now()-a)))))})()`); await s.warte(1200); const [bilder, laengstes] = await takt(); console.log(`        ${sprache} ${o}: ${t} ms bis zum Bild, ${bilder} Bilder je Sekunde, längstes ${laengstes} ms`); await s.bild(sprache + '-' + o); }
