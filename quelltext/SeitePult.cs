@@ -12,6 +12,7 @@ partial class Fenster {
     // Haken zwischen den Bauteilen, siehe arbeit/dj-set-technik.md. Fehlt eins, bleibt sein Knopf weg
     Action djRaumKnopf, djAuftritt, djSets; Action<int> djWuerfel; Action<int, int> djEigenerKlang, djNimmDie; Func<int, bool> djDarf; Func<int, Color?> djBesitzer; Func<int, int, Color?> djSpurTier; Func<FrameworkElement> djPublikum;
     void DjAn() {
+        djEigenerKlang = KlangZeigen; // PultKlang.cs
         if (dj != null) return; StudioPakete.Alle(instrumente); dj = new Studio(klang, true) { Such = StudioSuch, Metronom = false, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))) }; klang.Mitschnitt += dj.Hoert; dj.Los(); Closed += (s, e) => dj.Dispose(); PublikumAn(); DjSetsAn(); }
     // Studio und DJ-Set teilen sich die Kanäle: Immer nur eins ist wach
     void ZeigeDj() { DjAn(); if (studio != null) studio.Schlafe(); dj.Wache(); Zeige(new Grid()); DjNeu(); }

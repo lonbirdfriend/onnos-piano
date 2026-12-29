@@ -1,0 +1,80 @@
+# DJ-Set, Fenster „Eigener Klang“ (PultKlang.cs)
+Deine Aufnahmen bleiben auf diesem Gerät.	Your recordings stay on this device.
+Gleich geht’s los	Here we go
+Gleich geht’s los …	Here we go …
+Ich höre mir das an …	Let me listen …
+Ich nehme auf!	Recording!
+Fragt dein Gerät nach dem Mikrofon? Dann sag Ja.	Is your device asking for the microphone? Say yes.
+Bei 1 bist du dran.	You start after 1.
+Lass los, wenn du fertig bist.	Let go when you’re done.
+Tipp noch einmal, wenn du fertig bist.	Tap again when you’re done.
+Sing, klopf oder mach Quatsch im Takt.	Sing, tap or be silly in time.
+Hoppla!	Oops!
+Noch mal versuchen	Try again
+Datei öffnen	Open a file
+Nimm einen Knall auf!	Record a bang!
+Nimm etwas auf!	Record something!
+Halt den Knopf gedrückt oder tipp ihn an. Die Stille schneide ich weg.	Hold the button down or tap it. I’ll cut off the silence.
+Ich zähle bis vier, dann bist du dran. Sing, klopf oder mach Quatsch.	I count to four, then it’s your turn. Sing, tap or be silly.
+Ich zähle bis vier, dann bist du dran. Mit Kopfhörern klingt es viel besser: Sonst nimmt das Mikrofon die Musik mit auf.	I count to four, then it’s your turn. Headphones sound much better: without them the mic records the music too.
+{0} Takt	{0} bar
+{0} Takte	{0} bars
+Frei	Free
+Kopfhörer sind auf	Headphones on
+Kopfhörer?	Headphones?
+Tipp drauf, wenn du Kopfhörer trägst. Dann bleibt die Musik beim Aufnehmen lauter	Tap if you’re wearing headphones. The music then stays louder while recording
+Zurück zur Aufnahme davor	Back to the last recording
+Das Mikrofon ist weg. Schau nach, ob es noch steckt, und versuch es noch einmal.	The microphone is gone. Check that it’s plugged in and try again.
+Der Takt ist mittendrin anders geworden. Gleich noch einmal!	The beat changed halfway through. Try again!
+Damit konnte ich nichts anfangen. Versuch es noch einmal.	I couldn’t use that. Please try again.
+Das ging nicht. Probier etwas anderes.	That didn’t work. Try something else.
+Normal	Normal
+Läuft! Und jetzt?	Playing! What now?
+Da ist dein Klang!	Here’s your sound!
+So lassen	Keep it
+Liegt auf der Taste	It’s on the pad
+Läuft weiter mit	It keeps playing
+Liegt in der Kachel	It’s in the tile
+Dein Klang liegt auf der Sofort-Taste.	Your sound is on the instant pad.
+Deine Aufnahme läuft mit. Du findest sie auch unter „Meine Klänge“.	Your recording is playing. It’s also in “My sounds”.
+Dein Klang liegt in der Kachel. Du findest ihn auch unter „Meine Klänge“.	Your sound is in the tile. It’s also in “My sounds”.
+Mach Musik daraus	Make it music
+Aus Klopfen wird Schlagzeug, aus Summen Melodie	Tapping makes drums, humming makes a tune
+Als Instrument	As an instrument
+Spiel deinen Klang auf allen Tasten	Play your sound on every key
+Neu aufnehmen	Record again
+Früher	Earlier
+Später	Later
+Sitzt es im Takt?	Is it in time?
+Zieh die beiden Griffe, bis nur noch der Klang übrig ist.	Drag both handles until only the sound is left.
+Klingt einmal	Plays once
+{0} Takt im Kreis	{0} bar loop
+{0} Takte im Kreis	{0} bar loop
+Besen	Brushes
+Hm, da war nichts	Hm, nothing there
+Deine Melodie!	Your tune!
+Dein Schlagzeug!	Your drums!
+Ich habe keine Töne gefunden. Summ oder sing sie deutlich, einen nach dem anderen.	I found no notes. Hum or sing them clearly, one after the other.
+Ich habe keine Schläge gefunden. Klopf auf den Tisch oder mach Bumm und Tsch.	I found no beats. Tap on the table or go boom and tss.
+Das nehme ich	I’ll take it
+Deine Melodie läuft mit. In der Kachel kannst du jeden Ton ändern.	Your tune is playing. You can change every note in the tile.
+Dein Beat läuft mit. In der Kachel kannst du jeden Schlag ändern.	Your beat is playing. You can change every hit in the tile.
+Alles klang gleich, darum habe ich die Trommeln selbst verteilt.	It all sounded the same, so I picked the drums myself.
+Schief gesungen? Macht nichts, ich habe es gerade gerückt.	A bit out of tune? No problem, I’ve fixed it.
+Dumpf wird Bassdrum, hell wird Hi-Hat, der Rest klatscht.	Low is bass drum, bright is hi-hat, the rest claps.
+Spiel dich selbst!	Play yourself!
+Stimmen	Tune
+Ein Ton	One note
+Ich zähle bis vier, dann spielst du zwei Takte	I count to four, then you play two bars
+Spiel mir was vor	Play me something
+Dein Instrument liegt auf den Tasten. Du findest es auch unter „Meine Klänge“.	Your instrument is on the keys. It’s also in “My sounds”.
+Spiel auf den Tasten, am Keyboard oder mit der Tastatur.	Play the keys, your keyboard or your computer keys.
+Dein Klang war ein {0}. Jetzt stimmt er auf allen Tasten.	Your sound was {0}. Now it’s in tune on every key.
+Mein Instrument	My instrument
+Läuft! Tipp noch einmal für ein anderes Lied.	Playing! Tap again for another tune.
+Läuft! Du kannst weiter dazuspielen.	Playing! You can keep playing along.
+Ich habe keinen Ton gehört. Versuch es noch einmal.	I didn’t hear a note. Please try again.
+Spiel!	Play!
+Klang öffnen	Open a sound
+Klänge	Sounds
+Die Datei ließ sich nicht öffnen. {0}	The file wouldn’t open. {0}
