@@ -15,7 +15,7 @@ export function einstellungen(env) {
   const wege = (env.KONTO_WEGE || 'google,apple,mail').split(',').map(x => x.trim()).filter(Boolean); for (const w of wege) if (!WEGE.includes(w)) throw new Error('KONTO_WEGE kennt nur google, apple, mail und passwort.');
   // „Problem melden“ gibt es nur, wenn alles dafür da ist. Hier steht nur ja oder nein, die Werte selbst bleiben auf dem Server
   const da = ['GITHUB_MELDUNGEN_REPO', 'GITHUB_MELDUNGEN_TOKEN', 'MELDE_SCHLUESSEL'].filter(x => (env[x] || '').trim()); if (da.length && da.length < 3) throw new Error('Für „Problem melden“ fehlt noch etwas. Da ist nur: ' + da.join(', '));
-  return { adresse, schluessel, wege, melden: da.length === 3 };
+  return { adresse, schluessel, wege, melden: da.length === 3, ...((env.RAEUME || '').trim() === 'aus' ? { raum: false } : {}) }; // RAEUME=aus schaltet die gemeinsamen Räume ab
 }
 // -> dieselbe Form wie oben, oder null, wenn es dort kein Konto gibt (404). Alles andere bricht ab, denn eine App ohne Konto soll niemand aus Versehen bauen
 export async function holeVon(von, holer = fetch) {
@@ -29,7 +29,7 @@ export async function holeVon(von, holer = fetch) {
   if (!m || !/^[a-z0-9-]+\.supabase\.co$/.test(m) && !(m.endsWith('.' + eigen) && !eigen.endsWith('.vercel.app'))) nein('Die Adresse des Kontoservers sieht nicht aus wie erwartet.');
   if (typeof j.schluessel !== 'string' || !/^sb_publishable_[\w-]{1,200}$/.test(j.schluessel)) nein('Das ist nicht der öffentliche Schlüssel (sb_publishable_…).');
   if (!Array.isArray(j.wege) || !j.wege.length || new Set(j.wege).size !== j.wege.length || !j.wege.every(w => WEGE.includes(w))) nein('Unbekannte Anmeldewege.');
-  return { adresse: j.adresse, schluessel: j.schluessel, wege: [...j.wege], melden: j.melden === true }; }
+  return { adresse: j.adresse, schluessel: j.schluessel, wege: [...j.wege], melden: j.melden === true, ...(j.raum === false ? { raum: false } : {}) }; }
 // Die Mailadresse aus dem Impressum. Dorthin geht „Problem melden“, solange der Weg zu GitHub nicht eingerichtet ist
 export function kontakt(datei = path.join(import.meta.dirname, '../../webseite/werte.json')) { try { const m = JSON.parse(fs.readFileSync(datei, 'utf8')).impressum?.email; return typeof m === 'string' && /^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(m) ? m : ''; } catch { return ''; } }
 // Mit „passwort“ muss in Supabase „Confirm email“ an sein, sonst legt jemand ein Konto auf eine fremde Adresse an und wartet, bis die Richtige mit Google dazukommt. -> null oder der Grund
