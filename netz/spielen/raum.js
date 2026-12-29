@@ -42,9 +42,10 @@ export class Leitung {
   // Was schon unterwegs ist, soll noch hinaus: „Tschüss“ zum Beispiel
   schluss() { this.hinaus.then(() => setTimeout(() => { this.ende = true; clearInterval(this.takt); this.w?.close(); }, 400)); }
 }
-// Verbindet die Leitungen mit dem Programm. ruf(text): an Netz.Gesagt in C#. einstellungen(): Adresse und öffentlicher Schlüssel, raum:false schaltet alles ab
-export function Funk(ruf, einstellungen) { const l = new Map(); let e = null;
+// Verbindet die Leitungen mit dem Programm. ruf(text): an Netz.Gesagt in C#. einstellungen(): Adresse und öffentlicher Schlüssel, raum:false schaltet alles ab. teile(Kennung, Text): verschickt den Link, wahr: er liegt in der Zwischenablage
+export function Funk(ruf, einstellungen, teile) { const l = new Map(); let e = null;
   return v => { const x = v.split('\0'), nr = x[1], a = l.get(nr); switch (x[0]) {
     case 'frage': einstellungen().then(j => { e = j; ruf(['raum', 'darf', !j?.adresse || !j.schluessel ? 'netz' : j.raum === false ? 'aus' : ''].join('\0')); }).catch(() => ruf('raum\0darf\0netz')); break;
+    case 'teile': Promise.resolve(teile(x[1], x[2])).then(ja => ja && ruf('raum\0kopiert')).catch(() => 0); break;
     case 'neu': l.set(nr, new Leitung(e.adresse, e.schluessel, (...m) => ruf(['raum', nr, ...m].join('\0')))); break; case 'schluss': a?.schluss(); l.delete(nr); break;
     case 'paar': a?.paar(); break; case 'gemeinsam': a?.gemeinsam(x[2], x[3]); break; case 'auf': a?.auf(x[2], x[3]); break; case 'dazu': a?.dazu(x[2], x[3]); break; case 'zu': a?.zu(x[2]); break; case 'sende': a?.sende(x[2], x[3], x[4]); break; } }; }

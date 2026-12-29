@@ -1,6 +1,7 @@
 // Die Leitung der Räume im Browser. Funk und Verschlüsseln macht die Seite (netz/spielen/raum.js), hier wird nur weitergereicht
 using System;
 using System.Collections.Generic;
+using System.Windows.Media;
 
 namespace Klavier {
 sealed class Raumfunk : Raumleitung {
@@ -13,7 +14,8 @@ sealed class Raumfunk : Raumleitung {
     public void Auf(string k, byte[] s) { S("auf", nr, k, Convert.ToBase64String(s)); } public void Dazu(string k, byte[] s) { S("dazu", nr, k, Convert.ToBase64String(s)); } public void Zu(string k) { S("zu", nr, k); }
     public void Sende(string k, byte[] s, string text) { S("sende", nr, k, Convert.ToBase64String(s), text); } public void Dispose() { if (alle.Remove(nr)) S("schluss", nr); }
     // raum \0 Nummer der Leitung \0 was \0 Angaben
-    public static void Gesagt(string[] x) { if (x[1] == "darf") { var w = wartet; wartet = null; if (w != null) w(x[2]); return; } Raumfunk r; if (!alle.TryGetValue(x[1], out r)) return; switch (x[2]) {
+    public static Action Kopiert; public static void Teile(string kennung, string text) { S("teile", kennung, text); }
+    public static void Gesagt(string[] x) { if (x[1] == "kopiert") { if (Kopiert != null) Kopiert(); return; } if (x[1] == "darf") { var w = wartet; wartet = null; if (w != null) w(x[2]); return; } Raumfunk r; if (!alle.TryGetValue(x[1], out r)) return; switch (x[2]) {
         case "lage": r.Steht = x[3] == "1"; break; case "paar": if (r.paar != null) r.paar(x[3] == "" ? null : x[3]); break; case "geheim": r.fragen[int.Parse(x[3])](x[4] == "" ? null : Convert.FromBase64String(x[4])); break;
         case "kommt": if (r.Kommt != null) r.Kommt(x[3], Convert.FromBase64String(x[4]), x[5]); break; } }
 }

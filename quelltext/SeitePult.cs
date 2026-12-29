@@ -18,6 +18,6 @@ partial class Fenster {
     void DjWeg() { if (dj == null) return; dj.Halt(); dj.ProbeAus(); dj.Schlafe(); if (studio != null) studio.Wache(); }
     void DjNeu() { }
     void DjTakt() { if (dj == null || tab != "DJ-Set") return; pult.Bild(); }
-    void DjSpiel() { if (dj == null) return; if (dj.Spielt) dj.Halt(); else pult.Starte(Math.Max(0, pult.AktuelleSzene)); }
+    void DjSpiel() { if (dj == null || RaumSpielt()) return; if (dj.Spielt) dj.Halt(); else pult.Starte(Math.Max(0, pult.AktuelleSzene)); }
 }
 }

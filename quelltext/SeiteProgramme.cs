@@ -48,7 +48,7 @@ partial class Fenster {
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
             { "pult", () => ProbePultKern(ok) }, // PultProbe.cs
-            { "raum", () => ProbeRaum(ok, foto) }, { "raumfunk", () => ProbeRaumFunk(ok) }, // RaumProbe.cs
+            { "raum", () => ProbeRaum(ok, foto) }, { "raumfunk", () => ProbeRaumFunk(ok) }, { "raumbild", () => ProbeRaumBild(ok, foto) }, // RaumProbe.cs
             { "mikro", () => ProbeMikro(ok, foto) }, // LauscherProbe.cs
             { "tasten", () => ProbeTasten(ok, foto) } }; // TastenProbe.cs
         if (gruppen.ContainsKey(nur)) { gruppen[nur](); return r.ToString(); } if (nur != "" && !nur.StartsWith("haupt")) { ok("Unbekannte Prüfgruppe " + nur, false); return r.ToString(); } foto("instrumente");
