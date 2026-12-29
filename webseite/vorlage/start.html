@@ -31,6 +31,7 @@
 {!szene(3, '')!}
 <div class="unten"><div class="spuren" role="group" aria-label="{{t.studio.spuren}}">{% for i, x in enumerate(t.studio.liste) %}<button type="button" aria-pressed="false" data-spur="{{x[0]}}" class="f{{i}}">{{x[1]}}</button>{% end %}</div><p class="tat"><a class="knopf hell" href="{{spielen}}#studio">{{t.studio.knopf}}</a></p></div>
 </section>
+{% nimm tanz.html %}
 <section class="szene s4" id="abflug">
 <h2>{% for z in t.abflug.h %}<span>{{z}}</span> {% end %}</h2>
 {!szene(4, '')!}
