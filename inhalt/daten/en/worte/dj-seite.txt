@@ -36,7 +36,8 @@ Du kannst wieder bauen.	You can build again.
 Mit anderen zusammen spielen	Play together with others
 Auftritt	Show
 Spiel vor Publikum	Play for an audience
-Publikum zeigen oder ausblenden	Show or hide the audience
+Publikum	Audience
+Die Tiere über dem Brett	The animals above the board
 Diese Spur spielt gerade jemand anders.	Somebody else is playing this track right now.
 Mitschneiden	Record
 Mitschnitt	Record
@@ -74,8 +75,9 @@ Welche Datei?	Which file?
 Die Datei ließ sich nicht öffnen.	The file could not be opened.
 Alle Instrumente	All instruments
 Los	Go
-Gleich bist du dran	Nearly your turn
-Es zählt vier vor, dann bist du dran. Danach läuft es gleich im Kreis.	It counts in four, then it is your turn. After that it loops straight away.
+Nach der 4 bist du dran.	You start after 4.
+Jetzt!	Now!
+Es zählt bis 4. Nach der 4 bist du dran, und danach läuft es gleich im Kreis.	It counts to 4. You start after 4, and then it loops straight away.
 Läuft! Klingt gut?	It's running! Sounds good?
 Noch was dazu	Add some more
 Die Töne bleiben, neue kommen dazu	The notes stay, new ones join in
@@ -150,3 +152,16 @@ Dein letztes Set war beschädigt. Die kaputte Datei heißt jetzt „{0}“, wegg
 Das Set ließ sich nicht öffnen. {0}	The set could not be opened. {0}
 Hier ist noch nichts. Speichere ein Set, dann findest du es hier wieder.	Nothing here yet. Save a set and you'll find it here.
 ein Takt	one bar
+Erst eine Kachel antippen.	Tap a tile first.
+Tom	Tom
+Trommel tief	Low drum
+Trommel hoch	High drum
+Darbuka tief	Low darbuka
+Darbuka hell	High darbuka
+Bongo tief	Low bongo
+Bongo hoch	High bongo
+Holz	Wood block
+Eigene Folge	Your own chords
+Deine Akkorde	Your chords
+Deine Akkorde für diese Zeile	Your chords for this row
+Vier Takte im Kreis. Bass, Akkorde und Melodie gehen mit.	Four bars in a loop. Bass, chords and melody follow along.
