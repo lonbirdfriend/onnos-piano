@@ -28,7 +28,7 @@ partial class Fenster {
     // Der Abgleich mit dem Konto fragt, ob er gerade darf, und sagt, was er getauscht hat (OnlineSeiten.cs)
     const string zuletztSet = "Eigene Sets/Zuletzt.set";
 #if !NETZ
-    bool DjOnlineFrei(Standpaket neu, Standpaket alt) { return dj == null || !dj.Spielt && !dj.Wartet && !pult.NimmtAuf && !pult.Schneidet && (ZuletztGleich(neu, alt, zuletztSet) || tab != "DJ-Set" && !dj.Geaendert); }
+    bool DjOnlineFrei(Standpaket neu, Standpaket alt) { return dj == null || auftritt == null && !dj.Spielt && !dj.Wartet && !pult.NimmtAuf && !pult.Schneidet && (ZuletztGleich(neu, alt, zuletztSet) || tab != "DJ-Set" && !dj.Geaendert); }
     void DjOnlineFrisch(Standpaket neu, Standpaket alt) { if (dj == null || ZuletztGleich(neu, alt, zuletztSet)) return; dj.Halt(); DjHolen(); DjGewechselt(); }
 #endif
 
@@ -62,7 +62,7 @@ partial class Fenster {
         foreach (var x in l) { var f = x; var b = Ui.Knopf("ph-squares-four-fill", Spr.Roh(Path.GetFileNameWithoutExtension(f)), () => { DeckeZu(); HinweisWeg(); try { DjNimmText(File.ReadAllText(f, Encoding.UTF8), Path.GetFileNameWithoutExtension(f), f, false); } catch (Exception e) { Hinweis("ph-x-bold", Spr.F("Das Set ließ sich nicht öffnen. {0}", e.Message), cRot); } }); b.HorizontalContentAlignment = HorizontalAlignment.Left; b.FontSize = 16; b.Margin = new Thickness(0, 0, 0, 8); b.Padding = new Thickness(16, 12, 16, 12); b.Width = 380; var z = Ui.Knopf("ph-trash-bold", null, (Action)(() => { })); z.Width = z.Height = 44; z.ToolTip = Tipp("In den Papierkorb"); z.Margin = new Thickness(8, 0, 0, 8); z.Background = Brushes.Transparent; var zeile = Ui.Reihe(b, z); z.Click += (o, e) => { try { Papierkorb.Weg(f); s.Children.Remove(zeile); if (f == djDatei) djDatei = null; } catch (Exception) { Hinweis("ph-x-bold", "Das Löschen ging nicht.", cRot); } }; s.Children.Add(zeile); } Decke(s, 520); }
 
     // ---------- Mitschneiden ----------
-    string djMitSieht; string djSchnitt; void DjMitKnopf() {
+    string djMitSieht; void DjMitKnopf() {
         if (rechnet) { Hinweis("st-note-datei", Spr.F("Einen Moment noch, {0} % sind fertig.", exportProzent), cGelb, "Abbrechen", () => exportAb = true); return; } if (pult.Schneidet || pult.SchnittWartet) { DjSchnittEnde(); DjSchnittZeigen(); return; } pult.SchneideMit(); if (!dj.Spielt) Hinweis("ph-record-fill", "Läuft mit. Tipp jetzt eine Kachel an.", cRot); }
     void DjSchnittEnde() { djSchnitt = pult.SchnittFertig(); }
     void DjMitTakt() { string t; if (rechnet) t = "r" + exportProzent; else if (pult.Schneidet) { double sek = pult.MitschnittLang * 60 / dj.Bpm; t = "m" + (int)sek; } else t = pult.SchnittWartet ? "w" : ""; if (t == djMitSieht) return; if (t == "w") { djMitSieht = t; DjSchnittEnde(); DjSchnittZeigen(); return; } djMitSieht = t; bool an = t.StartsWith("m"); djMitText.Text = t == "" ? Spr.T(ActualWidth < 960 ? "Mitschnitt" : "Mitschneiden") : t[0] == 'r' ? Spr.F("Rechnet, {0} %", exportProzent) : Spielzeitname(int.Parse(t.Substring(1))); djMit.Background = an ? F.Pinsel(cRot) : F.Hoch; djMitText.Foreground = an ? F.Dunkel : F.Text; ((System.Windows.Shapes.Path)((StackPanel)djMit.Content).Children[0]).Fill = an ? F.Dunkel : F.Pinsel(cRot); }

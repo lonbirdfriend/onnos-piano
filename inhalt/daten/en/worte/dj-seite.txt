@@ -36,7 +36,7 @@ Du kannst wieder bauen.	You can build again.
 Mit anderen zusammen spielen	Play together with others
 Auftritt	Show
 Spiel vor Publikum	Play for an audience
-Publikum zeigen	Show the audience
+Publikum zeigen oder ausblenden	Show or hide the audience
 Diese Spur spielt gerade jemand anders.	Somebody else is playing this track right now.
 Mitschneiden	Record
 Mitschnitt	Record
@@ -47,7 +47,6 @@ Da war noch nichts zu hören. Tipp eine Kachel an und schneid noch mal mit.	Ther
 Im Kasten!	Got it!
 Was soll daraus werden?	What should it become?
 Zum Anhören und Verschicken	To listen to and send
-Im Studio weiterbauen	Keep building in the Studio
 Als Song mit allen Spuren	As a song with every track
 Hier ist dein Auftritt als Song.	Here is your show as a song.
 Mein Auftritt	My show
