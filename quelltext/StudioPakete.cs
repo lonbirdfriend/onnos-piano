@@ -1,4 +1,4 @@
-// Stilpakete fürs Studio: liest daten/studio/NN-name.txt, prüft jede Zeile und misst auf Wunsch, wie laut die Bausteine sind
+﻿// Stilpakete fürs Studio: liest daten/studio/NN-name.txt, prüft jede Zeile und misst auf Wunsch, wie laut die Bausteine sind
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -21,7 +21,7 @@ static class StudioPakete {
     public static System.Windows.Media.Color Farbe(Muster m, Instrument mit = null) { var s = Sorte(m); int i = Array.IndexOf(Sorten, s); return i >= 0 ? farben[i] : s == "klang" ? klang : F.Gruppe((mit ?? m.Mit).Gruppe); } public static System.Windows.Media.Color Farbe(int sorte) { return farben[sorte]; }
 
     // ---------- Alle Pakete, einmal gelesen ----------
-    internal static volatile List<Paket> alle; static volatile Dictionary<string, Muster> nachId; static readonly object lesen = new object(); public static Muster NachId(string id) { Muster m; return nachId != null && id != null && nachId.TryGetValue(id, out m) ? m : null; } public static void Vergiss() { alle = null; nachId = null; }
+    internal static volatile List<Paket> alle; static volatile Dictionary<string, Muster> nachId; static readonly object lesen = new object(); public static Muster NachId(string id) { Muster m; return nachId != null && id != null && nachId.TryGetValue(id, out m) ? m : StudioSets.Paar(id); } public static void Vergiss() { alle = null; nachId = null; }
     static readonly string[][] alteStile = { new[] { "Pop", "ph-star-fill", "#FF7A59", "104", "0" }, new[] { "Hip-Hop", "ph-headphones-fill", "#B88CFF", "88", "1" }, new[] { "Disco", "glass-celebration", "#FF8FD0", "120", "2" }, new[] { "Küste", "accordion", "#5CC8D7", "112", "2" }, new[] { "Traum", "dream-catcher", "#7B93FF", "76", "3" }, new[] { "Videospiel", "gamepad", "#6FD97F", "138", "0" }, new[] { "Extras", "bright-explosion", "#FFC93C", "104", "0" } };
     public static List<Paket> Alle(List<Instrument> instrumente) {
         var da = alle; if (da != null) return da; lock (lesen) return alle ?? Zusammen(instrumente); } // Beim Start liest schon ein Faden im Hintergrund, wer schneller ins Studio geht, wartet nur noch den Rest ab

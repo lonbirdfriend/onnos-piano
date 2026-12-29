@@ -1,0 +1,8 @@
+set|Dachparty|ph-sun-fill|#FF8A3D|120|Sonnig|Klavier, Klatschen, Sonne im Gesicht. Tipp einfach los.
+szene|Intro|4|-|house:Balkon leise|house:Schellenkranz|-|house:Klavier hämmert|-|house:Ooh-Häppchen @-2
+szene|Strophe|8|-|house:Balkon|house:Grillzange|house:Hüpfkästchen|house:Klavier im Flur|house:Nachbarskatze Frage+Nachbarskatze Antwort|-
+szene|Refrain|8|-|house:Balkon voll|house:Klatschkreis|house:Sofa Refrain|house:Abendsonne Refrain|glitzerpop:Kaugummi Refrain|house:Ba-da-ba
+szene|Pause|4|Heimweh|house:Zwei Takte Vorfreude|-|-|glitzerpop:Zuckerwatte Fläche|glitzerpop:Kichererbse|eurodance:Klatschen im Anmarsch
+szene|Drop|8|-|house:Balkon Refrain|house:Schellenkranz|house:Oktavensprung|glitzerpop:Klavier im Kopfstand|house:Dachgarten Lied|glitzerpop:Zerhacktes Ju-hi
+szene|Schluss|4|-|house:Dachgarten leise|house:Eiswürfel|house:Langer Atem|glitzerpop:Hopsende Harfe|glitzerpop:Wimpernschlag links+Wimpernschlag rechts|-
+tasten|house:Hey vom Balkon|eurodance:Jäh, genau|eurodance:Plattenwisch|house:Klavierstich|house:Windspiel|house:Korken raus|glitzerpop:Schulterpolster-Akkord|eurodance:Hey aus allen Ecken

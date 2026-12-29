@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -38,6 +38,7 @@ static class Program {
         if (a.Length > 2 && a[0] == "--lektionen") return Fenster.LektionenPruefen(a[1], a[2]);
         if (a.Length > 2 && a[0] == "--songwav") return StudioPakete.SongWav(a[1], a[2]);
         if (a.Length > 2 && a[0] == "--pakete") return StudioPakete.Pruefen(a[1], a[2], a.Length > 3 ? a[3] : "");
+        if (a.Length > 1 && a[0] == "--setmass") return SetMesser.Mass(a); if (a.Length > 1 && a[0] == "--sets") return SetMesser.Sets(a);
         if (a.Length > 1 && a[0] == "--laengen") return StudioPakete.LaengenSchreiben(a[1]);
         if (a.Length > 2 && a[0] == "--kram") return KramBild.Bogen(a);
         if (a.Length > 3 && a[0] == "--bewegt") return KleidBild.Bewegt(a);
