@@ -1,4 +1,4 @@
-﻿// „Mach Musik daraus“: aus Klopfen und Beatbox werden Schlagzeugnoten, aus Summen und Singen eine Melodie. Nur Rechnung, kein Fenster, kein Gerät. Das Fenster dazu steht in PultKlang.cs
+// „Mach Musik daraus“: aus Klopfen und Beatbox werden Schlagzeugnoten, aus Summen und Singen eine Melodie. Nur Rechnung, kein Fenster, kein Gerät. Das Fenster dazu steht in PultKlang.cs
 // So geht es: Ein Schlag ist ein plötzlicher Zuwachs im Spektrum. Welche Trommel er wird, entscheidet der Vergleich innerhalb der Aufnahme: das Dumpfste wird Bass, das Hellste Hi-Hat, egal wie jemand klingt.
 // Beim Singen zählt der Verlauf der Tonhöhe: Vibrato und Schleifen werden zum gemeinten Ton zusammengefasst, danach rückt alles auf Sechzehntel und in die Tonart.
 // Gerechnet wird in kleinen Stücken (Rechne gibt dazwischen ab), damit im Browser das Bild weiterläuft und das Set nicht stockt
@@ -61,7 +61,7 @@ class Wandel {
     static double Fern(Einsatz a, Einsatz b) { double x = a.Hell - b.Hell, y = (a.Tief - b.Tief) / .4, z = (a.Hoch - b.Hoch) / .4; return Math.Sqrt(x * x + y * y + z * z); }
     // Wo im Takt jeder Schlag liegt, in Schlägen
     void Takten() {
-        var l = Einsaetze; SchlagBpm = Bpm; if (l.Count == 0) return; double ab = Ab, g; if (Schlaege <= 0) { SchlagBpm = Tempo(l.Select(x => x.T).ToArray(), Bpm, out g); ab = l[0].T; } var t = l.Select(x => (x.T - ab) * SchlagBpm / 60).ToArray(); double v = Versatz(t, .25); if (Math.Abs(v) * 60 / SchlagBpm > .07) v = 0; for (int i = 0; i < t.Length; i++) l[i].Platz = Ziehe(t[i] - v); }
+        var l = Einsaetze; SchlagBpm = Bpm; if (l.Count == 0) return; double ab = Ab, g; if (Schlaege <= 0) { SchlagBpm = Tempo(l.Select(x => x.T).ToArray(), Bpm, out g); ab = l[0].T; } var t = l.Select(x => (x.T - ab) * SchlagBpm / 60).ToArray(); double v = Versatz(t, .25); if (Math.Abs(v) * 60 / SchlagBpm > .07) v = 0; for (int i = 0; i < t.Length; i++) l[i].Platz = Ziehe(t[i] - v); if (Schlaege > 0 && t.Length >= 4 && Einig(t, .25) > .75 && Math.Abs(v) * 60 / SchlagBpm < .06) Spaet = v * 60 / SchlagBpm; }
     // Zwei Klänge: Ist der hellere ein Klatschen oder eine Hi-Hat? Das Klatschen liegt gern auf zwei und vier und kommt seltener als der Bass, die Hi-Hat füllt die Lücken
     static double Klatscht(List<Einsatz> tief, List<Einsatz> hell) { double zwei = hell.Count(x => Math.Abs((x.Platz % 2 + 2) % 2 - 1) < .01) / (double)hell.Count; return 1.6 * zwei + (hell.Count < tief.Count ? .7 : hell.Count > tief.Count ? -.5 : 0) - .5; }
     static double Passt(double hell, int trommel) { double x = (hell - new[] { 1.6, 4.2, 6 }[trommel]) / new[] { 1.1, 1, .9 }[trommel]; return -.5 * x * x; }
@@ -74,10 +74,14 @@ class Wandel {
     // ---------- Auf den Takt ----------
     // Alle ein bisschen zu spät oder zu früh? Das ist meist der Weg durch Mikrofon und Lautsprecher. In Schlägen
     static double Versatz(double[] t, double raster) { if (t.Length < 3) return 0; double x = 0, y = 0; foreach (double b in t) { double p = 2 * Math.PI * b / raster; x += Math.Cos(p); y += Math.Sin(p); } return Math.Sqrt(x * x + y * y) / t.Length < .55 ? 0 : Math.Atan2(y, x) / (2 * Math.PI) * raster; }
+    static double Einig(double[] t, double raster) { double x = 0, y = 0; foreach (double b in t) { double p = 2 * Math.PI * b / raster; x += Math.Cos(p); y += Math.Sin(p); } return Math.Sqrt(x * x + y * y) / Math.Max(1, t.Length); }
+    public double Spaet; // so viele Sekunden kommen die Schläge im Schnitt zu spät, 0 = nicht sicher genug
     static double Ziehe(double b) { double best = 0, wert = double.MaxValue; for (double q = Math.Floor(b * 4) / 4 - .25; q < b + .5; q += .25) { double w = Math.Abs(b - q) + (Math.Abs(q * 2 - Math.Round(q * 2)) > .01 ? .03 : 0); if (w < wert) { wert = w; best = q; } } return best; } // gerade Achtel haben einen kleinen Vorsprung
     // Das Tempo einer freien Aufnahme: Bei welchem liegen die Schläge am besten auf Sechzehnteln? Nahe am Tempo vom Set ist wahrscheinlicher
     public static double Tempo(double[] t, double um, out double guete) {
         guete = 0; if (t.Length < 4) return um; double best = um, wert = double.MinValue; for (double b = 62; b < 185; b *= 1.004) { double sech = 15 / b, x = 0, y = 0, ax = 0, ay = 0; foreach (double z in t) { double p = 2 * Math.PI * (z - t[0]) / sech; x += Math.Cos(p); y += Math.Sin(p); ax += Math.Cos(p / 2); ay += Math.Sin(p / 2); } double r = Math.Sqrt(x * x + y * y) / t.Length, ra = Math.Sqrt(ax * ax + ay * ay) / t.Length, w = r + .45 * ra - .5 * Math.Pow(Math.Log(b / um, 2), 2) - .12 * b / 120; if (w > wert) { wert = w; best = b; guete = Math.Max(r, ra); } } return best; }
+    // Für ganze Kreise muss es genauer sein: Über viele Schläge summiert sich jeder kleine Fehler
+    public static double Feiner(double[] t, double bpm) { double best = bpm, wert = -1; for (double b = bpm * .985; b < bpm * 1.015; b *= 1.0002) { double w = Einig(t.Select(x => (x - t[0]) * b / 60).ToArray(), .25); if (w > wert) { wert = w; best = b; } } return Math.Abs(best - Math.Round(best)) < .12 ? Math.Round(best) : best; }
     static double Takte(double bis) { double t = 4; while (t < bis - .13 && t < 32) t *= 2; return t; }
     void Schlagnoten() {
         var l = Einsaetze; if (l.Count == 0) return; bool frei = Schlaege <= 0; var s = l.Select(x => x.Platz).ToArray(); SchlagLang = frei ? Takte(s.Last() + .25) : Schlaege;
@@ -86,7 +90,13 @@ class Wandel {
         Schlag = da.Values.OrderBy(n => n.T).ThenBy(n => n.M).ToList(); }
 
     // ---------- Tonhöhe, alle 10 Millisekunden ----------
-    double[] ton, stark; double tor; public double Boden { get { return tor; } }
+    double[] ton, stark; double tor;
+    // Für das Instrument: ein einzelner Ton oder alles, und wie hoch er ist. -1 = keine klare Höhe
+    public int Teile { get { return Math.Max(Gesungen.Count, Einsaetze.Count); } }
+    public void Stueck(bool eins, out double von, out double bis) {
+        double ende = D.Length / (double)Rate; if (eins && Gesungen.Count > 0 && (IstMelodie || Einsaetze.Count == 0)) { var g = Gesungen.OrderByDescending(x => Math.Min(1.2, x.Bis - x.Von)).First(); von = Math.Max(0, g.Von - .02); bis = Math.Min(ende, g.Bis + .06); return; }
+        if (eins && Einsaetze.Count > 0) { var e = Einsaetze.OrderByDescending(x => x.Kraft).First(); double nach = Einsaetze.Where(x => x.T > e.T + .12).Select(x => x.T - .015).DefaultIfEmpty(ende).First(); von = Math.Max(0, e.T - .006); bis = Math.Min(ende, Math.Min(nach, e.T + 1.5)); return; } Fund.Zuschnitt(new Wav { D = D, Rate = Rate }, false, out von, out bis); }
+    public double Tonmitte(double von, double bis) { var l = new List<double>(); int a = Math.Max(0, (int)(von * 100)), b = Math.Min(ton == null ? 0 : ton.Length, (int)(bis * 100)); for (int t = a; t < b; t++) if (ton[t] > 0) l.Add(ton[t]); return l.Count < 7 || l.Count < (b - a) * .25 ? -1 : Quantil(l, .5); }
     IEnumerable<double> Tonhoehen() {
         int je = Rate / 100, zahl = D.Length / je; ton = new double[zahl]; stark = new double[zahl]; for (int t = 0; t < zahl; t++) { double s = 0; int z = 0; for (int i = Math.Max(0, t * je - je); i < Math.Min(D.Length, t * je + je); i++) { s += D[i] * D[i]; z++; } stark[t] = 10 * Math.Log10(s / Math.Max(1, z) + 1e-10); } double hoch = Quantil(stark, .97), still = Quantil(stark, .06); tor = Math.Max(hoch - 32, Math.Min(still + 9, hoch - 14)); yield return 0;
         const int stueck = 60, rand = 12; for (int von = 0; von < zahl; von += stueck) { // in Stücken, jedes mit etwas Rand
