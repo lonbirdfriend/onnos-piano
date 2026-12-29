@@ -129,15 +129,15 @@ partial class Studio : IDisposable {
     // Eine Spur, auf der an dieser Stelle Platz ist: am liebsten eine, auf der schon dasselbe Instrument spielt, sonst eine leere
     public int Spurfuer(Muster m, double start, double lang) { var l = Enumerable.Range(0, Spuren.Count).Where(s => Frei(s, start, lang)).ToList(); foreach (var s in l) if (Bausteine.Any(b => b.Spur == s && Klingt(b).Name == m.Mit.Name)) return s; foreach (var s in l) if (Bausteine.All(b => b.Spur != s)) return s; return l.Count > 0 ? l[l.Count - 1] : -1; }
     public IEnumerable<Muster> Eigene { get { return Bausteine.Select(b => b.M).Where(m => m.Eigen && !m.IstKlang).GroupBy(m => m.Id).Select(g => g.First()); } }
-    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr && !IstTaste(b)); foreach (var b in Bausteine) if (b.Spur > nr && !IstTaste(b)) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
+    public void SpurWeg(int nr) { if (Spuren.Count <= MinSpuren || ImRaum != null) return; lock (schloss) { lauf.Still(); Bausteine.RemoveAll(b => b.Spur == nr && !IstTaste(b)); foreach (var b in Bausteine) if (b.Spur > nr && !IstTaste(b)) b.Spur--; Spuren.RemoveAt(nr); if (P != null) P.SpurWeg(nr); } Neu(); }
     public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } if (P != null) P.Wirken(); } Version++; Geaendert = true; }
 
     // ---------- Rückgängig: Der ganze Song als Text, dazu die Datei, zu der er gehört ----------
     class Gemerkt { public string Text; public SongDatei Datei; } public SongDatei Datei;
-    readonly List<Gemerkt> zurueck = new List<Gemerkt>(), vor = new List<Gemerkt>(); public Func<string, Instrument> Such; public bool KannZurueck { get { return zurueck.Count > 0; } } public bool KannVor { get { return vor.Count > 0; } }
-    public void Merke() { DazuEinbauen(); var t = Text(); if (zurueck.Count == 0 || zurueck[zurueck.Count - 1].Text != t) zurueck.Add(new Gemerkt { Text = t, Datei = Datei }); else zurueck[zurueck.Count - 1].Datei = Datei; if (zurueck.Count > 80) zurueck.RemoveAt(0); vor.Clear(); Geaendert = true; }
+    readonly List<Gemerkt> zurueck = new List<Gemerkt>(), vor = new List<Gemerkt>(); public Func<string, Instrument> Such; public bool KannZurueck { get { return ImRaum != null ? ImRaum.Kann(false) : zurueck.Count > 0; } } public bool KannVor { get { return ImRaum != null ? ImRaum.Kann(true) : vor.Count > 0; } }
+    public void Merke() { DazuEinbauen(); if (ImRaum != null) { ImRaum.Merke(); Geaendert = true; return; } var t = Text(); if (zurueck.Count == 0 || zurueck[zurueck.Count - 1].Text != t) zurueck.Add(new Gemerkt { Text = t, Datei = Datei }); else zurueck[zurueck.Count - 1].Datei = Datei; if (zurueck.Count > 80) zurueck.RemoveAt(0); vor.Clear(); Geaendert = true; }
     public void Vergiss() { zurueck.Clear(); vor.Clear(); }
-    public bool Zurueck() { return Tausch(zurueck, vor); } public bool Vor() { return Tausch(vor, zurueck); }
+    public bool Zurueck() { return ImRaum != null ? ImRaum.Geh(false) : Tausch(zurueck, vor); } public bool Vor() { return ImRaum != null ? ImRaum.Geh(true) : Tausch(vor, zurueck); }
     bool Tausch(List<Gemerkt> von, List<Gemerkt> nach) { if (dazu != null) Halt(); var jetzt = Text(); while (von.Count > 0 && von[von.Count - 1].Text == jetzt) von.RemoveAt(von.Count - 1); if (von.Count == 0) return false; var t = von[von.Count - 1]; von.RemoveAt(von.Count - 1); nach.Add(new Gemerkt { Text = jetzt, Datei = Datei }); Lies(t.Text); Datei = SongDatei.Noch(t.Datei); Geaendert = true; return true; }
 
     // ---------- Abspielen ----------

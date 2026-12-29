@@ -77,7 +77,7 @@ enum Lieferung {
     ]
     private static let regeln: String = {
         let ich = "'self' onno:"
-        return "default-src \(ich); script-src \(ich) 'wasm-unsafe-eval'; style-src \(ich) 'unsafe-inline'; img-src \(ich) blob: data:; font-src \(ich); media-src \(ich) blob:; worker-src \(ich) blob:; connect-src \(ich) https://*.supabase.co \(Werte.seite); frame-src 'self' blob:; base-uri 'none'; form-action 'self'; object-src 'none'"
+        return "default-src \(ich); script-src \(ich) 'wasm-unsafe-eval'; style-src \(ich) 'unsafe-inline'; img-src \(ich) blob: data:; font-src \(ich); media-src \(ich) blob:; worker-src \(ich) blob:; connect-src \(ich) https://*.supabase.co wss://*.supabase.co \(Werte.seite); frame-src 'self' blob:; base-uri 'none'; form-action 'self'; object-src 'none'"
     }()
 
     static func art(_ name: String) -> String { arten[(name as NSString).pathExtension.lowercased()] ?? "application/octet-stream" }

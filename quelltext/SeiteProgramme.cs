@@ -48,6 +48,7 @@ partial class Fenster {
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
             { "pult", () => ProbePultKern(ok) }, // PultProbe.cs
+            { "raum", () => ProbeRaum(ok, foto) }, { "raumfunk", () => ProbeRaumFunk(ok) }, { "raumbild", () => ProbeRaumBild(ok, foto) }, { "raumpegel", () => ProbeRaumPegel(ok) }, { "raumlast", () => ProbeRaumLast(ok) }, // RaumProbe.cs
             { "djseite", () => ProbeDjSeite(ok, foto) }, // SeitePultProbe.cs
             { "publikum", () => ProbePublikum(ok, foto) }, // PublikumProbe.cs
             { "sets", () => ProbeSets(ok, foto) }, // PultSetsProbe.cs

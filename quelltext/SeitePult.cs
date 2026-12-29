@@ -89,7 +89,7 @@ partial class Fenster {
     void DjZurueck(bool vor) { if (djBuehne) { DjFest(); return; } if (pult.NimmtAuf) return; DjBlaseZu(); if (vor ? dj.Vor() : dj.Zurueck()) { DjNeu(); if (djKasten == "mehr") DjKastenZeigen("mehr"); } }
     void DjBuehne(bool an) { djBuehne = an; DjBlaseZu(); if (an && djKasten != "pult" && djKasten != "mehr") DjKastenZeigen("pult"); DjNeu(); Hinweis(an ? "dj-zu" : "dj-auf", an ? "Bühne frei. Jetzt kann nichts mehr verrutschen." : "Du kannst wieder bauen.", cGelb); }
     void DjFest() { Hinweis("dj-zu", "Das Schloss ist zu. Mach es oben auf, dann kannst du bauen.", cGelb); }
-    void DjSpiel() { if (dj == null) return; if (dj.Spielt || dj.Wartet) { dj.Halt(); return; } if (pult.Letzte < 0) return; int r = pult.AktuelleSzene; if (r < 0 || !pult.HatWas(r)) r = Enumerable.Range(0, Studio.Pult.Reihen).First(pult.HatWas); pult.Starte(r); }
+    void DjSpiel() { if (dj == null || RaumSpielt()) return; if (dj.Spielt || dj.Wartet) { dj.Halt(); return; } if (pult.Letzte < 0) return; int r = pult.AktuelleSzene; if (r < 0 || !pult.HatWas(r)) r = Enumerable.Range(0, Studio.Pult.Reihen).First(pult.HatWas); pult.Starte(r); }
     void DjSpielKnopf() { DjSpiel(); if (pult.Letzte < 0) Hinweis("ph-plus-bold", "Tipp auf ein leeres Feld und such dir was aus.", cGelb); }
 
     // ---------- In jedem Bild ----------

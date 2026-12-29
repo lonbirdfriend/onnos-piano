@@ -1,0 +1,177 @@
+# DJ-Set und Studio: Räume, zusammen spielen (SeiteRaum.cs, RaumBild.cs)
+Zusammen	Together
+Zusammen spielen	Play together
+Mit anderen zusammen Musik machen, jeder an seinem Gerät	Make music with others, each on their own device
+Bis zu acht an einem DJ-Set, jeder an seinem Gerät. Ohne Konto, und Namen gibt es keine: Hier ist jeder ein Tier.	Up to eight on one DJ set, each on their own device. No account and no names: everyone here is an animal.
+Bis zu acht an einem Song, jeder an seinem Gerät. Ohne Konto, und Namen gibt es keine: Hier ist jeder ein Tier.	Up to eight on one song, each on their own device. No account and no names: everyone here is an animal.
+Raum aufmachen	Open a room
+Mit deinem Set, wie es gerade ist	With your set, just as it is
+Mit deinem Song, wie er gerade ist	With your song, just as it is
+Anklopfen	Knock
+Mit den vier Wörtern von den anderen	With the four words you were given
+Kurz für die Erwachsenen	A quick word for the grown-ups
+Wer den Link oder die vier Wörter hat, kann anklopfen. Rein kommt nur, wen ihr reinlasst.	Anyone with the link or the four words can knock. Only the people you let in get in.
+Im Raum gibt es nur Musik und ein paar Zeichen zum Tippen. Keinen Chat, keine Namen, keine Aufnahmen.	A room holds music and a few signs to tap. No chat, no names, no recordings.
+Alles läuft verschlüsselt übers Internet, gespeichert wird nichts. Sind die drei Wörter auf beiden Geräten gleich, liest niemand heimlich mit.	Everything is sent encrypted over the internet, and nothing is stored. If the three words match on both devices, nobody is secretly reading along.
+Gebt Link und Wörter nur Leuten, die ihr kennt.	Only give the link and the words to people you know.
+Die Räume machen gerade Pause. Versuch es später noch einmal.	The rooms are having a break. Try again later.
+Räume brauchen Windows 10 oder neuer. Im Browser geht es auch hier.	Rooms need Windows 10 or newer. In the browser they work here too.
+Gerade kein Netz. Räume brauchen Internet.	No connection just now. Rooms need the internet.
+Dein Set ist zu groß für einen Raum. Nimm ein paar Kacheln weg.	Your set is too big for a room. Take a few tiles away.
+Dein Song ist zu groß für einen Raum. Nimm ein paar Bausteine weg.	Your song is too big for a room. Take a few blocks away.
+Du bist eingeladen!	You’re invited!
+Jemand macht gerade ein DJ-Set und hätte dich gern dabei.	Someone is playing a DJ set and would love you to join in.
+Jemand baut gerade einen Song und hätte dich gern dabei.	Someone is building a song and would love you to join in.
+Wie heißen die vier Wörter?	What are the four words?
+Sie stehen bei dem, der den Raum aufgemacht hat. Tipp auf den Anfangsbuchstaben.	Whoever opened the room can see them. Tap the first letter.
+Klopf, klopf …	Knock, knock …
+Wir schauen, ob jemand da ist.	Let’s see if anyone is in.
+Angeklopft!	You’ve knocked!
+Gleich macht jemand auf. Fragt jemand, wer da ist, dann sag diese drei Wörter:	Someone will open up in a moment. If they ask who’s there, say these three words:
+Die Tür geht auf …	The door is opening …
+Einen Augenblick, die Musik kommt gleich.	One moment, the music is on its way.
+Verbindung …	Connecting …
+Das bist du!	That’s you!
+Das bist du	That’s you
+Du bist drin. Zwei Spuren gehören dir, da liegt schon etwas drauf.	You’re in. Two tracks are yours, with something on them already.
+Du bist drin. Was du änderst, hören alle.	You’re in. Everyone hears what you change.
+Zeichen	Signs
+Den anderen zuwinken	Wave to the others
+Wieder laut	Sound on
+Nur bei dir ist es gerade still	It’s only quiet on your side
+Jetzt ist es nur bei dir still. Die anderen spielen weiter.	It’s quiet on your side only. The others play on.
+Einladen	Invite
+Raum	Room
+Einladen, Tür zumachen, gehen	Invite, close the door, leave
+Wer darf was, und gehen	Who may do what, and leaving
+Im Raum bleibst du beim DJ-Set.	While you’re in the room, you stay with the DJ set.
+Im Raum bleibst du im Studio.	While you’re in the room, you stay in the Studio.
+Im Raum bleibt ihr bei diesem Song.	While you’re in the room, you all stay with this song.
+Im Raum bleibt ihr bei diesem Set.	While you’re in the room, you all stay with this set.
+Raum verlassen	Leave the room
+Für alle zumachen	Close for everyone
+Euer Raum	Your room
+Sag den anderen diese vier Wörter oder schick ihnen den Link.	Tell the others these four words, or send them the link.
+Link kopieren	Copy the link
+Der Link ist kopiert. Schick ihn deinen Freunden.	Link copied. Send it to your friends.
+Komm in meinen Raum, wir machen ein DJ-Set!	Come to my room, we’re playing a DJ set!
+Komm in meinen Raum, wir bauen einen Song!	Come to my room, we’re building a song!
+{0} macht die Tür auf und zu.	{0} minds the door.
+Alle dürfen alles	Everyone may do everything
+Sonst gehören jedem die Spuren in seiner Farbe.	Otherwise everyone has the tracks in their own colour.
+Hier dürfen alle alles.	Everyone may do everything here.
+Die Tür ist offen	The door is open
+Zu heißt: Niemand Neues kann anklopfen.	Closed means nobody new can knock.
+An meine Spuren dürfen alle	Everyone may use my tracks
+Dann können die anderen dort auch tippen und bauen.	Then the others can tap and build there too.
+Gehst du, passt der Nächste auf die Tür auf.	If you leave, the next one minds the door.
+{0} möchte rein.	{0} would like to come in.
+Dort steht: {0}, {1}, {2}	Their three words: {0}, {1}, {2}
+Reinlassen	Let in
+Nimm die!	Take this one!
+Du!	You!
+Du bist dran!	Your turn!
+{0} sagt: Du bist dran!	{0} says: your turn!
+Winken	Wave
+Gleich Pause	Break soon
+Gleich Pause!	Break soon!
+Noch mal!	Again!
+Toll!	Lovely!
+Tanz mit!	Dance along!
+Die Verbindung hakt gerade.	The connection is stuttering.
+Passt auf die Tür auf.	Minds the door.
+Spielt mit.	Playing along.
+Hinausbitten	Ask to leave
+Ja, hinausbitten	Yes, ask to leave
+Sicher? Danach gelten vier neue Wörter und ein neuer Link.	Sure? After that there are four new words and a new link.
+Alle halten. Und jetzt loslassen!	Everyone’s holding. Now let go!
+{0} von {1} halten den Drop.	{0} of {1} are holding the drop.
+Gleich …	Nearly …
+Gleich ist Stille	Silence coming up
+Gleich: {0}	Coming up: {0}
+Zeile {0}	Row {0}
+{0} sagt tschüss.	{0} says goodbye.
+{0} hat kein Netz mehr.	{0} has lost the connection.
+{0} baut hier gerade.	{0} is working on this one.
+Jetzt passt du auf die Tür auf. Oben lädst du ein.	You’re minding the door now. Invite people at the top.
+{0} schickt zu viel auf einmal. Kurz hören wir weg.	{0} is sending too much at once. We’ll look away for a moment.
+Das ist zu groß für den Raum. Die anderen hören es nicht.	That’s too big for the room. The others won’t hear it.
+Das gehört gerade jemand anderem.	That belongs to someone else just now.
+Deine Zeile kommt schon. Einen Takt noch.	Your row is on its way. One more bar.
+{0} war schneller. Gleich bist du dran.	{0} was quicker. You’re next.
+Die Platte anhalten darf nur, wer auf die Tür aufpasst.	Only the one minding the door may stop the record.
+Die anderen hören hier einen Ersatz. Mach Musik daraus, dann hören alle dasselbe.	The others hear a stand-in here. Make it music and everyone hears the same.
+Mach Musik daraus	Make it music
+Deine Aufnahme bleibt bei dir. Die anderen hören hier einen Ersatz.	Your recording stays with you. The others hear a stand-in here.
+Diesmal hat niemand aufgemacht.	Nobody opened up this time.
+Der Raum ist voll. Acht Tiere passen hinein.	The room is full. It fits eight animals.
+Eure Programme sind verschieden alt. Holt euch beide die neueste Fassung.	Your versions don’t match. Both of you, please get the latest one.
+Der Raum wurde zugemacht.	The room has been closed.
+Du bist nicht mehr im Raum.	You’re no longer in the room.
+Da ist niemand. Stimmen die vier Wörter noch?	Nobody’s in. Are the four words still right?
+Die Verbindung klappt gerade nicht. Versuch es gleich noch einmal.	The connection isn’t working just now. Try again in a moment.
+Mit diesem Raum stimmt etwas nicht. Lass dir einen neuen Link geben.	Something’s not right with this room. Ask for a new link.
+Schön war’s!	That was fun!
+Magst du das Set behalten, das ihr gebaut habt?	Would you like to keep the set you built together?
+Magst du den Song behalten, den ihr gebaut habt?	Would you like to keep the song you built together?
+Es liegt dann bei dir auf dem Brett.	It stays with you, ready to play.
+Mein altes Set	My old set
+Mein alter Song	My old song
+Alles wieder wie vor dem Raum.	Everything as it was before the room.
+Das Set gehört jetzt auch dir. Dein altes liegt bei deinen Sets.	The set is yours now too. Your old one is with your sets.
+Der Song gehört jetzt auch dir. Dein alter liegt bei deinen Songs.	The song is yours now too. Your old one is with your songs.
+Vor dem Raum	Before the room
+Zusammen gebaut	Built together
+# Die Tiere
+Die Krabbe	The crab
+Die Robbe	The seal
+Der Frosch	The frog
+Der Fuchs	The fox
+Die Eule	The owl
+Die Katze	The cat
+Der Hase	The hare
+Der Bär	The bear
+Eine Krabbe	A crab
+Eine Robbe	A seal
+Ein Frosch	A frog
+Ein Fuchs	A fox
+Eine Eule	An owl
+Eine Katze	A cat
+Ein Hase	A hare
+Ein Bär	A bear
+# Namen, die Szenen im Raum haben dürfen
+Anfang	Intro
+Strophe	Verse
+Drop	Drop
+Ende	Ending
+Intro	Intro
+Aufbau	Build-up
+Brücke	Bridge
+Zwischenspiel	Interlude
+Höhepunkt	Peak
+Ruhig	Calm
+Leise	Quiet
+Nur Schlagzeug	Drums only
+Alles zusammen	Everything at once
+Schluss	Finish
+Durchatmen	Breather
+Finale	Finale
+Vorspiel	Prelude
+Mitte	Middle
+Die vier Wörter gelten nur eine Viertelstunde. Der Link geht noch.	The four words only last a quarter of an hour. The link still works.
+Neue Wörter	New words
+Hier war es lange still. Gleich geht der Raum zu.	It’s been quiet in here for a while. The room will close soon.
+Wir sind noch da	We’re still here
+An der Tür war zu viel los. Jetzt ist sie zu.	Too much going on at the door. It’s shut now.
+Eine Stunde lang war es still. Der Raum ist zu.	It was quiet for an hour. The room is closed.
+An dieser Tür antwortet noch jemand anders. Lass dir neue Wörter geben.	Someone else is answering at this door too. Ask for new words.
+Reinhören geht im Raum nicht, da läuft schon eure Musik.	You can’t listen in while you’re in a room. Your own music is playing.
+{0} sucht hier das Set aus.	{0} picks the set in here.
+Ja, für alle	Yes, for everyone
+Lieber nicht	Better not
+Ein anderes Set für alle?	A different set for everyone?
+Dann liegt bei allen etwas anderes auf dem Brett, auch auf den Spuren der anderen.	Everyone’s board will change, including the other players’ tracks.
+Das Brett ist leer, bei allen.	The board is empty, for everyone.
+Das neue Set liegt bei allen auf.	The new set is on everyone’s board.
+Dein Mitschnitt wartet auf dich, bis du den Raum verlässt.	Your recording will wait for you until you leave the room.
+Dein Mitschnitt aus dem Raum ist noch da.	Your recording from the room is still here.

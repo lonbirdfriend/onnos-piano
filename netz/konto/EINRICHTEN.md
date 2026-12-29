@@ -190,6 +190,7 @@ Projekt > **Settings > Environment Variables**, für Production:
 | `KONTO_SCHLUESSEL` | `sb_publishable_…` | nein |
 | `KONTO_WEGE` | aus `google,apple,mail,passwort`, nur was eingerichtet ist. `passwort` und `mail` erst nach Schritt 3.4 | nein |
 | `SEITE` | `https://DEINE-DOMAIN.de` | nein |
+| `RAEUME` | leer lassen. `aus` schaltet die gemeinsamen Räume ab, auch in den Programmen und Apps | nein |
 | `GITHUB_MELDUNGEN_REPO` | `dein-name/repo-name` | nein |
 | `GITHUB_MELDUNGEN_TOKEN` | `github_pat_…` | **ja**, als „Sensitive“ |
 | `MELDE_SCHLUESSEL` | `melde_…` | **ja**, als „Sensitive“ |
@@ -202,7 +203,7 @@ Für Preview die Variablen weglassen oder ein zweites Supabase-Projekt nehmen, s
 
 Alles Übrige steht schon im Projekt und braucht nichts von dir:
 
-- `vercel.json` sagt Vercel, was gebaut wird (`bash netz/vercel.sh`), welche Adressen es gibt und welche Sicherheitsregeln gelten. Die Content-Security-Policy darin ist wichtig: Der Ausweis liegt im Browser, und sie verhindert, dass fremder Code ihn liest. Die Seite darf deshalb keine eingebetteten Skripte haben. Wer Supabase mit eigener Domain benutzt, trägt sie dort bei `connect-src` ein.
+- `vercel.json` sagt Vercel, was gebaut wird (`bash netz/vercel.sh`), welche Adressen es gibt und welche Sicherheitsregeln gelten. Die Content-Security-Policy darin ist wichtig: Der Ausweis liegt im Browser, und sie verhindert, dass fremder Code ihn liest. Die Seite darf deshalb keine eingebetteten Skripte haben. Wer Supabase mit eigener Domain benutzt, trägt sie dort bei `connect-src` ein, einmal mit `https://` und für die Räume einmal mit `wss://`.
 - Die drei Funktionen liegen in `api/` und laufen in Frankfurt (`fra1`). **[auf Vercel ungeprüft: Zeigt das Dashboard bei den Funktionen eine andere Region, dort „fra1“ wählen]**
 - „Root Directory“ in den Projekteinstellungen bleibt leer.
 

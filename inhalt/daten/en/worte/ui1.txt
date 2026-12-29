@@ -65,7 +65,7 @@ Alles zurück	Put it all back
 Zur Probe: {0}	Trying out: {0}
 Zur Probe: {0} und {1}	Trying out: {0} and {1}
 Zur Probe: {0} Teile	Trying out: {0} items
-Zusammen	Total
+Insgesamt	Total
 {0} und {1}	{0} and {1}
 Neujahr	New Year
 Winterzeit	Wintertime
