@@ -49,7 +49,7 @@ partial class Studio {
     public int Verschub(Muster m, Instrument i) { return tonart == 0 || m.Beat || m.IstKlang || !Stimmbar(i) ? 0 : Versatz; }
     // Selbst gespielt wird, wie es klingen soll; aufgeschrieben wird es in C
     int Geschrieben(int ton, Muster m) { ton -= Verschub(m, m.Mit); while (ton < 0) ton += 12; return ton; }
-    public void SetzeTonart(int t) { t = (t % 12 + 12) % 12; if (t == tonart || NimmtAuf) return; if (dazu != null) Halt(); ProbeAus(); lock (schloss) { tonart = t; lauf.Still(); } Neu(); }
+    public void SetzeTonart(int t) { t = (t % 12 + 12) % 12; if (t == tonart || NimmtAuf) return; if (dazu != null) Halt(); ProbeAus(); lock (schloss) { tonart = t; Stille(); } Neu(); }
     // In der Datei steht die Tonart nur, wenn es nicht C ist. Ältere Fassungen überlesen die Zeile
     void TonartSchreib(System.Text.StringBuilder r) { if (tonart != 0) r.AppendLine("tonart|" + tonart); }
     static int TonartAus(string[][] z) { var t = z.LastOrDefault(x => x[0] == "tonart"); return t == null ? 0 : (int)Z(t[1], 0, 11); }
