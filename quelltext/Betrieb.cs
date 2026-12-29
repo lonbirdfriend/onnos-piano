@@ -29,7 +29,7 @@ partial class Fenster {
     bool WachBleiben { get {
         double still = Jetzt - wachZeit; if (WindowState == WindowState.Minimized) return false; if (still < 300) return true;
         if (ruhe != null) return Jetzt - ruheAuf < 1800; // der Spaziergang soll zu sehen sein, aber nicht die ganze Nacht leuchten
-        return still < 1800 && (laeuft && modus != "ueben" || automat != null && automat.Zustand == "spiel" && !automat.Steht || loop.Spielt || studio != null && studio.Spielt); } }
+        return still < 1800 && (laeuft && modus != "ueben" || automat != null && automat.Zustand == "spiel" && !automat.Steht || loop.Spielt || DjLaeuft || studio != null && studio.Spielt); } }
     // Ohne „dauerhaft“ stellt der Aufruf nur Windows' Leerlaufuhr zurück. Danach gelten die eingestellten Zeiten von selbst wieder
 #if NETZ
     bool Wachhalten() { bool w = WachBleiben; if (w != wachGesagt) { wachGesagt = w; System.Windows.Media.Leinwand.B.Sag("wach", w ? "1" : "0"); } return w; }
@@ -42,7 +42,7 @@ partial class Fenster {
     bool Davor(bool start) {
         if (anfang != null) return true;
         if (titel == null && automat == null && (decke.Visibility != Visibility.Visible || auswertung != null)) return false;
-        if (!start) return !(loop.NimmtAuf || loop.Spielt || loop.Beat != null || laeuft || studio != null && studio.Spielt);
+        if (!start) return !(loop.NimmtAuf || loop.Spielt || loop.Beat != null || laeuft || dj != null && dj.Spielt || studio != null && studio.Spielt);
         if (titel != null) titel.Los(); else if (automat != null) automat.Knopf(); return true; }
 
     // ---------- Kein Lautsprecher ----------

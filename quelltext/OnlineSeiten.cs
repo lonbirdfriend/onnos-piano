@@ -107,7 +107,7 @@ partial class Fenster {
     const string zuletztSong = "Eigene Studio-Songs/Zuletzt.song"; static bool ZuletztGleich(Standpaket a, Standpaket b, string was = zuletztSong) { string x, y; a.Dateien.TryGetValue(was, out x); b.Dateien.TryGetValue(was, out y); return x == y; }
     // Nur in einer Pause: nie mitten im Lied, in einer Aufnahme, einer Lektion oder über einer offenen Seite. Der Song im Studio wird nie unter den Händen ausgetauscht
     internal bool OnlineFrei(Standpaket neu, Standpaket alt) {
-        if (laeuft || loop.NimmtAuf || loop.Spielt || loop.Beat != null || titel != null || anfang != null || tour != null || ruhe != null || tippt != null || UebungLaeuft || decke.Visibility == Visibility.Visible && !KontoOffen || Mouse.LeftButton == MouseButtonState.Pressed || Suchfeld.Aktiv != null) return false;
+        if (laeuft || DjLaeuft || loop.NimmtAuf || loop.Spielt || loop.Beat != null || titel != null || anfang != null || tour != null || ruhe != null || tippt != null || UebungLaeuft || decke.Visibility == Visibility.Visible && !KontoOffen || Mouse.LeftButton == MouseButtonState.Pressed || Suchfeld.Aktiv != null) return false;
         if (!DjOnlineFrei(neu, alt)) return false; if (studio == null) return true; if (studio.Spielt || studio.NimmtAuf || studio.Dazu != null) return false; return ZuletztGleich(neu, alt) || tab != "Studio" && !studio.Geaendert; }
     // Manches steht schon auf der Seite oder ist gemerkt. Das wird hier nachgezogen
     internal void OnlineFrisch(Spielstand s, bool offen, bool dazu, Standpaket neu, Standpaket alt) {

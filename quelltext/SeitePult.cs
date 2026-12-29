@@ -25,6 +25,8 @@ partial class Fenster {
     Brett brett; Klangfeld djFeld; Sofort djTasten; HalteKnopf djDrop; readonly List<HalteKnopf> djHalte = new List<HalteKnopf>(); Taktlampen djLampen; Border djRechts; ColumnDefinition djSpalte; Grid djMitte, djBlase; DockPanel djLeiste; Button djSpiel, djRueck, djVor, djSchloss, djName, djMit; TextBlock djMitText; Border djMenge; bool djBuehne, djEng, djSchmal; string djKasten = "pult"; int djVersion = -1; double djZeit, djLoopBpm = -1, djLoopSeit; int djLoopStand = -1;
     bool DjDarf(int spur) { return djDarf == null || djDarf(spur); }
     void DjNein(int spur) { Hinweis("st-person", "Diese Spur spielt gerade jemand anders.", cGelb); }
+    // Hier spielt jemand auf oder ist mit anderen im Raum: Onno redet nicht dazwischen, der Bildschirm bleibt an, Updates warten
+    bool DjLaeuft { get { return raum != null || dj != null && dj.Spielt; } }
     void DjAn() {
         djEigenerKlang = KlangZeigen; // PultKlang.cs
         if (dj != null) return; StudioPakete.Alle(instrumente); dj = new Studio(klang, true) { Such = StudioSuch, Metronom = false, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))) }; klang.Mitschnitt += dj.Hoert; dj.Los(); Closed += (s, e) => dj.Dispose();
