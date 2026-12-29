@@ -20,7 +20,7 @@ partial class Studio {
     // ---------- Viele Spuren auf einmal: alle ein wenig leiser, damit es nicht zerrt ----------
     public static double Enge = 1; double Platzmacher() { if (Bausteine.Count < 7) return 1; int n = 0; foreach (var b in Bausteine) { int z = 0; foreach (var c in Bausteine) if (c.Start <= b.Start && c.Ende > b.Start) z++; n = Math.Max(n, z); } return n <= 6 ? 1 : Math.Sqrt(6.0 / n); }
     static Instrument Angeglichen(string id, Instrument i) { var m = StudioPakete.NachId(id); return m != null && m.Mit.Name == i.Name && m.Mit.Datei == i.Datei ? m.Mit : i; }
-    public bool HatLoops { get { return Bausteine.Any(b => b.M.Art == "loop"); } }
+    public bool HatLoops { get { return Bausteine.Any(b => b.M.Art == "loop" || Wellenklang.Leicht(b)); } }
     public List<string> Fehlend { get { return Bausteine.Where(b => b.M.Mit.Fehlt).Select(b => b.M.Mit.Name).Distinct().ToList(); } }
 }
 
@@ -47,7 +47,7 @@ static class LoopKlaenge {
     static Instrument Baue(Fassung f) {
         lock (bau) { lock (alle) { var da = alle.Find(f.Passt); if (da != null) { da.Zuletzt = ++zaehler; return da.Mit; } } try { f.Mit = Baue(f.Roh, Faktor(f.Roh, f.Lang, f.Bpm)); } catch (Exception) { f.Mit = f.Roh; }
             lock (alle) { f.Zuletzt = ++zaehler; alle.Add(f); foreach (var x in alle.Where(f.Derselbe).OrderByDescending(x => x.Zuletzt).Skip(Behalten).Where(x => !x.SoSchnell(f)).ToList()) { alle.Remove(x); if (x.Mit != x.Roh) try { File.Delete(x.Mit.Datei); } catch (IOException) { } catch (UnauthorizedAccessException) { } } } Stand++; return f.Mit; } }
-    public static Task[] Laufende { get { lock (alle) return arbeit == null ? new Task[0] : new[] { arbeit }; } }
+    public static Task[] Laufende { get { var w = Wellenklang.Arbeit; lock (alle) return new[] { w, arbeit }.Where(x => x != null).ToArray(); } }
     static Instrument Baue(Instrument roh, double faktor) { var s = Strecke(Klangdatei.Lies(roh.Quelle), faktor); return new Instrument { Gruppe = roh.Gruppe, Name = roh.Name, Symbol = roh.Symbol, Kennung = roh.Kennung, Pegel = roh.Pegel, Quelle = roh.Quelle, Sek = s.Sekunden, Bild = roh.Bild, Datei = s.Sf2() }; }
     // Mitte und Seite getrennt, damit das Bild links und rechts beim Strecken stehen bleibt
     public static Klangdatei Strecke(Klangdatei k, double faktor) { Func<float[], float[]> r = x => Klangkunst.TempoOhneTon(new Wav { D = x, Rate = k.Rate }, faktor).D; if (k.R == null) return new Klangdatei { Rate = k.Rate, L = r(k.L) }; int n = k.L.Length; float[] m = new float[n], s = new float[n]; for (int i = 0; i < n; i++) { m[i] = (k.L[i] + k.R[i]) / 2; s[i] = (k.L[i] - k.R[i]) / 2; } m = r(m); s = r(s); n = Math.Min(m.Length, s.Length); var e = new Klangdatei { Rate = k.Rate, L = new float[n], R = new float[n] }; for (int i = 0; i < n; i++) { e.L[i] = m[i] + s[i]; e.R[i] = m[i] - s[i]; } return e; }
@@ -56,7 +56,7 @@ static class LoopKlaenge {
 // Wellenbild eines Klangs für die Kacheln, nebenher gelesen
 static class Klangbild {
     static readonly float[] leer = new float[0]; static readonly HashSet<Instrument> dran = new HashSet<Instrument>(); public static volatile int Stand;
-    public static float[] Hole(Instrument i) { if (i.Bild != null) return i.Bild; if (i.Quelle == null) return leer; lock (dran) if (!dran.Add(i)) return leer; Task.Factory.StartNew(() => { try { i.Bild = Klangdatei.Lies(i.Quelle).Bild(64); } catch (Exception) { i.Bild = new[] { .1f, .1f }; } Stand++; }); return leer; }
+    public static float[] Hole(Instrument i) { if (i.Bild != null) return i.Bild; if (i.Quelle == null) return leer; lock (dran) if (!dran.Add(i)) return leer; Task.Factory.StartNew(() => { try { i.Bild = Wellenklang.Klein(i.Quelle); } catch (Exception) { i.Bild = new[] { .1f, .1f }; } Stand++; }); return leer; }
 }
 
 // Hebt den Song auf gute Lautstärke und fängt einzelne Spitzen weich ab, statt den ganzen Song ihretwegen leise zu machen

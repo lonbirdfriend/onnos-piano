@@ -48,7 +48,7 @@ partial class Fenster {
 #endif
         Decke(s, 620); }
     // Den Song aus dem Studio aufs Board
-    void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, studio.Text(), studio.Name); }
+    void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, Wellenklang.FuersNetz(studio.Text()), studio.Name); }
     // Ein Song vom Board: als Kopie ins Studio. Der eigene kommt vorher unter „Deine Songs“
     internal void SongVomBoard(string titel, string text) {
         DeckeZu(); if (tab != "Studio") Wechsle("Studio"); try { studio.Halt(); if (!SongSicher()) return; studio.Merke(); studio.Lies(text, true); studioDatei = null; studio.Name = EigeneKlaenge.Sauber(titel); studio.Anfang = 0; studio.SetzeBereich(-1, -1); unberuehrt = studio.Text(); if (kasten == "spur") kasten = "fertig"; strahl.SpurWahl = -1; strahl.Gewaehlt = null; BlockZeigen(null); StudioLinksZeigen(); StudioNeu(); strahl.Passe(); FehlendesMelden(); }
