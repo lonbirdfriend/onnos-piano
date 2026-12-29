@@ -157,7 +157,7 @@ partial class Klang : IDisposable {
         if (Stelle(kanal, i.Datei, i.Bank, i.Programm) != 0) throw new Exception(Spr.F("Instrument fehlt in {0}", i.Datei));
         Lautstaerke(kanal, i, laut);
     }
-    public void Lautstaerke(int kanal, Instrument i, double laut) { Fs.fluid_synth_cc(synth, kanal, 7, (int)Math.Min(127, 100 * Math.Sqrt(i.Pegel * laut))); } // Regler 7 wirkt quadratisch
+    public void Lautstaerke(int kanal, Instrument i, double laut) { GrenzeSpur(kanal, i.Pegel, laut); Fs.fluid_synth_cc(synth, kanal, 7, (int)Math.Min(127, 100 * Math.Sqrt(i.Pegel * laut))); } // Regler 7 wirkt quadratisch
     public void Band(int kanal, int programm) { if (kanal != 9) { try { Stelle(kanal, Standard, 0, programm); } catch (Exception e) { Melde(e.Message); } Fs.fluid_synth_cc(synth, kanal, 7, 88); } }
     public int Ton(int m) { var k = karte; return k == null || m < 0 || m > 127 ? m : k[m]; }
     // Eine Taste des Keyboards: sucht den passenden Ton und meldet sie dem Looper. Liefert den Ton, der klingt.
@@ -167,12 +167,12 @@ partial class Klang : IDisposable {
     public void MeinRad(int v) { Biege(0, v); var a = Mitschnitt; if (a != null) a(14, v & 127, v >> 7); }
     public Action<int, int> Horcher; /* nur für den Selbsttest */ public readonly int[] Eigen = new int[128]; public volatile int EigenSchlag; // wann welcher Ton zuletzt aus dem Lautsprecher kam, für LauscherSeite.cs
     // Ohne Lautsprecher bleibt es still: Der Motor rechnet dann nicht, die Töne stauten sich und knallten später alle zugleich los
-    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; if (k == 9) EigenSchlag = letzterTon; else if (t >= 0 && t < 128) Eigen[t] = letzterTon; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (t >= 0 && t < 128) Fs.fluid_synth_noteon(synth, k, t, v); }
-    public void Aus(int k, int t) { if (t >= 0 && t < 128) Fs.fluid_synth_noteoff(synth, k, t); }
+    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; if (k == 9) EigenSchlag = letzterTon; else if (t >= 0 && t < 128) Eigen[t] = letzterTon; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (grenze != null) GrenzeAn(k, t, v); if (t >= 0 && t < 128) Fs.fluid_synth_noteon(synth, k, t, v); }
+    public void Aus(int k, int t) { if (grenze != null) GrenzeAus(k, t); if (t >= 0 && t < 128) Fs.fluid_synth_noteoff(synth, k, t); }
     public void Formen(int k, int g, float v) { Fs.fluid_synth_set_gen(synth, k, g, v); } // Klangformung je Kanal: 8 Filter, 34 Einschwingen, 38 Ausklingen
     public void Regler(int k, int c, int v) { Fs.fluid_synth_cc(synth, k, c, v); }
     public void Biege(int k, int v) { Fs.fluid_synth_pitch_bend(synth, k, v); }
-    public void Laut(double g) { Fs.fluid_synth_set_gain(synth, (float)g); }
+    public void Laut(double g) { lautJetzt = g; Fs.fluid_synth_set_gain(synth, (float)(g * GrenzSenke)); }
     public void Dispose() { if (!zu) { for (int i = 0; i < belegt.Length; i++) Mehr(System.Threading.Interlocked.Exchange(ref belegt[i], null), -1); lock (fest) { foreach (var w in fest) Mehr(w, -1); fest.Clear(); } } zu = true; Schliesse(); }
 }
 

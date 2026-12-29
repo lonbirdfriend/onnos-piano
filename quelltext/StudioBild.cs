@@ -89,8 +89,9 @@ partial class Zeitstrahl : FrameworkElement {
     bool AmRand(Baustein b, double x) { double r = X(b.Ende); return r - x < Math.Min(Daumen.Mass(12, b == Gewaehlt ? 26 : 12), b.Lang * Schlag * (Daumen.Da && b == Gewaehlt ? .4 : .3)); }
     protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(e.GetPosition(this), e.ClickCount); }
     // Mit Punkten statt Ereignissen, damit der Selbsttest dieselben Wege geht
+    public Func<Baustein, bool> Gesperrt; // im Raum: daran baut gerade jemand anders
     public void Runter(Point p, int klicks) {
-        if (RunterMehr(p, klicks)) return; ab = p; abB = B(p.X); double top = Lineal + Akkordzeile, unten = top + Zeile * s.Spuren.Count;
+        if (Gesperrt != null) { var g = Bei(p); if (g != null && Gesperrt(g)) return; } if (RunterMehr(p, klicks)) return; ab = p; abB = B(p.X); double top = Lineal + Akkordzeile, unten = top + Zeile * s.Spuren.Count;
         if (p.X < Kopf) { if (p.Y < top) { if (s.Spuren.Count < Studio.MaxSpuren) { Vorher(); s.Spuren.Add(new StudioSpur()); s.Neu(); Nachher(); } return; } int n = SpurBei(p.Y); if (n < 0) return; double z = Zeile, q = Math.Min(38, z - 8); if (p.X > Kopf - 40) { Vorher(); s.Stumm(n, !s.Spuren[n].Stumm); Nachher(); return; } if (z >= 52 && p.X > q + 8 && p.Y > Y(n) + z / 2 + 4) { zug = 6; lautSpur = n; Vorher(); CaptureMouse(); LautBei(p.X); return; } SpurKlick(n); return; }
         if (p.Y < Lineal) { zug = 4; CaptureMouse(); return; } if (p.Y < top) { int t = (int)Math.Floor(abB / 4); if (t >= 0 && t < Studio.MaxTakte) AkkordKlick(t, new Point(X(t * 4) + Schlag * 2, top)); return; } if (p.Y > unten) { if (p.Y < LeisteOben - 5 || p.Y > LeisteOben + 20) { Waehle(null); return; } zug = 5; CaptureMouse(); UebersichtBei(p.X); return; }
         var b = Bei(p); if (b == null) { Waehle(null); return; } if (klicks == 2) { Waehle(b); if (Bearbeite != null) Bearbeite(b); return; } Waehle(b); griff = abB - b.Start; gezogen = b; zielSpur = b.Spur; zielStart = b.Start; zug = AmRand(b, p.X) ? 3 : 1; langVorher = b.Lang; if (zug == 3) Vorher(); CaptureMouse(); InvalidateVisual(); }

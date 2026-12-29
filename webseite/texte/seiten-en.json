@@ -87,7 +87,7 @@
   "titel": "Privacy",
   "h1": "Privacy",
   "entwurf": true,
-  "vor": "In short: no cookies, no adverts, nobody watching. Without an account, everything stays on your device unless you send a link or report a problem.",
+  "vor": "In short: no cookies, no adverts, nobody watching. Without an account, everything stays on your device unless you send a link, play with others in a room or report a problem.",
   "bloecke": [
    {
     "h": "Who is responsible",
@@ -114,21 +114,21 @@
     "h": "The Windows program",
     "p": [
      "Progress, recordings and settings are kept on your computer. There is no usage tracking. Only if you sign in is your progress kept online as well.",
-     "The program works without the internet. Only the update check goes online, and you can switch that off. When it does, GitHub (GitHub Inc., USA) sees your IP address. The legal basis is Art. 6 (1) (f) GDPR, our interest in getting faults fixed quickly. The version from the Microsoft Store does not check for updates itself; they come from the Store, and Microsoft’s privacy statement applies."
+     "The program works without the internet. The only thing that goes online by itself is the update check, and you can switch that off. When it does, GitHub (GitHub Inc., USA) sees your IP address. The legal basis is Art. 6 (1) (f) GDPR, our interest in getting faults fixed quickly. The version from the Microsoft Store does not check for updates itself; they come from the Store, and Microsoft’s privacy statement applies."
     ]
    },
    {
     "h": "The programs for Mac and Linux",
      "p": [
       "Progress, recordings and settings are kept on your computer, in a place of their own just for Onno. They stay there even if you remove the program, until you delete them. There are no adverts and no usage tracking, and these programs do not check for updates.",
-      "They work without the internet. They only go online for the board, links to songs, your account and reports. The same paragraphs as for the browser apply. On Linux, Onno runs in a browser that is already on your computer, so its maker’s own terms apply as well."
+      "They work without the internet. They only go online for the board, links to songs, rooms, your account and reports. The same paragraphs as for the browser apply. On Linux, Onno runs in a browser that is already on your computer, so its maker’s own terms apply as well."
      ]
     },
     {
      "h": "The app for phones and tablets",
     "p": [
      "Progress, recordings and settings are kept in the app’s storage on your device. Delete the app and they are gone. There are no adverts and no usage tracking.",
-     "The app works without the internet. It only connects when you open other people’s songs, make a link to a song, sign in or report a problem, and while you are signed in, to sync your progress. The same paragraphs as for the browser apply. It asks for the microphone and Bluetooth only once you want to use them."
+     "The app works without the internet. It only connects when you open other people’s songs, make a link to a song, play with others in a room, sign in or report a problem, and while you are signed in, to sync your progress. The same paragraphs as for the browser apply. It asks for the microphone and Bluetooth only once you want to use them."
     ]
    },
    {
@@ -140,14 +140,14 @@
    {
     "h": "Playing in the browser",
     "p": [
-     "Without an account, everything stays in your browser unless you send a link or report a problem: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
+     "Without an account, everything stays in your browser unless you send a link, go into a room or report a problem: progress, settings and your own songs live in its storage on your device. The program and its sounds are kept there too, so it starts faster next time and works offline if it has to. Clear the site’s data there and they’re gone.",
      "The browser asks separately before it lets us near a microphone or a connected keyboard, and only once you want to use one. Whatever you record stays on the device. If you let the microphone listen to your piano, the program recognises the notes right there in your browser. None of it is saved or sent. Songs with your own recordings can be neither shown nor sent."
     ]
    },
    {
     "h": "Account and progress",
     "p": [
-     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, including the name you typed under “Who’s playing?”, so it follows you from one device to another. That includes your studio songs, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
+     "An account is optional. If you create one, we store your email address, player name, sign-in method (email with or without a password, Google or Apple) and your progress, including the name you typed under “Who’s playing?”, so it follows you from one device to another. That includes your studio songs and your DJ sets, but not microphone recordings. The legal basis is Art. 6 (1) (b) GDPR. We keep older versions of your progress for up to 90 days in case something goes wrong. Delete the account and all of it goes.",
      "If you sign in by email, we send you emails with codes and links, and only when someone types your address into the sign-in page. Never advertising. Our provider stores a password only as a check value that cannot be turned back into the password. So we can’t look it up for you, but you can always set a new one.",
      "Database, sign-in and the sending of emails are run by {?konto_anbieter|name and address of the provider, server location}. If you sign in with Google or Apple, that company learns that you have done so. It sends us your email address and, depending on your settings, your name and picture. We don’t use the name or the picture.",
      "If you are under 16, please ask your parents first."
@@ -181,6 +181,14 @@
      "In the studio you can turn a song into a link, with or without an account. Nothing is sent until you choose “Make a link”. We then store the song, its title, the date and when the link was last opened. Neither your name nor your player name is shown there. Anyone with the link can listen to the song and build on a copy. It does not appear on the board or in search engines.",
      "A link lasts until you switch it off or nobody has opened it for twelve months; then the song is deleted. With an account, it belongs to that account and goes when the account does. Without one, only your device keeps a random key that lets you switch the link off. All we hold is a check number made from it.",
      "To stop anyone filling the storage with nonsense, we count how many links come from the same network in a day. That uses the same check number from the IP address as above, and it too is gone the next day. The legal basis is Art. 6 (1) (b) GDPR, and (f) for the counting. If you send the link by WhatsApp or email, that provider’s own terms apply."
+    ]
+   },
+   {
+    "h": "Playing together in rooms",
+    "p": [
+     "Up to eight people can make music together in a room. You only get in with a link or four words, and only once someone inside lets you in. You don’t need an account, and nobody asks for names: everyone is an animal.",
+     "What gets sent is the set or the song, the changes you all make to it and a few fixed signs such as waving. There is no chat. Recordings and your own sounds never leave your device; the others hear a stand-in there.",
+     "Whatever passes through the room is encrypted on your devices and only readable again there. It is passed along by {?konto_anbieter|name and address of the provider, server location}. The provider sees your IP address and when and how much is sent, but not what it is passing along. It isn’t impossible for someone to slip in between unnoticed while you’re knocking, there included. The two devices would then show different words, though: before letting anyone in, compare the three words you both see. The four words for the door last a quarter of an hour, and when someone leaves, the room gets a new key. We store nothing of what happens in the room. At the end, anyone who was in the room can keep the set or song on their own device. The legal basis is Art. 6 (1) (b) GDPR."
     ]
    },
    {

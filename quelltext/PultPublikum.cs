@@ -122,7 +122,7 @@ partial class Vogel {
 }
 
 // Der Streifen über dem Brett und, viel größer, die Bühne beim Auftritt
-class Publikum : FrameworkElement {
+partial class Publikum : FrameworkElement {
     // ---------- Wer da ist ----------
     class Kerl { public TierForm T; public int Art, Farbton, Zier, Stab, Platz = -1, Reihe, Gast = -1; public double X, Ziel, Boden, Gr, Ab, Takt, Kraft, Geste = -1, Blick = 1, Dreh = 1, Blinzel, Freude = -1, Warte, Hoehe, OhrA, OhrV; public string GestenArt = ""; public bool Da, Geht, Weg; public Color Farbe; }
     class Platz { public double X, Boden, Gr; public int Reihe; public bool Frei = true; }
@@ -163,6 +163,7 @@ class Publikum : FrameworkElement {
 
     // ---------- Gäste aus einem Raum ----------
     public void Gast(int nr, string tier, Color farbe) { foreach (var a in alle) if (a.Gast == nr) { a.Art = TierForm.Nummer(tier); a.T = TierForm.Hole(a.Art, 0, farbe); a.Farbe = farbe; return; } Komm(false, TierForm.Nummer(tier), nr, farbe); }
+    public bool HatGast(int nr) { foreach (var a in alle) if (a.Gast == nr) return true; return false; }
     public void GastWeg(int nr) { foreach (var a in alle) if (a.Gast == nr) { a.Gast = -1; Geh(a); } } public void GaesteWeg() { foreach (var a in alle) if (a.Gast >= 0) { a.Gast = -1; Geh(a); } }
     // art: winken, klatschen, tanzen. Alles andere wird ein Hüpfer
     public void Geste(int nr, string art) { foreach (var a in alle) if (a.Gast == nr) { a.Geste = 0; a.GestenArt = art ?? ""; } }

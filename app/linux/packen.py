@@ -51,7 +51,7 @@ def seite(von, web, fassung):
     # Dieselben Köpfe wie auf der Webseite. Darf das Konto nur zu einem Server, steht auch nur der drin
     kopf = [[k['key'], k['value']] for b in daten(W, 'vercel.json')['headers'] if b['source'] == '/(.*)' and 'has' not in b for k in b['headers']]; e = os.path.join(web, 'konto', 'einstellungen.json'); konto = daten(e) if os.path.exists(e) else None
     for k in kopf:
-        if k[0] == 'Content-Security-Policy' and konto: k[1] = tausche(k[1], 'https://*.supabase.co', konto['adresse'], 'vercel.json')
+        if k[0] == 'Content-Security-Policy' and konto: k[1] = tausche(tausche(k[1], 'https://*.supabase.co', konto['adresse'], 'vercel.json'), 'wss://*.supabase.co', re.sub('^http', 'ws', konto['adresse']), 'vercel.json') # wss: die Räume
     if not any(k[0] == 'Content-Security-Policy' for k in kopf): raise SystemExit('vercel.json: Content-Security-Policy fehlt')
     h = hashlib.sha256()
     for o, d, l in os.walk(web):
