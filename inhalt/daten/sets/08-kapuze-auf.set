@@ -1,0 +1,8 @@
+set|Kapuze auf|ph-headphones-fill|#8F9BB0|90|Geheimnisvoll|Der Kopf nickt, der Rest bleibt cool.
+szene|Intro|4|-|boombap:Bordstein leise|boombap:Eierkarton|-|boombap:Klavier vom Flohmarkt|-|-
+szene|Strophe|8|-|boombap:Bordstein|boombap:Kabasa kehrt aus|boombap:Dachbalken|boombap:Platte mit Sprung|boombap:Dachrinne Frage+Dachrinne Antwort|-
+szene|Refrain|8|-|boombap:Bordstein voll|boombap:Klatschverein|boombap:Dachbalken Refrain|boombap:Blech um halb drei|boombap:Hut ab Frage+Hut ab Antwort|boombap:Platte in Scheiben
+szene|Pause|4|-|boombap:Fahrstuhl steckt fest|-|-|boombap:Chor von nebenan|boombap:Fingerhut|boombap:Dreimal gekratzt
+szene|Drop|8|-|boombap:Bordstein Refrain @-1.5|boombap:Conga vom Nachbarn|boombap:Kontra gibt Kontra|boombap:Drei Hörner, ein Wort|boombap:Hut ab Refrain|boombap:Ein Takt Nadelquälerei
+szene|Schluss|4|-|boombap:Pfandflasche leise|boombap:Rand statt Mitte|boombap:Aufzug in den Keller|boombap:Geigen im Karton|boombap:Saxophon wartet|-
+tasten|boombap:Zwick und zwack|boombap:Kratzer mit Hey|boombap:Platte zurückgezogen|boombap:Bläserstich|boombap:Klavierhieb mit Staub|boombap:Hinterhof ruft Ho|boombap:Dicker Rumms|boombap:Sprühdose

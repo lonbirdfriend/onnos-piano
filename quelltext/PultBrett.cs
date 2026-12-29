@@ -32,7 +32,7 @@ partial class Brett : FrameworkElement {
 
     // ---------- Maße ----------
     double w, h, kopf, zeile, szB, plusB, plusH, innenB, innenH; readonly double[] x = new double[Sp], b = new double[Sp]; int n, reihen; public double AbX, AbY; List<int> folge = new List<int>(); public double Zeile { get { return zeile; } } public int Reihen { get { return reihen; } } public double Kopf { get { return kopf; } }
-    int ReihenJetzt { get { int l = p.Letzte + 1; return Math.Max(1, Math.Min(Re, Buehne ? Math.Max(3, l) : Math.Max(5, Math.Max(l, Mehr)))); } }
+    public int ReihenJetzt { get { int l = p.Letzte + 1; return Math.Max(1, Math.Min(Re, Buehne ? Math.Max(3, l) : Math.Max(5, Math.Max(l, Mehr)))); } }
     double MaxX { get { return Math.Max(0, innenB - (w - szB - L)); } } double MaxY { get { return Math.Max(0, innenH - (h - kopf - L)); } } public bool Rollbar { get { return MaxX > 1 || MaxY > 1; } }
     void Masse() {
         w = ActualWidth; h = ActualHeight; n = s.Spuren.Count; reihen = ReihenJetzt; bool f = Daumen.Hat; szB = Math.Round(Math.Max(Wuerfel != null && !Buehne ? 118 : 98, Math.Min(172, w * .16))); kopf = h < 300 ? 48 : h < 448 ? 68 : 86; plusB = Buehne || n >= Sp ? 0 : 44; plusH = Buehne || reihen >= Re ? 0 : h < 300 ? 0 : 34;

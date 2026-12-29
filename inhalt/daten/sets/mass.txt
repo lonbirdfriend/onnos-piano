@@ -1,0 +1,2957 @@
+m-cello-boden|-28.0|32|-38.4|0|94|0.5|46|
+m-deich-stampfer|-26.9|2|-19.5|0|1|2.5|30|
+m-dicke-tuba|-28.2|34|-39.7|0|68|1.0|46|
+m-diskokugel|-27.0|15|-44.6|0|75|1.13|56|
+m-endgegner|-26.6|17|-42.8|0|77|1.13|53|
+m-extraleben|-26.8|1|-60.6|0|85|1.44|54|
+m-flötenhaken|-28.6|20|-53.1|0|80|1.06|50|
+m-funk-gitarre|-23.6|5|-49.8|0|81|5.25|45|
+m-geigenstöße|-26.1|536|-57.2|0|58|1.5|49|
+m-glitzer|-25.9|3|-29.5|0|4|5.75|51|
+m-harfenwelle|-26.1|4|-41.8|0|91|2.0|42|
+m-hüpf-bass|-26.8|1|-39.9|0|90|2.0|52|
+m-klavier-akkorde|-25.5|3|-43.9|0|93|3.75|38|
+m-kopfnicker|-27.2|2|-24.5|0|0|3.88|46|
+m-kutter-marsch|-23.6|1|-16.6|0|1|3.63|45|
+m-level-zwei|-22.5|3|-25.0|0|7|3.88|53|
+m-moin-lied|-27.4|15|-68.5|0|92|1.44|53|
+m-möwentanz|-26.6|27|-54.9|0|55|1.81|61|
+m-nachtfahrt|-27.8|4|-41.8|0|74|0.81|57|
+m-ohrwurm|-27.8|1|-62.7|0|82|1.31|50|
+m-pixel-beat|-23.3|2|-25.3|0|0|5.0|43|
+m-pop-bass|-29.9|5|-33.1|0|87|1.5|52|
+m-pop-beat|-26.3|3|-21.4|0|4|3.38|45|
+m-quetschkommode|-27.1|279|-61.4|0|80|3.0|57|
+m-raketenlauf|-23.5|5|-41.4|0|88|4.0|50|
+m-raumstation|-24.6|6|-49.0|0|74|0.75|45|
+m-refrain-beat|-23.0|1|-22.1|0|16|4.38|46|
+m-refrain|-26.9|23|-52.1|0|97|0.88|51|
+m-samt-akkorde|-26.7|2|-31.9|0|74|2.0|35|
+m-schlaflied|-30.5|23|-64.8|0|78|0.63|40|
+m-schunkel-akkorde|-22.8|14|-59.2|0|95|2.25|45|
+m-sommerregen|-31.3|1|-17.0|0|14|2.25|34|
+m-sprung-bass|-27.8|1|-34.1|0|87|2.5|49|
+m-späti-beat|-27.5|2|-24.8|0|0|3.5|46|
+m-sternschnuppe|-31.6|3|-59.8|0|82|0.81|48|
+m-tanzfläche|-26.1|2|-29.5|0|0|5.5|43|
+m-tiefer-wumms|-28.9|1|-35.8|0|92|1.0|38|
+m-turbo-akkorde|-27.1|2|-50.1|0|70|4.0|51|
+m-wattwandern|-30.7|1|-17.0|0|0|3.0|25|
+m-wolkenteppich|-24.7|52|-52.0|0|86|1.0|52|
+m-zupfgitarre|-29.2|4|-34.8|0|81|2.0|44|
+m-zupfmuster|-28.4|10|-46.7|0|23|2.0|47|
+p:afrobeats:Aah rückwärts|-33.7|918|-72.8|1|61|0.25|84|4,7,9
+p:afrobeats:Abends um halb acht|-31.6|1|-30.5|0|89|1.94|44|
+p:afrobeats:Alle Lichter an|-32.5|5|-43.5|0|98|1.0|14|
+p:afrobeats:Alle Trommeln am Tisch|-34.1|3|-48.5|0|51|5.06|49|
+p:afrobeats:Alle im Flur|-25.2|4|-21.6|0|26|9.56|53|
+p:afrobeats:Antwort vom Dach|-32.9|10|-62.9|3|53|0.25|38|2,7,11
+p:afrobeats:Barfuß im Flur|-27.9|3|-20.8|0|0|5.88|44|
+p:afrobeats:Bass übt Volleyball|-29.8|2|-35.8|0|85|1.63|48|
+p:afrobeats:Bläser mit Ansage|-28.5|8|-58.9|0|53|2.06|52|
+p:afrobeats:Bläser winken|-30.1|7|-51.9|0|83|0.25|44|0,7,9
+p:afrobeats:Bläser ziehen hoch|-32.6|423|-50.0|18|84|0.25|76|0,4,9
+p:afrobeats:Dach im Nieselregen|-29.9|442|-51.9|0|36|1.0|41|
+p:afrobeats:Dachboden bebt|-25.2|2|-29.4|0|0|9.13|50|
+p:afrobeats:Dachboden mit Aussicht|-26.4|4|-29.1|0|0|7.38|48|
+p:afrobeats:Der lange Weg heim|-29.6|5|-29.0|0|85|1.25|50|
+p:afrobeats:Doppelglocke|-32.2|1|-70.6|0|47|2.0|49|
+p:afrobeats:Dose auf Achteln|-33.3|2|-53.3|0|0|3.25|48|
+p:afrobeats:Dose nimmt Fahrt auf|-34.8|7|-97.4|0|0|0.25|76|
+p:afrobeats:Dreimal klopfen|-23.4|2|-21.7|0|22|2.5|42|
+p:afrobeats:Einer ruft, alle da|-26.6|10|-57.5|0|50|2.31|52|
+p:afrobeats:Einmal rundherum|-24.3|3|-22.3|0|4|3.0|46|
+p:afrobeats:Erst mal ankommen|-29.4|3|-20.8|0|0|2.25|42|
+p:afrobeats:Fahrtwind auf Zehen|-29.7|12|-47.0|0|77|1.56|47|
+p:afrobeats:Fahrtwind|-27.0|10|-60.1|0|93|1.19|52|
+p:afrobeats:Federt nach|-30.9|5|-31.7|0|91|1.25|40|
+p:afrobeats:Flur mit Besuch|-26.5|2|-20.8|0|26|9.13|48|
+p:afrobeats:Flöte schaut vorbei|-28.7|596|-65.8|0|90|1.31|51|
+p:afrobeats:Geduld mit Punkt|-30.7|5|-28.6|0|89|0.81|53|
+p:afrobeats:Gitarre plaudert|-26.0|6|-57.8|0|79|2.13|46|
+p:afrobeats:Gitarre widerspricht|-25.7|4|-56.9|0|79|2.13|50|
+p:afrobeats:Glocke kennt den Weg|-27.3|3|-20.8|0|16|5.38|45|
+p:afrobeats:Goldene Stunde|-29.3|18|-48.7|0|83|3.0|44|
+p:afrobeats:Großes Blech|-25.9|2|-21.6|0|31|6.56|51|
+p:afrobeats:Gummistiefel im Takt|-29.9|2|-37.5|0|85|1.75|45|
+p:afrobeats:Holzbass fällt um|-31.4|1|-27.8|17|40|0.25|41|0,3
+p:afrobeats:Holzbass sagt Moin|-30.8|1|-29.6|4|46|0.5|43|4,11
+p:afrobeats:Kalimba zählt nach|-28.4|4|-47.0|0|68|2.44|47|
+p:afrobeats:Klavier schaukelt|-29.7|3|-47.3|0|84|3.5|43|
+p:afrobeats:Kleiner Schlussdreh|-27.1|2|-66.4|0|83|2.5|51|
+p:afrobeats:Klopft von unten|-29.1|1|-36.8|0|85|1.5|54|
+p:afrobeats:Kommt nach der Eins|-29.0|435|-31.0|0|79|1.25|55|
+p:afrobeats:Kurz mal nichts|-29.9|3|-21.4|0|1|1.5|19|
+p:afrobeats:Lange Schatten|-28.4|4|-34.6|0|81|2.69|52|
+p:afrobeats:Laterne flackert|-27.7|1|-23.9|0|0|3.5|47|
+p:afrobeats:Laterne läuft mit|-27.7|2|-24.4|0|0|5.63|46|
+p:afrobeats:Liegt in der Matte|-31.3|4|-31.7|0|98|0.5|34|
+p:afrobeats:Marimba antwortet|-26.9|1|-62.7|0|86|1.31|51|
+p:afrobeats:Marimba dreht Kreise|-29.7|3|-66.2|0|87|2.75|43|
+p:afrobeats:Marimba fragt|-27.2|286|-65.2|0|87|1.63|49|
+p:afrobeats:Marimba rennt hoch|-32.9|5|-55.3|0|82|0.25|42|0,2,4,7,9
+p:afrobeats:Offenes Fenster|-29.0|20|-59.2|0|96|0.88|46|
+p:afrobeats:Ohne Bassdrum geht's|-28.3|2|-44.9|0|0|6.63|47|
+p:afrobeats:Orgel lehnt am Zaun|-29.1|289|-38.1|0|83|3.0|48|
+p:afrobeats:Perlen am Kürbis|-31.8|10|-86.1|34|0|0.5|53|
+p:afrobeats:Punkt mit Becken|-28.7|2|-21.3|0|14|0.75|3|
+p:afrobeats:Punkt unten drunter|-27.0|1|-32.6|0|99|0.25|43|
+p:afrobeats:Rand klappert|-27.8|1|-20.8|0|0|4.5|39|
+p:afrobeats:Rand und Fell|-31.9|2|-51.6|0|25|2.88|51|
+p:afrobeats:Regen auf Kalimba|-30.1|12|-46.8|0|71|2.0|55|
+p:afrobeats:Reis in der Dose|-32.6|18|-55.3|0|0|4.0|54|
+p:afrobeats:Ruf übers Dach|-30.7|10|-59.0|0|81|0.25|47|0,7
+p:afrobeats:Rücken an der Wand|-25.9|4|-24.4|0|0|5.63|44|
+p:afrobeats:Sack Mehl|-32.0|2|-29.6|6|28|0.25|21|4,5
+p:afrobeats:Snare nimmt Anlauf|-26.5|1|-22.1|0|16|3.0|55|
+p:afrobeats:Sonne geht unter|-34.2|2|-52.3|14|36|0.25|23|2,4,5,7
+p:afrobeats:Sprungfeder Refrain|-28.1|2|-35.3|0|80|2.63|48|
+p:afrobeats:Sprungfeder|-29.5|1|-35.0|0|83|1.5|48|
+p:afrobeats:Stolpern mit Absicht|-26.8|3|-20.8|0|0|8.38|47|
+p:afrobeats:Summen beim Abwasch|-28.4|51|-58.4|0|42|0.75|49|
+p:afrobeats:Tasten mit Geduld|-28.7|432|-47.0|0|90|1.0|56|
+p:afrobeats:Treppe mit Geländer|-28.4|5|-29.4|0|83|1.75|48|
+p:afrobeats:Triangel hat Zeit|-36.3|1|-59.2|0|46|1.13|40|
+p:afrobeats:Trommel antwortet|-31.8|2|-43.2|0|57|2.25|62|
+p:afrobeats:Trommel fragt|-32.0|1|-47.1|0|64|2.0|41|
+p:afrobeats:Trommel hat Antwort|-30.9|1|-41.8|0|29|0.25|41|7,11
+p:afrobeats:Trommel redet viel|-34.6|1|-49.8|17|4|0.25|67|
+p:afrobeats:Trommel stellt Frage|-31.8|2|-37.5|18|28|0.25|38|3,5
+p:afrobeats:Trommeln räumen auf|-25.6|2|-22.2|0|59|4.0|40|
+p:afrobeats:Trommeln unter sich|-32.2|2|-44.2|0|62|2.88|54|
+p:afrobeats:Trompeten im Hof|-27.9|447|-45.7|0|72|1.31|56|
+p:afrobeats:Versetzte Tasten|-29.4|431|-47.4|0|86|3.0|50|
+p:afrobeats:Viertel stehen gerade|-28.5|1|-29.4|0|0|4.0|44|
+p:afrobeats:Warmer Teppich|-28.9|54|-46.8|0|84|0.75|53|
+p:afrobeats:Weiche Wolke|-32.1|2|-46.3|0|90|0.94|51|
+p:afrobeats:Zupfer Nummer eins|-29.7|23|-45.5|0|75|2.75|45|
+p:afrobeats:Zupfer Nummer zwei|-28.5|5|-48.7|0|77|3.0|49|
+p:afrobeats:Zupfer verläuft sich|-33.6|2|-66.7|0|85|0.13|15|0,4,9
+p:afrobeats:Zwei Hölzer reichen|-37.1|1|-62.7|0|0|1.38|53|
+p:afrobeats:Zwei Pfeiler|-29.7|5|-31.7|0|92|1.0|41|
+p:afrobeats:Zwei Takte Anlauf|-25.4|3|-21.6|0|24|7.63|64|
+p:afrobeats:Zweite Reihe|-26.9|6|-51.8|0|95|1.19|53|
+p:boombap:Akkord fährt rückwärts|-36.7|66|-53.1|0|98|0.25|83|0,4,7,9,11
+p:boombap:Alle vier Ecken|-30.9|6|-25.6|0|82|1.13|52|
+p:boombap:Aufzug in den Keller|-28.6|10|-30.4|0|80|1.25|44|
+p:boombap:Beinahe pünktlich|-25.6|2|-21.3|0|10|3.88|56|
+p:boombap:Besteckschublade|-37.9|1|-60.6|0|0|1.63|45|
+p:boombap:Blech um halb drei|-28.8|513|-46.1|0|79|1.5|62|
+p:boombap:Bläser rutschen aus|-30.6|9|-49.5|1|41|0.5|42|4,9
+p:boombap:Bläserstich|-33.2|8|-57.2|1|85|1.0|46|0,4,7,9
+p:boombap:Bongo hat Feierabend|-34.0|2|-52.6|0|3|2.13|57|
+p:boombap:Bordstein Refrain|-24.2|2|-22.3|0|22|5.31|54|
+p:boombap:Bordstein leise|-28.0|3|-19.2|0|0|3.75|35|
+p:boombap:Bordstein voll|-26.0|4|-21.2|0|5|5.5|53|
+p:boombap:Bordstein|-26.3|2|-21.3|0|9|4.25|51|
+p:boombap:Bratsche hat Husten|-30.1|13|-47.7|0|25|2.5|36|
+p:boombap:Chor von nebenan|-29.1|1440|-59.0|0|49|0.75|59|
+p:boombap:Conga vom Nachbarn|-32.8|2|-43.9|0|59|2.38|51|
+p:boombap:Dachbalken Refrain|-27.9|6|-24.9|0|69|2.0|50|
+p:boombap:Dachbalken ruhig|-29.6|5|-25.7|0|81|1.25|46|
+p:boombap:Dachbalken|-28.9|5|-24.8|0|64|1.75|51|
+p:boombap:Dachrinne Antwort|-27.7|17|-62.8|0|89|1.25|49|
+p:boombap:Dachrinne Frage|-28.8|17|-64.8|0|89|1.13|44|
+p:boombap:Deckel zu|-26.5|2|-22.5|0|46|0.75|3|
+p:boombap:Dicker Rumms|-31.7|2|-29.9|78|18|0.5|35|
+p:boombap:Drei Hörner, ein Wort|-26.5|8|-55.4|0|49|1.13|61|
+p:boombap:Drei Töne reichen doch|-29.1|1|-36.9|0|90|1.25|44|
+p:boombap:Dreimal gekratzt|-29.8|4|-43.2|0|0|0.5|51|
+p:boombap:Eierkarton|-37.3|13|-80.8|0|4|2.25|43|
+p:boombap:Ein Takt Nadelquälerei|-29.9|6|-51.4|73|1|0.25|52|
+p:boombap:Erst denken, dann Bass|-30.3|335|-29.7|0|88|1.13|47|
+p:boombap:Fahrstuhl steckt fest|-26.0|3|-21.3|0|8|3.25|43|
+p:boombap:Fingerhut|-27.3|2|-62.2|0|86|1.63|50|
+p:boombap:Ganzer Block wippt|-23.5|2|-22.7|0|20|6.69|51|
+p:boombap:Geigen im Karton|-29.0|39|-52.2|0|83|0.94|48|
+p:boombap:Geigen rennen hoch|-34.9|832|-48.8|39|61|0.25|81|2,7,8
+p:boombap:Gestaubt und genickt|-27.5|2|-18.8|0|5|4.38|43|
+p:boombap:Gitarre auf der Treppe|-29.2|5|-51.6|0|78|2.63|44|
+p:boombap:Gitarre redet mit|-26.5|336|-57.9|0|81|1.44|50|
+p:boombap:Halbes Tempo, bitte|-27.0|3|-21.3|0|8|3.5|43|
+p:boombap:Hand auf der Platte|-35.2|5|-43.9|61|22|0.25|29|1,3,6,8,11
+p:boombap:Hinkefuß|-25.5|3|-21.3|0|9|3.88|49|
+p:boombap:Hinterhof ruft Ho|-32.6|33|-60.5|11|5|0.5|43|
+p:boombap:Hut ab Antwort|-26.3|11|-58.4|0|81|1.0|44|
+p:boombap:Hut ab Frage|-26.7|11|-56.4|0|80|1.0|51|
+p:boombap:Hut ab Refrain|-26.9|8|-59.5|0|84|1.5|48|
+p:boombap:Hut tief im Gesicht|-27.5|1|-24.1|0|0|4.5|50|
+p:boombap:Kabasa kehrt aus|-35.2|2|-52.1|0|0|3.13|50|
+p:boombap:Kalimba in der Küche|-30.5|3|-40.1|0|80|1.88|52|
+p:boombap:Kellerlicht Fläche|-30.8|2|-30.8|0|86|1.38|40|
+p:boombap:Kellerlicht Refrain|-31.0|1|-30.5|0|89|3.06|49|
+p:boombap:Kellerlicht Rhythmus|-30.9|1|-30.3|0|85|2.63|43|
+p:boombap:Kiste kippt um|-24.0|2|-22.1|0|0|3.75|51|
+p:boombap:Klarinette im Hof|-26.9|21|-58.5|0|96|1.0|50|
+p:boombap:Klatschen und weg|-29.6|5|-24.8|0|2|1.75|35|
+p:boombap:Klatschverein|-32.8|666|-59.1|0|3|0.75|60|
+p:boombap:Klavier auf Zehen|-30.2|5|-58.6|0|78|1.0|45|
+p:boombap:Klavier vom Flohmarkt|-30.5|6|-38.1|0|78|2.75|47|
+p:boombap:Klavierhieb mit Staub|-36.2|2|-61.2|6|86|0.25|19|4,9,11
+p:boombap:Knistern im Karton|-32.4|8|-44.7|14|1|0.25|51|
+p:boombap:Kontra gibt Kontra|-29.2|6|-24.9|0|77|1.56|51|
+p:boombap:Kontrabass rutscht ab|-32.1|1|-35.5|35|38|0.5|41|1,3,9
+p:boombap:Kopfsteinpflaster|-24.6|2|-22.4|0|21|4.63|52|
+p:boombap:Kratzer mit Hey|-32.3|4|-50.1|10|3|0.5|42|
+p:boombap:Kuhglocke im Keller|-37.0|2|-62.2|0|47|1.0|45|
+p:boombap:Letzter Bus, bitte|-27.3|5|-52.5|0|96|1.0|50|
+p:boombap:Licht aus im Keller|-31.1|1|-47.3|0|98|1.0|31|
+p:boombap:Luftloch|-27.3|1|-24.3|0|0|1.75|18|
+p:boombap:Läuft im Kreis|-29.9|6|-25.7|0|80|1.25|46|
+p:boombap:Orgel unterm Dach|-29.0|6|-38.9|0|81|1.13|49|
+p:boombap:Panflöte vom Band|-28.7|6|-60.4|0|69|1.38|50|
+p:boombap:Pfandflasche leise|-29.0|1|-21.8|0|1|2.75|32|
+p:boombap:Pfandflasche voll|-26.2|2|-23.9|0|0|5.69|51|
+p:boombap:Pfandflasche|-26.7|2|-23.9|0|0|4.13|44|
+p:boombap:Platte in Scheiben|-30.5|3|-51.6|0|82|0.25|48|0,4,7,9
+p:boombap:Platte mit Sprung|-29.9|2|-49.8|0|74|3.0|33|
+p:boombap:Platte zurückgezogen|-29.5|3|-61.9|0|0|0.5|45|
+p:boombap:Rand statt Mitte|-36.6|502|-46.9|0|0|1.25|55|
+p:boombap:Saxophon wartet|-25.2|1344|-50.4|0|95|0.69|57|
+p:boombap:Schlüssel in der Hose|-32.5|8|-55.2|0|30|1.13|51|
+p:boombap:Schuhgröße 48|-30.4|5|-31.2|0|91|1.0|48|
+p:boombap:Snare verplappert sich|-26.1|3|-21.9|0|4|2.75|51|
+p:boombap:Spieluhr im Rucksack|-33.6|2|-60.0|0|84|1.5|43|
+p:boombap:Sprühdose|-32.9|1|-83.3|100|0|0.25|47|
+p:boombap:Tasten im Dunkeln|-28.5|2|-41.0|0|90|1.56|49|
+p:boombap:Teppichkante|-30.8|5|-29.8|0|87|1.38|52|
+p:boombap:Tieflader|-28.3|2|-32.0|0|94|1.0|41|
+p:boombap:Tom von unten|-24.8|4|-22.0|0|0|3.0|60|
+p:boombap:Weltschmerz, klein|-25.9|23|-50.3|0|60|0.38|49|
+p:boombap:Zupfkarton|-30.4|4|-35.4|0|79|2.25|40|
+p:boombap:Zwei Stufen auf einmal|-25.5|2|-21.8|0|2|3.5|53|
+p:boombap:Zwick und zwack|-29.2|4|-55.9|0|0|1.0|50|
+p:drum-and-bass:Alarm im Keller|-30.3|4|-59.4|34|44|0.13|24|5,6,7
+p:drum-and-bass:Alles rückwärts|-27.6|2|-39.8|17|14|0.29|51|
+p:drum-and-bass:Anlauf zum Sprung|-25.4|2|-26.0|0|20|2.5|56|
+p:drum-and-bass:Ausrollen|-28.7|2|-35.9|0|92|0.75|54|
+p:drum-and-bass:Becken an Deck|-26.2|1|-35.9|20|4|0.25|49|
+p:drum-and-bass:Becken rückwärts|-38.6|764|-68.8|43|51|0.25|88|0,5,6
+p:drum-and-bass:Beckenrand|-25.3|2|-28.5|0|2|3.0|57|
+p:drum-and-bass:Bodennebel|-28.3|2|-32.7|0|95|0.44|41|
+p:drum-and-bass:Bogenlampe|-26.7|1|-21.1|0|32|0.75|4|
+p:drum-and-bass:Bongoflitzer|-33.3|1|-56.3|0|2|3.38|47|
+p:drum-and-bass:Bremsspur|-34.4|2|-48.0|0|0|0.25|22|
+p:drum-and-bass:Brummkreisel|-29.1|9|-49.3|0|87|0.75|49|
+p:drum-and-bass:Chor hinterm Berg|-31.5|160|-60.6|0|79|0.13|37|9
+p:drum-and-bass:Doppellaser|-30.1|2|-60.2|0|0|0.25|26|
+p:drum-and-bass:Doppelt so eilig|-27.7|3|-38.4|32|1|0.29|47|
+p:drum-and-bass:Doppelter Salto|-25.8|3|-25.2|0|1|4.0|57|
+p:drum-and-bass:Drei gegen Sieben|-26.9|1|-38.6|8|6|0.29|51|
+p:drum-and-bass:Dschungel im Topf|-33.5|1|-48.0|0|56|4.0|48|
+p:drum-and-bass:Düsenjäger|-32.6|192|-37.2|0|0|0.13|51|
+p:drum-and-bass:Erdrutsch|-33.4|1|-33.5|60|18|0.13|18|
+p:drum-and-bass:Funkloch|-31.9|1|-66.2|0|68|1.13|47|
+p:drum-and-bass:Ganze Kombüse|-31.6|1|-38.5|44|11|0.29|51|
+p:drum-and-bass:Gegenwind Refrain|-23.1|4|-21.3|0|5|7.25|56|
+p:drum-and-bass:Gegenwind leise|-31.4|2|-18.7|0|10|4.5|11|
+p:drum-and-bass:Gegenwind voll|-23.5|2|-24.0|0|6|9.88|52|
+p:drum-and-bass:Gegenwind|-24.2|1|-20.8|0|3|4.5|46|
+p:drum-and-bass:Gestrichen: Ausguck|-29.2|25|-58.4|0|71|0.14|45|0,2,4,9,11
+p:drum-and-bass:Gestrichen: Ufer|-28.6|2|-60.2|11|68|0.14|49|2,4,5,9,11
+p:drum-and-bass:Gestrichen: Welle|-28.9|2|-60.2|0|67|0.14|50|0,2,4,7,9,11
+p:drum-and-bass:Gestrichen: Wind|-28.8|2|-59.3|22|72|0.14|52|2,4,5,8,11
+p:drum-and-bass:Gezupft: Alles nass|-32.1|4|-34.3|10|46|0.14|47|0,4,5,8,9,11
+p:drum-and-bass:Gezupft: Bauch nass|-31.9|2|-35.7|0|51|0.14|51|2,4,7,9
+p:drum-and-bass:Gezupft: Knie nass|-31.9|4|-34.7|10|53|0.14|49|2,4,9,11
+p:drum-and-bass:Gezupft: Zehen nass|-32.0|16|-37.7|0|54|0.14|49|0,4,5,9
+p:drum-and-bass:Gitarre in Eile|-28.1|5|-55.1|0|72|5.25|49|
+p:drum-and-bass:Glöckchen im Tunnel|-28.7|6|-49.0|0|81|0.75|46|
+p:drum-and-bass:Glühwürmchen Antwort|-27.7|5|-47.8|0|78|1.25|49|
+p:drum-and-bass:Glühwürmchen Frage|-29.2|11|-47.0|0|78|1.13|43|
+p:drum-and-bass:Gummistiefel|-29.4|1|-35.5|0|65|1.5|52|
+p:drum-and-bass:Hafentreppe hoch|-26.5|8|-41.0|40|29|0.29|51|0,1,2,8,10
+p:drum-and-bass:Hafentreppe runter|-26.8|2|-40.8|58|8|0.29|51|
+p:drum-and-bass:Halbe Kraft|-26.3|1|-25.2|0|1|3.75|43|
+p:drum-and-bass:Halbmond leise|-27.8|1|-23.6|0|0|2.38|33|
+p:drum-and-bass:Halbmond voll|-24.2|2|-22.4|0|10|4.75|60|
+p:drum-and-bass:Halbmond|-25.7|3|-20.8|0|4|4.75|49|
+p:drum-and-bass:Halt und los|-29.3|1|-35.2|0|71|1.25|56|
+p:drum-and-bass:Handgepäck|-32.5|195|-55.0|0|0|2.75|52|
+p:drum-and-bass:Harfenregen|-29.2|2|-49.4|0|81|2.0|44|
+p:drum-and-bass:Heimkommen|-29.1|1|-38.4|0|94|1.75|49|
+p:drum-and-bass:Heulboje|-33.4|111|-64.4|0|0|0.13|74|
+p:drum-and-bass:Hochhausdach Fläche|-29.3|52|-51.0|0|82|0.75|51|
+p:drum-and-bass:Hochhausdach Refrain|-29.6|6|-56.5|0|80|2.06|49|
+p:drum-and-bass:Hochhausdach Schlag|-29.5|6|-43.0|0|83|2.38|50|
+p:drum-and-bass:Holzwurm|-36.9|1|-65.7|0|0|1.88|50|
+p:drum-and-bass:Jaa aus dem Off|-32.1|19|-66.7|31|1|0.13|25|
+p:drum-and-bass:Kaugummi am Schuh|-27.2|14|-43.6|0|71|1.0|54|
+p:drum-and-bass:Keller gähnt|-31.7|3|-35.5|38|51|0.13|29|8,9
+p:drum-and-bass:Kellertreppe brummt|-25.2|3|-26.6|10|98|0.13|57|0,4,7
+p:drum-and-bass:Kieselsteine|-34.7|14|-54.4|0|1|3.75|51|
+p:drum-and-bass:Klavier im Nebel|-32.3|4|-54.3|0|96|0.13|24|0,4,9
+p:drum-and-bass:Kleiner Amboss|-35.4|2|-66.8|4|97|0.25|16|0,7
+p:drum-and-bass:Knurrhahn|-29.2|2|-30.2|19|73|0.25|46|1,4,9
+p:drum-and-bass:Kontraständchen|-29.0|4|-29.8|0|73|1.38|49|
+p:drum-and-bass:Kratzfuß|-29.8|3|-53.8|0|0|0.5|50|
+p:drum-and-bass:Kurz stolpern|-24.1|3|-23.9|0|0|4.0|47|
+p:drum-and-bass:Kurzwelle|-27.6|345|-51.9|0|68|4.0|54|
+p:drum-and-bass:Kutter kippt|-26.7|1|-38.8|10|4|0.29|51|
+p:drum-and-bass:Laternenpfahl|-38.8|1|-59.7|0|46|0.88|25|
+p:drum-and-bass:Letzter Tropfen|-28.5|7|-48.3|0|60|1.25|37|
+p:drum-and-bass:Möwe im Mixer|-27.5|3|-40.3|40|5|0.29|52|
+p:drum-and-bass:Nebelhorn Schluckauf|-27.3|2|-37.9|8|8|0.29|49|
+p:drum-and-bass:Nebelmorgen|-28.1|22|-68.6|0|73|0.56|49|
+p:drum-and-bass:Papierflieger Antwort|-28.0|18|-62.9|0|82|1.0|48|
+p:drum-and-bass:Papierflieger Frage|-28.8|17|-66.8|0|85|1.0|53|
+p:drum-and-bass:Papierflieger Lied|-27.0|52|-57.9|0|58|0.75|47|
+p:drum-and-bass:Pfützenspringer|-26.7|2|-63.7|0|77|1.63|50|
+p:drum-and-bass:Pommes geklaut|-27.2|1|-37.8|6|6|0.29|49|
+p:drum-and-bass:Priel im Galopp|-28.0|9|-38.9|28|11|0.29|51|
+p:drum-and-bass:Quallentanz|-30.6|2|-38.5|24|9|0.29|53|
+p:drum-and-bass:Quietscheente|-28.3|6|-34.4|0|76|1.25|50|
+p:drum-and-bass:Rasselbande|-30.7|2|-58.3|0|11|4.25|53|
+p:drum-and-bass:Regenrinne|-35.2|28|-64.6|0|33|4.38|53|
+p:drum-and-bass:Regentram Antwort|-28.5|7|-59.6|0|85|0.88|43|
+p:drum-and-bass:Regentram Frage|-28.2|30|-59.6|0|70|1.13|52|
+p:drum-and-bass:Regentram Refrain|-25.6|3|-70.6|0|69|1.0|49|
+p:drum-and-bass:Reißverschluss|-33.0|18|-76.1|41|5|0.5|51|
+p:drum-and-bass:Ruck am Tau in E|-31.2|8|-43.0|50|58|0.5|37|4,8,11
+p:drum-and-bass:Ruck am Tau in a|-30.3|12|-46.2|6|58|0.5|38|4,9
+p:drum-and-bass:Sanduhr|-29.0|6|-45.9|0|34|2.75|57|
+p:drum-and-bass:Schienenstoß|-34.2|2|-45.1|0|0|2.75|34|
+p:drum-and-bass:Schlafender Riese|-26.8|21|-44.9|0|92|0.56|49|
+p:drum-and-bass:Schnabel klappert|-27.5|2|-38.0|19|8|0.29|50|
+p:drum-and-bass:Snare an Deck|-25.9|2|-60.2|7|15|1.0|42|
+p:drum-and-bass:Snare tuschelt|-29.7|2|-31.2|0|0|1.0|51|
+p:drum-and-bass:Snare-Salve|-33.9|346|-55.8|100|20|0.13|81|
+p:drum-and-bass:Spaziergang im Regen|-28.4|5|-29.8|0|68|1.25|50|
+p:drum-and-bass:Sprinter Refrain|-22.9|2|-23.8|0|15|8.44|53|
+p:drum-and-bass:Sprinter leise|-26.9|1|-25.4|0|0|3.0|40|
+p:drum-and-bass:Sprinter voll|-23.8|3|-20.7|0|3|7.5|48|
+p:drum-and-bass:Sprinter|-24.5|4|-20.8|0|1|3.25|46|
+p:drum-and-bass:Startbahn|-28.4|1798|-49.5|42|52|0.06|78|4,6,8
+p:drum-and-bass:Stille mit Snare|-26.9|3|-22.8|0|0|1.25|57|
+p:drum-and-bass:Stolper-Hey|-31.9|2|-66.1|92|3|0.25|51|
+p:drum-and-bass:Stolperkante leise|-25.8|4|-21.5|0|5|3.5|31|
+p:drum-and-bass:Stolperkante voll|-23.0|2|-22.8|0|8|7.0|50|
+p:drum-and-bass:Stolperkante|-23.4|3|-19.9|0|2|4.0|43|
+p:drum-and-bass:Strandläufer mit Krach|-27.2|3|-36.6|7|10|0.14|48|
+p:drum-and-bass:Strandläufer|-28.8|3|-36.8|9|13|0.14|42|
+p:drum-and-bass:Streicherwelle|-29.4|49|-53.3|0|83|1.5|55|
+p:drum-and-bass:Taue los|-27.3|3|-38.5|19|10|0.29|55|
+p:drum-and-bass:Tiefflug|-29.1|1|-35.9|0|87|1.0|50|
+p:drum-and-bass:Tomgalopp|-32.0|2|-33.0|0|14|1.5|43|
+p:drum-and-bass:Traumteppich|-30.9|2|-47.9|0|82|1.0|49|
+p:drum-and-bass:Treppensturz|-24.7|2|-24.4|0|14|3.75|52|
+p:drum-and-bass:Tritt an Deck|-29.7|2|-32.8|58|7|1.0|46|
+p:drum-and-bass:Trommel rückwärts|-33.8|371|-45.2|99|10|0.25|72|
+p:drum-and-bass:Trommelfell|-25.6|1|-26.0|0|2|4.75|53|
+p:drum-and-bass:Tropfsteinhöhle|-33.1|2|-67.4|0|0|0.13|28|
+p:drum-and-bass:Unterwelt Refrain|-28.5|1|-36.2|0|79|1.5|50|
+p:drum-and-bass:Unterwelt ruhig|-28.1|1|-33.4|0|96|0.5|37|
+p:drum-and-bass:Unterwelt treibend|-28.4|2|-35.0|0|79|1.25|47|
+p:drum-and-bass:Vier auf den Boden|-24.7|2|-29.2|0|0|7.88|47|
+p:drum-and-bass:Vollbremsung|-24.4|3|-23.3|0|8|1.5|31|
+p:drum-and-bass:Wackelkontakt|-30.5|3|-31.6|10|38|0.25|43|4,9
+p:drum-and-bass:Weite Kuhglocke|-37.3|2|-66.0|0|44|2.63|36|
+p:drum-and-bass:Wetterhahn|-28.0|10|-58.2|0|62|1.5|42|
+p:drum-and-bass:Wolkenbahn Fläche|-29.2|5|-56.9|0|74|1.0|49|
+p:drum-and-bass:Wolkenbahn Refrain|-29.6|13|-48.5|0|77|3.0|47|
+p:drum-and-bass:Wolkenbahn Rhythmus|-30.3|1|-30.2|0|71|4.0|48|
+p:drum-and-bass:Zittern im Wind|-33.8|786|-64.8|54|45|0.14|82|4,8,11
+p:drum-and-bass:Zugfenster|-29.3|11|-50.6|0|70|3.0|49|
+p:dubstep:Abfluss lacht zurück|-30.4|2|-32.6|32|12|0.25|52|
+p:dubstep:Akkord im Treppenhaus|-35.5|2|-47.0|0|69|0.13|10|0,4,7,9
+p:dubstep:Alle auf einmal|-27.4|8|-42.5|0|86|1.25|32|
+p:dubstep:Alle klatschen mit|-28.5|856|-51.3|0|0|0.38|66|
+p:dubstep:Alte Heizung|-37.3|2|-50.9|0|18|1.75|50|
+p:dubstep:Aus dem Nebenraum|-28.2|2|-18.7|0|4|2.25|34|
+p:dubstep:Bagger auf Asphalt|-23.2|2|-21.2|0|8|2.75|46|
+p:dubstep:Bagger knurrt|-29.4|3|-32.0|21|39|0.5|50|0,4,7,10
+p:dubstep:Bagger will heim|-29.9|4|-35.6|0|13|0.5|50|
+p:dubstep:Bass kippt vom Stuhl|-32.9|11|-36.8|7|26|0.25|39|0,7,11
+p:dubstep:Bass mit Bedenkzeit|-29.4|1|-32.9|0|86|0.5|59|
+p:dubstep:Blechdose hat Meinung|-30.8|2|-32.0|21|77|0.5|42|0,2,4
+p:dubstep:Bongos im Tunnel|-34.3|2|-56.0|0|4|2.25|51|
+p:dubstep:Da braut sich was|-35.6|974|-55.0|46|55|0.13|78|6,11
+p:dubstep:Doppelt gemoppelt|-23.1|1|-24.6|0|3|7.25|51|
+p:dubstep:Drei Mann, zwei Stühle|-30.4|2|-34.3|22|68|0.25|50|1,4,5,9,11
+p:dubstep:Drei Sägen, ein Brett|-30.6|2|-30.8|3|66|0.5|41|0,7
+p:dubstep:Drei, drei, zwei|-28.3|2|-32.2|0|91|1.5|51|
+p:dubstep:Dreimal klingeln|-27.9|3|-47.8|0|90|1.0|40|
+p:dubstep:Dunkle Brühe|-31.0|2|-33.8|4|91|0.25|49|0,7
+p:dubstep:Echo unter der Brücke|-29.8|426|-29.0|0|75|3.0|51|
+p:dubstep:Ein Viertel Eh|-31.1|2|-65.1|0|70|1.0|48|0
+p:dubstep:Einer hustet noch|-26.3|1|-23.5|0|3|0.75|5|
+p:dubstep:Einmal quer drüber|-29.0|652|-45.5|0|75|1.88|66|
+p:dubstep:Fast gar nichts|-31.3|5|-22.1|0|0|0.5|18|
+p:dubstep:Feierabendbecken|-26.8|2|-23.8|0|46|1.0|4|
+p:dubstep:Fensterplatz|-28.2|212|-49.6|0|84|1.0|48|
+p:dubstep:Frosch hat Besuch|-37.7|2|-73.0|0|0|1.88|41|
+p:dubstep:Frosch im Gully|-38.0|1|-80.1|0|0|1.75|42|
+p:dubstep:Funkloch|-32.3|2|-72.7|0|95|0.38|49|
+p:dubstep:Garagentor singt|-29.4|2|-33.9|27|67|0.25|50|0,4,10
+p:dubstep:Geige friert|-28.3|27|-52.2|0|61|0.63|42|
+p:dubstep:Glimmende Kohle|-30.5|3|-47.9|0|84|1.0|53|
+p:dubstep:Gummiente im Getriebe|-29.9|2|-38.5|5|24|1.0|49|0,7
+p:dubstep:Gähnender Wal|-29.5|3|-32.5|10|89|0.25|53|0,7
+p:dubstep:Halbes Ju|-32.5|3|-62.4|0|50|0.5|41|0
+p:dubstep:Hi-Hat mit Schluckauf|-37.8|2|-84.6|0|0|2.25|57|
+p:dubstep:Hund unterm Tisch|-29.9|3|-37.5|1|94|0.25|48|0,7
+p:dubstep:Jah-Wau|-28.8|2|-31.3|29|46|0.5|48|0,7,10,11
+p:dubstep:Jo-Ei-Oh mit Knoten|-30.0|4|-55.2|1|83|0.25|55|0,4,7
+p:dubstep:Kellertür auf|-28.5|856|-36.4|0|74|1.5|76|
+p:dubstep:Kieselweg|-38.7|18|-59.8|0|19|2.75|50|
+p:dubstep:Klavier im Nebel|-29.8|6|-38.8|0|84|2.0|45|
+p:dubstep:Klavier vom Balkon|-32.3|1|-33.0|5|32|0.13|15|0,7
+p:dubstep:Kleiner Kurzschluss|-32.5|1|-52.3|0|0|0.5|39|
+p:dubstep:Kopf nickt von selbst|-27.2|3|-29.1|0|0|5.06|54|
+p:dubstep:Kristalltreppe|-29.0|1|-63.2|0|93|2.25|48|
+p:dubstep:Kurzer Quak|-29.7|3|-35.4|13|81|1.0|49|0,4,7
+p:dubstep:Känguru im Keller|-32.0|2|-35.1|3|72|0.25|50|0
+p:dubstep:Lange Leitung|-28.8|1|-31.9|0|95|0.44|39|
+p:dubstep:Letzter Bus Antwort|-27.7|2|-58.6|0|95|1.0|41|
+p:dubstep:Letzter Bus Frage|-27.4|2|-57.8|0|95|1.0|41|
+p:dubstep:Letzter Bus Refrain|-26.0|3|-67.8|0|76|1.0|45|
+p:dubstep:Letzter macht aus|-25.8|4|-61.4|0|79|1.25|49|
+p:dubstep:Leuchtstab|-33.2|2|-58.4|0|84|0.25|23|0
+p:dubstep:Luft holen, Klappe zu|-33.0|596|-35.4|5|68|0.25|80|0
+p:dubstep:Luft raus|-25.6|2|-29.3|0|0|3.5|60|
+p:dubstep:Maulwurf pfeift|-29.4|218|-58.8|0|83|1.75|50|
+p:dubstep:Mixer mit Wackler|-32.9|3|-34.5|3|66|0.25|47|0,7
+p:dubstep:Moin von ganz unten|-29.7|8|-32.3|34|69|0.5|49|4,7,10
+p:dubstep:Nachbar klopft Frage|-27.5|442|-42.4|0|73|1.13|56|
+p:dubstep:Nachbar klopft zurück|-27.6|436|-46.1|0|75|1.13|62|
+p:dubstep:Nervöse Geigen|-29.0|10|-49.1|0|27|4.0|48|
+p:dubstep:Nilpferd sagt Jo|-30.9|3|-35.5|14|71|0.25|49|0,7
+p:dubstep:Nilpferde im Streit|-31.7|2|-35.6|9|74|0.25|46|0,7
+p:dubstep:Orgel im Fahrstuhl|-29.2|5|-44.8|0|42|3.0|43|
+p:dubstep:Pflasterstein Refrain|-25.2|1|-24.4|0|0|4.88|54|
+p:dubstep:Pflasterstein leise|-27.8|2|-22.1|0|0|2.25|15|
+p:dubstep:Pflasterstein voll|-25.9|2|-24.2|0|1|5.38|52|
+p:dubstep:Pflasterstein|-26.6|2|-24.4|0|0|3.25|47|
+p:dubstep:Punkt und Ende|-28.1|1|-33.2|0|91|1.0|55|
+p:dubstep:Reißverschluss XXL|-29.7|2|-36.0|0|0|1.0|51|
+p:dubstep:Rempler von unten|-28.8|2|-28.0|6|6|0.5|39|
+p:dubstep:Rest vom Oh|-31.0|10|-64.2|0|85|0.25|42|0
+p:dubstep:Rolltreppe rückwärts|-29.0|3|-29.2|6|53|0.25|51|4,9
+p:dubstep:Rüttelplatte|-31.4|16|-37.0|0|48|0.25|50|0,7
+p:dubstep:Schleppkahn Refrain|-24.8|1|-24.4|0|0|5.5|53|
+p:dubstep:Schleppkahn leise|-27.5|1|-24.9|0|0|1.75|30|
+p:dubstep:Schleppkahn voll|-26.0|2|-25.1|0|0|4.75|46|
+p:dubstep:Schleppkahn|-26.7|2|-25.5|0|0|3.75|47|
+p:dubstep:Schläfrige Harfe|-30.0|4|-46.1|0|87|1.5|43|
+p:dubstep:Schublade klemmt|-26.1|2|-24.5|0|0|5.5|32|
+p:dubstep:Snare auf der Rampe|-25.5|2|-29.1|0|1|3.63|53|
+p:dubstep:Snare mit Anhang|-33.4|1|-48.5|0|27|0.5|36|7
+p:dubstep:Spieluhr ohne Kind|-31.1|2|-60.9|0|84|1.25|45|
+p:dubstep:Sprechchor ohne Text|-28.4|50|-59.2|0|44|0.88|53|
+p:dubstep:Stiefel im Kies|-33.2|2|-37.3|0|0|2.75|36|
+p:dubstep:Stille, dann Bumm|-25.0|1|-25.4|0|8|2.25|46|
+p:dubstep:Streicher ziehen auf|-27.2|96|-46.1|0|83|0.81|64|
+p:dubstep:Tacker dreht durch|-29.9|3|-34.2|17|37|0.5|50|4,5,10,11
+p:dubstep:Taschenlampe|-37.3|1|-62.5|0|0|1.5|55|
+p:dubstep:Taschenrechner singt|-28.9|1|-56.8|0|74|2.0|47|
+p:dubstep:Tiefgrund Fläche|-29.4|7|-55.1|0|80|1.0|49|
+p:dubstep:Tiefgrund Refrain|-29.3|12|-47.0|0|81|3.0|45|
+p:dubstep:Tiefgrund Rhythmus|-29.6|5|-51.4|0|78|2.25|31|
+p:dubstep:Trecker in Triolen|-31.4|3|-35.5|2|69|0.25|48|0,7
+p:dubstep:Trockenes Hä|-30.9|4|-68.7|100|0|1.0|48|
+p:dubstep:Tropfender Hahn|-40.7|1|-64.0|0|0|1.25|38|
+p:dubstep:Tür auf, Tür zu|-27.2|2|-26.0|0|40|3.25|64|
+p:dubstep:Umspannwerk|-27.6|6|-32.4|0|90|1.5|46|
+p:dubstep:Umzugskarton|-25.2|2|-28.6|0|0|3.5|55|
+p:dubstep:Unterdeck Refrain|-29.0|1|-34.6|0|81|2.13|45|
+p:dubstep:Unterdeck ruhig|-27.9|2|-32.7|0|97|0.5|40|
+p:dubstep:Unterdeck voll|-28.1|1|-34.9|0|79|1.88|50|
+p:dubstep:Unterdeck|-29.2|2|-34.7|0|91|0.88|41|
+p:dubstep:Vier Gänge, kein Öl|-32.0|20|-36.2|5|67|0.25|49|0,7
+p:dubstep:Wackelpudding|-31.5|19|-34.9|3|69|0.25|49|0,7
+p:dubstep:Zwei Schritte vor|-28.2|2|-29.3|0|0|4.38|46|
+p:eurodance:Alle singen mit|-28.7|94|-59.9|0|46|1.44|49|
+p:eurodance:Autoscooter leise|-26.2|1|-25.1|0|0|2.75|47|
+p:eurodance:Autoscooter voll|-23.9|2|-24.3|0|4|7.81|53|
+p:eurodance:Autoscooter|-24.9|1|-25.1|0|12|4.38|52|
+p:eurodance:Bass wartet draußen|-31.4|2|-43.1|0|12|5.13|59|
+p:eurodance:Bongo im Aufzug|-32.7|2|-54.4|0|2|2.94|56|
+p:eurodance:Chor vom Oberrang|-29.4|6|-56.7|0|79|1.5|50|
+p:eurodance:Drei Stufen runter|-29.1|1|-38.7|0|86|1.5|55|
+p:eurodance:Eimer auf der Treppe|-24.7|2|-27.9|0|0|2.75|49|
+p:eurodance:Einer ruft noch mal|-34.0|14|-65.7|94|2|0.5|34|
+p:eurodance:Erst mal nur klatschen|-27.8|3|-50.5|0|0|2.75|62|
+p:eurodance:Feierabendschlag|-23.7|2|-25.5|0|10|2.0|22|
+p:eurodance:Flöte im Neonanzug|-27.4|8|-57.0|0|79|1.0|48|
+p:eurodance:Fünfmal Orchester|-31.3|2|-33.3|1|54|0.25|43|0,4,9
+p:eurodance:Ganzes Orchester, zack|-33.5|2|-34.2|1|82|0.25|16|0,4,9
+p:eurodance:Geigen ganz oben|-26.5|51|-54.2|0|62|0.56|46|
+p:eurodance:Gummistiefeltreter|-27.6|5|-31.4|0|76|1.75|49|
+p:eurodance:Heimorgel|-29.5|214|-47.0|0|80|3.75|56|
+p:eurodance:Hey aus allen Ecken|-33.2|19|-62.8|75|7|0.5|40|
+p:eurodance:Hey im Takt|-33.6|207|-60.8|17|3|0.25|61|
+p:eurodance:Hey unterm Daumen|-31.5|5|-59.9|100|1|0.25|44|
+p:eurodance:Holzkiste mit Takt|-37.7|1|-62.6|0|0|1.5|40|
+p:eurodance:Hut zischt dazwischen|-30.2|2|-74.6|0|2|2.38|52|
+p:eurodance:Hüpfburg Refrain|-28.1|2|-35.7|0|77|2.88|58|
+p:eurodance:Hüpfburg ruhig|-29.5|211|-36.9|0|86|1.0|52|
+p:eurodance:Hüpfburg treibend|-28.3|2|-35.3|0|76|4.0|50|
+p:eurodance:Hüpfburg|-28.6|1|-38.2|0|84|2.0|53|
+p:eurodance:Jäh, genau|-30.9|10|-64.5|99|0|0.25|37|
+p:eurodance:Kassette spult vor|-23.2|2|-25.5|0|0|5.13|49|
+p:eurodance:Kaugummi Antwort|-27.1|14|-48.5|0|74|1.38|54|
+p:eurodance:Kaugummi Frage|-27.2|15|-44.2|0|70|1.38|53|
+p:eurodance:Kaugummi Refrain|-27.5|17|-43.0|0|63|1.5|53|
+p:eurodance:Kirmes hupt zurück|-32.4|9|-57.3|32|30|0.25|40|1,4,5,10
+p:eurodance:Klatschchor|-30.2|426|-53.6|0|0|0.94|61|
+p:eurodance:Klatschen bis es kippt|-26.6|2|-31.2|0|1|3.5|63|
+p:eurodance:Klatschen im Anmarsch|-35.8|863|-66.8|7|0|0.13|81|
+p:eurodance:Klavier drängelt|-28.4|109|-55.3|0|72|1.94|47|
+p:eurodance:Klavier fällt hin|-32.2|1|-41.3|1|98|0.25|21|0,4
+p:eurodance:Klavier hüpft höher|-30.5|5|-51.6|0|78|4.81|46|
+p:eurodance:Klavier hüpft|-29.0|6|-49.7|0|83|4.5|45|
+p:eurodance:Klavier rennt hoch|-33.9|4|-64.5|0|88|0.25|63|0,4,7,9
+p:eurodance:Klavier zählt vor|-29.3|6|-46.5|0|85|3.75|53|
+p:eurodance:Knallbonbons|-30.3|9|-52.5|0|25|2.5|48|
+p:eurodance:Knopfdruck|-28.5|2|-33.0|0|68|2.75|53|
+p:eurodance:Konfetti-Akkord|-31.6|5|-42.5|0|95|1.5|17|
+p:eurodance:Kuhglocke vom Kiosk|-34.7|1|-66.7|0|53|1.63|46|
+p:eurodance:Langer Atem unten|-28.0|1|-32.6|0|96|0.5|40|
+p:eurodance:Laufband|-29.7|2|-32.6|0|86|2.38|48|
+p:eurodance:Letzte Runde, alle|-22.4|1|-23.2|0|29|6.94|57|
+p:eurodance:Nach der Pause|-28.6|427|-34.9|0|83|1.31|55|
+p:eurodance:Nebelmaschine|-29.4|51|-51.5|0|84|1.13|50|
+p:eurodance:Nur noch die Hände|-27.9|2|-47.2|0|2|3.25|57|
+p:eurodance:O-o-oh|-32.6|12|-63.9|0|64|0.25|33|0,4,9
+p:eurodance:Pausengong Antwort|-29.0|1|-65.0|0|77|1.75|53|
+p:eurodance:Pausengong Frage|-29.1|1|-68.0|0|75|1.63|48|
+p:eurodance:Pferdchen auf Kufen|-25.5|1|-29.1|0|0|4.88|48|
+p:eurodance:Plastikeimer|-31.2|2|-39.5|0|0|2.13|51|
+p:eurodance:Plattenwisch|-28.3|3|-55.1|0|0|1.0|49|
+p:eurodance:Raketeneis|-26.0|5|-58.2|0|72|1.56|45|
+p:eurodance:Rasseltasche|-34.8|29|-57.4|0|3|4.25|55|
+p:eurodance:Rechenmaschine|-28.1|1|-35.7|0|69|3.69|50|
+p:eurodance:Riesentreffer|-30.7|2|-28.0|0|25|0.5|61|
+p:eurodance:Seifenblasen|-27.6|215|-48.2|0|89|0.88|43|
+p:eurodance:Silbensalat|-30.5|4|-62.5|0|43|0.25|46|0,2,9
+p:eurodance:Sirene hat Feierabend|-33.2|2|-56.0|67|6|0.25|21|
+p:eurodance:Snare rennt vor|-24.3|2|-27.7|0|8|3.5|50|
+p:eurodance:Sportschuh-Quietscher|-25.0|2|-24.3|0|0|4.63|49|
+p:eurodance:Springbrunnen|-28.8|1|-48.2|0|70|4.0|47|
+p:eurodance:Springseil|-28.2|1|-38.1|0|87|1.75|46|
+p:eurodance:Stecker gezogen|-28.3|1|-35.9|0|90|1.0|47|
+p:eurodance:Stopp! Weiter!|-25.2|1|-30.0|0|0|2.75|40|
+p:eurodance:Stottermaschine|-23.1|2|-24.3|0|25|3.75|43|
+p:eurodance:Strophe zum Reinrufen|-26.2|1|-24.4|0|0|5.56|49|
+p:eurodance:Säge mit Schwung|-29.6|3|-40.8|2|51|0.25|33|9
+p:eurodance:Sägewerk Refrain|-29.7|14|-46.3|0|79|3.5|47|
+p:eurodance:Sägewerk|-28.8|222|-47.0|0|83|3.75|57|
+p:eurodance:Tamburin-Express|-29.7|2|-54.2|0|20|4.0|53|
+p:eurodance:Tanzkurs Fortgeschr.|-26.7|8|-57.8|0|86|1.63|49|
+p:eurodance:Treffer im Vorbeigehen|-30.5|2|-29.0|0|30|0.63|40|
+p:eurodance:Trillerpfeife|-31.7|8|-65.8|0|0|1.0|53|
+p:eurodance:Tschüss, bis Montag|-27.1|14|-46.5|0|77|1.0|51|
+p:eurodance:Turnhalle Refrain|-23.7|2|-29.3|0|0|10.94|53|
+p:eurodance:Turnhalle leise|-27.6|2|-29.1|0|0|2.5|45|
+p:eurodance:Turnhalle voll|-24.2|2|-29.4|0|0|9.5|52|
+p:eurodance:Turnhalle|-24.7|3|-29.1|0|0|2.5|47|
+p:eurodance:Vier Takte Vorfreude|-26.0|1|-29.1|0|3|3.88|52|
+p:eurodance:Zwei Finger genügen|-27.9|13|-45.8|0|57|2.0|54|
+p:fundstuecke:Afro im Schritt|-26.6|2|-19.6|0|2|4.75|47|
+p:fundstuecke:Alle tragen mit an|-24.9|4|-26.6|0|12|8.0|53|
+p:fundstuecke:Alles auf einmal|-23.7|2|-23.9|0|2|6.75|57|
+p:fundstuecke:Alte Platte|-35.4|38|-35.4|84|0|0.13|51|
+p:fundstuecke:Amboss|-32.1|2|-84.3|98|8|0.5|37|
+p:fundstuecke:Anlauf auf Becken|-31.4|416|-63.6|77|26|0.13|54|4,10
+p:fundstuecke:Anlauf mit Geduld|-32.9|1235|-64.3|73|31|0.13|72|3,4,9,10
+p:fundstuecke:Anstoßen mit Saft|-36.2|1|-76.1|0|45|1.0|47|0
+p:fundstuecke:Auf der Kiste|-33.8|1|-35.9|0|8|1.0|46|
+p:fundstuecke:Aufstampfen|-24.6|3|-26.8|0|36|6.0|61|
+p:fundstuecke:Bahnhofs-Disco|-26.6|2|-28.5|0|0|5.88|52|
+p:fundstuecke:Basar um die Ecke|-28.5|2|-30.6|0|17|3.75|44|
+p:fundstuecke:Bass mit Mund|-32.6|5|-35.2|24|58|1.0|44|0,4,7,10
+p:fundstuecke:Bass schlägt ein|-32.6|2|-34.6|22|72|0.25|31|0,7,10,11
+p:fundstuecke:Bass-Schub|-30.0|1|-27.1|0|99|0.25|40|0,7
+p:fundstuecke:Becken, gekratzt|-35.1|50|-79.9|43|56|0.25|18|2,4,7,10
+p:fundstuecke:Besenkammer|-34.0|1|-68.9|0|56|3.25|47|
+p:fundstuecke:Bimmelbahn|-33.8|18|-74.9|78|90|0.13|42|3,7,10
+p:fundstuecke:Blech sagt Ja|-23.8|936|-21.3|0|21|2.75|71|
+p:fundstuecke:Blechglocken-Klatsch|-33.1|3|-73.6|8|60|0.13|46|0
+p:fundstuecke:Blechglocke|-35.2|3|-69.4|0|98|0.25|10|0
+p:fundstuecke:Blechsnare|-34.0|1|-50.8|0|2|0.5|37|
+p:fundstuecke:Bläser fallen um|-33.0|7|-64.7|2|39|0.5|41|0,2,7
+p:fundstuecke:Bongo ohne Pause|-36.6|2|-56.4|0|0|2.38|49|
+p:fundstuecke:Bongo sagt Bescheid|-34.2|2|-48.5|30|28|1.0|44|2,5,6
+p:fundstuecke:Bongo, Hand drauf|-33.8|3|-46.7|92|1|1.0|43|
+p:fundstuecke:Bongowirbel|-34.2|4|-53.8|99|26|0.25|52|10
+p:fundstuecke:Bordtür auf|-31.4|1|-63.6|100|0|1.0|44|
+p:fundstuecke:Brandung|-35.0|263|-62.0|38|2|0.08|43|
+p:fundstuecke:Brummrohr|-37.6|3|-49.1|40|49|0.13|30|0,1,3,4,5,9,10
+p:fundstuecke:Burgtrommel|-37.0|2|-33.3|9|40|0.25|9|2,7
+p:fundstuecke:Bügeln bei Musik|-27.4|2|-19.0|0|8|6.63|45|
+p:fundstuecke:Conga, offen|-34.3|2|-37.5|0|45|0.5|36|4
+p:fundstuecke:Conga, tiefergelegt|-33.9|2|-34.3|98|44|0.5|37|1,8
+p:fundstuecke:Conga-Gespräch|-33.0|2|-46.3|0|55|4.38|48|
+p:fundstuecke:Der lange Wumms|-30.6|13|-26.8|77|7|0.25|22|
+p:fundstuecke:Dicke Backen|-32.4|7|-64.9|4|42|1.0|44|0,2,4,7,11
+p:fundstuecke:Die ganze Reihe|-33.0|2|-61.2|92|0|0.5|45|
+p:fundstuecke:Disco, Doppeltritt|-28.0|2|-29.2|0|0|5.25|45|
+p:fundstuecke:Donnerwetter|-36.1|3|-37.1|8|3|0.08|32|
+p:fundstuecke:Doppelt gemoppelt|-34.1|1|-42.8|87|1|0.5|38|
+p:fundstuecke:Drei Congas im Zug|-33.8|9|-46.0|0|61|2.13|54|
+p:fundstuecke:Drei letzte Worte|-23.1|1072|-28.3|0|5|2.0|71|
+p:fundstuecke:Dunkler Wusch|-34.1|351|-33.6|86|22|0.13|37|10
+p:fundstuecke:Ehrliche Snare|-33.4|1|-42.4|78|2|1.0|45|
+p:fundstuecke:Einer klatscht|-33.5|2|-57.8|100|0|1.0|47|
+p:fundstuecke:Einmal rundherum|-23.4|2|-27.3|0|17|3.25|50|
+p:fundstuecke:Einschlag|-31.0|36|-27.9|100|0|0.25|24|
+p:fundstuecke:Eisenstangen|-34.6|2|-78.6|76|42|1.0|43|10
+p:fundstuecke:Essen ist fertig|-37.3|2|-44.0|68|58|0.08|22|1,2,8
+p:fundstuecke:Extrapunkt|-32.0|2|-67.5|0|90|0.25|23|0,4,7
+p:fundstuecke:Fanfare fürs Frühstück|-32.5|13|-76.6|0|43|0.25|54|0,4,7
+p:fundstuecke:Faust auf Fell|-24.3|2|-25.9|0|32|5.75|51|
+p:fundstuecke:Fell, armlang|-34.4|4|-33.4|70|14|0.25|14|
+p:fundstuecke:Fester Tritt|-32.1|2|-31.2|97|0|1.0|49|
+p:fundstuecke:Funk mit Luft|-26.5|3|-20.8|0|6|2.5|41|
+p:fundstuecke:Fuß auf der Glocke|-23.8|2|-21.9|0|12|6.5|50|
+p:fundstuecke:Fünf Tropfen|-26.3|2|-28.5|0|23|2.5|46|
+p:fundstuecke:Gehsteigkante|-24.9|1|-24.5|0|0|6.13|45|
+p:fundstuecke:Gitarre pfeift|-33.8|2|-44.2|2|90|0.13|36|0,7
+p:fundstuecke:Gitarre singt lange|-31.0|2|-42.3|1|98|0.13|41|0
+p:fundstuecke:Gitarre taucht ab|-30.5|2|-43.3|32|15|0.13|47|
+p:fundstuecke:Gitarre träumt|-34.4|2|-43.6|0|90|0.13|37|4,7
+p:fundstuecke:Gitarre, Hand drauf|-34.0|6|-46.7|0|89|0.25|36|0,2,7
+p:fundstuecke:Gitarrenglöckchen|-33.4|2|-60.6|0|88|0.13|46|0,7
+p:fundstuecke:Glas singt|-36.7|25|-61.1|0|92|0.13|52|0
+p:fundstuecke:Glasglocke|-34.5|28|-60.7|2|98|0.13|15|0
+p:fundstuecke:Glitzer hoch|-30.5|8|-76.5|0|94|0.13|30|7,9
+p:fundstuecke:Glitzer runter|-35.1|2|-74.8|0|96|0.13|19|0,9
+p:fundstuecke:Glocke hat Vorfahrt|-33.0|1|-72.0|0|68|2.13|44|
+p:fundstuecke:Glockenrand|-35.3|3|-66.6|0|54|2.5|46|
+p:fundstuecke:Glöckchen purzeln|-30.9|164|-98.4|65|40|0.13|49|0,3,6,8
+p:fundstuecke:Gong rückwärts|-35.6|194|-43.9|66|56|0.25|70|1,2,5,8
+p:fundstuecke:Grobian-Bass|-31.2|2|-34.9|13|84|0.25|40|0,7,10
+p:fundstuecke:Große Rassel|-30.9|3|-75.2|0|0|1.0|45|
+p:fundstuecke:Großstadt-Afro|-23.8|2|-20.8|0|5|4.25|47|
+p:fundstuecke:Gummisnare|-31.6|1|-48.1|0|13|1.0|44|
+p:fundstuecke:Gurke am Reibebrett|-31.7|3|-65.5|51|9|1.0|45|
+p:fundstuecke:Gute Laune, gefaltet|-25.1|2|-20.7|0|19|5.88|58|
+p:fundstuecke:Hibbel-Funk|-24.8|1|-20.8|0|6|5.88|46|
+p:fundstuecke:Hohler Baum, tief|-34.2|2|-42.2|0|20|1.0|43|0
+p:fundstuecke:Hohler Baum|-34.5|1|-37.2|0|75|0.5|36|0
+p:fundstuecke:Holzfuß|-31.1|1|-22.2|13|13|0.5|31|
+p:fundstuecke:Holzkopf|-34.6|4|-74.2|0|0|1.0|45|
+p:fundstuecke:Hufe auf Asphalt|-26.7|1|-25.5|0|16|6.75|50|
+p:fundstuecke:Höfliches Ende|-27.3|1077|-29.8|0|1|3.75|77|
+p:fundstuecke:Hüfte sagt ja|-25.9|1|-25.1|0|0|4.13|47|
+p:fundstuecke:Kalypso im Anorak|-26.7|1|-28.2|0|10|5.0|57|
+p:fundstuecke:Kalypso, zweiter Gang|-24.5|2|-20.8|0|16|6.13|46|
+p:fundstuecke:Kastagnetten|-33.7|2|-79.9|0|1|1.0|46|
+p:fundstuecke:Keller-Breakbeat|-24.7|2|-22.2|0|30|4.38|43|
+p:fundstuecke:Kellerkick|-31.6|1|-31.8|47|0|1.0|46|
+p:fundstuecke:Kette fällt|-31.2|1|-78.5|0|1|1.0|48|
+p:fundstuecke:Kistenbauch|-32.3|2|-29.2|18|0|1.0|47|
+p:fundstuecke:Kistenrand|-35.9|2|-46.1|19|8|1.0|46|
+p:fundstuecke:Kistenstapel|-22.3|1072|-27.4|0|4|3.0|73|
+p:fundstuecke:Klanghölzer, streng|-30.8|2|-84.3|0|0|1.13|49|
+p:fundstuecke:Klanghölzer|-32.4|6|-85.1|0|0|1.0|45|
+p:fundstuecke:Klappergestell|-34.9|3|-79.8|33|12|0.25|31|
+p:fundstuecke:Klappstuhl-Country|-28.8|2|-22.2|0|2|5.0|46|
+p:fundstuecke:Klatscher im Saal|-33.8|1|-54.5|0|0|0.5|31|
+p:fundstuecke:Kleine Berghütte|-35.7|3|-75.4|0|97|0.25|9|11
+p:fundstuecke:Kluntjes klingeln|-32.8|3|-45.4|16|12|0.25|17|
+p:fundstuecke:Knarrender Opa|-28.4|2|-82.6|72|2|0.5|50|
+p:fundstuecke:Knochenarbeit|-34.5|1|-81.3|78|0|1.0|42|
+p:fundstuecke:Kontrabass fehlt|-35.1|1|-27.9|0|33|2.75|30|
+p:fundstuecke:Kuhglocke, gesprächig|-32.1|2|-66.4|0|54|2.25|46|
+p:fundstuecke:Kuhglocke|-34.4|1|-60.9|0|18|1.0|42|
+p:fundstuecke:Kuhzähne, gefallen|-33.4|2|-74.6|86|8|1.0|43|
+p:fundstuecke:Langer Einschlag|-34.5|2|-25.8|0|0|0.25|40|
+p:fundstuecke:Laserchen|-32.8|1|-68.6|0|0|1.0|47|
+p:fundstuecke:Merengue im Regen|-31.0|12|-40.8|0|48|1.63|51|
+p:fundstuecke:Mistgabel, gestimmt|-34.3|2|-76.6|7|5|1.0|43|
+p:fundstuecke:Murmeln im Eimer|-23.2|266|-26.2|0|8|4.0|48|
+p:fundstuecke:Nicken erlaubt|-26.7|4|-24.8|0|0|4.63|54|
+p:fundstuecke:Peitschensnare|-33.5|1|-42.5|0|27|1.0|45|7
+p:fundstuecke:Perlenreibe|-31.2|6|-72.1|47|0|1.0|46|
+p:fundstuecke:Platschbecken|-32.2|2|-76.7|50|27|0.25|23|5,6,7,9
+p:fundstuecke:Pop ohne Gedöns|-25.0|2|-20.8|0|4|3.13|44|
+p:fundstuecke:Posaune ist beleidigt|-33.9|18|-61.8|25|72|0.13|46|0,2,3
+p:fundstuecke:Posaune räumt auf|-33.5|3|-58.0|32|58|1.0|48|0,4,7,10
+p:fundstuecke:Punk im Vorgarten|-23.0|1|-21.9|0|26|4.5|48|
+p:fundstuecke:Rahmentrommel|-33.9|1|-29.9|8|41|0.25|10|2,9
+p:fundstuecke:Rand mit Rückfrage|-31.4|402|-44.5|0|0|1.88|55|
+p:fundstuecke:Rand-Geplauder|-32.0|1|-44.2|0|0|4.0|44|
+p:fundstuecke:Ratzefatz|-32.9|3|-66.5|24|3|0.25|67|
+p:fundstuecke:Reis kommt in Fahrt|-29.9|3|-74.7|58|0|0.5|46|
+p:fundstuecke:Riesentrommel|-36.3|2|-31.9|71|23|0.25|21|1,5,6
+p:fundstuecke:Ritter hat Feierabend|-34.6|2|-81.9|97|39|1.0|44|6,8
+p:fundstuecke:Roboter stolpert|-31.5|20|-51.4|17|20|0.5|50|0,2,10
+p:fundstuecke:Rumba am Gartentor|-30.9|401|-46.2|0|45|1.63|61|
+p:fundstuecke:Runder Tritt|-31.5|1|-27.3|0|22|0.5|38|7
+p:fundstuecke:Rutschpfeife|-32.1|25|-72.8|0|5|0.5|39|
+p:fundstuecke:Rückwärts, ein Takt|-31.8|253|-65.6|73|25|0.25|74|9,10
+p:fundstuecke:Rückwärts, halber Takt|-32.8|436|-57.5|41|7|0.5|67|
+p:fundstuecke:Rückwärts, kurz|-29.6|84|-78.6|52|15|1.0|53|
+p:fundstuecke:Saiten hoch|-34.7|70|-64.6|2|61|0.13|27|0,2,4,7,9
+p:fundstuecke:Saiten runter|-35.5|6|-59.4|1|68|0.13|26|0,2,7,9
+p:fundstuecke:Saitenkratzer|-30.6|1|-47.8|24|2|0.25|45|
+p:fundstuecke:Samba im Kleinwagen|-27.4|2|-22.1|0|0|6.75|47|
+p:fundstuecke:Samba zu viert|-24.4|2|-25.1|0|7|6.38|49|
+p:fundstuecke:Samba-Stolperer|-24.6|1|-22.0|0|31|2.75|48|
+p:fundstuecke:Samtpfoten-Soul|-26.2|1|-19.3|0|0|6.25|51|
+p:fundstuecke:Sattel quietscht|-32.8|2|-22.2|0|4|2.25|32|
+p:fundstuecke:Schellen, aufgeregt|-30.9|16|-76.2|0|0|0.5|49|
+p:fundstuecke:Schellenring|-31.6|3|-74.0|4|0|1.0|44|
+p:fundstuecke:Schlitten verpasst|-34.4|8|-74.6|39|65|0.25|12|7,8
+p:fundstuecke:Schnipser, hell|-32.5|3|-31.0|0|0|1.0|47|
+p:fundstuecke:Schnipser|-33.1|4|-40.7|0|0|1.0|46|
+p:fundstuecke:Schreddersnare|-31.5|1|-52.4|0|0|0.5|38|
+p:fundstuecke:Schrottplatz|-34.1|2|-68.1|5|47|0.5|39|0
+p:fundstuecke:Schuster schlägt an|-32.4|2|-62.8|8|21|1.0|43|11
+p:fundstuecke:Schüttel-Ei|-33.3|7|-83.5|7|0|1.0|42|
+p:fundstuecke:Snare im Schuhkarton|-32.5|1|-45.6|3|0|1.0|47|
+p:fundstuecke:Snare mit Anhang|-24.5|1|-23.9|0|12|4.75|51|
+p:fundstuecke:Spardose|-33.9|75|-75.3|27|26|0.25|46|1,4,9
+p:fundstuecke:Specht am Vormittag|-38.5|1|-67.2|0|0|2.13|46|
+p:fundstuecke:Spukflur|-35.0|578|-39.0|4|92|0.08|63|0,11
+p:fundstuecke:Stadion, leere Ränge|-24.9|1|-23.6|0|30|3.5|53|
+p:fundstuecke:Staubige Stiefel|-28.0|4|-21.5|0|8|4.56|50|
+p:fundstuecke:Sternenstaub|-30.9|268|-99.1|37|54|0.13|51|0,1,11
+p:fundstuecke:Stimme der Maus|-31.6|2|-61.4|0|0|1.0|48|
+p:fundstuecke:Stimme hopst Treppen|-32.1|37|-57.0|23|22|0.25|44|4,6,11
+p:fundstuecke:Stimme rückwärts|-31.8|84|-62.5|0|1|1.0|55|
+p:fundstuecke:Stimme stottert|-32.7|4|-57.8|96|1|0.5|49|
+p:fundstuecke:Stimme vom Riesen|-34.0|13|-47.6|95|3|0.5|45|
+p:fundstuecke:Stimme zählt ein|-35.7|34|-57.8|0|3|0.25|61|
+p:fundstuecke:Stimme: Combo|-34.5|3|-39.1|0|2|0.5|43|
+p:fundstuecke:Stimme: Final round|-33.5|11|-37.7|9|19|0.25|40|
+p:fundstuecke:Stimme: Game over|-34.0|77|-49.9|0|6|0.25|48|
+p:fundstuecke:Stimme: Glückwunsch|-33.0|21|-60.7|100|26|0.25|33|6
+p:fundstuecke:Stimme: Go go go|-33.3|3|-64.3|6|14|0.5|52|
+p:fundstuecke:Stimme: Go|-34.0|4|-57.8|98|2|1.0|46|
+p:fundstuecke:Stimme: Highscore|-34.6|3|-54.6|24|1|0.5|43|
+p:fundstuecke:Stimme: Hurry up|-32.0|4|-61.0|0|0|1.0|47|
+p:fundstuecke:Stimme: Level up|-31.5|11|-58.0|18|1|1.0|48|
+p:fundstuecke:Stimme: Power up|-33.6|5|-58.2|1|1|0.5|46|
+p:fundstuecke:Stimme: Ready|-33.3|37|-57.1|10|39|1.0|47|0,11
+p:fundstuecke:Stimme: Round one|-32.9|2|-37.5|2|19|0.25|41|
+p:fundstuecke:Stimme: Three two one|-32.2|11|-54.6|79|12|0.25|47|
+p:fundstuecke:Stimme: Winner|-30.2|2|-38.5|0|0|0.25|42|
+p:fundstuecke:Stimme: Wrong|-34.2|11|-55.6|15|9|0.5|42|
+p:fundstuecke:Stimme: You win|-34.9|11|-51.0|46|0|0.5|42|
+p:fundstuecke:Stock trifft Fell|-31.4|2|-46.8|0|55|3.75|53|
+p:fundstuecke:Stolpern mit Absicht|-24.5|131|-27.9|0|19|4.5|52|
+p:fundstuecke:Straßenfest, zu eng|-23.9|2|-22.0|0|7|6.25|44|
+p:fundstuecke:Stromklatscher|-32.6|1|-52.1|59|1|0.5|34|
+p:fundstuecke:Stromzisch|-37.6|2|-73.4|59|68|0.25|10|0,1,7
+p:fundstuecke:Tanzstunde, Reihe zwei|-31.3|2|-26.3|0|2|3.5|35|
+p:fundstuecke:Timbales im Flur|-31.7|537|-47.4|0|35|1.88|56|
+p:fundstuecke:Topfdeckel kreiselt|-33.0|3|-57.0|2|90|0.13|33|7,9,11
+p:fundstuecke:Treppe, dann Licht|-24.2|2|-26.6|0|10|3.25|38|
+p:fundstuecke:Treppensturz|-24.1|1|-26.0|0|14|4.75|42|
+p:fundstuecke:Triangel hat Einsatz|-36.0|2|-78.7|100|99|0.13|8|6
+p:fundstuecke:Triebwerk, kalt|-33.1|72|-37.3|100|0|0.25|43|
+p:fundstuecke:Trillerpfeife|-30.9|8|-85.2|0|2|1.0|45|
+p:fundstuecke:Tritt mit Wut|-32.1|1|-27.6|3|37|0.5|39|0,7
+p:fundstuecke:Trommel hat Hunger|-32.3|243|-31.0|23|88|0.13|44|1,2,9
+p:fundstuecke:Trommel mit Schellen|-34.5|2|-36.5|0|6|1.0|42|
+p:fundstuecke:Trommelzug|-23.7|2|-24.9|0|25|6.0|48|
+p:fundstuecke:Trompetenstoß|-31.7|7|-67.9|9|39|1.0|48|0,4,11
+p:fundstuecke:Tür fällt zu|-35.4|19|-34.9|53|1|0.25|16|
+p:fundstuecke:Türsteher|-32.4|1|-32.0|0|0|1.0|46|
+p:fundstuecke:Umzug um halb drei|-23.9|2|-26.1|0|1|6.0|52|
+p:fundstuecke:Volles Becken|-33.3|4|-55.2|15|24|0.13|11|2,10,11
+p:fundstuecke:Wabbelblech|-29.9|5|-77.9|99|6|0.13|47|
+p:fundstuecke:Weltraumschrott|-36.9|2|-39.2|41|71|0.25|21|1,3,7,11
+p:fundstuecke:Wusch|-32.1|6|-41.8|40|6|1.0|49|
+p:fundstuecke:Wüstentrommel, Rand|-36.3|2|-58.7|10|7|1.0|45|
+p:fundstuecke:Wüstentrommel|-34.5|1|-38.3|0|70|1.0|43|0
+p:fundstuecke:Zwei Bretter|-33.8|4|-70.9|0|0|1.0|45|
+p:fundstuecke:Zwei Hirsche, ein Weg|-34.4|2|-72.9|84|5|1.0|43|
+p:fundstuecke:Zwei gegen den Rand|-34.9|266|-44.9|0|0|1.63|53|
+p:funk:Alle auf die Eins|-26.6|13|-44.2|0|76|1.0|29|
+p:funk:Au! Auf Zehen|-34.0|6|-67.4|0|2|0.5|41|
+p:funk:Auf die Eins|-30.9|5|-31.7|0|91|1.25|47|
+p:funk:Bass guckt um die Ecke|-29.1|282|-35.1|0|80|1.5|48|
+p:funk:Bass will singen|-28.2|1|-38.3|0|85|2.0|48|
+p:funk:Blech im Stakkato|-29.3|578|-48.2|0|69|3.75|57|
+p:funk:Blubberleitung|-29.0|4|-34.8|0|67|2.25|44|
+p:funk:Bläser rückwärts|-34.2|1702|-54.9|1|88|0.25|92|0,4,7
+p:funk:Bläser schrauben hoch|-34.6|165|-57.6|43|71|0.25|72|1,4,6
+p:funk:Bläser stolpern|-31.9|9|-48.4|2|50|0.25|27|4,9
+p:funk:Bläser um die Ecke|-29.1|12|-45.9|0|75|2.25|51|
+p:funk:Bläserstoß|-33.1|8|-51.6|1|89|0.5|43|0,4,7,9
+p:funk:Bongo auf Abwegen|-34.7|2|-54.9|0|2|2.75|57|
+p:funk:Bä-dap vom Blech|-32.3|7|-49.1|1|67|0.5|44|7,9
+p:funk:Cembalo kann auch|-28.5|8|-39.5|0|83|4.5|49|
+p:funk:Conga-Klatsch|-33.7|9|-46.1|0|57|2.5|61|
+p:funk:Daumen auf Saite|-29.5|2|-47.0|27|89|0.5|47|4,7,8,9,11
+p:funk:Daumenkino|-29.5|2|-37.3|0|86|2.0|49|
+p:funk:Disco mit Staubsauger|-26.2|1|-29.4|0|0|5.63|50|
+p:funk:Doo-ba-dap|-33.1|2|-50.9|2|60|0.5|49|4,7,9
+p:funk:Dreckige Saiten|-26.7|13|-49.0|0|79|1.94|50|
+p:funk:Drei Bläser, ein Hut|-27.6|14|-42.8|0|70|1.13|56|
+p:funk:E-Piano mit Hut|-31.4|1|-30.4|0|92|2.63|45|
+p:funk:Eine Saite reicht|-28.1|11|-52.7|0|79|2.5|53|
+p:funk:Einer nach dem andern|-26.0|3|-21.3|0|3|3.75|46|
+p:funk:Eins, dann Chaos|-24.7|1|-24.6|0|7|5.25|50|
+p:funk:Erst nix, dann alles|-23.3|4|-23.9|0|22|4.0|66|
+p:funk:Fast schon ein Solo|-28.7|1|-35.3|0|69|2.25|45|
+p:funk:Fauler Freitag|-30.5|5|-29.4|0|78|1.0|49|
+p:funk:Flöte auf Socken|-27.9|589|-66.1|0|86|1.63|57|
+p:funk:Ganz in Samt|-28.2|1|-46.2|0|95|0.88|45|
+p:funk:Ganze Kapelle|-24.4|3|-20.8|0|6|6.38|51|
+p:funk:Geisterstunde|-25.7|2|-20.8|0|5|4.0|44|
+p:funk:Glitzerfall|-30.4|3|-70.7|1|87|0.25|31|0,4,7,9
+p:funk:Glocke mit Meinung|-35.5|2|-66.0|0|47|1.38|46|
+p:funk:Großes Maul|-26.7|7|-57.0|0|91|1.44|52|
+p:funk:Gummiband|-28.3|2|-35.3|0|87|1.88|50|
+p:funk:Halbe Hose|-27.7|2|-21.3|0|7|5.13|47|
+p:funk:Halbzeit im Plüsch|-26.6|2|-20.8|0|6|5.5|47|
+p:funk:Hast du mal Kleingeld?|-26.0|11|-55.8|0|74|1.38|48|
+p:funk:Hey, Nachbar!|-33.2|26|-61.6|0|4|0.5|45|
+p:funk:Hände fliegen tief|-25.9|2|-22.0|0|53|4.25|47|
+p:funk:Hörner halten durch|-28.4|11|-59.9|0|73|1.5|42|
+p:funk:Kaugummi unterm Schuh|-28.7|1|-36.8|0|91|1.5|43|
+p:funk:Kaugummi-Synth|-29.5|2|-35.2|2|76|0.25|53|0,2,4,9
+p:funk:Kellertreppe|-30.7|5|-31.1|0|81|1.75|44|
+p:funk:Klanghölzer im Flur|-31.4|1|-77.0|0|0|1.25|48|
+p:funk:Klatschen, aber lässig|-32.2|2|-49.6|0|4|2.13|50|
+p:funk:Klavier im Türrahmen|-30.4|4|-48.6|0|85|4.0|45|
+p:funk:Klavier in Lackschuhen|-30.3|5|-52.4|0|82|4.5|49|
+p:funk:Kleine Schritte|-31.5|5|-31.7|0|84|2.0|50|
+p:funk:Kleinlaut|-26.7|6|-50.0|0|92|1.38|58|
+p:funk:Knochenbrecher|-25.2|2|-22.7|0|19|3.5|50|
+p:funk:Kratzbürste|-30.1|6|-54.4|100|0|0.25|51|
+p:funk:Kratzer im Dreieck|-32.0|5|-53.7|96|0|0.25|41|
+p:funk:Kratzgitarre|-28.2|4|-60.1|0|80|7.5|46|
+p:funk:Kurzer Kratzer|-30.2|3|-56.9|0|0|1.0|50|
+p:funk:Kurzes Uh|-32.5|5|-59.7|3|0|1.0|46|
+p:funk:Kühlschrankfunk|-26.4|5|-57.1|0|79|1.25|49|
+p:funk:Langer Atem|-28.8|18|-65.7|0|80|0.75|45|
+p:funk:Langer Spaziergang|-29.0|5|-29.0|0|81|1.63|46|
+p:funk:Links weiß nichts|-25.6|3|-20.9|0|11|3.88|46|
+p:funk:Luft anhalten|-24.4|2|-21.6|0|2|2.0|47|
+p:funk:Nackter Backbeat|-26.0|2|-21.5|0|4|3.25|42|
+p:funk:Nee, nur Kekse|-26.6|1134|-50.4|0|90|1.13|57|
+p:funk:Nur auf zwei und vier|-26.3|570|-51.9|0|77|1.5|56|
+p:funk:Nur das Nötigste|-30.0|4|-28.4|0|90|0.63|56|
+p:funk:Oktaven im Aufzug|-28.6|1|-37.1|0|82|2.5|47|
+p:funk:Orgel auf dem Teppich|-29.4|4|-43.6|0|88|1.5|48|
+p:funk:Orgel hat Schluckauf|-29.6|285|-44.7|0|85|3.0|56|
+p:funk:Orgel lästert|-27.3|4|-45.2|0|86|1.56|51|
+p:funk:Orgelrutscher|-30.5|2|-41.6|0|62|0.25|45|0
+p:funk:Pfanne heiß|-24.3|2|-20.8|0|8|4.63|51|
+p:funk:Plattenteller stoppt|-33.1|2|-31.7|15|4|0.25|33|
+p:funk:Punkt, aus, Eins|-27.3|2|-21.1|0|32|0.75|3|
+p:funk:Samtakkord|-34.5|2|-45.2|0|91|0.25|22|0,4,7,11
+p:funk:Samtsessel|-30.7|1|-30.7|0|81|3.0|43|
+p:funk:Schleicht um den Block|-28.3|1|-18.3|0|7|3.63|40|
+p:funk:Schnipsen im Flur|-32.6|2|-85.7|1|6|1.0|43|
+p:funk:Schwitzige Disco|-27.0|2|-29.3|0|0|5.0|47|
+p:funk:Schüttelfrost|-35.6|2|-54.1|0|3|4.0|52|
+p:funk:Sechzehn kleine Bässe|-28.3|1|-37.1|0|78|4.0|50|
+p:funk:Sieben Streiche|-25.3|2|-22.5|0|5|2.25|43|
+p:funk:Snare hat das Wort|-24.9|2|-23.0|0|23|4.5|45|
+p:funk:Socken auf Parkett|-26.3|2|-21.3|0|5|6.0|47|
+p:funk:Streicher auf Rollen|-29.1|37|-52.3|0|73|2.0|52|
+p:funk:Stromkasten|-26.1|1|-24.5|0|1|4.5|52|
+p:funk:Tamburin-Tante|-32.1|281|-55.2|0|7|1.63|53|
+p:funk:Tom sagt auch was|-23.7|3|-20.0|0|9|3.5|56|
+p:funk:Treppe runter|-33.7|2|-50.8|59|64|0.25|21|0,3,6,9
+p:funk:Trommel mit Bauchweh|-33.5|12|-43.0|0|55|2.63|48|
+p:funk:Trompete hat Vorfahrt|-26.7|8|-58.3|0|83|1.13|48|
+p:funk:Umzug durchs Dorf|-24.2|2|-22.3|0|18|5.13|51|
+p:funk:Vibrafon-Verdacht|-27.6|1|-66.0|0|84|1.5|50|
+p:funk:Volles Blech|-23.2|2|-20.8|0|11|5.88|54|
+p:funk:Wacka-Wacka|-32.5|3|-71.5|4|23|0.25|53|0,4,7,11
+p:funk:Wah fällt um|-32.0|2|-59.5|1|19|0.25|38|
+p:funk:Wah macht die Tür auf|-28.3|5|-54.6|0|83|4.5|41|
+p:funk:Zappelphilipp|-27.6|17|-42.2|0|68|2.25|52|
+p:funk:Zugabe, Zugabe|-25.3|11|-56.3|0|85|1.06|49|
+p:funk:Zwei zanken sich|-24.1|4|-22.6|0|25|3.25|51|
+p:glitzerpop:Aah läuft hinterher|-34.9|5|-75.4|4|87|0.13|15|4,7,11
+p:glitzerpop:Alle Hände hoch|-25.2|1|-30.8|0|0|3.0|50|
+p:glitzerpop:Alle nochmal|-28.0|77|-59.6|0|43|1.0|50|
+p:glitzerpop:Badezimmerspiegel|-27.5|2|-24.5|0|0|2.5|50|
+p:glitzerpop:Barfuß auf Fliesen|-30.4|5|-31.2|0|82|1.25|51|
+p:glitzerpop:Bass geht nach Hause|-28.6|1|-33.1|0|94|0.75|54|
+p:glitzerpop:Bongo im Handtuch|-34.7|3|-56.9|0|3|2.38|57|
+p:glitzerpop:Doppelt klatscht mehr|-31.5|516|-54.2|0|0|0.88|58|
+p:glitzerpop:Drei Töne Angeberei|-28.0|12|-43.8|0|57|1.56|46|
+p:glitzerpop:Drei zu eins|-29.0|1|-35.1|0|87|1.5|48|
+p:glitzerpop:Eh, eh, eh, Moment|-34.3|9|-63.9|0|65|0.25|76|0,7,9
+p:glitzerpop:Einatmen, falsch rum|-34.6|1188|-69.2|5|53|0.25|87|4,7,9
+p:glitzerpop:Erste Reihe|-26.2|4|-71.6|0|66|1.19|48|
+p:glitzerpop:Fensterplatz|-29.2|4|-50.9|0|86|1.0|51|
+p:glitzerpop:Funkenflug|-31.1|2|-62.4|0|84|0.13|18|0,4,7,9
+p:glitzerpop:Geheimes Tagebuch|-28.7|1|-33.8|0|92|1.19|52|
+p:glitzerpop:Geigen auf Zehen|-29.5|551|-54.2|0|68|2.81|58|
+p:glitzerpop:Geleebär Refrain|-28.5|2|-36.4|0|84|2.38|51|
+p:glitzerpop:Geleebär hüpft|-28.7|257|-36.9|0|88|1.25|54|
+p:glitzerpop:Geleebär ruhig|-28.8|2|-32.6|0|95|0.75|34|
+p:glitzerpop:Geleebär|-29.0|1|-37.4|0|90|1.5|44|
+p:glitzerpop:Gitarre im Pyjama|-29.1|4|-34.8|0|71|2.75|42|
+p:glitzerpop:Glasperlen|-37.4|1|-58.8|0|42|2.0|37|
+p:glitzerpop:Glitzer im Teppich|-26.3|2|-29.5|0|0|5.75|49|
+p:glitzerpop:Glitzer nimmt Anlauf|-34.2|19|-59.2|0|68|0.25|66|0,2,4,7,9
+p:glitzerpop:Haarspray, zu viel|-29.7|12|-97.7|34|0|0.5|49|
+p:glitzerpop:Hopsende Harfe|-30.7|5|-42.1|0|86|2.56|46|
+p:glitzerpop:Hände und Füße|-26.2|3|-20.8|0|1|1.63|44|
+p:glitzerpop:Kaffeemaschine|-28.7|5|-29.6|0|76|4.0|49|
+p:glitzerpop:Kaugummi Antwort|-27.9|1|-58.2|0|89|1.38|46|
+p:glitzerpop:Kaugummi Frage|-28.3|1|-64.9|0|96|1.5|40|
+p:glitzerpop:Kaugummi Refrain|-28.3|12|-46.3|0|64|1.25|44|
+p:glitzerpop:Kaugummi zu zweit|-28.0|76|-62.5|0|27|1.25|51|
+p:glitzerpop:Kettenkarussell|-28.9|1|-57.8|0|93|4.0|49|
+p:glitzerpop:Kichererbse|-27.8|11|-47.0|0|78|2.25|47|
+p:glitzerpop:Kissenschlacht|-23.9|2|-26.0|0|2|4.81|53|
+p:glitzerpop:Klatscher auf Treppe|-26.2|2|-29.4|0|0|4.0|51|
+p:glitzerpop:Klavier im Kopfstand|-30.0|5|-49.9|0|84|4.13|48|
+p:glitzerpop:Klavier mit Lipgloss|-30.2|3|-47.8|0|92|4.0|33|
+p:glitzerpop:Kleines Uuh|-30.8|6|-68.5|1|74|0.5|41|7
+p:glitzerpop:Kleingeld klimpert|-27.6|260|-47.8|0|86|1.5|53|
+p:glitzerpop:Konfetti Refrain|-25.2|1|-29.4|0|0|7.25|51|
+p:glitzerpop:Konfetti leise|-28.6|2|-29.4|0|0|2.0|42|
+p:glitzerpop:Konfetti voll|-25.9|1|-29.2|0|0|5.25|48|
+p:glitzerpop:Konfetti|-26.5|3|-29.2|0|0|2.63|47|
+p:glitzerpop:Kugel rollt weg|-25.1|1|-27.0|0|0|3.25|52|
+p:glitzerpop:Kuhglocke mit Schleife|-38.2|2|-66.8|0|47|1.25|37|
+p:glitzerpop:Letztes Selfie|-27.0|1|-70.2|0|97|1.25|51|
+p:glitzerpop:Luft holen|-27.8|2|-29.0|0|0|0.5|31|
+p:glitzerpop:Luftballon ohne Leine|-27.3|545|-68.0|0|70|0.88|52|
+p:glitzerpop:Perlenkette reißt|-41.6|1|-63.1|0|0|2.0|30|
+p:glitzerpop:Puderzucker|-31.2|2|-76.4|0|88|0.25|28|0,2,4,7,9
+p:glitzerpop:Pumpende Wolke|-28.9|137|-47.6|0|77|3.0|52|
+p:glitzerpop:Rolltreppe abwärts|-34.6|2|-55.5|0|0|0.25|21|
+p:glitzerpop:Rutschsocken|-29.5|5|-41.3|0|86|1.25|52|
+p:glitzerpop:Samtiger Dienstag|-30.2|2|-30.3|0|93|2.5|51|
+p:glitzerpop:Schellen im Ärmel|-31.0|1|-55.2|0|6|3.0|54|
+p:glitzerpop:Schluss mit lustig|-29.0|1|-29.4|0|6|0.75|4|
+p:glitzerpop:Schnipsgruppe|-35.8|516|-63.7|0|0|1.0|60|
+p:glitzerpop:Schnürsenkel offen|-28.8|2|-35.4|0|83|1.63|51|
+p:glitzerpop:Schrank voller Schuhe|-25.4|3|-29.1|0|5|7.13|53|
+p:glitzerpop:Schulterpolster-Akkord|-32.1|2|-37.7|0|79|0.5|37|0,7
+p:glitzerpop:Spiegel beschlagen|-26.8|2|-24.4|0|0|4.38|55|
+p:glitzerpop:Sprung ins Bett|-26.1|2|-29.1|0|0|4.31|51|
+p:glitzerpop:Stampfer im Flur|-29.9|2|-30.3|0|3|2.5|44|
+p:glitzerpop:Stimme auf Leiter|-34.9|914|-60.7|70|1|0.25|83|
+p:glitzerpop:Stolpern mit Stil|-27.6|2|-24.8|0|1|4.25|29|
+p:glitzerpop:Taschenlampenbass|-28.1|1|-37.2|0|82|2.5|47|
+p:glitzerpop:Taxi nach Hause|-27.0|22|-58.7|0|94|1.13|49|
+p:glitzerpop:Tiefe Schublade|-27.7|1|-31.5|0|97|0.5|34|
+p:glitzerpop:Trommel sagt Bescheid|-25.5|3|-22.5|0|22|4.25|58|
+p:glitzerpop:Turnhalle klatscht|-33.8|2|-38.0|2|5|0.25|16|
+p:glitzerpop:Turnschuh leise|-27.1|2|-24.3|0|0|3.25|41|
+p:glitzerpop:Turnschuh voll|-25.8|1|-24.4|0|0|5.19|49|
+p:glitzerpop:Turnschuh|-27.0|2|-24.5|0|0|3.75|51|
+p:glitzerpop:Vorhang zu|-32.9|3|-45.4|0|99|1.25|14|
+p:glitzerpop:Wimpernschlag links|-27.4|259|-46.7|0|91|1.5|50|
+p:glitzerpop:Wimpernschlag rechts|-27.9|258|-46.6|0|91|1.25|43|
+p:glitzerpop:Wumms mit Watte|-32.0|2|-27.5|69|25|0.25|15|1,6,10,11
+p:glitzerpop:Zahnspange|-29.4|10|-49.9|0|31|2.5|52|
+p:glitzerpop:Zerhackter Chor|-33.4|5|-73.0|1|38|0.25|46|0,7,11
+p:glitzerpop:Zerhacktes Ju-hi|-32.3|8|-56.7|0|81|0.25|49|7,9
+p:glitzerpop:Zerhacktes Oh-ah|-32.8|7|-68.5|0|78|0.25|72|4
+p:glitzerpop:Zimmerdisco|-25.9|2|-29.1|0|1|6.19|49|
+p:glitzerpop:Zuckerschock|-27.7|1|-63.2|0|74|3.13|50|
+p:glitzerpop:Zuckerstreusel|-34.9|14|-60.4|0|7|4.5|45|
+p:glitzerpop:Zuckerwatte Fläche|-29.5|6|-52.3|0|85|1.0|49|
+p:glitzerpop:Zuckerwatte Refrain|-29.7|12|-47.3|0|82|2.88|48|
+p:glitzerpop:Zuckerwatte|-28.6|13|-49.0|0|82|2.5|40|
+p:glitzerpop:Zwei links, zwei recht|-28.7|4|-24.5|0|0|4.13|45|
+p:hardstyle:Akkord mit Muskeln|-34.6|2|-42.4|2|77|0.13|15|0,4,9
+p:hardstyle:Alle Arme hoch|-25.5|4|-67.3|0|77|1.25|50|
+p:hardstyle:Alle Mann rauf|-25.5|3|-30.6|0|0|3.5|57|
+p:hardstyle:Anker im Beton|-28.3|1|-33.5|0|95|0.75|55|
+p:hardstyle:Anlauf im Treppenhaus|-25.8|2|-29.4|0|0|2.94|55|
+p:hardstyle:Anlauf mit Ansage|-34.6|1|-42.3|35|1|0.13|76|
+p:hardstyle:Aufwärmrunde|-27.8|1|-25.4|0|0|1.75|34|
+p:hardstyle:Bass drängelt|-30.9|103|-37.1|3|72|0.25|54|0,7
+p:hardstyle:Blech ohne Boden|-28.7|1|-50.5|0|0|4.5|51|
+p:hardstyle:Bodenfreiheit|-28.7|1|-31.9|0|97|0.31|39|
+p:hardstyle:Chor im Stadion|-28.1|50|-59.8|0|42|0.38|47|
+p:hardstyle:Dampframme Refrain|-23.6|1|-24.3|0|19|5.0|55|
+p:hardstyle:Dampframme leise|-25.5|1|-25.4|0|0|2.75|44|
+p:hardstyle:Dampframme voll|-24.5|1|-26.5|0|1|8.38|52|
+p:hardstyle:Dampframme|-24.2|1|-25.1|0|0|5.5|48|
+p:hardstyle:Dosenöffner|-30.6|201|-79.5|0|4|1.13|56|
+p:hardstyle:Dreierrutsche|-23.7|1|-26.7|0|0|3.0|44|
+p:hardstyle:Eimer voll Konfetti|-33.7|1|-79.7|0|64|0.25|24|0,4,7,9
+p:hardstyle:Ein Rums, bitte|-30.9|1|-32.6|100|0|1.0|43|
+p:hardstyle:Einmal kurz saugen|-30.8|4|-41.7|0|61|0.25|30|9
+p:hardstyle:Ende mit Verbeugung|-26.6|14|-46.5|0|75|1.25|54|
+p:hardstyle:Fahnenmast Fläche|-29.2|39|-52.3|0|81|1.0|53|
+p:hardstyle:Fahnenmast Refrain|-28.9|12|-46.6|0|82|3.38|47|
+p:hardstyle:Fahnenmast Rhythmus|-29.4|11|-47.6|0|81|4.5|48|
+p:hardstyle:Fanfare vom Balkon|-26.8|11|-57.3|0|80|1.0|46|
+p:hardstyle:Flitzebogen|-27.1|1|-67.2|0|94|4.0|49|
+p:hardstyle:Galopp im Flur|-28.0|1|-37.7|0|85|3.0|50|
+p:hardstyle:Gegenwind Refrain|-27.8|105|-34.5|0|82|2.13|52|
+p:hardstyle:Gegenwind ruhig|-31.7|201|-40.0|0|85|1.0|49|
+p:hardstyle:Gegenwind voll|-28.8|101|-39.8|0|76|3.0|53|
+p:hardstyle:Gegenwind|-29.1|201|-37.2|0|81|2.0|56|
+p:hardstyle:Glocke am Rad|-36.8|1|-67.5|0|87|1.25|43|
+p:hardstyle:Glocken über allem|-29.0|4|-71.8|0|95|0.5|41|
+p:hardstyle:Glockenturm mit Takt|-28.3|3|-48.7|0|90|0.88|44|
+p:hardstyle:Gummistiefeltanz|-31.8|201|-33.1|0|74|1.5|58|
+p:hardstyle:Halbes Tempo, ganz|-24.0|1|-22.7|0|24|2.06|57|
+p:hardstyle:Halle singt Oh|-32.0|11|-61.9|1|82|0.13|30|0,9
+p:hardstyle:Handarbeit|-28.1|28|-50.3|0|0|5.63|58|
+p:hardstyle:Harfe hat Eile|-28.7|7|-47.1|0|85|4.0|52|
+p:hardstyle:Hey zwischen die Eins|-31.3|179|-61.2|98|12|0.25|54|
+p:hardstyle:Holz auf Holz|-37.9|1|-65.6|0|0|2.88|48|
+p:hardstyle:Hosentasche voll|-34.7|24|-59.9|0|4|5.25|53|
+p:hardstyle:Hydraulik|-28.4|6|-34.4|0|92|1.5|51|
+p:hardstyle:Hymne Antwort|-27.2|13|-46.9|0|71|1.0|48|
+p:hardstyle:Hymne Frage|-27.5|14|-46.9|0|82|1.0|46|
+p:hardstyle:Hymne Refrain|-25.5|4|-60.5|0|80|1.13|46|
+p:hardstyle:Hymne am Klavier|-28.8|4|-50.5|0|89|0.94|45|
+p:hardstyle:Karussell zu schnell|-24.8|1|-26.3|0|0|4.75|50|
+p:hardstyle:Kirche mit Strom|-29.0|36|-43.0|0|93|1.0|48|
+p:hardstyle:Klatschkolonne|-28.3|401|-51.9|0|2|0.81|67|
+p:hardstyle:Klavier vor dem Sturm|-30.5|6|-39.4|0|91|1.25|44|
+p:hardstyle:Klimperkasten|-28.9|1|-60.3|0|92|2.5|46|
+p:hardstyle:Kurz Luft|-23.9|2|-29.4|0|0|2.5|44|
+p:hardstyle:Leiter am Himmel|-28.2|1|-47.6|0|73|4.0|44|
+p:hardstyle:Luft aus dem Reifen|-36.0|2|-52.4|10|0|0.25|19|
+p:hardstyle:Nur ab und zu|-28.8|1|-35.4|0|90|0.63|56|
+p:hardstyle:Nur zwei Töne Antwort|-28.3|201|-56.8|0|78|1.0|58|
+p:hardstyle:Nur zwei Töne Frage|-29.1|201|-59.7|0|77|1.0|59|
+p:hardstyle:Pumpe|-28.0|205|-51.7|0|76|3.0|53|
+p:hardstyle:Rohrpost|-32.3|1|-40.3|0|0|1.63|50|
+p:hardstyle:Rolltor kracht runter|-33.4|1|-35.0|87|79|0.13|17|6
+p:hardstyle:Ruhe vor dem Rums|-30.0|28|-66.1|0|87|0.75|43|
+p:hardstyle:Rums fällt vom Dach|-32.4|1|-35.1|100|64|0.25|18|10
+p:hardstyle:Rums in Socken|-29.8|1|-30.3|0|0|0.25|43|
+p:hardstyle:Rums in vier Teilen|-30.9|1|-32.5|100|0|0.25|44|
+p:hardstyle:Rums mit Galopp|-32.8|1|-36.3|100|0|0.25|49|
+p:hardstyle:Rums und Gegenbass|-30.8|1|-33.6|2|16|0.25|45|
+p:hardstyle:Rums wird ungeduldig|-30.9|1|-37.5|0|0|0.25|62|
+p:hardstyle:Rums, Pause, Rums|-24.6|1|-22.7|0|0|1.75|50|
+p:hardstyle:Rückenwind|-29.7|115|-48.0|0|74|6.0|59|
+p:hardstyle:Saal wird still|-29.5|7|-52.5|0|86|0.88|52|
+p:hardstyle:Schräglage|-29.1|201|-35.4|0|86|1.13|56|
+p:hardstyle:Seitenwechsel|-26.3|2|-29.4|0|0|4.13|49|
+p:hardstyle:Staubsauger im Glück|-30.0|5|-41.5|11|46|0.25|54|4,9
+p:hardstyle:Stolpernder Laser|-25.7|4|-59.5|0|75|1.25|49|
+p:hardstyle:Sägewerk im Takt|-32.3|2|-48.8|0|44|0.25|49|0,4,9
+p:hardstyle:Tamburin rennt|-29.8|1|-56.0|0|12|4.0|51|
+p:hardstyle:Tausend Schritte|-28.0|1|-37.3|0|85|4.0|46|
+p:hardstyle:Tomlawine|-22.3|1|-20.6|0|4|4.25|50|
+p:hardstyle:Tor zu, Licht an|-25.9|1|-19.5|0|6|1.25|7|
+p:hardstyle:Treppe zum Dachboden|-31.1|5|-56.0|0|41|0.25|65|7,9
+p:hardstyle:Turnhalle in Blech|-30.6|9|-51.8|1|86|0.25|49|0,4,9
+p:hardstyle:Welle von hinten|-34.5|876|-66.7|43|39|0.25|88|5,9,10,11
+p:hardstyle:Werkbank|-32.8|1|-52.6|0|36|2.5|51|
+p:hardstyle:Zehn Finger trommeln|-25.8|1|-26.8|0|44|4.25|54|
+p:hardstyle:Ziegelstein Refrain|-24.6|1|-30.0|0|0|4.44|52|
+p:hardstyle:Ziegelstein leise|-27.8|1|-29.4|0|0|2.0|45|
+p:hardstyle:Ziegelstein voll|-25.2|1|-30.8|0|0|7.25|51|
+p:hardstyle:Ziegelstein|-25.9|1|-29.4|0|0|3.63|47|
+p:hardstyle:Ziellinie|-28.6|8|-43.6|0|91|1.0|42|
+p:house:Abendsonne Fläche|-28.7|40|-50.8|0|77|1.0|53|
+p:house:Abendsonne Refrain|-30.3|3|-52.0|0|82|4.5|53|
+p:house:Abendsonne Rhythmus|-30.8|1|-53.4|0|86|6.0|44|
+p:house:Ba-da-ba|-30.8|4|-71.6|3|75|0.25|44|4,7,9
+p:house:Balkon Refrain|-23.7|2|-29.4|0|15|8.81|54|
+p:house:Balkon leise|-27.4|1|-28.3|0|0|2.75|45|
+p:house:Balkon voll|-25.1|2|-29.2|0|8|7.63|50|
+p:house:Balkon|-26.4|3|-29.2|0|6|8.0|46|
+p:house:Barfuß im Gras|-24.9|3|-20.8|0|34|5.13|47|
+p:house:Beckenschweif|-36.0|2|-69.9|44|55|0.25|13|7,8,9,10
+p:house:Blaue Stunde Refrain|-29.5|14|-47.5|0|74|3.75|50|
+p:house:Blaue Stunde Takt|-30.1|361|-36.7|0|71|3.38|50|
+p:house:Bongosturz|-25.5|2|-21.3|0|30|5.0|42|
+p:house:Congaluft|-33.4|14|-45.1|0|59|2.88|50|
+p:house:Dachgarten Antwort|-27.6|9|-60.1|0|92|1.5|50|
+p:house:Dachgarten Frage|-27.6|21|-57.9|0|94|1.25|49|
+p:house:Dachgarten Lied|-27.5|14|-43.9|0|62|1.5|47|
+p:house:Dachgarten Refrain|-24.7|2|-29.1|0|1|8.38|48|
+p:house:Dachgarten leise|-27.6|2|-28.9|0|0|5.0|40|
+p:house:Dachgarten voll|-24.9|2|-29.4|0|0|9.63|48|
+p:house:Dachgarten|-26.0|2|-29.4|0|0|4.63|47|
+p:house:Drei Klatscher|-27.3|2|-29.4|0|0|1.75|38|
+p:house:Drei Trompeten|-31.8|5|-64.8|0|83|0.25|41|0,4,7
+p:house:Eiswürfel|-35.1|24|-65.4|0|33|4.75|53|
+p:house:Fahrradklingel|-37.3|1|-71.4|0|47|1.5|28|
+p:house:Feierabend|-27.1|4|-57.9|0|93|1.5|48|
+p:house:Fensterputzer|-29.2|5|-46.2|0|80|1.5|36|
+p:house:Filter auf!|-33.3|194|-51.8|0|87|0.13|67|0,4,7,9
+p:house:Garagentür leise|-29.5|2|-27.0|0|0|4.25|36|
+p:house:Garagentür voll|-24.2|4|-20.8|0|5|7.13|50|
+p:house:Garagentür|-26.7|2|-29.1|0|0|5.38|46|
+p:house:Geigen auf Durchzug|-30.1|37|-58.6|0|67|3.0|59|
+p:house:Geigen rauf|-30.5|11|-59.7|0|60|0.25|60|0,9
+p:house:Gießkanne|-33.7|4|-47.7|0|64|4.75|51|
+p:house:Glas fällt um|-27.0|3|-29.1|0|0|3.25|51|
+p:house:Grillzange|-33.4|241|-68.3|0|0|1.5|52|
+p:house:Haltestelle Bass|-29.4|5|-31.4|0|90|1.0|46|
+p:house:Handtrommelrunde|-34.1|2|-53.9|0|2|3.75|49|
+p:house:Hey vom Balkon|-34.2|12|-67.2|8|7|0.5|40|
+p:house:Hinterhof leise|-28.0|1|-24.6|0|0|2.5|35|
+p:house:Hinterhof voll|-25.5|1|-29.1|0|5|8.25|51|
+p:house:Hinterhof|-28.4|2|-29.1|0|0|4.25|47|
+p:house:Hüpfkästchen|-28.6|241|-36.9|0|86|1.25|54|
+p:house:Klatschkreis|-32.4|1|-54.8|0|0|2.25|57|
+p:house:Klatschwolke|-33.5|2|-77.7|39|19|0.5|35|
+p:house:Klavier hämmert|-30.0|5|-52.4|0|76|5.5|47|
+p:house:Klavier im Flur|-29.6|245|-52.1|0|84|3.75|52|
+p:house:Klavier rückwärts|-34.3|992|-52.5|1|92|0.25|85|0,4,11
+p:house:Klavierstich|-33.7|3|-51.2|0|96|0.25|17|0,2,7,9
+p:house:Klingelstreich|-26.3|4|-45.5|0|89|1.25|40|
+p:house:Kontrabass im Garten|-27.9|5|-29.6|0|84|1.25|50|
+p:house:Korken raus|-33.0|1|-47.6|0|2|0.5|36|
+p:house:Kurz mal lauschen|-27.1|3|-29.4|0|0|2.0|37|
+p:house:Kühltasche|-29.5|2|-34.9|0|80|1.63|54|
+p:house:Lange Leitung|-29.0|1|-34.7|0|91|1.25|50|
+p:house:Langer Atem|-28.2|1|-31.9|0|94|0.56|42|
+p:house:Leiter hoch|-25.3|4|-22.1|0|13|4.38|50|
+p:house:Letzter auf der Party|-27.5|6|-58.7|0|96|0.88|49|
+p:house:Limonade Antwort|-30.4|11|-47.0|0|78|1.5|42|
+p:house:Limonade Frage|-29.7|11|-46.6|0|75|1.5|48|
+p:house:Meer hinterm Haus|-33.2|623|-37.7|67|0|0.13|52|
+p:house:Mitternachtssnack|-25.7|2|-25.4|0|1|3.38|47|
+p:house:Nachbarskatze Antwort|-27.8|257|-64.8|0|87|1.38|51|
+p:house:Nachbarskatze Frage|-28.7|258|-63.3|0|88|1.5|46|
+p:house:Nachbarskatze Lied|-27.1|15|-42.9|0|67|1.25|49|
+p:house:Oktavensprung|-29.4|242|-40.0|0|77|2.0|55|
+p:house:Ooh-Häppchen|-33.0|4|-57.7|0|31|0.25|42|4,7
+p:house:Orgel pfeift mit|-27.6|4|-42.4|0|91|1.25|45|
+p:house:Orgelkeller|-32.5|6|-34.0|0|87|1.5|49|
+p:house:Orgelstich|-32.3|2|-43.7|0|78|0.5|37|4,7,9
+p:house:Orgelstupser|-29.0|245|-39.9|0|79|4.0|46|
+p:house:Perlenvorhang|-29.5|2|-50.0|0|83|4.0|48|
+p:house:Platte zurück|-34.7|3|-53.7|47|0|0.25|21|
+p:house:Rauschfahrt|-32.0|643|-74.5|76|1|0.13|51|
+p:house:Sanfte Abfahrt|-35.8|1|-56.4|7|7|0.25|20|
+p:house:Schellenkranz|-30.6|2|-54.0|0|2|3.63|51|
+p:house:Schrammelecke|-27.5|244|-55.2|0|80|7.0|52|
+p:house:Sofa Refrain|-27.9|2|-35.5|0|75|3.0|53|
+p:house:Sofa ruhig|-30.3|5|-31.3|0|93|1.0|46|
+p:house:Sofa treibend|-29.7|242|-35.8|0|77|1.75|55|
+p:house:Sonne weg|-28.9|5|-41.6|0|89|1.5|17|
+p:house:Sonnen-Aah|-30.9|10|-69.5|3|64|0.25|30|4,7,9,11
+p:house:Sonnenaufgang|-27.0|24|-65.6|0|82|0.56|53|
+p:house:Sonnenschirm|-36.7|1|-72.3|0|69|3.5|48|
+p:house:Stufen rauf|-26.5|2|-30.2|0|0|3.13|60|
+p:house:Stufenklatscher|-32.9|361|-56.4|0|0|1.13|58|
+p:house:Stühle rücken|-25.2|4|-29.1|0|17|4.75|55|
+p:house:Teppichschlag|-32.8|2|-30.3|30|40|0.25|18|4,6
+p:house:Treppengeländer|-33.4|2|-70.9|0|0|2.25|44|
+p:house:Trompete am Fenster|-27.3|12|-57.0|0|83|1.0|51|
+p:house:Tropfender Hahn|-31.5|10|-44.9|0|79|1.63|66|
+p:house:Tür zu|-26.1|2|-29.4|0|0|1.25|17|
+p:house:Ukulele im Bad|-29.6|245|-50.9|0|70|4.5|55|
+p:house:Wah-Happen|-32.3|2|-75.0|1|9|0.25|48|
+p:house:Windspiel|-30.7|27|-66.0|0|93|0.25|32|0,2,4,7,9
+p:house:Wippe|-29.9|11|-46.6|0|73|2.5|46|
+p:house:Wäscheleine|-28.7|5|-29.1|0|71|1.75|49|
+p:house:Zwei Takte Vorfreude|-26.3|4|-29.4|0|0|5.63|46|
+p:kino:Abspann läuft|-28.9|47|-46.7|0|87|1.0|49|
+p:kino:Abstieg ins Verlies|-29.2|24|-36.3|0|95|0.69|49|
+p:kino:Alles stürzt ab|-34.7|2|-36.9|42|10|0.25|23|
+p:kino:Becken atmet|-34.9|2|-50.3|0|36|3.25|70|
+p:kino:Bläser aus der Tiefe|-28.9|21|-38.3|0|70|1.13|59|
+p:kino:Bläserstoß im Tunnel|-31.2|9|-35.9|7|89|0.25|47|0,5
+p:kino:Boden bleibt liegen|-27.6|37|-36.4|0|94|0.5|50|
+p:kino:Celli flüstern|-36.0|10|-41.1|0|88|1.25|40|
+p:kino:Celli in Achteln|-30.3|20|-38.1|0|94|2.0|38|
+p:kino:Celli rennen|-31.6|20|-35.9|0|88|4.0|50|
+p:kino:Cello erzählt|-26.8|21|-42.7|0|93|0.94|52|
+p:kino:Chor Refrain|-29.8|66|-57.4|0|44|2.25|51|
+p:kino:Chor im Nebel|-29.7|138|-53.8|0|54|0.63|55|
+p:kino:Chor ohne Worte|-27.7|59|-58.6|0|51|0.56|51|
+p:kino:Chor sagt Ah|-34.0|1|-40.9|8|65|0.5|36|4,7,9
+p:kino:Chor zieht auf|-33.2|771|-64.6|3|54|0.25|78|4,7,9,11
+p:kino:Detektiv auf Socken|-29.2|21|-54.5|0|90|1.75|52|
+p:kino:Die Uhr läuft|-32.7|2|-68.5|94|27|0.25|45|3,6
+p:kino:Drei gegen alle|-27.4|2|-22.6|0|16|4.0|48|
+p:kino:Dunkler Boden|-27.7|37|-33.9|0|93|0.5|51|
+p:kino:Einschlag nebenan|-33.2|2|-29.2|9|33|0.25|23|4,9,11
+p:kino:Eisen auf Eisen|-31.0|2|-54.9|0|52|1.25|52|
+p:kino:Endkampf|-23.9|2|-21.0|0|18|5.31|56|
+p:kino:Etwas fliegt vorbei|-31.8|395|-37.7|7|36|0.5|56|4,11
+p:kino:Fanfare am Tor|-25.5|8|-58.6|0|77|1.38|46|
+p:kino:Feenstaub, reichlich|-30.8|7|-78.6|0|94|0.25|31|0,2,9
+p:kino:Fell aus der Tiefe|-30.2|1|-24.1|0|11|1.0|46|
+p:kino:Ferner Donner|-31.5|66|-29.7|100|0|0.25|39|
+p:kino:Fund auf dem Speicher|-31.7|2|-59.9|0|82|1.31|46|
+p:kino:Geige erinnert sich|-26.6|36|-50.0|0|63|0.88|46|
+p:kino:Geigen Refrain|-28.9|36|-54.5|0|82|2.25|54|
+p:kino:Geigen holen Luft|-30.2|52|-51.5|0|86|1.13|57|
+p:kino:Geigen in Achteln|-31.1|18|-48.0|0|71|4.0|38|
+p:kino:Geigen kriechen|-32.5|244|-58.6|16|53|0.25|56|0,5,6,11
+p:kino:Geigen zittern|-29.8|47|-51.7|0|65|8.0|59|
+p:kino:Grummeln im Boden|-31.5|116|-39.0|0|95|4.0|79|
+p:kino:Harfe rinnt|-29.8|5|-46.8|0|83|4.0|44|
+p:kino:Heldin Refrain|-27.0|9|-63.0|0|69|1.0|48|
+p:kino:Heldin hat gute Gründe|-26.7|11|-62.6|0|69|1.0|53|
+p:kino:Heldin kommt zu spät|-27.3|10|-62.1|0|70|0.88|48|
+p:kino:Herz klopft lauter|-30.9|2|-32.9|100|1|1.0|44|
+p:kino:Himmel reißt auf|-28.7|9|-51.7|0|82|1.0|57|
+p:kino:Hölzer im Dunkeln|-39.4|1|-62.9|0|0|1.5|42|
+p:kino:Hörner halten Wache|-29.1|10|-57.1|0|77|1.25|51|
+p:kino:Hörner rufen zurück|-26.3|1339|-49.9|0|60|1.5|64|
+p:kino:Karawane|-29.4|12|-40.2|0|63|3.25|57|
+p:kino:Kastagnette im Saal|-41.7|1|-70.0|0|0|1.38|55|
+p:kino:Kleine Felle|-34.4|2|-52.7|0|1|3.38|45|
+p:kino:Kreise aus Glas|-29.1|5|-48.8|0|90|2.0|40|
+p:kino:Leerer Saal|-30.7|8|-38.0|0|89|2.19|48|
+p:kino:Orgel im Dom|-29.0|31|-36.6|0|92|1.13|46|
+p:kino:Orgel im Fundament|-29.7|39|-32.7|0|97|0.44|53|
+p:kino:Pauken im Gespräch|-27.2|1|-34.8|0|16|2.5|51|
+p:kino:Pauken treten auf|-29.3|2|-34.6|0|24|1.75|49|
+p:kino:Paukenwirbel|-26.4|6|-23.5|0|10|4.5|52|
+p:kino:Regen am Set|-30.7|3|-54.6|0|86|1.0|44|
+p:kino:Riesen Refrain|-23.7|6|-19.3|0|17|8.0|58|
+p:kino:Riesen, sehr nah|-23.8|3|-23.1|0|19|6.5|52|
+p:kino:Riesen, weit weg|-31.0|6|-25.2|0|27|1.25|35|
+p:kino:Riesen|-24.7|7|-22.7|0|24|3.75|54|
+p:kino:Ruf aus dem Tal|-27.8|5|-68.5|0|81|1.0|47|
+p:kino:Rückwärtssog|-33.5|1165|-70.9|4|59|0.25|90|4,9
+p:kino:Saallicht geht an|-27.7|5|-45.0|0|87|1.25|25|
+p:kino:Sand rieselt|-31.6|12|-53.9|0|0|3.25|49|
+p:kino:Schatten geht mit|-28.7|5|-25.1|0|77|1.63|51|
+p:kino:Schlusspunkt|-25.7|3|-24.8|0|41|1.0|9|
+p:kino:Schlüssel im Schnee|-28.9|4|-49.2|0|91|1.25|43|
+p:kino:Schwarm von Trommeln|-33.8|2|-43.0|0|0|3.13|59|
+p:kino:Schwere Stiefel|-24.6|2|-21.7|0|22|3.0|53|
+p:kino:Spannung steigt|-35.6|728|-64.5|23|31|0.25|78|2,3,7,11
+p:kino:Spion im Lüftungsrohr|-30.1|10|-40.9|0|45|1.75|50|
+p:kino:Stadt bei Nacht|-27.4|1|-24.5|0|0|3.31|54|
+p:kino:Stahl ächzt|-34.1|245|-51.1|63|52|0.25|62|3,11
+p:kino:Stille vorm Sturm|-29.0|5|-24.0|0|44|1.0|10|
+p:kino:Tiefer Bläserstoß|-32.7|2|-33.8|12|90|0.25|27|4,9
+p:kino:Treppe ins Licht|-26.9|45|-54.1|0|56|1.94|50|
+p:kino:Triangel, ganz fern|-42.9|2|-56.5|0|44|0.63|41|
+p:kino:Trommeln fallen um|-24.4|2|-21.5|0|33|3.75|69|
+p:kino:Trommeln laufen an|-32.0|2|-35.3|34|7|0.25|71|
+p:kino:Trommeln rollen an|-26.0|4|-24.1|0|3|3.63|64|
+p:kino:Turm mit Zahnrädern|-31.4|2|-44.8|0|9|3.63|43|
+p:kino:U-Boot im Keller|-27.1|1|-31.9|0|98|0.75|36|
+p:kino:Verfolgung leise|-31.8|3|-40.6|0|64|2.13|48|
+p:kino:Verfolgung voll|-24.8|8|-22.8|0|34|8.75|53|
+p:kino:Verfolgung|-24.5|8|-20.8|0|41|5.5|55|
+p:kino:Wache rennt los|-25.0|2|-24.1|0|4|4.0|43|
+p:kino:Wache zieht auf|-24.7|2|-22.8|0|5|3.19|50|
+p:kino:Zwei harte Schläge|-23.9|3|-20.5|0|9|1.75|63|
+p:kino:Über den Wipfeln|-28.8|699|-68.9|0|77|1.31|51|
+p:lagerfeuer:Aah aus dem Zelt|-29.2|130|-59.9|0|47|1.13|52|
+p:lagerfeuer:Alle Füße|-22.5|2|-19.7|0|0|4.0|49|
+p:lagerfeuer:Alle Mann stampfen|-31.1|3|-26.0|65|0|0.25|32|
+p:lagerfeuer:Alle rücken zusammen|-26.7|9|-68.0|0|95|0.88|50|
+p:lagerfeuer:Applaus, na ja|-33.6|20|-65.0|52|2|0.25|39|
+p:lagerfeuer:Banjo fällt hin|-33.3|64|-38.0|4|83|0.25|60|0,2,4,9
+p:lagerfeuer:Banjo hackt Holz|-28.8|3|-51.8|0|56|6.25|49|
+p:lagerfeuer:Banjo rollt los|-29.2|2|-53.8|0|50|4.0|44|
+p:lagerfeuer:Banjo sucht Anschluss|-30.8|1|-54.6|0|56|1.88|48|
+p:lagerfeuer:Bongo auf Baumstumpf|-34.0|2|-53.9|0|4|2.75|50|
+p:lagerfeuer:Brummt im Moos|-29.9|25|-39.4|0|93|1.5|38|
+p:lagerfeuer:Cello im Schlafsack|-30.2|44|-38.8|0|95|0.38|55|
+p:lagerfeuer:Daumen allein|-29.5|4|-37.4|0|90|1.25|36|
+p:lagerfeuer:Daumen weiß Bescheid|-28.8|5|-35.0|0|85|2.13|50|
+p:lagerfeuer:Eimer mit Besenstiel|-28.7|5|-29.6|0|81|1.5|44|
+p:lagerfeuer:Ein Schrumm|-35.7|2|-51.3|1|98|0.25|25|0,7
+p:lagerfeuer:Eine Runde noch|-25.9|14|-55.6|0|43|1.5|56|
+p:lagerfeuer:Einmal ums Feuer|-24.0|2|-21.9|0|21|5.0|48|
+p:lagerfeuer:Eule fragt|-28.1|632|-59.8|0|88|0.75|53|
+p:lagerfeuer:Eule vom Dienst|-31.1|31|-56.9|17|76|0.25|41|6,7
+p:lagerfeuer:Feldweg leise|-30.7|2|-22.7|0|0|1.63|40|
+p:lagerfeuer:Feldweg voll|-25.2|2|-21.3|0|10|5.13|50|
+p:lagerfeuer:Feldweg|-28.6|1|-18.7|0|0|2.88|41|
+p:lagerfeuer:Feuer aus|-27.2|3|-19.0|0|15|1.0|3|
+p:lagerfeuer:Feuer brennt|-28.5|5|-40.8|0|80|6.5|47|
+p:lagerfeuer:Feuer glimmt|-29.5|3|-36.0|0|87|1.88|51|
+p:lagerfeuer:Feuer lodert|-29.5|4|-37.5|0|85|5.75|48|
+p:lagerfeuer:Fiedel brummt mit|-29.2|30|-55.0|0|67|2.0|38|
+p:lagerfeuer:Fingerschnipser|-35.9|626|-48.0|0|0|0.75|56|
+p:lagerfeuer:Flasche angepustet|-30.4|26|-43.3|0|98|0.5|43|7
+p:lagerfeuer:Flöte ums Zelt|-28.6|332|-62.8|0|88|1.63|50|
+p:lagerfeuer:Fuchs winkt ab|-28.3|30|-47.3|0|97|1.06|52|
+p:lagerfeuer:Funken steigen auf|-31.6|105|-66.3|0|74|0.25|34|0,4,7,9
+p:lagerfeuer:Geige rutscht ab|-31.5|34|-61.3|0|7|0.5|44|
+p:lagerfeuer:Geigen wärmen sich|-28.6|43|-50.1|0|84|0.75|52|
+p:lagerfeuer:Geliehenes Waschbrett|-35.8|1|-57.2|0|0|2.75|50|
+p:lagerfeuer:Gitarre erzählt was|-29.8|4|-42.1|0|85|1.19|44|
+p:lagerfeuer:Gitarre zählt Funken|-30.2|3|-34.0|0|81|2.0|48|
+p:lagerfeuer:Glut statt Flamme|-27.5|3|-19.1|0|0|2.19|44|
+p:lagerfeuer:Hat heute frei|-30.8|5|-27.7|0|94|0.38|51|
+p:lagerfeuer:Hey ums Feuer|-34.0|18|-64.4|30|7|0.5|42|
+p:lagerfeuer:Hintere Reihe auch|-27.7|23|-51.7|0|96|0.88|53|
+p:lagerfeuer:Ho aus dem Wald|-32.7|16|-58.2|6|0|0.25|25|
+p:lagerfeuer:Holz fällt vom Stapel|-25.4|1|-21.5|0|3|3.5|43|
+p:lagerfeuer:Holz nachgelegt|-36.6|2|-38.9|0|42|0.25|8|2,9,11
+p:lagerfeuer:Holzkiste|-28.5|3|-20.9|0|0|4.25|39|
+p:lagerfeuer:Ich bestimmt nicht|-26.2|674|-55.1|0|65|1.13|60|
+p:lagerfeuer:Klatschen bis zur Eins|-28.5|3|-21.4|0|3|2.5|37|
+p:lagerfeuer:Klatschen, zu früh|-32.2|626|-50.0|0|3|0.88|60|
+p:lagerfeuer:Klavier im Vorzelt|-28.9|5|-50.2|0|88|3.5|53|
+p:lagerfeuer:Knistern, gemütlich|-34.0|59|-38.3|100|0|0.25|47|
+p:lagerfeuer:Kontrabass auf Kies|-31.1|3|-27.1|0|78|1.13|50|
+p:lagerfeuer:Kurz verschluckt|-28.5|3|-21.4|0|1|1.25|21|
+p:lagerfeuer:Letzter Schrumm|-32.0|4|-36.7|0|99|1.25|16|
+p:lagerfeuer:Marsch zum Klohaus|-25.2|3|-23.8|0|7|3.0|43|
+p:lagerfeuer:Maultrommel nickt|-29.7|1|-43.7|0|41|2.5|41|
+p:lagerfeuer:Mücke am Ohr|-28.0|10|-71.2|0|89|1.63|52|
+p:lagerfeuer:Pfiff durch die Lücke|-29.9|13|-60.4|0|91|1.38|52|
+p:lagerfeuer:Quetsche atmet|-28.5|9|-65.5|0|96|1.13|46|
+p:lagerfeuer:Quetsche holt Luft|-32.4|287|-57.4|2|94|0.25|63|0,4,7
+p:lagerfeuer:Quetsche tanzt|-28.8|634|-61.2|0|84|2.44|51|
+p:lagerfeuer:Rassel aus Eicheln|-37.9|14|-80.9|0|1|3.0|41|
+p:lagerfeuer:Reel mit Gummistiefel|-25.0|2|-24.6|0|23|5.38|49|
+p:lagerfeuer:Saloon ohne Tür|-30.1|2|-54.4|0|83|1.81|45|
+p:lagerfeuer:Schrumm rückwärts|-34.9|234|-51.3|11|92|0.25|73|0,4,7,11
+p:lagerfeuer:Specht am Werk|-38.9|1|-64.5|0|0|2.0|43|
+p:lagerfeuer:Stampfkreis Refrain|-25.7|2|-21.4|0|12|6.0|49|
+p:lagerfeuer:Stampfkreis leise|-29.7|4|-19.2|0|1|1.13|33|
+p:lagerfeuer:Stampfkreis voll|-25.3|3|-19.0|0|1|5.31|46|
+p:lagerfeuer:Stampfkreis|-29.1|3|-21.4|0|2|2.38|41|
+p:lagerfeuer:Stiefel laufen los|-31.7|5|-31.7|0|92|1.25|41|
+p:lagerfeuer:Stiefel links rechts|-32.2|4|-31.3|0|98|0.5|23|
+p:lagerfeuer:Stiefel tanzen|-29.5|5|-29.3|0|82|2.0|45|
+p:lagerfeuer:Stock auf Stein|-30.3|2|-21.5|0|0|3.0|32|
+p:lagerfeuer:Streichholz an|-33.8|19|-37.0|3|0|0.25|28|
+p:lagerfeuer:Summen, Mund voll|-28.6|230|-58.6|0|40|0.5|49|
+p:lagerfeuer:Synkope mit Rucksack|-29.7|5|-31.7|0|85|1.5|45|
+p:lagerfeuer:Tamburin am Knie|-32.1|312|-56.0|0|5|1.75|55|
+p:lagerfeuer:Tamburin fällt um|-26.6|1|-20.8|0|0|3.25|55|
+p:lagerfeuer:Tanz ums Brennholz|-28.2|17|-53.3|0|67|3.0|53|
+p:lagerfeuer:Topf und Deckel|-39.8|2|-60.6|0|52|1.38|54|
+p:lagerfeuer:Topfdeckel|-33.2|2|-67.5|71|83|0.25|30|1,3,8,9
+p:lagerfeuer:Treppe zum Hochsitz|-30.8|5|-31.5|0|93|1.0|42|
+p:lagerfeuer:Trommel auf dem Schoß|-28.7|13|-40.7|0|59|2.75|49|
+p:lagerfeuer:Tuba trägt Holz|-29.5|33|-41.5|0|70|1.25|46|
+p:lagerfeuer:Ukulele im Moos|-30.4|4|-53.0|0|66|6.0|44|
+p:lagerfeuer:Ukulele will ans Meer|-30.5|5|-51.2|0|78|1.5|45|
+p:lagerfeuer:Wer hat das Holz?|-28.1|31|-57.4|0|67|1.13|52|
+p:lagerfeuer:Zupfgeigen im Gras|-30.2|18|-49.9|0|29|2.5|49|
+p:lagerfeuer:Zwei Löffel|-31.6|2|-65.2|0|0|2.88|49|
+p:latin:Agogo macht Agogo|-32.6|1|-71.1|0|41|2.0|42|
+p:latin:Akkordeon ohne Eile|-27.1|8|-66.1|0|95|0.88|47|
+p:latin:Alle rufen Hey|-29.1|50|-58.6|0|41|0.81|52|
+p:latin:Ay von nebenan|-33.1|9|-69.6|37|24|0.25|28|5,8,9,10
+p:latin:Barfuß auf Fliesen|-29.6|1|-18.6|0|8|5.0|28|
+p:latin:Bass im Leinenhemd|-29.5|5|-31.5|0|85|1.5|46|
+p:latin:Bass rutscht rein|-29.6|4|-34.9|9|63|0.5|46|4,9
+p:latin:Blech auf Zuruf|-28.9|463|-53.1|0|75|1.88|56|
+p:latin:Bläser haben Hunger|-28.2|12|-45.7|0|76|1.88|49|
+p:latin:Bläserdach fällt|-30.9|12|-51.9|1|84|0.25|45|0,4,9
+p:latin:Bläserruf|-30.3|6|-56.1|0|83|0.25|40|4,7,9
+p:latin:Bongo plappert|-34.3|1|-53.9|0|5|3.0|55|
+p:latin:Bongos auf Kaffee|-25.6|2|-21.4|0|6|5.25|44|
+p:latin:Bossa auf dem Balkon|-28.3|1|-22.8|0|0|7.25|47|
+p:latin:Bossa-Bauch|-29.6|4|-31.6|0|86|2.0|44|
+p:latin:Bossa-Finger|-30.8|14|-45.8|0|85|3.75|38|
+p:latin:Cha und noch mal Cha|-27.9|2|-21.4|0|28|4.5|36|
+p:latin:Clave, bitte|-31.2|1|-84.0|0|0|1.25|51|
+p:latin:Conga mit Bauch|-35.6|9|-47.0|0|47|3.0|69|
+p:latin:Conga-Wasserfall|-25.3|3|-21.8|0|53|4.5|48|
+p:latin:Congas rückwärts|-31.5|80|-46.8|2|62|0.5|61|4,9
+p:latin:Cumbia ums Eck|-27.9|3|-21.4|0|29|5.25|47|
+p:latin:Cumbia-Schaukel|-30.0|4|-29.2|0|93|1.0|40|
+p:latin:Der ganze Block singt|-28.2|66|-59.9|0|49|1.0|48|
+p:latin:Dicke Hose tanzt|-26.8|1|-24.8|0|1|4.38|46|
+p:latin:Dicker Mond|-28.5|1|-37.4|0|91|1.5|47|
+p:latin:Drei Schritte vor|-28.8|4|-31.6|0|86|1.5|43|
+p:latin:Drei plus drei zwei|-24.6|3|-21.4|0|1|5.63|49|
+p:latin:E-Piano um Mitternacht|-29.9|1|-29.6|0|94|2.0|42|
+p:latin:Ei-ei-ei|-34.0|12|-72.3|0|16|0.25|33|
+p:latin:Einmal auf den Tisch|-24.6|1|-23.7|0|8|2.75|41|
+p:latin:Fertig mit Tanzen|-32.1|2|-44.6|0|99|1.25|14|
+p:latin:Flirt mit zwei Saiten|-26.9|15|-47.4|0|88|1.75|51|
+p:latin:Flöte hat Fieber|-27.6|16|-65.4|0|85|2.0|52|
+p:latin:Fährt Schlangenlinien|-28.8|1|-35.7|0|87|1.5|48|
+p:latin:Ganz große Fiesta|-24.0|2|-21.6|0|12|9.94|52|
+p:latin:Geigen in Hängematten|-29.7|48|-55.1|0|82|1.5|48|
+p:latin:Gitarre wirbelt|-32.0|2|-55.6|2|90|0.25|46|4,9,11
+p:latin:Glocke und Gegenrede|-32.7|1|-66.4|0|52|2.25|52|
+p:latin:Heimlich im Hof|-28.5|15|-51.1|0|86|1.75|48|
+p:latin:Hey auf dem Platz|-34.2|23|-64.7|33|12|0.5|42|
+p:latin:Holz tanzt Cumbia|-30.2|2|-68.0|0|90|2.0|49|
+p:latin:Holzkopf mit Rhythmus|-26.2|2|-61.7|0|76|1.75|49|
+p:latin:Hut in die Luft|-23.9|7|-21.9|0|26|2.25|49|
+p:latin:Hüfte warm|-28.9|1|-21.0|0|0|4.25|35|
+p:latin:Kiste mit Muscheln|-32.5|2|-82.6|0|4|0.5|46|
+p:latin:Kiste, Kiste, Glocke|-24.6|3|-21.4|0|17|2.5|39|
+p:latin:Klavier hat Hummeln|-30.3|7|-50.7|0|77|4.75|49|
+p:latin:Klavier im Kreisel|-29.9|6|-53.0|0|80|4.5|46|
+p:latin:Klavier rutscht aus|-30.8|2|-55.2|0|63|0.25|34|0,4,5,7,9
+p:latin:Kleiner Umweg|-29.5|5|-28.2|0|83|1.5|50|
+p:latin:Klimperkette|-30.4|1|-70.0|0|94|0.25|28|0,2,7,9
+p:latin:Kommst du tanzen?|-27.5|25|-57.9|0|95|1.13|56|
+p:latin:Kommt zu früh|-29.9|5|-31.7|0|92|1.0|43|
+p:latin:Kratzgurke|-39.1|1|-56.5|0|0|1.5|45|
+p:latin:Kürbis aus der Küche|-31.3|3|-54.4|0|0|3.0|45|
+p:latin:Laa auf der Treppe|-30.3|20|-70.6|14|54|0.25|44|4,7,9
+p:latin:Limettenhaus|-26.1|2|-29.5|0|0|4.0|47|
+p:latin:Limo zischt|-36.9|2|-55.5|0|0|0.25|22|
+p:latin:Mango auf der Mauer|-28.9|7|-46.4|0|77|1.75|51|
+p:latin:Merengue im Flur|-24.7|2|-21.3|0|53|6.5|53|
+p:latin:Montuno für Mutige|-29.3|3|-47.3|0|79|4.5|50|
+p:latin:Na gut, ein Lied|-27.6|23|-57.4|0|95|1.13|56|
+p:latin:Nylon und Mückenspray|-29.2|4|-37.5|0|82|4.25|48|
+p:latin:Papagei|-31.8|8|-81.9|0|0|0.5|47|
+p:latin:Pfeffer in die Suppe|-25.2|1|-23.7|0|23|4.75|51|
+p:latin:Quietschtrommel|-32.4|5|-58.4|98|0|0.5|48|
+p:latin:Rasselchor|-31.5|1|-54.3|0|0|4.88|53|
+p:latin:Ratschgurke|-32.9|1|-81.8|41|0|0.5|47|
+p:latin:Regenmacher|-31.0|94|-84.1|0|0|0.25|43|
+p:latin:Rollt übers Pflaster|-28.8|1|-37.8|0|88|2.0|51|
+p:latin:Rumba nach dem Essen|-27.2|2|-21.5|0|0|5.13|47|
+p:latin:Salsa im Flur|-26.7|2|-21.4|0|20|4.63|53|
+p:latin:Samba im Bus|-24.4|2|-21.9|0|20|8.75|51|
+p:latin:Samba-Vollbremsung|-24.5|2|-24.2|0|13|4.25|45|
+p:latin:Sambareihe im Hof|-23.8|1|-22.9|0|13|7.38|54|
+p:latin:Saxophon bleibt noch|-27.5|14|-52.6|0|95|1.06|49|
+p:latin:Schellenlauf|-34.7|156|-98.5|0|0|0.25|75|
+p:latin:Schrammel mit Sonne|-28.3|3|-38.6|0|81|8.75|45|
+p:latin:Schuhe an, nein|-28.1|1225|-57.4|0|90|1.44|56|
+p:latin:Schuhe aus, los!|-26.6|7|-56.5|0|79|1.25|46|
+p:latin:Schulterwurf|-24.9|3|-22.2|0|19|3.0|50|
+p:latin:Siesta|-31.1|5|-29.7|0|96|0.63|43|
+p:latin:Songo, so ungefähr|-24.5|2|-21.1|0|18|5.63|54|
+p:latin:Straße gesperrt|-23.5|2|-22.9|0|12|10.25|52|
+p:latin:Tanzt auf Achteln|-28.8|1|-36.9|0|88|1.75|48|
+p:latin:Timbales drehen durch|-26.0|3|-21.4|0|26|3.75|46|
+p:latin:Timbales-Salve|-31.5|2|-53.1|56|70|0.25|42|2,3,8
+p:latin:Tonne am Hafen|-28.9|2|-61.0|0|54|2.5|42|
+p:latin:Trillerpfeife|-29.3|4|-96.3|84|71|0.25|38|0,10
+p:latin:Trommelanlauf|-33.4|2|-50.3|0|24|0.25|73|4
+p:latin:Trompete vom Balkon|-26.5|11|-57.6|0|87|1.13|48|
+p:latin:Tumbao mit Pause|-29.2|451|-37.6|0|93|0.88|52|
+p:latin:Tumbao mit Tuba-Bauch|-31.2|9|-45.3|0|61|3.0|82|
+p:latin:Ukulele klaut Limetten|-29.8|3|-54.6|0|67|7.5|47|
+p:latin:Warme Abendluft|-29.3|51|-56.4|0|85|0.75|51|
+p:latin:Ziehharmonika flirtet|-29.3|309|-65.7|0|81|4.5|59|
+p:latin:Zwei Füße, ein Bass|-29.7|4|-29.2|0|91|1.25|46|
+p:latin:Zweiter Balkon|-27.1|11|-58.4|0|88|1.13|48|
+p:lofi:Akkord mit Eselsohr|-31.1|4|-41.8|0|42|0.25|29|0,4
+p:lofi:Augen zu|-27.9|1|-22.1|0|0|1.88|42|
+p:lofi:Band ab|-32.9|364|-39.5|16|11|0.25|70|
+p:lofi:Band steht|-31.1|2|-42.6|60|33|0.25|32|3,10,11
+p:lofi:Besen in der Ecke|-41.7|7|-58.6|0|0|2.88|51|
+p:lofi:Besenrunde|-30.4|1|-18.7|0|2|4.75|28|
+p:lofi:Bleistift kritzelt|-33.0|49|-72.0|0|0|0.25|57|
+p:lofi:Bongo unterm Tisch|-35.7|2|-53.1|0|1|1.75|47|
+p:lofi:Buch zu|-32.1|1|-18.6|0|42|0.75|2|
+p:lofi:Bäckerduft Antwort|-28.2|400|-56.7|0|96|1.13|54|
+p:lofi:Bäckerduft Frage|-28.4|401|-59.0|0|96|1.13|49|
+p:lofi:Bäckerduft Refrain|-31.3|4|-54.7|0|78|1.25|46|
+p:lofi:Büroklammer|-37.1|376|-70.3|0|0|1.13|52|
+p:lofi:Congas auf Socken|-33.6|12|-44.5|0|61|2.0|51|
+p:lofi:Dachluke leise|-32.9|1|-22.6|0|16|2.75|35|
+p:lofi:Dachluke voll|-26.4|1|-21.3|0|6|5.25|48|
+p:lofi:Dachluke|-29.6|1|-18.7|0|7|4.13|43|
+p:lofi:Decke drüber|-30.6|5|-31.6|0|95|1.0|44|
+p:lofi:Dielenknarzen|-37.9|1|-64.2|0|0|1.25|52|
+p:lofi:Drei Stufen runter|-27.4|3|-21.2|0|6|2.75|50|
+p:lofi:Erbsen im Glas|-37.4|1|-55.5|0|0|2.5|50|
+p:lofi:Fauler Sonntag|-30.2|379|-31.1|0|93|0.75|47|
+p:lofi:Fensterbank Refrain|-26.9|2|-21.3|0|6|5.13|47|
+p:lofi:Fensterbank leise|-30.6|1|-25.4|0|0|3.0|38|
+p:lofi:Fensterbank voll|-27.0|2|-21.3|0|6|5.63|46|
+p:lofi:Fensterbank|-27.8|2|-22.5|0|0|3.88|45|
+p:lofi:Gestern rückwärts|-32.8|558|-50.8|0|81|0.5|66|0,4,9
+p:lofi:Gitarre am Fluss|-30.5|23|-48.4|0|88|1.19|45|
+p:lofi:Großes Gähnen|-31.8|156|-74.9|74|23|0.25|46|4,10
+p:lofi:Gute Nacht|-31.0|1|-47.1|0|96|1.75|48|
+p:lofi:Halb wach|-28.8|1|-36.5|0|95|0.75|52|
+p:lofi:Harfe im Hausflur|-29.9|2|-44.1|0|86|1.75|42|
+p:lofi:Hausschuh-Funk|-30.2|5|-28.8|0|90|1.63|51|
+p:lofi:Herzklopfen|-27.0|4|-22.1|0|0|4.75|42|
+p:lofi:Honigglas|-28.6|1|-30.5|0|96|0.5|44|
+p:lofi:Hängematte|-30.1|4|-43.6|0|86|2.0|49|
+p:lofi:Kakao Refrain|-29.0|5|-28.9|0|89|1.88|48|
+p:lofi:Kakao ruhig|-31.0|5|-31.7|0|95|1.0|40|
+p:lofi:Kakao treibend|-29.5|5|-28.9|0|91|1.63|48|
+p:lofi:Kassette klackt|-32.5|6|-52.4|79|1|1.0|49|
+p:lofi:Kater auf Samt|-29.0|1|-33.6|0|94|1.0|41|
+p:lofi:Kater schnurrt|-33.5|117|-40.9|91|0|0.25|48|
+p:lofi:Kerzenwachs|-29.2|5|-40.2|0|89|1.13|48|
+p:lofi:Kissenschlacht|-24.9|3|-21.4|0|0|3.0|48|
+p:lofi:Kissenschlag|-31.5|2|-27.1|2|27|0.5|38|4,5
+p:lofi:Klavier mit Kaugummi|-31.8|7|-41.3|0|88|2.0|40|
+p:lofi:Kontrabrumm|-32.0|5|-29.1|0|95|0.75|40|
+p:lofi:Kopf auf der Bank|-26.7|15|-51.7|0|97|1.0|49|
+p:lofi:Küchenuhr|-32.8|1|-61.4|0|8|0.5|46|
+p:lofi:Langsamer Aufzug|-29.8|1|-51.3|0|87|1.5|47|
+p:lofi:Langsamer Kratzer|-30.0|5|-54.9|0|0|1.0|50|
+p:lofi:Leises Tamburin|-35.0|752|-58.5|0|8|1.13|55|
+p:lofi:Löffel in der Tasse|-32.9|33|-76.3|70|52|0.25|47|5,6
+p:lofi:Milchschaum|-29.6|4|-50.6|0|88|1.0|46|
+p:lofi:Müder Dackel|-29.4|5|-29.1|0|86|1.25|46|
+p:lofi:Müdes Ooh|-31.3|29|-56.4|0|84|0.25|28|7
+p:lofi:Nadel aufsetzen|-35.7|89|-40.9|0|2|0.5|38|
+p:lofi:Nochmal eingenickt|-26.6|4|-22.1|0|0|2.25|26|
+p:lofi:Orgel auf Zehen|-28.2|380|-39.2|0|84|2.25|51|
+p:lofi:Pantoffel leise|-34.5|1|-18.7|0|14|2.5|9|
+p:lofi:Pantoffel voll|-27.7|2|-24.0|0|0|5.25|46|
+p:lofi:Pantoffel|-29.4|1|-18.7|0|11|4.38|42|
+p:lofi:Papierboot Antwort|-31.7|3|-53.9|0|84|1.13|36|
+p:lofi:Papierboot Frage|-31.4|4|-50.2|0|80|1.5|50|
+p:lofi:Papierboot Refrain|-28.6|17|-59.0|0|97|1.06|46|
+p:lofi:Pfeifen beim Abwasch|-31.4|11|-69.7|0|81|0.25|49|2,4,7,9
+p:lofi:Plattenknistern|-33.0|13|-43.7|62|0|0.13|49|
+p:lofi:Plattenpause|-26.7|4|-22.6|0|0|3.5|35|
+p:lofi:Plüschsofa Fläche|-31.1|1|-37.5|0|98|1.5|46|
+p:lofi:Plüschsofa Refrain|-31.3|4|-46.4|0|79|4.63|41|
+p:lofi:Plüschsofa Rhythmus|-31.5|1|-37.6|0|85|4.25|36|
+p:lofi:Regen am Fenster|-32.4|127|-65.2|0|0|0.25|53|
+p:lofi:Regenpause|-28.8|25|-66.7|0|77|0.81|46|
+p:lofi:Regentropfen|-37.8|2|-64.5|0|0|1.25|52|
+p:lofi:Reisdose|-36.2|14|-80.9|0|0|3.0|47|
+p:lofi:Samstag Fläche|-33.3|3|-46.8|0|83|0.75|44|
+p:lofi:Samstag Refrain|-30.7|1|-31.8|0|89|3.63|46|
+p:lofi:Samstag Zupfen|-29.4|4|-38.1|0|86|2.63|46|
+p:lofi:Schallplatte|-32.4|1|-33.7|0|83|2.75|26|
+p:lofi:Schiefe Spieluhr|-31.3|2|-59.7|2|95|0.25|30|0,7,9
+p:lofi:Schneekugel Antwort|-30.5|11|-47.0|0|87|1.38|46|
+p:lofi:Schneekugel Frage|-31.4|6|-46.4|0|77|1.25|47|
+p:lofi:Seite umblättern|-32.2|90|-75.5|99|1|1.0|53|
+p:lofi:Spaziergang zum Bäcker|-30.7|5|-29.4|0|91|1.0|42|
+p:lofi:Stolperschritt|-26.6|3|-21.4|0|14|2.75|40|
+p:lofi:Streichholz|-33.0|2|-49.9|0|0|3.5|58|
+p:lofi:Tagtraum|-28.8|755|-64.7|0|83|1.5|63|
+p:lofi:Teekessel atmet|-31.0|226|-74.6|100|0|0.25|59|
+p:lofi:Teelöffel|-35.8|376|-53.0|0|0|1.38|51|
+p:lofi:Teppichkante Refrain|-27.9|1|-24.6|0|0|6.19|50|
+p:lofi:Teppichkante leise|-33.9|1|-22.7|0|0|2.13|40|
+p:lofi:Teppichkante voll|-27.3|2|-21.3|0|7|5.88|47|
+p:lofi:Teppichkante|-27.2|2|-22.1|0|0|5.13|44|
+p:lofi:Umblättern|-31.7|2|-22.1|0|1|2.75|14|
+p:lofi:Verschlafen|-27.0|2|-23.3|0|0|3.38|49|
+p:lofi:Welt auf leise|-32.7|4|-57.3|0|85|1.25|42|
+p:lofi:Wohnzimmerjazz|-29.6|380|-47.8|0|81|3.0|47|
+p:lofi:Zerlesenes Buch|-30.4|23|-45.5|0|87|2.0|44|
+p:lofi:Zwei Flageoletts|-31.8|2|-57.3|0|97|0.25|29|4,9
+p:onno:Alter Seebär|-29.7|33|-38.9|0|67|1.13|48|
+p:onno:Banjo sucht Anschluss|-28.6|3|-55.7|0|51|4.0|47|
+p:onno:Barfuß im Schlick|-30.5|5|-31.7|0|90|1.25|46|
+p:onno:Bass mit Schwimmhäuten|-29.7|5|-31.7|0|86|1.5|45|
+p:onno:Bimmel am Fahrrad|-32.4|17|-53.1|0|6|2.5|54|
+p:onno:Blech im Gegenlicht|-29.7|13|-47.6|0|78|2.25|50|
+p:onno:Bruchlandung|-33.3|224|-31.4|7|34|0.25|51|2,4,5
+p:onno:Deichfest um acht|-23.4|2|-22.4|0|14|7.44|53|
+p:onno:Dreimal um die Boje|-25.9|4|-20.7|0|0|4.38|50|
+p:onno:Ebbe, also Pause|-27.6|1|-24.5|0|0|3.38|45|
+p:onno:Eimer, Eimer, Onno|-24.3|2|-22.7|0|22|4.0|48|
+p:onno:Einmal ausgerutscht|-24.6|2|-22.4|0|7|3.25|46|
+p:onno:Feierabend am Kai|-27.1|7|-69.4|0|94|0.88|47|
+p:onno:Fischbrötchen-Stampf|-24.9|3|-20.8|0|0|5.0|48|
+p:onno:Flossen klatschen|-31.7|12|-41.3|0|33|1.38|47|
+p:onno:Funkel, Matsch, Funkel|-28.5|4|-47.9|0|90|1.06|46|
+p:onno:Gummistiefel im Matsch|-32.7|3|-44.3|86|0|0.25|55|
+p:onno:Heimflug, endlich|-28.5|19|-62.2|0|82|1.0|46|
+p:onno:Holzbein|-38.8|2|-64.2|0|0|2.0|44|
+p:onno:Is' schon weg|-27.4|1099|-51.8|0|92|1.0|60|
+p:onno:Kaffeeklavier|-30.4|5|-48.6|0|80|5.25|56|
+p:onno:Klampfe am Deich|-29.1|4|-38.7|0|88|5.75|43|
+p:onno:Kleckerburg|-29.0|12|-48.3|0|56|2.5|41|
+p:onno:Knarzende Planke|-33.2|34|-58.1|53|16|0.25|53|
+p:onno:Krabben klappern|-33.2|1|-70.7|0|0|2.75|58|
+p:onno:Krabbengang|-26.7|3|-63.3|0|86|2.0|51|
+p:onno:Krieg ich was ab?|-29.3|13|-68.7|0|89|1.0|60|
+p:onno:Kutter tuckert|-27.5|2|-28.1|0|0|3.63|46|
+p:onno:Kuttermotor|-29.9|1|-37.0|0|81|3.0|45|
+p:onno:Landung mit Anlauf|-24.7|3|-23.5|0|19|5.25|49|
+p:onno:Muschelkiste|-35.7|18|-61.4|0|26|4.5|50|
+p:onno:Möwe auf Pfahl|-28.6|8|-66.0|0|92|1.56|49|
+p:onno:Möwe lacht|-32.4|10|-85.5|0|0|0.25|31|
+p:onno:Möwe ruft|-31.3|22|-84.5|77|0|0.5|42|
+p:onno:Möwen am Kutter|-32.6|114|-63.2|11|0|0.25|49|
+p:onno:Nebel mit Ansage|-29.4|8|-55.2|0|89|1.13|51|
+p:onno:Nebelhorn|-29.5|32|-35.3|2|92|0.13|38|0,7
+p:onno:Onno für alle|-26.3|10|-57.2|0|84|1.38|48|
+p:onno:Onno gähnt|-31.1|128|-76.9|11|6|0.25|38|
+p:onno:Onno klaut Pommes|-33.0|121|-54.4|67|1|0.25|55|
+p:onno:Onno rückwärts|-32.6|462|-82.2|0|0|0.25|75|
+p:onno:Onno sagt Nö|-30.6|7|-52.6|100|4|0.5|48|
+p:onno:Onno schimpft|-32.8|9|-80.4|0|0|0.25|51|
+p:onno:Onno schleicht an|-32.3|2|-18.7|0|3|3.5|14|
+p:onno:Onno schnarcht|-34.8|65|-65.8|0|19|0.25|61|
+p:onno:Onno singt vor|-31.4|8|-62.8|0|63|0.25|51|0,4,7
+p:onno:Onno trötet Tusch|-32.1|9|-60.0|47|18|0.25|50|
+p:onno:Onno trötet|-31.5|9|-58.6|65|20|0.5|48|0,1,10
+p:onno:Onno von unten|-27.3|12|-51.3|0|95|1.13|48|
+p:onno:Pfeift auf die Eins|-30.1|270|-29.3|0|87|1.13|54|
+p:onno:Pfützen auf Moll|-28.1|1|-64.8|0|85|1.75|44|
+p:onno:Pommes auf der Flucht|-24.3|3|-21.6|0|11|5.88|53|
+p:onno:Quetsche auf zwei|-27.1|548|-61.2|0|84|2.25|57|
+p:onno:Quetsche mit Gegenwind|-28.7|275|-65.4|0|84|3.75|47|
+p:onno:Rennt vor der Flut|-29.0|5|-31.7|0|77|2.0|44|
+p:onno:Schietwetter-Stampf|-23.4|2|-22.9|0|19|3.0|46|
+p:onno:Schiffsglocke|-34.1|2|-57.1|8|99|0.25|18|0
+p:onno:Schlick bis zum Knie|-29.1|1|-33.1|0|94|0.75|43|
+p:onno:Schnabel auf Blech|-33.1|1|-61.8|0|52|1.75|43|
+p:onno:Schnabel klopft an|-32.2|1|-62.9|0|45|0.25|48|0,9
+p:onno:Schnabel verhakt|-26.9|1|-21.6|0|0|2.75|43|
+p:onno:Schunkelbrise|-23.9|3|-20.7|0|7|2.75|44|
+p:onno:Seebeine|-29.8|34|-40.7|0|62|1.25|46|
+p:onno:Steife Brise|-33.2|218|-49.8|0|2|0.25|58|
+p:onno:Strandkorb-Ukulele|-30.5|4|-53.8|0|68|4.5|45|
+p:onno:Sturm im Eimer|-22.9|2|-21.9|0|17|3.38|50|
+p:onno:Tee auf Kluntje|-33.0|76|-71.4|0|0|0.25|52|
+p:onno:Teetasse|-31.8|2|-91.9|40|59|0.5|41|8,9
+p:onno:Tuten und Blasen|-26.3|11|-57.4|0|87|1.0|49|
+p:onno:Watschelgang|-26.3|3|-20.8|0|0|4.0|45|
+p:onno:Wattläufer|-28.7|2|-18.7|0|0|3.5|29|
+p:onno:Wellen am Strand|-33.2|605|-38.3|0|0|0.13|48|
+p:onno:Über die Reling|-23.4|2|-21.5|0|12|4.5|49|
+p:pixel:Abspann mit Haltung|-28.5|2|-53.8|0|93|0.75|44|
+p:pixel:Akkord aus der Dose|-33.8|2|-38.5|0|0|0.5|36|
+p:pixel:Akku fast leer|-30.0|2|-35.0|0|85|0.75|51|
+p:pixel:Alles explodiert|-24.5|2|-30.1|0|1|6.75|53|
+p:pixel:Aua, Kaktus|-29.5|2|-47.2|0|0|1.0|47|
+p:pixel:Automat sagt Ja|-33.0|6|-60.0|0|0|0.5|48|
+p:pixel:Blech am Morgen|-31.0|2|-56.4|0|50|1.88|48|
+p:pixel:Dicker Endgegner|-23.5|2|-27.2|0|0|3.13|52|
+p:pixel:Drache schnarcht|-27.7|8|-57.2|0|81|0.69|49|
+p:pixel:Drei Herzen übrig|-24.9|1|-29.2|0|0|2.0|47|
+p:pixel:Dreieck Refrain|-28.6|2|-28.8|0|82|1.81|48|
+p:pixel:Dreieck hüpft|-30.6|2|-33.1|0|71|2.0|50|
+p:pixel:Dreieck rennt|-29.0|2|-33.0|0|77|4.0|52|
+p:pixel:Dreieck ruhig|-31.8|2|-31.9|0|89|0.75|40|
+p:pixel:Echo im Brunnen|-28.9|2|-70.7|0|92|1.44|48|
+p:pixel:Eidechsenrassel|-33.5|2|-53.9|0|1|5.25|52|
+p:pixel:Eisfläche|-29.6|1|-24.9|0|0|2.94|50|
+p:pixel:Endgegner im Socken|-28.5|2|-35.2|0|79|2.19|55|
+p:pixel:Fahrstuhl im Turm|-28.2|2|-32.5|0|72|2.0|50|
+p:pixel:Falsch rum gespult|-31.8|627|-49.4|0|41|0.25|82|0,4,7,9
+p:pixel:Fledermaus leise|-27.8|2|-25.5|0|0|2.25|38|
+p:pixel:Fledermaus voll|-23.7|2|-26.1|0|3|6.81|50|
+p:pixel:Fledermaus|-24.5|1|-25.4|0|9|4.0|44|
+p:pixel:Großer Endkampf|-27.5|17|-45.8|0|72|1.19|43|
+p:pixel:Held bringt Freund mit|-25.7|4|-61.3|0|78|1.31|49|
+p:pixel:Herzen alle|-29.2|2|-49.3|0|82|0.13|47|0,2,4,9
+p:pixel:Holzbrücke|-32.5|1|-43.4|0|0|1.75|52|
+p:pixel:Hände im Takt|-32.4|2|-54.4|0|0|2.63|50|
+p:pixel:Kasse voll|-30.8|6|-81.4|0|67|0.13|40|0,2,4,9
+p:pixel:Kellerlicht Antwort|-29.8|1|-47.9|0|77|1.63|52|
+p:pixel:Kellerlicht Frage|-30.7|2|-46.4|0|70|1.75|48|
+p:pixel:Kellerspinne|-29.6|1|-35.1|0|67|1.94|52|
+p:pixel:Kieselweg|-35.0|14|-57.5|0|1|4.5|49|
+p:pixel:Kiste auf|-25.3|2|-25.9|0|22|2.75|54|
+p:pixel:Kiste in die Luft|-34.2|2|-38.8|0|0|0.25|13|
+p:pixel:Kleiner Held Antwort|-26.9|1|-56.8|0|83|1.5|49|
+p:pixel:Kleiner Held Frage|-27.3|2|-56.9|0|83|1.38|46|
+p:pixel:Kleiner Held Refrain|-26.4|2|-70.5|0|84|1.31|52|
+p:pixel:Krümel Refrain|-29.2|1|-41.5|0|73|4.0|49|
+p:pixel:Krümel im Dreier|-28.6|2|-49.2|0|72|4.0|47|
+p:pixel:Krümel leise|-33.2|2|-54.1|0|80|2.0|49|
+p:pixel:Krümel rückwärts|-28.8|2|-52.1|0|76|3.25|47|
+p:pixel:Krümel|-28.5|1|-49.1|0|76|4.0|48|
+p:pixel:Kurzer Dienstweg|-29.4|1|-49.9|0|75|3.75|42|
+p:pixel:Kästchen klopfen|-37.0|1|-62.9|0|0|2.5|47|
+p:pixel:Landkarte falsch rum|-31.0|2|-59.2|0|84|1.25|51|
+p:pixel:Laufband Refrain|-24.3|1|-27.2|0|0|5.5|51|
+p:pixel:Laufband leise|-27.0|2|-25.5|0|0|1.75|32|
+p:pixel:Laufband voll|-23.9|2|-25.5|0|9|5.13|50|
+p:pixel:Laufband|-24.8|1|-25.4|0|8|3.5|45|
+p:pixel:Loch im Boden|-24.1|2|-27.4|0|0|2.5|52|
+p:pixel:Nasser Schuh|-34.6|302|-57.9|0|0|0.88|60|
+p:pixel:Noch eine Runde|-26.8|1|-68.2|0|88|1.25|51|
+p:pixel:Nur dazwischen|-27.7|206|-56.6|0|70|3.75|57|
+p:pixel:Orgel im Schloss|-28.1|29|-36.0|0|86|2.5|50|
+p:pixel:Pausentaste|-28.2|2|-25.5|0|1|0.5|11|
+p:pixel:Pokal aus Pappe|-25.8|11|-59.8|0|75|1.63|50|
+p:pixel:Pony mit Akku|-24.7|4|-29.5|0|0|4.63|49|
+p:pixel:Ponybass|-27.8|1|-37.2|0|85|3.0|49|
+p:pixel:Rauschen lernt Treppe|-32.2|316|-47.1|44|1|0.25|75|
+p:pixel:Refrain auf Anschlag|-29.4|13|-43.4|0|82|2.44|50|
+p:pixel:Reinpusten hilft nicht|-30.6|31|-50.1|96|7|0.25|76|
+p:pixel:Schatzinsel|-29.0|202|-60.8|0|47|1.38|46|
+p:pixel:Schneekugel|-30.6|2|-60.2|0|85|2.0|42|
+p:pixel:Schwebende Insel|-28.9|6|-52.6|0|85|1.0|50|
+p:pixel:Sonne im dritten Level|-28.2|2|-56.8|0|80|1.75|51|
+p:pixel:Sparschwein|-36.1|1|-59.1|0|50|1.38|35|
+p:pixel:Speicherpunkt|-29.2|2|-42.0|0|97|0.94|45|
+p:pixel:Sprungfeder|-29.7|3|-49.7|0|0|1.0|48|
+p:pixel:Stecker im Boden|-27.5|1|-33.2|0|95|0.75|51|
+p:pixel:Steintür mit Rücken|-30.9|13|-28.6|100|0|0.25|59|
+p:pixel:Stotterleitung|-29.6|12|-45.6|0|76|4.69|51|
+p:pixel:Stufe geschafft|-31.4|2|-52.4|0|67|0.25|37|0,4,7,9
+p:pixel:Taler in der Ritze|-30.0|2|-77.2|0|84|0.5|41|2,7,9
+p:pixel:Taucherglocke|-28.9|2|-31.6|0|93|0.69|40|
+p:pixel:Tauchgang mit Flossen|-25.5|2|-23.8|0|0|4.44|55|
+p:pixel:Tauchgang|-28.4|2|-24.8|0|0|2.0|49|
+p:pixel:Tickende Kiste|-32.2|2|-52.7|0|0|2.38|51|
+p:pixel:Treppe hoch|-24.8|2|-27.2|0|1|4.0|59|
+p:pixel:Turbo lädt|-31.9|90|-48.9|24|1|0.25|73|
+p:pixel:Tür klemmt|-24.6|1|-27.4|0|11|3.25|49|
+p:pixel:Vom Rand gefallen|-32.1|2|-41.9|0|0|0.25|34|
+p:pixel:Wackelkontakt|-24.0|2|-22.5|0|0|5.5|45|
+p:pixel:Wolkenhüpfer|-24.4|2|-29.3|0|0|4.38|52|
+p:pixel:Wolkenlied|-27.7|21|-57.7|0|93|1.0|54|
+p:pixel:Zappelfinger|-26.9|1|-59.7|0|72|3.25|50|
+p:pixel:Zauberstab, gebraucht|-32.6|2|-75.5|0|60|0.13|26|0,2,4,7,9
+p:pixel:Zeit wird knapp|-22.6|2|-25.5|0|6|6.94|55|
+p:pixel:Zuletzt gespeichert|-27.2|1|-25.3|0|13|1.25|7|
+p:pixel:Zwei Tasten reichen|-28.7|1|-36.8|0|90|1.25|39|
+p:reggae:Akkord mit Echo|-38.2|2|-53.6|3|58|0.25|11|0,4,9
+p:reggae:Alle im Wasser|-28.3|60|-60.1|0|48|1.0|50|
+p:reggae:Auf Zehenspitzen|-27.4|2|-18.3|0|2|5.0|52|
+p:reggae:Bambus im Wind|-38.6|1|-60.4|0|0|1.88|49|
+p:reggae:Band spult vor|-31.8|9|-55.1|100|0|0.5|47|
+p:reggae:Banjo auf Abwegen|-28.8|392|-51.5|0|56|3.0|50|
+p:reggae:Barfuß treppab|-29.5|11|-31.6|0|89|1.5|41|
+p:reggae:Bass hat Rückenwind|-28.3|4|-29.6|0|88|2.0|46|
+p:reggae:Blech aus der Tonne|-29.3|2|-52.9|0|62|3.0|41|
+p:reggae:Blubb und weg|-35.3|2|-42.5|0|0|0.5|36|
+p:reggae:Blubberorgel|-29.3|206|-42.7|0|84|7.0|53|
+p:reggae:Bläser im Chor|-28.6|402|-46.6|0|80|1.88|48|
+p:reggae:Bläser mit Fernweh|-33.4|8|-50.7|1|55|0.25|24|0,5,9
+p:reggae:Bläser mit Hut|-26.7|13|-58.9|0|88|1.25|48|
+p:reggae:Bongos am Strand|-36.0|1|-56.4|0|3|2.38|52|
+p:reggae:Boxenwand|-32.5|2|-27.2|20|43|0.25|17|0,1,2,4,11
+p:reggae:Da, wo du sitzt|-26.1|1597|-56.9|0|93|1.19|54|
+p:reggae:Drei Takte Geduld|-29.4|5|-27.8|0|88|0.81|58|
+p:reggae:Drei, drei, zwei|-26.5|1|-25.3|0|10|4.38|49|
+p:reggae:Dub im Keller|-26.1|2|-21.8|0|0|2.63|55|
+p:reggae:Dub mit Löchern|-26.0|2|-21.7|0|0|2.0|40|
+p:reggae:Dub-Sirene|-32.3|3|-62.8|100|0|0.25|26|
+p:reggae:Echo rückwärts|-35.0|180|-49.7|0|67|0.25|83|0,4,7
+p:reggae:Eimer kippt um|-25.0|2|-20.9|0|3|2.75|46|
+p:reggae:Ein Tropfen|-24.3|2|-18.9|0|0|3.0|57|
+p:reggae:Eins, zwei, weg|-29.6|4|-29.9|0|91|0.88|55|
+p:reggae:Federhall-Tritt|-32.4|32|-68.2|83|3|0.5|37|
+p:reggae:Flut kommt|-34.3|1116|-57.1|61|10|0.25|79|
+p:reggae:Füße hoch|-30.2|5|-31.2|0|87|1.25|44|
+p:reggae:Füße in den Sand|-25.2|9|-20.7|0|29|1.5|29|
+p:reggae:Geht nur im Kreis|-28.4|4|-31.7|0|91|1.5|42|
+p:reggae:Gischt mit Echo|-36.4|1|-49.1|6|0|0.25|11|
+p:reggae:Gitarre blinzelt|-27.2|7|-54.3|0|82|1.06|50|
+p:reggae:Große Sonne|-26.7|3|-20.6|0|6|6.19|50|
+p:reggae:Halb so eilig|-26.4|2|-18.9|0|0|4.38|51|
+p:reggae:Herzklopftrommel|-33.2|12|-41.6|0|61|1.75|51|
+p:reggae:Hey über den Hof|-38.0|14|-61.9|100|3|0.25|14|
+p:reggae:Himmel über Juist|-29.4|4|-55.3|0|85|1.13|53|
+p:reggae:Hochsaison|-24.8|4|-20.5|0|8|5.88|53|
+p:reggae:Hängematte|-30.9|2|-63.0|0|44|1.63|49|
+p:reggae:Joo aus der Box|-35.0|9|-58.5|24|12|0.5|36|
+p:reggae:Klavier am Nachmittag|-29.8|1|-29.5|0|96|2.63|50|
+p:reggae:Klavier auf und|-29.9|395|-52.0|0|85|3.75|54|
+p:reggae:Krabbe hat Feierabend|-27.0|2|-62.2|0|82|2.0|47|
+p:reggae:Kuhglocke im Echo|-37.3|786|-66.9|0|50|0.88|47|
+p:reggae:Kurz gestolpert|-24.5|787|-20.9|0|8|3.5|67|
+p:reggae:Laser am Strand|-34.8|2|-61.8|0|0|0.25|10|
+p:reggae:Leise raus|-34.0|2|-22.1|0|0|2.75|4|
+p:reggae:Lufthorn|-31.1|5|-67.5|1|86|0.5|48|0,4,9
+p:reggae:Lässt die Eins weg|-30.8|790|-29.2|0|89|1.13|51|
+p:reggae:Läuft doch|-25.4|3|-20.6|0|3|4.5|47|
+p:reggae:Marimba macht Pause|-29.9|11|-47.8|0|68|2.25|43|
+p:reggae:Melodika-Seufzer|-30.4|7|-64.8|0|73|0.25|40|0,2
+p:reggae:Moped am Strandweg|-27.8|3|-29.1|0|0|4.38|48|
+p:reggae:Morgens am Steg|-29.3|5|-31.7|0|89|1.5|52|
+p:reggae:Mundstück und Meer|-28.3|7|-61.8|0|87|0.94|47|
+p:reggae:Nochmal von vorn|-29.7|7|-67.1|100|0|0.25|39|
+p:reggae:Orgel fällt tief|-30.6|4|-46.1|0|57|0.5|40|0,4,7
+p:reggae:Orgel in der Sonne|-27.4|5|-47.5|0|44|0.75|50|
+p:reggae:Orgel mit Echo|-29.0|394|-42.6|0|87|2.25|47|
+p:reggae:Pauke ohne Eile|-27.9|2|-27.3|0|1|3.0|60|
+p:reggae:Post vom Strand|-26.9|397|-67.8|0|94|1.13|53|
+p:reggae:Rassel im Halbschlaf|-39.4|18|-67.8|0|45|3.0|49|
+p:reggae:Reibe an der Düne|-36.7|4|-54.9|0|0|3.5|56|
+p:reggae:Rimshot verläuft sich|-33.8|2|-72.8|100|34|0.5|43|8
+p:reggae:Rückantwort|-26.8|400|-66.1|0|94|1.13|53|
+p:reggae:Sax geht nebenher|-27.2|14|-51.8|0|96|1.25|48|
+p:reggae:Schnarre sagt Moin|-25.1|2|-20.8|0|4|4.0|47|
+p:reggae:Schrammel auf und|-27.6|394|-56.7|0|78|3.0|49|
+p:reggae:Schuss im Nebel|-33.9|2|-44.5|45|1|0.5|35|
+p:reggae:Schwerer als Sand|-29.2|2|-33.7|0|92|1.38|46|
+p:reggae:Sirene tiefergelegt|-30.8|4|-47.9|0|0|0.25|24|
+p:reggae:Ska mit Rückenwind|-23.7|2|-22.2|0|22|6.63|50|
+p:reggae:Ska-Fanfare|-26.4|11|-57.8|0|83|1.81|50|
+p:reggae:Ska-Schluckauf|-24.5|2|-24.3|0|21|3.5|52|
+p:reggae:Ska-Schrammel|-27.3|199|-58.2|0|77|6.0|51|
+p:reggae:Ska-Spaziergang|-29.2|5|-29.9|0|81|2.0|51|
+p:reggae:Ska-Tamburin|-31.5|197|-55.2|0|6|2.0|56|
+p:reggae:Skafuß|-27.8|3|-20.4|0|0|4.0|41|
+p:reggae:Skaschuhe|-24.3|3|-20.7|0|8|4.0|50|
+p:reggae:Skatepark-Bläser|-27.8|8|-43.6|0|67|1.69|50|
+p:reggae:Sonne bis zehn|-25.9|8|-58.4|0|86|1.25|51|
+p:reggae:Sonne weg, Licht aus|-30.5|1|-33.6|0|99|1.25|31|
+p:reggae:Sonnendeck|-27.1|3|-20.8|0|3|3.5|45|
+p:reggae:Springt übers Handtuch|-29.8|5|-29.5|0|90|1.5|49|
+p:reggae:Tiefenentspannt|-29.1|4|-31.7|0|92|1.25|51|
+p:reggae:Timbales mit Rabatz|-28.4|8|-22.7|0|25|2.75|67|
+p:reggae:Timbales nebenbei|-33.3|397|-49.5|0|25|1.75|56|
+p:reggae:Tomate rollt weg|-24.7|2|-20.5|0|19|3.5|48|
+p:reggae:Treppensteiger|-25.6|2|-20.0|0|0|5.0|45|
+p:reggae:Trommeln am Feuer|-26.5|2|-18.6|0|1|5.38|44|
+p:reggae:Tropfsteinhöhle|-28.7|810|-57.4|0|95|0.81|58|
+p:reggae:Ukulele im Liegestuhl|-29.1|393|-52.5|0|61|5.25|54|
+p:reggae:Untergeschoss|-28.7|2|-31.6|0|96|0.63|37|
+p:reggae:Wo ist mein Handtuch?|-27.4|20|-57.9|0|95|0.94|48|
+p:reggae:Zoooom im Keller|-29.5|15|-36.7|3|0|0.5|44|
+p:reggae:Zupfen im Sand|-27.9|49|-34.3|0|90|3.0|45|
+p:reggae:Zwei Glocken, ein Weg|-36.3|1|-70.8|0|48|1.38|47|
+p:reggae:Zweimal schrammeln|-26.7|394|-51.4|0|75|3.38|56|
+p:reggaeton:Aah im Reißwolf|-34.3|2|-63.9|1|52|0.25|48|0,4,7
+p:reggaeton:Alle auf den Hof|-27.7|15|-43.4|0|76|1.25|49|
+p:reggaeton:Bass macht Sprüche|-29.1|2|-34.0|0|86|1.81|49|
+p:reggaeton:Bass nickt mit|-29.2|2|-36.7|0|95|1.0|44|
+p:reggaeton:Bass taucht ab|-32.7|2|-34.6|18|40|0.25|26|4
+p:reggaeton:Bass wartet ab|-29.2|637|-34.0|0|87|1.0|56|
+p:reggaeton:Blech in kurzen Hosen|-27.4|483|-55.0|0|45|2.25|56|
+p:reggaeton:Blech kippt weg|-30.3|6|-48.4|2|37|0.25|29|0,4,9
+p:reggaeton:Blech mal drei|-30.9|6|-46.1|1|82|0.25|48|0,4,7,9
+p:reggaeton:Bongo erzählt lang|-34.2|2|-54.9|0|4|3.19|54|
+p:reggaeton:Chor im Parkhaus|-28.2|6|-63.1|0|71|0.75|47|
+p:reggaeton:Conga hält dagegen|-32.1|9|-43.5|0|59|2.63|52|
+p:reggaeton:Dach vom Karton fliegt|-24.6|1|-26.0|0|4|8.69|51|
+p:reggaeton:Dembow auf Holz|-36.1|1|-62.5|0|0|2.0|49|
+p:reggaeton:Dembow in Akkorden|-30.2|1|-33.1|0|95|3.0|43|
+p:reggaeton:Dembow mit Ohrwurm|-28.3|11|-52.0|0|13|1.88|47|
+p:reggaeton:Dembow stolpert|-27.6|5|-24.8|0|1|3.0|36|
+p:reggaeton:Drei gegen vier|-28.4|1|-37.5|0|92|1.5|45|
+p:reggaeton:Dunkler Zupfer|-30.1|10|-47.8|0|40|1.5|49|
+p:reggaeton:Dunkles Blech|-32.1|6|-42.2|2|76|0.5|39|0,4,9
+p:reggaeton:Eins fehlt heute|-25.1|2|-25.2|0|14|5.13|54|
+p:reggaeton:Gitarre hat Ausgang|-28.6|24|-48.3|0|83|1.88|53|
+p:reggaeton:Glas auf dem Sims|-29.5|316|-52.7|0|93|2.0|48|
+p:reggaeton:Glocke im Tunnel|-31.6|2|-48.7|1|98|0.25|22|4,9
+p:reggaeton:Glocke saugt ein|-38.0|1820|-57.1|0|98|0.25|93|0,4,7,9
+p:reggaeton:Glocke unterm Tisch|-39.1|316|-67.1|0|32|1.13|53|
+p:reggaeton:Glocke zurück|-27.4|1280|-48.1|0|87|1.0|56|
+p:reggaeton:Glocken im Treppenhaus|-29.2|6|-49.7|0|85|1.25|45|
+p:reggaeton:Glöckchen stolpern|-33.2|3|-56.3|2|85|0.25|52|0,2,4,9
+p:reggaeton:Große Fenster|-29.3|12|-45.5|0|86|1.5|45|
+p:reggaeton:Handgemacht|-25.9|3|-20.8|0|30|5.13|48|
+p:reggaeton:Harfe hat Schatten|-30.6|5|-40.0|0|85|2.19|43|
+p:reggaeton:Hausflur Refrain|-25.3|2|-24.3|0|1|9.31|50|
+p:reggaeton:Hausflur leise|-28.9|5|-24.0|0|0|2.0|41|
+p:reggaeton:Hausflur voll|-26.0|2|-24.5|0|0|7.88|48|
+p:reggaeton:Hausflur|-27.1|2|-24.5|0|0|4.13|48|
+p:reggaeton:Hey im Treppenhaus|-33.6|34|-64.8|4|6|0.5|40|
+p:reggaeton:Hof, zweite Stimme|-27.5|15|-45.0|0|82|1.25|48|
+p:reggaeton:Holzfuß im Takt|-31.7|5|-31.1|0|92|1.25|47|
+p:reggaeton:Karton mit Deckel|-24.5|1|-25.2|0|8|5.88|48|
+p:reggaeton:Keiner macht auf|-26.8|956|-57.1|0|96|1.44|54|
+p:reggaeton:Kellerlicht an|-28.5|1|-35.3|0|88|1.75|47|
+p:reggaeton:Kellertür fällt zu|-32.5|2|-31.0|11|51|0.25|18|2
+p:reggaeton:Kiste und Karton|-26.8|1|-25.2|0|0|4.25|44|
+p:reggaeton:Klatschen am Rand|-32.2|2|-54.0|0|0|1.25|62|
+p:reggaeton:Kleinkram im Regal|-31.5|2|-63.2|0|0|2.13|42|
+p:reggaeton:Kratzer rückt an|-30.1|6|-51.7|100|0|0.5|49|
+p:reggaeton:Kurz nach Mitternacht|-25.1|3|-29.9|0|0|7.13|50|
+p:reggaeton:Kurz vor Mitternacht|-27.0|2|-29.4|0|0|9.0|44|
+p:reggaeton:Leise Glocke|-30.4|3|-49.2|0|89|0.63|46|
+p:reggaeton:Liegt im Keller|-26.5|2|-32.0|0|99|0.25|40|
+p:reggaeton:Loch im Boden|-28.4|5|-22.5|0|0|1.25|9|
+p:reggaeton:Nachbar klingelt|-28.0|1|-55.4|0|95|1.44|48|
+p:reggaeton:Nebel im Hof|-32.4|2|-46.5|0|89|0.94|50|
+p:reggaeton:Nimmt die Treppe|-28.7|5|-29.2|0|90|1.5|50|
+p:reggaeton:Nur Snare und Mut|-30.8|18|-40.8|0|1|4.5|56|
+p:reggaeton:Nylon nach Feierabend|-30.0|5|-35.4|0|83|2.19|49|
+p:reggaeton:Oh aus der Ferne|-29.7|10|-58.0|2|86|0.25|29|9
+p:reggaeton:Oktave links, rechts|-29.3|2|-36.9|0|89|1.5|39|
+p:reggaeton:Orgel im Untergeschoss|-32.5|5|-44.6|0|37|2.0|50|
+p:reggaeton:Platte macht Pause|-32.8|1|-29.5|6|29|0.25|38|0,4,9
+p:reggaeton:Punkt im Hausflur|-25.5|1|-24.3|0|4|0.75|10|
+p:reggaeton:Rassel rollt|-31.6|18|-54.3|0|0|4.0|50|
+p:reggaeton:Ratsche mit Manieren|-37.2|2|-56.9|0|0|2.5|55|
+p:reggaeton:Refrain mit Kapuze|-29.4|322|-47.1|0|75|1.56|53|
+p:reggaeton:Rolle rückwärts|-24.3|2|-25.8|0|14|3.25|41|
+p:reggaeton:Ruf und Schulterzucken|-28.1|1|-44.6|0|92|1.31|50|
+p:reggaeton:Samtvorhang|-29.5|54|-44.4|0|87|0.88|47|
+p:reggaeton:Schlangenlinie|-28.8|22|-59.1|0|95|1.31|47|
+p:reggaeton:Schwerer Vorhang|-28.6|1|-32.2|0|94|0.75|42|
+p:reggaeton:Snare hat es eilig|-35.0|3|-53.6|0|0|0.25|80|
+p:reggaeton:Snare kommt zu spät|-27.1|2|-24.5|0|0|5.0|46|
+p:reggaeton:Tiefgarage mit Echo|-28.3|2|-24.6|0|0|5.25|46|
+p:reggaeton:Tiefgarage nachts|-29.1|2|-24.0|0|0|2.88|43|
+p:reggaeton:Timbales kippen|-25.3|3|-22.2|0|28|4.25|50|
+p:reggaeton:Timbales melden sich|-34.5|7|-50.3|0|27|2.5|61|
+p:reggaeton:Toms im Fahrstuhl|-24.9|2|-25.6|0|0|3.25|52|
+p:reggaeton:Tritt auf die Eins|-28.9|1|-34.7|0|94|0.75|41|
+p:reggaeton:Trompete auf dem Dach|-25.5|1286|-55.5|0|81|0.88|55|
+p:reggaeton:Tunnel wird heller|-33.1|969|-45.6|39|55|0.25|79|2,6,7
+p:reggaeton:Tür zu, Licht aus|-33.1|5|-45.2|0|96|1.0|13|
+p:reggaeton:Und tschüss, Hausflur|-28.1|17|-46.0|0|79|1.25|62|
+p:reggaeton:Vier Etagen tief|-29.7|2|-35.3|0|91|1.13|47|
+p:reggaeton:Vier Schläge Ernst|-24.0|1|-25.6|0|0|2.75|45|
+p:reggaeton:Zerhackter Neonfisch|-25.8|5|-57.7|0|76|2.06|47|
+p:reggaeton:Zupfer im Dreierpack|-29.5|23|-45.9|0|76|3.75|49|
+p:reggaeton:Zupfer im Hinterhof|-34.8|2|-63.0|2|93|0.25|18|0,4,7,9
+p:reggaeton:Zwei Finger genügen|-30.2|6|-43.7|0|84|2.75|49|
+p:reggaeton:Zwei Takte Treppe|-25.7|1|-24.5|0|0|5.13|45|
+p:rock:Achtel, was sonst|-29.3|5|-29.1|0|83|2.0|52|
+p:rock:Akkord rückwärts|-33.5|1093|-56.1|10|94|0.25|90|4,9,11
+p:rock:Akkord taucht ab|-33.6|2|-53.2|8|62|0.13|21|4,7,9,11
+p:rock:Alle grölen mit|-27.7|53|-58.9|0|40|1.0|50|
+p:rock:Alles auf Anschlag|-22.2|1|-23.2|0|24|3.75|53|
+p:rock:Alles auf einmal|-34.0|2|-32.4|16|70|0.25|16|0,4,9,11
+p:rock:Angeber am Bass|-28.6|4|-29.0|0|80|1.88|50|
+p:rock:Anlauf nehmen|-25.8|2|-26.5|0|27|4.0|58|
+p:rock:Aufstehen, bitte|-27.9|2|-41.2|0|62|3.38|48|
+p:rock:Bass drückt sich|-28.1|909|-29.5|0|79|1.0|62|
+p:rock:Bassdrum und Mut|-24.5|1|-22.2|0|0|1.75|42|
+p:rock:Becken abgewürgt|-32.9|1|-36.9|18|64|0.5|43|0,4,6,9,11
+p:rock:Beckenschweif|-36.4|2|-36.2|32|43|0.13|12|0,1,7
+p:rock:Besen im Proberaum|-29.2|1|-18.7|0|5|4.13|37|
+p:rock:Blech am Rand|-32.3|2|-74.9|0|60|1.5|55|
+p:rock:Brummbär|-28.6|2|-37.3|0|84|1.75|51|
+p:rock:Bühnenboden|-32.7|1|-29.3|94|28|0.25|19|1,3
+p:rock:Dicke Quinten|-28.3|2|-46.3|0|76|3.0|46|
+p:rock:Ein Bein im Graben|-23.4|2|-23.5|0|26|4.88|52|
+p:rock:Ein Ton, viel Meinung|-28.6|1|-35.7|0|94|0.75|41|
+p:rock:Einmal drum herum|-23.9|2|-23.4|0|16|4.25|46|
+p:rock:Einmal und Schluss|-28.0|1|-47.2|0|89|0.75|40|
+p:rock:Erst mal ausklingen|-28.5|6|-38.5|0|96|1.75|29|
+p:rock:Fahrt zum Baggersee|-23.6|2|-22.7|0|25|4.25|47|
+p:rock:Flinke Finger|-24.9|5|-46.8|0|55|3.69|51|
+p:rock:Garagentakt|-24.4|2|-22.9|0|22|3.0|40|
+p:rock:Geigen mit Lederjacke|-30.0|30|-53.7|0|68|5.5|52|
+p:rock:Geradeaus|-23.9|1|-22.8|0|24|3.38|49|
+p:rock:Gitarre mit Mund|-30.7|5|-55.4|19|80|0.25|41|1,4,9,11
+p:rock:Gitarrenregen|-30.3|3|-63.5|1|75|0.25|66|0,2,4,7,9
+p:rock:Glocke am Gurt|-23.4|2|-23.5|0|25|3.75|51|
+p:rock:Große Wellen|-30.1|5|-29.2|0|93|0.63|48|
+p:rock:Großer Refrain|-23.1|2|-22.4|0|19|4.44|52|
+p:rock:Halbe Kraft|-24.5|2|-22.4|0|13|2.13|49|
+p:rock:Hallo Keller?|-26.3|3|-48.0|0|40|1.25|48|
+p:rock:Hammerorgel|-28.6|5|-47.1|0|44|4.5|47|
+p:rock:Hand drauf|-31.4|1|-58.4|16|25|1.0|47|4,6,9
+p:rock:Handballen|-28.9|17|-35.8|0|85|4.0|54|
+p:rock:Herz auf elf|-25.6|6|-49.8|0|89|0.81|49|
+p:rock:Herz auf zwölf|-25.0|6|-47.7|0|90|0.94|47|
+p:rock:Hey aus der Kurve|-33.2|25|-61.1|77|0|0.25|28|
+p:rock:Holzkiste mit Gefühl|-33.4|13|-41.6|0|61|2.0|46|
+p:rock:Hände aus den Taschen|-31.5|452|-49.6|0|3|0.63|60|
+p:rock:Ich nicht|-26.0|910|-54.3|0|83|1.0|57|
+p:rock:Jaulhebel|-30.5|3|-41.3|0|8|0.25|38|
+p:rock:Kabel rein|-29.9|80|-34.3|6|98|0.25|47|9
+p:rock:Keller sagt nein|-26.5|4|-47.6|0|46|1.25|47|
+p:rock:Klavier hat Hunger|-29.5|6|-49.7|0|86|6.0|47|
+p:rock:Kraftakkord|-32.9|2|-56.6|10|97|0.13|20|4,9
+p:rock:Kuhglocke ohne Kuh|-35.2|2|-61.8|0|51|1.25|47|
+p:rock:Kurz mal hängen|-29.1|5|-56.0|0|81|3.75|37|
+p:rock:Lagerfeuer eskaliert|-28.9|4|-38.8|0|87|5.0|43|
+p:rock:Lagerfeuer im Mai|-28.4|4|-39.0|0|80|2.5|43|
+p:rock:Laut nach Hause|-25.9|4|-49.8|0|90|0.88|47|
+p:rock:Leise zurück|-31.2|4|-56.9|0|82|0.81|48|
+p:rock:Letzter Versuch|-24.7|2|-26.0|0|37|3.25|52|
+p:rock:Locker bleiben|-30.8|4|-31.7|0|93|1.0|36|
+p:rock:Mehr Pause als Bass|-30.8|5|-31.3|0|90|1.0|51|
+p:rock:Mit Geisternoten|-23.8|1|-22.4|0|25|4.25|48|
+p:rock:Oben, unten, oben|-29.0|4|-31.7|0|79|2.0|45|
+p:rock:Oh aus der Menge|-32.4|53|-61.1|13|45|0.25|45|4,8,9
+p:rock:Ohohoh im Regen|-28.4|62|-61.8|0|41|0.81|55|
+p:rock:Orgel im Nebel|-29.3|6|-50.0|0|42|1.13|60|
+p:rock:Pfeif drauf|-28.2|23|-59.1|0|78|1.38|51|
+p:rock:Punkt, Punkt, Komma|-28.3|5|-31.6|0|91|1.5|48|
+p:rock:Quinten im Galopp|-27.4|2|-44.6|0|54|5.5|50|
+p:rock:Rassel an, Kopf aus|-30.9|11|-54.8|0|24|3.0|43|
+p:rock:Rasselbande|-36.0|18|-81.2|0|0|3.13|50|
+p:rock:Rempeln erlaubt|-24.3|2|-26.1|0|23|4.88|55|
+p:rock:Riff mit Stiefeln|-25.4|2|-44.9|0|73|1.75|52|
+p:rock:Rolltreppe defekt|-22.4|2|-21.2|0|0|5.25|50|
+p:rock:Rums mit Pause|-26.0|2|-26.7|0|31|2.0|53|
+p:rock:Rückwärtsbecken|-35.5|1105|-66.3|36|43|0.25|90|0,3,5,7
+p:rock:Saitenrutscher|-30.8|7|-65.6|61|0|0.25|35|
+p:rock:Schellenkranz|-30.8|1|-55.9|0|38|2.25|54|
+p:rock:Schwerer Schrank|-23.1|2|-22.1|0|10|2.63|52|
+p:rock:Sechzehntel-Säge|-28.0|1|-36.9|0|82|4.0|50|
+p:rock:Staubige Straße|-27.1|13|-42.0|0|85|1.31|49|
+p:rock:Stecker raus|-24.1|2|-27.2|0|37|3.0|30|
+p:rock:Stöckchen holen|-37.9|1|-49.7|0|0|1.63|49|
+p:rock:Stöcke zählen ein|-31.7|1|-80.4|74|44|0.25|43|0,6
+p:rock:Synkopenbrett|-27.6|3|-45.3|0|59|3.0|39|
+p:rock:Säge im Takt|-25.3|1|-44.2|0|62|2.63|48|
+p:rock:Tastenfeger|-26.2|5|-47.5|0|43|1.88|49|
+p:rock:Tomgewitter|-30.4|1|-35.8|0|26|0.25|63|4
+p:rock:Treppe gefallen|-24.2|2|-25.2|0|12|4.25|53|
+p:rock:Treppenhaus|-28.4|5|-31.7|0|89|1.5|44|
+p:rock:Trommelwald|-22.9|2|-19.8|0|24|3.0|43|
+p:rock:Verstärker pfeift|-33.6|2|-57.3|2|96|0.13|68|4,9
+p:rock:Vollbremsung|-23.6|1|-25.5|0|10|3.0|22|
+p:rock:Volle Turnhalle|-33.3|151|-69.8|45|9|0.25|51|
+p:rock:Vorhang aus Strom|-27.4|11|-56.3|0|77|4.0|49|
+p:rock:Wackelkontakt|-32.7|2|-50.3|5|68|0.25|35|4,9
+p:rock:Wandert durchs Haus|-28.9|5|-29.1|0|83|1.13|49|
+p:rock:Wer war das?|-25.2|4|-50.6|0|83|1.06|47|
+p:rock:Wilder Keller|-24.3|1|-25.8|0|24|4.63|53|
+p:rock:Zappelbude|-22.9|1|-23.2|0|22|3.88|51|
+p:rock:Zupfen im Regen|-27.9|48|-34.6|0|89|2.0|38|
+p:rock:Zwei Hände, ein Tom|-23.2|1|-25.5|0|36|4.0|44|
+p:rock:Zwei Takte Eskalation|-25.7|2|-25.5|0|39|3.5|62|
+p:schlagzeuger:Afro 1: Langer Atem|-26.0|4|-20.8|0|10|3.38|48|
+p:schlagzeuger:Afro 2: Offene Tür|-25.9|2|-26.4|0|12|4.25|52|
+p:schlagzeuger:Afro 3: Kreisverkehr|-25.5|2|-21.3|0|23|5.38|42|
+p:schlagzeuger:Afro 4: Alle Hände|-24.8|3|-20.8|0|13|5.38|50|
+p:schlagzeuger:Antwort von hinten|-26.3|553|-66.9|0|93|0.88|53|
+p:schlagzeuger:Bass bleibt im Keller|-29.5|1|-32.3|0|94|0.75|42|
+p:schlagzeuger:Bass federt|-29.5|4|-29.0|0|85|1.5|49|
+p:schlagzeuger:Bass geht mit|-29.5|5|-31.7|0|91|1.5|51|
+p:schlagzeuger:Bass will auch rocken|-28.3|5|-31.7|0|83|2.0|49|
+p:schlagzeuger:Bass, nur das Nötige|-31.2|4|-31.7|0|96|0.75|41|
+p:schlagzeuger:Bassdrum aus dem Zug|-31.7|1|-25.8|1|0|0.5|36|
+p:schlagzeuger:Bassdrum, Festsaal|-35.2|1|-28.1|94|3|0.25|5|
+p:schlagzeuger:Bassdrum, trocken|-33.2|1|-30.4|96|0|1.0|42|
+p:schlagzeuger:Bläser, kurz gefasst|-29.9|12|-45.8|0|79|1.88|51|
+p:schlagzeuger:Bongos: Pausenlos|-32.0|2|-53.1|0|0|2.38|51|
+p:schlagzeuger:Congas: Ein Fell|-31.2|138|-46.1|0|58|1.88|52|
+p:schlagzeuger:Congas: Hin und her|-30.8|12|-40.9|0|59|2.38|52|
+p:schlagzeuger:Congas: Treppauf|-31.4|283|-43.4|0|61|1.88|53|
+p:schlagzeuger:Crash im Rückwärtsgang|-31.4|173|-67.5|48|33|0.5|60|3,9,11
+p:schlagzeuger:Crash, zum Merken|-36.8|1|-65.1|82|68|0.13|14|1,7,10
+p:schlagzeuger:Disco 1: Glatte Sohle|-28.5|1|-32.5|0|0|4.75|48|
+p:schlagzeuger:Disco 2: Kugel dreht|-27.3|2|-29.1|0|0|4.94|49|
+p:schlagzeuger:Drei Töne reichen|-26.7|7|-59.6|0|83|0.94|46|
+p:schlagzeuger:E-Piano nickt|-32.0|1|-36.9|0|96|2.25|38|
+p:schlagzeuger:Fill 10: Aufgerafft|-24.9|2|-25.3|0|20|3.75|59|
+p:schlagzeuger:Fill 11: Zusammen los|-24.7|1|-27.0|0|5|4.0|55|
+p:schlagzeuger:Fill 12: Umweg|-24.7|2|-29.4|0|7|4.25|58|
+p:schlagzeuger:Fill 13: Schulterblick|-24.7|1|-28.6|0|22|3.75|58|
+p:schlagzeuger:Fill 14: Hagelschauer|-25.3|1|-28.0|0|42|4.5|41|
+p:schlagzeuger:Fill 15: Zapfenstreich|-24.8|1|-21.6|0|17|4.0|47|
+p:schlagzeuger:Fill 16: Drei und drei|-24.9|2|-30.0|0|35|3.25|44|
+p:schlagzeuger:Fill 17: Kellertreppe|-24.2|1|-27.2|0|18|4.0|54|
+p:schlagzeuger:Fill 18: Zickzack|-24.3|17|-22.5|0|24|4.75|52|
+p:schlagzeuger:Fill 19: Dampfwalze|-23.7|3|-23.6|0|28|4.75|47|
+p:schlagzeuger:Fill 1: Räuspern|-25.1|818|-27.3|0|21|2.25|75|
+p:schlagzeuger:Fill 20: Purzelbaum|-24.2|1|-30.9|0|32|3.75|50|
+p:schlagzeuger:Fill 21: Schotterweg|-23.5|1|-27.2|0|19|5.5|40|
+p:schlagzeuger:Fill 22: Klare Ansage|-24.9|2|-30.9|0|45|4.0|41|
+p:schlagzeuger:Fill 23: Alle Mann|-24.0|16|-29.4|0|15|6.0|50|
+p:schlagzeuger:Fill 24: Abrissbirne|-24.4|2|-30.3|0|49|6.25|48|
+p:schlagzeuger:Fill 2: Kurzer Haken|-26.5|547|-34.1|0|23|3.25|44|
+p:schlagzeuger:Fill 3: Zwei Felle|-24.4|3|-27.2|0|9|2.5|40|
+p:schlagzeuger:Fill 4: Drei Stufen|-24.3|271|-29.2|0|10|2.25|55|
+p:schlagzeuger:Fill 5: Nachgereicht|-25.2|1|-28.3|0|26|2.5|47|
+p:schlagzeuger:Fill 6: Blech geht auf|-29.0|829|-21.7|0|3|5.0|78|
+p:schlagzeuger:Fill 7: Drei Murmeln|-24.5|137|-29.4|0|25|2.75|50|
+p:schlagzeuger:Fill 8: Quer durch|-24.5|4|-28.6|0|6|3.0|58|
+p:schlagzeuger:Fill 9: Marschgepäck|-25.9|3|-26.6|0|33|3.25|54|
+p:schlagzeuger:Frage in die Runde|-27.2|6|-58.6|0|95|0.88|50|
+p:schlagzeuger:Funk 1: Klinken putzen|-25.4|2|-20.8|0|4|3.0|41|
+p:schlagzeuger:Funk 2: Trockendock|-25.7|2|-20.8|0|4|2.63|42|
+p:schlagzeuger:Funk 3: Zwei Zimmer|-26.4|2|-26.8|0|18|3.13|59|
+p:schlagzeuger:Funk 4: Auf Kante|-26.1|2|-21.3|0|4|2.75|42|
+p:schlagzeuger:Funk 5: Kein Zufall|-25.6|2|-20.8|0|4|3.75|48|
+p:schlagzeuger:Funk 6: Gelenkig|-25.6|2|-20.8|0|5|3.75|48|
+p:schlagzeuger:Funk 7: Geisternoten|-26.6|1|-21.7|0|10|3.94|53|
+p:schlagzeuger:Funk 8: Kribbeln|-25.3|1|-21.3|0|17|6.13|47|
+p:schlagzeuger:Funk 9: Fahrstuhlfuß|-24.1|2|-20.9|0|7|5.63|46|
+p:schlagzeuger:Gitarre schiebt|-28.6|4|-58.4|0|81|3.75|42|
+p:schlagzeuger:Glocke: Frühschicht|-32.8|2|-66.5|0|54|2.5|47|
+p:schlagzeuger:Hi-Hat, Tür offen|-36.1|1|-74.1|12|82|0.25|18|2,4
+p:schlagzeuger:Hi-Hat, eng|-34.4|1|-64.6|0|3|1.0|45|
+p:schlagzeuger:Hi-Hat: Atmet aus|-34.7|1|-65.1|0|10|3.88|58|
+p:schlagzeuger:Hi-Hat: Halb offen|-35.0|2|-66.3|0|20|1.88|48|
+p:schlagzeuger:Hi-Hat: Macht auf|-32.0|1|-66.2|0|15|2.88|51|
+p:schlagzeuger:Hi-Hat: Tanzfläche|-32.9|2|-65.9|0|11|3.38|54|
+p:schlagzeuger:Hip-Hop 1: Halbe Kraft|-27.4|4|-23.9|0|0|2.25|52|
+p:schlagzeuger:Hip-Hop 2: Kapuze|-26.6|1|-24.3|0|0|3.13|49|
+p:schlagzeuger:Hip-Hop 3: Bordstein|-27.1|4|-26.0|0|0|4.75|48|
+p:schlagzeuger:Hip-Hop 4: Nachtbus|-27.1|2|-24.5|0|0|3.88|46|
+p:schlagzeuger:Hip-Hop 5: Dachboden|-26.1|2|-24.4|0|0|4.13|52|
+p:schlagzeuger:Hip-Hop 6: Hinterhof|-26.4|2|-24.5|0|0|5.63|54|
+p:schlagzeuger:Holz: Klopf an|-37.7|1|-63.0|0|0|1.88|40|
+p:schlagzeuger:Jazz 1: Krumme Beine|-29.7|1|-22.3|0|12|5.06|43|
+p:schlagzeuger:Jazz 2: Rollkragen|-28.2|1|-22.2|0|11|7.0|41|
+p:schlagzeuger:Klavier hält still|-32.4|4|-46.6|0|97|1.5|23|
+p:schlagzeuger:Latin 1: Halbe Drehung|-25.4|2|-20.8|0|10|4.25|51|
+p:schlagzeuger:Latin 2: Rand und Band|-29.0|2|-28.6|0|16|7.75|49|
+p:schlagzeuger:Latin 3: Küchenparty|-22.9|1|-21.0|0|27|7.38|44|
+p:schlagzeuger:Latin 4: Bergziege|-23.3|3|-21.7|0|13|5.5|45|
+p:schlagzeuger:Mitsingen erlaubt|-26.6|8|-57.3|0|89|0.75|49|
+p:schlagzeuger:Orgel im Rücken|-29.1|4|-42.7|0|87|1.13|50|
+p:schlagzeuger:Parade 1: Straßenecke|-25.8|3|-26.4|0|3|4.0|51|
+p:schlagzeuger:Parade 2: Um den Block|-22.8|3|-26.3|0|4|6.25|49|
+p:schlagzeuger:Pop 1: Flüstertüte|-28.5|2|-30.7|0|11|2.44|48|
+p:schlagzeuger:Pop 2: Handtuchhalter|-27.4|2|-31.1|0|4|2.25|49|
+p:schlagzeuger:Pop 3: Regenjacke|-25.2|2|-21.5|0|15|4.19|62|
+p:schlagzeuger:Pop 4: Radiowetter|-25.9|3|-26.5|0|8|4.0|48|
+p:schlagzeuger:Punk 1: Garagentor|-23.6|1|-20.9|0|21|2.25|49|
+p:schlagzeuger:Punk 2: Kurz und laut|-23.0|2|-23.0|0|30|4.5|52|
+p:schlagzeuger:Rand: Samba am Zaun|-37.2|136|-50.1|0|0|1.63|49|
+p:schlagzeuger:Rassel: Eilpost|-29.8|3|-53.0|0|2|3.25|50|
+p:schlagzeuger:Rassel: Nebensatz|-34.2|23|-55.1|0|4|1.88|56|
+p:schlagzeuger:Reggae 1: Hängematte|-27.6|3|-29.6|0|11|4.13|48|
+p:schlagzeuger:Reggae 2: Liegestuhl|-25.8|4|-25.5|0|13|5.25|46|
+p:schlagzeuger:Ride, ein Schlag|-36.9|1|-64.4|57|54|0.25|12|3,7,8
+p:schlagzeuger:Ride: Galopp|-32.4|1|-78.9|0|85|2.75|52|
+p:schlagzeuger:Ride: Große Schritte|-32.2|1|-72.1|0|81|2.0|50|
+p:schlagzeuger:Ride: Kuppe im Takt|-32.2|1|-76.2|0|81|2.88|56|
+p:schlagzeuger:Rock 10: Möbelpacker|-23.4|2|-23.4|0|9|4.5|48|
+p:schlagzeuger:Rock 1: Warmspielen|-25.1|2|-23.1|0|23|2.5|49|
+p:schlagzeuger:Rock 2: Zähe Ecke|-24.6|2|-22.9|0|21|3.38|44|
+p:schlagzeuger:Rock 3: Feierabend|-23.8|1|-22.2|0|22|3.38|53|
+p:schlagzeuger:Rock 4: Zappelfuß|-25.3|2|-26.2|0|20|5.13|47|
+p:schlagzeuger:Rock 5: Vier zu vier|-24.0|2|-22.7|0|15|2.88|52|
+p:schlagzeuger:Rock 6: Blech offen|-23.5|2|-21.8|0|22|2.63|51|
+p:schlagzeuger:Rock 7: Auf der Kuppe|-23.7|1|-23.2|0|28|3.25|51|
+p:schlagzeuger:Rock 8: Schiebung|-24.9|2|-22.5|0|21|4.13|49|
+p:schlagzeuger:Rock 9: Voller Einkauf|-23.0|2|-22.9|0|36|4.06|56|
+p:schlagzeuger:Snare aus Blech|-34.7|2|-44.8|43|3|0.5|38|
+p:schlagzeuger:Snare, hochgezogen|-35.3|1|-54.2|2|15|1.0|43|
+p:schlagzeuger:Snare, tiefer gelegt|-35.0|1|-45.7|89|27|0.5|38|3
+p:schlagzeuger:Snare, volle Kante|-35.9|2|-50.2|73|5|0.5|37|
+p:schlagzeuger:Snarewirbel|-35.2|4|-43.6|58|1|0.25|40|
+p:schlagzeuger:Soul 1: Warme Milch|-31.4|1|-22.3|0|1|2.75|40|
+p:schlagzeuger:Soul 2: Sonntagsschuh|-30.8|2|-22.3|0|0|3.25|54|
+p:schlagzeuger:Soul 3: Breites Kreuz|-27.1|2|-20.8|0|5|3.5|50|
+p:schlagzeuger:Soul 4: Tanztee|-25.5|2|-21.2|0|6|3.5|44|
+p:schlagzeuger:Soul 5: Feiner Sand|-28.9|1|-22.0|0|1|6.0|46|
+p:schlagzeuger:Soul 6: Fusseln|-27.4|2|-18.7|0|0|6.88|54|
+p:schlagzeuger:Stock quer|-35.9|3|-51.4|67|10|1.0|44|
+p:schlagzeuger:Stäbe: Fast zu spät|-34.0|271|-87.0|0|0|1.13|51|
+p:schlagzeuger:Tom für Erwachsene|-36.7|1|-30.8|0|17|0.25|8|
+p:schlagzeuger:Tom, erste Reihe|-35.4|1|-36.1|71|10|0.5|33|
+p:schlagzeuger:Tom, letzte Reihe|-32.7|1|-30.3|0|53|0.25|12|2
+p:schlagzeuger:Toms: Rollkoffer|-27.9|1|-28.5|0|0|2.88|48|
+p:schlagzeuger:Toms: Zwei Etagen|-29.2|1|-31.7|0|32|2.63|44|
+p:schlagzeuger:Vier Schläge vorweg|-34.1|3|-72.1|100|0|0.25|48|
+p:schlagzeuger:Wirbel bis zur Pointe|-36.9|172|-47.8|25|3|0.25|77|
+p:schlagzeuger:Zupfen nebenbei|-29.2|4|-34.8|0|79|2.0|43|
+p:shanty-rave:Akkordeon pumpt|-28.1|15|-67.0|0|87|6.0|53|
+p:shanty-rave:Akkordeon rückwärts|-35.7|574|-53.8|2|92|0.25|80|0,4,9
+p:shanty-rave:Alle Mann klatschen|-31.1|2|-50.4|0|3|2.13|49|
+p:shanty-rave:Alle Segel hoch|-29.3|1744|-49.3|46|73|0.06|77|10,11
+p:shanty-rave:Alle an die Reling|-24.9|1|-29.7|0|0|2.25|42|
+p:shanty-rave:Anker hält, Bass nicht|-29.4|1|-36.0|0|78|1.5|52|
+p:shanty-rave:Ankerkette|-33.1|2|-31.3|23|13|0.25|57|
+p:shanty-rave:Banjo im Laufrad|-28.4|2|-56.1|0|53|4.0|48|
+p:shanty-rave:Bass geht unter|-33.2|1|-34.2|11|30|0.25|22|2,4,9
+p:shanty-rave:Blitzlicht|-30.2|13|-49.3|0|74|3.75|39|
+p:shanty-rave:Bugwelle aus Strom|-28.4|5|-53.8|0|78|2.0|42|
+p:shanty-rave:Dampfpfeife|-30.3|18|-62.1|0|87|0.13|34|0,4,7
+p:shanty-rave:Dauerton mit Karo|-28.9|6|-43.7|0|98|0.5|56|
+p:shanty-rave:Decksplanken|-23.2|3|-19.1|0|5|3.0|44|
+p:shanty-rave:Deichbruch|-24.3|2|-29.1|0|0|6.81|51|
+p:shanty-rave:Der Hund|-27.2|886|-54.6|0|93|0.88|56|
+p:shanty-rave:Dieselmotor|-25.8|1|-29.1|0|0|5.63|47|
+p:shanty-rave:Doppelt geglast|-32.9|1|-59.6|6|95|0.25|24|0
+p:shanty-rave:Drei Wellen, ein Tal|-27.9|1|-37.0|0|91|1.5|45|
+p:shanty-rave:Dudelsack will auch|-25.5|16|-69.5|0|75|1.69|51|
+p:shanty-rave:Ebbe im Club|-27.1|2|-28.4|0|0|2.0|44|
+p:shanty-rave:Eimer auf Reisen|-31.6|12|-41.0|0|54|2.0|51|
+p:shanty-rave:Fiedel hat Oberwasser|-27.0|22|-57.4|0|45|2.63|58|
+p:shanty-rave:Funkspruch|-32.5|1|-58.7|35|10|0.25|48|
+p:shanty-rave:Fässer rollen|-23.8|2|-20.8|0|19|4.25|47|
+p:shanty-rave:Gitarre an der Pier|-28.8|4|-39.5|0|74|6.25|51|
+p:shanty-rave:Grund in Sicht|-27.4|2|-32.0|0|96|0.5|40|
+p:shanty-rave:Gummistiefel|-25.1|3|-20.8|0|0|2.75|45|
+p:shanty-rave:Hafenbecken-Breakbeat|-24.6|1|-23.7|0|0|4.75|47|
+p:shanty-rave:Halbe Kraft, viel Bug|-23.4|2|-22.4|0|11|2.75|53|
+p:shanty-rave:Heulboje|-29.7|75|-43.6|25|37|0.13|41|7,10,11
+p:shanty-rave:Hey mit Schluckauf|-31.1|2|-63.7|0|2|0.25|52|
+p:shanty-rave:Hey-Ho der Mannschaft|-32.1|29|-62.2|4|9|0.25|37|
+p:shanty-rave:Hoch die Brause|-26.8|8|-61.9|0|60|1.31|45|
+p:shanty-rave:Holzbein|-38.0|1|-61.9|0|0|1.75|51|
+p:shanty-rave:Hoo-ruck!|-33.5|30|-31.6|68|9|0.25|51|
+p:shanty-rave:Horizont|-29.4|6|-55.4|0|88|0.75|48|
+p:shanty-rave:Kaffee an Land|-27.2|2|-22.1|0|0|2.5|36|
+p:shanty-rave:Kanonenschlag|-32.6|1|-27.5|42|1|0.13|18|
+p:shanty-rave:Kettenrasseln|-29.5|2|-54.6|0|5|3.0|55|
+p:shanty-rave:Kiste über Bord|-22.7|2|-20.7|0|0|4.25|50|
+p:shanty-rave:Klavier im Schwimmring|-29.1|4|-48.7|0|88|5.0|41|
+p:shanty-rave:Kontrabass seekrank|-31.9|16|-37.8|0|91|1.13|50|
+p:shanty-rave:Kurze Flaute|-32.4|3|-21.1|0|0|1.5|19|
+p:shanty-rave:Kutter liegt fest|-27.8|9|-55.8|0|93|1.0|41|
+p:shanty-rave:Käpt'n ruft|-26.7|17|-67.7|0|88|1.31|52|
+p:shanty-rave:Leinen fest|-23.2|1|-22.9|0|12|2.25|28|
+p:shanty-rave:Leuchtturm dreht durch|-27.3|13|-46.6|0|65|1.94|49|
+p:shanty-rave:Löffel aus der Kombüse|-37.7|1|-71.4|0|0|3.25|45|
+p:shanty-rave:Mann über Bord|-35.9|2|-50.4|0|0|0.25|21|
+p:shanty-rave:Mannschaft mault|-28.5|63|-58.7|0|43|1.31|53|
+p:shanty-rave:Marsch auf der Mole|-29.5|4|-29.5|0|84|1.25|52|
+p:shanty-rave:Mast bricht ab|-25.7|2|-27.5|0|19|2.75|53|
+p:shanty-rave:Maultrommelmotor|-37.7|5|-73.4|0|0|2.5|64|
+p:shanty-rave:Motor springt an|-32.0|2|-34.7|0|0|0.25|70|
+p:shanty-rave:Motor stottert|-25.1|2|-29.4|0|0|2.75|44|
+p:shanty-rave:Möwe hat Meinung|-35.0|9|-54.8|0|13|1.5|45|
+p:shanty-rave:Möwe klaut Pommes|-28.3|19|-60.1|0|63|1.44|54|
+p:shanty-rave:Nebelhorn|-27.6|20|-39.7|0|76|0.56|49|
+p:shanty-rave:Neonfisch|-27.4|4|-62.8|0|73|2.5|51|
+p:shanty-rave:Niedrigwasser|-28.3|2|-18.7|0|0|4.25|29|
+p:shanty-rave:Nordwind im Haar|-27.4|61|-59.8|0|43|0.88|51|
+p:shanty-rave:Offbeat an Bord|-29.5|217|-37.1|0|86|1.0|52|
+p:shanty-rave:Oktavhopser|-28.6|1|-38.1|0|84|2.75|50|
+p:shanty-rave:Orgel aus der Koje|-29.4|45|-50.1|0|96|1.5|49|
+p:shanty-rave:Orkan mit Ansage|-23.8|2|-30.3|0|0|7.88|57|
+p:shanty-rave:Pfiff mit Kapuze|-28.5|7|-61.1|0|89|1.25|52|
+p:shanty-rave:Polka mit Blaulicht|-23.2|3|-21.3|0|12|4.25|48|
+p:shanty-rave:Quetsche auf Strom|-28.5|225|-64.5|0|80|3.75|53|
+p:shanty-rave:Quetschstich|-33.4|5|-52.5|1|72|0.5|39|0,4,7
+p:shanty-rave:Rave-Orgelstich|-29.9|2|-43.5|0|73|0.25|38|4,9
+p:shanty-rave:Reel im Fischladen|-29.2|16|-52.5|0|63|3.31|59|
+p:shanty-rave:Rollender Diesel|-27.8|6|-36.3|0|81|4.0|52|
+p:shanty-rave:Schiffsglocke|-34.5|1|-69.8|0|29|0.88|47|
+p:shanty-rave:Schiffsschraube|-29.0|106|-35.6|0|78|3.0|55|
+p:shanty-rave:Schunkelmaschine|-25.0|2|-21.7|0|5|4.0|54|
+p:shanty-rave:Schunkeln für Profis|-28.2|15|-66.5|0|94|3.0|49|
+p:shanty-rave:Schwerer Seegang|-28.5|1|-35.5|0|84|1.5|45|
+p:shanty-rave:Seemannsgang|-28.0|5|-31.7|0|84|2.0|48|
+p:shanty-rave:Segel knallt|-36.0|1|-32.8|68|1|0.25|7|
+p:shanty-rave:Sonnenaufgang an Deck|-26.9|5|-67.5|0|66|0.5|49|
+p:shanty-rave:Stampft übers Deck|-21.1|1|-18.3|0|0|3.13|49|
+p:shanty-rave:Strobo im Motorraum|-25.4|5|-66.7|0|74|3.0|50|
+p:shanty-rave:Taucherglocke|-33.4|2|-43.9|0|92|0.13|23|0,9
+p:shanty-rave:Taue am Mast|-31.7|2|-60.0|0|14|1.5|56|
+p:shanty-rave:Tiefgang|-27.2|2|-32.0|0|95|0.5|39|
+p:shanty-rave:Trance bis Helgoland|-23.7|2|-25.1|0|0|7.5|48|
+p:shanty-rave:Trance im Hafen|-29.7|13|-48.8|0|76|7.5|47|
+p:shanty-rave:Triangel in Seenot|-37.2|1|-58.0|0|38|2.25|15|
+p:shanty-rave:Tuba tanzt mit|-31.7|27|-41.2|0|51|1.25|46|
+p:shanty-rave:Typhon im Takt|-30.9|1|-40.9|2|70|0.25|46|0,4,9
+p:shanty-rave:Volle Fahrt voraus|-24.2|2|-28.4|0|0|4.88|50|
+p:shanty-rave:Welle kommt|-25.8|2|-30.1|0|0|3.5|60|
+p:shanty-rave:Welle rückwärts|-37.4|1011|-51.2|29|27|0.25|89|0,8,11
+p:shanty-rave:Wellenbrecher|-33.6|273|-36.6|0|0|0.25|43|
+p:shanty-rave:Wer steuert hier?|-27.1|7|-67.3|0|87|1.5|47|
+p:shanty-rave:Windstärke neun|-23.9|2|-22.7|0|36|4.13|48|
+p:shanty-rave:Zupfnetz|-29.1|9|-50.4|0|31|4.0|45|
+p:shanty-rave:Zwei Takte Anlauf|-25.6|2|-31.0|0|1|4.75|55|
+p:soul:Akkord auf Samt|-33.6|6|-41.8|0|97|0.25|24|0,2,4,7,9
+p:soul:Alles gesagt|-29.7|2|-35.4|0|93|2.0|39|
+p:soul:Barhocker dreht sich|-32.1|2|-22.2|0|0|4.25|43|
+p:soul:Bauchgefühl|-28.7|2|-31.6|0|97|0.63|34|
+p:soul:Besen fegt durch|-29.9|2|-18.7|0|2|4.0|29|
+p:soul:Bongo unter der Decke|-35.2|2|-53.1|0|1|2.63|50|
+p:soul:Chor auf dem Dachboden|-29.2|130|-59.8|0|49|0.75|47|
+p:soul:Chor holt Schwung|-33.7|737|-72.2|0|45|0.25|78|4,7,9
+p:soul:Chor macht Aah|-30.5|64|-72.4|1|45|0.25|40|4,7,9
+p:soul:Chor macht Ooh|-31.5|84|-58.5|1|54|0.25|39|0,4,7
+p:soul:Chor singt den Kern|-27.5|62|-59.7|0|48|0.5|51|
+p:soul:Congas mit Manieren|-31.8|2|-42.5|0|63|1.75|47|
+p:soul:Das ganze Viertel|-23.6|1|-22.5|0|24|8.56|53|
+p:soul:Dreieck sagt Ping|-34.7|2|-57.3|0|51|1.13|49|
+p:soul:E-Piano streut Perlen|-32.4|3|-53.3|0|78|0.25|31|0,2,4,7
+p:soul:Einmal ausatmen|-29.0|3|-21.4|0|6|2.5|29|
+p:soul:Einmal geschnipst|-32.1|2|-83.4|11|2|1.0|45|
+p:soul:Fahrstuhl nach oben|-30.5|1|-37.1|0|85|3.0|41|
+p:soul:Fensterplatz Antwort|-26.3|818|-56.3|0|96|0.88|60|
+p:soul:Fensterplatz Frage|-26.0|816|-59.7|0|95|0.88|56|
+p:soul:Fensterplatz Refrain|-26.7|4|-57.8|0|96|1.06|50|
+p:soul:Flöte am Balkon|-27.9|441|-66.2|0|83|1.13|53|
+p:soul:Geige bleibt höflich|-27.0|23|-52.1|0|56|0.63|50|
+p:soul:Geigen holen aus|-31.9|397|-48.5|26|74|0.25|74|4,7,9
+p:soul:Geigen in Watte|-29.4|63|-54.0|0|81|1.13|58|
+p:soul:Gitarre flüstert mit|-32.1|3|-34.8|0|85|1.75|35|
+p:soul:Gitarre macht Kringel|-26.8|2|-54.5|0|82|1.5|54|
+p:soul:Glasperlen Antwort|-29.9|3|-50.8|0|85|1.0|41|
+p:soul:Glasperlen Frage|-30.1|4|-50.5|0|89|1.0|40|
+p:soul:Großer Bogen|-25.5|3|-20.8|0|11|4.0|59|
+p:soul:Gummistiefel aus Samt|-29.3|1|-35.9|0|92|1.5|49|
+p:soul:Halb eins, Regen|-25.9|2|-22.1|0|0|4.0|47|
+p:soul:Handynummer vergessen|-28.9|2|-45.0|0|93|1.25|49|
+p:soul:Harfe geht spazieren|-32.1|2|-63.9|3|85|0.25|29|0,2,9
+p:soul:Harfe zählt Schäfchen|-31.0|5|-45.0|0|90|2.25|23|
+p:soul:Hi-Hat flattert|-27.5|2|-23.1|0|1|4.25|39|
+p:soul:Himmel über der Garage|-29.8|6|-53.6|0|86|0.75|48|
+p:soul:Honigbrot Fläche|-30.9|2|-30.4|0|94|1.5|44|
+p:soul:Honigbrot Refrain|-31.3|1|-31.8|0|90|2.88|48|
+p:soul:Honigbrot Rhythmus|-30.9|2|-31.1|0|89|2.75|46|
+p:soul:Hörner unter Decken|-27.5|1628|-56.8|0|71|1.13|63|
+p:soul:Hörner, aber höflich|-32.9|28|-55.2|1|90|0.5|40|0,4,7
+p:soul:Kabasa auf Zehen|-34.1|407|-51.8|0|0|1.5|54|
+p:soul:Kerze aus|-30.2|2|-18.9|0|23|0.75|3|
+p:soul:Klanghölzer flüstern|-36.2|2|-83.6|0|0|1.25|37|
+p:soul:Klarinette seufzt|-28.0|25|-58.5|0|97|0.88|50|
+p:soul:Klatschen für Müde|-32.7|2431|-57.4|0|2|0.5|60|
+p:soul:Klatscher im Flur|-32.9|2|-76.5|45|10|1.0|42|
+p:soul:Kleiner Spaziergang|-29.4|5|-28.7|0|87|1.0|48|
+p:soul:Knie im Takt|-30.2|5|-29.5|0|87|1.63|53|
+p:soul:Kniestrümpfe|-29.7|2|-18.3|0|10|4.88|39|
+p:soul:Knöchel auf Holz|-37.4|812|-62.7|0|0|0.88|55|
+p:soul:Kurz Luft holen|-24.6|2|-21.5|0|2|1.0|23|
+p:soul:Kurz angeschlagen|-26.5|814|-50.5|0|77|2.38|55|
+p:soul:Kurzes Yeah|-31.2|10|-68.5|0|16|0.5|42|
+p:soul:Letztes Wort: Snare|-26.0|3|-21.2|0|3|2.75|53|
+p:soul:Limousine aus Pappe|-26.0|4|-20.8|0|5|4.13|47|
+p:soul:Lässt sich bitten|-30.3|814|-29.2|0|90|0.88|52|
+p:soul:Nonen zum Frühstück|-30.0|3|-41.9|0|84|2.63|45|
+p:soul:Ooh mit Schlenker|-32.0|42|-59.6|0|48|0.25|43|0,2,7,9
+p:soul:Perlenkette|-30.2|2|-32.6|0|95|1.75|45|
+p:soul:Samtpfote Refrain|-26.2|3|-20.8|0|6|6.44|51|
+p:soul:Samtpfote leise|-32.4|1|-18.7|0|0|3.0|12|
+p:soul:Samtpfote voll|-26.9|3|-20.8|0|4|5.06|53|
+p:soul:Samtpfote|-27.0|2|-18.5|0|0|3.88|44|
+p:soul:Schlendern|-30.1|5|-25.9|0|79|1.25|50|
+p:soul:Schnipsen im Takt|-32.2|816|-77.8|0|2|0.25|58|
+p:soul:Schuhe aus, tanzen|-29.9|1|-29.2|0|0|4.63|46|
+p:soul:Schulterzucken|-25.8|3|-20.8|0|3|3.63|46|
+p:soul:Shaker im Halbschlaf|-39.0|14|-64.4|0|46|3.0|41|
+p:soul:Sofa mit Subwoofer|-28.2|1|-32.8|0|95|0.75|39|
+p:soul:Sonntagsorgel|-28.6|4|-38.2|0|81|1.88|48|
+p:soul:Späte Antwort|-29.4|4|-29.6|0|85|1.13|55|
+p:soul:Summen im Bademantel|-27.1|7|-62.4|0|70|0.81|50|
+p:soul:Tamburin am Sonntag|-32.7|406|-55.1|0|10|1.75|54|
+p:soul:Tiefer Seufzer|-32.0|3|-32.9|62|51|0.25|22|0,1,3,10
+p:soul:Ton für die Ewigkeit|-27.5|2|-32.0|0|99|0.25|37|
+p:soul:Treppe auf Socken|-25.9|3|-21.5|0|22|2.75|51|
+p:soul:Trompete denkt nach|-26.9|10|-56.8|0|90|0.94|47|
+p:soul:Uh-uh aus der Reihe|-33.1|417|-56.8|0|89|0.25|52|0,4,7,9
+p:soul:Vier Leute schnipsen|-32.5|11|-78.1|36|2|1.0|45|
+p:soul:Windspiel im Flur|-30.1|2|-86.9|0|86|0.25|35|0,2,7,9
+p:soul:Wärmflasche Refrain|-29.0|5|-28.8|0|85|1.81|50|
+p:soul:Wärmflasche ruhig|-32.0|5|-31.7|0|97|0.75|39|
+p:soul:Wärmflasche|-30.3|5|-29.6|0|91|1.25|50|
+p:soul:Zahnpastalächeln|-28.2|14|-44.2|0|67|1.13|49|
+p:soul:Zimtschnecke leise|-28.3|2|-22.1|0|0|2.5|32|
+p:soul:Zimtschnecke voll|-27.6|1|-24.4|0|0|5.25|51|
+p:soul:Zimtschnecke|-26.6|1|-23.2|0|0|3.88|45|
+p:soul:Zugabe im Schlafanzug|-27.3|8|-60.1|0|94|1.56|52|
+p:swing:Alles anhalten|-27.8|3|-19.9|0|9|1.25|16|
+p:swing:Ausgedehnter Bummel|-25.6|6|-23.5|0|70|2.0|49|
+p:swing:Banjo rollt ab|-29.0|2|-55.6|0|54|4.0|45|
+p:swing:Bartresen|-29.2|1|-36.0|0|75|2.19|50|
+p:swing:Bass bleibt stehen|-30.0|4|-29.2|0|90|0.63|60|
+p:swing:Bass geht spazieren|-25.3|6|-24.4|0|71|2.0|50|
+p:swing:Bass nimmt zwei Stufen|-25.6|6|-24.9|0|71|2.38|50|
+p:swing:Bass packt ein|-26.7|3|-26.1|0|76|1.25|35|
+p:swing:Bass schlendert|-29.8|5|-26.0|0|76|0.88|55|
+p:swing:Becken erschrickt|-31.7|1|-35.3|30|46|1.0|44|0,5,7,9,10
+p:swing:Besen raus|-26.3|2|-19.9|0|1|4.25|41|
+p:swing:Besen wischt durch|-32.3|118|-79.9|34|5|0.25|60|
+p:swing:Blech grüßt knapp|-28.6|8|-59.1|0|44|2.81|52|
+p:swing:Bongos mit Fliege|-33.0|2|-54.9|0|3|3.19|56|
+p:swing:Dabadu-dap|-34.5|1|-56.3|1|80|0.25|41|4,9
+p:swing:Drei Töne reichen|-27.0|8|-57.3|0|71|1.25|40|
+p:swing:Dämpfer auf Antwort|-27.0|12|-58.6|0|72|1.88|49|
+p:swing:Dämpfer auf Frage|-26.8|11|-56.7|0|69|1.88|47|
+p:swing:Fahrstuhl mit Musik|-29.9|3|-33.8|0|78|1.5|42|
+p:swing:Federboa|-28.8|1|-19.6|0|5|3.88|41|
+p:swing:Fingerübung|-27.7|5|-58.0|0|72|3.25|49|
+p:swing:Geige tanzt allein|-26.7|36|-53.7|0|55|2.5|56|
+p:swing:Geigen im Halbdunkel|-29.6|67|-51.1|0|83|1.25|55|
+p:swing:Geigen tupfen|-29.3|18|-50.1|0|36|3.25|51|
+p:swing:Glocke am Revers|-36.7|2|-66.1|0|57|1.5|36|
+p:swing:Gummisohle|-29.8|236|-36.9|0|87|1.25|52|
+p:swing:Hosenträger|-25.9|2|-23.8|0|0|4.63|51|
+p:swing:Hundert Finger|-29.7|3|-49.4|0|72|4.0|48|
+p:swing:Hut fällt vom Haken|-26.8|11|-52.2|0|49|1.5|18|
+p:swing:Kapelle holt Luft|-32.2|333|-49.9|43|72|0.25|73|0,3,4,8,9,10
+p:swing:Kapelle rutscht aus|-30.8|7|-52.1|2|52|0.25|30|0,4,9
+p:swing:Kapelle, doppelt|-32.0|6|-54.3|1|84|0.5|49|0,4,7,9
+p:swing:Kapelle, kurz|-33.0|6|-52.8|4|74|0.5|40|0,4,7,9
+p:swing:Kastagnette in Eile|-39.1|237|-71.4|0|0|2.0|59|
+p:swing:Kick macht Pause|-25.5|2|-50.8|0|0|3.25|86|
+p:swing:Klarinette Refrain|-27.0|23|-67.7|0|93|1.69|55|
+p:swing:Klarinette fragt|-27.9|255|-67.6|0|89|1.75|50|
+p:swing:Klarinette hebt ab|-31.8|43|-52.4|0|24|0.25|72|4,11
+p:swing:Klarinette weiß es|-27.9|255|-62.0|0|86|2.25|51|
+p:swing:Klarinetten zu dritt|-30.2|34|-49.0|0|94|2.63|48|
+p:swing:Klatscht auf zwei|-31.7|476|-54.5|0|0|0.75|62|
+p:swing:Klavier fällt Treppe|-30.5|4|-34.1|17|58|0.13|43|0,4,5,7,10,11
+p:swing:Klavier hat Verspätung|-27.0|6|-50.9|0|75|2.63|49|
+p:swing:Klavier im Zylinder|-29.2|5|-53.0|0|80|4.0|53|
+p:swing:Klavier nickt kurz|-29.8|6|-46.3|0|86|2.44|55|
+p:swing:Kratzer im Schellack|-29.6|4|-50.0|0|0|0.5|49|
+p:swing:Lackschuh leise|-28.5|2|-29.5|0|0|3.0|42|
+p:swing:Lackschuh voll|-25.0|4|-29.4|0|0|7.56|52|
+p:swing:Lackschuh|-25.9|2|-29.1|0|0|4.75|48|
+p:swing:Licht im Ballsaal|-29.2|5|-41.0|0|88|2.19|57|
+p:swing:Limo geht auf|-36.4|2|-52.1|0|0|0.25|16|
+p:swing:Löffel am Sektglas|-39.2|1|-60.3|0|20|1.38|59|
+p:swing:Marsch, marsch|-25.0|2|-21.9|0|5|4.38|63|
+p:swing:Nachschlag Refrain|-28.3|6|-41.3|0|66|8.75|52|
+p:swing:Nachschlag leise|-32.9|249|-56.4|0|76|3.0|55|
+p:swing:Nachschlag|-29.3|20|-45.7|0|76|5.75|53|
+p:swing:Nachts vorm Café|-26.8|8|-64.7|0|92|1.19|49|
+p:swing:Nur die Besen|-30.5|23|-45.4|0|7|4.88|50|
+p:swing:Onkel am Waschbrett|-35.5|1|-58.7|0|0|3.25|44|
+p:swing:Orgel im Ballsaal|-28.4|5|-37.0|0|76|1.19|54|
+p:swing:Platte hat keine Lust|-32.9|3|-42.9|38|6|0.25|40|
+p:swing:Platte läuft an|-34.4|63|-46.4|100|3|0.25|74|
+p:swing:Quetsche am Eingang|-30.1|248|-61.8|0|63|3.0|65|
+p:swing:Sax bestellt Limo|-27.0|6|-57.3|0|89|1.5|50|
+p:swing:Schuhe machen Lärm|-32.9|2|-20.6|0|0|4.0|12|
+p:swing:Schuhputzer|-30.1|12|-54.5|0|0|4.0|46|
+p:swing:Stepptanz|-37.7|1|-62.9|0|0|3.06|55|
+p:swing:Straßenparade|-23.7|3|-23.3|0|4|4.38|56|
+p:swing:Tablett voller Gläser|-26.4|2|-63.1|0|77|1.88|51|
+p:swing:Taktlose Schritte|-26.3|1|-19.6|0|6|2.75|46|
+p:swing:Tamburin im Frack|-29.9|236|-55.9|0|5|2.0|53|
+p:swing:Tante am Schlagzeug|-24.4|2|-23.8|0|8|3.63|51|
+p:swing:Tanztee Refrain|-23.8|2|-20.0|0|3|7.44|52|
+p:swing:Tanztee leise|-26.9|1|-20.0|0|0|2.5|40|
+p:swing:Tanztee voll|-25.5|1|-19.9|0|3|7.75|46|
+p:swing:Tanztee|-26.2|1|-19.6|0|0|4.94|50|
+p:swing:Trommel im Frack|-22.9|2|-19.4|0|11|4.81|47|
+p:swing:Trommler stolpert|-29.1|1|-19.9|0|32|2.75|39|
+p:swing:Trompete am Balkon|-26.3|246|-59.4|0|79|1.31|49|
+p:swing:Trompete lacht aus|-30.8|5|-69.8|1|46|0.25|39|0,2,4,9
+p:swing:Trompete sagt Nöh|-31.3|15|-70.0|6|44|0.25|37|4,9
+p:swing:Tuba trägt Anzug|-32.0|26|-41.9|0|51|1.25|40|
+p:swing:Tusch mit Hut|-24.7|11|-56.3|0|70|1.25|32|
+p:swing:Tusch rückwärts|-31.0|762|-56.0|1|95|0.25|77|0,4,9
+p:swing:Unterm Tanzboden|-28.2|1|-32.7|0|95|0.75|39|
+p:swing:Verbeugung|-24.7|1|-19.9|0|1|1.25|12|
+p:swing:Vorbei am Hausmeister|-29.5|17|-63.7|0|83|1.38|57|
+p:swing:Zu spät zum Ball|-24.9|2|-22.6|0|10|5.31|52|
+p:swing:Zwei Beine, ein Bass|-29.3|5|-31.6|0|91|1.25|47|
+p:synthwave:Aah im Tunnel|-30.7|61|-75.6|3|45|0.25|41|4,7,9
+p:synthwave:Abspann|-28.0|14|-45.4|0|76|1.5|55|
+p:synthwave:Akkord rückwärts|-33.0|1690|-51.6|1|80|0.25|90|0,4,9
+p:synthwave:Ampel springt um|-26.7|2|-29.5|0|0|5.38|50|
+p:synthwave:Auffahrt|-24.7|2|-25.4|0|1|2.75|56|
+p:synthwave:Ausfahrt|-34.4|2|-50.0|100|1|0.25|23|
+p:synthwave:Beifahrer|-29.3|5|-29.3|0|89|1.5|50|
+p:synthwave:Blinkersignal|-34.8|1|-85.0|0|0|2.13|43|
+p:synthwave:Chor am Strand|-29.8|6|-55.1|0|83|1.5|44|
+p:synthwave:Donner überm Meer|-33.0|63|-30.4|0|0|0.13|32|
+p:synthwave:Doppelklatscher|-29.9|1801|-52.4|0|0|0.75|72|
+p:synthwave:Ferne Trommeln|-31.1|2|-36.4|0|0|1.25|53|
+p:synthwave:Fernlicht Antwort|-26.2|4|-65.6|0|77|1.25|45|
+p:synthwave:Fernlicht Frage|-26.4|4|-63.3|0|75|1.5|52|
+p:synthwave:Fernlicht Refrain|-26.3|17|-44.5|0|68|1.0|50|
+p:synthwave:Funkelbecken|-36.2|1|-59.7|0|64|1.75|52|
+p:synthwave:Garage Bass|-28.0|1|-33.0|0|95|1.0|60|
+p:synthwave:Gegen die Wand|-24.5|2|-26.7|0|17|3.5|41|
+p:synthwave:Gitarre am Horizont|-26.5|604|-58.0|0|84|1.0|49|
+p:synthwave:Gitarrenheuler|-31.2|3|-51.3|3|63|0.25|26|2,4
+p:synthwave:Glasfassade|-30.6|1|-35.5|0|93|2.25|39|
+p:synthwave:Glasschweif|-31.5|2|-67.9|1|91|0.25|29|0,4,9
+p:synthwave:Große Tomtreppe|-24.4|1|-27.0|0|0|4.25|51|
+p:synthwave:Hallenschlag|-31.3|2|-35.1|7|0|0.5|47|
+p:synthwave:Horizont Ende|-28.8|8|-45.7|0|88|2.0|52|
+p:synthwave:Horizont Fläche|-29.3|12|-47.3|0|88|1.38|46|
+p:synthwave:Horizont Refrain|-29.7|14|-47.6|0|79|3.13|49|
+p:synthwave:Horizont Rhythmus|-30.0|12|-46.9|0|83|3.75|47|
+p:synthwave:Kassettendeck|-29.3|1|-33.1|0|83|2.5|49|
+p:synthwave:Kassettenklappern|-36.4|1|-45.6|0|0|2.13|41|
+p:synthwave:Klavier im Autoradio|-31.1|3|-46.3|0|89|2.13|46|
+p:synthwave:Kuhglockengeist|-37.4|2|-66.8|0|52|1.25|33|
+p:synthwave:Kurve in Zeitlupe|-28.9|4|-35.5|0|91|0.63|46|
+p:synthwave:Küstenstr. Refrain|-24.1|2|-23.1|0|30|5.81|50|
+p:synthwave:Küstenstraße leise|-25.3|1|-23.7|0|0|2.5|31|
+p:synthwave:Küstenstraße voll|-24.7|1|-25.4|0|12|7.5|51|
+p:synthwave:Küstenstraße|-25.7|1|-25.4|0|15|3.38|47|
+p:synthwave:Langer Laser|-32.4|2|-59.5|0|0|0.25|18|
+p:synthwave:Leitplanke|-28.1|16|-37.3|0|85|6.0|46|
+p:synthwave:Letzte Ausfahrt|-26.5|3|-63.7|0|78|0.75|48|
+p:synthwave:Leuchtschrift Antwort|-27.4|9|-45.4|0|73|1.25|46|
+p:synthwave:Leuchtschrift Frage|-27.2|17|-42.9|0|73|1.25|46|
+p:synthwave:Leuchtschrift Refrain|-27.0|5|-69.3|0|62|1.0|49|
+p:synthwave:Lichterkette|-28.8|1|-47.6|0|78|4.0|46|
+p:synthwave:Mitternachtsrunde|-29.2|1|-37.4|0|91|1.5|44|
+p:synthwave:Motor Refrain|-28.6|1|-34.8|0|84|4.0|52|
+p:synthwave:Motor aus|-25.3|2|-19.6|0|5|1.25|6|
+p:synthwave:Motor ruhig|-29.0|1|-32.6|0|96|0.75|33|
+p:synthwave:Motor springt an|-31.0|9|-33.4|71|10|0.13|62|
+p:synthwave:Motor treibend|-29.0|1|-36.8|0|91|2.0|46|
+p:synthwave:Münztelefon Antwort|-28.5|1|-68.2|0|91|1.25|63|
+p:synthwave:Münztelefon Frage|-30.3|1|-67.7|0|82|1.5|48|
+p:synthwave:Nachthimmel|-26.3|617|-64.6|0|95|0.81|54|
+p:synthwave:Neon-Fanfare|-31.5|10|-52.0|1|90|0.25|48|0,4,7,9
+p:synthwave:Neon-Schlag|-33.2|2|-32.7|0|78|0.5|37|0,4,9
+p:synthwave:Neonblitz|-25.0|2|-26.8|0|15|3.0|56|
+p:synthwave:Neonklatscher|-29.6|601|-52.7|0|0|1.25|61|
+p:synthwave:Neonregen leise|-28.5|2|-27.1|0|0|3.0|32|
+p:synthwave:Neonregen voll|-23.9|1|-25.3|0|9|7.88|51|
+p:synthwave:Neonregen|-25.8|1|-25.4|0|14|5.38|46|
+p:synthwave:Neonsurren|-30.0|27|-43.2|8|98|0.25|52|4,9
+p:synthwave:Parkhaus leise|-26.7|1|-23.1|0|1|2.63|32|
+p:synthwave:Parkhaus voll|-23.9|2|-21.6|0|9|4.88|53|
+p:synthwave:Parkhaus|-24.7|2|-22.8|0|9|3.25|47|
+p:synthwave:Pixelregen|-28.8|1|-60.1|0|77|2.25|49|
+p:synthwave:Rasterfahrt|-28.8|1|-50.4|0|92|4.0|49|
+p:synthwave:Roboter summt|-30.5|3|-59.6|2|77|0.25|46|2,4,7,9
+p:synthwave:Rücklicht|-28.7|8|-31.8|0|86|1.63|54|
+p:synthwave:Rückspiegel|-28.2|1|-63.8|0|95|1.5|46|
+p:synthwave:Schlagloch|-29.7|1|-35.0|0|84|1.75|49|
+p:synthwave:Schranke geht auf|-26.0|1|-25.4|0|6|4.38|58|
+p:synthwave:Snare rückwärts|-33.0|849|-44.7|1|33|0.5|70|7
+p:synthwave:Sonnenaufgang|-33.1|1221|-40.9|1|84|0.13|79|0,4,9
+p:synthwave:Stadtautobahn|-33.2|20|-42.3|0|63|5.25|48|
+p:synthwave:Standstreifen|-28.5|1|-31.5|0|96|0.44|44|
+p:synthwave:Sterne zählen|-31.1|4|-49.0|0|70|0.25|65|0,4,9
+p:synthwave:Sternenradio|-27.8|5|-52.2|0|81|4.0|49|
+p:synthwave:Sternenstaub|-31.9|215|-74.2|0|96|0.25|51|0,4,7
+p:synthwave:Sternschnuppe|-32.8|27|-65.3|7|0|0.25|24|
+p:synthwave:Stille auf der Spur|-26.9|1|-25.4|0|20|1.0|39|
+p:synthwave:Streicher auf Zack|-29.3|37|-52.3|0|71|5.0|48|
+p:synthwave:Tamburin im Wind|-30.3|1|-55.5|0|6|2.38|51|
+p:synthwave:Tempomat|-29.3|1|-35.4|0|89|2.0|48|
+p:synthwave:Tom-Pingpong|-24.7|1|-33.9|0|0|2.25|53|
+p:synthwave:Tom-Wasserfall|-30.0|1|-40.1|35|17|0.25|48|
+p:synthwave:Tomtelefon|-32.5|1|-39.4|0|0|1.5|53|
+p:synthwave:Tunnelblick Refrain|-23.8|2|-24.9|0|1|6.0|52|
+p:synthwave:Tunnelblick leise|-26.4|2|-28.1|0|0|2.25|45|
+p:synthwave:Tunnelblick voll|-23.9|2|-25.0|0|0|7.0|49|
+p:synthwave:Tunnelblick|-27.3|2|-29.5|0|0|4.88|47|
+p:synthwave:Verfolgungsjagd|-23.3|2|-24.8|0|0|6.75|51|
+p:synthwave:Vorbeigebraust|-32.4|75|-37.8|50|68|0.25|50|0,1,2,3,7,8,11
+p:synthwave:Vorspulen|-31.8|9|-53.7|0|23|0.25|55|0
+p:synthwave:Wolkenkratzer Fläche|-29.8|8|-53.0|0|87|0.75|48|
+p:synthwave:Wolkenkratzer Refrain|-30.2|12|-47.2|0|81|3.0|47|
+p:synthwave:Wolkenkratzer Takt|-29.6|5|-49.7|0|79|2.25|51|
+p:synthwave:Zahnräder|-36.2|1|-52.3|0|0|5.25|53|
+p:synthwave:Zwei Worte zum Mond|-30.4|2|-51.7|0|85|0.75|43|
+p:synthwave:Zündschlüssel|-26.9|1|-25.4|0|19|2.0|41|
+p:techno:Aah von hinten|-30.5|881|-71.5|1|77|0.25|79|4,7
+p:techno:Blechdose|-35.1|2|-66.9|0|41|2.5|44|
+p:techno:Blechtor-Akkord|-32.0|4|-47.5|1|91|0.25|17|0,4,9
+p:techno:Blinklicht Antwort|-29.0|232|-63.9|0|78|1.38|60|
+p:techno:Blinklicht Frage|-28.9|232|-56.9|0|78|1.25|55|
+p:techno:Dampf ablassen|-35.3|2|-62.5|13|1|0.25|11|
+p:techno:Dampfventil|-33.0|2|-62.7|0|4|4.25|41|
+p:techno:Drei gegen vier|-28.6|1|-37.3|0|89|1.5|50|
+p:techno:Dreierpendel|-38.4|2|-63.8|0|0|1.81|50|
+p:techno:Dreierschleife|-27.3|2|-67.4|0|93|3.88|50|
+p:techno:Dreiklang im Takt|-29.8|1|-30.5|0|92|4.0|53|
+p:techno:Echo im Schacht|-29.6|346|-27.6|0|68|3.5|57|
+p:techno:Endstation Bass|-28.9|2|-33.2|0|94|0.75|61|
+p:techno:Fließband stockt|-25.4|4|-29.3|0|0|2.75|49|
+p:techno:Flutlicht|-29.4|36|-54.7|0|79|1.0|44|
+p:techno:Förderband|-28.2|1|-37.1|0|86|4.0|48|
+p:techno:Glaspuls|-29.6|2|-60.6|0|89|2.0|43|
+p:techno:Großer Anlauf|-24.9|1|-25.5|0|11|3.38|52|
+p:techno:Grubenlampe Fläche|-31.9|3|-46.2|0|88|0.75|44|
+p:techno:Grubenlampe Puls|-28.3|5|-51.5|0|79|4.0|43|
+p:techno:Gummiball Refrain|-27.9|117|-35.0|0|79|3.0|53|
+p:techno:Gummiball ruhig|-29.5|231|-36.9|0|88|1.0|52|
+p:techno:Gummiball treibend|-29.8|120|-37.4|0|84|3.0|57|
+p:techno:Halle leise|-27.4|2|-25.5|0|0|2.75|45|
+p:techno:Halle voll|-23.1|1|-25.3|0|4|7.88|51|
+p:techno:Halle|-24.2|2|-25.3|0|4|4.63|44|
+p:techno:Hydraulik|-32.1|2|-39.9|0|0|2.63|41|
+p:techno:Kabeltrommel|-28.5|1|-36.0|0|88|1.5|48|
+p:techno:Kaputter Drucker|-24.7|1|-25.3|0|0|6.13|47|
+p:techno:Kein Handyempfang|-30.6|461|-34.7|0|74|1.13|58|
+p:techno:Keller Refrain|-25.4|2|-29.1|0|0|7.38|50|
+p:techno:Keller leise|-27.3|1|-28.2|0|0|2.25|42|
+p:techno:Keller voll|-25.0|2|-29.1|0|0|8.75|48|
+p:techno:Kellerfahrt|-34.8|2|-55.8|0|0|0.25|19|
+p:techno:Keller|-26.6|1|-29.1|0|0|4.63|47|
+p:techno:Kirche im Keller|-29.5|28|-47.3|0|97|1.5|46|
+p:techno:Klackerkette|-36.4|1|-72.0|0|0|2.63|42|
+p:techno:Klatschlawine|-27.5|1|-29.1|0|0|4.0|46|
+p:techno:Knisterkasten|-33.6|2|-51.1|0|0|0.25|48|
+p:techno:Kolbenmotor|-28.3|235|-43.5|0|31|3.75|56|
+p:techno:Kurzschluss|-25.8|2|-25.3|0|0|2.5|26|
+p:techno:Lagerhallen-Akkord|-35.6|2|-51.6|0|74|0.25|13|4,7,9
+p:techno:Laserstrahl|-34.3|1|-60.6|0|0|0.25|11|
+p:techno:Leere Halle|-28.7|37|-61.6|0|87|0.81|52|
+p:techno:Letzte Bahn|-25.8|3|-62.3|0|74|1.25|48|
+p:techno:Leuchtröhre|-28.3|1|-48.1|0|76|4.0|48|
+p:techno:Licht an|-29.0|9|-44.8|0|89|1.25|40|
+p:techno:Luft anhalten|-26.3|2|-29.5|0|0|1.75|54|
+p:techno:Morgens um sechs|-27.4|6|-68.4|0|65|0.69|47|
+p:techno:Morsezeichen|-29.0|1|-68.4|0|80|1.13|46|
+p:techno:Nachtbus Antwort|-26.5|5|-60.2|0|74|1.38|46|
+p:techno:Nachtbus Frage|-25.8|5|-59.4|0|75|1.5|47|
+p:techno:Nachtbus Refrain|-27.0|14|-43.1|0|62|1.25|48|
+p:techno:Nebel Fläche|-29.2|8|-54.4|0|78|1.0|47|
+p:techno:Nebel Refrain|-30.1|12|-48.5|0|81|4.5|47|
+p:techno:Nebel Rhythmus|-30.0|11|-45.6|0|70|3.75|48|
+p:techno:Nebelmaschine Refrain|-23.5|2|-29.0|0|0|8.44|52|
+p:techno:Nebelmaschine leise|-27.3|1|-28.1|0|0|2.25|46|
+p:techno:Nebelmaschine voll|-25.8|4|-29.2|0|0|7.88|48|
+p:techno:Nebelmaschine|-27.2|2|-29.1|0|0|4.25|47|
+p:techno:Neonfisch|-27.0|1|-58.8|0|92|2.25|48|
+p:techno:Notausgang Antwort|-27.4|15|-43.6|0|72|1.5|50|
+p:techno:Notausgang Frage|-27.5|15|-46.9|0|77|1.25|53|
+p:techno:Notausgang Refrain|-26.0|4|-66.8|0|77|1.25|49|
+p:techno:Nur das Nötigste|-28.2|2|-29.1|0|0|1.38|49|
+p:techno:Pause mit Ansage|-23.5|1|-25.4|0|0|1.25|57|
+p:techno:Pressluft|-27.8|8|-30.7|0|86|1.63|54|
+p:techno:Rauschanlauf|-35.3|1800|-59.9|9|0|0.13|85|
+p:techno:Robo sagt Budabu|-31.0|6|-46.8|18|66|0.25|52|4,7
+p:techno:Rolltreppe|-27.5|4|-52.2|0|76|4.0|49|
+p:techno:Rückwärtsbecken|-37.4|1022|-72.6|52|68|0.25|89|0,1,10,11
+p:techno:Scherben im Flur|-32.8|1|-36.8|32|28|0.25|21|1,3,7,11
+p:techno:Schwerlast leise|-28.0|1|-24.1|0|0|1.75|23|
+p:techno:Schwerlast voll|-23.3|1|-25.2|0|2|7.5|53|
+p:techno:Schwerlast|-24.6|2|-25.2|0|3|4.13|55|
+p:techno:Shaker-Dauerlauf|-35.7|14|-62.8|0|0|4.63|53|
+p:techno:Sirenenstich|-28.2|13|-43.1|0|79|2.0|53|
+p:techno:Snaretreppe|-26.3|3|-29.9|0|0|3.5|60|
+p:techno:Sprungfeder|-32.5|1|-66.9|77|2|0.25|21|
+p:techno:Stahltreffer|-35.1|2|-34.5|56|94|0.25|16|5,8,9
+p:techno:Stecker gezogen|-30.9|2|-35.8|64|15|0.25|27|
+p:techno:Stromtreppe|-32.0|8|-41.1|1|57|0.25|67|0,2,4,7
+p:techno:Sägen-Anlauf|-36.1|940|-51.0|37|63|0.13|77|2,3,5,7,8,11
+p:techno:Säurebad|-27.4|8|-32.4|0|76|2.88|51|
+p:techno:Säuretropfen|-30.1|2|-39.0|8|57|0.25|50|0,4,7,9
+p:techno:Tackerkolonne|-32.4|1|-45.4|0|5|2.25|47|
+p:techno:Tiefgarage|-29.5|1|-35.4|0|93|1.25|41|
+p:techno:Tiefschlag|-32.1|1|-29.4|57|31|0.13|19|1,2,3,4,6
+p:techno:Tomkarussell|-32.8|1|-40.6|0|0|1.75|55|
+p:techno:Tomrutsche|-24.4|2|-27.1|0|0|4.0|49|
+p:techno:Trafohäuschen|-29.1|73|-30.7|19|89|0.25|46|1,4,9
+p:techno:Türknall|-27.7|1|-29.4|0|1|1.25|7|
+p:techno:Uhrwerk|-36.2|2|-52.6|0|0|4.75|49|
+p:techno:Unter der Halle|-28.3|2|-32.0|0|96|0.44|42|
+p:techno:Ventilator|-37.9|2|-64.3|0|61|3.25|55|
+p:techno:Werkbank|-33.3|12|-45.3|0|58|3.88|50|
+p:techno:Zerhacktes Aah|-32.4|3|-70.8|2|33|0.25|51|4,9,11
+p:techno:Zwei Töne reichen|-30.7|2|-56.9|0|67|1.5|37|
+p:trance:Aah mit Aussetzern|-34.3|5|-76.0|0|44|0.25|35|4,9
+p:trance:Atemzug|-29.1|10|-63.7|0|70|2.5|52|
+p:trance:Auf Zehenspitzen|-34.5|1|-56.1|0|0|3.75|67|
+p:trance:Becken von hinten|-36.4|925|-80.9|34|53|0.25|87|0,2,6,9,11
+p:trance:Bis Sonnenaufgang|-28.7|9|-43.8|0|90|1.0|40|
+p:trance:Bongo im Halbschlaf|-35.9|223|-56.5|0|4|1.5|56|
+p:trance:Dach geht auf|-22.9|2|-23.3|0|22|7.88|54|
+p:trance:Deichlauf Refrain|-24.4|2|-29.2|0|0|8.44|51|
+p:trance:Deichlauf leise|-27.2|1|-28.7|0|0|2.0|40|
+p:trance:Deichlauf voll|-24.8|1|-29.1|0|0|9.75|48|
+p:trance:Deichlauf|-26.5|2|-29.1|0|0|5.5|46|
+p:trance:Der Boden ist weg|-28.8|2|-29.3|0|0|3.25|22|
+p:trance:Donner unter Deck|-31.8|1|-28.0|27|17|0.13|20|
+p:trance:Drei Schritte weiter|-28.3|112|-36.5|0|84|2.5|50|
+p:trance:Drei im Vierer|-35.3|1|-73.0|0|0|2.0|49|
+p:trance:Dreierkette|-27.3|5|-58.6|0|75|4.0|50|
+p:trance:Echo vom Leuchtturm|-29.4|2|-58.3|0|92|3.0|41|
+p:trance:Einmal Luft holen|-25.6|3|-29.4|0|0|2.0|44|
+p:trance:Einmal hin und zurück|-31.7|542|-80.9|67|1|0.13|53|
+p:trance:Einschlag und Ruhe|-27.4|2|-19.6|0|6|1.25|7|
+p:trance:Festgemacht|-28.3|222|-33.1|0|88|1.25|64|
+p:trance:Freier Fall|-35.2|2|-50.4|0|0|0.25|18|
+p:trance:Funkspruch|-30.1|221|-67.0|0|77|1.19|52|
+p:trance:Galopp auf Sand|-27.4|2|-29.1|0|1|4.88|47|
+p:trance:Gebrochene Welle|-24.5|2|-24.9|0|8|4.25|52|
+p:trance:Gegenstrom|-28.0|112|-36.7|0|82|2.0|53|
+p:trance:Gezeitentrommel|-31.4|1|-36.3|0|0|1.69|53|
+p:trance:Gezupfter Morgen|-29.5|10|-50.5|0|25|2.75|48|
+p:trance:Gischt|-34.9|1|-61.8|42|53|0.13|15|3,5,7,10
+p:trance:Halbe Kraft voraus|-26.7|2|-25.3|0|7|3.38|50|
+p:trance:Halle ohne Ende|-34.7|1|-80.1|69|6|0.25|15|
+p:trance:Hinter dem Schlag|-27.8|226|-51.1|0|74|3.75|54|
+p:trance:Holzperlen|-39.8|1|-63.1|0|0|2.0|40|
+p:trance:Höhenangst|-27.8|17|-45.3|0|61|1.44|43|
+p:trance:Kaum noch da|-34.0|221|-38.8|0|86|0.63|44|
+p:trance:Klatschen vom Steg|-29.9|442|-52.2|0|0|1.19|56|
+p:trance:Klatschtreppe|-25.8|1|-30.5|0|0|3.25|53|
+p:trance:Klavier am Fenster|-29.2|6|-36.7|0|85|1.94|49|
+p:trance:Kopf im Nebel|-25.0|1|-25.1|0|0|3.44|50|
+p:trance:Kreisverkehr|-27.2|2|-65.2|0|93|3.88|47|
+p:trance:Kurz gestolpert|-24.6|3|-26.5|0|0|3.25|51|
+p:trance:Kurzer Wirbel|-26.0|2|-30.1|0|0|5.0|57|
+p:trance:Leuchtfeuer Antwort|-27.3|12|-44.0|0|71|1.25|52|
+p:trance:Leuchtfeuer Frage|-26.8|17|-43.5|0|67|1.25|45|
+p:trance:Leuchtfeuer Refrain|-26.9|14|-43.0|0|65|1.31|53|
+p:trance:Licht aus, Sterne an|-27.1|16|-45.3|0|76|1.0|56|
+p:trance:Lichterfäden|-29.2|1|-40.7|0|75|4.0|47|
+p:trance:Lichtschranke|-29.3|12|-46.5|0|83|7.5|49|
+p:trance:Morgenrot|-29.0|444|-53.1|0|81|0.81|51|
+p:trance:Nachtfähre leise|-26.0|1|-25.1|0|0|2.63|47|
+p:trance:Nachtfähre voll|-22.8|2|-24.7|0|0|8.25|51|
+p:trance:Nachtfähre|-24.8|1|-25.1|0|0|6.13|47|
+p:trance:Nachtschwimmer|-26.4|5|-61.5|0|79|0.88|50|
+p:trance:Nur der Herzschlag|-27.7|2|-28.6|0|0|1.63|46|
+p:trance:Ooh vom anderen Ufer|-31.9|23|-62.0|0|37|0.13|50|4,9
+p:trance:Perlenschnur|-28.5|2|-59.3|0|91|4.0|49|
+p:trance:Rollfeld Oktave|-28.2|112|-35.8|0|77|3.0|54|
+p:trance:Rollfeld Refrain|-27.8|111|-35.7|0|81|3.0|53|
+p:trance:Rollfeld ruhig|-30.4|222|-35.0|0|78|2.0|55|
+p:trance:Rollfeld|-29.0|112|-35.5|0|80|3.0|55|
+p:trance:Ruf über das Watt|-29.6|1|-49.2|0|79|2.0|27|
+p:trance:Rückenwind|-28.2|24|-60.1|0|75|1.0|45|
+p:trance:Rückwärts zum Mond|-35.7|1159|-55.1|0|77|0.25|90|4,9
+p:trance:Sandkörner|-34.1|13|-71.9|0|0|4.0|53|
+p:trance:Sauerampfer|-28.4|111|-33.2|0|72|3.0|52|
+p:trance:Silben im Wind|-30.6|3|-68.0|0|43|0.25|38|2,4,9
+p:trance:Silberregen|-35.7|1|-69.6|0|60|3.38|55|
+p:trance:Startbahn frei|-33.3|666|-59.7|55|48|0.13|77|1,3,7,8
+p:trance:Sternbild|-26.1|4|-59.1|0|76|2.81|50|
+p:trance:Sternschauer|-30.3|4|-81.9|0|77|0.13|50|0,2,4,7,9
+p:trance:Tamburin auf Kurs|-29.4|221|-53.6|0|6|2.38|53|
+p:trance:Tor geht auf|-35.7|10|-49.7|0|52|0.13|75|0,4,9
+p:trance:Unterströmung|-28.7|2|-31.5|0|96|0.44|43|
+p:trance:Vier Takte Geduld|-24.3|2|-28.4|0|0|4.5|60|
+p:trance:Wanderweg|-28.0|112|-34.4|0|83|3.0|51|
+p:trance:Weit draußen Antwort|-27.0|4|-76.6|0|67|0.63|45|
+p:trance:Weit draußen Frage|-27.3|5|-68.8|0|69|0.63|41|
+p:trance:Weite Refrain|-28.9|12|-46.7|0|80|3.19|51|
+p:trance:Weite leise|-29.0|6|-53.0|0|85|0.94|51|
+p:trance:Weite|-29.4|52|-51.1|0|83|1.5|50|
+p:trance:Welle bricht|-24.4|2|-28.9|0|0|5.0|53|
+p:trance:Wind von vorn|-28.4|6|-67.8|0|78|1.25|42|
+p:trance:Wolke aus Sägezähnen|-36.3|2|-54.4|0|80|0.25|11|0,4,9
+p:trance:Zapfenstreich|-36.7|1|-54.8|0|0|0.25|11|
+p:trance:Zwei Takte Fahrtwind|-33.0|1314|-56.8|53|0|0.13|85|
+p:trance:Zwei Wellen|-29.6|225|-29.5|0|91|0.75|51|
+p:trance:Zwischenrufe vom Hut|-30.7|221|-60.0|0|6|1.13|52|
+p:trap:Akku leer|-28.2|2|-33.6|0|87|1.0|55|
+p:trap:Aufzug nach oben|-27.4|2|-24.4|0|1|2.88|43|
+p:trap:Bass rückwärts|-32.9|612|-28.5|7|94|0.25|83|4,9
+p:trap:Bass steigt aus|-31.0|2|-28.6|11|62|0.25|30|4,9
+p:trap:Bassrutscher|-30.8|1|-27.1|7|90|0.13|24|4
+p:trap:Cembalo im Nebel|-28.7|3|-52.9|0|84|3.25|44|
+p:trap:Chor im Treppenhaus|-30.1|6|-59.8|1|83|0.13|26|9
+p:trap:Dominosteine|-28.6|8|-47.2|0|70|2.0|43|
+p:trap:Doppelte Portion|-25.9|2|-24.4|0|0|6.0|52|
+p:trap:Drei Blinzler|-28.6|4|-48.9|0|90|0.88|41|
+p:trap:Drei Türen zu|-26.7|2|-24.5|0|0|2.5|37|
+p:trap:Dreimal kurz|-28.7|1|-35.0|0|88|1.13|51|
+p:trap:Dunkle Bongos|-32.7|2|-41.5|0|26|2.13|46|
+p:trap:Dunkle Glocke|-32.0|1|-52.4|2|99|0.13|24|0,9
+p:trap:Eisblume Antwort|-26.7|4|-45.5|0|87|1.38|49|
+p:trap:Eisblume Frage|-26.4|5|-45.3|0|80|1.5|50|
+p:trap:Eisblume Refrain|-27.9|5|-64.3|0|70|1.25|49|
+p:trap:Fahrstuhl runter|-35.4|3|-46.8|84|1|0.25|20|
+p:trap:Fallender Groschen|-38.7|2|-81.8|0|0|2.31|52|
+p:trap:Fingerschnips|-36.2|426|-61.2|0|0|0.88|57|
+p:trap:Flackerlicht|-29.3|1|-58.6|0|88|2.25|48|
+p:trap:Flackerstimme|-33.2|3|-75.7|0|12|0.25|48|
+p:trap:Flötenfahne|-30.0|18|-59.4|0|70|0.13|28|9
+p:trap:Garagentor|-26.8|2|-24.8|0|0|1.0|39|
+p:trap:Geisterbahn-Orgel|-29.0|5|-44.7|0|60|0.13|37|0,9,11
+p:trap:Glas und Donner|-25.7|2|-24.4|0|0|3.0|62|
+p:trap:Glasmurmeln|-37.0|1|-59.7|0|0|1.38|38|
+p:trap:Glocke aus Blech|-38.2|1|-61.9|0|43|1.25|25|
+p:trap:Glocken auf Abstand|-30.2|426|-59.9|0|86|0.88|28|
+p:trap:Großer Auftritt|-33.1|1|-33.7|0|84|0.25|17|0,4,9
+p:trap:Grummeln im Bauch|-29.6|9|-48.9|0|89|0.75|49|
+p:trap:Hey von allen|-32.3|24|-61.5|0|8|0.25|28|
+p:trap:Hi-Hat-Spirale|-32.9|1|-91.7|0|0|0.25|57|
+p:trap:Hinterhalt leise|-26.6|2|-25.5|0|0|2.25|26|
+p:trap:Hinterhalt voll|-23.8|1|-24.0|0|0|6.25|55|
+p:trap:Hinterhalt|-26.1|1|-24.4|0|0|3.88|51|
+p:trap:Holzfuchs|-38.9|2|-64.1|0|0|1.63|43|
+p:trap:Kalte Finger|-29.4|4|-46.5|0|78|1.75|43|
+p:trap:Kapuzenwind|-33.4|153|-51.3|0|1|0.25|44|
+p:trap:Kellertreppe|-28.5|2|-34.8|0|88|1.13|50|
+p:trap:Kiosk Refrain|-24.3|1|-24.3|0|0|7.56|55|
+p:trap:Kiosk leise|-28.4|2|-21.8|0|0|2.0|33|
+p:trap:Kiosk voll|-25.1|2|-24.4|0|0|6.38|54|
+p:trap:Kiosk|-27.1|1|-24.4|0|0|4.0|55|
+p:trap:Klavier bei Nacht|-31.0|4|-53.7|0|74|0.81|45|
+p:trap:Klopfzeichen|-30.5|2|-37.1|0|79|1.25|44|
+p:trap:Kühlschrank|-35.8|24|-68.8|0|50|3.5|53|
+p:trap:Letzte Laterne|-33.5|2|-61.7|0|84|0.75|45|
+p:trap:Licht aus|-28.9|2|-22.5|0|0|1.5|13|
+p:trap:Luft anhalten|-36.5|1117|-79.5|45|51|0.25|91|0,1,5,8
+p:trap:Mond weg|-29.6|5|-47.1|0|81|1.75|23|
+p:trap:Mondlicht Fläche|-29.3|137|-54.5|0|43|0.75|56|
+p:trap:Mondlicht Refrain|-29.1|19|-55.2|0|77|2.38|48|
+p:trap:Mondlicht Rhythmus|-30.6|6|-48.1|0|91|2.25|45|
+p:trap:Murmelbahn|-26.0|2|-24.8|0|0|5.5|51|
+p:trap:Münzwurf|-34.4|211|-60.9|0|30|1.0|37|
+p:trap:Nachbars Anlage|-28.2|1|-35.0|0|91|0.88|47|
+p:trap:Nachtlinie leise|-28.4|2|-25.2|0|0|2.25|40|
+p:trap:Nachtlinie voll|-24.8|2|-23.6|0|0|7.0|54|
+p:trap:Nachtlinie|-26.3|2|-24.4|0|0|3.75|53|
+p:trap:Nebel steigt|-33.3|1087|-47.4|56|55|0.13|80|3,5,6,10
+p:trap:Nebelhorn|-28.3|9|-36.3|0|82|1.88|44|
+p:trap:Parkdeck Refrain|-24.3|2|-24.3|0|0|6.38|52|
+p:trap:Parkdeck leise|-27.9|1|-23.1|0|0|2.75|48|
+p:trap:Parkdeck voll|-25.0|2|-24.5|0|0|6.0|49|
+p:trap:Parkdeck|-26.6|2|-24.5|0|0|3.63|45|
+p:trap:Pfeifen im Dunkeln|-28.4|2|-61.0|0|91|1.06|52|
+p:trap:Rabenflug Fläche|-31.8|2|-48.4|0|87|0.75|45|
+p:trap:Rabenflug Refrain|-30.0|62|-58.2|0|41|2.25|55|
+p:trap:Rabenflug Zupfen|-30.3|22|-41.9|0|78|2.25|55|
+p:trap:Rolle vorwärts|-28.6|2|-24.4|0|0|6.25|38|
+p:trap:Rutschpartie|-28.2|8|-31.9|0|74|1.5|50|
+p:trap:Schatten klatscht|-37.0|4|-59.4|0|3|2.63|55|
+p:trap:Schluckauf|-25.6|2|-23.1|0|0|5.13|48|
+p:trap:Schlüssel fallen|-31.8|2|-92.4|85|75|0.25|24|8,10
+p:trap:Schlüsselbund|-27.1|4|-47.4|0|84|1.0|37|
+p:trap:Schneefuchs Antwort|-27.7|11|-46.5|0|69|1.5|48|
+p:trap:Schneefuchs Frage|-27.7|5|-47.0|0|69|1.5|48|
+p:trap:Schneefuchs Refrain|-27.3|14|-60.1|0|76|1.13|51|
+p:trap:Schwere Tür|-27.9|401|-23.6|4|0|0.13|31|
+p:trap:Sirene weit weg|-33.5|230|-59.7|40|6|0.13|46|
+p:trap:Sirup|-28.1|2|-32.0|0|90|0.81|46|
+p:trap:Spieldose kippt|-31.7|2|-63.8|15|50|0.13|34|0,3,4,9
+p:trap:Straßenkatze Antwort|-28.7|9|-59.0|0|68|1.25|55|
+p:trap:Straßenkatze Frage|-30.1|11|-55.9|0|62|1.5|50|
+p:trap:Taschendieb|-28.1|10|-51.3|0|15|1.5|42|
+p:trap:Taschenlampe leer|-27.5|1|-24.5|0|0|2.63|35|
+p:trap:Tiefe Streicher|-29.3|32|-38.7|0|84|1.5|47|
+p:trap:Tiefe Tonne|-31.8|2|-38.1|0|0|1.63|45|
+p:trap:Tiefes Horn|-32.5|18|-31.5|9|70|0.13|23|4,9,11
+p:trap:Tomkeller|-24.2|1|-26.8|0|0|3.0|54|
+p:trap:Uhrturm|-29.7|4|-74.9|0|94|0.75|39|
+p:trap:Wummer Refrain|-28.5|1|-35.1|0|85|1.5|49|
+p:trap:Wummer ruhig|-27.8|1|-32.7|0|96|0.5|34|
+p:trap:Wummer treibend|-28.7|1|-35.4|0|90|1.13|48|
+p:trap:Zappelhut|-39.5|2|-82.2|0|14|2.88|63|
+p:trap:Zeitlupe|-28.1|1|-33.0|0|96|0.5|43|
+p:trap:Zupfnacht|-29.6|10|-48.2|0|32|1.75|53|
+p:trap:Zwick-Zwack|-29.5|3|-57.2|100|1|1.0|50|
+p:traumwolke:Akkordeon atmet aus|-27.4|9|-62.6|0|97|0.75|45|
+p:traumwolke:Anker im Sand|-31.7|2|-34.5|0|97|0.38|33|
+p:traumwolke:Becken atmet ein|-40.3|2|-24.4|0|62|2.25|7|
+p:traumwolke:Besen fegt Sterne|-39.3|2|-22.6|0|13|2.5|25|
+p:traumwolke:Besen holt Schwung|-38.6|2|-22.7|0|1|2.25|7|
+p:traumwolke:Bist du noch wach?|-31.3|859|-54.6|0|81|0.69|47|
+p:traumwolke:Boden mit Teppich|-28.7|2|-31.6|0|96|0.88|36|
+p:traumwolke:Bongo im Bademantel|-38.5|2|-55.2|0|2|1.13|42|
+p:traumwolke:Brief an den Mond|-25.9|474|-53.7|0|59|0.69|57|
+p:traumwolke:Cello und Geduld|-28.5|44|-39.4|0|86|0.75|51|
+p:traumwolke:Chor hinter der Tür|-29.2|129|-56.7|0|43|1.13|49|
+p:traumwolke:Drei Schafe laufen mit|-35.5|1|-24.4|0|0|2.5|42|
+p:traumwolke:Drei Töne genügen|-32.9|5|-46.6|0|80|0.75|36|
+p:traumwolke:E-Piano im Nebel|-29.9|2|-46.9|0|97|1.25|35|
+p:traumwolke:Ebbe und Flut|-35.1|4|-24.5|0|2|2.5|51|
+p:traumwolke:Eine Welle, bitte|-34.4|652|-39.0|0|0|0.25|51|
+p:traumwolke:Erst mal abwarten|-31.1|4|-29.7|0|97|0.25|39|
+p:traumwolke:Fast ein Beat|-29.8|3|-19.0|0|0|3.88|38|
+p:traumwolke:Fast umgekippt|-36.3|3|-24.4|0|0|1.75|18|
+p:traumwolke:Flöte sucht Decke|-28.6|11|-54.9|0|91|1.0|47|
+p:traumwolke:Gitarre hat frei|-32.0|4|-33.9|0|84|1.81|47|
+p:traumwolke:Gläser auf Zuruf|-37.3|1|-77.4|0|89|0.5|52|
+p:traumwolke:Gläser haben Fernweh|-32.1|2|-73.9|0|87|0.5|53|
+p:traumwolke:Gong unter Wasser|-32.3|10|-38.1|3|97|0.25|24|9
+p:traumwolke:Hang zum Nichtstun|-30.3|2|-39.3|0|90|1.31|42|
+p:traumwolke:Harfe ganz unten|-29.3|20|-43.4|0|97|0.75|32|
+p:traumwolke:Harfe kippt um|-31.4|1|-51.8|23|86|0.25|45|4,7,8,9
+p:traumwolke:Harfe kämmt Wolken|-28.6|5|-44.3|0|90|2.0|29|
+p:traumwolke:Harfe lacht leise|-30.7|4|-52.7|0|81|1.38|50|
+p:traumwolke:Harfe zählt Schafe|-31.7|4|-45.0|0|91|2.0|39|
+p:traumwolke:Himmelbett|-29.3|6|-45.5|0|91|1.13|52|
+p:traumwolke:Jetzt schon|-31.5|5|-54.8|0|82|0.81|44|
+p:traumwolke:Kalimba im Bett|-29.8|3|-40.2|0|85|1.38|52|
+p:traumwolke:Kissenpuls Refrain|-30.3|2|-19.9|0|5|2.75|44|
+p:traumwolke:Kissenpuls leise|-34.9|2|-22.7|0|0|0.88|29|
+p:traumwolke:Kissenpuls voll|-31.4|2|-18.5|0|4|4.19|44|
+p:traumwolke:Kissenpuls|-36.4|2|-22.7|0|0|2.88|38|
+p:traumwolke:Klangschale|-31.0|3|-45.7|2|99|0.25|31|2,9
+p:traumwolke:Klavier andersrum|-31.1|481|-39.7|0|96|0.25|78|4,11
+p:traumwolke:Klavier im Morgenrock|-30.4|6|-41.9|0|90|1.75|37|
+p:traumwolke:Klavier lässt Platz|-31.7|3|-39.9|0|88|0.88|38|
+p:traumwolke:Kleine Welle hinterher|-33.9|292|-37.0|0|1|0.25|43|
+p:traumwolke:Kleiner Tomhügel|-34.4|2|-22.7|0|12|1.25|28|
+p:traumwolke:Klopfen am Steg|-42.8|1|-67.2|0|0|0.88|52|
+p:traumwolke:Kontrabass gähnt|-30.7|4|-27.7|0|86|0.63|47|
+p:traumwolke:Kristallatem|-28.5|857|-51.2|0|99|0.75|54|
+p:traumwolke:Landregen|-34.6|207|-60.4|100|0|0.25|47|
+p:traumwolke:Lange Dünung|-28.3|31|-36.1|0|95|0.44|49|
+p:traumwolke:Linke Hand träumt|-34.2|5|-44.4|0|91|0.75|25|
+p:traumwolke:Luftmatratze|-33.3|2|-46.2|0|88|0.75|44|
+p:traumwolke:Läuft neben dir her|-31.8|5|-29.8|0|88|1.0|42|
+p:traumwolke:Mond liest nicht|-28.3|107|-46.8|0|92|0.69|48|
+p:traumwolke:Muscheln am Faden|-38.9|2|-58.8|0|53|0.63|35|
+p:traumwolke:Nachttischlampe aus|-36.2|3|-24.5|0|54|0.75|4|
+p:traumwolke:Nebel zieht auf|-33.2|958|-39.4|1|90|0.25|79|0,4,9
+p:traumwolke:Niesel auf dem Dach|-39.0|1|-22.7|0|0|1.63|36|
+p:traumwolke:Noch fünf Minuten|-27.6|32|-53.9|0|98|0.69|54|
+p:traumwolke:Okarina am Fenster|-27.3|21|-57.6|0|95|0.88|55|
+p:traumwolke:Pauken weit draußen|-31.7|5|-25.2|0|23|2.25|32|
+p:traumwolke:Pedal mit Hausschuh|-31.2|34|-35.8|0|98|0.38|55|
+p:traumwolke:Puls unterm Kissen|-31.8|1|-39.0|0|94|2.0|43|
+p:traumwolke:Rassel flüstert|-36.2|11|-57.6|0|0|2.75|46|
+p:traumwolke:Rassel wird mutig|-32.4|4|-24.5|0|0|2.75|31|
+p:traumwolke:Redet im Schlaf|-32.5|1287|-57.0|0|70|0.5|51|
+p:traumwolke:Rollo runter|-34.7|1|-43.0|0|95|1.25|15|
+p:traumwolke:Schaf Nummer acht|-33.1|2|-61.7|0|83|0.75|46|
+p:traumwolke:Schaf Nummer neun|-33.2|1712|-61.6|0|83|0.75|53|
+p:traumwolke:Schellen von drüben|-33.5|3|-53.5|0|33|1.0|44|
+p:traumwolke:Schlafwandler wacher|-28.7|2|-22.1|0|0|3.38|40|
+p:traumwolke:Schlafwandler|-29.2|4|-22.1|0|0|1.75|32|
+p:traumwolke:Spieluhr geht nach|-35.1|2|-61.7|0|88|0.75|48|
+p:traumwolke:Summen im Halbschlaf|-29.7|11|-61.6|0|77|0.63|40|
+p:traumwolke:Tango nur geschlurft|-40.3|1|-55.5|0|0|2.25|40|
+p:traumwolke:Tiefe Ruhe|-29.9|43|-38.4|0|95|0.38|56|
+p:traumwolke:Triangel wartet ab|-41.5|1|-60.2|0|44|0.44|28|
+p:traumwolke:Trommel hinterm Berg|-31.1|6|-25.2|0|35|0.88|44|
+p:traumwolke:Tropfen im Eimer|-35.9|1|-68.2|0|0|0.75|28|
+p:traumwolke:Tropfen im Topf|-34.6|2|-55.7|0|65|0.25|32|4,7,9
+p:traumwolke:Wal dreht sich um|-28.5|856|-31.5|0|97|0.5|40|
+p:traumwolke:Wal hat Heimweh|-31.7|167|-48.1|48|18|0.25|54|
+p:traumwolke:Wattewolke|-29.0|52|-47.2|0|84|1.0|51|
+p:traumwolke:Weich gelandet|-32.5|10|-40.0|24|32|0.25|22|0,4,9,10
+p:traumwolke:Windspiel am Balkon|-32.5|2|-79.5|0|95|0.25|32|0,2,4,7
+p:traumwolke:Windspiel rückwärts|-31.9|314|-83.1|0|89|0.25|65|0,4,7
+p:traumwolke:Wolke sagt Aah|-30.6|237|-75.8|1|43|0.25|46|7,9
+p:traumwolke:Wolke sagt Mmh|-31.1|55|-53.1|0|98|0.5|42|4
+p:traumwolke:Wolke sieben, links|-29.6|22|-66.1|0|74|0.69|43|
+p:traumwolke:Wolke sieben, rechts|-28.8|22|-42.5|0|94|0.63|48|
+p:traumwolke:Zupfen ohne Schuhe|-31.7|10|-46.7|0|28|1.5|42|
+p:traumwolke:Zwei Töne, fertig|-32.6|5|-31.3|0|98|0.5|24|
+p:winter:Aah im Schnee|-30.7|134|-75.6|0|42|0.25|44|4,7,11
+p:winter:Alle auf den Hügel|-27.8|64|-60.2|0|45|1.19|50|
+p:winter:Aufziehschlitten|-29.9|3|-61.4|0|86|2.5|47|
+p:winter:Ausgerutscht|-24.5|4|-21.6|0|3|3.5|56|
+p:winter:Bass trägt Fäustlinge|-29.8|5|-31.5|0|94|1.25|45|
+p:winter:Bär im Winterschlaf|-28.9|31|-39.9|0|94|0.5|42|
+p:winter:Dachlawine|-35.7|2|-40.7|43|32|0.25|20|1,2,6,11
+p:winter:Der See singt|-33.8|1|-68.1|0|0|0.25|25|
+p:winter:Dicke Socken|-27.1|4|-19.5|0|0|3.63|41|
+p:winter:Drei Stufen, ein Bein|-23.8|2|-19.1|0|9|3.75|43|
+p:winter:E-Piano mit Zimt|-30.7|1|-30.7|0|95|2.88|50|
+p:winter:Eis bricht, keiner da|-33.5|1|-74.5|72|13|0.25|40|
+p:winter:Eisdisco-Bass|-28.6|2|-38.9|0|91|2.0|49|
+p:winter:Eisdisco|-26.4|3|-29.1|0|0|4.63|47|
+p:winter:Eiskristalle|-27.4|5|-45.8|0|90|4.0|46|
+p:winter:Eislaufbahn um acht|-25.5|2|-20.8|0|7|4.75|50|
+p:winter:Eisscholle|-29.3|2|-31.6|0|93|0.88|38|
+p:winter:Eiszapfen klirren|-31.0|2|-92.3|56|74|0.5|39|0,10
+p:winter:Eiszapfen tropft|-38.0|1|-58.1|0|26|1.0|38|
+p:winter:Erster Schnee|-35.0|2|-18.7|0|22|2.25|9|
+p:winter:Fast, sagt der Bagger|-28.5|672|-57.3|0|93|1.25|52|
+p:winter:Fellstiefel|-31.5|5|-31.7|0|94|1.0|36|
+p:winter:Fingerabdruck auf Eis|-31.8|1|-73.1|0|88|0.56|40|
+p:winter:Flöte mit Mütze|-29.1|10|-71.4|0|92|1.44|50|
+p:winter:Frost zieht auf|-33.3|168|-62.4|0|66|0.25|73|0,4,7
+p:winter:Frostige Finger|-27.8|8|-52.8|0|12|2.25|47|
+p:winter:Fäustlinge klatschen|-34.8|652|-52.1|0|3|0.75|58|
+p:winter:Gitarre am Ofen|-30.0|4|-34.8|0|80|2.0|38|
+p:winter:Glitzer rückwärts|-30.6|941|-77.3|0|91|0.25|82|0,4,7,9
+p:winter:Glitzerschweif|-30.6|2|-80.7|0|96|0.25|24|0,4,7
+p:winter:Glocke im Tal|-34.0|1|-45.6|32|98|0.25|18|0,3
+p:winter:Glocken über Dächern|-30.0|3|-72.7|0|95|0.88|42|
+p:winter:Glühend heißer Tee|-29.2|1|-37.2|0|93|1.5|40|
+p:winter:Halbschlaf mit Mütze|-25.5|2|-19.7|0|0|2.88|50|
+p:winter:Harfe taut auf|-30.8|5|-46.7|0|84|2.5|36|
+p:winter:Harfe zählt Flocken|-31.3|3|-65.4|0|75|1.25|48|
+p:winter:Holz vor der Hütte|-37.6|1|-62.6|0|0|1.38|49|
+p:winter:Hüttenorgel|-29.2|19|-55.3|0|79|4.25|46|
+p:winter:Ist der See schon zu?|-28.8|25|-64.4|0|88|1.44|47|
+p:winter:Kakao mit Sahne|-31.1|1|-35.8|0|80|2.5|35|
+p:winter:Kaminfeuer|-27.3|2|-22.1|0|0|3.25|46|
+p:winter:Kaminknistern|-33.6|13|-40.4|0|0|0.25|50|
+p:winter:Keiner gibt es zu|-28.1|5|-47.9|0|90|1.25|46|
+p:winter:Kerzenschein|-29.1|130|-60.0|0|48|0.75|53|
+p:winter:Kinderklavier im Flur|-29.4|4|-45.8|0|83|3.25|47|
+p:winter:Klavier am Fenster|-30.4|3|-46.7|0|88|4.25|42|
+p:winter:Kleine Triangel|-36.2|2|-58.1|0|58|0.63|42|
+p:winter:Kontrabass im Schal|-29.0|5|-29.7|0|83|1.25|42|
+p:winter:Kufen ziehen Linien|-29.6|5|-29.9|0|87|1.0|50|
+p:winter:Kutschfahrt|-26.0|1|-21.4|0|0|4.63|41|
+p:winter:Letzter Glockenschlag|-28.4|29|-43.3|0|98|1.0|47|
+p:winter:Licht aus, gute Nacht|-27.8|1|-23.7|0|56|0.75|8|
+p:winter:Lichterfest|-23.5|3|-21.2|0|5|5.88|52|
+p:winter:Mond mit Schal|-29.5|331|-53.5|0|80|1.25|50|
+p:winter:Nordlicht|-29.2|7|-52.5|0|84|1.13|46|
+p:winter:Nussknacker-Motor|-24.0|3|-23.1|0|7|5.25|50|
+p:winter:Pauke rollt an|-32.1|1502|-29.2|0|71|0.13|70|2,7
+p:winter:Pauken im Schnee|-27.9|2|-23.6|0|19|3.25|33|
+p:winter:Pferd auf Eis|-39.2|1|-64.9|0|0|3.0|40|
+p:winter:Pferd biegt ab|-24.7|2|-22.2|0|20|4.0|56|
+p:winter:Pfoten im Pulverschnee|-28.7|4|-29.9|0|71|1.5|50|
+p:winter:Rodel gegen Baum|-25.6|2|-22.9|0|10|4.0|44|
+p:winter:Rodelbahn offen|-23.3|3|-22.6|0|7|5.75|52|
+p:winter:Saxophon im Schneefall|-27.3|22|-53.1|0|96|0.94|48|
+p:winter:Schellen am Schal|-31.4|3|-52.8|0|33|2.25|43|
+p:winter:Schellen im Offbeat|-30.3|18|-50.9|0|25|2.13|52|
+p:winter:Schellen rennen los|-25.6|4|-22.2|0|17|4.75|54|
+p:winter:Schlitten bergab|-29.5|5|-31.7|0|93|2.0|45|
+p:winter:Schlittenglocken|-33.7|13|-92.6|100|0|0.25|47|
+p:winter:Schlittschuh bremst|-31.5|29|-77.7|2|3|0.5|47|
+p:winter:Schnee auf Zehen|-31.5|2|-18.7|0|13|4.75|19|
+p:winter:Schnee knirscht|-34.1|12|-54.6|0|0|3.25|41|
+p:winter:Schnee vom Dach|-23.9|2|-21.0|0|0|4.5|44|
+p:winter:Schneeball trifft|-31.2|165|-30.4|30|0|1.0|48|
+p:winter:Schneeballschlacht|-27.5|2|-63.7|0|82|2.0|45|
+p:winter:Schneedecke|-29.5|52|-53.9|0|85|1.13|50|
+p:winter:Schneeflockenfunk|-26.7|3|-20.9|0|6|5.0|46|
+p:winter:Schneegestöber|-32.9|156|-50.4|5|0|0.25|55|
+p:winter:Schneekugel wackelt|-24.3|3|-21.8|0|0|5.0|56|
+p:winter:Spieldose läuft aus|-32.2|2|-71.8|0|89|0.25|24|0,4,7
+p:winter:Spieluhr friert ein|-32.6|1|-61.1|0|83|1.25|46|
+p:winter:Stapft durch den Wald|-29.9|33|-39.8|0|63|1.25|53|
+p:winter:Sterne von nebenan|-28.6|30|-48.3|0|92|1.13|42|
+p:winter:Sterne zählen|-26.9|23|-55.2|0|37|1.13|43|
+p:winter:Stiefel im Schnee|-33.5|3|-50.6|80|1|0.25|49|
+p:winter:Streicher trippeln|-29.4|31|-54.6|0|67|4.5|48|
+p:winter:Streicher zittern|-34.3|531|-51.0|2|80|0.25|75|0,4,9
+p:winter:Tanz ums Fass|-24.9|2|-19.1|0|1|4.25|49|
+p:winter:Teelöffel im Kakao|-32.5|2|-70.6|58|56|0.5|44|5,6,7
+p:winter:Trommler im Schal|-31.0|2|-40.5|0|1|2.25|46|
+p:winter:Tuba friert|-29.5|33|-40.7|0|70|1.5|46|
+p:winter:Turmbläser|-26.5|11|-59.5|0|88|1.0|48|
+p:winter:Turmuhr hat Zeit|-32.7|1|-47.1|7|93|0.25|34|0,4,7
+p:winter:Unter dem Eis|-32.8|2|-37.0|0|95|0.5|43|
+p:winter:Uuh um die Ecke|-31.2|83|-55.9|0|73|0.25|40|4,7
+p:winter:Wer hat Kekse?|-28.5|3|-48.4|0|90|1.25|44|
+p:winter:Winterjacke mit Bass|-27.6|2|-23.6|0|0|3.75|47|
+p:winter:Zinnsoldaten|-25.1|3|-23.5|0|5|3.25|43|
+p:winter:Zuckerstange|-27.0|1|-20.9|0|2|5.75|41|
+p:winter:Zupfen mit Handschuh|-30.6|23|-47.6|0|15|4.75|57|
+x-alle-klatschen|-25.0|576|-49.8|0|0|0.75|64|
+x-beckenschlag|-29.1|3|-21.4|0|20|0.5|4|
+x-große-glocke|-31.0|4|-76.9|0|99|0.25|15|
+x-orchester-knall|-29.0|3|-26.8|0|42|0.25|21|
+x-paukenschlag|-29.8|2|-32.9|0|27|2.5|49|
+x-trommelwirbel|-21.1|1|-19.4|0|16|5.0|49|
+x-zaubertreppe|-26.5|36|-49.3|0|74|3.5|39|

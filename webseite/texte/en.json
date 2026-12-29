@@ -85,6 +85,14 @@
    ]
   ]
  },
+ "tanz": {
+  "h": [
+   "Music you can tap.",
+   "Bring seven friends."
+  ],
+  "p": "Tap the tiles, everything stays in time, and in a room your friends play along, each on their own device.",
+  "knopf": "Open the DJ set"
+ },
  "abflug": {
   "h": [
    "It’s free.",

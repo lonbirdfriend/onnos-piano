@@ -85,6 +85,14 @@
    ]
   ]
  },
+ "tanz": {
+  "h": [
+   "Musik zum Antippen.",
+   "Gern zu acht."
+  ],
+  "p": "Tipp Kacheln an, alles bleibt im Takt, und in einem Raum spielen Freunde mit, jeder auf seinem Gerät.",
+  "knopf": "DJ-Set öffnen"
+ },
  "abflug": {
   "h": [
    "Kostet nichts.",

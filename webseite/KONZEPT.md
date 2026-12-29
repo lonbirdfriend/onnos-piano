@@ -25,6 +25,7 @@ Ein kleiner Planet mit einer Klaviatur um den Bauch. Onno geht darauf spazieren,
 ## Regeln
 
 - Nichts klingt vor einem Klick. Klänge werden erst dann geladen.
+- Zwischen Studio und Abflug liegt die Tanzfläche (`vorlage/tanz.html`): das Brett aus dem DJ-Set, darauf die Tiere aus den Räumen. Kein eigener Halt des Planeten, sondern reines CSS. Solange sie zu sehen ist, wartet der Planet unsichtbar und rechnet nicht. Läuft die Studiomusik noch, blinken die Kacheln in ihrem Takt.
 - Ohne WebGL2 oder ohne JavaScript stehen gerenderte Bilder da, die Tasten und Spuren sind trotzdem bedienbar. Bei `prefers-reduced-motion` steht der Planet still und springt von Halt zu Halt.
 - Wird es zäh, sinkt die Auflösung, nicht die Bildrate. Im verdeckten Tab ruht alles.
 - Keine fremden Server, keine Cookies, keine Fotos, kein Verkaufston. Onno wirbt nie.

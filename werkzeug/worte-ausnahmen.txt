@@ -363,3 +363,7 @@ A-Za-z0-9ÄÖÜäöüß	Melden.cs, Muster
 dj-auf	StudioKasten.cs, Name eines Zeichens
 dj-zu	StudioKasten.cs, ebenso
 mehr	SeitePult.cs, Name einer Ansicht
+, Tasten
+Tür
+ Lied
+ Fläche
