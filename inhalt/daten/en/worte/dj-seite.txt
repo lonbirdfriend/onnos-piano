@@ -75,8 +75,6 @@ Welche Datei?	Which file?
 Die Datei ließ sich nicht öffnen.	The file could not be opened.
 Alle Instrumente	All instruments
 Los	Go
-Nach der 4 bist du dran.	You start after 4.
-Jetzt!	Now!
 Es zählt bis 4. Nach der 4 bist du dran, und danach läuft es gleich im Kreis.	It counts to 4. You start after 4, and then it loops straight away.
 Läuft! Klingt gut?	It's running! Sounds good?
 Noch was dazu	Add some more

@@ -8,7 +8,7 @@ partial class Studio {
     // Ein Loop muss nach jedem Tempowechsel neu gestreckt werden
     public void LoopsNach() { if (P != null && loopsBpm != bpm && HatLoops) Neu(); }
     // Der Akkord, der bei diesem Schlag gilt, 0 bis 5
-    int AkkordPult(double schlag) { int t = Math.Max(0, (int)(schlag / Takt)); return P.Stimmung >= 0 ? Stimmungen[P.Stimmung].Value[t % 4] : Harmonie[Math.Max(0, P.AktuelleSzene) * 16 + t % 16]; }
+    internal int AkkordPult(double schlag) { int t = Math.Max(0, (int)(schlag / Takt)); return P.Stimmung >= 0 ? Folge(P.Stimmung)[t % 4] : Harmonie[Math.Max(0, P.AktuelleSzene) * 16 + t % 16]; }
     // Zieht einen klingenden Ton auf den nächsten Ton des Akkords, der dann gilt. Durchgangstöne, die auch vorher nicht zum Akkord gehörten, bleiben
     internal int Heran(int ton, int alt, int neu) { if (alt == neu || alt < 0 || alt > 5 || Drin(ton - Versatz, neu)) return ton; if (!Drin(ton - Versatz, alt) && LeiterDrin(ton - Versatz)) return ton; for (int d = 1; d < 7; d++) { if (Drin(ton - Versatz - d, neu)) return ton - d; if (Drin(ton - Versatz + d, neu)) return ton + d; } return ton; }
     static bool LeiterDrin(int ton) { return Array.IndexOf(weiss, (ton % 12 + 12) % 12) >= 0; } internal int TasteFuer(int ton, Instrument i) { return Taste(Math.Max(0, Math.Min(127, ton)), i, Karte(i)); }

@@ -9,7 +9,7 @@ using System.Windows.Media;
 namespace Klavier {
 partial class Studio {
     // Eine Zahl für beides: 0 bis 5 sind die Stimmungen, ab EigeneAb steckt eine eigene Folge darin (vier Akkorde, jeder 0 bis 5)
-    const int EigeneAb = 1000; public static bool FolgeGilt(int n) { return n >= 0 && n < Stimmungen.Length || n >= EigeneAb && n < EigeneAb + 1296; }
+    internal const int EigeneAb = 1000; public static bool FolgeGilt(int n) { return n >= 0 && n < Stimmungen.Length || n >= EigeneAb && n < EigeneAb + 1296; }
     public static int[] Folge(int n) { if (n < Stimmungen.Length) return Stimmungen[n].Value; n -= EigeneAb; return new[] { n / 216 % 6, n / 36 % 6, n / 6 % 6, n % 6 }; }
     public static int FolgeNr(int[] f) { int s = Array.FindIndex(Stimmungen, x => x.Value.SequenceEqual(f)); return s >= 0 ? s : EigeneAb + ((f[0] * 6 + f[1]) * 6 + f[2]) * 6 + f[3]; }
     public string FolgeText(IEnumerable<int> f) { return string.Join("  ", f.Select(Akkord).ToArray()); }
