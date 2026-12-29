@@ -71,7 +71,11 @@ partial class Fenster {
             Wechsle("DJ-Set"); if (dj.Spielt) dj.Halt(); ruhe(); if (ActualHeight >= 700) ok("Das Publikum ist von Anfang an da: " + pubHalle.ActualHeight, pubHalle.IsVisible && pubHalle.ActualHeight >= 60 && brett.Ort(0, 0).Height >= 56); else ok("Kein Platz fürs Publikum, die Kacheln gehen vor", !pubHalle.IsVisible); if (DjDruecke(djLeiste, "Publikum zeigen oder ausblenden")) { ruhe(); ok("Ausgeblendet und gemerkt", !pubHalle.IsVisible && Stand.Hole("djpubweg") == 1); DjDruecke(djLeiste, "Publikum zeigen oder ausblenden"); ruhe(); ok("Wieder da", pubHalle.IsVisible && Stand.Hole("djpubweg") == 0); }
             Action auf = () => { ok("Der Auftritt geht auf", DjDruecke(djLeiste, "Auftritt") || DjDruecke(djLeiste, "Spiel vor Publikum")); ruhe(); ok("Der Plan liegt da", auftritt != null && auPlan.Count >= 4); auPlan = auPlan.Skip(1).Take(2).ToList(); foreach (var x in auPlan) x.Takte = 1; auftritt.VonAllein = true; AuftrittLos(); AuftrittWeiter(); Warte(400); AuftrittWeiter(); ok("Der Auftritt läuft", bis(() => auftritt.Phase == "spielt" && dj.Spielt, 8000)); Warte(600); foto("dj-auftritt"); ok("und hört von allein auf", bis(() => auftritt.Phase == "fertig", 25000)); ruhe(); foto("dj-auftritt-ende"); };
             auf(); dj.Halt(); ok("Der Mitschnitt gehört dem Auftritt, auch nach nochmal Anhalten", djSchnitt != null && pult.HatAuftritt && decke.Visibility != Visibility.Visible); ok("Als Musikdatei", DjDruecke(auftritt.Tafel, "Als Musikdatei")); ruhe(); decke.BeginAnimation(OpacityProperty, null); decke.Opacity = 1; foto("dj-auftritt-datei"); djExportiert = null; ok("Name und los", DjDruecke(decke, "Musikdatei machen"));
-            bis(() => !rechnet, 90000); ok("Die Musikdatei wird fertig: " + exportProzent + " %, " + HinweisText, !rechnet && djExportiert != null);
+            bis(() => {
+#if NETZ
+                Thread.Sleep(5); // nur so kommen im Prüfstand die Meldungen vom Klangmotor an
+#endif
+                return !rechnet; }, 90000); ok("Die Musikdatei wird fertig: " + exportProzent + " %, " + HinweisText, !rechnet && djExportiert != null);
 #if !NETZ
             var mf = djExportiert == null ? null : new FileInfo(djExportiert); ok("und ist nicht leer: " + (mf == null ? 0 : mf.Length / 1000) + " kB", mf != null && mf.Exists && mf.Length > 30000 && mf.FullName.StartsWith(ordner));
 #endif
