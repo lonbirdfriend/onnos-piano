@@ -149,3 +149,4 @@ Dein Set lässt sich gerade nicht sichern. Ist die Festplatte voll?	Your set can
 Dein letztes Set war beschädigt. Die kaputte Datei heißt jetzt „{0}“, weggeworfen ist nichts.	Your last set was damaged. The broken file is now called “{0}”, nothing was thrown away.
 Das Set ließ sich nicht öffnen. {0}	The set could not be opened. {0}
 Hier ist noch nichts. Speichere ein Set, dann findest du es hier wieder.	Nothing here yet. Save a set and you'll find it here.
+ein Takt	one bar

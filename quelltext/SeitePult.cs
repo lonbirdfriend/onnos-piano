@@ -64,7 +64,7 @@ partial class Fenster {
 
     // ---------- „Mehr“ ----------
     TextBlock djTempoText; readonly List<double> djTippt = new List<double>();
-    static readonly string[][] djRaster = { new[] { "0", "sofort" }, new[] { "1", "Schlag" }, new[] { "4", "Takt" }, new[] { "16", "4 Takte" } };
+    static readonly string[][] djRaster = { new[] { "0", "sofort" }, new[] { "1", "Schlag" }, new[] { "4", "ein Takt" }, new[] { "16", "4 Takte" } };
     FrameworkElement DjMehrBau() {
         var s = new StackPanel { Margin = new Thickness(0, 0, 8, 6) }; double b = DjBreite - 14 - 12; Action<string> titel = t => s.Children.Add(Ui.Rand(Ui.Fett(t, 13.5, F.Text2), 2, s.Children.Count == 0 ? 0 : 14, 0, 6)); Func<string, string, Action, Button> rund = (z, tipp, a) => { var k = DjKnopf(z, null, tipp, a); k.Margin = new Thickness(0); return k; };
         titel("Tempo"); djTempoText = Ui.Fett(Spr.Roh(Math.Round(dj.Bpm).ToString()), 24); djTempoText.Width = 56; djTempoText.TextAlignment = TextAlignment.Center; var tippen = DjKnopf("button-finger", "Tippen", "Tipp im Takt mit, dann stimmt das Tempo", DjTempoTippen); tippen.Margin = new Thickness(8, 0, 0, 0); s.Children.Add(Ui.Reihe(rund("ph-minus-bold", "Langsamer", () => DjTempo(dj.Bpm - 1)), djTempoText, rund("ph-plus-bold", "Schneller", () => DjTempo(dj.Bpm + 1)), tippen));
