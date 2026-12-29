@@ -30,7 +30,7 @@ partial class Fenster {
         if (strg && e.IsRepeat && new[] { Key.C, Key.X, Key.V, Key.D, Key.A, Key.S }.Contains(e.Key)) { e.Handled = true; return; } // liegen gelassene Taste
         if (NotenTaste(e, strg, weg)) { e.Handled = true; return; }
         if (strg && e.Key == Key.Z) StudioZurueck(false); else if (strg && e.Key == Key.Y || e.Key == Key.Z && Keyboard.Modifiers == (ModifierKeys.Control | ModifierKeys.Shift)) StudioZurueck(true); else if (strahl.Alle.Count == 0 && (weg || strg && (e.Key == Key.C || e.Key == Key.X || e.Key == Key.D))) Hinweis(weg ? "ph-trash-bold" : "st-kopie", "Klick erst einen Baustein im Song an.", cGelb);
-        else if (strg && e.Key == Key.D) BlockKopie(); else if (strg && e.Key == Key.S) StudioSpeichern(); else if (weg) BlockWeg(); else if (e.Key == Key.Escape && effektVon != null) EffekteZu(); else if (e.Key == Key.Escape) { strahl.Waehle(null); studio.ProbeAus(); } else if (!FeinTaste(e, strg)) return; e.Handled = true; }
+        else if (strg && e.Key == Key.D) BlockKopie(); else if (strg && e.Key == Key.S) StudioSpeichern(); else if (weg) BlockWeg(); else if (e.Key == Key.Escape && effektVon != null) EffekteZu(); else if (RahmenTaste(e)) { } else if (e.Key == Key.Escape) { strahl.Waehle(null); studio.ProbeAus(); } else if (!FeinTaste(e, strg)) return; e.Handled = true; }
     // Beim Strich: solange der Song läuft, ist das die Stelle, die gerade klingt
     double Strichstelle { get { return Math.Max(0, studio.Spielt ? studio.Pos : studio.Anfang); } }
     // Strg+V: dort, wo die Maus über den Spuren steht, sonst beim Strich

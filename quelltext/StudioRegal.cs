@@ -79,13 +79,4 @@ class StudioLichter : FrameworkElement {
                 d.DrawRoundedRectangle(F.Zart(Brushes.White, Math.Round(.55 * stark, 2)), null, new Rect(5, y + (zh - m) / 2, m, m), m * .28, m * .28); double h = (zh - 10) * stark; d.DrawRoundedRectangle(F.Pinsel(c), null, new Rect(k - 9, y + zh - 5 - h, 3, h), 1.5, 1.5);
                 if (!da) continue; var r = z.Ort(b); double li = Math.Max(k, r.X), re = Math.Min(z.ActualWidth, r.Right); if (re > li + 2) d.DrawRoundedRectangle(F.Zart(Brushes.White, Math.Round(.26 * stark, 2)), null, new Rect(li, r.Y, re - li, r.Height), 8, 8); double g = (zh * .32 + 7) * (.5 + .7 * stark); d.PushClip(F.Kasten(new Rect(k, 0, Math.Max(1, z.ActualWidth - k), z.ActualHeight))); d.DrawEllipse(Schein(F.Misch(c, Colors.White, .35)), null, new Point(x, y + zh / 2), g * 1.5, g); d.DrawEllipse(Brushes.White, null, new Point(x, y + zh / 2), 1.6 + 2.6 * stark, 1.6 + 2.6 * stark); d.Pop(); } } }
 }
-
-// Aussteuerung in zwei Reihen Lämpchen, links und rechts. Der höchste Wert bleibt kurz stehen
-class Aussteuerung : FrameworkElement {
-    double l, r, hl, hr; string bild; public Aussteuerung() { Height = 22; Width = 96; }
-    public void Takt(double sek, bool an) { float a = 0, b = 0; if (an) Pegelmesser.Lies(out a, out b); Setze(a, b, sek); }
-    public void Setze(double a, double b, double sek) { l = Math.Max(a, l - sek * 1.6); r = Math.Max(b, r - sek * 1.6); hl = Math.Max(l, hl - sek * .35); hr = Math.Max(r, hr - sek * .35); int n = 14; var s = Lampen(l, n) + "|" + Lampen(r, n) + "|" + Lampen(hl, n) + "|" + Lampen(hr, n); if (s == bild) return; bild = s; InvalidateVisual(); }
-    static int Lampen(double v, int n) { return v < .004 ? 0 : (int)Math.Max(0, Math.Min(n, Math.Round(n * (1 + 20 * Math.Log10(v) / 42)))); }
-    protected override void OnRender(DrawingContext d) { int n = 14; double b = ActualWidth / n; for (int k = 0; k < 2; k++) { int an = Lampen(k == 0 ? l : r, n), h = Lampen(k == 0 ? hl : hr, n); for (int i = 0; i < n; i++) { var c = i < n - 4 ? F.C("#6FD08C") : i < n - 1 ? F.C("#FFC857") : F.C("#FF5D6C"); bool ja = i < an || i == h - 1; d.DrawRoundedRectangle(ja ? F.Pinsel(c) : F.B("#1B2C3E"), null, new Rect(i * b, k * 11 + 1, b - 2, 8), 2, 2); } } }
-}
 }

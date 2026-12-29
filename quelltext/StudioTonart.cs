@@ -101,7 +101,6 @@ partial class Fenster {
     bool passtAn; volatile int[] passtTafel; string passtBild = ""; Button passtKnopf; static readonly Brush passtGruen = F.B("#3FBF8A"), passtHeim = F.B("#1FA873"), passtBlau = F.B("#3D7BFF");
     int PasstWahl { get { return Math.Max(0, Math.Min(Leiter.Alle.Length - 1, Stand.Hole("passt:leiter"))); } } bool PasstRutscht { get { return Stand.Hole("passt:nurlicht") == 0; } }
     UIElement PasstKnopf() { passtKnopf = Ui.Knopf("ph-magnet-fill", "Passt immer", PasstKlick); passtKnopf.FontSize = 14; passtKnopf.Padding = new Thickness(12, 8, 13, 8); passtKnopf.Margin = new Thickness(16, 0, 0, 0); passtKnopf.ToolTip = Tipp("Spiel zum Song mit. Die passenden Tasten leuchten, und falsche Töne gibt es nicht."); return passtKnopf; }
-    void PasstPlatz(bool tastenDa) { if (passtKnopf == null) return; bool eng = schmal && tastenDa; studioTempo.Width = eng ? 64 : 110; passtKnopf.Margin = new Thickness(eng ? 8 : 16, 0, 0, 0); } // neben der Oktave ist es sonst zu voll
     void PasstKlick() { if (studio == null || tab != "Studio") return; if (passtAn && kasten == "passt") PasstAus(); else if (!studio.NimmtAuf) PasstZeigen(); }
     void PasstZeigen() { passtAn = true; kasten = "passt"; if (strahl != null) { strahl.SpurWahl = -1; strahl.InvalidateVisual(); } PasstNeu(); StudioLinksZeigen(); }
     void PasstAus() { FrageSchluss(); passtAn = false; if (kasten == "passt") kasten = "fertig"; PasstNeu(); StudioLinksZeigen(); }
