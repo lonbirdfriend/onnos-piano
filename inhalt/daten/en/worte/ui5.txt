@@ -107,6 +107,7 @@ Da war kein Ton. Der Baustein ist wie vorher.	There was no note. The block is as
 Töne ändern (Doppelklick)	Edit notes (double-click)
 Klick erst einen Baustein im Song an.	Click a block in the song first.
 Klick den Baustein mit der rechten Maustaste an. Dann kannst du ihn höher oder tiefer machen, verdoppeln oder etwas dazuspielen.	Right-click the block. Then you can move it up or down, duplicate it or play something on top.
+Halt den Finger lange auf den Baustein. Dann kannst du ihn höher oder tiefer machen, verdoppeln oder etwas dazuspielen.	Press and hold the block. Then you can move it up or down, double it or play something along.
 Einzählen: {0}	Count-in: {0}
 Drück auf „{0}“. Dann wird eingezählt, und du spielst im Takt mit.	Press “{0}”. There’s a count-in, then you play along in time.
 Gesucht ist {0}. Die Taste leuchtet.	Looking for {0}. The key is lit.
@@ -123,3 +124,20 @@ Das war {0}. Gesucht ist {1}, die Tasten leuchten jetzt.	That was {0}. You’re 
 Der Name stimmt, aber es ist die falsche Oktave. Die richtige Taste leuchtet.	Right name, wrong octave. The correct key is lit.
 Das war {0}. Gesucht ist {1}, die Taste leuchtet.	That was {0}. You’re after {1}, and the key is lit.
 Die Taste leuchtet.	The key is lit.
+# --- Klavier übers Mikrofon ---
+Klavier am Mikrofon	Piano by microphone
+Klavier übers Mikrofon	Piano by microphone
+Das Mikrofon ist weg. Schalte das Zuhören neu ein, wenn es wieder da ist.	The microphone has gone. Switch listening back on once it returns.
+Ich höre nichts. Stell das Gerät näher ans Klavier.	I can’t hear anything. Move this device closer to the piano.
+Ich höre zu. Spiel ein paar Töne, die Tasten oben leuchten mit.	I’m listening. Play a few notes and the keys above will light up.
+Klavier ohne Kabel	A piano without a cable
+Ein echtes Klavier oder ein Keyboard ohne USB? Dann hört das Mikrofon zu. Das geht mit einzelnen Tönen sehr gut, mit vollen Griffen meistens. Der Ton bleibt auf dem Gerät.	A real piano, or a keyboard without USB? Then the microphone listens. It copes very well with single notes and mostly with full chords. The sound stays on your device.
+Am besten steht das Gerät auf dem Klavier und es ist sonst still im Zimmer. Für Loops und Aufnahmen im Studio brauchst du ein Keyboard mit Kabel.	It works best with this device on the piano and an otherwise quiet room. Loops and studio recordings need a keyboard with a cable.
+Lautsprecher	Speakers
+Mit Kopfhörern spielt die Begleitung mit. Über Lautsprecher schweigt sie, sonst hört das Mikrofon sie auch.	With headphones you get the accompaniment. Through speakers it stays silent, or the microphone would hear it too.
+Nicht mehr zuhören	Stop listening
+Ich höre deinem Klavier zu. Spiel einfach los.	I’m listening to your piano. Just start playing.
+Ein echtes Klavier ohne Kabel geht auch: Dann hört das Mikrofon zu.	A real piano with no cable works too: the microphone listens instead.
+Das Mikrofon hört deinem Klavier zu. Was du spielst, zählt in Songs und Übungen.	The microphone is listening to your piano. What you play counts in songs and exercises.
+Das Mikrofon läuft nur, solange im Studio ein eigener Klang aufgenommen wird oder das Programm deinem Klavier zuhört, weil du es eingeschaltet hast. Beim Zuhören wird nichts gespeichert.	The microphone only runs while you are recording a sound of your own in the studio, or while the program is listening to your piano because you switched that on. Listening saves nothing.
+Alles da: jedes Stück, jeder Hut, jedes Zimmer.	It's all here: every item, every hat, every room.

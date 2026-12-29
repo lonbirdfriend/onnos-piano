@@ -25,7 +25,7 @@ static class Kontext {
     // Punkt gilt in den Maßen des Elements. Passt das Menü nicht hin, klappt es zur anderen Seite
     public static void Zeige(FrameworkElement wo, Point p, params Eintrag[] eintraege) {
         Zu(); var l = eintraege.Where(e => e != null).ToList(); if (l.All(e => e.Tu == null && e.Teile == null)) return; var w = Window.GetWindow(wo); var g = w == null ? null : w.Content as Grid; if (g == null) return;
-        fenster = w; grund = g; liste = l.ToArray(); ort = wo.TranslatePoint(p, g); wahl = -1; knoepfe.Clear(); bool eng = g.ActualHeight < 720; double hoch = eng ? 29 : 33;
+        fenster = w; grund = g; liste = l.ToArray(); ort = wo.TranslatePoint(p, g); wahl = -1; knoepfe.Clear(); bool eng = g.ActualHeight < 720; double hoch = Daumen.Hat ? 42 : eng ? 29 : 33;
         var s = new StackPanel(); foreach (var e in l) s.Children.Add(Zeile(e, hoch)); var rollen = new ScrollViewer { Content = s, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, PanningMode = PanningMode.VerticalOnly, Focusable = false, MaxHeight = Math.Max(120, g.ActualHeight - 24) };
         karte = new Border { Child = rollen, Background = F.B("#22364A"), BorderBrush = F.B("#4A657E"), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(14), Padding = new Thickness(5), HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top, MinWidth = 212 }; TextOptions.SetTextFormattingMode(karte, TextFormattingMode.Ideal);
         schicht = new Grid { Background = Brushes.Transparent }; if (g.RowDefinitions.Count > 1) Grid.SetRowSpan(schicht, 99); if (g.ColumnDefinitions.Count > 1) Grid.SetColumnSpan(schicht, 99); schicht.Children.Add(karte); g.Children.Add(schicht);

@@ -29,8 +29,9 @@ class Quelle { public string Roh, Name; public int Platz, Kanaele; public bool N
 partial class Fenster {
     readonly Dictionary<string, Quelle> quellen = new Dictionary<string, Quelle>(); Quelle tonVon; readonly double[] midiSeit = new double[128];
     // Läuft im MIDI-Faden
-    Quelle QuelleJetzt() {
-        var roh = midi.Quelle == "" ? Geraet.Roh : midi.Quelle; lock (quellen) { Quelle q; if (quellen.TryGetValue(roh, out q)) return q; q = new Quelle { Roh = roh, Name = Geraet.Sauber(roh), Platz = quellen.Count % 3, Neben = Geraet.IstNeben(roh), A500 = Geraet.IstA500(roh), Pads = Geraet.IstPads(roh) }; return quellen[roh] = q; } }
+    Quelle QuelleJetzt() { return QuelleVon(midi.Quelle == "" ? Geraet.Roh : midi.Quelle); }
+    Quelle QuelleVon(string roh) {
+        lock (quellen) { Quelle q; if (quellen.TryGetValue(roh, out q)) return q; q = new Quelle { Roh = roh, Name = Geraet.Sauber(roh), Platz = quellen.Count % 3, Neben = Geraet.IstNeben(roh), A500 = Geraet.IstA500(roh), Pads = Geraet.IstPads(roh) }; return quellen[roh] = q; } }
     void QuellenNeu() { lock (quellen) quellen.Clear(); }
     // Ist das ein Tastenton? Falsch: Knopf oder Pad, dann ist alles Nötige schon getan
     bool NurTasten(Quelle q, int typ, int kanal, int a, int b) {

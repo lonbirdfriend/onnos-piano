@@ -11,7 +11,7 @@ What is in it:
 - 55 instruments, a looper with beats, and a studio with about 2,900 blocks for building your own songs
 - Onno, an East Frisian seagull with opinions. He lives in a tea room you can furnish. Practising earns Kluntjes, his play money. Real money cannot buy them
 
-The program speaks German and English. It works with any keyboard or digital piano that has USB MIDI. A mouse and a computer keyboard are enough to try it out. It was developed with a Roland A-500S (49 keys), other sizes have only been tested with simulated input.
+The program speaks German and English. It works with any keyboard or digital piano that has USB MIDI. An acoustic piano works too: switch on “Piano by microphone” and the program listens, on your device only. A mouse and a computer keyboard are enough to try it out. It was developed with a Roland A-500S (49 keys), other sizes have only been tested with simulated input.
 
 It all began as a Christmas present for a little cousin. We liked it so much that we just kept building.
 

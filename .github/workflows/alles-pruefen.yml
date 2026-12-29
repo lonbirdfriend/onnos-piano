@@ -21,7 +21,7 @@ jobs:
           - haupt2 effekt tour frei onno
           - studio noten tonart kind profile
           - singen stimme leben suche verstecke okto songs
-          - ueben spiel erwachsen teilen texte anfang start online tasten
+          - ueben spiel erwachsen teilen texte anfang start online tasten mikro
     steps:
       - uses: actions/checkout@v4
       - name: Übersetzen

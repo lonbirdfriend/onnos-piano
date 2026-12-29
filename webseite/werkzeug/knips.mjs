@@ -3,7 +3,7 @@ import { spawn, execFileSync } from 'child_process'; import fs from 'fs'; import
 const EDGE = process.env.KNIPS_BROWSER || ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(x => fs.existsSync(x)), AUS = process.env.KNIPS_AUS || path.join(os.tmpdir(), 'onno-webseite');
 fs.mkdirSync(AUS, { recursive: true }); const port = 9300 + Math.floor(Math.random() * 500), profil = path.join(AUS, 'edge' + port); const extra = (process.env.EDGE_EXTRA || '').split(' ').filter(Boolean);
 const kind = spawn(EDGE, ['--headless=new', '--remote-debugging-port=' + port, '--user-data-dir=' + profil, '--no-first-run', '--no-default-browser-check', '--disable-extensions', '--mute-audio', '--hide-scrollbars', '--force-color-profile=srgb', ...extra, 'about:blank'], { stdio: 'ignore' });
-const warte = ms => new Promise(r => setTimeout(r, ms)); let ziel; for (let i = 0; i < 60 && !ziel; i++) { await warte(200); try { ziel = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x => x.type === 'page'); } catch { } }
+const warte = ms => new Promise(r => setTimeout(r, ms)); let ziel; for (let i = 0; i < 200 && !ziel; i++) { await warte(200); try { ziel = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x => x.type === 'page'); } catch { } }
 const ws = new WebSocket(ziel.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r); let nr = 0; const offen = new Map(), meldungen = [], anfragen = [];
 ws.onmessage = e => { const m = JSON.parse(e.data), p = m.params;
   if (m.id) { const o = offen.get(m.id); offen.delete(m.id); m.error ? o[1](new Error(JSON.stringify(m.error))) : o[0](m.result); }

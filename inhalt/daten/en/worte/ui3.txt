@@ -569,6 +569,7 @@ Langsam lauter	Slowly louder
 Ab hier ausklingen	Fade out from here
 Wellen	Waves
 Tipp: Die rechte Maustaste kann hier noch viel mehr.	Tip: the right mouse button can do a great deal more here.
+Tipp: Halt den Finger lange auf einen Baustein, da steckt noch viel mehr drin.	Tip: hold your finger on a block. There’s a great deal more in there.
 Dahinter liegt schon ein Baustein.	There’s already a block right after it.
 {0} (meins)	{0} (mine)
 Jetzt gehört er dir: Was du an seinen Tönen änderst, ändert nur ihn.	It’s yours now: change its notes and nothing else changes.

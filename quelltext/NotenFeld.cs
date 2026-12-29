@@ -8,14 +8,14 @@ using System.Windows.Media;
 using System.Windows.Threading;
 
 namespace Klavier {
-class NotenFeld : FrameworkElement {
+partial class NotenFeld : FrameworkElement {
     public const double Lineal = 17, Balken = 9; readonly Studio s; readonly DrawingVisual strich = new DrawingVisual(); public Baustein B; public Muster Bild; public readonly HashSet<LNote> Wahl = new HashSet<LNote>(); // Bild: das Muster selbst oder, solange noch nichts geändert ist, eine geebnete Kopie davon
     public bool Alle, Halb, TestStrg; public Action Geaendert; public Action<string> Sagt; public Action<Point> Menue; public double Ab, Schlag = 40, Tief; int[] hoehen = new int[0]; string[] namen = new string[0]; bool gepasst; double letzte = .5; Action still; readonly DispatcherTimer ruhe = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(280) };
     public NotenFeld(Studio s) { this.s = s; ClipToBounds = true; Focusable = false; AddVisualChild(strich); ruhe.Tick += (o, e) => Still(); Unloaded += (o, e) => Still(); SizeChanged += (o, e) => { if (!gepasst && ActualWidth > 100) { gepasst = true; Passe(); } else if (e.PreviousSize.Height > 0) Tief += (e.PreviousSize.Height - e.NewSize.Height) / 2; Halte(); }; }
     protected override int VisualChildrenCount { get { return 1; } } protected override Visual GetVisualChild(int i) { return strich; }
     protected override HitTestResult HitTestCore(PointHitTestParameters p) { return new PointHitTestResult(this, p.HitPoint); }
     public double Rand { get { return Bild != null && (Bild.Beat || Bild.IstKlang) ? 96 : 40; } } double Breite { get { return Math.Max(10, ActualWidth - Rand); } } double Unten { get { return Eng ? Balken : 0; } } bool Eng { get { return B != null && Schlag * B.Lang > Breite + 1; } } double Hoch_ { get { return Math.Max(10, ActualHeight - Lineal - Unten); } }
-    public double Zeile { get { return Math.Max(Bild != null && Bild.Beat ? 13 : 15, Math.Min(26, Hoch_ / Math.Max(1, hoehen.Length))); } } public double Ort(double t) { return Rand + (t - Ab) * Schlag; } double Zeit(double x) { return (x - Rand) / Schlag + Ab; } public int[] Hoehen { get { return hoehen; } }
+    public double Zeile { get { return Math.Max(Daumen.Hat ? 22 : Bild != null && Bild.Beat ? 13 : 15, Math.Min(26, Hoch_ / Math.Max(1, hoehen.Length))); } } public double Ort(double t) { return Rand + (t - Ab) * Schlag; } double Zeit(double x) { return (x - Rand) / Schlag + Ab; } public int[] Hoehen { get { return hoehen; } }
     public Point Bei(double t, int hoehe) { return new Point(Ort(t), Lineal + (Array.IndexOf(hoehen, hoehe) + .5) * Zeile - Tief); } // Mitte der Zeile, für den Selbsttest
     int ZeileBei(double y) { int n = (int)Math.Floor((y - Lineal + Tief) / Zeile); return y < Lineal || y > ActualHeight - Unten || n < 0 || n >= hoehen.Length ? -1 : n; }
 
@@ -65,7 +65,7 @@ class NotenFeld : FrameworkElement {
     // zug: 1 Note gedrückt, 2 verschieben, 3 Länge, 4 gerade gesetzt, 5 Rahmen, 6 Schläge malen, 7 Schläge wegwischen, 8 Zeitleiste, 9 Rollbalken
     int zug, runde, zelle; Point ab, bis; bool geaendert; LNote neu; List<Alt> alte = new List<Alt>(); class Alt { public LNote N; public double T, D; public int M, Zeile, Hoehe; }
     bool Dazu { get { return TestStrg || (Keyboard.Modifiers & (ModifierKeys.Control | ModifierKeys.Shift)) != 0; } }
-    bool Finde(Point p, out Stelle s1, out bool rand) { s1 = default(Stelle); rand = false; bool da = false; int z = ZeileBei(p.Y); if (z < 0 || p.X < Rand) return false; foreach (var x in Stellen()) { if (x.Hoehe != hoehen[z]) continue; var r = Kasten(x, z); if (p.X < r.X - 1 || p.X > r.Right + 1) continue; da = true; s1 = x; rand = !Bild.Beat && r.Right - p.X < Math.Min(9, r.Width * .35); } return da; }
+    bool Finde(Point p, out Stelle s1, out bool rand) { s1 = default(Stelle); rand = false; bool da = false; int z = ZeileBei(p.Y); if (z < 0 || p.X < Rand) return false; foreach (var x in Stellen()) { if (x.Hoehe != hoehen[z]) continue; var r = Kasten(x, z); if (p.X < r.X - 1 || p.X > r.Right + 1) continue; da = true; s1 = x; rand = !Bild.Beat && r.Right - p.X < Math.Min(Daumen.Mass(9, 14), r.Width * .35); } return da; }
     // Vor der ersten Änderung eines Handgriffs: ein Schritt zurück, und das Muster ist ab jetzt ein eigenes
     void Fang() { if (geaendert) return; geaendert = true; s.Merke(); Bild = s.Baue(B, Alle, Bild); quelle = B.M; }
     void Nach() { Bild.Bild = null; s.Neu(); InvalidateVisual(); if (Geaendert != null) Geaendert(); }

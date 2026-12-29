@@ -37,7 +37,7 @@ jobs:
       - name: Selbsttest, Texte, Lektionen und Pakete
         shell: bash
         timeout-minutes: 40
-        run: mkdir -p ausgabe/pruefung/klaenge && cp klaenge-klein/{GeneralUser-GS,fluegel}.sf3 ausgabe/pruefung/klaenge/ && bash werkzeug/pruefen.sh ausgabe/pruefung "$RUNNER_TEMP/selbsttest"
+        run: mkdir -p ausgabe/pruefung/klaenge && cp klaenge-klein/{GeneralUser-GS,fluegel}.sf3 ausgabe/pruefung/klaenge/ && mkdir -p ausgabe/pruefung/daten/studio/klaenge && cp -r klaenge-klein/studio/. ausgabe/pruefung/daten/studio/klaenge/ && bash werkzeug/pruefen.sh ausgabe/pruefung "$RUNNER_TEMP/selbsttest"
       - name: Ergebnisse und Bilder aufheben
         if: always()
         uses: actions/upload-artifact@v4

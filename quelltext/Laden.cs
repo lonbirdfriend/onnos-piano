@@ -26,6 +26,12 @@ static class Laden {
     static int Seit(string key) { return Stand.Hole("hab:" + key); }
     public static bool Hat(Stueck s) { return s.Preis == 0 || Seit(s.Key) > 0; }
     public static bool Kauf(string key, int preis) { if (Geld < preis || Seit(key) > 0) return false; Stand.Setze("muenzen", Geld - preis); Stand.Setze("hab:" + key, Math.Max(1, TagNr(DateTime.Now) + 10)); if (Klimper != null) Klimper(-preis); return true; }
+    // Zum Vorführen: Wer im Konto als Admin eingetragen ist, hat alles. Jeder Start füllt auf, was inzwischen dazugekommen ist. Verdientes und Möbel, die schon stehen, bleiben, wie sie sind
+    public static readonly string[] Spiele = { "fang", "huhn", "deich", "rennen", "flug", "krabben" };
+    public static bool AllesDa() {
+        bool neu = Stand.Hole("alles") == 0; Action<string> hab = k => { if (Seit(k) == 0) Stand.Setze("hab:" + k, 1); }; foreach (var d in Ding.Alle.Where(x => x.Preis > 0)) for (int i = 0; i < d.Paletten.Count; i++) hab(new Stueck { D = d, F_ = i }.Key);
+        foreach (var s in OnnoStimme.Alle.Where(x => x.Preis > 0)) hab(s.Id); foreach (var w in Witzpaket.Alle) hab(w.Id + ":0"); foreach (var s in Spiele) hab("spiel-" + s + ":0");
+        if (Stand.Hole("zimmer") < Zimmer.Hoechstens - 1) Stand.Setze("zimmer", Zimmer.Hoechstens - 1); if (Zimmer.Schuld > 0) Stand.Setze("kredit", 0); if (Geld < 9999) Stand.Setze("muenzen", 9999); if (neu) Stand.Setze("alles", 1); return neu; }
     public static IEnumerable<Stueck> Besitz(params string[] plaetze) { foreach (var d in Ding.Alle) if (plaetze.Contains(d.Platz) && !(d.Id == "spielautomat" && Spielzeit.Aus)) for (int i = 0; i < d.Paletten.Count; i++) { var s = new Stueck { D = d, F_ = i }; if (Hat(s)) yield return s; } foreach (var k in Gesetzt("hab:").Where(x => x.Contains(":" + "10"))) { var s = Stueck.Aus(k); if (s != null && s.F_ >= Ding.Bunt && plaetze.Contains(s.D.Platz)) yield return s; } }
     static IEnumerable<string> Gesetzt(string anfang) { return Stand.Alle(anfang).Where(x => x.Value > 0).Select(x => x.Key.Substring(anfang.Length)).ToArray(); }
     public static Stueck An(string platz) { platz = Zimmer.Platz(platz); foreach (var k in Gesetzt("an:" + platz + ":")) { var s = Stueck.Aus(k); if (s != null) return s; } return null; }

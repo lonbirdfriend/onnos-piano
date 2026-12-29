@@ -114,7 +114,7 @@ partial class Fenster {
     void VorspielAus() { if (!vorspiel) return; vorspiel = false; modus = vorgabe.Modus; VonVorn(); }
     public void Start() { if (lied == null) return; if (auswertung != null) DeckeZu(); if (laeuft) { Pause(); return; } if (fertig) VonVorn(); if (modus == "mitspielen" && (vorgabe == null || !vorgabe.Frei) && T >= AbStart) { zaehlBis = Math.Max(zaehlBis, T); T = zaehlBis - Vorlauf(zaehlBis); klick = int.MinValue; } zaehlText = modus == "mitspielen" && (vorgabe == null || !vorgabe.Frei) && tippt == null ? "" : null; laeuft = true; letzte = Uhrzeit; Tontakt(); StartText("Pause"); }
     List<Note> Gruppe() { var e = lied.Noten.FirstOrDefault(n => n.Mein && !n.Ok && !n.Ueber); return e == null ? new List<Note>() : lied.Noten.Where(n => n.Mein && !n.Ok && !n.Ueber && Math.Abs(n.T - e.T) < .03).ToList(); }
-    void Bildtakt() { TastenGleiten(); if (laeuft) { Vorruecken(); Zeichne(); } else OktoTakt(); }
+    void Bildtakt() { LauschBild(); TastenGleiten(); if (laeuft) { Vorruecken(); Zeichne(); } else OktoTakt(); }
     // Die Begleitung hängt nicht am Bild: Ein eigener Takt rückt das Lied alle paar Millisekunden vor, auch wenn das Malen länger dauert
     long uhrVor; long Uhrzeit { get { return uhrwerk.ElapsedMilliseconds + uhrVor; } } // uhrVor: Zeitraffer, nur für den Selbsttest
     bool ohneBild; void Vorruecken() { if (laeuft) { long j = Uhrzeit; double dt = Math.Min(.1, (j - letzte) / 1000.0); letzte = j; ohneBild = true; try { Schritt(dt); } finally { ohneBild = false; } } }
@@ -124,8 +124,8 @@ partial class Fenster {
         for (int i = klingend.Count - 1; i >= 0; i--) if (T >= KlingtBis(klingend[i])) { klang.Aus(klingend[i].Kanal, klingend[i].M); klingend.RemoveAt(i); }
         foreach (var n in lied.Noten) {
             if (n.T > T) break; if (n.Ueber) continue;
-            if (!n.Mein && !n.Gespielt) { n.Gespielt = true; if (n.Hand == 'x' && !Band) continue; klingend.RemoveAll(k => k.M == n.M && k.Kanal == n.Kanal); klang.An(n.Kanal, n.M, n.Hand == 'x' ? Math.Max(20, n.V * 3 / 5) : modus == "hoeren" ? VortragLaut(n) : 58); klingend.RemoveAll(x => x.M == n.M && x.Kanal == n.Kanal); /* sonst beendet der alte Ton den neuen */ klingend.Add(n); }
-            if (n.Mein && !n.Ok && modus == "mitspielen" && (T - n.T) / Tempo > Toleranz + klang.Verzug && !n.Vorbei) { n.Vorbei = true; if (n != knapp) Live("Verpasst"); }
+            if (!n.Mein && !n.Gespielt) { n.Gespielt = true; if (n.Hand == 'x' && !Band || LauschStill && modus != "hoeren") continue; klingend.RemoveAll(k => k.M == n.M && k.Kanal == n.Kanal); klang.An(n.Kanal, n.M, n.Hand == 'x' ? Math.Max(20, n.V * 3 / 5) : modus == "hoeren" ? VortragLaut(n) : 58); klingend.RemoveAll(x => x.M == n.M && x.Kanal == n.Kanal); /* sonst beendet der alte Ton den neuen */ klingend.Add(n); }
+            if (n.Mein && !n.Ok && modus == "mitspielen" && (T - n.T) / Tempo > Toleranz + klang.Verzug + (Lauscht ? .25 : 0) && !n.Vorbei) { n.Vorbei = true; if (n != knapp) Live("Verpasst"); }
         }
         if (T >= AbEnde + (vorgabe != null && vorgabe.Frei ? 0 : vorspiel ? .5 : abVon >= 0 && modus != "mitspielen" ? .05 : .3) && (gr == null || Gruppe().Count == 0)) Geschafft(); if (!ohneBild) Zeichne();
     }

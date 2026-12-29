@@ -18,7 +18,7 @@
 	<key>NSSupportsAutomaticTermination</key><false/>
 	<key>NSSupportsSuddenTermination</key><false/>
 	<key>ITSAppUsesNonExemptEncryption</key><false/>
-	<key>NSMicrophoneUsageDescription</key><string>Damit nimmst du im Studio eigene Klänge auf, zum Beispiel deine Stimme. Die Aufnahme bleibt auf dem Mac.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Damit hört das Programm deinem Klavier zu oder nimmt im Studio eigene Klänge auf. Alles bleibt auf dem Mac.</string>
 	<key>NSBluetoothAlwaysUsageDescription</key><string>Damit findet Onnos Klavier dein Bluetooth-Keyboard und hört, welche Tasten du spielst.</string>
 	<key>CFBundleURLTypes</key>
 	<array>

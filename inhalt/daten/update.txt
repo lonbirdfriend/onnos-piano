@@ -1,4 +1,4 @@
 # Woher neue Fassungen kommen. Ohne Eintrag sucht das Programm nicht im Internet.
 # quelle = Besitzer/Projekt bei GitHub, schluessel = öffentlicher Schlüssel für die Unterschrift
 quelle=
-schluessel=
+schluessel=1oru7N0+00DSCRJMWx7d+PoYB9ajekuh1Rs3d6D19ClCtGHnxkKooFAV+Yh7Jgj0ZMuJbRs/AeP3vaWhNvtJ6HjZ8k5p5Gz8WUIXrvDOnaFw4r2j8ixCvr1lbjw6M5zy53RDH3dCwFnhfLdAH5baEC45ZO5ZFrlTzvBaeIAOJ7geC4koPK/VWmUhEhpLmuVAEWbDQnXKWccsY1lq5RWRbRdfejnwLFksQPFvsbV4v/wgQO6w+2aqg1EHV2QC/NurnYTxqwKWZjPJjy/XFzU0+KJkhPGfLOQhG8yP0BBnICZquO9ksK9sFT++1xHYWu3/rRgdvQg09xLDNkWkktzy0lbbmqEPvLmGGXuon/fMou0Y+a+2Wz4VS+NcccP5QdxJuUzyWdX83QwVZ712EFHlcnw+C6SwF5cV8lTdj912kljgpn+Hmt9ADtlowNZXF295H/7Wcf2V7Ey16+cuJBvn0X+/K5o2yiVeOfOKwtuup+rIj6bznXzJAsgB3jFZhydV,AQAB

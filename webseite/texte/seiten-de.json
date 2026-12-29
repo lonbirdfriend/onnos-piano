@@ -141,7 +141,7 @@
     "h": "Spielen im Browser",
     "p": [
      "Ohne Konto bleibt alles in deinem Browser, solange du keinen Link verschickst und kein Problem meldest: Lernstand, Einstellungen und eigene Songs liegen in dessen Speicher auf deinem Gerät. Dort landen auch das Programm und seine Klänge, damit es beim nächsten Mal schneller startet und zur Not ohne Internet läuft. Löschst du dort die Daten der Seite, sind sie weg.",
-     "Mikrofon und angeschlossene Keyboards fragt der Browser einzeln ab, und zwar erst, wenn du sie benutzen willst. Was du damit aufnimmst, bleibt auf dem Gerät. Songs mit eigenen Aufnahmen lassen sich weder zeigen noch verschicken."
+     "Mikrofon und angeschlossene Keyboards fragt der Browser einzeln ab, und zwar erst, wenn du sie benutzen willst. Was du damit aufnimmst, bleibt auf dem Gerät. Lässt du das Mikrofon deinem Klavier zuhören, erkennt das Programm die Töne gleich bei dir im Browser. Davon wird nichts gespeichert und nichts verschickt. Songs mit eigenen Aufnahmen lassen sich weder zeigen noch verschicken."
     ]
    },
    {
@@ -304,7 +304,7 @@
   "fragen": [
    {
     "f": "Brauche ich ein Keyboard?",
-    "a": "Zum Ausprobieren reichen Maus und Computertastatur. Richtig schön wird es mit einem Keyboard, das einen USB- oder MIDI-Anschluss hat. Das Programm erkennt jedes MIDI-Keyboard von selbst. Mit jedem Modell getestet haben wir es nicht, dafür gibt es zu viele. Es muss kein teures sein. Das aus dem Schrank ist gut."
+    "a": "Zum Ausprobieren reichen Maus und Computertastatur. Richtig schön wird es mit einem Keyboard, das einen USB- oder MIDI-Anschluss hat. Das Programm erkennt jedes MIDI-Keyboard von selbst. Mit jedem Modell getestet haben wir es nicht, dafür gibt es zu viele. Es muss kein teures sein. Das aus dem Schrank ist gut. Und falls bei dir ein echtes Klavier steht: Schalte oben rechts „Klavier übers Mikrofon“ ein, dann hört das Programm zu. Einzelne Töne erkennt es sehr gut, volle Griffe meistens."
    },
    {
     "f": "Ich kann keine Noten. Schlimm?",

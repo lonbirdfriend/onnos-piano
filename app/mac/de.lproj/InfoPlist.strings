@@ -1,2 +1,2 @@
-NSMicrophoneUsageDescription = "Damit nimmst du im Studio eigene Klänge auf, zum Beispiel deine Stimme. Die Aufnahme bleibt auf dem Mac.";
+NSMicrophoneUsageDescription = "Damit hört das Programm deinem Klavier zu oder nimmt im Studio eigene Klänge auf. Alles bleibt auf dem Mac.";
 NSBluetoothAlwaysUsageDescription = "Damit findet Onnos Klavier dein Bluetooth-Keyboard und hört, welche Tasten du spielst.";
