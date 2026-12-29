@@ -47,6 +47,7 @@ Wer darf was, und gehen	Who may do what, and leaving
 Im Raum bleibst du beim DJ-Set.	While you’re in the room, you stay with the DJ set.
 Im Raum bleibst du im Studio.	While you’re in the room, you stay in the Studio.
 Im Raum bleibt ihr bei diesem Song.	While you’re in the room, you all stay with this song.
+Im Raum bleibt ihr bei diesem Set.	While you’re in the room, you all stay with this set.
 Raum verlassen	Leave the room
 Für alle zumachen	Close for everyone
 Euer Raum	Your room

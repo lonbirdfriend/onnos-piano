@@ -108,7 +108,7 @@ partial class Fenster {
     // Im Raum bleibt man auf der Seite. Beim DJ-Set darf man zu den Instrumenten, damit die Klaviatur klingt, wie man mag
     bool RaumFest(string t) { if (!ImRaum || t == (raumSet ? "DJ-Set" : "Studio") || raumSet && t == "Instrumente") return false; Hinweis("st-person", raumSet ? "Im Raum bleibst du beim DJ-Set." : "Im Raum bleibst du im Studio.", cGelb, "Raum verlassen", RaumVerlassen); return true; }
     bool RaumBleibt(string t) { return ImRaum && raumSet && t == "Instrumente"; }
-    bool RaumHindert() { if (!ImRaum || raumSet) return false; Hinweis("st-person", "Im Raum bleibt ihr bei diesem Song.", cGelb, "Raum verlassen", RaumVerlassen); return true; }
+    bool RaumHindert() { if (!ImRaum) return false; Hinweis("st-person", raumSet ? "Im Raum bleibt ihr bei diesem Set." : "Im Raum bleibt ihr bei diesem Song.", cGelb, "Raum verlassen", RaumVerlassen); return true; }
     // Leertaste und Abspielen: Der Takt gehört allen, darum wird es nur hier still
     bool RaumSpielt() { if (!ImRaum || !raumSet) return false; RaumSpiel(); return true; }
     void RaumSpiel() { if (!pult.Klingt && !pult.Ruhig) { int r = Enumerable.Range(0, Studio.Pult.Reihen).Where(pult.HatWas).DefaultIfEmpty(-1).First(); if (r >= 0) pult.Starte(r); return; } pult.Ruhig = !pult.Ruhig; if (pult.Ruhig) Hinweis("ph-speaker-slash-fill", "Jetzt ist es nur bei dir still. Die anderen spielen weiter.", cGelb); }
