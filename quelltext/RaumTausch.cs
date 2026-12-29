@@ -31,6 +31,6 @@ partial class Fenster {
     static readonly string[] raumTaenzer = { "krabbe", "robbe", "ente", "igel", "moewe", "kuh", "hase", "schaf" }; readonly Dictionary<int, int> raumTanzen = new Dictionary<int, int>();
     void RaumTanzt(List<Mitglied> da) {
         if (publikum == null) return; if (da == null || !raumSet) { if (raumTanzen.Count > 0) publikum.GaesteWeg(); raumTanzen.Clear(); return; } foreach (int nr in raumTanzen.Keys.Where(k => da.All(m => m.Nr != k)).ToList()) { publikum.GastWeg(nr); raumTanzen.Remove(nr); }
-        foreach (var m in da) { int t; if (m.Nr == raum.Ich || m.Tier < 0 || !m.Drin || raumTanzen.TryGetValue(m.Nr, out t) && t == m.Tier) continue; publikum.Gast(m.Nr, raumTaenzer[m.Tier], Tiere.Farbe(m.Tier)); raumTanzen[m.Nr] = m.Tier; } }
+        foreach (var m in da) { int t; if (m.Nr == raum.Ich || m.Tier < 0 || !m.Drin || raumTanzen.TryGetValue(m.Nr, out t) && t == m.Tier && publikum.HatGast(m.Nr)) continue; publikum.Gast(m.Nr, raumTaenzer[m.Tier], Tiere.Farbe(m.Tier)); raumTanzen[m.Nr] = m.Tier; } }
 }
 }
