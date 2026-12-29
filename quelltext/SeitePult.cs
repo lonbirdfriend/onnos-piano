@@ -26,6 +26,7 @@ partial class Fenster {
     bool DjDarf(int spur) { return djDarf == null || djDarf(spur); }
     void DjNein(int spur) { Hinweis("st-person", "Diese Spur spielt gerade jemand anders.", cGelb); }
     void DjAn() {
+        djEigenerKlang = KlangZeigen; // PultKlang.cs
         if (dj != null) return; StudioPakete.Alle(instrumente); dj = new Studio(klang, true) { Such = StudioSuch, Metronom = false, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))) }; klang.Mitschnitt += dj.Hoert; dj.Los(); Closed += (s, e) => dj.Dispose();
         pult.Aufgenommen += (m, spur, reihe) => Dispatcher.BeginInvoke(new Action(() => DjAufgenommen(m, spur, reihe))); pult.Eingeschlagen += () => Dispatcher.BeginInvoke(new Action(() => { if (brett != null) brett.Blitze(); })); DjLernLaden(); PublikumAn(); DjSetsAn(); djAuflegen = (t, n) => DjNimmText(t, n, null, true); djEigeneSets = () => DjEigene(true); djSichern = () => DjTauschbar(); djAlsMusik = DjExport; djInsStudio = () => { if (djSchnitt != null) DjInsStudio(djSchnitt); }; DjHolen(); }
     // Studio und DJ-Set teilen sich die Kanäle: Immer nur eins ist wach
