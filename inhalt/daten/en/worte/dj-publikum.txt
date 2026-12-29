@@ -1,0 +1,85 @@
+DJ Krabbe	DJ Crab
+DJ Deichlamm	DJ Lambchop
+DJ Gummistiefel	DJ Wellies
+DJ Sturmflut	DJ High Tide
+DJ Leuchtturm	DJ Lighthouse
+DJ Wattwurm	DJ Lugworm
+DJ Rückenwind	DJ Tailwind
+DJ Möwenschreck	DJ Scaregull
+DJ Sanddorn	DJ Sea Buckthorn
+DJ Seemannsgarn	DJ Tall Tale
+Kapitän Bass	Captain Bass
+Familie Robbe	The Seal Family
+Moin zusammen! Heute am Pult: {0}!	Moin, all! At the decks tonight: {0}!
+So, Leute. Gummistiefel festhalten, {0} ist da!	Right, then. Hold on to your wellies, {0} has arrived!
+Der Deich hält was aus. Hat {0} jedenfalls gesagt.	The sea wall can take it. Or so {0} assures me.
+Einmal Ohren auf, bitte. Es spielt: {0}!	Ears open, if you would be so kind. Performing now: {0}!
+Ich sag nicht viel. Nur: {0}!	I shall be brief. {0}!
+Extra für heute abgetrocknet: {0}!	Towelled dry especially for the occasion: {0}!
+Das Meer macht Pause. {0} macht Musik.	The sea is taking a break. {0} is not.
+Nicht drängeln, ist genug Deich für alle da. Hier kommt {0}!	No pushing, please. There is sea wall enough for everyone. Here comes {0}!
+Wer tanzt, friert nicht. Bühne frei für {0}!	Those who dance stay warm. Make way for {0}!
+Die Schafe waren zuerst da. Aber jetzt kommt {0}!	The sheep were here first. Even so: {0}!
+Ich hab die Ansage geübt. Drei Sekunden. Also: {0}!	I rehearsed this announcement. For three seconds. So: {0}!
+Flossen hoch, Scheren hoch, Hufe hoch: {0}!	Flippers up, claws up, hooves up: {0}!
+Kein Wind, kein Regen, nur {0}. Na gut, bisschen Wind.	No wind, no rain, only {0}. Very well, a little wind.
+Der Leuchtturm leuchtet heute nur für {0}.	Tonight the lighthouse shines solely for {0}.
+Seid nett, die Kisten sind geliehen. Und hier ist {0}!	Do be gentle, the crates are borrowed. And here is {0}!
+Flut ist um elf. Bis dahin gehört der Deich {0}.	High tide is at eleven. Until then, the sea wall belongs to {0}.
+Ich hab {0} gehört. Durch die Wand. War gut.	I have heard {0}. Through a wall. It was rather good.
+Vorne ist es laut, hinten auch. Hier ist {0}!	It is loud at the front, and also at the back. Here is {0}!
+Ich hab Gänsehaut. Als Möwe! Hier ist {0}!	I have goose bumps. I am a gull. Here is {0}!
+Mehr Worte brauch ich nicht. Moin, {0}!	I need no further words. Moin, {0}!
+Leg erst ein paar Kacheln aufs Brett. Dann kommt auch jemand.	Put a few tiles on the board first. Then someone might turn up.
+Dein Auftritt	Your show
+Wer steht am Pult?	Who is at the decks?
+Eigener Name	Your own name
+Wer schaltet um?	Who changes the scenes?
+Ich schalte selbst	I do
+Von allein	They change by themselves
+In dieser Reihenfolge	In this order
+Szene dazu	Add a scene
+Szene {0}	Scene {0}
+{0} Takt	{0} bar
+{0} Takte	{0} bars
+Dauert etwa {0} Sekunden	About {0} seconds
+Dauert etwa {0} Minuten	About {0} minutes
+Vierzehn Szenen reichen für einen Abend.	Fourteen scenes will do for one evening.
+Publikum über dem Brett	Audience above the board
+Ausgeblendet	Hidden
+Wieder da	Back again
+Vorhang auf	Curtain up
+Drop	Drop
+halten	hold
+Schluss	Finish
+Das war’s. Und jetzt?	That was that. What now?
+{0} hat den Deich zum Wackeln gebracht. Der Deich sagt danke.	{0} made the sea wall wobble. The sea wall sends its thanks.
+Im Studio weiterbauen	Carry on in the studio
+Publikum und Wünsche	Audience and wishes
+Tiere wünschen sich was	Animals make wishes
+Publikum ausblenden	Hide the audience
+Das Publikum macht Pause. Unter „Auftritt“ holst du es zurück.	The audience is having a break. You can fetch it back under “Show”.
+Nimm mal eine andere Szene	Try another scene, perhaps
+Mal nur Schlagzeug	Just the drums, please
+Halt mal den Drop gedrückt	Do press and hold the drop
+Jetzt eine Pause, dann alles	A pause. Then everything
+Sing mir was ein	Sing me something
+Mehr Bass bitte	More bass, please
+Bass weg. Und dann wieder rein	Bass out. Then back in
+Alles an, was da ist	Everything on, if I may
+Nur eine Spur. Ganz allein	One track. All on its own
+Nur die Melodie	Only the melody
+Mal ohne Schlagzeug	Without the drums, for once
+So, als wär’s nebenan	As if it were next door
+Jetzt mal ganz dünn	Now very thin, please
+Mehr Echo, Echo, Echo	More echo, echo, echo
+Drück eine Sofort-Taste	Press an instant pad
+Dreimal auf die Sofort-Tasten	Three hits on the instant pads
+Halt mal die Platte an	Do stop the record
+Lass es mal hängen bleiben	Let it get stuck for a bit
+Ein bisschen flotter	A touch brisker
+Ein bisschen gemütlicher	A touch more leisurely
+Misch mal zwei Szenen	Mix two scenes
+Noch mal die erste Szene	The first scene again
+Genau so. Lass es laufen	Just like that. Let it run
+Den Drop bis ganz nach oben	The drop, all the way up
