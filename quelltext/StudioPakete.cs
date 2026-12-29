@@ -1,4 +1,4 @@
-﻿// Stilpakete fürs Studio: liest daten/studio/NN-name.txt, prüft jede Zeile und misst auf Wunsch, wie laut die Bausteine sind
+// Stilpakete fürs Studio: liest daten/studio/NN-name.txt, prüft jede Zeile und misst auf Wunsch, wie laut die Bausteine sind
 using System;
 using System.Collections.Generic;
 using System.Globalization;

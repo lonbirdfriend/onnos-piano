@@ -1,4 +1,4 @@
-﻿// Feinheiten je Baustein, Lautstärkeverlauf je Spur und was sich sonst an einem Song fein ändern lässt. Der Ton dazu, ohne Oberfläche
+// Feinheiten je Baustein, Lautstärkeverlauf je Spur und was sich sonst an einem Song fein ändern lässt. Der Ton dazu, ohne Oberfläche
 //
 // Kanäle: Der Klangmotor hat eine feste Zahl Kanäle fürs Studio (Studio.Kanaele, und ebenso viele dazu fürs Echo). Jedes Instrument je Spur braucht einen. Ein Baustein mit eigenem Klang
 // (Lautstärke, Seite, Hall, Echo, Schweben, dumpf/hell, Blenden) bekommt einen eigenen dazu; gleich eingestellte teilen sich einen. Sind alle weg, teilt

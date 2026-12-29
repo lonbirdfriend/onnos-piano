@@ -1,4 +1,4 @@
-﻿// Studio: Bausteine auf mehreren Spuren. Hier stecken Lied, Taktgeber, Aufnahme, Speichern und die Ausgabe als Musikdatei; die Seite steht in SeiteStudio.cs
+// Studio: Bausteine auf mehreren Spuren. Hier stecken Lied, Taktgeber, Aufnahme, Speichern und die Ausgabe als Musikdatei; die Seite steht in SeiteStudio.cs
 // Alle Zeiten sind in Viertelnoten gespeichert, ein Takt hat vier davon. Töne stehen so in den Mustern, wie sie klingen sollen.
 using System;
 using System.Collections.Generic;
