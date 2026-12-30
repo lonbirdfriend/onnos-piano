@@ -42,7 +42,7 @@ class KlangRegler : Griffstueck
     protected override void OnRender(DrawingContext d) {
         double h = ActualHeight, my = Math.Round(h / 2); if (ActualWidth < 60) return; var pin = F.Pinsel(Farbe); d.DrawRectangle(Brushes.Transparent, null, new Rect(0, 0, ActualWidth, h)); if (Lernt || Haelt) d.DrawRoundedRectangle(F.Zart(pin, Lernt && Fenster.Bewegung ? .16 + .12 * Math.Sin(Environment.TickCount / 160.0) : .16), null, new Rect(0, 1, ActualWidth, h - 2), 10, 10);
         var g = F.Form(Zeichen); var b = g.Bounds; double m = 17 / Math.Max(b.Width, b.Height); d.PushTransform(new MatrixTransform(m, 0, 0, m, 13 - (b.X + b.Width / 2) * m, my - (b.Y + b.Height / 2) * m)); d.DrawGeometry(pin, null, g); d.Pop(); StudioBild.Passend(d, Wort, 28, my, 14, WortBreit - 4, F.Text);
-        if (Lernt) { StudioBild.Passend(d, Spr.T("Jetzt am Keyboard drehen"), X0 - 4, my, 13, X1 - X0 + 8, F.Text); return; }
+        if (Lernt) { StudioBild.Passend(d, Spr.T("Jetzt drehen"), X0 - 4, my, 13, X1 - X0 + 8, F.Text); return; }
         double x = OrtVon(Wert), n = OrtVon(Mittig ? 0 : Von); d.DrawRoundedRectangle(F.B("#2C4358"), null, new Rect(X0, my - 2, X1 - X0, 4), 2, 2); if (Mittig) d.DrawRoundedRectangle(F.B("#5D7183"), null, new Rect(n - 1, my - 6, 2, 12), 1, 1); if (Math.Abs(x - n) > 1) d.DrawRoundedRectangle(pin, null, new Rect(Math.Min(x, n), my - 2, Math.Abs(x - n), 4), 2, 2); d.DrawEllipse(Haelt ? pin : F.Text, new Pen(F.B("#152536"), 2), new Point(x, my), Knopf, Knopf); }
     Point ab; int seit; bool still, fest; ScrollViewer rollt; double rollAb;
     protected override void Runter(Point p, bool finger, int klicks) {

@@ -13,7 +13,7 @@ using System.Windows.Threading;
 namespace Klavier {
 partial class Fenster {
     KlangFeld klangFeld; readonly List<KlangRegler> klangRegler = new List<KlangRegler>(); string klangReiter = "klaenge"; bool klangHier; int klangSpur = -1; Border klangRechts; CheckBox klangHierKnopf, klangPumpKnopf;
-    static double KlangZeile { get { return Daumen.Hat ? 46 : 44; } } double KlangInhaltHoch { get { return Math.Max(4 * KlangZeile, (Daumen.Hat ? 50 : 40) + 136); } }
+    static double KlangZeile { get { return Daumen.Hat ? 46 : 44; } } double KlangInhaltHoch { get { return Math.Max(4 * KlangZeile, Daumen.Hat ? 192 : 176); } }
 
     // ---------- Aufbau ----------
     FrameworkElement KlangInhalt(int n) {

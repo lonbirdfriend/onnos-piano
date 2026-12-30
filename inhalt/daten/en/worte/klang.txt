@@ -11,7 +11,7 @@ Links ist der Ton sofort da, rechts kommt er langsam	Left the note is there at o
 Links hört er sofort auf, rechts klingt er lange nach	Left it stops at once, right it rings on for a long time
 Links ruhig, rechts wackelt er	Left is calm, right it wobbles
 Lange drücken: Ein Regler an deinem Keyboard übernimmt ihn	Press and hold: a knob on your keyboard takes over
-Jetzt am Keyboard drehen	Turn a knob on your keyboard
+Jetzt drehen	Turn it now
 Zieh den Punkt in eine Ecke. Doppelklick: zurück in die Mitte	Drag the dot into a corner. Double-click: back to the middle
 Der Klang macht jeder großen Trommel kurz Platz und atmet wieder auf	The sound makes room for every bass drum and breathes back in
 Nur in diesem Teil	Only in this part
