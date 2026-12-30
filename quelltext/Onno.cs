@@ -155,7 +155,7 @@ partial class Fenster {
     void OnnoSpruch(string gruppe, string knopf = null, Action tu = null, Action danach = null) { Spruch_(gruppe, knopf, tu, danach, false); }
     void OnnoKommt(string gruppe, string knopf = null, Action tu = null, Action danach = null) { if (anfang != null || tour != null || stube != null || !Spruch.Alle.ContainsKey(gruppe)) return; onnoLetzt = Jetzt; onnoSeit = 0; gestupst = 0; KleideAn(onno.V); if (!onno.V.Versteckt && onno.V.Akt != "abflug" && onno.V.Akt != "auftauchen") { Spruch_(gruppe, knopf, tu, danach, true); return; } Schrei(); onno.V.Spiele("einflug", () => { onnoSeit = 0; Spruch_(gruppe, knopf, tu, danach, true); }); }
     // Ein Witz: Frage, Klick, Pointe, Tusch
-    int witzNr, witzTeil; void OnnoWitz() {
+    int witzNr, witzTeil; void OnnoWitz() { if (tour != null && stube == null) return;
         var o = stube ?? onno; if (!o.Frei(OnnoWitz, false)) return; var w = Witz.Naechster(); if (w == null) return; onnoLetzt = Jetzt; onnoSeit = 0; KleideAn(o.V); int nr = ++witzNr, letzter = w.Teile.Length - 1; Func<bool> noch = () => o == (stube ?? onno) && nr == witzNr; Action<int> teil = null;
         teil = i => { if (!noch()) return; witzTeil = i; onnoSeit = 0;
             if (i == letzter) { o.Tempo = 25; o.Sag(w.Teile[i], "", null, () => { if (noch() && nr % 4 == 0) OnnoSpruch("witzende"); }, 0, "Noch einen!", OnnoWitz, "Reicht", null, () => { if (!noch()) return; Tusch(); o.V.Spiele(new[] { "lach", "hops", "verbeug", "kicher", "tanz" }[nr % 5]); }); return; }
