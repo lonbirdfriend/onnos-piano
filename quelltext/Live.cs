@@ -162,8 +162,11 @@ partial class Studio {
             var l = naehte.Count == 0 ? null : naehte[naehte.Count - 1]; int stueck = Math.Max(jetzt.Takte, 16 / jetzt.Takte * jetzt.Takte); if (l == null || spalte || schrift.Count - l.Takt >= l.Lang) naehte.Add(new Naht { Takt = schrift.Count, Lang = stueck, Name = jetzt.P.F.Name, Farbe = jetzt.P.F.Farbe });
             var z = Reihe(jetzt, takt, i => jetzt.K[i].S); z.Laut = new double[MaxSpuren]; var sp = a[0].Spuren; for (int i = 0; i < sp.Count && i < MaxSpuren; i++) z.Laut[i] = sp[i].Laut; schrift.Add(z); }
         // Der neue Song als Text für Studio.Lies, null = nichts zu hören gewesen. Der alte bleibt, wie er ist
-        public string SchreibFertig() {
-            List<Zeile> z; List<Naht> n; lock (s.schloss) { schreibt = false; z = schrift.ToList(); n = naehte.ToList(); if (z.Count > 1 && s.spielt && T - takt * Takt < 1 && z.Count < MaxTakte) z.RemoveAt(z.Count - 1); schrift.Clear(); naehte.Clear(); } stoffe.Clear(); while (z.Count > 0 && z[z.Count - 1].Q.All(x => x.S == null)) z.RemoveAt(z.Count - 1); if (z.Count == 0) return null;
+        public string SchreibFertig() { return Abschrift(true); }
+        // Dasselbe für zwischendurch: Es schreibt danach weiter
+        public string SchreibBisher() { return Abschrift(false); }
+        string Abschrift(bool ende) {
+            List<Zeile> z; List<Naht> n; lock (s.schloss) { z = schrift.ToList(); n = naehte.ToList(); if (z.Count > 1 && s.spielt && T - takt * Takt < 1 && z.Count < MaxTakte) z.RemoveAt(z.Count - 1); if (ende) { schreibt = false; schrift.Clear(); naehte.Clear(); } } if (ende) stoffe.Clear(); while (z.Count > 0 && z[z.Count - 1].Q.All(x => x.S == null)) z.RemoveAt(z.Count - 1); if (z.Count == 0) return null;
             var q = new Studio(s) { Such = s.Such, Herkunft = s.Herkunft }; q.Bausteine.Clear(); q.Bausteine.AddRange(q.Setze(z)); for (int i = 0; i < MaxTakte; i++) q.Harmonie[i] = i < z.Count ? z[i].Akkord : i < 4 ? z[i % z.Count].Akkord : q.Harmonie[i - 4];
             for (int i = 0; i < q.Spuren.Count; i++) { var x = q.Spuren[i]; x.Stumm = x.Solo = false; x.Laut = z.Max(y => y.Laut[i]); x.Kurve = KurveAus(q.KurveVon(z, i, 0)); }
             q.songteile.Clear(); q.weiter.Clear(); q.fest.Clear(); n = n.Where(x => x.Takt < z.Count).ToList(); for (int i = 0; i < n.Count; i++) q.songteile.Add(new SongTeil { Name = q.TeilNameFrei(n[i].Name), Farbe = n[i].Farbe, Eigen = (i + 1 < n.Count ? n[i + 1].Takt : z.Count) - n[i].Takt }); q.schlussNr = n.Count; q.teileEigen = true; q.SchrittRuhe = false; q.TeileRichten(); q.Name = s.Name == "" ? Spr.T("Live gespielt") : Spr.F("{0} (live)", s.Name); return q.Text(); }

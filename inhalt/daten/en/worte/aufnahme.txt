@@ -109,3 +109,8 @@ Blenden	Fades
 8 Takte	8 bars
 Rein	In
 Raus	Out
+Dein Set ist jetzt ein Song. Er liegt unter „Deine Songs“.	Your set is now a song. It’s under “Your songs”.
+Mehr als {0} Takte passen nicht in einen Song. Dein Set liegt jetzt unter „Deine Songs“.	No more than {0} bars fit into one song. Your set is now under “Your songs”.
+Dein Set lässt sich nicht sichern. Alles voll? Ich merk es mir solange.	Your set can’t be saved. All full? I’ll remember it for now.
+Jetzt hat es geklappt. Dein Set liegt unter „Deine Songs“.	That worked. Your set is under “Your songs”.
+Dein mitgeschriebenes Set ließ sich nicht sichern. Ist die Festplatte voll? Sonst ist es beim nächsten Mal weg.\n\nNoch einmal versuchen?	Your written-down set couldn’t be saved. Is the disk full? Otherwise it’ll be gone next time.\n\nTry again?

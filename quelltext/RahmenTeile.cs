@@ -63,9 +63,7 @@ partial class Fenster {
     // ---------- So behalten, Mitschreiben ----------
     void SoBehalten() { var n = studio.Live.SoBehalten(); if (TeilTat(n != null)) Hinweis("ph-check-bold", Spr.F("„{0}“ liegt bei den Ideen.", TeileLeiste.Titel(n)), cGruen); }
     void Mitschreiben() {
-        var v = studio.Live; if (!v.Schreibt) { v.SchreibMit(); LiveStand(); Hinweis("st-stift", "Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.", cGruen); return; } var t = v.SchreibFertig(); LiveStand(); if (t == null) { Hinweis("st-stift", "Da war nichts zu hören. Es wurde nichts geschrieben.", cGelb); return; }
-        // Der gespielte Song liegt fertig da. Der alte bleibt, bis man den neuen aufmacht
-        Hinweis("ph-check-bold", "Dein Set ist jetzt ein Song.", cGruen, "Aufmachen", () => { studio.Halt(); if (!SongSicher()) return; studio.Merke(); studio.Lies(t); studioDatei = null; studio.Live.An = false; SongDa(null); LiveSicht(false); strahl.Passe(); }); }
+        var v = studio.Live; if (!v.Schreibt) { mitschrift = null; v.SchreibMit(); LiveStand(); Hinweis("st-stift", "Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.", cGruen); return; } MitschriftEnde(); } // Mitschrift.cs
 
     // ---------- Mach einen Song draus, Teile holen ----------
     void SongDraus() {
