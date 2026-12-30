@@ -67,7 +67,7 @@ partial class Studio {
             Spiegle(); return 0; }
         bool Grenze() {
             bool runde = takt % jetzt.Takte == 0, spalte = bald != null && bald.Neustart; if (s.aufnahme != null && !aufWartet && (T - aufAb >= s.aufnahme.Lang - 1e-6 || spalte)) AufEnde(); if (endet && runde) { InSong(ziel * Takt, false); return true; }
-            if (bald != null) { if (spalte) { takt = 0; T = 0; } var alt = jetzt; jetzt = bald; bald = null; zaehler++; for (int i = 0; i < MaxSpuren; i++) Stimme(i, alt.P.W[i] == jetzt.P.W[i]); s.Version++; } else for (int i = 0; i < MaxSpuren; i++) Stimme(i, true);
+            if (bald != null) { if (spalte) { takt = 0; T = 0; } var alt = jetzt; jetzt = bald; bald = null; zaehler++; for (int i = 0; i < MaxSpuren; i++) Stimme(i, alt.P.W[i] == jetzt.P.W[i]); } else for (int i = 0; i < MaxSpuren; i++) Stimme(i, true);
             AufBeginn(); Notiere(spalte); return false; }
         // Der eine Ablauf vom Song zeigt immer auf den führenden Teil. So stimmen Strich, Reinhören und Mitlernen, ohne etwas von Live zu wissen
         public void Spiegle() { var l = s.lauf; l.Von = jetzt.Von * Takt; l.Bis = l.Von + jetzt.Takte * Takt; l.Kreis = true; l.Fertig = false; l.Pos = l.Von + T % (jetzt.Takte * Takt); }
@@ -130,7 +130,7 @@ partial class Studio {
         // Neuer Wunsch. Rechnen dauert, darum ohne Schloss. War inzwischen ein Wechsel, noch einmal von vorn
         void Bestelle(Func<Plan, Plan, Plan> was) {
             if (!Laeuft || endet) return; while (true) { Plan p, w; int z; bool lief; lock (s.schloss) { lief = s.Spielt; if (!lief && bald != null) { jetzt = bald; bald = null; } p = jetzt.P; w = (bald ?? jetzt).P; z = zaehler; } var neu = was(p, w.Kopie()); var b = neu.Gleich(p) ? null : Baue(neu); if (b != null) b.Neustart = neu.F != p.F;
-                lock (s.schloss) { if (z != zaehler || lief != s.Spielt) continue; if (bald == null) bestellt = T; if (!lief) { if (b != null) { jetzt = b; zaehler++; s.Anfang = b.Von * Takt; } } else bald = b; s.Version++; return; } } }
+                lock (s.schloss) { if (z != zaehler || lief != s.Spielt) continue; if (bald == null) bestellt = T; if (!lief) { if (b != null) { jetzt = b; zaehler++; s.Anfang = b.Von * Takt; } } else bald = b; return; } } } // Am Song hat sich nichts geändert, darum zählt Version nicht weiter: Sonst malte das Fenster jedes Mal alles neu
         // false = leere Kachel, dann anbieten statt starten. Noch einmal nimmt den Wunsch zurück, auf der laufenden geht sie aus. Steht die Musik, fängt sie mit dieser Kachel allein an, und ihr Teil führt; das Abspielen startet die Oberfläche
         public bool Tippe(int spur, SongTeil t) {
             if (!s.songteile.Contains(t) || spur < 0 || spur >= s.Spuren.Count || !s.HatWas(spur, t)) return false; if (!s.Spielt) { Bestelle((p, w) => { w = new Plan { F = t, Zahl = s.Spuren.Count }; w.W[spur] = t; return w; }); return true; }
