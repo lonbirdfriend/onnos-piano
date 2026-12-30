@@ -22,7 +22,7 @@ jobs:
           - studio noten tonart kind profile
           - singen stimme leben suche verstecke okto songs
           - ueben spiel erwachsen teilen texte anfang start online tasten mikro
-          - teile rahmen oeffnen eroeffnung platz mitschrift fehlt
+          - teile rahmen oeffnen eroeffnung ersteschritte platz mitschrift fehlt
           - klang klangkasten synth aufnahme welle behalten moment hand
     steps:
       - uses: actions/checkout@v4
