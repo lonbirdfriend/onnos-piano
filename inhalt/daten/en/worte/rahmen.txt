@@ -4,7 +4,8 @@ Macht aus dem, was gerade klingt, einen neuen Teil	Turns what you hear right now
 Schreibt einen neuen Song mit, während du spielst. Der alte bleibt	Writes down a new song while you play. The old one stays
 Aufnehmen, auf die gewählte Spur (F9)	Record onto the selected track (F9)
 Schneller, langsamer oder den Takt klopfen	Faster, slower or tap the beat
-Song: das Programm spielt ihn vor. Live: du spielst ihn selbst (Tabulator)	Song: the computer plays it. Live: you play it yourself (Tab)
+Song: Alles der Reihe nach, das Programm spielt ihn vor (Tabulator)	Song: everything in order, the computer plays it for you (Tab)
+Live: Tipp auf die Kacheln und spiel deinen Song selbst (Tabulator)	Live: tap the tiles and play your song yourself (Tab)
 Klopf viermal im Takt	Tap four times in time
 Metronom beim Aufnehmen	Metronome while recording
 Tasten wegräumen	Put the keys away
@@ -90,3 +91,5 @@ Ohne das bleibt für einen Link zu wenig übrig. In der Musikdatei klingt dein S
 In der Musikdatei klingt dein Song genau so wie hier.	In the music file your song sounds just as it does here.
 Als Musikdatei§teilen	As a music file
 Trotzdem teilen	Share anyway
+Dreh an deinem Klang	Shape your sound
+Zieh den Punkt in eine Ecke und hör, was passiert.	Drag the dot into a corner and hear what happens.
