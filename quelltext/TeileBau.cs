@@ -19,14 +19,15 @@ class Schritt { public string Id, Name, Rolle = ""; } // Id: anfang, spur, teil,
 
 partial class Studio {
     // Was eine Spur in einem Stück der Zeitleiste spielt, herausgeschnitten und von 0 an gezählt. Bleibt, wie es ist, auch wenn der Song sich ändert
-    internal class Stoff { public int Spur, Takte; public List<Baustein> B; public double[][] K; public int[] H; }
+    internal class Stoff { public int Spur, Takte; public List<Baustein> B; public double[][] K; public Dictionary<string, double[][]> F; public int[] H; } // K: Lautstärkelinie, F: Reglerfahrten
     internal struct Quelle { public Stoff S; public int Takt; public double Bis; public bool Zieht; } // Bis: so viele Schläge vom Takt, 0 = alle. Zieht: Festes auf den geltenden Akkord ziehen
-    internal class Zeile { public int Akkord; public Quelle[] Q = new Quelle[MaxSpuren]; public double[] Laut; } // Laut: nur beim Mitschreiben, damit die Lautstärke mitkommt
+    internal class Zeile { public int Akkord; public Quelle[] Q = new Quelle[MaxSpuren]; }
 
     internal Stoff Schnitt(int spur, int von, int takte, bool kopie = false) {
         double a = von * Takt, z = a + takte * Takt; var l = new List<Baustein>(); foreach (var b in Bausteine) if (b.Spur == spur && b.Start < z - 1e-6 && b.Ende > a + 1e-6) l.AddRange(Zugeschnitten(Zweiter(b), a, z)); foreach (var b in l) b.Start -= a;
         if (kopie) foreach (var g in l.GroupBy(b => b.M).ToList()) { var n = g.Key.Kopie(); n.Id = g.Key.Id; n.Sorte = g.Key.Sorte; n.Paket = g.Key.Paket; foreach (var b in g) b.M = n; }
-        return new Stoff { Spur = spur, Takte = takte, B = l, K = spur < Spuren.Count ? KurveAus(new[] { new KurvStueck { Von = a, Lang = z - a, K = Spuren[spur].Kurve } }) : null, H = Harmonie.Skip(von).Take(takte).ToArray() }; }
+        Dictionary<string, double[][]> f = null; if (spur < Spuren.Count && Spuren[spur].Fahrt != null) f = Spuren[spur].Fahrt.ToDictionary(x => x.Key, x => FahrtAus(new[] { new KurvStueck { Von = a, Lang = z - a, K = x.Value } }, double.NaN));
+        return new Stoff { Spur = spur, Takte = takte, B = l, F = f, K = spur < Spuren.Count ? KurveAus(new[] { new KurvStueck { Von = a, Lang = z - a, K = Spuren[spur].Kurve } }) : null, H = Harmonie.Skip(von).Take(takte).ToArray() }; }
     // Nur was zwischen a und z liegt. b gehört schon dem Aufrufer
     List<Baustein> Zugeschnitten(Baustein b, double a, double z) {
         var l = new List<Baustein> { b }; foreach (double g in new[] { a, z }) foreach (var x in l.ToList()) if (x.Start < g - 1e-6 && x.Ende > g + 1e-6) Teile(x, g, true, l); l.RemoveAll(x => x.Lang < Kleinstes - 1e-6 || x.Start < a - 1e-6 || x.Start >= z - 1e-6); return l; }
@@ -53,13 +54,15 @@ partial class Studio {
     static IEnumerable<Strecke> Laeufe(List<Zeile> z, int s) { for (int a = 0; a < z.Count; ) { var q = z[a].Q[s]; if (q.S == null) { a++; continue; } int e = a + 1; while (e < z.Count && z[e].Q[s].S == q.S && z[e].Q[s].Takt == q.Takt + e - a && z[e].Q[s].Zieht == q.Zieht && z[e - 1].Q[s].Bis <= 0) e++; yield return new Strecke(a, e - a); a = e; } }
     // Dasselbe Muster nicht zweimal in die Datei. Gleiche Kennung mit anderen Noten bekommt eine eigene
     static Muster Derselbe(Muster m, List<Muster> da) { foreach (var x in da) if (x == m || x.Id == m.Id && x.Art == m.Art && x.Mit == m.Mit && Bild(x) == Bild(m)) return x; foreach (var x in da) if (x.Mit == m.Mit && x.Art == m.Art && x.Name == m.Name && Bild(x) == Bild(m)) return x; if (da.Any(x => x.Id == m.Id)) { var n = m.Kopie(); n.Sorte = m.Sorte; m = n; } da.Add(m); return m; }
-    IEnumerable<KurvStueck> KurveVon(List<Zeile> z, int s, double ab) {
-        double mx = z.Any(x => x.Laut != null) ? Math.Max(1e-6, z.Where(x => x.Laut != null).Max(x => x.Laut[s])) : 0; int p = 0; foreach (var l in Laeufe(z, s)) { if (l.Von > p) yield return new KurvStueck { Nach = ab + p * Takt, Lang = (l.Von - p) * Takt }; int a = l.Von; for (int i = a + 1; i <= l.Bis; i++) { if (i < l.Bis && (mx == 0 || Math.Abs(z[i].Laut[s] - z[a].Laut[s]) < .002)) continue; yield return new KurvStueck { Nach = ab + a * Takt, Von = (z[l.Von].Q[s].Takt + a - l.Von) * Takt, Lang = (i - a) * Takt, K = z[l.Von].Q[s].S.K, Mal = mx == 0 ? 1 : z[a].Laut[s] / mx }; a = i; } p = l.Bis; }
+    // was: ein Regler statt der Lautstärke
+    IEnumerable<KurvStueck> KurveVon(List<Zeile> z, int s, double ab, string was = null) {
+        int p = 0; foreach (var l in Laeufe(z, s)) { if (l.Von > p) yield return new KurvStueck { Nach = ab + p * Takt, Lang = (l.Von - p) * Takt }; var q = z[l.Von].Q[s]; double[][] k = q.S.K; if (was != null && (q.S.F == null || !q.S.F.TryGetValue(was, out k))) k = null; yield return new KurvStueck { Nach = ab + l.Von * Takt, Von = q.Takt * Takt, Lang = l.Takte * Takt, K = k }; p = l.Bis; }
         if (p < z.Count) yield return new KurvStueck { Nach = ab + p * Takt, Lang = (z.Count - p) * Takt }; }
     // Hängt fertige Takte hinten an. Danach fehlen noch die Teile dazu
     void Haenge(List<Zeile> z) {
         int ab = Gesamt; var neu = Setze(z); foreach (var b in neu) b.Start += ab * Takt; Bausteine.AddRange(neu); for (int i = 0; i < z.Count; i++) Harmonie[ab + i] = z[i].Akkord; for (int i = ab + z.Count; i < MaxTakte; i++) Harmonie[i] = Harmonie[i - 4 < 0 ? 0 : i - 4];
-        for (int s = 0; s < Spuren.Count; s++) { var k = KurveVon(z, s, ab * Takt).ToList(); if (Spuren[s].Kurve == null && k.All(x => x.K == null && x.Mal == 1)) continue; k.Insert(0, new KurvStueck { Lang = ab * Takt, K = Spuren[s].Kurve }); Spuren[s].Kurve = KurveAus(k); } }
+        for (int s = 0; s < Spuren.Count; s++) { FahrtenVon(z, s, ab * Takt); var k = KurveVon(z, s, ab * Takt).ToList(); if (Spuren[s].Kurve == null && k.All(x => x.K == null)) continue; k.Insert(0, new KurvStueck { Lang = ab * Takt, K = Spuren[s].Kurve }); Spuren[s].Kurve = KurveAus(k); } }
+    void FahrtenVon(List<Zeile> z, int s, double ab) { var x = Spuren[s]; var alt = x.Fahrt; foreach (var was in z.Select(y => y.Q[s].S).Where(y => y != null && y.F != null).SelectMany(y => y.F.Keys).Concat(alt == null ? new string[0] : alt.Keys.ToArray()).Distinct().ToList()) { var k = KurveVon(z, s, ab, was).ToList(); double[][] da = null; if (alt != null) alt.TryGetValue(was, out da); if (ab > 0) k.Insert(0, new KurvStueck { Lang = ab, K = da }); x.FahrtSetz(was, FahrtAus(k, x.Regler(was))); } }
     // Ein Teil, wie er in der Zeitleiste steht
     List<Zeile> Voll(SongTeil t) { var st = Enumerable.Range(0, Spuren.Count).Select(s => Schnitt(s, t.Von, t.Takte)).ToArray(); return Enumerable.Range(0, t.Takte).Select(i => { var z = new Zeile { Akkord = Harmonie[t.Von + i] }; for (int s = 0; s < st.Length; s++) if (st[s].B.Count > 0) z.Q[s] = new Quelle { S = st[s], Takt = i }; return z; }).ToList(); }
     bool HatWas(int spur, SongTeil t) { foreach (var b in Bausteine) if (b.Spur == spur && b.Start < t.Ende - 1e-6 && b.Ende > t.Start + 1e-6) return true; return false; }
@@ -107,7 +110,7 @@ partial class Studio {
             var name = schoen(x[0]); if (!farben.Contains(name)) farben.Add(name); teile.Add(new SongTeil { Name = name, Farbe = farben.IndexOf(name) % 8, Eigen = z.Count - ab }); }
         int lang = z.Count; var ideen = liste.Where(t => liste.IndexOf(t) >= ideenAb && !alleTeile.Contains(t) || Enumerable.Range(0, Spuren.Count).Any(s => HatWas(s, t) && !benutzt.Contains(s + "|" + t.Von) && !stoff.Any(u => u != t && benutzt.Contains(s + "|" + u.Von) && TeilBild(s, u) == TeilBild(s, t)))).ToList(); if (lang > MaxTakte) return Nein(Spr.F("Mit deinen Teilen würde der Song {0} Takte lang, höchstens {1} gehen. Nimm eine kürzere Form.", lang, MaxTakte));
         int zahl = teile.Count; TeilHinweis = null; foreach (var t in ideen) { if (z.Count + t.Takte > MaxTakte) { TeilHinweis = Spr.F("„{0}“ passte nicht mehr dahinter. Ein Schritt zurück holt es wieder.", t.Name); continue; } z.AddRange(Voll(t)); teile.Add(new SongTeil { Name = t.Name, Farbe = t.Farbe, Eigen = t.Takte }); }
-        Merke(); var neu = Setze(z); var kurven = Enumerable.Range(0, Spuren.Count).Select(s => KurveVon(z, s, 0).ToList()).ToList(); for (int i = 0; i < MaxTakte; i++) Harmonie[i] = i < z.Count ? z[i].Akkord : Harmonie[i - 4]; for (int s = 0; s < Spuren.Count; s++) if (Spuren[s].Kurve != null) Spuren[s].Kurve = KurveAus(kurven[s]);
+        Merke(); var neu = Setze(z); var kurven = Enumerable.Range(0, Spuren.Count).Select(s => KurveVon(z, s, 0).ToList()).ToList(); for (int i = 0; i < MaxTakte; i++) Harmonie[i] = i < z.Count ? z[i].Akkord : Harmonie[i - 4]; for (int s = 0; s < Spuren.Count; s++) { if (Spuren[s].Kurve != null) Spuren[s].Kurve = KurveAus(kurven[s]); if (Spuren[s].Fahrt != null) FahrtenVon(z, s, 0); }
         Bausteine.Clear(); Bausteine.AddRange(neu); weiter.Clear(); fest.Clear(); songteile.Clear(); songteile.AddRange(teile); schlussNr = zahl; teileEigen = true; if (live != null) live.Neuzuordnen(); beimNeu = () => { BereichVon = BereichBis = -1; Anfang = 0; if (spielt && (live == null || !live.Laeuft)) { lauf.Still(); lauf.Stelle(0); } }; Neu(); return true; }
     public string TeilHinweis { get; private set; } // es ging, aber etwas sollte man wissen
     // Damit gleiche Teile zu erkennen sind

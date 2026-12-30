@@ -14,7 +14,7 @@ struct Anschlag { public double Schlag; public int Spur, Ton; public override st
 partial class Fenster {
     void ProbeTeile(Action<string, bool> ok, Action<string> foto) {
         Wechsle("Studio"); Warte(200); var alt = studio.Text(); studio.Halt();
-        using (var kl = new Klang(false)) { kl.Laut(.5); var s = new Studio(kl) { Such = studio.Such, OhneUhr = true }; foreach (var x in new Action[] { () => TeileOrdnen(s, ok), () => LiveRegeln(s, kl, ok), () => TeileBauen(s, ok), () => TeileReise(s, ok), () => TeileZufall(s, ok), () => LiveZeit(s, kl, ok) }) try { x(); } catch (Exception e) { ok("TEILE Prüfung lief nicht durch: " + e.ToString().Replace("\r\n", " "), false); } s.Dispose(); Fs.delete_fluid_synth(kl.Synth); }
+        using (var kl = new Klang(false)) { kl.Laut(.5); var s = new Studio(kl) { Such = studio.Such, OhneUhr = true }; foreach (var x in new Action[] { () => TeileOrdnen(s, ok), () => LiveRegeln(s, kl, ok), () => ProbeFahrten(s, kl, ok), () => TeileBauen(s, ok), () => TeileReise(s, ok), () => TeileZufall(s, ok), () => LiveZeit(s, kl, ok) }) try { x(); } catch (Exception e) { ok("TEILE Prüfung lief nicht durch: " + e.ToString().Replace("\r\n", " "), false); } s.Dispose(); Fs.delete_fluid_synth(kl.Synth); }
         studio.Lies(alt); studio.Vergiss(); studio.Geaendert = false; }
 
     Instrument Ins(string n) { return instrumente.First(x => x.Name == n || x.Gruppe == n); }

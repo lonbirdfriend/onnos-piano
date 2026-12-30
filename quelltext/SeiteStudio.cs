@@ -19,7 +19,7 @@ partial class Fenster {
     static TextBlock Tipp(string t) { return Ui.Text(t, 13, F.Dunkel); }
 
     void StudioAn() {
-        if (studio != null) return; StudioPakete.Alle(instrumente); studio = new Studio(klang) { Such = StudioSuch, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))), Aufgenommen = (m, von) => Dispatcher.BeginInvoke(new Action(() => StudioAufgenommen(m, von))) }; klang.Mitschnitt += studio.Hoert; AufnahmeAn(); studio.Los();
+        if (studio != null) return; StudioPakete.Alle(instrumente); studio = new Studio(klang) { Such = StudioSuch, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))), Aufgenommen = (m, von) => Dispatcher.BeginInvoke(new Action(() => StudioAufgenommen(m, von))) }; studio.Tasten = () => new KeyValuePair<Instrument, int>(aktuell, tastenWie); klang.Mitschnitt += studio.Hoert; AufnahmeAn(); studio.Los();
         PreviewKeyDown += StudioTaste; StudioFokus(); Closing += StudioSchliesst; Closed += (s, e) => EigeneKlaenge.Aufraeumen(); StudioHolen(); }
     Instrument StudioSuch(string n) { if (n.StartsWith("~")) return EigeneKlaenge.Hole(n.Substring(1)); if (n.StartsWith(StudioPakete.Marke)) return StudioPakete.Hole(n); return StudioKasten.Sets.Concat(instrumente).FirstOrDefault(i => i.Name == n) ?? instrumente[0]; }
     void StudioWeg() { if (studio == null) return; MitschriftEnde(true); if (studio.NimmtAuf) studio.AufnahmeFertig(); studio.Halt(); studio.ProbeAus(); DazuTakt(); notenVon = null; StudioSichern(false); }
