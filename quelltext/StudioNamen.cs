@@ -39,10 +39,14 @@ static class Anzeige {
     public static string Klar(string s) { return s.Replace("\u200B", ""); }
     // Name im Kopf einer Spur. Englische Namen haben oft zwei Wörter: Bevor „Grand piano“ gekürzt wird, stehen sie untereinander
     public static void Kopf(DrawingContext d, string t, double x, double y, double gr, double platz, double hoehe, Brush b) {
-        if (Spr.En && StudioBild.Breite(t, 10.6) > platz) {
-            x -= 2; platz += 5; int bei = -1; double kurz = double.MaxValue; if (hoehe >= 34) for (int i = t.IndexOf(' '); i > 0; i = t.IndexOf(' ', i + 1)) { double br = Math.Max(StudioBild.Breite(Spr.Roh(t.Substring(0, i)), 10.6), StudioBild.Breite(Spr.Roh(t.Substring(i + 1)), 10.6)); if (br < kurz) { kurz = br; bei = i; } }
-            if (bei > 0) { gr = Math.Min(gr, 11.5); StudioBild.Passend(d, Fest(t.Substring(0, bei)), x, y - 6.5, gr, platz, b); StudioBild.Passend(d, Fest(t.Substring(bei + 1)), x, y + 6.5, gr, platz, b); return; } }
+        if (StudioBild.Breite(t, 10.6) > platz) {
+            x -= 2; platz += 5; int bei = -1; double kurz = double.MaxValue; t = Trennbar(t); if (hoehe >= 34) for (int i = 1; i < t.Length - 1; i++) { if (t[i] != ' ' && t[i] != '-') continue; double br = Math.Max(StudioBild.Breite(Spr.Roh(Vorne(t, i)), 10.6), StudioBild.Breite(Spr.Roh(t.Substring(i + 1)), 10.6)); if (br < kurz) { kurz = br; bei = i; } }
+            if (bei > 0) { gr = Math.Min(gr, 11.5); StudioBild.Passend(d, Fest(Vorne(t, bei)), x, y - 6.5, gr, platz, b); StudioBild.Passend(d, Fest(t.Substring(bei + 1)), x, y + 6.5, gr, platz, b); return; } }
         StudioBild.Passend(d, t, x, y, gr, platz, b); }
+    static string Vorne(string t, int bei) { return t.Substring(0, t[bei] == '-' ? bei + 1 : bei); }
+    // „Streichorchester“ hat keine Lücke. Die langen Instrumente enden aber alle auf dieselben Wörter
+    static readonly string[] enden = { "orchester", "gitarre", "schlagzeug", "trommel", "orgel", "flöte", "höhle", "spiel", "chor", "welt" };
+    static string Trennbar(string t) { if (Spr.En || t.IndexOf(' ') > 0 || t.IndexOf('-') > 0) return t; foreach (var e in enden) if (t.Length > e.Length + 2 && t.EndsWith(e, StringComparison.Ordinal)) return t.Substring(0, t.Length - e.Length) + "-" + e; return t; }
     static bool Vorn(string n, string v, out string rest) { bool ja = n.Length > v.Length && n.StartsWith(v, StringComparison.Ordinal); rest = ja ? n.Substring(v.Length) : null; return ja; }
     static bool Hinten(string n, string h, out string rest) { bool ja = n.Length > h.Length && n.EndsWith(h, StringComparison.Ordinal); rest = ja ? n.Substring(0, n.Length - h.Length) : null; return ja; }
 }
