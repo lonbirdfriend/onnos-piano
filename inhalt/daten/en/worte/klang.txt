@@ -76,3 +76,7 @@ Schaumkrone	Whitecap
 Kuckucksuhr	Cuckoo Clock
 Honigbrot	Honey Toast
 Pfützenhüpfer	Puddle Jumper
+# Klang und Spur passen nicht zusammen
+Hier liegt eine fertige Aufnahme, die bleibt, wie sie ist. Nimm für „{0}“ eine andere Spur.	There's a finished recording here, and it stays as it is. Pick another track for “{0}”.
+Auf dieser Spur trommelt es. Nimm für „{0}“ eine andere Spur.	This track is playing drums. Pick another track for “{0}”.
+„{0}“ ist ein Schlagzeug, und hier spielen Töne. Nimm dafür eine andere Spur.	“{0}” is a drum kit, and this track plays notes. Pick another track for it.
