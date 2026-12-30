@@ -10,7 +10,7 @@ using System.Windows.Media;
 namespace Klavier {
 partial class Fenster {
     bool feinMehr; Baustein feinGezeigt; List<Baustein> ablage = new List<Baustein>();
-    void FeinAnbinden() { strahl.Menue = StrahlMenue; strahl.KurvenGewechselt = () => { if (strahl.Kurven) RechtsTipp(); }; }
+    void FeinAnbinden() { strahl.Menue = StrahlMenue; strahl.DehnSagt = t => Hinweis("ph-music-notes-fill", t, cGelb); strahl.KurvenGewechselt = () => { if (strahl.Kurven) RechtsTipp(); }; }
 
     // ---------- Rechte Maustaste ----------
     void StrahlMenue(Point p) {
@@ -21,7 +21,7 @@ partial class Fenster {
     static bool HatTonhoehe(Baustein b) { return !b.M.Beat && (b.M.IstKlang || b.M.Mit.Gruppe != "Trommeln"); }
     void BlockMenue(Baustein b, double t, FrameworkElement wo, Point p) {
         bool aufn = Fein.Aufnahme(b.M), fest = b.M.Fest && !b.M.Beat; double r = b.Lang > 1 ? 1 : .25, st = Math.Round(t / r) * r; bool teilbar = Studio.Teilbar(b, st); string wieso = b.M.Name;
-        Kontext.Zeige(wo, p, Eintrag.Kopf(wieso), Eintrag.Neu("fe-effekt", "Effekte und Kurven", () => EffekteZeigen(b)), Eintrag.Neu("ph-equalizer-fill", "Feinheiten", () => FeinZeigen(b)), Eintrag.Neu("ph-play-fill", "Nur das anhören", () => studio.HoereBaustein(b), "", studio.Spielt), aufn ? null : Eintrag.Neu("ph-record-fill", "Dazuspielen", () => DazuStart(b)), Eintrag.Strich, Eintrag.Neu("st-kopie", "Kopieren", GruppeMerken, "Strg+C"), Eintrag.Neu("st-schere", "Ausschneiden", () => { GruppeMerken(); BlockWeg(); }, "Strg+X"), Eintrag.Neu("ph-plus-bold", "Verdoppeln", BlockKopie, "Strg+D"), Eintrag.Neu("st-schere", "Hier teilen", () => BlockTeilen(b, st), "Strg+T", !teilbar),
+        Kontext.Zeige(wo, p, Eintrag.Kopf(wieso), Eintrag.Neu("fe-effekt", "Effekte und Kurven", () => EffekteZeigen(b)), Eintrag.Neu("ph-equalizer-fill", "Feinheiten", () => FeinZeigen(b)), WelleReiter.Geht(b) ? Eintrag.Neu("ph-wave-sine-bold", "Welle", () => WelleZeigen(b)) : null, Eintrag.Neu("ph-play-fill", "Nur das anhören", () => studio.HoereBaustein(b), "", studio.Spielt), aufn ? null : Eintrag.Neu("ph-record-fill", "Dazuspielen", () => DazuStart(b)), Eintrag.Strich, Eintrag.Neu("st-kopie", "Kopieren", GruppeMerken, "Strg+C"), Eintrag.Neu("st-schere", "Ausschneiden", () => { GruppeMerken(); BlockWeg(); }, "Strg+X"), Eintrag.Neu("ph-plus-bold", "Verdoppeln", BlockKopie, "Strg+D"), Eintrag.Neu("st-schere", "Hier teilen", () => BlockTeilen(b, st), "Strg+T", !teilbar),
             Eintrag.Reihe("ph-clock-fill", "Länge", Eintrag.Neu(null, "halb", () => BlockLaenge(b, .5), "", b.Lang <= .5), Eintrag.Neu(null, "doppelt", () => BlockLaenge(b, 2), "", studio.Hoechstens(b) < b.Lang * 2 - 1e-6)), !HatTonhoehe(b) ? null : Eintrag.Reihe("ph-music-note-fill", "Tonhöhe", Eintrag.Neu("st-runter", "Tiefer", () => BlockStufe(-1)), Eintrag.Neu("st-hoch", "Höher", () => BlockStufe(1))), Eintrag.Strich, LoopWahl(b),
             fest ? null : Eintrag.Neu("ph-shuffle-bold", b.M.Beat ? "Schlagzeug tauschen" : "Instrument tauschen", () => BlockInstrument(b)), aufn ? null : Eintrag.Neu("st-stift", "Töne ändern", BlockAendern, "Doppelklick"), b.M.IstKlang ? null : Eintrag.Neu("ph-star-fill", "Zu eigenem Baustein machen", () => BlockEigen(b)), Eintrag.Weg("Löschen", BlockWeg, "Entf")); }
     // Dieselbe Wahl wie im Regal, denn im Song merkt man erst, dass ein Klang aus dem Takt läuft
