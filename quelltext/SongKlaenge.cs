@@ -25,7 +25,7 @@ partial class Studio {
         var eigen = new List<string>(); Func<Instrument, bool> meins = i => { if (i == null || !EigeneKlaenge.Meiner(i)) return false; var n = SongKlaenge.Roh(i.Name); if (!eigen.Contains(n)) eigen.Add(n); return true; };
         foreach (var s in q.Spuren) { if (meins(s.Mit)) s.Mit = null; if (meins(s.Set)) s.Set = null; } q.Bausteine.RemoveAll(b => meins(b.M.Mit)); foreach (var b in q.Bausteine) if (b.Fein != null && meins(b.Fein.Mit)) b.Fein = Fein.Neu(b.Fein, f => f.Mit = null); foreach (var n in eigen) r.Fehlt.Add(Spr.F("Deine Aufnahme „{0}“", EigeneKlaenge.Rufname(n)));
         bool genau = true; foreach (var b in q.Bausteine) if (b.Fein != null && b.Fein.HatHier) b.Fein = b.Fein.OhneHier(q.Spuren[b.Spur], ref genau); if (!genau) r.Fehlt.Add(Spr.T("Klang, der nur in einem Teil gilt")); if (teileEigen && songteile.Count > 1) r.Fehlt.Add(Spr.T("Die Namen der Teile"));
-        foreach (var s in q.Spuren) if (s.Kurve != null) { var k = s.Kurve.Where(p => p[0] <= bis + 1e-6).ToArray(); s.Kurve = k.Length == 0 || k.All(p => p[1] > .9994) ? null : k; } q.TeileNimm(null); r.Text = q.Text(); return r; }
+        foreach (var s in q.Spuren) if (s.Kurve != null) { var k = s.Kurve.Where(p => p[0] <= bis + 1e-6).ToArray(); s.Kurve = k.Length == 0 || k.All(p => p[1] > .9994) ? null : k; } q.TeileNimm(null); r.Text = Wellenklang.FuersNetz(q.Text()); return r; }
 }
 
 // Songdatei mit Klängen: vorn der gewöhnliche Song, dahinter die Aufnahmen als WAV in Zeilen, die jede Fassung überliest. Eine ältere Fassung öffnet den Song also auch, nur ohne die Aufnahmen
