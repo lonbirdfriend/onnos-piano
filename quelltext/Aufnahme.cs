@@ -87,7 +87,7 @@ partial class Studio {
         Los(); Halt(); ProbeAus(); LoopsAbwarten(); Klickklang(); var m = new Muster { Id = Muster.NeueId(), Name = "", Mit = StudioKasten.Sets[0], Lang = Math.Min(lang, MaxLang - start) }; MikroLang = -1; aufStumm = stumm; mikroMuster = m; if (stumm) lock (schloss) lauf.Neu(new SEr[0]);
         lock (schloss) { aufStart = start; aufOffen = offenesEnde; aufnahme = m; offen.Clear(); gehalten.Clear(); AufNull = -1; Anfang = start; vorlauf = Takt; Grenzen(); will = true; } Version++; }
     void Klickklang() { if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; }); }
-    void MikroEnde() { double bis = lauf.Pos - aufStart; MikroLang = Math.Min(aufnahme.Lang, aufOffen ? Math.Max(Takt, Math.Ceiling((bis - .5) / Takt) * Takt) : aufnahme.Lang); aufnahme = null; spielt = false; lauf.Still(); Anfang = aufStart; Version++; }
+    void MikroEnde() { double bis = lauf.Pos - aufStart; MikroLang = Math.Min(aufnahme.Lang, aufOffen || bis < aufnahme.Lang - .5 ? Math.Max(Takt, Math.Ceiling((bis - .5) / Takt) * Takt) : aufnahme.Lang); aufnahme = null; spielt = false; lauf.Still(); Anfang = aufStart; Version++; }
     public double AufPosition { get { lock (schloss) return aufnahme == null || will ? -9 : AufPos; } } // in Schlägen seit dem Anfang, davor negativ
 
     // ---------- Etwas dazulegen, ohne je etwas zu überschreiben ----------
