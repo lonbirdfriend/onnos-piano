@@ -168,6 +168,7 @@ partial class Fenster : Window {
         else if (typ == 8 || typ == 9) { long wann = Uhrzeit; double wo = LiedStelle(wann); if (!a500 && liegt && midiKanal[a] != auf && ((midiKanal[a] & auf) != 0 || !dieser)) { midiKanal[a] &= ~auf; return; } midiKanal[a] = 0; m = midiTon[a] >= 0 ? midiAls[a] : Verlegt(a); if (midiTon[a] >= 0) klang.TasteAus(m, midiTon[a]); midiTon[a] = -1; Spaeter(() => { if (!klingt.ContainsKey(m)) { tasten.Unten.Remove(m); if (tasten.Unten.Count == 0) allesLos = Jetzt; SongLos(m, wann, wo); TasteLos(m); TonText(); tasten.InvalidateVisual(); } }); }
         else if (typ == 12 && !a500) MidiProgramm(a);
         else if (typ == 12) Spaeter(() => { Lampe("value"); int alt = programmNr; programmNr = a; WaehleNr(instrumente.IndexOf(aktuell) + (alt < 0 ? 1 : a - alt)); }); // PGM CHANGE + VALUE: von da weiterblättern, wo man gerade ist
+        else if (typ == 11 && KlangMidi(a, b)) { } // Drehregler im Studio, siehe KlangSeite.cs
         else if (typ == 11 && a == 7 && !midi.Frisch) Spaeter(() => { Lampe("laut"); laut.Value = laut.Maximum * b / 127; }); // VALUE im Start/Stop-Modus: Lautstärke
         else if (typ == 11 && a == 64) MidiPedal(b >= 64);
         else if (typ == 11 && (a == 120 || a == 121 || a == 123)) MidiStill(a);

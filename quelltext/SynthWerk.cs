@@ -7,11 +7,13 @@ using System.Linq;
 using System.Text;
 
 namespace Klavier {
+class MeinKlang { public string Name; public Instrument Mit; public Klangdreh Dreh; public double Dumpf; }
+
 static class SynthWerk {
     public const string Marke = "^", Gruppe = "Synthesizer", Endung = ".klang"; static List<Instrument> alle; static readonly Dictionary<string, string> ersatz = new Dictionary<string, string>();
     // Name|Symbol|Pegel|Ersatz für frühere Fassungen|Beschreibung
     public static List<Instrument> Alle { get { if (alle != null) return alle; var l = new List<Instrument>(); foreach (var z in File.ReadAllLines("daten/synthe.txt", Encoding.UTF8)) { if (z.Trim() == "" || z[0] == '#') continue; var t = z.Split('|'); var i = Mach(t[0], Synth.Lies(t[4])); i.Kennung = null; i.Gruppe = Gruppe; i.Symbol = t[1]; i.Pegel = float.Parse(t[2], CultureInfo.InvariantCulture); ersatz[t[0]] = t[3]; l.Add(i); } return alle = l; } }
-    static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "ph-lightning-fill", "ph-star-fill", "st-glocke", "ph-shooting-star-fill" };
+    static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "lightning-trio", "ph-star-fill", "st-glocke", "ph-shooting-star-fill" };
     public static string Symbol(string art) { return symbole[Math.Max(0, Array.IndexOf(Synth.Arten, art))]; }
     // Ein eigener Klang als gewöhnliches Instrument. Wer nur an den Reglern dreht, behält dieselbe Klangdatei
     public static Instrument Mach(string name, Synth s) { var i = new Instrument { Gruppe = EigeneSynthe, Name = name, Kennung = Marke + name, Symbol = Symbol(s.Art), Synth = s, Lage = (int)s[Synth.Lage], Pegel = 1.25f }; if (s.Aufnahme == null || SynthAufnahme.Da(s.Aufnahme)) i.Datei = SynthBau.Datei(s); return i; }
@@ -28,6 +30,18 @@ static class SynthWerk {
     public static void Weg(string name) { File.Delete(Datei(name)); }
     // null = gibt es nicht oder ist kaputt
     public static Instrument Hole(string name) { try { var f = Datei(name); if (Sauber(name) != name || !File.Exists(f)) return null; var z = File.ReadAllLines(f, Encoding.UTF8); if (z.Length < 2 || !z[0].StartsWith("KlavierKlang|", StringComparison.Ordinal)) return null; return AusZeile(z[1].Split('|')); } catch (FormatException) { return null; } catch (IOException) { return null; } catch (ArgumentException) { return null; } }
+
+    // ---------- „Meine Klänge“: alles, was jemand behalten will, auch ein gewöhnliches Instrument mit seinen Reglern ----------
+    public static void Merken(MeinKlang m) { var s = new StudioSpur { Dreh = m.Dreh }; var r = s.ReglerText(0); if (m.Dumpf > .004) r = (r ?? "regler|0") + "|dunkel=" + m.Dumpf.ToString("0.###", CultureInfo.InvariantCulture); Directory.CreateDirectory(EigeneKlaenge.Ordner); File.WriteAllText(Datei(m.Name), "KlavierKlang|1\n" + (m.Mit.Kennung != null && m.Mit.Kennung.StartsWith(Marke, StringComparison.Ordinal) ? Zeile(m.Mit) : "mit|" + m.Name + "|" + (m.Mit.Kennung ?? m.Mit.Name)) + "\n" + (r == null ? "" : r + "\n"), new UTF8Encoding(false)); }
+    public static MeinKlang Meiner(string name, Func<string, Instrument> such) {
+        try { var f = Datei(name); if (Sauber(name) != name || !File.Exists(f)) return null; var z = File.ReadAllLines(f, Encoding.UTF8); if (z.Length < 2 || !z[0].StartsWith("KlavierKlang|", StringComparison.Ordinal)) return null; var t = z[1].Split('|'); var m = new MeinKlang { Name = name, Mit = t[0] == "mit" ? t.Length == 3 ? such(t[2]) : null : AusZeile(t) }; if (m.Mit == null || m.Mit.Fehlt) return null;
+            if (z.Length > 2 && z[2].StartsWith("regler|", StringComparison.Ordinal)) { var r = z[2].Split('|'); var s = new StudioSpur(); s.ReglerLies(r); m.Dreh = s.Dreh; var d = r.FirstOrDefault(x => x.StartsWith("dunkel=", StringComparison.Ordinal)); if (d != null) m.Dumpf = Math.Max(0, Math.Min(1, double.Parse(d.Substring(7), NumberStyles.Float, CultureInfo.InvariantCulture))); } return m; } catch (FormatException) { return null; } catch (IOException) { return null; } catch (ArgumentException) { return null; } }
+    public static string Roh(string name) { try { return File.ReadAllText(Datei(name), Encoding.UTF8); } catch (IOException) { return null; } } public static void Zurueck(string name, string roh) { Directory.CreateDirectory(EigeneKlaenge.Ordner); File.WriteAllText(Datei(name), roh, new UTF8Encoding(false)); }
+    public static string Umbenennen(string alt, string neu) { neu = Sauber(neu); if (neu == "" || neu == alt) return alt; neu = Frei(neu); var z = Roh(alt).Split('\n'); var t = z[1].Split('|'); t[1] = neu; z[1] = string.Join("|", t); Zurueck(neu, string.Join("\n", z)); Weg(alt); return neu; }
+    // Die Regler in den Klang hineinrechnen: klingt gleich und steht wieder in der Mitte
+    public static Instrument Fest(Instrument i, Klangdreh g, double dumpf, string name) {
+        var s = i.Synth; var w = SynthRegler.Stellung(s, g); double hell = -6200 * dumpf * .7, boden = Math.Min(260, w[Synth.Filter]); float vorher = SynthRegler.Daempfung(s, g, dumpf); var n = s.Neu((x, v) => { for (int j = Synth.Quellwerte; j < v.Length; j++) v[j] = w[j]; if (dumpf > .004) { v[Synth.Filter] = Math.Max(boden, w[Synth.Filter] * Math.Pow(2, hell / 1200)); v[Synth.KTief] = w[Synth.KTief] * Math.Max(.25, 1 + hell / 6000); } });
+        for (int r = 0; r < 3; r++) n = n.Setze(Synth.Laut, n[Synth.Laut] + (SynthRegler.Daempfung(n, null, 0) - vorher) / 10); var m = Mach(name, n); m.Pegel = i.Pegel; return m; }
 
     // Welche eigenen Aufnahmen in einer Zeile vom Song stecken, und dieselbe Zeile mit neuen Namen dafür. Für die Songdatei mit Klängen
     static readonly System.Text.RegularExpressions.Regex steckt = new System.Text.RegularExpressions.Regex(@"(?<=^synth\|[^|]*\|.*;aufnahme=)[^;\r]+|(?<=^trommeln\|[^|]*\|.*?(?<=\|)%7E|^trommeln\|[^|]*\|.*?(?<=\|)~)[^;|\r]+");

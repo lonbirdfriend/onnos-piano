@@ -1,0 +1,78 @@
+# Reiter „Klang“ (KlangSeite.cs, KlangMeine.cs, KlangFeld.cs)
+Klänge	Sounds
+Meine	Mine
+Hell	Bright
+Anfang	Start
+Ende	End
+Wackeln	Wobble
+Höhe	Pitch
+Links dunkel wie unter Wasser, rechts hell	Left is dark as if under water, right is bright
+Links ist der Ton sofort da, rechts kommt er langsam	Left the note is there at once, right it comes in slowly
+Links hört er sofort auf, rechts klingt er lange nach	Left it stops at once, right it rings on for a long time
+Links ruhig, rechts wackelt er	Left is calm, right it wobbles
+Lange drücken: Ein Regler an deinem Keyboard übernimmt ihn	Press and hold: a knob on your keyboard takes over
+Jetzt am Keyboard drehen	Turn a knob on your keyboard
+Zieh den Punkt in eine Ecke. Doppelklick: zurück in die Mitte	Drag the dot into a corner. Double-click: back to the middle
+Der Klang macht jeder großen Trommel kurz Platz und atmet wieder auf	The sound makes room for every bass drum and breathes back in
+Nur in diesem Teil	Only in this part
+Nur hier: {0}	Only here: {0}
+Alles, was du jetzt drehst, gilt nur in diesem Teil vom Song	Everything you turn now only applies to this part of the song
+Alles in die Mitte	All to the middle
+Feld und Regler zurück, so wie der Klang gebaut ist	Pad and controls back to how the sound was built
+Dein Song hat noch keine Teile.	Your song has no parts yet.
+In diesem Teil spielt die Spur gar nicht.	This track doesn't play in this part.
+Steck ein Keyboard mit Drehreglern an, dann kannst du „{0}“ darauf legen.	Plug in a keyboard with knobs, then you can put “{0}” on one of them.
+Dreh jetzt an deinem Keyboard an dem Regler, der „{0}“ sein soll.	Now turn the knob on your keyboard that should be “{0}”.
+„{0}“ liegt jetzt auf diesem Regler.	“{0}” is now on this knob.
+Wieder lösen	Undo that
+Umbenennen, löschen und mehr	Rename, delete and more
+Hier liegt eine Aufnahme. Du kannst sie auch auf die Tasten legen und darauf spielen.	There is a recording here. You can also put it on the keys and play it.
+Hier liegt eine fertige Aufnahme. Feld und Regler färben sie.	There is a ready-made recording here. The pad and controls colour it.
+Instrument daraus machen	Make an instrument of it
+Such erst einen Klang aus.	Pick a sound first.
+In „Meine Klänge“ legen	Put into “My sounds”
+Aufnahmen liegen schon in „Meine Klänge“.	Recordings are already in “My sounds”.
+„{0}“ liegt jetzt in „Meine Klänge“.	“{0}” is now in “My sounds”.
+Wie soll er heißen?	What should it be called?
+Heißt jetzt „{0}“.	Now called “{0}”.
+„{0}“ ist weg. In deinen Songs klingt er weiter.	“{0}” is gone. It still plays in your songs.
+Aus der Aufnahme „{0}“ ein Instrument machen	Make an instrument out of the recording “{0}”
+Nimm etwas auf und spiel es danach auf den Tasten	Record something and then play it on the keys
+Hier sammeln sich deine Klänge und Aufnahmen. Das Herz oben legt den aktuellen hinein. In jedem neuen Song sind sie wieder da.	Your sounds and recordings gather here. The heart above adds the current one. They are there again in every new song.
+Hier sammeln sich deine Schlagzeuge. Das Herz oben legt das aktuelle hinein.	Your drum kits gather here. The heart above adds the current one.
+Die Aufnahme ist nicht mehr da.	The recording is no longer there.
+Daraus ließ sich kein Instrument machen. Nimm es noch einmal auf, etwas näher am Mikrofon.	That didn't turn into an instrument. Record it again, a little closer to the microphone.
+Alle Spuren sind belegt. Mach erst eine frei.	All tracks are taken. Free one up first.
+Auf den Tasten. Aufgenommen war ein {0}, jetzt stimmt jeder Ton.	On the keys. The recording was {0}, now every note is in tune.
+Auf den Tasten. Das war ein Geräusch, es klingt hoch und tief.	On the keys. That was a noise, it plays high and low.
+Eigenes Schlagzeug	Your own drum kit
+Mein Schlagzeug	My drum kit
+Andere Schlagzeuge	Other drum kits
+Acht Felder, auf jedes ein eigener oder fertiger Klang	Eight pads, each with your own or a ready-made sound
+Antippen und hören	Tap to hear it
+Klang aussuchen …	Choose a sound …
+Wieder die eingebaute Trommel	Back to the built-in drum
+Was soll „{0}“ sein?	What should “{0}” be?
+Deine Aufnahmen	Your recordings
+Fertige Klänge	Ready-made sounds
+Hier ist noch nichts. Nimm erst etwas auf.	There is nothing here yet. Record something first.
+# Namen für gewürfelte Klänge
+Buttermilch	Buttermilk
+Kieselwurf	Pebble Skip
+Schlickrutscher	Mud Slider
+Brausepulver	Sherbet Powder
+Nieselregen	Drizzle
+Seifenblase	Soap Bubble
+Krabbenkutter	Shrimp Boat
+Dünengras	Dune Grass
+Regenjacke	Raincoat
+Kandiszucker	Rock Sugar
+Leuchtboje	Light Buoy
+Wellblech	Corrugated Iron
+Windhose	Waterspout
+Knallerbse	Snap Popper
+Treibholz	Driftwood
+Schaumkrone	Whitecap
+Kuckucksuhr	Cuckoo Clock
+Honigbrot	Honey Toast
+Pfützenhüpfer	Puddle Jumper

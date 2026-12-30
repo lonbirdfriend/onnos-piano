@@ -59,7 +59,7 @@ static class SynthRegler {
         var ur = s; double neutral = SynthBau.Hinter(ur, Offen(s, Eigen(s), 0), s[Synth.Guete]), jetzt = SynthBau.Hinter(ur, Offen(s, w, fc - 1200 * Math.Log(w[Synth.Filter] / 8.176, 2)), guete / 10), h = Huelle(w) - Huelle(Eigen(s)); double dazu = -neutral + .9 * (neutral - jetzt) - .8 * Eng(h, -9, 9); aus[48] = (float)Math.Max(0, Grundpegel - 10 * (Math.Min(11, dazu) + w[Synth.Laut]));
         aus[16] = (float)Math.Min(1000, roh[16] + 620 * w[Synth.Hall]); aus[15] = (float)Math.Min(1000, roh[15] + 800 * w[Synth.Schweben]); }
     // Wie viel Luft nach oben noch ist (cB), für die Prüfung: 0 heißt, lauter geht es nicht
-    public static float Daempfung(Synth s, Klangdreh g) { var a = new float[64]; Rechne(s, g, new float[64], 104, 0, Stellung(s, g), a); return a[48]; }
+    public static float Daempfung(Synth s, Klangdreh g, double dumpf = 0) { var a = new float[64]; var r = new float[64]; r[8] = (float)(-6200 * dumpf); Rechne(s, g, r, 104, 0, Stellung(s, g), a); return a[48]; }
     static double[] Eigen(Synth s) { return s.Eigen ?? (s.Eigen = Stellung(s, null)); }
     public static readonly int[] Gens = { 5, 7, 8, 9, 10, 11, 13, 15, 16, 21, 22, 26, 28, 29, 30, 34, 35, 36, 37, 38, 48 };
 
@@ -92,6 +92,20 @@ partial class Klang {
     public void Dreh(int k, Instrument i, Klangdreh g) {
         var s = stand[k]; if (i == null || i.Synth == null && g == null) { if (s != null) { stand[k] = null; foreach (int x in s.I.Synth != null ? SynthRegler.Gens : SynthRegler.GensPlatt) Fs.fluid_synth_set_gen(synth, k, x, roh[k][x]); } return; }
         if (s == null || s.I.Synth == null != (i.Synth == null)) { if (s != null) Dreh(k, null, null); s = new Kanalstand { I = i }; } lock (s) { s.I = i; s.G = g; if (i.Synth != null) s.W = SynthRegler.Stellung(i.Synth, g); stand[k] = s; Schicke(k, s); } }
+    // Die eigenen Tasten (Kanal 0) klingen wie die Spur, auf der sie liegen. Darf bei jedem Bild gerufen werden, geschickt wird nur, was sich ändert. null = wieder ohne alles
+    bool wieSpur; public void WieSpur(Instrument i, StudioSpur p) {
+        if (p == null && !wieSpur) return; if (!System.Threading.Monitor.TryEnter(this)) return; try {
+            if (p != null && !Liegt(0, i)) return; wieSpur = p != null; var s = stand[0]; var g = p == null ? null : p.Dreh; if (p == null) Dreh(0, i != null && i.Synth != null ? i : null, null); else if (i.Synth != null ? s == null || s.I != i || s.G != g : (s == null ? null : s.G) != g) Dreh(0, i, g);
+            Action<int, float> f = (x, v) => { if (roh[0][x] != v) Formen(0, x, v); }; f(8, p == null ? 0 : (float)(-6200 * p.Dumpf)); f(16, p == null ? 0 : (float)(p.Hall * 520)); f(15, p == null ? 0 : (float)(p.Schweben * 900)); } finally { System.Threading.Monitor.Exit(this); } }
+    internal bool WieSpurAus { get { return !wieSpur && roh[0][8] == 0 && (stand[0] == null || stand[0].G == null); } } internal float Steht(int k, int g) { var s = stand[k]; return s != null && !float.IsNaN(s.Aus[g]) ? s.Aus[g] : roh[k][g]; } // für den Selbsttest
+    // Ist dieser Klang auf dem Kanal schon zu hören?
+    public bool Liegt(int k, Instrument i) { var b = belegt[k]; if (i == null || i.Datei == null || b == null || !b.StartsWith(i.Datei + "|", StringComparison.Ordinal)) return false;
+#if NETZ
+        return Da(k);
+#else
+        return true;
+#endif
+    }
     // Wackeln im Takt richtet sich nach dem Tempo vom Song
     public double Tempo { get { return tempo; } set { if (Math.Abs(tempo - value) < .001) return; tempo = value; for (int k = 0; k < stand.Length; k++) { var s = stand[k]; if (s != null && s.I.Synth != null && s.I.Synth[Klavier.Synth.WTakt] > .01) lock (s) Schicke(k, s); } } }
     // Einstimmige Klänge: Der vorige Ton hört auf, der neue rutscht von ihm herüber
