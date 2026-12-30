@@ -34,6 +34,7 @@ partial class Fenster {
             { "verstecke", () => ProbeVerstecke(ok, foto, sek => { for (double z = 0; z < sek; z += .02) { onno.Takt(.02); if (stube != null) stube.Takt(.02); } }) },
             { "klein", () => ProbeKlein(ok, foto) }, // KleinProbe.cs
             { "rahmen", () => ProbeRahmen(ok, foto) }, { "rahmenbilder", () => ProbeRahmenBilder(ok, foto) }, // RahmenProbe.cs
+            { "eroeffnung", () => ProbeEroeffnung(ok, foto) }, { "eroeffnungmass", () => ProbeEroeffnungMass(ok) }, // EroeffnungProbe.cs
             { "klang", () => ProbeKlangSeite(ok, foto) }, { "klangwurf", () => ProbeKlangWurf(ok) }, { "klangbilder", () => ProbeKlangBilder(ok, foto) }, // KlangSeiteProbe.cs
             { "frei", () => ProbeFrei(ok, foto) }, // FreiProbe.cs
             { "profile", () => ProbeProfile(ok, foto) }, // ProfilProbe.cs
@@ -50,7 +51,9 @@ partial class Fenster {
             { "anfang", () => ProbeAnfang(ok, foto) }, // AnfangProbe.cs
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
-            { "aufnahme", () => ProbeAufnahme(ok, foto) }, { "welle", () => ProbeWelle(ok, foto) }, { "behalten", () => ProbeBehalten(ok, foto) }, { "moment", () => ProbeMoment(ok, foto) }, { "hand", () => ProbeHand(ok, foto) }, // AufnahmeProbe.cs, WelleProbe.cs, BehaltenProbe.cs
+            { "aufnahme", () => ProbeAufnahme(ok, foto) }, { "welle", () => ProbeWelle(ok, foto) }, { "behalten", () => ProbeBehalten(ok, foto) }, { "moment", () => ProbeMoment(ok, foto) }, { "hand", () => ProbeHand(ok, foto) }, { "mitschrift", () => ProbeMitschrift(ok, foto) }, // AufnahmeProbe.cs, WelleProbe.cs, BehaltenProbe.cs
+            { "klangkasten", () => ProbeKlangkasten(ok, foto) }, // RegalProbe.cs
+            { "oeffnen", () => ProbeOeffnen(ok, foto) }, // OeffnenProbe.cs
             { "mikro", () => ProbeMikro(ok, foto) }, // LauscherProbe.cs
             { "synthalt", () => ProbeSynthAlt(ok) }, { "synth", () => ProbeSynth(ok) }, { "synthmass", () => ProbeSynthMass(ok) }, // SynthProbe.cs
             { "tasten", () => ProbeTasten(ok, foto) } }; // TastenProbe.cs

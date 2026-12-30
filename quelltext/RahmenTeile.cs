@@ -16,7 +16,7 @@ partial class Fenster {
         teileLeiste.Waehlt = TeilWaehlen; teileLeiste.Menue = (i, p) => TeilMenue(teileLeiste, i, p); teileLeiste.Lang = (i, n) => TeilTat(studio.TeilLang(TeilNr(i), n)); teileLeiste.Schieb = (i, n) => { if (TeilTat(studio.TeilSchieb(TeilNr(i), n))) TeilWaehlen(n, true); }; teileLeiste.Nenne = TeilNennen;
         strahl.Dahinter = (d, oben, unten) => { double x = strahl.Ort(teileLeiste.Schluss() * 4), w = strahl.ActualWidth; int schluss = teileLeiste.Schluss(); if (studio.Bausteine.Count == 0 || !teileLeiste.Teile().Any(t => t.Von >= schluss) || x > w) return; double li = Math.Max(strahl.Kopf, x); d.DrawRectangle(F.Zart(F.Pinsel(F.C("#0F1A28")), .5), null, new Rect(li, oben, Math.Max(0, w - li), Math.Max(0, unten - oben))); if (x >= strahl.Kopf) d.DrawRectangle(F.Text2, null, new Rect(x - 1.5, 0, 3, unten)); };
         strahl.TeilFarbe = () => { foreach (var t in teileLeiste.Teile()) if (t.Start == studio.BereichVon && t.Ende == studio.BereichBis) return TeileLeiste.Farbe(t); return null; };
-        live.Tippt = KachelTippen; live.Spalte = i => { studio.Live.Starte(TeilNr(i)); if (!studio.Spielt) studio.Spiele(); }; live.Kopf = i => { strahl.SpurWahl = i; live.Wahl = i; SpurAufTasten(i); live.Neu(); }; live.Stumm = i => { studio.Merke(); studio.Stumm(i, !studio.Spuren[i].Stumm); StudioNeu(); }; live.Menue = (sp, t, p) => { if (t < 0) SpurMenue(sp, live, p); else if (sp < 0) TeilMenue(live, t, p); else KachelMenue(sp, t, p); }; }
+        live.Tippt = KachelTippen; live.Spalte = i => { studio.Live.Starte(TeilNr(i)); if (!studio.Spielt) studio.Spiele(); }; live.Kopf = i => { live.Wahl = i; SpurKopf(i); live.Neu(); }; live.Stumm = i => { studio.Merke(); studio.Stumm(i, !studio.Spuren[i].Stumm); StudioNeu(); }; live.Menue = (sp, t, p) => { if (t < 0) SpurMenue(sp, live, p); else if (sp < 0) TeilMenue(live, t, p); else KachelMenue(sp, t, p); }; }
     // Ging es nicht, sagt der Kern, warum
     bool TeilTat(bool ging) { if (!ging) Hinweis("ph-x-bold", studio.TeilGrund ?? Spr.T("Das ging gerade nicht."), cGelb); StudioNeu(); return ging; }
     void TeilWaehlen(int i) { TeilWaehlen(i, false); }
@@ -63,9 +63,7 @@ partial class Fenster {
     // ---------- So behalten, Mitschreiben ----------
     void SoBehalten() { var n = studio.Live.SoBehalten(); if (TeilTat(n != null)) Hinweis("ph-check-bold", Spr.F("„{0}“ liegt bei den Ideen.", TeileLeiste.Titel(n)), cGruen); }
     void Mitschreiben() {
-        var v = studio.Live; if (!v.Schreibt) { v.SchreibMit(); LiveStand(); Hinweis("st-stift", "Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.", cGruen); return; } var t = v.SchreibFertig(); LiveStand(); if (t == null) { Hinweis("st-stift", "Da war nichts zu hören. Es wurde nichts geschrieben.", cGelb); return; }
-        // Der gespielte Song liegt fertig da. Der alte bleibt, bis man den neuen aufmacht
-        Hinweis("ph-check-bold", "Dein Set ist jetzt ein Song.", cGruen, "Aufmachen", () => { studio.Halt(); if (!SongSicher()) return; studio.Merke(); studio.Lies(t); studioDatei = null; studio.Live.An = false; SongDa(null); LiveSicht(false); strahl.Passe(); }); }
+        var v = studio.Live; if (!v.Schreibt) { mitschrift = null; v.SchreibMit(); LiveStand(); Hinweis("st-stift", "Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.", cGruen); return; } MitschriftEnde(); } // Mitschrift.cs
 
     // ---------- Mach einen Song draus, Teile holen ----------
     void SongDraus() {

@@ -76,3 +76,28 @@ Schaumkrone	Whitecap
 Kuckucksuhr	Cuckoo Clock
 Honigbrot	Honey Toast
 Pfützenhüpfer	Puddle Jumper
+# Klang und Spur passen nicht zusammen
+Hier liegt eine fertige Aufnahme, die bleibt, wie sie ist. Nimm für „{0}“ eine andere Spur.	There's a finished recording here, and it stays as it is. Pick another track for “{0}”.
+Auf dieser Spur trommelt es. Nimm für „{0}“ eine andere Spur.	This track is playing drums. Pick another track for “{0}”.
+„{0}“ ist ein Schlagzeug, und hier spielen Töne. Nimm dafür eine andere Spur.	“{0}” is a drum kit, and this track plays notes. Pick another track for it.
+# Der Song, der beim ersten Öffnen da liegt: Namen der Kacheln (Eroeffnung.cs)
+Anlauf	Run-up
+Ruhiger Beat	Easy beat
+Tanzbeat	Dance beat
+Letzte Runde	Last round
+Hüpfbass	Bouncy bass
+Bass ganz ruhig	Bass, nice and calm
+Bass zum Schluss	Bass for the ending
+Fläche leise	Soft pad
+Fläche weit	Wide pad
+Sonne kommt raus	Sun comes out
+Klavier dazwischen	Piano in between
+Klavier voll	Full piano
+Klavier perlt	Rippling piano
+Klavier zum Schluss	Piano for the ending
+Moin, moin	Moin, moin
+Moin und tschüs	Moin and bye
+Von weit her	From far away
+Antwort	Answer
+Glocken allein	Bells alone
+Glocken zum Schluss	Bells for the ending

@@ -4,7 +4,8 @@ Macht aus dem, was gerade klingt, einen neuen Teil	Turns what you hear right now
 Schreibt einen neuen Song mit, während du spielst. Der alte bleibt	Writes down a new song while you play. The old one stays
 Aufnehmen, auf die gewählte Spur (F9)	Record onto the selected track (F9)
 Schneller, langsamer oder den Takt klopfen	Faster, slower or tap the beat
-Song: das Programm spielt ihn vor. Live: du spielst ihn selbst (Tabulator)	Song: the computer plays it. Live: you play it yourself (Tab)
+Song: Alles der Reihe nach, das Programm spielt ihn vor (Tabulator)	Song: everything in order, the computer plays it for you (Tab)
+Live: Tipp auf die Kacheln und spiel deinen Song selbst (Tabulator)	Live: tap the tiles and play your song yourself (Tab)
 Klopf viermal im Takt	Tap four times in time
 Metronom beim Aufnehmen	Metronome while recording
 Tasten wegräumen	Put the keys away
@@ -28,7 +29,6 @@ In dieser Kachel ist kein Platz mehr.	This tile is full.
 „{0}“ liegt bei den Ideen.	“{0}” is with the ideas.
 Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.	I’m writing it down. Tap again when the song is finished.
 Da war nichts zu hören. Es wurde nichts geschrieben.	There was nothing to hear, so nothing got written.
-Dein Set ist jetzt ein Song.	Your set is now a song.
 Fertig, alles aus deinem Material. Ändere, was du willst.	Done, all from your own material. Change whatever you like.
 Nimmt nur, was du schon hast, und verteilt es: ruhig anfangen, voller werden, einmal Luft holen, Schluss.	Uses only what you already have and spreads it out: start quietly, fill up, take one breath, finish.
 Sie kommen als Ideen hinter deinen Song. Tempo und Tonart passen sich an.	They land behind your song as ideas. Tempo and key adapt.
@@ -90,3 +90,16 @@ Ohne das bleibt für einen Link zu wenig übrig. In der Musikdatei klingt dein S
 In der Musikdatei klingt dein Song genau so wie hier.	In the music file your song sounds just as it does here.
 Als Musikdatei§teilen	As a music file
 Trotzdem teilen	Share anyway
+Dreh an deinem Klang	Shape your sound
+Zieh den Punkt in eine Ecke und hör, was passiert.	Drag the dot into a corner and hear what happens.
+Moin! Dein Studio kann jetzt mehr: live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?	Hello! Your Studio can do more now: play live, shape sounds and turn your voice into music. What would you like first?
+Moin im Studio! Hier kannst du live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?	Welcome to the Studio! Here you can play live, shape sounds and turn your voice into music. What would you like first?
+Live spielen	Play live
+Klang drehen	Shape a sound
+Stimme aufnehmen	Record my voice
+Tipp auf eine Kachel, dann geht es los.	Tap a tile and off you go.
+Klänge für deine Spuren	Sounds for your tracks
+„{0}“ liegt auf den Tasten. Spiel los!	“{0}” is on the keys. Play away!
+Die Spur klingt jetzt nach „{0}“.	The track now sounds like “{0}”.
+Auf die Spur legen	Put it on the track
+Die Aufnahme schneiden, dehnen und zurechtrücken	Cut, stretch and nudge the recording
