@@ -72,14 +72,16 @@ partial class Fenster {
     TourSchritt TourJetzt { get { return tour == null ? null : tour.Schritte[tourNr]; } }
 
     void TourStart(Tour t) {
-        if (tour != null) TourAus(false); if (t.Schritte.Count == 0) return; tour = t; tourNr = -1; tourLetzt = tourMess = 0; if (onno != null) { onno.Still(); onno.V.Versteckt = true; onno.B.InvalidateVisual(); onnoLetzt = Jetzt; }
-        if (!tourTasteDa) { tourTasteDa = true; PreviewKeyDown += (s, e) => { if (tour == null || e.Handled || e.Key != Key.Enter || Keyboard.Modifiers != ModifierKeys.None || Keyboard.FocusedElement is TextBox || tourBild.Visibility != Visibility.Visible) return; e.Handled = true; if (!e.IsRepeat) TourKlick(); }; PreviewMouseRightButtonDown += (s, e) => { if (tour == null || strahl == null || !strahl.IsVisible) return; var p = e.GetPosition(strahl); if (p.X >= 0 && p.Y >= 0 && p.X < strahl.ActualWidth && p.Y < strahl.ActualHeight) tourRechts = true; }; }
+        if (tour != null) TourAus(false); if (t.Schritte.Count == 0) return; tour = t; tourTat = TourTat; tourNr = -1; tourLetzt = tourMess = 0; if (onno != null) { onno.Still(); onno.V.Versteckt = true; onno.B.InvalidateVisual(); onnoLetzt = Jetzt; }
+        if (!tourTasteDa) { tourTasteDa = true; PreviewMouseDown += (s, e) => { if (tour == null || !tour.Frage) return; var o = e.OriginalSource as DependencyObject; while (o != null && o != tourBild.Gruppe) o = o is Visual ? VisualTreeHelper.GetParent(o) : LogicalTreeHelper.GetParent(o); if (o == null) TourSpaeter(); }; PreviewKeyDown += (s, e) => { if (tour == null || e.Handled || e.Key != Key.Enter || Keyboard.Modifiers != ModifierKeys.None || Keyboard.FocusedElement is TextBox || tourBild.Visibility != Visibility.Visible) return; e.Handled = true; if (!e.IsRepeat) TourKlick(); }; PreviewMouseRightButtonDown += (s, e) => { if (tour == null || strahl == null || !strahl.IsVisible) return; var p = e.GetPosition(strahl); if (p.X >= 0 && p.Y >= 0 && p.X < strahl.ActualWidth && p.Y < strahl.ActualHeight) tourRechts = true; }; }
         tourBild = new TourBild { Klick = TourKlick }; var b = tourBild; b.Silbe = c => { if (studio == null || !studio.Spielt && !studio.ProbeLaeuft) Stimme(c, b.Vogel.V); }; KleideAn(b.Vogel.V); ((Grid)Content).Children.Add(tourBild); TourAllein(true); if (TourBild.Lebt) { tourBild.Opacity = 0; Ui.Blende(tourBild, 1, 220); } if (t.Anfang != null) t.Anfang(); if (tour != t) return; TourWeiter();
         if (!TourBild.Lebt || tour != t) return; tourLetzt = Jetzt; tourUhr = new DispatcherTimer(DispatcherPriority.Input) { Interval = TimeSpan.FromMilliseconds(33) }; tourUhr.Tick += (s, e) => { double j = Jetzt, dt = Math.Min(.12, j - tourLetzt); tourLetzt = j; TourTakt(dt); }; tourUhr.Start(); }
     void TourAus(bool durch) {
         if (tour == null) return; var t = tour; tour = null; if (tourUhr != null) { tourUhr.Stop(); tourUhr = null; } TourRandWeg(); ((Grid)Content).Children.Remove(tourBild); tourBild = null; TourAllein(false); tourGefunden.Clear(); tourGesucht.Clear(); onnoLetzt = Jetzt; if (t.Ende != null) t.Ende(durch); }
     // Es gibt nur einen Onno: Solange er erklärt, fehlt er auf der Karte, in der Ecke und in der Teestube
     void TourAllein(bool an) { foreach (var b in new[] { onno == null ? null : onno.B, raumBild, stube == null ? null : stube.B }) if (b != null && b.Fort != an) { b.Fort = an; b.InvalidateVisual(); } }
+    // Wer einfach loslegt, hat die Frage beantwortet: Klick daneben, Taste oder Finger, dann geht sie zu wie bei „Später“
+    string tourTat; string TourTat { get { return studio == null || tab != "Studio" ? "" : string.Join("|", new object[] { studio.Spielt, studio.NimmtAuf, LiveAn, feldArt, kasten, studio.Bausteine.Count, studio.SongTeile.Count, studio.Spuren.Count, studio.Bpm, tasten.Visibility, strahl == null ? -1 : strahl.SpurWahl, teileLeiste == null ? -1 : teileLeiste.Wahl }.Select(x => x + "").ToArray()); } }
     // „Später“, egal wo
     void TourSpaeter() { TourAus(false); }
     void TourWeiter() { TourGeh(tourNr + 1); }
@@ -102,7 +104,7 @@ partial class Fenster {
     void TourTakt(double dt) {
         if (tour == null) return; var s = TourJetzt; onnoLetzt = Jetzt; tourBild.Takt(dt); if (tourGelobt) { tourLob -= dt; if (tourLob <= 0) TourWeiter(); return; } tourMess -= dt; if (tourMess > 0) return; double seit = .1 - tourMess; tourMess = .1;
         if (s.Fertig != null && s.Fertig()) { tourGelobt = true; tourLob = s.Lob; tourBild.Ring.Farbe = F.C("#6FD08C"); tourBild.Ring.InvalidateVisual(); tourBild.PfeilWeg(); if (s.Lob > 0) tourBild.Vogel.V.Spiele("hops"); return; }
-        bool zu = decke.Visibility == Visibility.Visible || titel != null; if (tour.Frage && (zu || s.Seite != null && tab != s.Seite)) { TourAus(false); return; }
+        bool zu = decke.Visibility == Visibility.Visible || titel != null; if (tour.Frage && (zu || s.Seite != null && tab != s.Seite || TourTat != tourTat)) { TourAus(false); return; }
         if (!zu && s.NurImFenster) { TourGeh(tourNr - Math.Max(1, s.Zurueck)); return; } bool falsch = !zu && s.Seite != null && tab != s.Seite; if (falsch != tourFalsch || zu != tourImFenster) { tourFalsch = falsch; if (tourImFenster) TourRandWeg(); tourImFenster = zu; tourFehlt = 0; TourSagen(); }
         bool weg = zu && s.ImFenster == null && !s.NurImFenster; tourBild.Visibility = weg ? Visibility.Collapsed : Visibility.Visible; TourAllein(!weg); if (weg) return; TourMessen();
         // Fehlt das Ziel: erst herbeischaffen, dann freundlich weitergehen. Hängen bleibt es nie

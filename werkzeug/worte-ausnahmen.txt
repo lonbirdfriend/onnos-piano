@@ -362,3 +362,7 @@ A-Za-z0-9ÄÖÜäöüß	Melden.cs, Muster
 ._%+-]{1,64} (?:at|ät) [	Melden.cs, Muster
 (?<=\||\|mit=)~([^|\r\n]+)	SongKlaenge.cs, Suchmuster
 |mit=	SongKlaenge.cs, Schlüssel in der Datei
+von	StudioFein.cs, Schlüssel in der Datei
+\|(von|bis|pause|ruck|ton)=[^|\r]*	Welle.cs, Suchmuster
+flöte	StudioNamen.cs, Wortteil zum Trennen
+höhle	StudioNamen.cs, Wortteil zum Trennen
