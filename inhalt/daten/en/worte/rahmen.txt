@@ -1,0 +1,89 @@
+# Studio: Rahmen, Teile, Live und die vier Türen
+Ideen	Ideas
+Macht aus dem, was gerade klingt, einen neuen Teil	Turns what you hear right now into a new part
+Schreibt einen neuen Song mit, während du spielst. Der alte bleibt	Writes down a new song while you play. The old one stays
+Aufnehmen, auf die gewählte Spur (F9)	Record onto the selected track (F9)
+Schneller, langsamer oder den Takt klopfen	Faster, slower or tap the beat
+Song: das Programm spielt ihn vor. Live: du spielst ihn selbst (Tabulator)	Song: the computer plays it. Live: you play it yourself (Tab)
+Klopf viermal im Takt	Tap four times in time
+Metronom beim Aufnehmen	Metronome while recording
+Tasten wegräumen	Put the keys away
+Tasten zum Mitspielen	Keys for playing along
+noch {0} Takte	{0} bars left
+Auf dieser Spur liegt noch nichts mit Tönen.	There is nothing with notes on this track yet.
+Auf dieser Spur liegt keine Aufnahme.	There is no recording on this track.
+Das ging gerade nicht.	That didn’t work just now.
+Schlägt Strophe, Refrain und so weiter vor. Am Klang ändert das nichts	Suggests verse, chorus and so on. The sound stays exactly as it is
+Verdoppelt diesen Teil und spielt im neuen weiter (Strg+Eingabe)	Doubles this part and carries on in the new one (Ctrl+Enter)
+So könnte es gehen. Zieh die Ränder, wie du magst.	This might do. Drag the edges as you like.
+„{0}“ läuft. Ändere jetzt etwas darin.	“{0}” is playing. Now change something in it.
+Mach einen Song draus …	Make it a song …
+Teile aus einem anderen Song …	Parts from another song …
+Teil löschen	Delete part
+Wie heißt dieser Teil?	What is this part called?
+Beim Wechsel läuft die Spur weiter	Track carries on when the part changes
+Klang der Spur	Track sound
+Such links etwas aus. Das Plus legt es in die Kachel.	Pick something on the left. The plus puts it into the tile.
+In dieser Kachel ist kein Platz mehr.	This tile is full.
+„{0}“ liegt bei den Ideen.	“{0}” is with the ideas.
+Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.	I’m writing it down. Tap again when the song is finished.
+Da war nichts zu hören. Es wurde nichts geschrieben.	There was nothing to hear, so nothing got written.
+Dein Set ist jetzt ein Song.	Your set is now a song.
+Fertig, alles aus deinem Material. Ändere, was du willst.	Done, all from your own material. Change whatever you like.
+Mach einen Song draus	Make it a song
+Nimmt nur, was du schon hast, und verteilt es: ruhig anfangen, voller werden, einmal Luft holen, Schluss.	Uses only what you already have and spreads it out: start quietly, fill up, take one breath, finish.
+Sie kommen als Ideen hinter deinen Song. Tempo und Tonart passen sich an.	They land behind your song as ideas. Tempo and key adapt.
+Der Song ließ sich nicht öffnen.	The song would not open.
+Mach was mit deiner Stimme	Do something with your voice
+Ein Geräusch genügt, daraus wird Musik	One noise is enough, it turns into music
+Trommel mit den Fingern	Drum with your fingers
+Was gut war, behältst du	Keep the good bits
+Würfeln	Roll the dice
+Vier Takte zum Verändern	Four bars to play with
+Spiel los. Mit dem roten Knopf nimmst du auf.	Off you go. The red button records.
+Danke, ich weiß selbst weiter	Thanks, I know what I’m doing
+Und jetzt?	What now?
+Hör links rein. Das Plus legt einen dazu.	Have a listen on the left. The plus adds one.
+Zieh ihn an eine andere Stelle oder am Rand länger	Drag it somewhere else, or pull the edge to make it longer
+Antippen: diesen Teil im Kreis spielen	Tap to play this part round and round
+So behalten	Keep this
+Mitschreiben	Write it down
+Live	Live
+Takt klopfen	Tap the beat
+Intro	Intro
+Strophe	Verse
+Zwischenteil	Bridge
+Schluss	Ending
+Teil {0}	Part {0}
+Aufteilen	Split up
+In Teile aufteilen	Split into parts
+Neuer Teil	New part
+Neuer Teil daraus	New part from this
+Umbenennen …	Rename …
+Farbe …	Colour …
+In den Song nehmen	Take into the song
+Zu den Ideen legen	Put with the ideas
+Welche Farbe?	Which colour?
+An den Akkord anpassen	Fit to the chord
+Spur still machen	Silence this track
+Aufmachen	Open it
+Teile aus welchem Song?	Parts from which song?
+{0} Teil liegt bei den Ideen.	{0} part is with the ideas.
+{0} Teile liegen bei den Ideen.	{0} parts are with the ideas.
+Beat klopfen	Tap a beat
+Spiel einfach los	Just start playing
+Selbst spielen	Play it yourself
+Passender Baustein	A block that fits
+Stimmung	Mood
+Spur wieder anschalten	Switch the track back on
+Spur stumm schalten	Mute the track
+{0} Takt	{0} bar
+{0} Takte	{0} bars
+Hier durchschneiden	Cut here
+Notennamen auf den Tasten	Note names on the keys
+Womit fängst du an?	Where do you want to start?
+Oder zieh einen Baustein von links herüber.	Or drag a block over from the left.
+gleich	next
+Eine Idee. Im Song spielt sie nicht mit, in Live schon.	An idea. It keeps quiet in the song, but plays in Live.
+Hier hört der Song auf	The song ends here
+Alles, was mit dem Baustein geht	Everything this block can do

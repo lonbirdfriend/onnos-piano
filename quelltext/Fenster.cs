@@ -85,7 +85,7 @@ partial class Fenster : Window {
         var namen = namenBox = new CheckBox { Content = Spr.T("Notennamen"), IsChecked = tasten.Namen }; namen.Click += (s, e) => SetzeNamen(namen.IsChecked == true);
         Func<string, int, Button> ok = (z, d) => { var b = Ui.Knopf(z, null, () => OktavSchritt(d)); b.Width = b.Height = 32; b.Tag = new CornerRadius(10); return b; };
         oktave.TextAlignment = TextAlignment.Center; oktave.Width = 86; oktave.Cursor = Cursors.Hand; oktave.MouseLeftButtonUp += (s, e) => { SetzeOktave(0); spuerer.Setze(0); };
-        oktavLeiste = Ui.Reihe(ok("ph-minus-bold", -1), oktave, ok("ph-plus-bold", 1)); var r = Ui.Reihe(oktavLeiste, Ui.Rand(namen, 24, 0, 0, 0), MeldeUnten()); fussRechts = r; DockPanel.SetDock(r, Dock.Right); f.Children.Add(r);
+        oktavLeiste = Ui.Reihe(ok("ph-minus-bold", -1), oktave, ok("ph-plus-bold", 1)); var r = Ui.Reihe(TastenKnopf(), oktavLeiste, Ui.Rand(namen, 24, 0, 0, 0), MeldeUnten()); fussRechts = r; DockPanel.SetDock(r, Dock.Right); f.Children.Add(r);
         loopLeiste = LoopLeiste(); DockPanel.SetDock(loopLeiste, Dock.Left); f.Children.Add(loopLeiste); studioLeiste = StudioLeiste(); DockPanel.SetDock(studioLeiste, Dock.Left); f.Children.Add(studioLeiste); ton.VerticalAlignment = VerticalAlignment.Center; ton.Margin = new Thickness(18, 0, 18, 0); ton.TextWrapping = TextWrapping.NoWrap; ton.TextTrimming = TextTrimming.CharacterEllipsis; f.Children.Add(ton); return f;
     }
     // Wenig Platz: nur der gewählte Reiter behält seinen Text
