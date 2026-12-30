@@ -16,7 +16,7 @@ static class Sf2 {
     static byte[] N20(string t) { var b = new byte[20]; Encoding.ASCII.GetBytes(t.Length > 19 ? t.Substring(0, 19) : t).CopyTo(b, 0); return b; }
     static byte[] Bau(Action<BinaryWriter> a) { var m = new MemoryStream(); var w = new BinaryWriter(m); a(w); w.Flush(); return m.ToArray(); }
     static byte[] Chunk(string id, byte[] b) { return Bau(w => { w.Write(Encoding.ASCII.GetBytes(id)); w.Write(b.Length); w.Write(b); if ((b.Length & 1) == 1) w.Write((byte)0); }); }
-    static byte[] Liste(string id, params byte[][] l) { return Chunk("LIST", Encoding.ASCII.GetBytes(id).Concat(l.SelectMany(x => x)).ToArray()); }
+    static byte[] Liste(string id, params byte[][] l) { return Chunk("LIST", Bau(w => { w.Write(Encoding.ASCII.GetBytes(id)); foreach (var x in l) w.Write(x); })); }
     public static byte[] Baue(List<Probe2> proben, List<Zone2> zonen) {
         const int rand = 48; int ganz = proben.Sum(p => p.D.Length + rand); var ton = new byte[ganz * 2]; var ort = new int[proben.Count]; int pos = 0; for (int i = 0; i < proben.Count; i++) { ort[i] = pos; Buffer.BlockCopy(proben[i].D, 0, ton, pos * 2, proben[i].D.Length * 2); pos += proben[i].D.Length + rand; }
         Action<BinaryWriter, int, int> gen = (w, op, v) => { w.Write((short)op); w.Write((ushort)(v & 0xFFFF)); }; var info = Liste("INFO", Chunk("ifil", new byte[] { 2, 0, 1, 0 }), Chunk("isng", Encoding.ASCII.GetBytes("EMU8000\0")), Chunk("INAM", N20("Klang")));
@@ -52,20 +52,25 @@ static class SynthBau {
             case "saite": { double steif = .00022; for (int h = 1; h <= Math.Min(n, 48); h++) { double a = Math.Abs(Math.Sin(Math.PI * h * .21)) / Math.Pow(h, 1.05) + .004 / h; if (h <= 2) t(h, a * (h == 1 ? 1 : .6), h * 1.7, 0); if (h > 1) t(h * Math.Sqrt(1 + steif * h * h), a * (h == 2 ? .6 : 1), h * 2.3, 1.5 * hoch / (1 + .16 * h * h * .35)); } break; }
             default: for (int h = 1; h <= n; h++) t(h, 1.0 / h, 0, 0); break; }
         return l; }
-    // Verstimmte Stimmen: Unter 200 Hz bleibt fast nur die mittlere, sonst löschen sich tiefe Töne im Schweben gegenseitig aus
+    // Verstimmte Stimmen: Unten bleibt fast nur die mittlere, sonst löschen sich tiefe Töne im Schweben gegenseitig aus
     static readonly double[] lagen = { 0, -1, 1, -.46, .57, -.79, .83 };
     static IEnumerable<double[]> Stimmen(Synth s) { int n = (int)s[Synth.Stimmen]; for (int i = 0; i < n; i++) yield return new[] { lagen[i] * s[Synth.Verstimmt] + 100 * (i == 1 ? s[Synth.Lage2] : i == 2 ? s[Synth.Lage3] : 0), i == 0 ? 1 : i < 3 && (i == 1 ? s[Synth.Lage2] : s[Synth.Lage3]) != 0 ? .7 : .82, i * .381966 }; }
 
     // ---------- Eine Taste ----------
-    static readonly Dictionary<int, Fft> ffts = new Dictionary<int, Fft>(); static Fft F(int n) { lock (ffts) { Fft f; if (!ffts.TryGetValue(n, out f)) ffts[n] = f = new Fft(n); return f; } }
+    // Die Umrechnung aus Klangwerkstatt.cs springt bei langen Kreisen quer durch den Speicher. Diese hier liest der Reihe nach und ist dabei gut dreimal so schnell
+    static readonly Dictionary<int, double[][]> kreise = new Dictionary<int, double[][]>();
+    public static void Zurueck(ref double[] re, ref double[] im) {
+        int N = re.Length; double[][] t; lock (kreise) if (!kreise.TryGetValue(N, out t)) { t = new[] { new double[N / 2], new double[N / 2] }; for (int i = 0; i < N / 2; i++) { t[0][i] = Math.Cos(Tau * i / N); t[1][i] = -Math.Sin(Tau * i / N); } kreise[N] = t; } double[] co = t[0], si = t[1], xr = re, xi = im, yr = new double[N], yi = new double[N];
+        for (int n = N, s = 1; n > 1; n >>= 1, s <<= 1) { int m = n / 2; for (int p = 0; p < m; p++) { double c = co[p * s], d = si[p * s]; int a = s * p, b = s * (p + m), z = 2 * s * p, z2 = z + s; for (int q = 0; q < s; q++) { double ar = xr[a + q], ai = xi[a + q], br = xr[b + q], bi = xi[b + q], ur = ar - br, ui = ai - bi; yr[z + q] = ar + br; yi[z + q] = ai + bi; yr[z2 + q] = ur * c - ui * d; yi[z2 + q] = ur * d + ui * c; } } var h = xr; xr = yr; yr = h; h = xi; xi = yi; yi = h; }
+        re = xr; im = xi; }
     static double Zufall(ref uint x) { x ^= x << 13; x ^= x >> 17; x ^= x << 5; return x / 4294967296.0; }
     // Kreis der Länge n mit den stehenden Teiltönen. grund: so oft passt der Grundton hinein
     static double[] Kreis(Synth s, List<Teilton> l, int n, int grund, double rate, int ton) {
         var re = new double[n]; var im = new double[n]; double bin = rate / n; uint z = (uint)(ton * 7919 + 17); Action<int, double, double> dazu = (k, a, p) => { if (k < 1 || k >= n / 2) return; re[k] += a * Math.Cos(p); im[k] -= a * Math.Sin(p); };
-        if (s.Welle != "rauschen") foreach (var st in Stimmen(s)) { double d = Math.Pow(2, st[0] / 1200); foreach (var t in l) if (t.Ab <= 0) { double f = t.V * grund * bin * d; if (f > Oben) continue; double a = t.A * st[1]; if (st[2] > 0 && Math.Abs(st[0]) < 100) a *= f < 200 ? .25 : f < 500 ? .25 + .75 * (f - 200) / 300 : 1; dazu((int)Math.Round(t.V * grund * d), a, t.P - Math.PI / 2 + Tau * t.V * st[2]); } }
+        if (s.Welle != "rauschen") foreach (var st in Stimmen(s)) { double d = Math.Pow(2, st[0] / 1200); foreach (var t in l) if (t.Ab <= 0) { double f = t.V * grund * bin * d; if (f > Oben) continue; double a = t.A * st[1]; if (st[2] > 0 && Math.Abs(st[0]) < 100) a *= f < 250 ? .22 : f < 900 ? .22 + .78 * (f - 250) / 650 : 1; dazu((int)Math.Round(t.V * grund * d), a, t.P - Math.PI / 2 + Tau * t.V * st[2]); } }
         if (s[Synth.Unterton] > .001) dazu(grund / 2, s[Synth.Unterton], -Math.PI / 2);
         double rausch = s.Welle == "rauschen" ? 1 : s[Synth.Rausch]; if (rausch > .001) { int von = Math.Max(2, (int)(90 / bin)), bis = (int)(Oben / bin); double je = rausch * .9 / Math.Sqrt(bis); for (int k = von; k < bis; k++) { double f = k * bin, a = je * Math.Sqrt(-2 * Math.Log(1 - Zufall(ref z))) * Math.Pow(Math.Max(1, f / 700), -.22); dazu(k, a, Tau * Zufall(ref z)); } }
-        F(n).Vor(re, im); return re; }
+        Zurueck(ref re, ref im); return re; }
     // FM: Der Klang entsteht aus zwei Schwingungen ineinander. Der Anschlag ist hart und wird weich, das Ende passt in den Kreis
     static double[] Fm(int lang, int an, double w, double f0) { var x = new double[lang]; double fern = Math.Min(1, 1500 / f0), i1 = 1.5 * Math.Min(1, fern + .15), i2 = 14 * f0 < Oben ? .9 * fern : 0, t1 = an / 5.0, t2 = an / 26.0; for (int i = 0; i < lang; i++) { double p = w * i, rest = Math.Max(0, 1 - i / (double)an), a = .28 + i1 * Math.Exp(-i / t1) * rest, b = i2 * Math.Exp(-i / t2) * rest; x[i] = Math.Sin(p + a * Math.Sin(p)) * .8 + .32 * Math.Sin(p + b * Math.Sin(14 * p)) + .1 * Math.Sin(2 * p); } return x; }
     static Probe2 Taste(Synth s, int ton, out double laut, out int versatz) {
@@ -79,7 +84,7 @@ static class SynthBau {
         // Alle Tasten und alle Quellen gleich laut, damit am Regler nur noch der Filter zählt. Wer klingt wie eine Glocke, wird am Anschlag gemessen
         laut = Lautheit(x, eigenleben ? 0 : an, eigenleben ? (int)(rate * .35) : n, rate); double spitze = 0; foreach (var v in x) spitze = Math.Max(spitze, Math.Abs(v)); double m = Math.Min(Ziel / Math.Max(1e-9, laut), .96 / Math.Max(1e-9, spitze)); laut *= m; var d = new short[x.Length]; for (int i = 0; i < d.Length; i++) d[i] = (short)Math.Round(x[i] * m * 32767);
         versatz = eigenleben ? 0 : (int)Math.Round(Math.Round(grund * .3137) * n / grund); return new Probe2 { D = d, Rate = rate, Grund = ton, Von = an, Bis = an + n }; }
-    public const double Ziel = .12;
+    public const double Ziel = .3;
     // Wie laut es dem Ohr vorkommt: Bässe zählen weniger, die Höhen etwas mehr (wie bei der Lautheit im Rundfunk)
     public static double Gewicht(double f) { double h = f * f / (f * f + 38.0 * 38), h2 = f * f / (f * f + 1500.0 * 1500); return h * (1 + .58 * h2); }
     public static double Lautheit(double[] x, int von, int lang, double rate) { double a = Math.Exp(-Tau * 60 / rate), b = Math.Exp(-Tau * 1500 / rate), t = 0, u = 0, q = 0; int bis = Math.Min(x.Length, von + lang); for (int i = von; i < bis; i++) { t += (1 - a) * (x[i] - t); double y = x[i] - t; u += (1 - b) * (y - u); y += .58 * (y - u); q += y * y; } return Math.Sqrt(q / Math.Max(1, bis - von)); }

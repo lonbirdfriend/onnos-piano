@@ -47,7 +47,7 @@ static class SynthRegler {
     // Mittlere Stärke eines kurzen Tons, damit ein weicher Anfang oder ein schnelles Ende nicht einfach leiser ist
     static double Huelle(double[] w) { double q = 0, z = 0; const int n = 24; for (int i = 0; i < n; i++) { double t = (i + .5) * .6 / n, a = t < w[Synth.An] ? t / w[Synth.An] : 1, d = Math.Max(0, t - w[Synth.An] - w[Synth.Halte]), v = a * Math.Max(w[Synth.Rest], Math.Pow(10, -2 * d / w[Synth.Ab])); q += v * v; z++; } return 10 * Math.Log10(Math.Max(1e-5, q / z)); }
     static double Offen(Synth s, double[] w, double hell) { double c = w[Synth.KTief] * (w[Synth.KRest] + (1 - w[Synth.KRest]) * .45 * Math.Min(1, w[Synth.KAb] / .35)); return w[Synth.Filter] * Math.Pow(2, (hell + c) / 1200); }
-    const double Grundpegel = 90; // cB. So viel Luft nach oben hat der Ausgleich
+    const double Grundpegel = 40; // cB. So viel Luft nach oben hat der Ausgleich
     // Was am Kanal steht (roh, vom Studio) und der Klang zusammen: aus[Generator]. gleiten: Cent, um die der Ton weiter unten oder oben anfängt
     public static void Rechne(Synth s, Dreh g, float[] roh, double bpm, double gleiten, double[] w, float[] aus) {
         double hell = Math.Min(0, (double)roh[8]) * .8, boden = 1200 * Math.Log(Math.Min(260, w[Synth.Filter]) / 8.176, 2), fc = Math.Max(boden, 1200 * Math.Log(w[Synth.Filter] / 8.176, 2) + hell), kt = w[Synth.KTief] * (hell < 0 ? Math.Max(.25, 1 + hell / 6000) : 1);
@@ -58,6 +58,8 @@ static class SynthRegler {
         // Gleich laut an jeder Stelle: Was der Filter wegnimmt, kommt oben wieder drauf, aber nicht grenzenlos
         var ur = s; double neutral = SynthBau.Hinter(ur, Offen(s, Eigen(s), 0), s[Synth.Guete]), jetzt = SynthBau.Hinter(ur, Offen(s, w, fc - 1200 * Math.Log(w[Synth.Filter] / 8.176, 2)), guete / 10), h = Huelle(w) - Huelle(Eigen(s)); double dazu = -neutral + .9 * (neutral - jetzt) - .55 * Eng(h, -9, 9); aus[48] = (float)Math.Max(0, Grundpegel - 10 * (Math.Min(11, dazu) + w[Synth.Laut]));
         aus[16] = (float)Math.Min(1000, roh[16] + 620 * w[Synth.Hall]); aus[15] = (float)Math.Min(1000, roh[15] + 800 * w[Synth.Schweben]); }
+    // Wie viel Luft nach oben noch ist (cB), für die Prüfung: 0 heißt, lauter geht es nicht
+    public static float Daempfung(Synth s, Dreh g) { var a = new float[64]; Rechne(s, g, new float[64], 104, 0, Stellung(s, g), a); return a[48]; }
     static double[] Eigen(Synth s) { return s.Eigen ?? (s.Eigen = Stellung(s, null)); }
     public static readonly int[] Gens = { 5, 7, 8, 9, 10, 11, 13, 15, 16, 21, 22, 26, 28, 29, 30, 34, 35, 36, 37, 38, 48 };
 

@@ -61,7 +61,7 @@ static class SynthAufnahme {
         double kraft = Math.Sqrt(st.Sum(y => y * y)); if (kraft < 1e-9) { st[1] = kraft = 1; } if (f0 < 260) { double soll = kraft * (a.Hat ? .3 : .55); if (st[1] < soll) st[1] = soll; if (zahl > 1 && st[2] < soll * .6) st[2] = soll * .6; } else if (!a.Hat && st[1] < kraft * .5) st[1] = kraft * .5;
         // Der Kreis: Jeder Oberton steckt in drei Nachbarlinien. Das atmet ein wenig, pumpt aber nicht
         var re = new double[Kreis]; var im = new double[Kreis]; var ph = new double[zahl + 1]; uint z = (uint)(ton * 7919 + 5); Func<double> w = () => { z ^= z << 13; z ^= z >> 17; z ^= z << 5; return z / 4294967296.0; }; for (int o = 1; o <= zahl; o++) { ph[o] = 2 * Math.PI * w(); int k = o * grund; if (k + 1 >= Kreis / 2) break; Action<int, double, double> dazu = (b, s, p) => { re[b] += s * Math.Cos(p); im[b] -= s * Math.Sin(p); }; dazu(k, st[o], ph[o]); if (o > 2) { dazu(k + 1, st[o] * .16, 6.28 * w()); dazu(k - 1, st[o] * .16, 6.28 * w()); } }
-        (gross ?? (gross = new Fft(Kreis))).Vor(re, im); double lk = Staerke(re, 0, Kreis);
+        SynthBau.Zurueck(ref re, ref im); double lk = Staerke(re, 0, Kreis);
         // Vorn: so lange, wie sich die Farbe noch bewegt
         int an = (int)(Math.Min(a.Hat ? .9 : .6, Math.Max(.12, a.Ende / (double)Rate - .06)) * rate), blende = Math.Min(an / 2, (int)(.12 * rate)); var x = new double[an + Kreis + 24]; for (int i = 0; i < x.Length; i++) x[i] = re[((i - an) % Kreis + Kreis) % Kreis];
         var vorn = new double[an]; if (echt) { double je = Math.Pow(2, ab / 12) * Rate / rate; for (int i = 0; i < an; i++) vorn[i] = Mitte(a.X, i * je); }
@@ -73,7 +73,6 @@ static class SynthAufnahme {
         for (int i = 0; i < an; i++) { double t = Math.Max(0, Math.Min(1, (i - (an - blende)) / (double)blende)), rest = a.Hat ? 0 : Math.Min(1, i / (.1 * rate)); /* ohne Ton steht der Kreis schon früh darunter, sonst reißt es */ double kr = Math.Max(Math.Sin(t * Math.PI / 2), rest * .85); x[i] = vorn[i] * g * Math.Cos(t * Math.PI / 2) + x[i] * kr; }
         for (int i = 0; i < 40; i++) x[i] *= i / 40.0; double laut = SynthBau.Lautheit(x, 0, a.Hat ? x.Length : (int)(rate * .35), rate), spitze = x.Max(y => Math.Abs(y)), mal = Math.Min(SynthBau.Ziel / Math.Max(1e-9, laut), .96 / Math.Max(1e-9, spitze)); return new Probe2 { D = x.Select(y => (short)Math.Round(y * mal * 32767)).ToArray(), Rate = rate, Grund = ton, Von = an, Bis = an + Kreis }; }
     static double Stark(Farbe a, int b, double hz) { return b >= a.Bild.Length ? a.Hat ? Bei(a.Ruhig, hz) : 0 : Bei(a.Bild[b], hz); }
-    static Fft gross;
     static double Mitte(double[] x, double p) { int i = (int)p; if (i >= x.Length - 2) return 0; double t = p - i; return x[i] + (x[i + 1] - x[i]) * t; }
     static double Staerke(double[] x, int von, int lang) { double q = 0; von = Math.Max(0, von); int bis = Math.Min(x.Length, von + lang); for (int i = von; i < bis; i++) q += x[i] * x[i]; return Math.Sqrt(q / Math.Max(1, bis - von)); }
 
