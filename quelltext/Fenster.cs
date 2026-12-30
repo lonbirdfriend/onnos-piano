@@ -116,13 +116,14 @@ partial class Fenster : Window {
 #endif
         text = Spr.T(text); var c = farbe ?? F.C("#FF7A59"); var t = Ui.Fett(text, 17, F.Dunkel); t.MaxWidth = knopf == null ? 600 : 520; /* sonst schneidet der Rand den Knopf ab */ hinweis.Child = Ui.Reihe(new Border { Width = 34, Height = 34, CornerRadius = new CornerRadius(10), Background = F.Pinsel(c), Child = Ui.Zeichen(symbol, 20, F.Dunkel) }, Ui.Rand(t, 12, 0, 0, 0)); if (knopf != null) { var b = Ui.Knopf(knopf, () => { HinweisWeg(); tu(); }); b.Margin = new Thickness(18, 0, 0, 0); ((StackPanel)hinweis.Child).Children.Add(b); } hinweis.IsHitTestVisible = knopf != null;
         hinweis.Margin = new Thickness(0, 0, 0, onno.UnterRand + (blatt.IsVisible ? 10 : 76)); // über Noten so tief wie möglich, dort ist das Blatt meist leer
+        HinweisOrt();
         double dauer = knopf != null ? 7000 : 1400 + text.Length * 32; var a = new DoubleAnimationUsingKeyFrames(); a.KeyFrames.Add(new LinearDoubleKeyFrame(1, TimeSpan.FromMilliseconds(120))); a.KeyFrames.Add(new LinearDoubleKeyFrame(1, TimeSpan.FromMilliseconds(dauer))); a.KeyFrames.Add(new LinearDoubleKeyFrame(0, TimeSpan.FromMilliseconds(dauer + 350))); if (knopf != null) { var h = hinweis.Child; a.Completed += (s, e) => { if (hinweis.Child == h) hinweis.IsHitTestVisible = false; }; } hinweis.BeginAnimation(OpacityProperty, a);
     }
     // Arbeitsflächen gehen bei einem Klick daneben nicht zu. weg läuft, wenn sie mit Esc oder dem Kreuz geschlossen werden: Was schon da ist, darf nicht verloren sein
     bool deckeFest; Action deckeWeg; void DeckeFest(UIElement e, double breite, Action weg) { Decke(e, breite); deckeFest = true; deckeWeg = weg; }
     void Weglegen() { var w = deckeWeg; deckeWeg = null; deckeFest = false; if (w != null) w(); }
     void Decke(UIElement e, double breite) {
-        DeckeWach(); Weglegen(); decke.Children.Clear(); var zu = new Border { Background = F.B("#CC060C14") }; zu.MouseLeftButtonUp += (s, x) => { if (!deckeFest) DeckeZu(); }; decke.Children.Add(zu);
+        OnnoLeise(); DeckeWach(); Weglegen(); decke.Children.Clear(); var zu = new Border { Background = F.B("#CC060C14") }; zu.MouseLeftButtonUp += (s, x) => { if (!deckeFest) DeckeZu(); }; decke.Children.Add(zu);
         var x1 = Ui.Knopf("ph-x-bold", null, DeckeZu); x1.HorizontalAlignment = HorizontalAlignment.Right; x1.VerticalAlignment = VerticalAlignment.Top; x1.Margin = new Thickness(0, 16, 16, 0); x1.ToolTip = null;
         var g = new Grid(); var r = Ui.Rollen(new Border { Child = e, Padding = new Thickness(36, 32, 36, 32) }, F.cFlaeche, 26); g.Children.Add(r); g.Children.Add(x1);
         decke.Children.Add(new Border { Child = g, Background = F.Flaeche, CornerRadius = new CornerRadius(26), MaxWidth = breite, Margin = new Thickness(24), VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center }); decke.Opacity = 0; decke.Visibility = Visibility.Visible; Ui.Blende(decke, 1, 140);

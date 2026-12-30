@@ -71,7 +71,7 @@ partial class Studio {
     void FrageHoert(int typ, int a, int b) { // im Schloss
         if (frageArt != 2) return; if (typ == 11 && a == 64 && b < 64) { foreach (var t in frageHalt) FrageLos(t); frageHalt.Clear(); return; } double p = AntwortPos;
         if (typ == 9) { FrageLos(a); frageHalt.Remove(a); if (p < -.3 || p > FrageLang - .2) return; frageOffen[a] = new LNote { T = Math.Min(FrageLang - .25, Math.Max(0, Math.Round(p * 4) / 4)), Ab = p, M = a, V = b }; } else if (typ == 8) { if (pedal) frageHalt.Add(a); else FrageLos(a); } }
-    double AntwortPos { get { return frage.Pos - FrageLang + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
+    double AntwortPos { get { return frage.Pos - FrageLang + Math.Min(.5, Zeit - letzteZeit) * bpm / 60; } }
     void FrageLos(int taste) { LNote n; if (!frageOffen.TryGetValue(taste, out n)) return; frageOffen.Remove(taste); n.D = Math.Min(FrageLang - n.T, Math.Max(.25, Math.Round((AntwortPos - n.Ab) * 4) / 4)); n.Ab = 0; n.M = Geschrieben(n.M + antwort.Mit.Lage, antwort); antwort.Noten.RemoveAll(x => x.M == n.M && x.T == n.T); foreach (var x in antwort.Noten) if (x.M == n.M && x.T < n.T && x.T + x.D > n.T) x.D = n.T - x.T; antwort.Noten.Add(n); }
 
     static readonly double[][] rhythmen = { new[] { 0.0, 1, 2, 3, 4, 6 }, new[] { 0.0, .5, 1, 2, 4, 5, 6 }, new[] { 0.0, 1.5, 2, 3, 4, 5, 6 }, new[] { 0.0, 1, 1.5, 2, 4, 6 }, new[] { 0.0, 1, 2, 4, 4.5, 5, 6 } };
@@ -101,7 +101,7 @@ partial class Fenster {
     bool passtAn; volatile int[] passtTafel; string passtBild = ""; Button passtKnopf; static readonly Brush passtGruen = F.B("#3FBF8A"), passtHeim = F.B("#1FA873"), passtBlau = F.B("#3D7BFF");
     int PasstWahl { get { return Math.Max(0, Math.Min(Leiter.Alle.Length - 1, Stand.Hole("passt:leiter"))); } } bool PasstRutscht { get { return Stand.Hole("passt:nurlicht") == 0; } }
     UIElement PasstKnopf() { passtKnopf = Ui.Knopf("ph-magnet-fill", "Passt immer", PasstKlick); passtKnopf.FontSize = 14; passtKnopf.Padding = new Thickness(12, 8, 13, 8); passtKnopf.Margin = new Thickness(16, 0, 0, 0); passtKnopf.ToolTip = Tipp("Spiel zum Song mit. Die passenden Tasten leuchten, und falsche Töne gibt es nicht."); return passtKnopf; }
-    void PasstKlick() { if (studio == null || tab != "Studio") return; if (passtAn && kasten == "passt") PasstAus(); else if (!studio.NimmtAuf) PasstZeigen(); }
+    void PasstKlick() { if (studio == null || tab != "Studio") return; if (LiveAn) { PasstLive(); return; } if (passtAn && kasten == "passt") PasstAus(); else if (!studio.NimmtAuf) PasstZeigen(); }
     void PasstZeigen() { passtAn = true; kasten = "passt"; if (strahl != null) { strahl.SpurWahl = -1; strahl.InvalidateVisual(); } PasstNeu(); StudioLinksZeigen(); }
     void PasstAus() { FrageSchluss(); passtAn = false; if (kasten == "passt") kasten = "fertig"; PasstNeu(); StudioLinksZeigen(); }
     int Passender(int m) { var t = passtTafel; return t == null || tab != "Studio" || automat != null || stube != null || titel != null ? m : t[m]; } // läuft im MIDI-Faden, darum nur nachschlagen
