@@ -7,7 +7,7 @@ Möwe mit Meinung|lightning-trio|1.25|Synth-Bläser|1;art=lead;welle=saege;stimm
 Pfeifender Teekessel|lightning-trio|1.25|Okarina|1;art=lead;welle=dreieck;rausch=0.05;folgt=0.6;dynamik=700;filter=4200;an=0.03;ab=2;rest=0.9;aus=0.14;wtief=0.36;wtempo=5.1;wspaet=0.25;gleiten=0.07;einzeln=1;hall=0.2;laut=3
 Regen auf Blech|ph-star-fill|1.25|Kalimba|1;art=zupfer;welle=puls;puls=0.18;stimmen=2;verstimmt=7;breit=0.5;folgt=0.6;dynamik=2400;filter=900;guete=3;ktief=2900;kab=0.2;krest=0;an=0.002;ab=0.9;rest=0;aus=0.45;hall=0.22;schweben=0.15;laut=2
 Angelschnur|ph-star-fill|1.25|Gezupfte Geigen|1;art=zupfer;welle=saite;folgt=0.7;dynamik=2600;filter=9000;an=0.001;ab=2.2;rest=0;aus=0.35;hall=0.12;laut=3
-Teestubenglocke|st-glocke|1.25|Glockenspiel|1;art=glocke;welle=glocke;folgt=0.4;dynamik=2000;filter=12000;an=0.001;ab=4;rest=0;aus=1.2;hall=0.25;laut=3.5
-Eiszapfen|st-glocke|1.25|Klingende Gläser|1;art=glocke;welle=glas;folgt=0.5;dynamik=1500;filter=12000;an=0.03;ab=6;rest=0;aus=2.2;wtief=0.3;ziel=laut;wtempo=5;hall=0.45;schweben=0.35
+Teestubenglocke|ringing-bell|1.25|Glockenspiel|1;art=glocke;welle=glocke;folgt=0.4;dynamik=2000;filter=12000;an=0.001;ab=4;rest=0;aus=1.2;hall=0.25;laut=3.5
+Eiszapfen|ringing-bell|1.25|Klingende Gläser|1;art=glocke;welle=glas;folgt=0.5;dynamik=1500;filter=12000;an=0.03;ab=6;rest=0;aus=2.2;wtief=0.3;ziel=laut;wtempo=5;hall=0.45;schweben=0.35
 Nordwest, zunehmend|ph-shooting-star-fill|1.25|Weltraum|1;art=effekt;welle=rauschen;breit=1;folgt=1;dynamik=600;filter=900;an=0.5;ab=5;rest=0.8;aus=1.6;wtief=0.35;ziel=filter;wtempo=0.23;hall=0.35;guete=6;laut=1
 Ufo überm Watt|ph-shooting-star-fill|1.25|Weltraum|1;art=effekt;welle=dreieck;stimmen=2;verstimmt=14;breit=0.6;folgt=0.5;dynamik=600;filter=2600;guete=3;an=0.12;ab=5;rest=0.85;aus=0.9;wtief=0.85;wtempo=3.1;gleiten=0.25;einzeln=1;hall=0.35;laut=-3

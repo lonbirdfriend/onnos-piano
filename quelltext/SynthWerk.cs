@@ -13,7 +13,7 @@ static class SynthWerk {
     public const string Marke = "^", Gruppe = "Synthesizer", Endung = ".klang"; static List<Instrument> alle; static readonly Dictionary<string, string> ersatz = new Dictionary<string, string>();
     // Name|Symbol|Pegel|Ersatz für frühere Fassungen|Beschreibung
     public static List<Instrument> Alle { get { if (alle != null) return alle; var l = new List<Instrument>(); foreach (var z in File.ReadAllLines("daten/synthe.txt", Encoding.UTF8)) { if (z.Trim() == "" || z[0] == '#') continue; var t = z.Split('|'); var i = Mach(t[0], Synth.Lies(t[4])); i.Kennung = null; i.Gruppe = Gruppe; i.Symbol = t[1]; i.Pegel = float.Parse(t[2], CultureInfo.InvariantCulture); ersatz[t[0]] = t[3]; l.Add(i); } return alle = l; } }
-    static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "lightning-trio", "ph-star-fill", "st-glocke", "ph-shooting-star-fill" };
+    static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "lightning-trio", "ph-star-fill", "ringing-bell", "ph-shooting-star-fill" };
     public static string Symbol(string art) { return symbole[Math.Max(0, Array.IndexOf(Synth.Arten, art))]; }
     // Ein eigener Klang als gewöhnliches Instrument. Wer nur an den Reglern dreht, behält dieselbe Klangdatei
     public static Instrument Mach(string name, Synth s) { var i = new Instrument { Gruppe = EigeneSynthe, Name = name, Kennung = Marke + name, Symbol = Symbol(s.Art), Synth = s, Lage = (int)s[Synth.Lage], Pegel = 1.25f }; if (s.Aufnahme == null || SynthAufnahme.Da(s.Aufnahme)) i.Datei = SynthBau.Datei(s); return i; }
