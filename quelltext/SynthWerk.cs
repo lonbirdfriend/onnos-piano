@@ -14,7 +14,7 @@ static class SynthWerk {
     static readonly string[] symbole = { "ph-wave-sine-bold", "st-tropfen", "ph-lightning-fill", "ph-star-fill", "st-glocke", "ph-shooting-star-fill" };
     public static string Symbol(string art) { return symbole[Math.Max(0, Array.IndexOf(Synth.Arten, art))]; }
     // Ein eigener Klang als gewöhnliches Instrument. Wer nur an den Reglern dreht, behält dieselbe Klangdatei
-    public static Instrument Mach(string name, Synth s) { var i = new Instrument { Gruppe = EigeneSynthe, Name = name, Kennung = Marke + name, Symbol = Symbol(s.Art), Synth = s, Lage = (int)s[Synth.Lage], Pegel = 1 }; if (s.Aufnahme == null || SynthAufnahme.Da(s.Aufnahme)) i.Datei = SynthBau.Datei(s); return i; }
+    public static Instrument Mach(string name, Synth s) { var i = new Instrument { Gruppe = EigeneSynthe, Name = name, Kennung = Marke + name, Symbol = Symbol(s.Art), Synth = s, Lage = (int)s[Synth.Lage], Pegel = 1.25f }; if (s.Aufnahme == null || SynthAufnahme.Da(s.Aufnahme)) i.Datei = SynthBau.Datei(s); return i; }
     public const string EigeneSynthe = "Selbst gebaut"; // eigenes Fach, sonst hielte das Studio sie für Aufnahmen
     public static string Sauber(string s) { return EigeneKlaenge.Sauber(s).Replace(Marke, "").Trim(); }
     public static string Zeile(Instrument i) { return i.Synth != null ? "synth|" + i.Name + "|" + i.Synth.Text() : SynthTrommeln.Zeile(i); }

@@ -81,3 +81,18 @@ Meine Klänge	My sounds
 # Beats im Looper
 Samba	Samba
 Klick	Click
+# Synthesizer (daten/synthe.txt)
+Synthesizer	Synthesisers
+Selbst gebaut	Home-made
+Deichgrollen	Dyke Rumble
+Gummistiefel-Bass	Welly Boot Bass
+Wattenmeer	Mudflats at Dawn
+Nebelhorn-Chor	Foghorn Choir
+Möwe mit Meinung	Seagull with Opinions
+Pfeifender Teekessel	Kettle on the Boil
+Regen auf Blech	Rain on a Tin Roof
+Angelschnur	Fishing Line
+Teestubenglocke	Tearoom Bell
+Eiszapfen	Icicles
+Nordwest, zunehmend	Northwesterly, Freshening
+Ufo überm Watt	UFO over the Mudflats
