@@ -30,6 +30,7 @@ partial class LiveBild : FrameworkElement {
     double SX(int i) { return K + i * Breit + (i >= Vorn ? Naht : 0) - abX; } double SY(int i) { return Kopfzeile + i * Zeile - abY; }
     public Rect Ort(int spur, int teil) { return new Rect(SX(teil) + 2, SY(spur) + 2, Breit - 4, Zeile - 4); } public Rect KopfOrt(int teil) { return new Rect(SX(teil) + 2, Kopfzeile - 48, Breit - 4, 44); }
     int TeilBei(double x) { if (x < K) return -1; int n = Teile().Count; for (int i = 0; i < n; i++) if (x >= SX(i) && x < SX(i) + Breit) return i; return -1; } int SpurBei(double y) { if (y < Kopfzeile) return -1; int n = (int)Math.Floor((y - Kopfzeile + abY) / Zeile); return n >= s.Spuren.Count ? -2 : n; }
+    public int KlangBei(Point p) { if (p.X < 0 || p.Y < 0 || p.X > ActualWidth || p.Y > ActualHeight) return -1; int n = SpurBei(p.Y); return n == -2 ? s.Spuren.Count : n; }
     public void Halte() { abX = Math.Max(0, Math.Min(Weit, abX)); abY = Math.Max(0, Math.Min(Tief, abY)); }
     public bool HatWas(int spur, SongTeil t) { return s.Bausteine.Any(b => b.Spur == spur && b.Start < t.Ende - 1e-6 && b.Ende > t.Start + 1e-6); }
 
