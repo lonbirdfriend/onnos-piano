@@ -6,7 +6,7 @@
 //
 // Jede Sitzung merkt sich, was das Programm zuletzt gesehen hat. Kommt inzwischen etwas aus der Cloud oder aus einem zweiten Reiter dazu, wird beim Sichern nur die Änderung
 // des Programms übernommen und nie der fremde Fortschritt überschrieben. Das Programm muss also nichts davon wissen; beiNeuem ist nur zum Auffrischen da.
-import { LEER, fuehreZusammen, gleich, nurGeraet, pruefePaket } from './zusammen.js';
+import { LEER, fuehreZusammen, gleich, istSumme, nurGeraet, pruefePaket } from './zusammen.js';
 import { KontoFehler } from './anbieter.js';
 import { nacheinander } from './lager.js';
 import { zufall } from './anmeldung.js';
@@ -20,6 +20,13 @@ const bytes = t => new TextEncoder().encode(t).length;
 // Zum ersten Mal beieinander, und drüben hat schon einmal jemand „von vorn“ angefangen: Das betrifft nicht, was hier unabhängig davon gespielt wurde
 const hebe = (p, ziel, basis) => !basis && p.epoche < ziel.epoche ? { ...p, epoche: ziel.epoche } : p;
 const leer = p => !p || !Object.keys(p.stand).length && !Object.keys(p.dateien).length;
+
+// Ohne Konto gespielt, dann in ein vorhandenes Konto: Dort gilt dessen Stand, nur Songs und Loops kommen dazu. Übernommen wird ein Gaststand („gast“) nur von einem neuen Konto.
+// Übrig bleibt, was seit „basis“ dazukam: bei Kluntjes und Übezeit der Unterschied, beim Rest nur, was nicht schon im Gaststand so war. -> [basis, hier] für fuehreZusammen
+export function ohneGast(basis, p, gast) {
+  const b = {}, h = {}, vor = basis.stand; for (const [k, v] of Object.entries(p.stand)) if (istSumme(k)) { const mehr = v - (vor[k] ?? 0); if (mehr) h[k] = mehr; } else if (v !== gast.stand[k]) { h[k] = v; if (k in vor && vor[k] !== gast.stand[k]) b[k] = vor[k]; }
+  const selbe = JSON.stringify(p.profil ?? null) === JSON.stringify(gast.profil ?? null); return [{ ...basis, epoche: p.epoche, stand: b, profil: null }, { ...p, stand: h, profil: selbe ? null : p.profil }]; }
+const nurSongs = (gast, ziel) => { const p = { ...gast, epoche: ziel.epoche }; return ohneGast({ ...p, dateien: {}, ausgelassen: [] }, p, gast); };
 
 // Zu viel für die Cloud: Der Spielstand selbst geht immer mit, von den Dateien bleiben die größten auf dem Gerät. „ausgelassen“ sorgt dafür, dass sie nirgends als gelöscht gelten
 export function passend(p) {
@@ -52,18 +59,18 @@ export class Spielstaende {
     // Neues Gerät: erst fragen, ob in der Cloud schon etwas liegt, aber nicht ewig
     if (wer !== GAST && !d?.fassung) { await Promise.race([this.gleicheAb(), new Promise(g => setTimeout(g, warte))]); d = await this.lager.hole(ort); }
     const geraet = await this.lager.hole('geraet|' + fach) || {}, mit = p => ({ ...structuredClone(p), stand: { ...p.stand, ...geraet } });
-    const s = { fach, paket: mit(d?.paket || LEER()), fassung: d?.fassung || 0, neu: null, ort, get epoche() { return zuletzt.epoche; }, hebe(e) { zuletzt = { ...zuletzt, epoche: e }; } };
+    const s = { fach, paket: mit(d?.paket || LEER()), fassung: d?.fassung || 0, neu: null, gast: null, ort, get epoche() { return zuletzt.epoche; }, hebe(e) { zuletzt = { ...zuletzt, epoche: e }; } };
     let zuletzt = nurStand(s.paket); s.beiNeuem = h => { s.neu = h; };
-    s.melde = async p => { if (s.neu && !gleich(p, zuletzt)) { zuletzt = structuredClone(p); await s.neu(mit(p)); } }; // nur wer zuhört, übernimmt es auch
+    s.melde = async p => { if (s.neu && !gleich(p, zuletzt)) { zuletzt = structuredClone(p); s.gast = null; await s.neu(mit(p)); } }; // nur wer zuhört, übernimmt es auch
     s.speichere = async roh => {
       const voll = pruefePaket({ ...roh, epoche: zuletzt.epoche, kette: [] }), g = geraetTeil(voll), p = nurStand(voll); p.geaendert = this.uhr(); if (Object.keys(g).length) { Object.assign(geraet, g); await this.lager.setze('geraet|' + fach, geraet); }
       const n = await this.#aendere(ort, async d => { const da = d?.paket; if (da && gleich(p, zuletzt)) return null; p.kette = da?.kette || [];
-        const neu = da ? fuehreZusammen(zuletzt, p, da) : p; return { ...(d || await this.#frisch(ort, fach)), paket: neu, schmutzig: true }; });
+        const neu = !da ? p : s.gast ? fuehreZusammen(...ohneGast(zuletzt, p, s.gast), da) : fuehreZusammen(zuletzt, p, da); return { ...(d || await this.#frisch(ort, fach)), paket: neu, schmutzig: true }; });
       zuletzt = p; if (n) this.#bald(); return n ? n.fassung : s.fassung; };
     s.zu = () => { this.offen.delete(s); }; this.offen.add(s); return s;
   }
   // Der erste Eintrag. Ist die Anmeldung abgelaufen und es geht ohne Konto weiter, gehört der Stand trotzdem noch dem Konto von eben (siehe #angekommen)
-  async #frisch(ort, fach) { const n = { fassung: 0, basis: null, offen: null }; if (ort !== this.#ort(fach, GAST)) return n; const aus = await this.lager.hole('besitzer'); return aus ? { ...n, aus, basis: (await this.lager.hole(this.#ort(fach, aus)))?.paket || null } : n; }
+  async #frisch(ort, fach) { const n = { fassung: 0, basis: null, offen: null }; if (ort !== this.#ort(fach, GAST)) return n; const aus = !await this.lager.hole('leeren') && await this.lager.hole('besitzer'); /* abgemeldet ist abgemeldet */ return aus ? { ...n, aus, basis: (await this.lager.hole(this.#ort(fach, aus)))?.paket || null } : n; }
   // Für ein anderes Konto als das angemeldete: Dateien, die noch von ihm auf dem Gerät liegen
   async legeZu(wer, fach, paket, basis) { paket = nurStand(pruefePaket({ ...paket, kette: [] })); await this.#aendere(this.#ort(fach, wer), d => { if (basis) basis = nurStand(basis); if (basis && gleich(paket, basis)) return null; if (!d) return { paket, basis, fassung: 0, offen: null, schmutzig: true }; return { ...d, paket: fuehreZusammen(basis, hebe(paket, d.paket, basis), d.paket), schmutzig: true }; }); }
   // Kurzform ohne Sitzung in der Hand: nimmt die offene
@@ -101,8 +108,11 @@ export class Spielstaende {
         dort ||= fern ? await this.anmeldung.ruf('stand_laden', { p_fach: fach }, lang()) : null; const nr = dort?.fassung || 0, da = dort?.inhalt ? pruefePaket(JSON.parse(dort.inhalt)) : null; dort = null; fern = nr;
         // Woanders gelöscht: Ohne eigene Änderungen verschwindet er auch hier, sonst kommt er wieder in die Cloud
         if (!da) { if (!d) return; if (!d.schmutzig) { await this.lager.weg(ort); return; } await this.#aendere(ort, x => x && { ...x, fassung: 0, offen: null }); }
-        else await this.#aendere(ort, x => {
+        else await this.#aendere(ort, async x => {
           if (!x || leer(x.paket) && !x.paket.epoche) return { paket: da, basis: da, fassung: nr, offen: null, schmutzig: false };
+          // Vorher ohne Konto gespielt, und erst jetzt zeigt sich, dass das Konto schon einen Stand hat
+          if (x.gast && !(x.offen && da.kette.includes(x.offen.marke)) && (!leer(da) || da.epoche)) { const [b, h] = ohneGast({ ...x.gast, dateien: {}, ausgelassen: [] }, { ...x.paket, epoche: da.epoche }, x.gast), neu = fuehreZusammen(b, h, da);
+            for (const s of this.offen) if (s.ort === ort) { s.hebe(da.epoche); s.gast = x.gast; } await this.lager.setze('gaststand|' + fach, x.gast); return { paket: neu, basis: da, fassung: nr, offen: null, schmutzig: !gleich(passend(neu), da) }; }
           const basis = x.offen && da.kette.includes(x.offen.marke) ? x.offen.paket : x.basis, hier = x.fassung ? x.paket : hebe(x.paket, da, basis), neu = fuehreZusammen(basis, hier, da); if (hier !== x.paket) for (const s of this.offen) if (s.ort === ort) s.hebe(da.epoche);
           return { paket: neu, basis: da, fassung: nr, offen: null, schmutzig: !gleich(passend(neu), da) }; });
         await this.#melde(fach); d = await this.lager.hole(ort);
@@ -111,14 +121,14 @@ export class Spielstaende {
       await this.#aendere(ort, x => ({ ...x, offen: { marke, paket } }));
       // Beim Schließen der Seite darf die Sendung sie überleben, aber nur bis 64 KB
       const r = await this.anmeldung.ruf('stand_speichern', { p_fach: fach, p_erwartet: d.fassung, p_inhalt: inhalt }, abschied && bytes(inhalt) < 60000 ? { keepalive: true } : lang());
-      if (r.ok) { await this.#aendere(ort, x => { x.paket.kette = [...new Set([...x.paket.kette, marke])].slice(-12); return { ...x, fassung: r.fassung, basis: paket, offen: null, schmutzig: !gleich(passend(x.paket), paket) }; }); return; }
+      if (r.ok) { await this.#aendere(ort, x => { x.paket.kette = [...new Set([...x.paket.kette, marke])].slice(-12); delete x.gast; return { ...x, fassung: r.fassung, basis: paket, offen: null, schmutzig: !gleich(passend(x.paket), paket) }; }); return; }
       dort = r; fern = r.fassung;
     }
     throw new KontoFehler('nochmal');
   }
 
   // ---------- An- und Abmelden ----------
-  // Was ohne Konto gespielt wurde, kommt beim Anmelden dazu, aber nur einmal und nur in ein Konto. Stammt der Gaststand aus einem anderen Konto (Geschwister am selben Rechner),
+  // Was ohne Konto gespielt wurde, übernimmt beim Anmelden ein neues Konto. Hat es schon einen Stand, gilt der, und nur Songs und Loops kommen dazu (ohneGast). Stammt der Gaststand aus einem anderen Konto (Geschwister am selben Rechner),
   // wird er für dieses beiseitegelegt und geht beim nächsten Anmelden dort hinein
   async #angekommen(vorher) {
     const wer = this.wer; for (const s of [...this.offen]) if (s.ort !== this.#ort(s.fach)) s.zu(); if (wer !== GAST) await this.#gaeste(wer);
@@ -127,12 +137,17 @@ export class Spielstaende {
   async #gaeste(wer) {
     for (const k of await this.lager.alle('stand|' + GAST + '|')) {
       const g = await this.lager.hole(k), fach = k.split('|')[2]; if (!g?.paket) continue;
-      if (!leer(g.paket)) await this.#aendere(this.#ort(fach, g.aus || wer), d => d ? { ...d, paket: fuehreZusammen(g.basis || null, hebe(g.paket, d.paket, g.basis), d.paket), schmutzig: true } : { paket: g.paket, basis: g.basis || null, fassung: 0, offen: null, schmutzig: true }); await this.lager.weg(k); }
+      if (!leer(g.paket) && !g.aus) await this.#aendere(this.#ort(fach, wer), async d => {
+        if (!d?.paket || leer(d.paket) && !d.paket.epoche && !d.fassung) return { paket: g.paket, basis: null, fassung: 0, offen: null, schmutzig: true, gast: g.paket };
+        if (d.gast) { const p = fuehreZusammen(null, hebe(g.paket, d.paket, null), d.paket); return { ...d, paket: p, schmutzig: true, gast: p }; }
+        await this.lager.setze('gaststand|' + fach, g.paket); return { ...d, paket: fuehreZusammen(...nurSongs(g.paket, d.paket), d.paket), schmutzig: true }; });
+      else if (!leer(g.paket)) await this.#aendere(this.#ort(fach, g.aus || wer), d => d ? { ...d, paket: fuehreZusammen(g.basis || null, hebe(g.paket, d.paket, g.basis), d.paket), schmutzig: true } : { paket: g.paket, basis: g.basis || null, fassung: 0, offen: null, schmutzig: true });
+      await this.lager.weg(k); }
   }
   // ohneCloud: Das Konto gibt es nicht mehr, der Stand gehört danach niemandem und kann in ein neues Konto.
   // Ging das Sichern vorher nicht, bleibt der Stand des Kontos trotzdem liegen, bis er in der Cloud ist
-  // behalten: Der Stand bleibt als Gaststand auf dem Gerät und kommt beim nächsten Anmelden mit demselben Konto wieder dazu
-  async abmelden({ behalten = true, ohneCloud = false } = {}) {
+  // Danach ist das Gerät leer, der Stand liegt im Konto. behalten: Er bleibt als Gaststand hier und kommt beim nächsten Anmelden mit demselben Konto wieder dazu (nur noch beim Löschen des Kontos)
+  async abmelden({ ohneCloud = false, behalten = ohneCloud } = {}) {
     const wer = this.wer; if (wer === GAST) return; await this.angekommen; if (!ohneCloud) { if (!await this.lager.hole('besitzer')) await this.lager.setze('besitzer', wer); await this.gleicheAb(); }
     for (const k of await this.lager.alle(this.#ort('', wer))) { const d = await this.lager.hole(k), fach = k.split('|')[2]; if (behalten) await this.lager.setze(this.#ort(fach, GAST), { paket: d.paket, basis: ohneCloud ? null : d.paket, fassung: 0, offen: null, schmutzig: false, aus: ohneCloud ? null : wer }); if (ohneCloud || !d.schmutzig) await this.lager.weg(k); }
     // Das Programm findet beim nächsten Start diese Zettel: „besitzer“ sagt, wem seine Dateien gehören, „leeren“ räumt sie weg. Was nur hier liegt, hebt spielen/abgleich.js für ihn auf

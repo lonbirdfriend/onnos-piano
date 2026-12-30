@@ -42,7 +42,7 @@ export async function starteKonto(ang = {}) {
     async ich(neu) { if (!ich || neu) ich = await k.ruf('konto_ich', {}); return ich; }, vergissIch() { ich = null; },
     verbirg(id) { verborgen.add(id); localeSchreib('onno-verborgen', JSON.stringify([...verborgen].slice(-200))); },
     async loescheKonto() { await k.ruf('konto_loeschen', { p_sicher: 'loeschen' }); await k.abmelden({ behalten: true, ohneCloud: true }); },
-    async abmelden({ behalten = true, ohneCloud = false } = {}) { ich = null; await staende.abmelden({ behalten, ohneCloud }); } };
+    async abmelden({ ohneCloud = false, behalten = ohneCloud } = {}) { ich = null; await staende.abmelden({ behalten, ohneCloud }); } };
   k.ausgeblendet = new Ausblenden(k.ruf, { anmeldung, ablage: { getItem: localeLies, setItem: localeSchreib } });
   anmeldung?.horche(() => { ich = null; }); if (anmeldung) anmeldung.vorher = async () => { await ang.vorWeggang?.(); }; if (anmeldung) anmeldung.fragePasswort = (a, art) => fragePasswort(k, a, art); if (anmeldung?.an) staende.gleicheAb();
   k.kontakt = /^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(e?.kontakt ?? '') ? e.kontakt : ''; k.meldePerMail = !e?.melden && !!k.kontakt; k.meldenDa = !!e?.melden || k.meldePerMail; // ohne den Dienst bei GitHub geht es per Mail

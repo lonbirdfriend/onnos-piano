@@ -22,8 +22,9 @@ const FORTSCHRITT = ['song:', 'lektion:', 'tr:', 'rekord:', 'best:', 'tag:', 'ha
 // Bleibt auf dem Gerät: Einstellungen des Rechners (Profile.Gemeinsam) und die Uhr der Spielekiste
 const GERAET = ['suche:aus', 'gesucht', 'grafik', 'grafiktag', 'spartitel'], GERAETE = ['geraet:', 'spielzeit:'];
 const faengt = (k, l) => l.some(x => k.startsWith(x));
+export const istSumme = k => SUMME.includes(k) || faengt(k, SUMMEN);
 export const nurGeraet = k => GERAET.includes(k) || faengt(k, GERAETE);
-const art = k => SUMME.includes(k) || faengt(k, SUMMEN) ? 's' : HOCH.includes(k) || faengt(k, HOCHS) ? 'h' : 'l';
+const art = k => istSumme(k) ? 's' : HOCH.includes(k) || faengt(k, HOCHS) ? 'h' : 'l';
 // Was zusammengehört: alles, was Onno an einer Stelle trägt, und alles zu einem Möbel
 const gruppe = k => { let m = /^(an:[^:]+):/.exec(k); if (m) return m[1]; m = /^(?:moebel|ort|ebene|gross|regung):(.+)$/.exec(k); return m ? 'ding:' + m[1] : k; };
 

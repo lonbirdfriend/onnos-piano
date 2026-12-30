@@ -2,7 +2,7 @@
 //
 // Fächer: Der erste Spielstand ist „haupt“. Jeder weitere liegt im Ordner „Eigenes/<Programm>/Spielstände/2026-12-26 18.22.10“ und heißt im Konto „s-2026-12-26-18-22-10“, unter Windows genauso
 import { fuehreZusammen, liesStand, schreibStand, LEER, guterPfad, gleich } from '../konto/zusammen.js';
-import { passend } from '../konto/spielstand.js';
+import { ohneGast, passend } from '../konto/spielstand.js';
 const T = new TextEncoder(), U = new TextDecoder(), HOECHSTENS = 6;
 export const fachZu = kennung => kennung ? 's-' + kennung.toLowerCase().replace(/[^a-z0-9]/g, '-') : 'haupt';
 export const kennungZu = fach => { const m = /^s-(\d{4}-\d\d-\d\d)-(\d\d)-(\d\d)-(\d\d)(?:-(\d+))?$/.exec(fach); return m ? `${m[1]} ${m[2]}.${m[3]}.${m[4]}` + (m[5] ? ' ' + m[5] : '') : null; };
@@ -34,16 +34,16 @@ export class Abgleich {
     if (da && (leere && (!leere.wer || leere.wer === da) || wer !== 'gast' && da !== wer)) {
       const seins = new Map(await L.hole('ablage|' + da) || []), weg = [], l = this.kennungen(d); for (const k of l) {
         const fach = fachZu(k), p = this.paket(d, k), o = this.ort(k); let gross = []; try { gross = passend(p).ausgelassen; } catch { gross = Object.keys(p.dateien); }
-        if (!this.leer(p)) { await this.staende.legeZu(da, fach, p, await this.#gesehen(fach, da) || null); await this.#sieh(fach, p); } // bricht es gleich danach ab, zählt beim nächsten Mal nichts doppelt
+        if (!this.leer(p)) { const g = await this.#gesehen(fach, da) || null, gast = await L.hole('gaststand|' + fach); await this.staende.legeZu(da, fach, ...(gast ? ohneGast(g || gast, p, gast).reverse() : [p, g])); await this.#sieh(fach, p); } // bricht es gleich danach ab, zählt beim nächsten Mal nichts doppelt
         for (const [f, x] of d) if (k ? f.startsWith(o.stand) : !f.startsWith(this.sammel) && /^Eigene[s ]/.test(f)) { const r = f.slice(o.eigen.length); weg.push(f); if (!/^(stand\.txt(\.bak|\.neu)?|profil\.txt)$/.test(f.slice(o.stand.length)) && (!guterPfad(r) || gross.includes(r))) seins.set(f, x); } }
-      if (seins.size) await L.setze('ablage|' + da, [...seins]); for (const f of weg) { d.delete(f); this.g.vergiss(f); } await this.g.fertig(); for (const k of l) await L.weg('gesehen|' + fachZu(k)); await L.weg('besitzer'); }
+      if (seins.size) await L.setze('ablage|' + da, [...seins]); for (const f of weg) { d.delete(f); this.g.vergiss(f); } await this.g.fertig(); for (const k of l) { await L.weg('gesehen|' + fachZu(k)); await L.weg('gaststand|' + fachZu(k)); } await L.weg('besitzer'); }
     if (leere) await L.weg('leeren');
     const meins = await L.hole('ablage|' + wer); if (!meins) return; const selbe = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
     for (const [f, x] of meins) { let n = f; const p = f.lastIndexOf('.'); for (let i = 2; d.has(n) && !selbe(d.get(n).b, x.b); i++) n = f.slice(0, p) + ' ' + i + f.slice(p); if (!d.has(n)) { d.set(n, x); this.g.merke(n, x.b, x.zeit); } } await this.g.fertig(); await L.weg('ablage|' + wer); }
   async #eins(d, fach, k, warte) {
-    const s = await this.staende.lade(fach, { warte }), c = s.paket, g = await this.#gesehen(fach), p = this.paket(d, k, g); let z;
-    if (this.leer(p)) z = c; else if (g && gleich(ohneZeit(p), ohneZeit(g))) z = this.leer(c) && !c.epoche ? p : c; else { p.geaendert = Date.now(); z = this.leer(c) && !c.epoche ? p : fuehreZusammen(g, p, c); }
-    if (this.leer(z) && !c.epoche) { this.sitzungen.set(fach, { s, k }); return; } this.lege(d, k, z); await s.speichere(z); this.sitzungen.set(fach, { s, k }); await this.#sieh(fach, this.paket(d, k, z)); }
+    const s = await this.staende.lade(fach, { warte }), c = s.paket, g = await this.#gesehen(fach), p = this.paket(d, k, g), L = this.staende.lager, gast = this.staende.wer !== 'gast' && await L.hole('gaststand|' + fach); let z;
+    if (this.leer(p)) z = c; else if (g && gleich(ohneZeit(p), ohneZeit(g))) z = this.leer(c) && !c.epoche ? p : c; else { p.geaendert = Date.now(); z = this.leer(c) && !c.epoche ? p : gast ? fuehreZusammen(...ohneGast(g || gast, { ...p, epoche: c.epoche }, gast), c) : fuehreZusammen(g, p, c); }
+    if (this.leer(z) && !c.epoche) { this.sitzungen.set(fach, { s, k }); return; } this.lege(d, k, z); await s.speichere(z); this.sitzungen.set(fach, { s, k }); await this.#sieh(fach, this.paket(d, k, z)); if (gast) await L.weg('gaststand|' + fach); }
   // Was die Dateien und der Spielstand daneben zuletzt gemeinsam hatten. Absichtlich nicht je Konto: Beim An- und Abmelden wandert der Stand mit, und mit einer älteren Grundlage zählten Kluntjes doppelt
   async #gesehen(fach, wer = this.staende.wer) { const L = this.staende.lager; return await L.hole('gesehen|' + fach) || await L.hole('gesehen|' + wer + '|' + fach); /* so hieß es bis Dezember 2026 */ } #sieh(fach, p) { return this.staende.lager.setze('gesehen|' + fach, p); }
   // Während des Spielens: Ein paar Sekunden nach der letzten Änderung geht der neue Stand ans Konto

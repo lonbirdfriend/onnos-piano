@@ -18,7 +18,7 @@ partial class Fenster {
         try { ProbeFahrtFenster(ok); } catch (Exception e) { ok("FAHRT Prüfung im Fenster lief nicht durch: " + e.ToString().Replace("\r\n", " "), false); }
         studio.Lies(alt); studio.Vergiss(); studio.Geaendert = false; }
 
-    Instrument Ins(string n) { return instrumente.First(x => x.Name == n || x.Gruppe == n); }
+    Instrument Ins(string n) { return instrumente.FirstOrDefault(x => x.Name == n || x.Gruppe == n) ?? instrumente.First(); } // der schnelle Ablauf auf GitHub hat nur zwei Klangdateien
     Muster Mus(string art, bool folgt, double lang, params double[] tdm) { var m = new Muster { Id = "t" + (++musNr), Name = art + musNr, Art = art, Folgt = folgt, Lang = lang, Mit = art == "beat" ? StudioKasten.Sets[0] : Ins("Klavier") }; for (int i = 0; i < tdm.Length; i += 3) m.Noten.Add(new LNote { T = tdm[i], D = tdm[i + 1], M = (int)tdm[i + 2], V = 100 }); return m; } int musNr;
     // Vier Spuren (Beat, Bass, Akkorde, feste Melodie), drei Teile im Song (4, 4, 8 Takte) und eine Idee (2 Takte)
     void Pruefsong(Studio s) {
