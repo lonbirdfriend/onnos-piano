@@ -13,12 +13,19 @@ partial class Fenster {
     bool KlangZieh(bool finger, Point a, Point b, Action mitten = null, bool rechts = false) {
         const int n = 8; Func<int, Point> p = i => a + (b - a) * (i / (double)n);
 #if NETZ
-        if (finger) { Eingabe.Finger(71, 0, a.X, a.Y); if (a != b) for (int i = 1; i <= n; i++) Eingabe.Finger(71, 1, p(i).X, p(i).Y); if (mitten != null) mitten(); Eingabe.Finger(71, 2, b.X, b.Y); return Mouse.Captured == null; }
-        int knopf = rechts ? 2 : 0; Eingabe.Bewegt(a.X, a.Y); Eingabe.Knopf(knopf, true, a.X, a.Y); if (a != b) for (int i = 1; i <= n; i++) Eingabe.Bewegt(p(i).X, p(i).Y); if (mitten != null) mitten(); Eingabe.Knopf(knopf, false, b.X, b.Y); return Mouse.Captured == null;
+        if (finger) { System.Windows.Eingabe.Finger(71, 0, a.X, a.Y); if (a != b) for (int i = 1; i <= n; i++) System.Windows.Eingabe.Finger(71, 1, p(i).X, p(i).Y); if (mitten != null) mitten(); System.Windows.Eingabe.Finger(71, 2, b.X, b.Y); return Mouse.Captured == null; }
+        Zeigerort.ProbeIn = (UIElement)Content; Action<Point> ort = q => Zeigerort.Probe = q; try { ort(a); int knopf = rechts ? 2 : 0; System.Windows.Eingabe.Bewegt(a.X, a.Y); System.Windows.Eingabe.Knopf(knopf, true, a.X, a.Y); if (a != b) for (int i = 1; i <= n; i++) { ort(p(i)); System.Windows.Eingabe.Bewegt(p(i).X, p(i).Y); } if (mitten != null) mitten(); System.Windows.Eingabe.Knopf(knopf, false, b.X, b.Y); return Mouse.Captured == null; } finally { Zeigerort.Probe = null; }
 #else
         if (finger) { var f = new ProbeFinger(7002, (UIElement)Content); f.Runter(a); if (a != b) for (int i = 1; i <= n; i++) f.Hin(p(i)); if (mitten != null) mitten(); f.Hoch(); return true; }
         var alles = (UIElement)Content; Zeigerort.ProbeIn = alles; Zeigerort.Probe = a; try { var ziel = alles.InputHitTest(a) as UIElement; if (ziel == null) return false; Action<UIElement, RoutedEvent> taste = (z, ev) => z.RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, Environment.TickCount, rechts ? MouseButton.Right : MouseButton.Left) { RoutedEvent = ev }); taste(ziel, Mouse.PreviewMouseDownEvent); taste(ziel, Mouse.MouseDownEvent); var z1 = Mouse.Captured as UIElement ?? ziel;
             if (a != b) for (int i = 1; i <= n; i++) { Zeigerort.Probe = p(i); z1.RaiseEvent(new MouseEventArgs(Mouse.PrimaryDevice, Environment.TickCount) { RoutedEvent = Mouse.MouseMoveEvent }); } if (mitten != null) mitten(); z1 = Mouse.Captured as UIElement ?? z1; taste(z1, Mouse.PreviewMouseUpEvent); taste(z1, Mouse.MouseUpEvent); return Mouse.Captured == null; } finally { Zeigerort.Probe = null; }
+#endif
+    }
+    void KlangFinger(bool an, bool neu = false) {
+#if NETZ
+        System.Windows.Eingabe.HatFinger = an;
+#else
+        Daumen.Hat = fingerStand = an; if (neu) FingerNeu();
 #endif
     }
     Point KlangOrt(FrameworkElement e, double x, double y) { return e.TranslatePoint(new Point(x, y), (UIElement)Content); } Point KlangMitteVon(FrameworkElement e) { return KlangOrt(e, e.ActualWidth / 2, e.ActualHeight / 2); }
@@ -75,6 +82,9 @@ partial class Fenster {
         // Aus einer Aufnahme ein Instrument
         EigeneKlaenge.Ablegen(SynthAufnahmen()["Einton"], "Mein Moin"); KlangRechtsZeigen(); UpdateLayout(); { var b = KlangKnopf("Mein Moin"); var u = System.Diagnostics.Stopwatch.StartNew(); ok("Die Aufnahme steht unter „Meine“", b != null && KlangTipp(b)); ok("Ein Tipp macht ein Instrument daraus", bis(() => sp().Mit != null && sp().Mit.Synth != null && sp().Mit.Synth.Aufnahme == "Mein Moin", 9000)); bool da = bis(() => klang.Liegt(0, aktuell) && aktuell.Synth != null && aktuell.Synth.Welle == "aufnahme", 9000); ok("Spielbar nach " + u.ElapsedMilliseconds + " ms: " + HinweisText, da); UpdateLayout(); foto("klang-aufnahme"); ok("Und es hält auch „Anfang“ und „Ende“ aus", klangFeld.Mit != null && klangFeld.Mit.Aufnahme == "Mein Moin"); }
 
+        // Und derselbe Weg mit frischer Aufnahme: Aufnehmen, Behalten, fertig
+        klangReiter = "meine"; FeldMalen(); { KlangTipp(KlangKnopf(Spr.T("Aufnehmen"))); ok("„Aufnehmen“ öffnet die Klangwerkstatt", werk != null && decke.Visibility == Visibility.Visible); WerkNimm(SynthAufnahmen()["Pfiff"]); ok("Die Aufnahme ist aufgeräumt", bis(() => werk.Fertig != null && !werk.Rechnet && werk.Behalt.IsEnabled, 20000)); werk.Feld.Text = "Mein Pfiff"; Klicke(werk.Behalt); ok("Behalten legt sie gleich als Instrument auf die Spur", bis(() => sp().Mit != null && sp().Mit.Synth != null && sp().Mit.Synth.Aufnahme == "Mein Pfiff" && klang.Liegt(0, aktuell), 15000)); bis(() => decke.Visibility != Visibility.Visible, 2000); ok("und ein Schritt zurück bringt den Klang davor", KlangZurueckGeht(sp)); HinweisWeg(); }
+
         // Regler am Keyboard
         klangReiter = "klaenge"; FeldMalen(); UpdateLayout(); studio.Vergiss(); { var stand = studio.Text(); Warte(150); Midi(0xB0, 73, 127); Midi(0xB0, 73, 110); Warte(80); ok("Keyboard-Regler 73 ist ab Werk „Anfang“: " + KlangVon(sp(), "anfang").ToString("0.00"), Math.Abs(KlangVon(sp(), "anfang") - (110 / 63.5 - 1)) < .02 && Math.Abs(KlangR("anfang").Wert - KlangVon(sp(), "anfang")) < .01); Midi(0xB0, 73, 90); Warte(1200); StudioZurueck(false); ok("Einmal drehen ist ein Schritt zurück", studio.Text() == stand); }
         { var r = KlangR("wackeln"); var m = KlangOrt(r, r.OrtVon(.4), r.ActualHeight / 2); double vor = KlangVon(sp(), "wackeln"); KlangZieh(false, m, m, () => bis(() => klangLernt != null, 1500)); ok("Regler lange gedrückt: Er wartet auf das Keyboard und verstellt sich dabei nicht", klangLernt == "wackeln" && KlangVon(sp(), "wackeln") == vor && r.Lernt); UpdateLayout(); foto("klang-anlernen"); Midi(0xB0, 64, 127); Midi(0xB0, 64, 0); Warte(60); ok("Das Pedal zählt dabei nicht", klangLernt == "wackeln"); Midi(0xB0, 20, 33); Warte(80); ok("Einmal gedreht, fertig: " + HinweisText, klangLernt == null && Stand.Hole("klangregler:wackeln") == 21); Warte(150); Midi(0xB0, 20, 127); Warte(80); ok("Jetzt dreht er „Wackeln“", KlangVon(sp(), "wackeln") > .98); Warte(1100); }
@@ -83,17 +93,13 @@ partial class Fenster {
         // Eigenes Schlagzeug
         FeldZeigen("klang", tr); UpdateLayout(); ok("Schlagzeugspur: fertige zur Auswahl und ein eigenes", KlangKnopf(Spr.T("Eigenes Schlagzeug")) != null && KlangKnopf(Anzeige.Von(StudioKasten.Sets[2])) != null); foto("klang-schlagzeuge"); studio.Vergiss(); { var stand = studio.Text(); KlangTipp(KlangKnopf(Spr.T("Eigenes Schlagzeug"))); UpdateLayout(); ok("Acht Felder", SynthTrommeln.Worte.All(w => KlangKnopf(Spr.T(w)) != null) && SynthTrommeln.Felder(studio.Spuren[tr].Set) != null); EigeneKlaenge.Ablegen(SynthAufnahmen()["Klatschen"], "Mein Klatschen"); KlangFeldSetzen(2, f => f.Quelle = "~Mein Klatschen"); UpdateLayout(); ok("Eine Aufnahme liegt auf dem Feld, die anderen sieben bleiben", studio.Text().Contains("Mein%20Klatschen") && SynthTrommeln.Felder(studio.Spuren[tr].Set).Count(f => f.Quelle == "") == 7); ok("Der Song spielt damit", bis(() => studio.Bereit && klang.Liegt(0, aktuell), 9000)); foto("klang-trommelfelder"); KlangFeldAussuchen(2); UpdateLayout(); decke.BeginAnimation(OpacityProperty, null); decke.Opacity = 1; foto("klang-feld-aussuchen"); ok("Zum Aussuchen: eigene Aufnahmen und fertige Klänge", Kinder<Button>(decke).Count() > 10); DeckeZu(); { var k = KlangKnopf(Spr.T("Klatschen")); var m = KlangMitteVon(k); KlangZieh(false, m, m, null, true); UpdateLayout(); foto("klang-feld-menue"); ok("Das Menü vom Feld", Kontext.Offen && Kontext.Liste.Any(e => e.Teile != null)); Kontext.Zu(); } StudioZurueck(false); StudioZurueck(false); ok("Zwei Schritte zurück: wieder das alte Schlagzeug", studio.Text() == stand); }
         // Schmal, mit Fingergrößen, ohne Tasten
-        FeldZeigen("klang", n); foreach (bool ta in new[] { true, false }) foreach (bool fi in new[] { false, true }) { Daumen.Hat = fi;
-#if !NETZ
-            fingerStand = fi;
-#endif
+        FeldZeigen("klang", n); foreach (bool ta in new[] { true, false }) foreach (bool fi in new[] { false, true }) { KlangFinger(fi);
             tastenWahl = ta; StudioTasten(); FeldMalen(); FeldHoehe(); UpdateLayout(); var wo = (ta ? "Mit Tasten" : "Ohne Tasten") + (fi ? ", Finger" : ""); passt(wo); ok(wo + ": Regler " + Math.Round(klangRegler.Min(r => r.ActualHeight)) + " hoch, Kacheln " + Math.Round(Kinder<Button>(klangRechts).Min(b => b.ActualHeight)), klangRegler.Min(r => r.ActualHeight) >= (fi ? 44 : 38) && (!fi || Kinder<Button>(klangRechts).All(b => b.ActualHeight >= 41 && b.ActualWidth >= 40))); }
-        Daumen.Hat = false;
-#if !NETZ
-        fingerStand = false;
-#endif
+        KlangFinger(false);
         // Wer das Studio verlässt, nimmt die Regler nicht mit
         tastenWahl = null; StudioTasten(); FeldMalen(); strahl.SpurWahl = n; KlangSetz(sp(), "hell", -.8); studio.Regle(); KlangTasten(); Warte(150); bool mit = klang.Steht(0, 8) != 0; Wechsle("Instrumente"); Warte(500); ok("Außerhalb vom Studio klingen die Instrumente wie immer", mit && klang.WieSpurAus); Wechsle("Studio"); }
+
+    bool KlangZurueckGeht(Func<StudioSpur> sp) { StudioZurueck(false); return sp().Mit.Synth == null || sp().Mit.Synth.Aufnahme != "Mein Pfiff"; }
 
     // Gruppe „klangwurf“: Würfeln geht nie daneben
     void ProbeKlangWurf(Action<string, bool> ok) {
@@ -103,15 +109,9 @@ partial class Fenster {
     // Bilder der Seite für den Bericht
     void ProbeKlangBilder(Action<string, bool> ok, Action<string> foto) {
         StudioPakete.Alle(instrumente); Wechsle("Studio"); studio.Halt(); StudioKasten.Beispiel(studio, instrumente); studio.Vergiss(); studio.TeileVorschlagen(); StudioNeu(); strahl.Passe(); var u = System.Diagnostics.Stopwatch.StartNew(); while (!studio.Bereit && u.ElapsedMilliseconds < 20000) Warte(20); int n = Enumerable.Range(0, studio.Spuren.Count).First(i => { bool b; return !SpurFest(i, out b) && !b && studio.Bausteine.Any(x => x.Spur == i); }); klangReiter = "klaenge";
-        foreach (bool fi in new[] { false, true }) { Daumen.Hat = fi;
-#if !NETZ
-            fingerStand = fi; FingerNeu();
-#endif
+        foreach (bool fi in new[] { false, true }) { KlangFinger(fi, true);
             foreach (bool ta in new[] { true, false }) { tastenWahl = ta; StudioTasten(); FussPassen(); FeldZeigen("klang", n); KlangNimm(SynthWerk.Alle[6]); KlangStell("x", .8, "y", .25); KlangStell("ende", .4); KlangFertig(); HinweisWeg(); UpdateLayout(); strahl.Passe(); Warte(150); foto("klang-seite" + (ta ? "-tasten" : "") + (fi ? "-finger" : "")); } klangReiter = "mehr"; FeldMalen(); UpdateLayout(); foto("klang-mehr" + (fi ? "-finger" : "")); klangReiter = "klaenge"; }
-        Daumen.Hat = false;
-#if !NETZ
-        fingerStand = false; FingerNeu();
-#endif
+        KlangFinger(false, true);
         tastenWahl = true; StudioTasten(); foreach (int i in new[] { 0, 2, 4, 6, 8, 10 }) { FeldZeigen("klang", n); KlangNimm(SynthWerk.Alle[i]); KlangStell("x", new[] { .5, .85, .2, .5, .7, .3 }[i / 2], "y", new[] { .5, .2, .8, .3, .75, .3 }[i / 2]); KlangFertig(); HinweisWeg(); UpdateLayout(); Warte(80); foto("klang-art-" + SynthWerk.Alle[i].Synth.Art); } ok("Bilder", true); FeldZu(); tastenWahl = null; studio.Vergiss(); }
 }
 }

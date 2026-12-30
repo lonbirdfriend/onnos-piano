@@ -68,6 +68,7 @@ partial class Fenster {
 
     // ---------- Dieselben Handgriffe mit echten Ereignissen ----------
     // Runter und Hoch von Hand zu rufen übersieht, was dazwischen passiert, zum Beispiel dass das Loslassen der Maus den Griff wegräumt. Hier geht alles über Treffersuche, Maus- und Fingerereignisse
+#if !NETZ
     class ProbeFinger : TouchDevice {
         readonly UIElement alles; Point p; TouchAction wie; public ProbeFinger(int id, UIElement alles) : base(id) { this.alles = alles; SetActiveSource(PresentationSource.FromVisual(alles)); }
         public override TouchPoint GetTouchPoint(IInputElement wo) { var q = wo == null ? alles.TranslatePoint(p, (UIElement)PresentationSource.FromVisual(alles).RootVisual) : alles.TranslatePoint(p, (UIElement)wo); return new TouchPoint(this, q, new Rect(q, new Size(1, 1)), wie); } public override TouchPointCollection GetIntermediateTouchPoints(IInputElement wo) { return new TouchPointCollection { GetTouchPoint(wo) }; }
@@ -77,6 +78,9 @@ partial class Fenster {
             var ziel = alles.InputHitTest(a) as UIElement; if (ziel == null) return false; Action<UIElement, RoutedEvent> taste = (z, ev) => z.RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, Environment.TickCount, MouseButton.Left) { RoutedEvent = ev }); taste(ziel, Mouse.PreviewMouseDownEvent); taste(ziel, Mouse.MouseDownEvent); bool fest = Mouse.Captured != null; var z1 = Mouse.Captured as UIElement ?? ziel;
             if (a != b) for (int i = 1; i <= 4; i++) { Zeigerort.Probe = a + (b - a) * (i / 4.0); z1.RaiseEvent(new MouseEventArgs(Mouse.PrimaryDevice, Environment.TickCount) { RoutedEvent = Mouse.MouseMoveEvent }); } taste(z1, Mouse.PreviewMouseUpEvent); taste(z1, Mouse.MouseUpEvent); return fest && Mouse.Captured == null; } finally { Zeigerort.Probe = null; } }
     void FingerZug(Point a, Point b) { var fi = new ProbeFinger(7001, (UIElement)Content); fi.Runter(a); if (a != b) for (int i = 1; i <= 4; i++) fi.Hin(a + (b - a) * (i / 4.0)); fi.Hoch(); }
+#else
+    bool MausZug(Point a, Point b) { return KlangZieh(false, a, b); } void FingerZug(Point a, Point b) { KlangZieh(true, a, b); }
+#endif
     void ProbeHandgriffe(Action<string, bool> ok, Action<string> foto, Func<Func<bool>, int, bool> bis) {
         HinweisWeg(); Kontext.Zu(); BlaseZu(); studio.Halt(); studio.Live.An = false; StudioKasten.Beispiel(studio, instrumente); studio.Vergiss(); studio.SetzeBereich(-1, -1); studio.TeileVorschlagen(); StudioNeu(); LiveSicht(false); StudioLinksZeigen(); strahl.Passe(); teileLeiste.Wahl = -1; UpdateLayout(); bis(() => studio.Bereit, 20000); var alles = (UIElement)Content; Func<FrameworkElement, Point, Point> von = (e, p) => e.TranslatePoint(p, alles); Func<Rect, Point> m = r => new Point(r.X + r.Width / 2, r.Y + r.Height / 2); var stand = studio.Text(); Action zurueck = () => { studio.Lies(stand); studio.Vergiss(); teileLeiste.Wahl = -1; strahl.Waehle(null); StudioNeu(); strahl.Passe(); UpdateLayout(); };
         // Song: Teil wählen, Teil länger ziehen, Baustein schieben, Baustein länger ziehen

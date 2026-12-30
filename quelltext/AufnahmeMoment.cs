@@ -55,7 +55,7 @@ class Moment {
 
     // ---------- In den Song ----------
     void Leg() {
-        try { rohName = EigeneKlaenge.Ablegen(ganz, Spr.T("Mein Klang")); angelegt.Add(rohName); satz = KlangNaht.AlsInstrument(rohName, stueck); if (satz.Mit.Name != rohName && EigeneKlaenge.Meiner(satz.Mit)) angelegt.Add(satz.Mit.Name); } catch (Exception e) { endeUhr = 0; Weg(null); Sag(Lage.Klage, Spr.F("Speichern ging nicht. {0}", e.Message), "datei"); return; }
+        try { rohName = EigeneKlaenge.Ablegen(ganz, Spr.T("Mein Klang")); angelegt.Add(rohName); satz = KlangNaht.AlsInstrument(rohName, stueck); if (satz.Mit.Name != rohName && EigeneKlaenge.Meiner(satz.Mit)) angelegt.Add(satz.Mit.Name); var au = satz.Mit.Synth == null ? null : satz.Mit.Synth.Aufnahme; if (au != null && !angelegt.Contains(au)) angelegt.Add(au); } catch (Exception e) { endeUhr = 0; Weg(null); Sag(Lage.Klage, Spr.F("Speichern ging nicht. {0}", e.Message), "datei"); return; }
         Vorschlag = KlangNaht.Erkenne(ganz, wandel); if (!gemerkt) { s.Merke(); gemerkt = true; } leer = s.Bausteine.Count == 0; if (!Platz()) { endeUhr = 0; Weg(null); Sag(Lage.Klage, Spr.T("Der Song ist randvoll. Mach erst eine Spur frei oder fang einen neuen an."), "platz"); return; }
         if (leer) { s.SetzeStimmung(0); s.SetzeKreis(true); if (EigeneMelodie || EigenerBeat) { double t = EigeneMelodie ? wandel.MelodieBpm : wandel.SchlagBpm; while (t < 72) t *= 2; while (t > 150) t /= 2; if (Math.Abs(t - s.Bpm) > 3) s.SetzeTempo(Math.Round(t)); } if (EigeneMelodie) Begleite(); }
         s.SetzeBereich(leer ? -1 : start, leer ? -1 : start + 16); bereich = !leer; melodie = 0; Art = null; Waehle(Vorschlag); s.Springe(start); s.Spiele(); if (Spielbar != null) Spielbar(satz.Mit); }
@@ -101,7 +101,7 @@ class Moment {
 
     // ---------- Zumachen ----------
     // Was im Song liegt, bleibt. Dateien, die niemand benutzt, gehen wieder weg
-    void Weg(ICollection<Instrument> benutzt) { foreach (var n in angelegt) if (benutzt == null || !benutzt.Any(i => i.Name == n)) try { File.Delete(EigeneKlaenge.Datei(n)); } catch (IOException) { } catch (UnauthorizedAccessException) { } angelegt.Clear(); }
+    void Weg(ICollection<Instrument> benutzt) { foreach (var n in angelegt) if (benutzt == null || !benutzt.Any(i => i.Synth == null ? i.Name == n : i.Synth.Aufnahme == n)) try { File.Delete(EigeneKlaenge.Datei(n)); } catch (IOException) { } catch (UnauthorizedAccessException) { } angelegt.Clear(); }
     public void Zu(bool behalten) { lauf++; MikroZu(); if (bereich) { s.SetzeBereich(-1, -1); bereich = false; } if (!behalten && meine.Count > 0) { s.Halt(); Raeume(); s.Neu(); } Weg(s.Bausteine.Select(b => b.M.Mit).ToList()); meine.Clear(); if (satz != null && !behalten) satz = null; gemerkt = false; Ist = Lage.Bereit; }
 }
 }
