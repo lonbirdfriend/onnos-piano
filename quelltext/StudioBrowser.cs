@@ -49,7 +49,7 @@ partial class Fenster {
     Paket PaketJetzt { get { if (paketWahl == null) { int n = Stand.Hole("studiopaket"); paketWahl = n > 0 && n <= Pakete.Count ? Pakete[n - 1].Kurz : ErstesPaket.Kurz; } return Pakete.FirstOrDefault(p => p.Kurz == paketWahl); } }
     void PaketNehmen(string kurz) { paketWahl = kurz; suchText = ""; int n = Pakete.FindIndex(p => p.Kurz == kurz); if (n >= 0) Stand.Setze("studiopaket", n + 1); if (kasten != "fertig") kasten = "fertig"; PaketTempo(); StudioLinksZeigen(); }
     // Ein leerer Song übernimmt Tempo und Stimmung vom Paket, ein angefangener bleibt, wie er ist
-    void PaketTempo() { var p = Pakete.FirstOrDefault(x => x.Kurz == paketWahl); if (p == null || p.Bpm <= 0 || studio.Bausteine.Count > 0 || studio.NimmtAuf) return; studio.SetzeTempo(p.Bpm); studio.SetzeStimmung(p.Stimmung); StudioNeu(); }
+    void PaketTempo(bool stimmung = true) { var p = Pakete.FirstOrDefault(x => x.Kurz == paketWahl); if (p == null || p.Bpm <= 0 || studio.Bausteine.Count > 0 || studio.NimmtAuf) return; studio.SetzeTempo(p.Bpm); if (stimmung) studio.SetzeStimmung(p.Stimmung); /* ein leerer Song fängt sonnig an, erst ein ausgesuchter Stil bringt seine Stimmung mit */ StudioNeu(); }
     static bool LiebMuster(Muster m) { return Stand.Hole("lieb:" + m.Id) > 0; }
     void Benutzt(Muster m) { if (m.Eigen) return; int n = Stand.Hole("zuletztnr") + 1; Stand.Setze("zuletztnr", n); Stand.Setze("zuletzt:" + m.Id, n); if (bausteinRegal != null && !zugeklappt.Contains("zuletzt")) RegalFuellen(false); }
     // Eigene Klänge: Länge aus dem Dateikopf, das Bild kommt nebenher
