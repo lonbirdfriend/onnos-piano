@@ -1,6 +1,6 @@
 {
  "_hinweis": "Alles Veränderliche der Webseite. Nach jeder Änderung: python bauen.py. Leere Adressen lassen den Verweis einfach weg.",
- "domain": "https://onnos-piano.vercel.app",
+ "domain": "https://www.onnos-piano.com",
  "spielen": "spielen/?sprache=de",
  "spielen_en": "spielen/?sprache=en",
  "_repo": "Adresse des Quelltextes bei GitHub, z. B. https://github.com/name/onnos-klavier. Ist download_adresse leer, zeigt der Windows-Knopf auf die neueste Fassung dort",

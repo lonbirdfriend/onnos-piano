@@ -11,5 +11,5 @@ kontakt=leon.janssen.leer@gmail.com
 anbieter=Leon Janssen
 anschrift=Rheinstraße 123, 65185 Wiesbaden, Deutschland
 anschrift_en=Rheinstraße 123, 65185 Wiesbaden, Germany
-webseite=https://onnos-piano.vercel.app
+webseite=https://www.onnos-piano.com
 quellen=

@@ -26,9 +26,9 @@ Alle Märkte, öffentlich, auffindbar, so bald wie möglich. Grundpreis **Kosten
 | Kategorie | Musik |
 | Zweite Kategorie | Bildung |
 | Greift auf persönliche Informationen zu? | Ja (Mikrofon, nur wenn jemand aufnimmt. Win32-Programme brauchen die Datenschutzerklärung ohnehin) |
-| Datenschutzerklärung | https://onnos-piano.vercel.app/datenschutz.html |
-| Datenschutzerklärung, englischer Eintrag, falls getrennt gefragt | https://onnos-piano.vercel.app/en/privacy.html |
-| Webseite | https://onnos-piano.vercel.app |
+| Datenschutzerklärung | https://www.onnos-piano.com/datenschutz.html |
+| Datenschutzerklärung, englischer Eintrag, falls getrennt gefragt | https://www.onnos-piano.com/en/privacy.html |
+| Webseite | https://www.onnos-piano.com |
 | Support | die E-Mail-Adresse aus dem Impressum |
 | Systemanforderungen, mindestens | Maus und Tastatur. Den Arbeitsspeicher frei lassen, dafür gibt es keine Messung. Platz braucht das Programm rund 200 MB |
 | Systemanforderungen, empfohlen | Keyboard oder Digitalpiano mit USB-MIDI, Mikrofon |
@@ -251,7 +251,7 @@ How to test in five minutes:
 4. Studio page: press Play. The microphone is only used if you record a sound of your own there. If access is denied, a message says so and everything else keeps working.
 5. Close the app and start it again: progress and the song in the Studio are still there. They are stored in the package's LocalState folder.
 
-Optional account (person icon at the top right): sign-in happens in the default browser and returns to the app. It syncs progress and lets a user publish a Studio song on the online board under a name picked from a list, after agreeing to the rules (https://onnos-piano.vercel.app/en/rules.html). The board itself opens in the browser. Every song and artist there can be reported and hidden, songs containing recordings are refused, and titles are filtered. The account and everything published can be deleted on the website. Test account: [E-MAIL] / [PASSWORD]
+Optional account (person icon at the top right): sign-in happens in the default browser and returns to the app. It syncs progress and lets a user publish a Studio song on the online board under a name picked from a list, after agreeing to the rules (https://www.onnos-piano.com/en/rules.html). The board itself opens in the browser. Every song and artist there can be reported and hidden, songs containing recordings are refused, and titles are filtered. The account and everything published can be deleted on the website. Test account: [E-MAIL] / [PASSWORD]
 
 Files ending in .song are songs made in the Studio. Double-clicking one opens it there. On the very first start the title screen comes first.
 

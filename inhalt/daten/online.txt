@@ -4,6 +4,6 @@
 # konto_schluessel = der ÖFFENTLICHE Schlüssel dazu (Publishable Key, sb_publishable_…). Einen geheimen Schlüssel (sb_secret_… oder service_role) nimmt das Programm nicht an, er gehört nie in diese Datei
 # Bleiben die beiden Konto-Angaben hier leer, holt werkzeug/packen.ps1 sie beim Packen von der Webseite (konto/einstellungen.json).
 # Konto und Board erscheinen erst, wenn alle drei Angaben da sind. Woher sie kommen, steht in netz/konto/EINRICHTEN.md
-seite=https://onnos-piano.vercel.app
+seite=https://www.onnos-piano.com
 konto_adresse=
 konto_schluessel=
