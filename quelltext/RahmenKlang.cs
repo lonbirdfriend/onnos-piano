@@ -26,13 +26,7 @@ partial class Fenster {
 
     // ---------- Welle ----------
     Baustein WelleVon { get { return FeldBaustein("welle"); } }
-    FrameworkElement WelleKopf() { var b = WelleVon; if (b == null) return new Border(); var t = Ui.Fett(Anzeige.Von(b.M), 14); t.VerticalAlignment = VerticalAlignment.Center; t.TextWrapping = TextWrapping.NoWrap; t.TextTrimming = TextTrimming.CharacterEllipsis; t.Margin = new Thickness(12, 0, 0, 0); return t; }
-    FrameworkElement WelleTeil() { return new WellenBild(studio, WelleVon); }
-}
-
-// Die ganze Aufnahme groß. Griffe und Regler kommen aus der Aufnahme-Seite
-class WellenBild : FrameworkElement {
-    readonly Studio s; readonly Baustein b; public WellenBild(Studio s, Baustein b) { this.s = s; this.b = b; ClipToBounds = true; }
-    protected override void OnRender(DrawingContext d) { double w = ActualWidth, h = ActualHeight; if (b == null || w < 40 || h < 20) return; d.DrawRoundedRectangle(F.Nacht, null, new Rect(0, 0, w, h), 10, 10); var i = s.Klingt(b); d.PushTransform(new MatrixTransform((w - 24) / b.M.Lang, 0, 0, h - 16, 12, 8)); d.DrawGeometry(F.Pinsel(StudioPakete.Farbe(b.M, i)), null, StudioBild.Noten(b.M)); d.Pop(); }
+    FrameworkElement WelleKopf() { var b = WelleVon; if (b == null) return new Border(); feldWelle = WelleBauen(); feldWelle.Zeige(b); return feldWelle.Kopf; }
+    FrameworkElement WelleTeil() { return feldWelle ?? (FrameworkElement)new Border(); }
 }
 }
