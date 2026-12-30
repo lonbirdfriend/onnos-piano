@@ -33,7 +33,7 @@ partial class Fenster {
             { "suche", () => { ProbeLiedSuche(ok, foto); Wechsle("Instrumente"); Ding.Datum = new DateTime(2027, 3, 26); foreach (var x in Ding.Alle) for (int i = 0; i < x.Paletten.Count; i++) Stand.Setze("hab:" + x.Id + ":" + i, 1); ZeigeTeestube(); DeckeSofort(); ProbeStubeSuche(ok, foto, s => { for (double z = 0; z < s; z += .02) stube.Takt(.02); }); } },
             { "verstecke", () => ProbeVerstecke(ok, foto, sek => { for (double z = 0; z < sek; z += .02) { onno.Takt(.02); if (stube != null) stube.Takt(.02); } }) },
             { "klein", () => ProbeKlein(ok, foto) }, // KleinProbe.cs
-            { "rahmenbilder", () => ProbeRahmenBilder(ok, foto) }, // RahmenProbe.cs
+            { "rahmen", () => ProbeRahmen(ok, foto) }, { "rahmenbilder", () => ProbeRahmenBilder(ok, foto) }, // RahmenProbe.cs
             { "frei", () => ProbeFrei(ok, foto) }, // FreiProbe.cs
             { "profile", () => ProbeProfile(ok, foto) }, // ProfilProbe.cs
             { "kind", () => ProbeKind(ok, foto) }, // KindProbe.cs

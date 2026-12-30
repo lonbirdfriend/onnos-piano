@@ -12,14 +12,14 @@ static class Daumen {
     public static bool Da { get { return Mouse.VomFinger; } } public static bool Hat { get { return Eingabe.HatFinger; } } public static bool Rollt { get { return Eingabe.FeldRollt; } }
     public static double Mass(double maus, double pixel) { return Da ? Math.Max(maus, pixel / Laufzeit.Klein) : maus; }
 #else
-    public static bool Da { get { return false; } } public static bool Hat { get { return false; } } public static bool Rollt { get { return false; } } public static double Mass(double maus, double pixel) { return maus; }
+    public static bool Da { get { return false; } } public static bool Hat { get; set; } /* wahr, sobald jemand den Bildschirm berührt hat */ public static bool Rollt { get { return false; } } public static double Mass(double maus, double pixel) { return maus; }
 #endif
 }
 #if NETZ
 partial class Zeitstrahl : IFingerFeld {
     // Baustein, Bereich und Übersicht zieht man wie mit der Maus. Alles Leere schiebt den Song
     int IFingerFeld.Wisch(Point p, Vector weg) {
-        double top = Lineal + Akkordzeile, unten = top + Spurhoehe; bool quer = Math.Abs(weg.X) > Math.Abs(weg.Y); if (p.X < Kopf) { int n = p.Y < top ? -1 : SpurBei(p.Y); return n >= 0 && quer && Zeile >= 52 && p.X < Kopf - 40 && p.X > Math.Min(38, Zeile - 8) + 8 && p.Y > Y(n) + Zeile / 2 + 4 ? 1 : 0; }
+        double top = Lineal + Akkordzeile, unten = top + Spurhoehe; bool quer = Math.Abs(weg.X) > Math.Abs(weg.Y); if (p.X < Kopf) { int n = p.Y < top ? -1 : SpurBei(p.Y); return n >= 0 && quer && Zeile >= 52 && p.X < Kopf - 40 && p.X > Bildmass(Zeile) + 8 && p.Y > Y(n) + Zeile / 2 + 4 ? 1 : 0; }
         if (p.Y < Lineal) return 1; if (p.Y < top) return 2; if (p.Y > unten) return p.Y >= LeisteOben - 5 && p.Y <= LeisteOben + 20 ? 1 : 2; if (Kurven) return PunktBei(p, SpurBei(p.Y)) >= 0 ? 1 : 2; return Bei(p) != null ? 1 : 2; }
     void IFingerFeld.Geschoben(Vector um) { if (Ueber > 0) RolleHoch(-um.Y); double vor = Ab; Ab -= um.X / Schlag; Ab = Math.Max(0, Math.Min(Rest, Ab)); if (Ab != vor) Halte(); }
     bool IFingerFeld.Spreizt(Point mitte, double f) { if (f != 1) Zoome(f, mitte.X); return true; }
