@@ -56,6 +56,7 @@ partial class Studio {
         foreach (var x in l) { double von = x.Von * Takt, um = (p - x.Von) * Takt; foreach (var a in alt) { if (a.Start < von - 1e-6 || a.Start >= x.Bis * Takt - 1e-6) continue; var b = da.Add(a.b) ? a.b : Zweiter(a.b); b.Start = a.Start + um; neu.Add(b); } for (int i = 0; i < x.Takte && p + i < MaxTakte; i++) Harmonie[p + i] = h[x.Von + i]; p += x.Takte; }
         int n0 = Gesamt; for (int i = p; i < MaxTakte; i++) Harmonie[i] = p >= 4 ? Harmonie[i - 4] : h[Math.Min(MaxTakte - 1, n0 + i - p)];
         foreach (var s in Spuren) if (s.Kurve != null) { int q = 0; var st = new List<KurvStueck>(); foreach (var x in l) { st.Add(new KurvStueck { Nach = q * Takt, Von = x.Von * Takt, Lang = x.Takte * Takt, K = s.Kurve }); q += x.Takte; } s.Kurve = KurveAus(st); }
+        foreach (var s in Spuren) { var sp = s; s.FahrtJe((was, k) => { int q = 0; var st = new List<KurvStueck>(); foreach (var x in l) { st.Add(new KurvStueck { Nach = q * Takt, Von = x.Von * Takt, Lang = x.Takte * Takt, K = k }); q += x.Takte; } return FahrtAus(st, sp.Regler(was)); }); }
         Bausteine.Clear(); Bausteine.AddRange(neu); Zeiger(l, zl); }
     // Der Strich bleibt in der Musik, die er gerade spielt, auch wenn die woanders hinrückt
     void Zeiger(List<Strecke> l, int zl) {
@@ -64,9 +65,9 @@ partial class Studio {
         beimNeu = () => { if (ber) { BereichVon = nv; BereichBis = nb; } if (an >= 0) Anfang = an; if (!spielt || live != null && live.Laeuft) return; double q = ort(lauf.Pos); if (q >= 0) lauf.Rueck(q - lauf.Pos); else { lauf.Still(); lauf.Stelle(Math.Min(lauf.Pos, Math.Max(0, SongEnde - Takt))); } }; }
 
     // ---------- Verläufe über Strecken: An jeder Naht stehen zwei Punkte auf derselben Stelle, dazwischen wird weggelassen, was auf der Linie liegt ----------
-    class KurvStueck { public double Nach, Von, Lang, Mal = 1; public double[][] K; }
+    class KurvStueck { public double Nach, Von, Lang; public double[][] K; }
     static double[][] KurveAus(IEnumerable<KurvStueck> l) {
-        var p = new List<double[]>(); foreach (var x in l) { var s = new StudioSpur { Kurve = x.K }; double von = x.Von, bis = x.Von + x.Lang, um = x.Nach - x.Von; p.Add(new[] { von + um, s.Wert(von) * x.Mal }); if (x.K != null) foreach (var q in x.K) if (q[0] > von + 1e-6 && q[0] < bis - 1e-6) p.Add(new[] { q[0] + um, q[1] * x.Mal }); p.Add(new[] { bis + um, (x.K == null ? 1 : s.Wert(bis - 1e-6)) * x.Mal }); }
+        var p = new List<double[]>(); foreach (var x in l) { var s = new StudioSpur { Kurve = x.K }; double von = x.Von, bis = x.Von + x.Lang, um = x.Nach - x.Von; p.Add(new[] { von + um, s.Wert(von) }); if (x.K != null) foreach (var q in x.K) if (q[0] > von + 1e-6 && q[0] < bis - 1e-6) p.Add(new[] { q[0] + um, q[1] }); p.Add(new[] { bis + um, x.K == null ? 1 : s.Wert(bis - 1e-6) }); }
         for (int i = p.Count - 2; i > 0; i--) { double a = p[i - 1][0], b = p[i + 1][0]; if (b - a < 1e-6 ? Math.Abs(p[i - 1][1] - p[i][1]) < .0006 : Math.Abs(p[i - 1][1] + (p[i + 1][1] - p[i - 1][1]) * (p[i][0] - a) / (b - a) - p[i][1]) < .0006) p.RemoveAt(i); }
         if (p.Count > 1 && Math.Abs(p[p.Count - 1][1] - p[p.Count - 2][1]) < .0006) p.RemoveAt(p.Count - 1); if (p.Count > 1 && Math.Abs(p[0][1] - p[1][1]) < .0006) p.RemoveAt(0); return p.All(x => x[1] > .9994) ? null : p.Take(400).ToArray(); }
 

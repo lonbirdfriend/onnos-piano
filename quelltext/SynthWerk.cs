@@ -62,7 +62,7 @@ static class SynthWerk {
         foreach (var x in z) { var t = x.TrimEnd('\r').Split('|'); if (t[0] != "synth" && t[0] != "trommeln" || t.Length < 3) continue; string n; try { n = t[0] == "synth" ? Naechster(Synth.Lies(t[2])).Name : "Pop-Schlagzeug"; } catch (FormatException) { n = Alle[0].Name; } neu[Marke + t[1]] = n; }
         if (neu.Count > 0) weg(Spr.T("Selbst gebaute Klänge, dafür spielt der ähnlichste Werksklang")); Func<string, string> um = n => { string e; return !n.StartsWith(Marke, StringComparison.Ordinal) ? n : neu.TryGetValue(n, out e) ? e : Alle[0].Name; };
         var r = new List<string>(); foreach (var x in z) { var ende = x.EndsWith("\r") ? "\r" : ""; var t = x.TrimEnd('\r').Split('|'); switch (t[0]) {
-                case "synth": case "trommeln": continue; case "regler": weg(Spr.T("Klangregler und Pumpen")); continue; case "muster": if (t.Length > 5) t[5] = um(t[5]); break; case "spur": for (int i = 7; i < Math.Min(9, t.Length); i++) t[i] = um(t[i]); break;
+                case "synth": case "trommeln": continue; case "regler": weg(Spr.T("Klangregler und Pumpen")); continue; case "fahrt": weg(Spr.T("Regler, die sich im Song bewegen")); continue; case "muster": if (t.Length > 5) t[5] = um(t[5]); break; case "spur": for (int i = 7; i < Math.Min(9, t.Length); i++) t[i] = um(t[i]); break;
                 case "fein": { int vor = t.Length; t = t.Where((y, i) => i == 0 || !y.StartsWith("hier", StringComparison.Ordinal)).Select(y => y.StartsWith("mit=") ? "mit=" + um(y.Substring(4)) : y).ToArray(); if (t.Length < vor) weg(Spr.T("Klang, der nur in einem Teil gilt")); if (t.Length < 2) continue; break; } }
             r.Add(string.Join("|", t) + ende); } return string.Join("\n", r.ToArray()); }
 }
