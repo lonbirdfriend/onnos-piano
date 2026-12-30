@@ -1,7 +1,7 @@
 {
  "keyboard": {
-  "titel": "Which cable fits my keyboard?",
-  "beschreibung": "Four sockets, four answers. How to connect your keyboard to a computer and to Onno’s Piano.",
+  "titel": "Connect a keyboard to a computer: which cable fits?",
+  "beschreibung": "Four sockets, four answers. How to connect a keyboard or digital piano to a computer by USB or MIDI, and what to try when nothing happens.",
   "h1": "Have a look round the back.",
   "vor": "Nearly everything depends on the socket at the back. Turn the keyboard round and pick the picture that matches.",
   "buchsen": true,
@@ -87,7 +87,7 @@
   "titel": "Privacy",
   "h1": "Privacy",
   "entwurf": true,
-  "vor": "In short: no cookies, no adverts, nobody watching. Without an account, everything stays on your device unless you send a link or report a problem.",
+  "vor": "In short: no cookies, no adverts. We count visits, but nobody watches you play. Without an account, everything stays on your device unless you send a link or report a problem.",
   "bloecke": [
    {
     "h": "Who is responsible",
@@ -195,7 +195,10 @@
     "h": "Counting visits",
     "wenn": "zaehlung",
     "p": [
-     "We count visits with {?zaehlung|name of the counter}, without cookies and without recognising you again. It notes the page opened, where the visit came from, country and type of device, summed up as numbers."
+     "We count how many people drop by, using {?zaehlung|name of the counter} from Vercel, where the site lives anyway. There are no cookies involved, and nothing is stored in your browser.",
+     "It notes the time, the page opened, the page you came from, your rough location (country, region, city), operating system, browser and type of device. So that one visit isn’t counted several times, Vercel makes a check number from your request. It is thrown away after 24 hours, so tomorrow you are a new visitor. We only see totals.",
+     "We count on these pages and when you open the piano in your browser. Nobody counts what you play in it. Account, board and shared songs are left out, and so are the programs for Windows, Mac and Linux.",
+     "Rather not be counted? Switch on “Global Privacy Control” or “Do Not Track” in your browser and we will leave you out. The legal basis is Art. 6 (1) (f) GDPR, our interest in knowing whether anybody finds us at all."
     ]
    },
    {
@@ -293,12 +296,27 @@
   "datenschutz": "I saw nothing.",
   "lizenzen": "The hat is mine, though.",
   "fragen": "Do ask. I know anyway.",
+  "lieder": "Try “Onno’s Morning Flight”. I’m quite impartial.",
   "regeln": "I didn’t make the rules. I merely enforce them.",
   "kosten": "I was told there’d be biscuits.",
   "laden": "I don’t do windows. I do do Windows."
  },
+ "lieder": {
+  "titel": "Piano songs for beginners and beyond: all {zahl}",
+  "beschreibung": "{zahl} songs and pieces for learning the piano, from Frère Jacques to the Moonlight Sonata. Each with its difficulty, free to play in your browser.",
+  "h1": "Onno knows them all. Or so he says.",
+  "vor": "{zahl} songs and pieces are included, all free. Next to each one is how hard it is. In the piano you’ll find them under “Songs”.",
+  "stufen": {"leicht": "easy", "mittel": "medium", "schwer": "hard", "sehr schwer": "very hard"},
+  "ueber": {
+   "Extra": "Written for Onno"
+  },
+  "unter": {
+   "Extra": "You won’t find these anywhere else."
+  },
+  "bloecke": []
+ },
  "fragen": {
-  "titel": "Questions and answers",
+  "titel": "Learning piano in your browser: questions and answers",
   "beschreibung": "Is Onno’s Piano free? Do I need a keyboard or an account? Does it run on a Mac, a tablet or a phone? Short answers.",
   "h1": "Questions. Including the ones nobody asks out loud.",
   "fragen": [
@@ -413,7 +431,7 @@
   ]
  },
  "kosten": {
-  "titel": "What Onno costs",
+  "titel": "Learn piano free, no subscription: what Onno costs",
   "beschreibung": "You: nothing. Us: a little. Here’s what for, and when the apps reach the stores.",
   "h1": "He costs you nothing.",
   "vor": "And it stays that way. No subscription, no ads, no full version lurking behind the next lesson. We call it anti-subscription slop. We’ve also got plenty more ideas for you, and with enough donations we’ll build them. Those will be free as well.",
@@ -554,8 +572,8 @@
   ]
  },
  "laden": {
-  "titel": "Download",
-  "beschreibung": "Onno’s Piano for Windows, Mac and Linux. Free, no account, and it works offline.",
+  "titel": "Piano learning software for Windows, Mac and Linux",
+  "beschreibung": "Download Onno’s Piano and learn on your own keyboard. Free, no account, and it works offline.",
   "h1": "Onno to take away.",
   "vor": "Everything runs in the browser as it is. If you’d rather have him on your computer, pick one of these. They’re free, need no account and work without the internet.",
   "bloecke": [

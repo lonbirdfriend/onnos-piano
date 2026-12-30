@@ -1,7 +1,7 @@
 {
  "keyboard": {
-  "titel": "Kabelhilfe: Welches Kabel passt an mein Keyboard?",
-  "beschreibung": "Vier Buchsen, vier Antworten. So kommt dein Keyboard an den Rechner und in Onnos Klavier.",
+  "titel": "Keyboard an den PC anschließen: Welches Kabel passt?",
+  "beschreibung": "Vier Buchsen, vier Antworten. So schließt du Keyboard oder E-Piano mit USB oder MIDI an den Computer an, und das hilft, wenn nichts ankommt.",
   "h1": "Erst mal hinten draufschauen.",
   "vor": "Fast alles entscheidet sich an der Buchse auf der Rückseite. Dreh das Keyboard um und such dir das passende Bild aus.",
   "buchsen": true,
@@ -87,7 +87,7 @@
   "titel": "Datenschutz",
   "h1": "Datenschutz",
   "entwurf": true,
-  "vor": "Kurzfassung: Keine Cookies, keine Werbung, niemand schaut dir zu. Ohne Konto bleibt alles auf deinem Gerät, außer du verschickst einen Link oder meldest ein Problem.",
+  "vor": "Kurzfassung: Keine Cookies, keine Werbung. Wir zählen Besuche, aber niemand schaut dir beim Spielen zu. Ohne Konto bleibt alles auf deinem Gerät, außer du verschickst einen Link oder meldest ein Problem.",
   "bloecke": [
    {
     "h": "Wer verantwortlich ist",
@@ -195,7 +195,10 @@
     "h": "Besuche zählen",
     "wenn": "zaehlung",
     "p": [
-     "Wir zählen Besuche mit {?zaehlung|Name des Zählers}, ohne Cookies und ohne dich wiederzuerkennen. Festgehalten werden aufgerufene Seite, Herkunft, Land und Art des Geräts, zusammengefasst zu Zahlen."
+     "Wir zählen, wie viele Leute vorbeikommen, mit {?zaehlung|Name des Zählers} von Vercel, bei dem die Seite ohnehin liegt. Es gibt dafür keine Cookies, und in deinem Browser wird nichts gespeichert.",
+     "Festgehalten werden Zeitpunkt, aufgerufene Seite, die Seite, von der du kommst, ungefährer Ort (Land, Region, Stadt), Betriebssystem, Browser und Art des Geräts. Damit ein Besuch nicht mehrfach zählt, bildet Vercel aus deiner Anfrage eine Prüfzahl. Nach 24 Stunden wird sie verworfen, am nächsten Tag bist du also wieder ein neuer Besuch. Wir sehen nur Summen.",
+     "Gezählt wird auf diesen Seiten und wenn du das Klavier im Browser öffnest. Was du darin spielst, zählt niemand. Konto, Board und verschickte Songs bleiben außen vor, ebenso die Programme für Windows, Mac und Linux.",
+     "Du willst nicht mitgezählt werden? Dann schalte in deinem Browser „Global Privacy Control“ oder „Do Not Track“ ein, daran halten wir uns. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO, unser Interesse zu wissen, ob uns überhaupt jemand findet."
     ]
    },
    {
@@ -293,12 +296,28 @@
   "datenschutz": "Ich habe nichts gesehen.",
   "lizenzen": "Die Mütze gehört mir.",
   "fragen": "Frag ruhig. Ich weiß es sowieso.",
+  "lieder": "Nimm „Onnos Morgenflug“. Ganz unparteiisch.",
   "regeln": "Ich habe die Regeln nicht gemacht. Ich setze sie nur durch.",
   "kosten": "Tee geht immer.",
   "laden": "Ich passe überall rein."
  },
+ "lieder": {
+  "titel": "Klavierlieder für Anfänger und Fortgeschrittene: alle {zahl}",
+  "beschreibung": "{zahl} Lieder und Stücke zum Klavierlernen, von „Alle meine Entchen“ bis zur Mondscheinsonate. Mit Schwierigkeit, kostenlos im Browser zu spielen.",
+  "h1": "Onno kann sie alle. Sagt er.",
+  "vor": "{zahl} Lieder und Stücke sind dabei, alle kostenlos. Hinter jedem steht, wie schwer es ist. Im Klavier findest du sie unter „Songs“.",
+  "stufen": {"leicht": "leicht", "mittel": "mittel", "schwer": "schwer", "sehr schwer": "sehr schwer"},
+  "ueber": {
+   "Extra": "Extra für Onno geschrieben",
+   "Mittel": "Mittelschwer"
+  },
+  "unter": {
+   "Extra": "Die gibt es nur hier."
+  },
+  "bloecke": []
+ },
  "fragen": {
-  "titel": "Fragen und Antworten",
+  "titel": "Klavier lernen im Browser: Fragen und Antworten",
   "beschreibung": "Kostet Onnos Klavier etwas? Brauche ich ein Keyboard oder ein Konto? Läuft es auf Mac, Tablet und Handy? Kurze Antworten.",
   "h1": "Fragen. Auch die, die keiner laut stellt.",
   "fragen": [
@@ -413,7 +432,7 @@
   ]
  },
  "kosten": {
-  "titel": "Was Onno kostet",
+  "titel": "Kostenlos Klavier lernen, ohne Abo: Was Onno kostet",
   "beschreibung": "Dich nichts, uns ein bisschen. Hier steht, wofür, und wann die Apps in den App Store und zu Google Play kommen.",
   "h1": "Dich kostet er nichts.",
   "vor": "Und das bleibt so. Kein Abo, keine Werbung, keine Vollversion hinter der nächsten Ecke. Wir nennen das Anti-Subscription-Slop. Und wir haben noch viele coole Ideen für euch, die wir mit genug Spenden umsetzen. Auch die kosten dann nichts.",
@@ -554,8 +573,8 @@
   ]
  },
  "laden": {
-  "titel": "Herunterladen",
-  "beschreibung": "Onnos Klavier für Windows, Mac und Linux. Kostenlos, ohne Konto, läuft auch ohne Internet.",
+  "titel": "Klavier-Lernprogramm für Windows, Mac und Linux",
+  "beschreibung": "Onnos Klavier zum Herunterladen: Klavier lernen am eigenen Keyboard, kostenlos, ohne Konto und auch ohne Internet.",
   "h1": "Onno zum Mitnehmen.",
   "vor": "Im Browser läuft alles auch so. Wer ihn lieber auf dem Rechner hat, nimmt eine von diesen Fassungen. Sie sind kostenlos, brauchen kein Konto und laufen auch ohne Internet.",
   "bloecke": [

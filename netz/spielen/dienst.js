@@ -5,7 +5,7 @@
 //          und gilt erst, wenn alles da ist und stimmt. Alt und neu mischen sich so nie, auch nicht im Zug. onno.js („neueste“) schaltet um, bevor das Programm losgeht
 //   LAGER  Klänge, Schriften und Bilder. Sie ändern sich fast nie und kommen, sobald sie da sind, von hier
 const LISTE = null, KERN = 'onno-kern', LAGER = 'onno-1', WOCHE = 7 * 864e5, FEST = /^\/(klang\/daten|spielen\/fern|schrift|bild)\//;
-const nie = u => u.origin !== self.location.origin || /^\/(api|song|board|konto$|konto\/(zurueck|programm)$)/.test(u.pathname);
+const nie = u => u.origin !== self.location.origin || /^\/(api|_vercel|song|board|konto$|konto\/(zurueck|programm)$)/.test(u.pathname);
 const alt = r => { const d = Date.parse(r.headers.get('date') || ''); return !d || Date.now() - d > WOCHE; };
 async function lege(lager, frage, antwort) { try { if (antwort.ok && antwort.status === 200 && antwort.type === 'basic') await lager.put(frage, antwort); } catch { /* voll: dann eben nicht */ } }
 // Adresse ohne Fragezeichen: ?sprache=de ist dieselbe Seite

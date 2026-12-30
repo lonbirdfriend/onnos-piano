@@ -12,4 +12,4 @@ anbieter=Leon Janssen
 anschrift=Rheinstraße 123, 65185 Wiesbaden, Deutschland
 anschrift_en=Rheinstraße 123, 65185 Wiesbaden, Germany
 webseite=https://www.onnos-piano.com
-quellen=
+quellen=https://github.com/lonbirdfriend/onnos-piano/releases/tag/quellen-1

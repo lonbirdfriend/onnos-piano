@@ -33,9 +33,27 @@ def baue(vorlage, name, umgebung):
     try: exec(compile('\n'.join(zeilen), name, 'exec'), u); aus = []; u['_f'](aus.append)
     except Exception as e: raise SystemExit('%s: %s: %s' % (name, type(e).__name__, e))
     return re.sub(r'\n\s*\n+', '\n', ''.join(aus)).strip() + '\n'
-SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html', 'kosten.html': 'costs.html', 'laden.html': 'download.html'}
+SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html', 'kosten.html': 'costs.html', 'laden.html': 'download.html', 'lieder.html': 'songs.html'}
 QUELLEN = {'start': ('klang', 'start'), 'buehne': ('vogel', 'zeichner', 'planet', 'buehne')}  # werden in dieser Reihenfolge zu skript/start.js und skript/buehne.js
 PFAD = {'start': "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');\n", 'buehne': "self.ONNO=self.ONNO||{};ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"}
+LIEDER = ('8', '1', '6', '2', '9', '12', '10', '11', '3', '4', '5', '7')  # Reihenfolge der Ordner in inhalt/lieder auf der Seite, leicht nach schwer
+def liederliste(s, stufen):
+    """Alle Lieder des Programms, nach Ordnern: Titel und Schwierigkeit in der Sprache der Seite"""
+    d = os.path.join(HIER, '..', 'inhalt'); wort = {}
+    def zeilen(*p):
+        with open(os.path.join(d, 'daten', *p), encoding='utf8') as f: return f.read().split('\n')
+    if s == 'en':
+        for z in zeilen('en', 'worte', 'lieder.txt'):
+            if '\t' in z and z[0] != '#': a, b = z.split('\t')[:2]; wort[a] = b
+    def sag(x):
+        if s == 'en' and x not in wort: raise SystemExit('en/worte/lieder.txt: „%s“ fehlt' % x)
+        return wort.get(x, x)
+    stufe = {z.split('|')[0]: z.split('|')[2] for z in zeilen('lieder.txt') if z.count('|') == 2}; aus = []; ordner = {o.split(' ', 1)[0]: o for o in os.listdir(os.path.join(d, 'lieder'))}
+    if set(ordner) != set(LIEDER): raise SystemExit('bauen.py: LIEDER passt nicht zu den Ordnern in inhalt/lieder')
+    for k in LIEDER:
+        l = [(sag(re.sub(r'^\d\d ', '', f[:-4])).replace(' - ', ': ', 1), stufen[stufe[f]]) for f in sorted(os.listdir(os.path.join(d, 'lieder', ordner[k]))) if f.endswith('.mid')]
+        aus.append((ordner[k].split(' ', 1)[1], sag(ordner[k].split(' ', 1)[1]), l if k == '8' else sorted(l, key=lambda x: x[0].lower())))
+    return aus
 def main():
     a = argparse.ArgumentParser(); a.add_argument('--ziel', default=HIER); a.add_argument('--probe', help='werte.json mit dieser JSON-Datei ergänzen'); a.add_argument('--ohne', default='', help='repo oder laden: dieser Verweis führt noch ins Leere und bleibt weg'); arg = a.parse_args(); ziel = os.path.abspath(arg.ziel)
     w = daten('werte.json')
@@ -58,8 +76,8 @@ def main():
     skript = {n: PFAD[n] + '\n'.join('\n'.join(z for z in lies('quelle', q + '.js').split('\n') if z.strip() and not z.strip().startswith('//')) for q in l) + '\n' for n, l in QUELLEN.items()}
     for n in skript: schreibe('skript/%s.js' % n, skript[n])
     welt = lies('quelle', 'welt.js').split('\n', 1)[1]; schreibe('skript/welt.js', welt)
-    kasse = lies('quelle', 'kasse.js').split('\n', 1)[1]; schreibe('skript/kasse.js', kasse)
-    marke = {'skript/kasse.js': hashlib.md5(kasse.encode('utf8')).hexdigest()[:8], 'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript['start'].encode('utf8')).hexdigest()[:8], 'skript/buehne.js': hashlib.md5(skript['buehne'].encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
+    kasse = lies('quelle', 'kasse.js').split('\n', 1)[1]; schreibe('skript/kasse.js', kasse); zaehl = lies('quelle', 'zaehlung.js'); schreibe('skript/zaehlung.js', zaehl)
+    marke = {'skript/zaehlung.js': hashlib.md5(zaehl.encode('utf8')).hexdigest()[:8], 'skript/kasse.js': hashlib.md5(kasse.encode('utf8')).hexdigest()[:8], 'skript/welt.js': hashlib.md5(welt.encode('utf8')).hexdigest()[:8], 'skript/start.js': hashlib.md5(skript['start'].encode('utf8')).hexdigest()[:8], 'skript/buehne.js': hashlib.md5(skript['buehne'].encode('utf8')).hexdigest()[:8], 'stil/seite.css': hashlib.md5(lies('stil', 'seite.css').encode('utf8')).hexdigest()[:8]}
     texte = {s: daten('texte', s + '.json') for s in ('de', 'en')}; nur = {s: daten('texte', 'seiten-%s.json' % s) for s in ('de', 'en')}
     adresse = {'de': {k: k for k in SEITEN}, 'en': {k: 'en/' + v for k, v in SEITEN.items()}}
     def umgebung(s, seite):
@@ -80,7 +98,7 @@ def main():
             q = '%sbild/planet-%d' % (wurzel, nr); return '<picture class="rueckfall"><source media="(max-aspect-ratio: 9/10)" srcset="%s-hoch.webp"><img src="%s-quer.webp" alt="%s" width="1600" height="1000" loading="lazy"></picture>' % (q, q, html.escape(alt, quote=True))
         spielen = wurzel + (w['spielen_en'] if en else w['spielen']); bild = dom + 'bild/teilen-%s.jpg' % s
         def ld(x): return json.dumps(x, ensure_ascii=False).replace('</', '<\\/')
-        haupt = {'@type': ['WebApplication', 'SoftwareApplication'], '@id': dom + '#programm', 'name': t.marke, 'description': fuell(t.beschreibung), 'url': dom + adresse[s][''], 'image': bild, 'screenshot': dom + 'bild/kino-lied-%s.webp' % s, 'applicationCategory': 'EducationalApplication', 'applicationSubCategory': 'Music', 'operatingSystem': 'Web, Windows', 'browserRequirements': 'JavaScript, WebAssembly', 'softwareVersion': w['fassung'], 'inLanguage': ['de', 'en'], 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}}
+        haupt = {'@type': ['WebApplication', 'SoftwareApplication'], '@id': dom + '#programm', 'name': t.marke, 'description': fuell(t.beschreibung), 'url': dom + adresse[s][''], 'image': bild, 'screenshot': dom + 'bild/kino-lied-%s.webp' % s, 'applicationCategory': 'EducationalApplication', 'applicationSubCategory': 'Music', 'operatingSystem': ', '.join(['Web'] + [y for x, y in (('laden', 'Windows'), ('mac', 'macOS'), ('linux', 'Linux')) if w[x]]), 'browserRequirements': 'JavaScript, WebAssembly', 'softwareVersion': w['fassung'], 'inLanguage': ['de', 'en'], 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}}
         if laden: haupt['downloadUrl'] = laden
         if w['repo']: haupt['sameAs'] = [w['repo']]
         schema = ld({'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', '@id': dom + '#seite', 'name': t.marke, 'url': dom, 'inLanguage': ['de', 'en']}, haupt]})
@@ -92,6 +110,7 @@ def main():
         for k in SEITEN:
             if not k: continue
             n = k[:-5]; b = dict(nur[s][n]); u = umgebung(s, k); u['blattname'] = n
+            if n == 'lieder': u['lieder'] = liederliste(s, b['stufen']); zahl = str(sum(len(x[2]) for x in u['lieder'])); b = {x: y.replace('{zahl}', zahl) if isinstance(y, str) else y for x, y in b.items()}
             if b.pop('entwurf', False):  # Rechtstexte bleiben als Entwurf markiert, solange darin noch eine Lücke ist
                 u['b'] = pack(b)
                 if '<mark>[' in baue(blatt, 'blatt.html', u): b['entwurf'] = True; entwuerfe.add(k)
@@ -118,7 +137,7 @@ def main():
     # ---- Suchmaschinen ----
     schreibe('robots.txt', 'User-agent: *\nDisallow: /w/\n\nSitemap: %ssitemap.xml\n' % dom)
     orte = [(adresse['de'][x], adresse['en'][x]) for x in SEITEN if x not in entwuerfe]
-    schreibe('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join('<url><loc>%s</loc><xhtml:link rel="alternate" hreflang="de" href="%s"/><xhtml:link rel="alternate" hreflang="en" href="%s"/><xhtml:link rel="alternate" hreflang="x-default" href="%s"/></url>\n' % (dom + h, dom + d, dom + e, dom + e) for d, e in orte for h in (d, e)) + '</urlset>\n')
+    schreibe('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join('<url><loc>%s</loc><xhtml:link rel="alternate" hreflang="de" href="%s"/><xhtml:link rel="alternate" hreflang="en" href="%s"/><xhtml:link rel="alternate" hreflang="x-default" href="%s"/></url>\n' % (dom + h, dom + d, dom + e, dom + e) for d, e in orte for h in (d, e)) + '<url><loc>%s</loc></url>\n' % (dom + w['spielen'].split('?')[0]) + '</urlset>\n')
     # Schlüssel für IndexNow: nicht geheim, er liegt absichtlich öffentlich. Einmal erzeugt, bleibt er
     alt = [f for f in os.listdir(HIER) if re.match(r'^[0-9a-f]{32}\.txt$', f)]; s_ = alt[0][:-4] if alt else secrets.token_hex(16); schreibe(s_ + '.txt', s_)
     luecken = [x for x in ('repo', 'hoster', 'konto_anbieter', 'aufsicht', 'kaffee_adresse') if not w[x]] + ['impressum.' + x for x in ('name', 'strasse', 'ort', 'email') if not w['impressum'][x]] + (['domain'] if 'example.org' in w['domain'] else []) + ([] if laden else ['download_adresse (oder repo, bis dahin fehlt der Windows-Knopf)'])

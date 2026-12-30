@@ -1,8 +1,8 @@
 {% if w.kaffee_adresse %}<p class="kaffee"><a href="{{w.kaffee_adresse}}" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z" fill="currentColor"/><path d="M17 10.500h1.500a2.700 2.700 0 0 1 0 5.400H16.500M8 3.500c-1.200 1.200 1.200 2 0 3.300M12.500 3.500c-1.200 1.200 1.200 2 0 3.300" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>{{t.abflug.kaffee}}</a></p>{% end %}
 <nav aria-label="{{t.fuss.wo}}"><ul>
 {% if w.konto_anbieter %}<li><a href="{{wurzel}}board?sprache={{s}}">{{t.fuss.board}}</a></li><li><a href="{{wurzel}}konto?sprache={{s}}#melden">{{t.fuss.melden}}</a></li><li><a href="{{adr('regeln.html')}}">{{t.fuss.regeln}}</a></li>{% end %}
-{% for k in ('laden', 'kosten', 'fragen', 'keyboard', 'impressum', 'datenschutz', 'lizenzen') %}<li><a href="{{adr(k + '.html')}}">{{t.fuss[k]}}</a></li>{% end %}
+{% for k in ('laden', 'lieder', 'fragen', 'keyboard', 'kosten', 'impressum', 'datenschutz', 'lizenzen') %}<li><a href="{{adr(k + '.html')}}">{{t.fuss[k]}}</a></li>{% end %}
 {% if w.repo %}<li><a href="{{w.repo}}" rel="noopener">{{t.abflug.repo}}</a></li>{% end %}
 </ul></nav>
 <p class="klein">{{t.fuss.satz}}</p>
-{% if w.zaehlung %}<img src="/api/z" alt="" width="1" height="1" referrerpolicy="same-origin" style="position:absolute" aria-hidden="true">{% end %}
+{% if w.zaehlung %}<script src="{{wurzel}}skript/zaehlung.js?{{marke['skript/zaehlung.js']}}" defer></script>{% end %}

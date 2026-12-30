@@ -12,6 +12,8 @@
 {% if b.get('vor') %}<p class="lead">{{b.vor}}</p>{% end %}
 {% if b.get('kasse') and w.kaffee_adresse %}{% nimm kasse.html %}{% end %}
 {% if b.get('buchsen') %}{% nimm buchsen.html %}{% end %}
+{% if blattname == 'lieder' %}{% for x in lieder %}<section><h2>{{b.ueber.get(x[0], x[1])}}</h2>{% if b.unter.get(x[0]) %}<p>{{b.unter[x[0]]}}</p>{% end %}<ul class="lieder">{% for z in x[2] %}<li>{{z[0]}} <small>{{z[1]}}</small></li>{% end %}</ul></section>
+{% end %}{% end %}
 {% if b.get('fragen') %}<div class="fragen">{% for x in b.fragen %}<details><summary>{{x.f}}</summary><p>{!satz(x.a)!}</p></details>{% end %}</div>{% end %}
 {% for x in b.bloecke %}{% if (not x.get('wenn') or hat(x.wenn)) and not (x.get('ohne') and hat(x.ohne)) %}
 <section{% if x.get('id') %} id="{{x.id}}"{% end %}>{% if x.get('h') %}<h2>{{x.h}}</h2>{% end %}

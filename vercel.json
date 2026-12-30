@@ -11,12 +11,12 @@
   "outputDirectory": "fertig",
   "redirects": [
     {
-      "source": "/:seite(impressum|datenschutz|regeln|fragen|lizenzen|keyboard|kosten|laden)",
+      "source": "/:seite(impressum|datenschutz|regeln|fragen|lizenzen|keyboard|kosten|laden|lieder)",
       "destination": "/:seite.html",
       "permanent": false
     },
     {
-      "source": "/en/:seite(legal|privacy|rules|questions|licences|keyboard|costs|download)",
+      "source": "/en/:seite(legal|privacy|rules|questions|licences|keyboard|costs|download|songs)",
       "destination": "/en/:seite.html",
       "permanent": false
     },

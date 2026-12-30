@@ -109,6 +109,7 @@ def pruefe(nach, seite):
     if not seite.startswith('https://') or seite.endswith('/'): schlecht.append('werte.json: seite muss mit https:// anfangen und ohne / enden')
     for n in ('spielen/index.html', 'spielen/onno.js', 'spielen/huelle.js', 'spielen/_framework/dotnet.js', 'konto/konto.js', 'klang/motor.js', 'huelle.json', 'schrift/outfit-regular.woff2', 'bild/onno-steht.svg'):
         if not os.path.exists(os.path.join(nach, *n.split('/'))): schlecht.append(n + ' fehlt')
+    if re.search(r'zaehlung|canonical|_vercel', lies(os.path.join(nach, 'spielen', 'index.html'))): schlecht.append('spielen/index.html: Zählung oder Angaben für Suchmaschinen gehören nicht in die App')
     return schlecht, j
 
 def groesse(p): return sum(os.path.getsize(os.path.join(o, f)) for o, _, l in os.walk(p) for f in l) / 1e6
@@ -121,7 +122,7 @@ def main():
         shutil.copytree(os.path.join(von, o), os.path.join(nach, o), ignore=lambda d, l, o=o, nur=nur: [f for f in l if os.path.isfile(os.path.join(d, f)) and (nur and not f.endswith(nur) or o == 'spielen' and f in ('konto-seite.html', 'hoeren.js', 'kontoseite.js', 'kontoseite.css', 'dienst.js', 'spielen.webmanifest'))])
     os.makedirs(os.path.join(nach, 'bild'))
     for f in ('onno-steht.svg', 'favicon.svg'): shutil.copyfile(os.path.join(von, 'bild', f), os.path.join(nach, 'bild', f))
-    f = os.path.join(nach, 'spielen', 'index.html'); t = lies(f); t = re.sub(r'<link rel="icon".*?rel="manifest"[^>]*>', '<link rel="icon" href="../bild/favicon.svg" type="image/svg+xml">', t); t = re.sub(r'<meta name="(description|mobile-web-app-capable|apple-mobile-web-app-[a-z-]+)"[^>]*>\n?', '', t); io.open(f, 'w', encoding='utf-8', newline='\n').write(t)
+    f = os.path.join(nach, 'spielen', 'index.html'); t = lies(f); t = re.sub(r'<title>[^<]*', '<title>Onnos Klavier', t); t = re.sub(r'<!-- netz -->.*?<!-- /netz -->\n?', '', t, flags=re.S); t = re.sub(r'<link rel="icon".*?rel="manifest"[^>]*>', '<link rel="icon" href="../bild/favicon.svg" type="image/svg+xml">', t); t = re.sub(r'<meta name="(description|mobile-web-app-capable|apple-mobile-web-app-[a-z-]+)"[^>]*>\n?', '', t); io.open(f, 'w', encoding='utf-8', newline='\n').write(t)
     f = os.path.join(nach, 'spielen', 'saetze.js'); t = re.sub(r'windows: "[^"\n]*"', "windows: ''", lies(f)); io.open(f, 'w', encoding='utf-8', newline='\n').write(t)
     f = os.path.join(nach, 'spielen', 'inhalt.gz'); l = inhalt(pack_aus(open(f, 'rb').read())); open(f, 'wb').write(pack_ein(l))
     rechtstexte(nach, s); io.open(os.path.join(nach, 'huelle.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(dict({k: w[k] for k in ('kennung', 'name', 'name_en', 'fassung', 'nummer', 'seite', 'schema')}, kontakt=s['impressum']['email']), ensure_ascii=False, indent=1) + '\n')

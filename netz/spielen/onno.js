@@ -7,7 +7,7 @@ import { Abgleich } from './abgleich.js';
 import { satz } from './saetze.js';
 const $ = id => document.getElementById(id), frage = new URLSearchParams(location.search), U = new TextDecoder(), cv = $('c');
 const gemerkteSprache = () => { try { return localStorage.getItem('onno-sprache'); } catch { return null; } }, wunsch = frage.get('sprache') || gemerkteSprache() || navigator.language || 'de', sprache = /^de\b/i.test(wunsch) ? 'de' : 'en', t = satz(sprache, !!huelle);
-document.documentElement.lang = sprache; document.title = t.name; $('satz').textContent = t.laden; $('zu').setAttribute('aria-label', t.zu); if (frage.get('sprache')) try { localStorage.setItem('onno-sprache', sprache); } catch { }
+document.documentElement.lang = sprache; document.title = huelle ? t.name : t.titel; $('satz').textContent = t.laden; $('zu').setAttribute('aria-label', t.zu); if (frage.get('sprache')) try { localStorage.setItem('onno-sprache', sprache); } catch { }
 
 // ---------- Ladebild ----------
 const tasten = document.querySelectorAll('.tasten i'), anteile = { inhalt: [0, 6], programm: [0, 9], schluss: [0, 1] }; let weg = 0;

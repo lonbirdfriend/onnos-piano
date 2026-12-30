@@ -50,6 +50,11 @@ def main():
     if 'laden' in ohne: laden = ''
     tu('Startseite', py, os.path.join(W, 'webseite', 'bauen.py'), '--ziel', Z, '--ohne', ','.join(ohne))
     S = os.path.join(Z, 'spielen'); leg(os.path.join(N, 'spielen'), S); leg(os.path.join(N, 'seite'), S, ('.js',)); leg(os.path.join(N, 'konto'), os.path.join(Z, 'konto'), ('.js', '.css')); leg(os.path.join(N, 'klang'), os.path.join(Z, 'klang'), ('.js',))
+    # Für Suchmaschinen und die Zählung, nur auf der Webseite: app/bau.py nimmt alles zwischen den beiden Marken wieder heraus
+    f = os.path.join(S, 'index.html'); t = open(f, encoding='utf-8').read(); m = '<link rel="icon"'; dom = w['domain'].rstrip('/')
+    if t.count('\n' + m) != 1: raise SystemExit('spielen/index.html: Stelle für den Kopf fehlt')
+    netz = '<!-- netz --><link rel="canonical" href="%s/spielen/"><meta property="og:type" content="website"><meta property="og:title" content="Onnos Klavier"><meta property="og:url" content="%s/spielen/"><meta property="og:image" content="%s/bild/teilen-de.jpg"><meta name="twitter:card" content="summary_large_image">%s<!-- /netz -->\n' % (dom, dom, dom, '<script src="../skript/zaehlung.js" defer></script>' if w['zaehlung'] else '')
+    open(f, 'w', encoding='utf-8', newline='\n').write(t.replace(m, netz + m, 1))
     # Die Adresse des Windows-Programms steht nur in webseite/werte.json
     f = os.path.join(S, 'saetze.js'); t = open(f, encoding='utf-8').read()
     if t.count("fassung: '1.0'") != 2: raise SystemExit('saetze.js: fassung fehlt')

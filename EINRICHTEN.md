@@ -18,7 +18,7 @@ Geht der geheime Schlüssel verloren, nehmen installierte Programme keine neuen 
 1. `webseite/werte.json` ausfüllen: Domain, Adresse des Projekts, Impressum, Angaben für den Datenschutz. Solange etwas Nötiges fehlt, sagt `python webseite/bauen.py` was.
 2. Bei Vercel „Add New Project“, dieses Projekt wählen, nichts umstellen, „Deploy“. Den Rest regelt `vercel.json`. Jeder Push auf `main` stellt danach von selbst neu bereit.
 3. Anmeldung, Board und „Problem melden“ sind wahlweise. Schritt für Schritt steht es in [netz/konto/EINRICHTEN.md](netz/konto/EINRICHTEN.md). Ohne das läuft alles andere genauso.
-4. Zählung wahlweise: In `webseite/werte.json` bei `zaehlung` GoatCounter eintragen und bei Vercel `ZAEHLER_ADRESSE` und `ZAEHLER_SCHLUESSEL` von GoatCounter eintragen.
+4. Zählung wahlweise: Bei Vercel im Projekt unter „Analytics“ einschalten, danach neu bereitstellen. Wer nicht zählen will, leert `zaehlung` in `webseite/werte.json`, dann fehlen Skript und Absatz im Datenschutz. Konto, Board, verschickte Songs und die Apps werden nie gezählt, dafür sorgt `webseite/quelle/zaehlung.js`.
 
 Örtlich bauen: `python netz/bau.py` legt die ganze Seite nach `fertig/`. Mit `--ohne-programm` ohne das Klavier selbst, das braucht dann kein .NET.
 
