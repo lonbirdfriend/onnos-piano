@@ -165,11 +165,7 @@ Hier oben wechselst du die Seite. Klick auf Songs, da liegen die Lieder.	Up here
 Such dir später eins aus. Das Lied wartet, bis du die richtige Taste triffst. Noch nie gespielt? Klick auf Lernen.	Pick one later. The song waits until you find the right key. Never played before? Click Learn.
 Hier geht es bei null los, jeden Tag ein Häppchen. Und wer lieber selbst Musik baut, klickt auf Studio.	This one starts from scratch, a small bite a day. And if you’d rather build music yourself, click Studio.
 Hier baust du aus Bausteinen ganze Songs. Zum Schluss zu mir: Die Flamme führt in meine Teestube.	Here you build whole songs out of blocks. Finally, me: the little flame leads to my Tea Room.
-Moin im Studio! Hier baust du eigene Songs. Zeig ich dir das kurz? Dauert keine drei Minuten.	Welcome to the Studio! Here you build your own songs. Shall I show you? Three minutes, if that.
-Ja, zeig mal	Yes, please
-Nicht mehr fragen	Don’t ask again
 Alles klar	Right you are
-Alles klar, ich frag nicht mehr. Wenn du mich doch brauchst: Hier oben ist das Fragezeichen.	Quite all right, I shan’t ask again. Should you need me after all: the question mark is up here.
 Onno zeigt dir, wie alles geht	Onno shows you how it all works
 Was soll ich dir zeigen?	What shall I show you?
 Du klickst selbst, Onno sagt wo. Aufhören geht jederzeit.	You do the clicking, Onno says where. Stop whenever you like.
@@ -413,3 +409,4 @@ Nur die schwarzen	Black Keys Only
 Post für Onno	Post for Onno
 Alte Schule	Old School
 Watt in den Ohren	Mud in the Ears
+Ja, zeig mal	Yes, please

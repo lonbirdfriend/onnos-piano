@@ -133,12 +133,12 @@ partial class Studio : IDisposable {
     public void Stumm(int nr, bool ja) { lock (schloss) { Spuren[nr].Stumm = ja; if (ja) { var l = new HashSet<int>(kanal.Where(x => x.Key.StartsWith(nr + "|")).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } } Version++; Geaendert = true; }
 
     // ---------- Rückgängig: Der ganze Song als Text, dazu die Datei, zu der er gehört ----------
-    class Gemerkt { public string Text; public SongDatei Datei; } public SongDatei Datei;
+    class Gemerkt { public string Text; public SongDatei Datei; public bool Geraten; } public SongDatei Datei;
     readonly List<Gemerkt> zurueck = new List<Gemerkt>(), vor = new List<Gemerkt>(); public Func<string, Instrument> Such; public bool KannZurueck { get { return zurueck.Count > 0; } } public bool KannVor { get { return vor.Count > 0; } }
-    public void Merke() { DazuEinbauen(); var t = Text(); if (zurueck.Count == 0 || zurueck[zurueck.Count - 1].Text != t) zurueck.Add(new Gemerkt { Text = t, Datei = Datei }); else zurueck[zurueck.Count - 1].Datei = Datei; if (zurueck.Count > 80) zurueck.RemoveAt(0); vor.Clear(); Geaendert = true; }
+    public void Merke() { DazuEinbauen(); var t = Text(); if (zurueck.Count == 0 || zurueck[zurueck.Count - 1].Text != t) zurueck.Add(new Gemerkt { Text = t, Datei = Datei, Geraten = ohneTeile }); else { zurueck[zurueck.Count - 1].Datei = Datei; zurueck[zurueck.Count - 1].Geraten = ohneTeile; } if (zurueck.Count > 80) zurueck.RemoveAt(0); vor.Clear(); Geaendert = true; }
     public void Vergiss() { zurueck.Clear(); vor.Clear(); }
     public bool Zurueck() { return Tausch(zurueck, vor); } public bool Vor() { return Tausch(vor, zurueck); }
-    bool Tausch(List<Gemerkt> von, List<Gemerkt> nach) { if (dazu != null) Halt(); var jetzt = Text(); while (von.Count > 0 && von[von.Count - 1].Text == jetzt) von.RemoveAt(von.Count - 1); if (von.Count == 0) return false; var t = von[von.Count - 1]; von.RemoveAt(von.Count - 1); nach.Add(new Gemerkt { Text = jetzt, Datei = Datei }); Lies(t.Text); Datei = SongDatei.Noch(t.Datei); Geaendert = true; return true; }
+    bool Tausch(List<Gemerkt> von, List<Gemerkt> nach) { if (dazu != null) Halt(); var jetzt = Text(); bool ger = ohneTeile; while (von.Count > 0 && von[von.Count - 1].Text == jetzt) von.RemoveAt(von.Count - 1); if (von.Count == 0) return false; var t = von[von.Count - 1]; von.RemoveAt(von.Count - 1); nach.Add(new Gemerkt { Text = jetzt, Datei = Datei, Geraten = ger }); Lies(t.Text, false, t.Geraten); Datei = SongDatei.Noch(t.Datei); Geaendert = true; return true; }
 
     // ---------- Abspielen ----------
     double startZeit;
@@ -223,7 +223,7 @@ partial class Studio : IDisposable {
     public List<Muster> EigeneLies(string text) { var mu = new List<Muster>(); var z = text.Split('\n').Select(x => x.TrimEnd('\r').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierBausteine") throw new FormatException(); foreach (var t in z.Skip(1)) MusterLies(t, mu); return mu; }
     // Erst alles lesen und prüfen, dann den Song ersetzen. fremd: Datei oder Song von woanders, dann gilt dieselbe Grenze wie auf dem Server. Eigenes darf mehr, sonst käme jemand nicht mehr an seinen Song
     public const int HoechstToene = 40000;
-    public void Lies(string text, bool fremd = false) {
+    public void Lies(string text, bool fremd = false, bool raten = false) {
         if (dazu != null) Halt();
         var sp = new List<StudioSpur>(); var mu = new List<Muster>(); var bl = new List<Baustein>(); TeileDaten td; double b; string name, her; var h = new int[MaxTakte]; int ta; try {
             var z = text.Split('\n').Select(x => x.TrimEnd('\r').TrimStart('\uFEFF').Split('|')).Where(x => x[0] != "").ToArray(); if (z.Length == 0 || z[0][0] != "KlavierStudio") throw new FormatException(); b = Z(z[0][2], 20, 400); name = z[0][3]; ta = TonartAus(z); SyntheLies(z); her = z.Where(x => x[0] == "herkunft" && x.Length == 2 && x[1].Length == 10 && x[1].All(c => c >= 'a' && c <= 'z' || c >= '0' && c <= '9')).Select(x => x[1]).FirstOrDefault() ?? "";
@@ -235,7 +235,7 @@ partial class Studio : IDisposable {
             // Ein paar Zeilen reichen für Milliarden Töne: viele Töne in einem winzigen Baustein, der sich über den ganzen Song wiederholt
             if (bl.Sum(x => Math.Ceiling(x.Lang / x.M.Lang) * x.M.Noten.Count * (x.Fein != null && x.Fein.Tempo > 1.5 ? 2 : 1)) > (fremd ? HoechstToene : 10 * HoechstToene)) throw new Exception(Spr.T("Er hat zu viele Töne.")); td = TeileAus(z, sp.Count);
         } catch (Exception e) { if (e is FormatException || e is IndexOutOfRangeException || e is ArgumentOutOfRangeException || e is OverflowException) throw new Exception(Spr.T("Die Datei ist beschädigt.")); throw; }
-        lock (schloss) { Stille(); Spuren.Clear(); Spuren.AddRange(sp); TeileNimm(td); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; Herkunft = her; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; } Neu();
+        lock (schloss) { Stille(); Spuren.Clear(); Spuren.AddRange(sp); TeileNimm(td); Bausteine.Clear(); Bausteine.AddRange(bl); Array.Copy(h, Harmonie, MaxTakte); tonart = ta; bpm = Math.Max(50, Math.Min(MaxBpm, b)); Name = name; Herkunft = her; if (BereichBis > MaxLang) BereichVon = BereichBis = -1; if (raten) Raten(); } Neu();
     }
     public void Leere() { Halt(); lock (schloss) { Bausteine.Clear(); Spuren.Clear(); for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); Name = Herkunft = ""; TeileNimm(null); tonart = 0; BereichVon = BereichBis = -1; Anfang = 0; } SetzeStimmung(0); Neu(); }
 
