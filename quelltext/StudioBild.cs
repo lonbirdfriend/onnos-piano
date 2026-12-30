@@ -82,7 +82,7 @@ partial class Zeitstrahl : FrameworkElement {
     double Raste(double b, double lang) { double r = (Keyboard.Modifiers & ModifierKeys.Control) != 0 ? .5 : lang >= 4 ? 4 : 1; return Math.Round(b / r) * r; }
     Baustein Bei(Point p) { if (p.X < Kopf) return null; int sp = SpurBei(p.Y); if (sp < 0) return null; double b = B(p.X); return s.Bausteine.FirstOrDefault(x => x.Spur == sp && b >= x.Start && b < x.Ende); }
     bool AmRand(Baustein b, double x) { double r = X(b.Ende); return r - x < Math.Min(Daumen.Mass(12, b == Gewaehlt ? 26 : 12), b.Lang * Schlag * (Daumen.Da && b == Gewaehlt ? .4 : .3)); }
-    protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(e.GetPosition(this), e.ClickCount); }
+    protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { e.Handled = true; Runter(Zeigerort.Von(e, this), e.ClickCount); }
     // Mit Punkten statt Ereignissen, damit der Selbsttest dieselben Wege geht
     public void Runter(Point p, int klicks) {
         if (RunterMehr(p, klicks)) return; ab = p; abB = B(p.X); double top = Lineal + Akkordzeile, unten = top + Spurhoehe;
@@ -93,7 +93,7 @@ partial class Zeitstrahl : FrameworkElement {
     public double LeisteOben { get { return Math.Min(ActualHeight - Unten + 4, Lineal + Akkordzeile + Spurhoehe + 5); } }
     void UebersichtBei(double x) { Ab = (x - Kopf) / (ActualWidth - Kopf) * Reicht - Breite / Schlag / 2; Halte(); }
     public void Waehle(Baustein b) { Auswahl.Clear(); Gewaehlt = b; if (b != null) SpurWahl = b.Spur; InvalidateVisual(); if (Waehlt != null) Waehlt(b); }
-    protected override void OnMouseMove(MouseEventArgs e) { if (!Program.Test) Rueber(e.GetPosition(this)); } // im Selbsttest stört sonst die echte Maus
+    protected override void OnMouseMove(MouseEventArgs e) { if (Zeigerort.Echt) Rueber(Zeigerort.Von(e, this)); } // im Selbsttest stört sonst die echte Maus
     public void Rueber(Point p) {
         Zeiger = p; if (RueberMehr(p)) return; if (zug == 0) { var b = Bei(p); int ku = p.X >= Kopf ? -1 : p.Y < Lineal + Akkordzeile ? -2 : SpurBei(p.Y), au = p.X >= Kopf && p.Y >= Lineal && p.Y < Lineal + Akkordzeile ? (int)Math.Floor(B(p.X) / 4) : -1; Cursor = b != null ? AmRand(b, p.X) ? Cursors.SizeWE : Cursors.SizeAll : ku != -1 || au >= 0 || p.Y < Lineal ? Cursors.Hand : Cursors.Arrow; if (b != unter || ku != kopfUnter || au != akkordUnter) { unter = b; kopfUnter = ku; akkordUnter = au; InvalidateVisual(); } return; }
         if (zug == 1 && (p - ab).Length > 4) { zug = 2; Vorher(); if (Waehlt != null) Waehlt(null); InvalidateVisual(); }
@@ -104,7 +104,7 @@ partial class Zeitstrahl : FrameworkElement {
     // Am Rand weiterrollen, solange der Baustein dort gehalten wird: je Bild ein Stück, nicht je Mausbewegung
     int rollen; Point zuletzt; double griffX; void Rand(Point p) { zuletzt = p; rollen = p.X > ActualWidth - 14 && p.X > ab.X + 4 ? 1 : p.X < Kopf + 8 && Ab > 0 ? -1 : 0; }
     public void Rolle(double sek) { if (rollen == 0) return; if (zug != 2 && zug != 3 && zug != 8 && geist == null) { rollen = 0; return; } double vor = Ab; Ab += rollen * Math.Min(.1, sek) * 300 / Schlag; Halte(); if (Ab == vor) return; if (geist != null) Schwebt(geist, zuletzt, griffX); else Rueber(zuletzt); }
-    protected override void OnMouseLeftButtonUp(MouseButtonEventArgs e) { Hoch(e.GetPosition(this)); }
+    protected override void OnMouseLeftButtonUp(MouseButtonEventArgs e) { Hoch(Zeigerort.Von(e, this)); }
     public void Hoch(Point p) {
         if (HochMehr(p)) return; int z = zug; zug = 0; var b = gezogen; gezogen = null; ReleaseMouseCapture(); bool da = s.Bausteine.Contains(b); if (z == 2) { double st = da ? s.Platz(zielSpur, zielStart, b.Lang, b) : -1; /* eine Aufnahme kann inzwischen fertig geworden sein und genau dort liegen */ if (st >= 0) { b.Spur = zielSpur; b.Start = st; } s.Neu(); Waehle(da ? b : null); Nachher(); } else if (z == 3) { if (da && b.Fein != null && b.Lang != langVorher) b.Fein = Fein.Neu(b.Fein, f => f.Effekte = Effekt.Gezogen(f.Effekte, langVorher, b.Lang)); s.Neu(); Waehle(da ? b : null); Nachher(); if ((p - ab).Length <= 4) Tippte(da ? b : null); } else if (z == 1) { InvalidateVisual(); Tippte(da ? b : null); }
         else if (z == 4 && Math.Abs(p.X - ab.X) <= 6) { if (s.BereichBis > s.BereichVon && (abB < s.BereichVon || abB >= s.BereichBis)) s.SetzeBereich(-1, -1); s.Springe(Math.Max(0, Math.Floor(abB))); Strich(); InvalidateVisual(); } else if (z == 4 || z == 6) Nachher(); else InvalidateVisual(); }
