@@ -10,7 +10,7 @@ using System.Windows.Media.Animation;
 
 namespace Klavier {
 partial class Fenster {
-    Border songLive, feldPlatz, feldMitte, feldInhalt, rahmenBlase; StackPanel feldReiter; Grid rahmenGrund, studioFeld; Button feldMehr, studioAnfang, roterKnopf, tempoKnopf, tastenKnopf, soBehalten, mitschreiben, neuerTeilKnopf, feldZurueck; TextBlock restText; TeileLeiste teileLeiste; LiveBild live; UIElement zoomKnoepfe;
+    Border behaltenPlatz /* für „Das behalten!“, erscheint erst nach dem Spielen */, songLive, feldPlatz, feldMitte, feldInhalt, rahmenBlase; StackPanel feldReiter; Grid rahmenGrund, studioFeld; Button feldMehr, studioAnfang, roterKnopf, tempoKnopf, tastenKnopf, soBehalten, mitschreiben, neuerTeilKnopf, feldZurueck; TextBlock restText; TeileLeiste teileLeiste; LiveBild live; UIElement zoomKnoepfe;
     string feldArt; int feldSpur = -1; bool? tastenWahl; bool tastenAuto, oktavAmRand; double klopfZuletzt = -9; readonly List<double> klopfer = new List<double>();
     bool LiveAn { get { return studio != null && studio.Live.An; } }
     static double Ziel { get { return Daumen.Hat ? 44 : 38; } } // Fingerziele nie unter 44
@@ -25,7 +25,7 @@ partial class Fenster {
         roterKnopf = k("ph-record-fill", "Aufnehmen, auf die gewählte Spur (F9)", RoterKnopf); roterKnopf.Foreground = F.Pinsel(cRot); roterKnopf.MouseRightButtonUp += (s, e) => { e.Handled = true; EinspielenZeigen(); };
         studioTempoText = Ui.Text("", 14); studioTempoText.VerticalAlignment = VerticalAlignment.Center; studioTempo = new Slider { Minimum = 60, Maximum = Studio.MaxBpm, Value = 104, Width = 190, VerticalAlignment = VerticalAlignment.Center }; studioTempo.ValueChanged += (s, e) => TempoGezogen(); studioTempo.PreviewMouseLeftButtonUp += (s, e) => tempoErst = true; studioTempo.LostMouseCapture += (s, e) => tempoErst = true;
         tempoKnopf = Ui.Knopf(Ui.Reihe(Ui.Zeichen("ph-metronome-fill", 16, F.Text2), Ui.Rand(studioTempoText, 7, 0, 0, 0)), TempoZeigen); tempoKnopf.ToolTip = Tipp("Schneller, langsamer oder den Takt klopfen"); tempoKnopf.Margin = new Thickness(8, 0, 0, 0);
-        var r = Ui.Reihe(songLive, studioSpiel, studioAnfang, studioKreis, soBehalten, mitschreiben, roterKnopf, tempoKnopf, PasstKnopf()); r.Visibility = Visibility.Collapsed; return r; }
+        var r = Ui.Reihe(songLive, studioSpiel, studioAnfang, studioKreis, soBehalten, mitschreiben, roterKnopf, tempoKnopf, PasstKnopf(), behaltenPlatz = new Border { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(8, 0, 0, 0) }); r.Visibility = Visibility.Collapsed; return r; }
     // Rechts in der Fußleiste: die Tasten herbeiholen
     UIElement TastenKnopf() { tastenKnopf = Ui.Knopf("ph-piano-keys-fill", null, () => { tastenWahl = tasten.Visibility != Visibility.Visible; StudioTasten(); FussPassen(); }); tastenKnopf.Margin = new Thickness(0, 0, 10, 0); tastenKnopf.Visibility = Visibility.Collapsed; return tastenKnopf; }
     // Größen und was gerade dasteht. Unter 1060 Breite nur Zeichen, der Hinweis sagt den Rest
