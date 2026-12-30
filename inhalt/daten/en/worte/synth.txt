@@ -35,4 +35,5 @@ Effekt	Effect
 # Teilen (SynthWerk.cs)
 Selbst gebaute Klänge, dafür spielt der ähnlichste Werksklang	Home-made sounds, the most similar built-in one plays instead
 Klangregler und Pumpen	Sound controls and pumping
+Regler, die sich im Song bewegen	Controls that move during the song
 Das kommt nicht mit: {0}	This stays behind: {0}

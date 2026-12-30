@@ -10,7 +10,7 @@ using System.Linq;
 namespace Klavier {
 partial class Ablauf {
     // Für eine Spur in Live. Was zuletzt an einen Kanal ging, wissen alle gemeinsam, denn ein Kanal gehört immer nur einem zur Zeit
-    public Ablauf(Ablauf q) { k = q.k; pegel = q.pegel; versatz = q.versatz; gesetzt = q.gesetzt; mitten = q.mitten; bunt = q.bunt; pegelEcho = q.pegelEcho; war = q.war; fremd = q.fremd; Bereit = q.Bereit; Schlag = q.Schlag; Rate = q.Rate; Dauer = q.Dauer; Tempo = q.Tempo; Um = q.Um; Fertig = true; Bis = 1e9; }
+    public Ablauf(Ablauf q) { k = q.k; pegel = q.pegel; versatz = q.versatz; gesetzt = q.gesetzt; mitten = q.mitten; bunt = q.bunt; pegelEcho = q.pegelEcho; war = q.war; gefahren = q.gefahren; fremd = q.fremd; Bereit = q.Bereit; Schlag = q.Schlag; Rate = q.Rate; Dauer = q.Dauer; Tempo = q.Tempo; Um = q.Um; Fertig = true; Bis = 1e9; }
     // Neue Töne mitten im Lauf: Ab hier ist noch nichts angeschlagen. Endete der letzte Schritt genau auf einem Ton, käme der sonst ein zweites Mal
     double schwelle = double.NaN; public double Schwelle { get { return !double.IsNaN(schwelle) ? schwelle : idx > 0 && idx <= F.Length && F[idx - 1].T > Pos - 1e-6 ? F[idx - 1].T + 1e-8 : Pos - 1e-6; } } int Ab(double g) { return Such(g + 1e-7); }
     public void Rueck(double um) { schwelle = Schwelle + um; Pos += um; } // Die Musik ist auf der Zeitleiste umgezogen, was klingt, klingt weiter. Danach kommt Neu
@@ -64,7 +64,7 @@ partial class Studio {
             if (frisch) { frisch = false; for (int i = 0; i < MaxSpuren; i++) { a[i].Fertig = true; Stimme(i, false); } AufBeginn(); Notiere(true); }
             while (d > 1e-12) { double rest = (takt + 1) * Takt - T; bool grenze = d >= rest - 1e-9; double x = grenze ? Math.Max(0, rest) : d; if (x > 1e-12) for (int i = 0; i < MaxSpuren; i++) if (!a[i].Fertig || a[i].Klingt) a[i].Vor(x); bool klick = s.aufnahme != null && !aufWartet && s.Metronom;
                 if (!grenze) { if (klick && Math.Floor(T + x) != Math.Floor(T)) s.Klick(false); T += x; break; } d -= x; T = ++takt * Takt; if (Grenze()) return Math.Max(0, d); if (klick && s.aufnahme != null) s.Klick(true); }
-            Spiegle(); return 0; }
+            Spiegle(); Horche(); return 0; }
         bool Grenze() {
             bool runde = takt % jetzt.Takte == 0, spalte = bald != null && bald.Neustart; if (s.aufnahme != null && !aufWartet && (T - aufAb >= s.aufnahme.Lang - 1e-6 || spalte)) AufEnde(); if (endet && runde) { InSong(ziel * Takt, false); return true; }
             if (bald != null) { if (spalte) { takt = 0; T = 0; } var alt = jetzt; jetzt = bald; bald = null; zaehler++; for (int i = 0; i < MaxSpuren; i++) Stimme(i, alt.P.W[i] == jetzt.P.W[i]); } else for (int i = 0; i < MaxSpuren; i++) Stimme(i, true);
@@ -99,7 +99,7 @@ partial class Studio {
         // „Neuer Teil daraus“: Was im alten spielte, spielt im neuen weiter
         public void Umziehen(SongTeil t, SongTeil n) { lock (s.schloss) foreach (var b in new[] { jetzt, bald }) if (b != null) { if (b.P.F == t) b.P.F = n; for (int i = 0; i < MaxSpuren; i++) if (b.P.W[i] == t) b.P.W[i] = n; } if (her == t) her = n; }
         public void SpurRueckt(int ab, int um) { lock (s.schloss) {
-            if (um < 0) { var x = a[ab]; for (int i = ab; i + 1 < MaxSpuren; i++) a[i] = a[i + 1]; a[MaxSpuren - 1] = x; } else { var x = a[MaxSpuren - 1]; for (int i = MaxSpuren - 1; i > ab; i--) a[i] = a[i - 1]; a[ab] = x; } foreach (var b in new[] { jetzt, bald }) if (b != null) { Rueck(b.P.W, ab, um); Rueck(b.K, ab, um); Rueck(b.Kan, ab, um); b.P.Zahl += um; } foreach (var z in schrift) { Rueck(z.Q, ab, um); Rueck(z.Laut, ab, um); }
+            if (um < 0) { var x = a[ab]; for (int i = ab; i + 1 < MaxSpuren; i++) a[i] = a[i + 1]; a[MaxSpuren - 1] = x; } else { var x = a[MaxSpuren - 1]; for (int i = MaxSpuren - 1; i > ab; i--) a[i] = a[i - 1]; a[ab] = x; } foreach (var b in new[] { jetzt, bald }) if (b != null) { Rueck(b.P.W, ab, um); Rueck(b.K, ab, um); Rueck(b.Kan, ab, um); b.P.Zahl += um; } foreach (var z in schrift) Rueck(z.Q, ab, um); MehrRueckt(ab, um);
             if (AufSpur >= ab) AufSpur += um; } }
         static void Rueck<X>(X[] l, int ab, int um) { if (um < 0) { for (int i = ab; i + 1 < l.Length; i++) l[i] = l[i + 1]; l[l.Length - 1] = default(X); } else { for (int i = l.Length - 1; i > ab; i--) l[i] = l[i - 1]; l[ab] = ab > 0 ? l[ab - 1] : default(X); } }
         SongTeil fuellTeil; int fuellSpur; public void Gefuellt(int spur, SongTeil t) { if (Laeuft) { fuellTeil = t; fuellSpur = spur; } }
@@ -147,7 +147,7 @@ partial class Studio {
 
         // ---------- Partitur von dem, was klingt ----------
         // Takt n der Mischung, gezählt ab dem Start des führenden Teils
-        Zeile Reihe(Bild b, int n, Func<int, Stoff> stoff) { var z = new Zeile { Akkord = b.H[n % b.Takte] }; for (int i = 0; i < MaxSpuren; i++) { var x = b.K[i]; if (x == null || x.Leer || Schweigt(a[i].Spuren, i)) continue; int r, o; Ort(x.Takte, b.Takte, n, out r, out o); z.Q[i] = new Quelle { S = stoff(i), Takt = o, Zieht = x.Zieht }; } return z; }
+        Zeile Reihe(Bild b, int n, Func<int, Stoff> stoff, bool auchStumm = false) { var z = new Zeile { Akkord = b.H[n % b.Takte] }; for (int i = 0; i < MaxSpuren; i++) { var x = b.K[i]; if (x == null || x.Leer || !auchStumm && Schweigt(a[i].Spuren, i)) continue; int r, o; Ort(x.Takte, b.Takte, n, out r, out o); z.Q[i] = new Quelle { S = stoff(i), Takt = o, Zieht = x.Zieht }; } return z; }
         // Die Mischung, wie sie gerade klingt, als neue Idee. null: ging nicht, siehe Studio.TeilGrund
         public SongTeil SoBehalten() {
             s.TeilGrund = null; Bild b; lock (s.schloss) b = jetzt; if (!an) return null; int lang = b.Takte; bool da = false; for (int i = 0; i < s.Spuren.Count; i++) { var x = b.K[i]; if (x == null || x.Leer || Schweigt(s.Spuren, i)) continue; da = true; if (x.Takte % b.Takte == 0) lang = Math.Max(lang, x.Takte); } if (!da) { s.Nein(Spr.T("Gerade klingt nichts, was man behalten könnte.")); return null; } if (!s.Passt(lang)) return null;
@@ -156,19 +156,20 @@ partial class Studio {
         // ---------- Mitschreiben: Zu jedem Takt steht da, wer was spielt. Daraus wird ein Song aus echten Bausteinen ----------
         class Naht { public int Takt, Lang, Farbe; public string Name; } bool schreibt; readonly List<Zeile> schrift = new List<Zeile>(); readonly List<Naht> naehte = new List<Naht>(); readonly Dictionary<string, Stoff> stoffe = new Dictionary<string, Stoff>();
         public bool Schreibt { get { return schreibt; } } public int Geschrieben { get { lock (s.schloss) return schrift.Count; } } public int RestTakte { get { return MaxTakte - Geschrieben; } } public bool Voll { get { return schreibt && RestTakte <= 0; } }
-        public void SchreibMit() { if (schreibt || !an) return; lock (s.schloss) { schrift.Clear(); naehte.Clear(); } stoffe.Clear(); schreibt = true; s.Neu(); } // ab dem nächsten ganzen Takt
+        public void SchreibMit() { if (schreibt || !an) return; lock (s.schloss) { schrift.Clear(); naehte.Clear(); MehrLeer(); fuss = s.pedal; } stoffe.Clear(); schreibt = true; s.Neu(); } // ab dem nächsten ganzen Takt
         void Notiere(bool spalte) {
             if (!schreibt || schrift.Count >= MaxTakte) return; bool alle = true; for (int i = 0; i < MaxSpuren; i++) if (jetzt.K[i] != null && !jetzt.K[i].Leer && jetzt.K[i].S == null) alle = false; if (!alle) return; // das Bild ist noch von vor dem Einschalten
             var l = naehte.Count == 0 ? null : naehte[naehte.Count - 1]; int stueck = Math.Max(jetzt.Takte, 16 / jetzt.Takte * jetzt.Takte); if (l == null || spalte || schrift.Count - l.Takt >= l.Lang) naehte.Add(new Naht { Takt = schrift.Count, Lang = stueck, Name = jetzt.P.F.Name, Farbe = jetzt.P.F.Farbe });
-            var z = Reihe(jetzt, takt, i => jetzt.K[i].S); z.Laut = new double[MaxSpuren]; var sp = a[0].Spuren; for (int i = 0; i < sp.Count && i < MaxSpuren; i++) z.Laut[i] = sp[i].Laut; schrift.Add(z); }
+            schriftAb = (schrift.Count - takt) * Takt; schrift.Add(Reihe(jetzt, takt, i => jetzt.K[i].S, true)); }
         // Der neue Song als Text für Studio.Lies, null = nichts zu hören gewesen. Der alte bleibt, wie er ist
         public string SchreibFertig() { return Abschrift(true); }
         // Dasselbe für zwischendurch: Es schreibt danach weiter
         public string SchreibBisher() { return Abschrift(false); }
         string Abschrift(bool ende) {
-            List<Zeile> z; List<Naht> n; lock (s.schloss) { z = schrift.ToList(); n = naehte.ToList(); if (z.Count > 1 && s.spielt && T - takt * Takt < 1 && z.Count < MaxTakte) z.RemoveAt(z.Count - 1); if (ende) { schreibt = false; schrift.Clear(); naehte.Clear(); } } if (ende) stoffe.Clear(); while (z.Count > 0 && z[z.Count - 1].Q.All(x => x.S == null)) z.RemoveAt(z.Count - 1); if (z.Count == 0) return null;
-            var q = new Studio(s) { Such = s.Such, Herkunft = s.Herkunft }; q.Bausteine.Clear(); q.Bausteine.AddRange(q.Setze(z)); for (int i = 0; i < MaxTakte; i++) q.Harmonie[i] = i < z.Count ? z[i].Akkord : i < 4 ? z[i % z.Count].Akkord : q.Harmonie[i - 4];
-            for (int i = 0; i < q.Spuren.Count; i++) { var x = q.Spuren[i]; x.Stumm = x.Solo = false; x.Laut = z.Max(y => y.Laut[i]); x.Kurve = KurveAus(q.KurveVon(z, i, 0)); }
+            List<Zeile> z; List<Naht> n; Mehr m; lock (s.schloss) { z = schrift.ToList(); n = naehte.ToList(); m = MehrJetzt(); if (z.Count > 1 && s.spielt && T - takt * Takt < 1 && z.Count < MaxTakte && !m.G.Any(g => g.T > (z.Count - 1) * Takt - .05)) z.RemoveAt(z.Count - 1); if (ende) { schreibt = false; schrift.Clear(); naehte.Clear(); MehrLeer(); } } if (ende) stoffe.Clear(); if (z.Count == 0) return null;
+            var q = new Studio(s) { Such = s.Such, Herkunft = s.Herkunft }; double alles = z.Count * Takt; q.Bausteine.Clear(); q.Bausteine.AddRange(q.Setze(z)); Ausschneiden(q, m.P);
+            for (int i = 0; i < q.Spuren.Count; i++) { var x = q.Spuren[i]; x.Stumm = x.Solo = false; x.Fahrt = null; x.Kurve = KurveAus(q.KurveVon(z, i, 0)); Stelle(x, m.S[i], q.Bausteine.Where(b => b.Spur == i).ToList(), alles, true); }
+            Tastenspuren(q, m.G, m.S, alles); if (q.Bausteine.Count == 0) return null; z = z.Take((int)(q.Ende / Takt)).ToList(); for (int i = 0; i < MaxTakte; i++) q.Harmonie[i] = i < z.Count ? z[i].Akkord : i < 4 ? z[i % z.Count].Akkord : q.Harmonie[i - 4];
             q.songteile.Clear(); q.weiter.Clear(); q.fest.Clear(); n = n.Where(x => x.Takt < z.Count).ToList(); for (int i = 0; i < n.Count; i++) q.songteile.Add(new SongTeil { Name = q.TeilNameFrei(n[i].Name), Farbe = n[i].Farbe, Eigen = (i + 1 < n.Count ? n[i + 1].Takt : z.Count) - n[i].Takt }); q.schlussNr = n.Count; q.teileEigen = true; q.SchrittRuhe = false; q.TeileRichten(); q.Name = s.Name == "" ? Spr.T("Live gespielt") : Spr.F("{0} (live)", s.Name); return q.Text(); }
 
         // ---------- Einspielen: eine Runde in die Kachel des führenden Teils. Die Musik läuft weiter ----------

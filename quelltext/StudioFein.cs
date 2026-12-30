@@ -61,12 +61,12 @@ class Teil { public double Von, Bis, BVon, BBis; /* der ganze Baustein, wenn ein
 partial class StudioSpur {
     public string Name; public double[][] Kurve; // Punkte: Schlag, Lautstärke 0 bis 1
     public StudioSpur Kopie() { return (StudioSpur)MemberwiseClone(); }
-    public double Wert(double p) { var l = Kurve; if (l == null || l.Length == 0) return 1; if (p <= l[0][0]) return l[0][1]; for (int i = 1; i < l.Length; i++) if (p < l[i][0]) { double t = (p - l[i - 1][0]) / Math.Max(1e-6, l[i][0] - l[i - 1][0]); return l[i - 1][1] + (l[i][1] - l[i - 1][1]) * t; } return l[l.Length - 1][1]; }
+    public double Wert(double p) { var l = Kurve; return l == null || l.Length == 0 ? 1 : Linie(l, p); }
 }
 
 partial class Ablauf {
     public Teil[] Teile = new Teil[0]; readonly Teil[] zuletzt = new Teil[Bis_]; readonly int[] pegel = Enumerable.Repeat(127, Bis_).ToArray(), versatz = new int[Bis_]; readonly Fein[] gesetzt = new Fein[Bis_]; readonly bool[] mitten = new bool[Bis_]; /* dieser Kanal steht noch so, wie der Klang eingesetzt hat, bis zum nächsten Ton */ const int Bis_ = Studio.Probekanal + 1; static readonly Fein niemand = new Fein();
-    public void Vergiss(int kanal) { gesetzt[kanal] = niemand; Unklar(kanal); }
+    public void Vergiss(int kanal) { gesetzt[kanal] = niemand; gefahren[kanal] = null; Unklar(kanal); }
     public void Frisch(int c) { pegel[c] = pegelEcho[c] = 127; bunt[c] = false; Unklar(c); foreach (int g in new[] { 9, 52 }) Beide(c, g, 0, 0); versatz[c] = 0; mitten[c] = false; k.Formen(c, 34, 0); foreach (int x in new[] { c, c + Studio.EchoAb }) { k.Regler(x, 11, 127); k.Formen(x, 0, 0); k.Formen(x, 4, 0); } }
     // Vor den Tönen dieses Schritts: Blenden, Verläufe und umgestellte Kanäle. Nur was sich ändert, geht an den Klangmotor
     // Einmal vorab laufen lassen: Sonst wird der Code erst beim ersten Ton übersetzt, und der kommt dann zu spät
@@ -76,9 +76,9 @@ partial class Ablauf {
     void Vorn(SEr n) { mitten[n.K] = n.Schnitt; k.Formen(n.K, 34, n.Schnitt ? 3200 : 0); Versetze(n.K, Grund(n)); }
     Teil[] kanaeleVon; int[] meine; void Folge(double p) {
         var l = Teile; if (l.Length == 0) return; Array.Clear(zuletzt, 0, Bis_); foreach (var t in l) { if (t.Von >= p - 1e-9) break; zuletzt[t.K] = t; }
-        if (l != kanaeleVon) { kanaeleVon = l; meine = l.Select(t => t.K).Distinct().ToArray(); } foreach (int c in meine) { var t = zuletzt[c]; if (t == null || Spuren == null || t.Spur >= Spuren.Count) continue; if (t.Geteilt && gesetzt[c] != t.Fein) { gesetzt[c] = t.Fein; Studio.Stelle(k, c, Spuren[t.Spur], t); Unklar(c); }
+        if (l != kanaeleVon) { kanaeleVon = l; meine = l.Select(t => t.K).Distinct().ToArray(); } foreach (int c in meine) { var t = zuletzt[c]; if (t == null || Spuren == null || t.Spur >= Spuren.Count) continue; var sp = Gefahren(c, Spuren[t.Spur], t, p); if (t.Geteilt && gesetzt[c] != t.Fein) { gesetzt[c] = t.Fein; Studio.Stelle(k, c, sp, t); Unklar(c); }
             if (t.Proben != versatz[c] && !mitten[c]) Versetze(c, t.Proben);
-            double x = Spuren[t.Spur].Wert(p); if (t.Fein != null) { if (t.Fein.Ein > .01) x *= Math.Max(0, Math.Min(1, (p - t.BVon) / t.Fein.Ein)); if (t.Fein.Aus > .01) x *= Math.Max(0, Math.Min(1, (t.BBis - p) / t.Fein.Aus)); } double trocken = 1; Effekte(c, Spuren[t.Spur], t, p, ref x, ref trocken); trocken *= Atme(Spuren[t.Spur], t.Fein, p); int v = Pegel(x * trocken), ve = Pegel(x); if (v != pegel[c]) { pegel[c] = v; k.Regler(c, 11, v); } if (ve != pegelEcho[c]) { pegelEcho[c] = ve; k.Regler(c + Studio.EchoAb, 11, ve); } } }
+            double x = sp.Wert(p); if (t.Fein != null) { if (t.Fein.Ein > .01) x *= Math.Max(0, Math.Min(1, (p - t.BVon) / t.Fein.Ein)); if (t.Fein.Aus > .01) x *= Math.Max(0, Math.Min(1, (t.BBis - p) / t.Fein.Aus)); } double trocken = 1; Effekte(c, sp, t, p, ref x, ref trocken); trocken *= Atme(sp, t.Fein, p); int v = Pegel(x * trocken), ve = Pegel(x); if (v != pegel[c]) { pegel[c] = v; k.Regler(c, 11, v); } if (ve != pegelEcho[c]) { pegelEcho[c] = ve; k.Regler(c + Studio.EchoAb, 11, ve); } } }
     static int Pegel(double x) { return (int)Math.Round(127 * Math.Sqrt(Math.Max(0, Math.Min(1, x)))); }
 }
 
@@ -138,14 +138,14 @@ partial class Studio {
     public bool SoloAn(int nr) { return Spuren[nr].Solo && Spuren.Where((s, i) => i != nr).All(s => !s.Solo); }
     public void NurDiese(int nr) { bool an = SoloAn(nr); for (int i = 0; i < Spuren.Count; i++) if (i != nr && Spuren[i].Solo) SetzeSolo(i, false); SetzeSolo(nr, !an); }
     // Ein Takt dazu oder weg: Alles dahinter rückt mit, auch Akkorde und Verläufe
-    public bool TaktDazu(int takt) { double t = takt * Takt; if (Math.Max(Ende, Gesamt * Takt) + Takt > MaxLang) return false; Schneide(t); TeilTakt(takt, 1); foreach (var b in Bausteine) if (b.Start >= t - 1e-6) b.Start += Takt; for (int i = MaxTakte - 1; i > takt; i--) Harmonie[i] = Harmonie[i - 1]; foreach (var s in Spuren) if (s.Kurve != null) s.Kurve = s.Kurve.Select(p => p[0] >= t && p[0] > 0 ? new[] { Math.Min(MaxLang, p[0] + Takt), p[1] } : p).ToArray(); Neu(); return true; }
-    public void TaktWeg(int takt) { double t = takt * Takt; Schneide(t); Schneide(t + Takt); TeilTakt(takt, -1); Bausteine.RemoveAll(b => b.Start >= t - 1e-6 && b.Start < t + Takt - 1e-6); foreach (var b in Bausteine) if (b.Start >= t + Takt - 1e-6) b.Start -= Takt; for (int i = takt; i < MaxTakte - 1; i++) Harmonie[i] = Harmonie[i + 1]; foreach (var s in Spuren) if (s.Kurve != null) s.Kurve = s.Kurve.Where(p => p[0] < t || p[0] >= t + Takt).Select(p => p[0] < t ? p : new[] { p[0] - Takt, p[1] }).ToArray(); Neu(); }
+    public bool TaktDazu(int takt) { double t = takt * Takt; if (Math.Max(Ende, Gesamt * Takt) + Takt > MaxLang) return false; Schneide(t); TeilTakt(takt, 1); foreach (var b in Bausteine) if (b.Start >= t - 1e-6) b.Start += Takt; for (int i = MaxTakte - 1; i > takt; i--) Harmonie[i] = Harmonie[i - 1]; foreach (var s in Spuren) if (s.Kurve != null) s.Kurve = s.Kurve.Select(p => p[0] >= t && p[0] > 0 ? new[] { Math.Min(MaxLang, p[0] + Takt), p[1] } : p).ToArray(); foreach (var s in Spuren) s.FahrtJe((was, k) => k.Select(p => p[0] >= t && p[0] > 0 ? new[] { Math.Min(MaxLang, p[0] + Takt), p[1] } : p).ToArray()); Neu(); return true; }
+    public void TaktWeg(int takt) { double t = takt * Takt; Schneide(t); Schneide(t + Takt); TeilTakt(takt, -1); Bausteine.RemoveAll(b => b.Start >= t - 1e-6 && b.Start < t + Takt - 1e-6); foreach (var b in Bausteine) if (b.Start >= t + Takt - 1e-6) b.Start -= Takt; for (int i = takt; i < MaxTakte - 1; i++) Harmonie[i] = Harmonie[i + 1]; foreach (var s in Spuren) if (s.Kurve != null) s.Kurve = s.Kurve.Where(p => p[0] < t || p[0] >= t + Takt).Select(p => p[0] < t ? p : new[] { p[0] - Takt, p[1] }).ToArray(); foreach (var s in Spuren) s.FahrtJe((was, k) => k.Where(p => p[0] < t || p[0] >= t + Takt).Select(p => p[0] < t ? p : new[] { p[0] - Takt, p[1] }).ToArray()); Neu(); }
 
     // ---------- Speichern: eigene Zeilen, nur wenn es etwas zu sagen gibt. Ältere Fassungen überlesen sie ----------
-    void SpurenText(StringBuilder r) { for (int i = 0; i < Spuren.Count; i++) { var s = Spuren[i]; if (!string.IsNullOrEmpty(s.Name)) r.AppendLine("spurname|" + i + "|" + Rein(s.Name)); if (s.Kurve != null && s.Kurve.Length > 0) r.AppendLine("kurve|" + i + "|" + string.Join("|", s.Kurve.Select(p => Z(p[0]) + ":" + Z(p[1])).ToArray())); } }
+    void SpurenText(StringBuilder r) { for (int i = 0; i < Spuren.Count; i++) { var s = Spuren[i]; if (!string.IsNullOrEmpty(s.Name)) r.AppendLine("spurname|" + i + "|" + Rein(s.Name)); if (s.Kurve != null && s.Kurve.Length > 0) r.AppendLine("kurve|" + i + "|" + string.Join("|", s.Kurve.Select(p => Z(p[0]) + ":" + Z(p[1])).ToArray())); } FahrtText(r); }
     static void FeinText(StringBuilder r, Baustein b) { if (b.Fein != null) r.AppendLine(b.Fein.Text(Wie)); }
     void FeinLies(string[] t, List<StudioSpur> sp, List<Baustein> bl) {
-        if (t[0] == "fein") { if (bl.Count == 0) throw new FormatException(); bl[bl.Count - 1].Fein = Fein.Lies(t, Finde); return; } if (t[0] == "regler") { sp[(int)Z(t[1], 0, sp.Count - 1)].ReglerLies(t); return; } if (t[0] != "kurve" && t[0] != "spurname") return; var s = sp[(int)Z(t[1], 0, sp.Count - 1)]; if (t[0] == "spurname") { s.Name = t[2] == "" ? null : t[2]; return; }
+        if (t[0] == "fein") { if (bl.Count == 0) throw new FormatException(); bl[bl.Count - 1].Fein = Fein.Lies(t, Finde); return; } if (t[0] == "regler") { sp[(int)Z(t[1], 0, sp.Count - 1)].ReglerLies(t); return; } if (t[0] == "fahrt") { FahrtLies(t, sp[(int)Z(t[1], 0, sp.Count - 1)]); return; } if (t[0] != "kurve" && t[0] != "spurname") return; var s = sp[(int)Z(t[1], 0, sp.Count - 1)]; if (t[0] == "spurname") { s.Name = t[2] == "" ? null : t[2]; return; }
         s.Kurve = t.Skip(2).Select(x => x.Split(':')).Select(x => new[] { Z(x[0], 0, MaxLang), Z(x[1], 0, 1) }).OrderBy(x => x[0]).Take(400).ToArray(); if (s.Kurve.Length == 0) s.Kurve = null; }
 }
 

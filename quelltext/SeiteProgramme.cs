@@ -53,6 +53,7 @@ partial class Fenster {
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
             { "aufnahme", () => ProbeAufnahme(ok, foto) }, { "welle", () => ProbeWelle(ok, foto) }, { "behalten", () => ProbeBehalten(ok, foto) }, { "moment", () => ProbeMoment(ok, foto) }, { "hand", () => ProbeHand(ok, foto) }, { "mitschrift", () => ProbeMitschrift(ok, foto) }, { "platz", () => ProbePlatz(ok, foto) }, // AufnahmeProbe.cs, WelleProbe.cs, BehaltenProbe.cs
             { "klangkasten", () => ProbeKlangkasten(ok, foto) }, // RegalProbe.cs
+            { "ersteschritte", () => ProbeErsteSchritte(ok, foto) }, // ErsteSchritteProbe.cs
             { "oeffnen", () => ProbeOeffnen(ok, foto) }, // OeffnenProbe.cs
             { "mikro", () => ProbeMikro(ok, foto) }, // LauscherProbe.cs
             { "synthalt", () => ProbeSynthAlt(ok) }, { "synth", () => ProbeSynth(ok) }, { "synthmass", () => ProbeSynthMass(ok) }, // SynthProbe.cs

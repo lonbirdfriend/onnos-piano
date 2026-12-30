@@ -19,7 +19,7 @@ partial class Fenster {
     static TextBlock Tipp(string t) { return Ui.Text(t, 13, F.Dunkel); }
 
     void StudioAn() {
-        if (studio != null) return; StudioPakete.Alle(instrumente); studio = new Studio(klang) { Such = StudioSuch, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))), Aufgenommen = (m, von) => Dispatcher.BeginInvoke(new Action(() => StudioAufgenommen(m, von))) }; klang.Mitschnitt += studio.Hoert; AufnahmeAn(); studio.Los();
+        if (studio != null) return; StudioPakete.Alle(instrumente); studio = new Studio(klang) { Such = StudioSuch, Fehler = t => Dispatcher.BeginInvoke(new Action(() => Hinweis("ph-x-bold", t, cRot))), Aufgenommen = (m, von) => Dispatcher.BeginInvoke(new Action(() => StudioAufgenommen(m, von))) }; studio.Tasten = () => new KeyValuePair<Instrument, int>(aktuell, tastenWie); klang.Mitschnitt += studio.Hoert; AufnahmeAn(); studio.Los();
         PreviewKeyDown += StudioTaste; StudioFokus(); Closing += StudioSchliesst; Closed += (s, e) => EigeneKlaenge.Aufraeumen(); StudioHolen();
 #if PROBE
         if (OhneSongs) { StudioKasten.Beispiel(studio, instrumente); unberuehrt = studio.Text(); studio.Geaendert = false; } // Die Prüfungen rechnen mit dem kurzen Beispiel. Was wirklich beim Öffnen daliegt, prüfen „oeffnen“ und „songs“
