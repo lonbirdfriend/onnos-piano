@@ -18,7 +18,7 @@ using System.Windows.Xps.Packaging;
 namespace Klavier {
 partial class Fenster {
 #if PROBE
-    void ProbeWeitergeben(Action<string, bool> ok, Action<string> foto) { ProbeMp3(ok, foto); ProbeDruck(ok, foto); }
+    void ProbeWeitergeben(Action<string, bool> ok, Action<string> foto) { ProbeMp3(ok, foto); ProbeDruck(ok, foto); ProbeFehlt(ok, foto); }
 
     // Zählt die Rahmen einer MP3: Dauer in Sekunden und kbit/s, dazu der Titel aus dem ID3
     static double Mp3Dauer(byte[] b, out int kbit, out string titel) {

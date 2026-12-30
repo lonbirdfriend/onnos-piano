@@ -85,3 +85,8 @@ gleich	next
 Eine Idee. Im Song spielt sie nicht mit, in Live schon.	An idea. It keeps quiet in the song, but plays in Live.
 Hier hört der Song auf	The song ends here
 Alles, was mit dem Baustein geht	Everything this block can do
+Das kommt nicht mit	This stays behind
+Ohne das bleibt für einen Link zu wenig übrig. In der Musikdatei klingt dein Song genau so wie hier.	Without that, there is too little left for a link. In the music file your song sounds just as it does here.
+In der Musikdatei klingt dein Song genau so wie hier.	In the music file your song sounds just as it does here.
+Als Musikdatei§teilen	As a music file
+Trotzdem teilen	Share anyway
