@@ -105,3 +105,7 @@ Andere Melodie	Another tune
 Dehnen	Stretch
 Richtung	Direction
 Blenden	Fades
+4 Takte	4 bars
+8 Takte	8 bars
+Rein	In
+Raus	Out

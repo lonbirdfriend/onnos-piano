@@ -31,7 +31,7 @@ partial class Fenster {
     Point KlangOrt(FrameworkElement e, double x, double y) { return e.TranslatePoint(new Point(x, y), (UIElement)Content); } Point KlangMitteVon(FrameworkElement e) { return KlangOrt(e, e.ActualWidth / 2, e.ActualHeight / 2); }
     // Knöpfe werden hier wirklich geklickt: Unter Windows fragt der Knopf dafür die echte Maus nach ihrem Ort, darum dort über sein Klick-Ereignis, nachdem feststeht, dass er oben liegt
     bool KlangTipp(FrameworkElement e) {
-        if (e == null) return false; UpdateLayout(); var p = KlangMitteVon(e);
+        if (e == null) return false; UpdateLayout(); e.BringIntoView(); UpdateLayout(); /* in kleinen Fenstern rollt die Liste */ var p = KlangMitteVon(e);
 #if NETZ
         return KlangZieh(false, p, p);
 #else
