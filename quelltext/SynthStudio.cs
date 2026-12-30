@@ -28,7 +28,7 @@ partial class Studio {
     internal partial class LiveSpiel {
         // In Live hat jede Spur ihren eigenen Ablauf und steht woanders in der Zeitleiste. Gesucht wird in allen Kacheln, gezählt ab demselben Schlag T
         double Stelle(int i) { int r, o; Ort(jetzt.K[i].Takte, jetzt.Takte, takt, out r, out o); return (jetzt.K[i].Von + o) * Takt + T - takt * Takt; }
-        double SeitTritt(Ablauf l, double p) {
+        double SeitTrittBei(Ablauf l, double p) {
             int ich = Array.IndexOf(a, l); if (jetzt == null || ich < 0 || jetzt.K[ich] == null) return 99; double weiter = p - Stelle(ich), best = double.NaN;
             for (int i = 0; i < a.Length; i++) { if (jetzt.K[i] == null || jetzt.K[i].Leer || a[i].Fertig) continue; double q = Stelle(i) + weiter; var s = a[i].SeitTritt(q); if (s == null) continue; if (s > 90) s = a[i].SeitTritt(q + jetzt.K[i].Takte * Takt); /* noch vor dem ersten: der letzte aus der Runde davor */ if (double.IsNaN(best) || s < best) best = s.Value; }
             return double.IsNaN(best) ? T + weiter - Math.Floor(T + weiter + 1e-9) : best; } }

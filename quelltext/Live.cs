@@ -36,7 +36,7 @@ partial class Studio {
         class Kachel { public int Von, Takte; public SEr[][] F; public bool Leer, Zieht; public Stoff S; public string Bild; }
         class Bild { public Plan P; public int Von, Takte; public int[] H; public Kachel[] K = new Kachel[MaxSpuren]; public HashSet<int>[] Kan = new HashSet<int>[MaxSpuren]; public HashSet<int> Beat; public bool Neustart; }
         readonly Studio s; readonly Ablauf[] a = new Ablauf[MaxSpuren]; Bild jetzt, bald; bool an, endet, frisch; double T, bestellt; int takt, zaehler, ziel; SongTeil her; bool neuZuordnen; readonly Dictionary<string, Kachel> fertig = new Dictionary<string, Kachel>(); static readonly SEr[] leer = new SEr[0];
-        public LiveSpiel(Studio s) { this.s = s; for (int i = 0; i < a.Length; i++) a[i] = new Ablauf(s.lauf); foreach (var x in a) { var l = x; l.SeitTrommel = p => SeitTritt(l, p); } }
+        public LiveSpiel(Studio s) { this.s = s; for (int i = 0; i < a.Length; i++) a[i] = new Ablauf(s.lauf); foreach (var x in a) { var l = x; l.SeitTrommel = p => SeitTrittBei(l, p); } }
 
         // Wo eine Kachel steht: Passen die Längen zusammen, läuft die längere durch, sonst fängt jede mit der Runde des führenden Teils neu an
         static void Ort(int lk, int lf, int takt, out int runde, out int o) { bool passt = lk % lf == 0 || lf % lk == 0; int t = takt % (passt ? Math.Max(lk, lf) : lf); runde = t / lk; o = t % lk; }
