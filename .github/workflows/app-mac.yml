@@ -29,7 +29,7 @@ concurrency:
   cancel-in-progress: true
 env:
   TAG: ${{ inputs.fassung }}
-  KONTO_VON: https://onnos-piano.vercel.app # wie in app-ios.yml
+  KONTO_VON: https://www.onnos-piano.com # wie in app-ios.yml
 jobs:
   web:
     runs-on: ubuntu-24.04

@@ -15,7 +15,7 @@ concurrency:
 env:
   GRADLE: 8.14.3
   GRADLE_SUMME: bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531
-  KONTO_VON: https://onnos-piano.vercel.app
+  KONTO_VON: https://www.onnos-piano.com
   PAKETE: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[pakete]') }}
 jobs:
   app:

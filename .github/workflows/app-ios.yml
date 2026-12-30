@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 env:
   TEXT: ${{ github.event.head_commit.message }}
-  KONTO_VON: https://onnos-piano.vercel.app # von dort liest netz/konto/bauen.mjs Adresse, öffentlichen Schlüssel und Wege. Eigene Variablen im Projekt gehen vor
+  KONTO_VON: https://www.onnos-piano.com # von dort liest netz/konto/bauen.mjs Adresse, öffentlichen Schlüssel und Wege. Eigene Variablen im Projekt gehen vor
 jobs:
   web:
     runs-on: ubuntu-24.04
