@@ -12,6 +12,7 @@ partial class Zeitstrahl {
     double Spurplatz { get { return Math.Max(Mindest, ActualHeight - Lineal - Akkordzeile - Unten); } } public double Spurhoehe { get { return Math.Min(Zeile * Reihen, Spurplatz); } } double Ueber { get { double u = Zeile * Reihen - Spurplatz; return u > 1 ? u : 0; } }
     bool Zeigt(int i) { return Nur < 0 || Nur == i; } public double Oben(int spur) { return Y(spur); }
     public void RolleHoch(double um) { double vor = AbY; AbY = Math.Max(0, Math.Min(Ueber, AbY + um)); if (AbY != vor) { InvalidateVisual(); if (Rollt != null) Rollt(); } }
+    public bool SpurDa(int i) { double y = i * Zeile - AbY; return Ueber <= 0 || y + Zeile > 8 && y < Spurplatz - 8; }
     public void ZeigeSpur(int i) { if (Ueber <= 0 || i < 0) return; double y = i * Zeile; if (y < AbY) RolleHoch(y - AbY); else if (y + Zeile > AbY + Spurplatz) RolleHoch(y + Zeile - AbY - Spurplatz); }
     public bool AufBild; public bool Schwebend { get { return geist != null; } }
     public Action<DrawingContext, double, double> Dahinter; // was noch über den Spuren liegt: der Schlussstrich
