@@ -58,7 +58,7 @@ partial class Studio {
     double Seitdem { get { return Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } } // seit dem letzten Schritt des Taktgebers
     public int DazuRunde { get { lock (schloss) return dazu == null || !spielt ? 0 : 1 + Math.Max(0, (int)((lauf.Mono - dazuAb) / dazuLang)); } }
     public void DazuAn(Baustein b) {
-        if (!Aenderbar(b) || !Bausteine.Contains(b)) return; Los(); if (aufnahme != null || dazu != null) Halt(); if (frageArt != 0) FrageAus(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
+        if (!Aenderbar(b) || !Bausteine.Contains(b)) return; Los(); if (aufnahme != null || dazu != null || live != null && live.Laeuft) { Halt(); if (live != null) live.Raus(); } if (frageArt != 0) FrageAus(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
         lock (schloss) { dazu = b; dazuVon = b.Start; dazuLang = b.Lang; dazuOffen.Clear(); dazuFertig.Clear(); gehalten.Clear(); dazuGemerkt = false; DazuToene = 0; Grenzen(); bool drin = spielt && lauf.Pos >= b.Start && lauf.Pos < b.Ende; Anfang = b.Start; if (!drin) { if (spielt) { lauf.Still(); lauf.Stelle(b.Start); } else will = true; } dazuAb = lauf.Mono - (drin ? lauf.Pos - b.Start : 0); } Version++; }
     void DazuHoert(int typ, int a, int b) { // im Schloss
         if (dazu == null || !spielt) return; if (typ == 8) { if (pedal) gehalten.Add(a); else DazuLos(a); } if (typ != 9) return;
