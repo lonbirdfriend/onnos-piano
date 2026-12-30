@@ -19,7 +19,7 @@ partial class Ablauf {
     public void Uebernimm(Ablauf q, HashSet<int> kan, int spur) {
         double um = m - q.m; for (int i = 0; i < q.aus.Count; i++) { var a = q.aus[i]; if (!kan.Contains(a.K) && !kan.Contains(a.K - Studio.EchoAb)) continue; a.T += um; a.Ab += um; aus.Add(a); q.aus.RemoveAt(i--); }
         for (int i = 0; i < q.echo.Count; i++) { var e = q.echo[i]; if (!kan.Contains(e.K - Studio.EchoAb)) continue; e.T += um; echo.Add(e); q.echo.RemoveAt(i--); } int p = Platz(spur); if (nach[p] = q.nach[p]) nachda = true; }
-    public void Loslassen() { for (int i = aus.Count - 1; i >= 0; i--) if (aus[i].K < Studio.EchoAb + Studio.ErsterKanal) { k.Aus(aus[i].K, aus[i].Ton); aus.RemoveAt(i); } } // Echos klingen zu Ende
+    public bool Kante; /* am Ende ist Schluss: Was über den Schlussstrich in eine Idee hinein klänge, hört dort auf */ public void Loslassen() { for (int i = aus.Count - 1; i >= 0; i--) if (aus[i].K < Studio.EchoAb + Studio.ErsterKanal) { k.Aus(aus[i].K, aus[i].Ton); aus.RemoveAt(i); } } // Echos klingen zu Ende
     // Was hier gerade gehalten würde, klingt gleich mit. Bei Schlägen vom Schlagzeug wäre das ein Schlag zu viel
     public void Mitten(HashSet<int> ohne) { for (int i = 0; i < idx; i++) { var n = F[i]; if (n.Zug == 0 && !n.Fahne && n.T + n.D > Pos + .2 && !ohne.Contains(n.K) && !(Spuren != null && n.Spur < Spuren.Count && Studio.Schweigt(Spuren, n.Spur))) An(n.K, n.Ton, n.V, m + n.T + n.D - Pos, n); } }
 }
