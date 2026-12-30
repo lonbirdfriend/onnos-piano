@@ -123,6 +123,9 @@ partial class Studio {
     public double KlangHier(int spur, SongTeil t, string was) { var l = ImTeil(spur, t).Select(b => b.Fein == null ? double.NaN : b.Fein.HierWert(was)).ToList(); return l.Count == 0 || l.Any(x => x != l[0]) ? double.NaN : l[0]; } // NaN = wie die Spur
     public bool KlangNurHier(int spur, SongTeil t) { return ImTeil(spur, t).Any(b => b.Fein != null && b.Fein.HatHier); }
 
+    // Teile, in denen diese Spur genau dasselbe spielt. Für den Schalter „auch in den gleichen Teilen“
+    public List<SongTeil> GleicheTeile(int spur, SongTeil t) { var w = TeilBild(spur, t); return songteile.Where(x => x != t && x.Takte == t.Takte && HatWas(spur, x) && TeilBild(spur, x) == w).ToList(); }
+
     // ---------- Alte Songs einteilen: Grenze, wo mindestens zwei Spuren zugleich wechseln, sonst alle acht Takte. Es wird nichts geschnitten ----------
     public void TeileVorschlagen() { if (teileEigen || Bausteine.Count == 0) return; Merke(); var l = TeileVorschlag(); songteile.Clear(); songteile.AddRange(l); schlussNr = l.Count; teileEigen = true; if (live != null) live.Neuzuordnen(); Neu(); }
     public List<SongTeil> TeileVorschlag() {

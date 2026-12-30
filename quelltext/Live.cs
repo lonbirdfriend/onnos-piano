@@ -11,8 +11,10 @@ namespace Klavier {
 partial class Ablauf {
     // Für eine Spur in Live. Was zuletzt an einen Kanal ging, wissen alle gemeinsam, denn ein Kanal gehört immer nur einem zur Zeit
     public Ablauf(Ablauf q) { k = q.k; pegel = q.pegel; versatz = q.versatz; gesetzt = q.gesetzt; mitten = q.mitten; bunt = q.bunt; pegelEcho = q.pegelEcho; war = q.war; fremd = q.fremd; Bereit = q.Bereit; Schlag = q.Schlag; Rate = q.Rate; Dauer = q.Dauer; Tempo = q.Tempo; Fertig = true; Bis = 1e9; }
-    public void Rueck(double um) { Pos += um; idx = Such(Pos); } // Die Musik ist auf der Zeitleiste umgezogen, was klingt, klingt weiter
-    public void Setze(SEr[] f, double p) { F = f; Pos = p; Fertig = false; idx = Such(p); }
+    // Neue Töne mitten im Lauf: Ab hier ist noch nichts angeschlagen. Endete der letzte Schritt genau auf einem Ton, käme der sonst ein zweites Mal
+    double schwelle = double.NaN; public double Schwelle { get { return !double.IsNaN(schwelle) ? schwelle : idx > 0 && idx <= F.Length && F[idx - 1].T > Pos - 1e-6 ? F[idx - 1].T + 1e-8 : Pos - 1e-6; } } int Ab(double g) { return Such(g + 1e-7); }
+    public void Rueck(double um) { schwelle = Schwelle + um; Pos += um; } // Die Musik ist auf der Zeitleiste umgezogen, was klingt, klingt weiter. Danach kommt Neu
+    public void Setze(SEr[] f, double p, double ab = double.NaN) { F = f; Pos = p; Fertig = false; schwelle = double.NaN; idx = double.IsNaN(ab) ? Such(p) : Ab(ab); }
     // Alles, was gerade klingt, zieht hierher um. Töne und Echos merken sich ihr Ende auf der Uhr ihres Ablaufs
     public void Uebernimm(Ablauf q, HashSet<int> kan, int spur) {
         double um = m - q.m; for (int i = 0; i < q.aus.Count; i++) { var a = q.aus[i]; if (!kan.Contains(a.K) && !kan.Contains(a.K - Studio.EchoAb)) continue; a.T += um; a.Ab += um; aus.Add(a); q.aus.RemoveAt(i--); }
@@ -73,10 +75,10 @@ partial class Studio {
         public void Stille(Func<int, bool> welche) { foreach (var x in a) x.Still(welche); }
         public void Halt() { if (bald != null) { jetzt = bald; bald = null; zaehler++; } aufWartet = false; frisch = false; takt = 0; T = 0; foreach (var x in a) x.Fertig = true; if (endet) { endet = false; s.Anfang = ziel * Takt; s.Grenzen(); } }
         void Hinein() { // Song nach Live, mitten im Takt
-            T = Math.Max(0, s.lauf.Pos - jetzt.Von * Takt) % (jetzt.Takte * Takt); takt = (int)(T / Takt + 1e-9); T = Math.Max(T, takt * Takt); for (int i = 0; i < MaxSpuren; i++) { var n = jetzt.K[i]; a[i].Uebernimm(s.lauf, jetzt.Kan[i], i); a[i].Fertig = true; if (n == null) continue; int r, o; Ort(n.Takte, jetzt.Takte, takt, out r, out o); a[i].Setze(n.F[r % n.F.Length], (n.Von + o) * Takt + T - takt * Takt); }
+            T = Math.Max(0, s.lauf.Pos - jetzt.Von * Takt) % (jetzt.Takte * Takt); takt = (int)(T / Takt + 1e-9); T = Math.Max(T, takt * Takt); double um = s.lauf.Pos - s.lauf.Schwelle; for (int i = 0; i < MaxSpuren; i++) { var n = jetzt.K[i]; a[i].Uebernimm(s.lauf, jetzt.Kan[i], i); a[i].Fertig = true; if (n == null) continue; int r, o; Ort(n.Takte, jetzt.Takte, takt, out r, out o); double p = (n.Von + o) * Takt + T - takt * Takt; a[i].Setze(n.F[r % n.F.Length], p, p - um); }
             s.lauf.Still(); frisch = false; Spiegle(); }
         void InSong(double p, bool nahtlos) {
-            var l = s.lauf; for (int i = 0; i < MaxSpuren; i++) { if (!nahtlos) a[i].Loslassen(); l.Uebernimm(a[i], jetzt.Kan[i], i); a[i].Still(); a[i].F = leer; a[i].Fertig = true; } an = endet = false; bald = null; l.Setze(l.F, p); if (!nahtlos) { l.Stelle(p); l.Mitten(jetzt.Beat); } s.Grenzen(); s.Version++; }
+            var l = s.lauf; double um = nahtlos ? a.Where(x => !x.Fertig).Select(x => x.Pos - x.Schwelle).DefaultIfEmpty(1e-6).Min() : 0; for (int i = 0; i < MaxSpuren; i++) { if (!nahtlos) a[i].Loslassen(); l.Uebernimm(a[i], jetzt.Kan[i], i); a[i].Still(); a[i].F = leer; a[i].Fertig = true; } an = endet = false; bald = null; l.Setze(l.F, p, p - um); if (!nahtlos) { l.Stelle(p); l.Mitten(jetzt.Beat); } s.Grenzen(); s.Version++; }
 
         // ---------- Von Studio.Neu aus: neue Töne für alles, was läuft oder bestellt ist ----------
         public Action Bereite(Teil[] teile) {
@@ -171,7 +173,7 @@ partial class Studio {
             s.TeilGrund = null; if (!an) return false; if (s.aufnahme != null) return s.Nein(Spr.T("Es wird schon aufgenommen.")); s.Los(); s.ProbeAus(); if (!s.bereit[Klickkanal]) s.Hinten(() => { s.k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); s.bereit[Klickkanal] = true; }); bool los;
             lock (s.schloss) { aufWartet = true; AufSpur = Math.Max(0, Math.Min(s.Spuren.Count - 1, spur)); AufTeil = (bald ?? jetzt).P.F; s.aufStart = (bald ?? jetzt).Von * Takt; s.aufnahme = new Muster { Id = Muster.NeueId(), Name = i.Name, Mit = i, Lang = (bald ?? jetzt).Takte * Takt }; s.offen.Clear(); s.gehalten.Clear(); los = !s.spielt; if (los) { s.will = true; s.vorlauf = Takt; } } if (los) s.LoopsAbwarten(); s.Version++; return true; }
         void AufBeginn() { if (!aufWartet || s.aufnahme == null || takt % jetzt.Takte != 0) return; aufWartet = false; aufAb = T; AufTeil = jetzt.P.F; s.aufStart = jetzt.Von * Takt; s.aufnahme.Lang = jetzt.Takte * Takt; }
-        public double AufPos { get { double g = T + Math.Min(.5, s.uhr.Elapsed.TotalSeconds - s.letzteZeit) * s.bpm / 60; if (s.will) return -9; if (s.vorlauf > 0) return -s.vorlauf + Math.Min(0, s.Seitdem); return !aufWartet ? g - aufAb : bald != null && bald.Neustart ? g - (takt + 1) * Takt : g - (takt / jetzt.Takte + 1) * jetzt.Takte * Takt; } }
+        public double AufPos { get { double g = T + Math.Min(.5, s.Zeit - s.letzteZeit) * s.bpm / 60; if (s.will) return -9; if (s.vorlauf > 0) return -s.vorlauf + Math.Min(0, s.Seitdem); return !aufWartet ? g - aufAb : bald != null && bald.Neustart ? g - (takt + 1) * Takt : g - (takt / jetzt.Takte + 1) * jetzt.Takte * Takt; } }
         void AufEnde() { double bis = T - aufAb; foreach (var t in s.offen.Keys.ToList()) s.Los(t); var m = s.aufnahme; if (bis < m.Lang - .5) m.Lang = Math.Max(Takt, Math.Ceiling((bis - .5) / Takt) * Takt); m.Noten.RemoveAll(n => n.T >= m.Lang); foreach (var n in m.Noten) n.D = Math.Min(n.D, m.Lang - n.T); s.aufnahme = null; s.Version++; var f = s.Aufgenommen; if (f != null) f(m, s.aufStart); }
         public void AufSchluss() { if (!aufWartet) { AufEnde(); return; } aufWartet = false; s.aufnahme = null; s.Version++; if (s.vorlauf > 0 || s.will) { s.vorlauf = 0; s.will = s.spielt = false; frisch = false; } }
     }

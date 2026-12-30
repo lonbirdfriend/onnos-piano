@@ -71,7 +71,7 @@ partial class Studio {
     void FrageHoert(int typ, int a, int b) { // im Schloss
         if (frageArt != 2) return; if (typ == 11 && a == 64 && b < 64) { foreach (var t in frageHalt) FrageLos(t); frageHalt.Clear(); return; } double p = AntwortPos;
         if (typ == 9) { FrageLos(a); frageHalt.Remove(a); if (p < -.3 || p > FrageLang - .2) return; frageOffen[a] = new LNote { T = Math.Min(FrageLang - .25, Math.Max(0, Math.Round(p * 4) / 4)), Ab = p, M = a, V = b }; } else if (typ == 8) { if (pedal) frageHalt.Add(a); else FrageLos(a); } }
-    double AntwortPos { get { return frage.Pos - FrageLang + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
+    double AntwortPos { get { return frage.Pos - FrageLang + Math.Min(.5, Zeit - letzteZeit) * bpm / 60; } }
     void FrageLos(int taste) { LNote n; if (!frageOffen.TryGetValue(taste, out n)) return; frageOffen.Remove(taste); n.D = Math.Min(FrageLang - n.T, Math.Max(.25, Math.Round((AntwortPos - n.Ab) * 4) / 4)); n.Ab = 0; n.M = Geschrieben(n.M + antwort.Mit.Lage, antwort); antwort.Noten.RemoveAll(x => x.M == n.M && x.T == n.T); foreach (var x in antwort.Noten) if (x.M == n.M && x.T < n.T && x.T + x.D > n.T) x.D = n.T - x.T; antwort.Noten.Add(n); }
 
     static readonly double[][] rhythmen = { new[] { 0.0, 1, 2, 3, 4, 6 }, new[] { 0.0, .5, 1, 2, 4, 5, 6 }, new[] { 0.0, 1.5, 2, 3, 4, 5, 6 }, new[] { 0.0, 1, 1.5, 2, 4, 6 }, new[] { 0.0, 1, 2, 4, 4.5, 5, 6 } };
