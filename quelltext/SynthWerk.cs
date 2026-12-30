@@ -29,6 +29,11 @@ static class SynthWerk {
     // null = gibt es nicht oder ist kaputt
     public static Instrument Hole(string name) { try { var f = Datei(name); if (Sauber(name) != name || !File.Exists(f)) return null; var z = File.ReadAllLines(f, Encoding.UTF8); if (z.Length < 2 || !z[0].StartsWith("KlavierKlang|", StringComparison.Ordinal)) return null; return AusZeile(z[1].Split('|')); } catch (FormatException) { return null; } catch (IOException) { return null; } catch (ArgumentException) { return null; } }
 
+    // Welche eigenen Aufnahmen in einer Zeile vom Song stecken, und dieselbe Zeile mit neuen Namen dafür. Für die Songdatei mit Klängen
+    static readonly System.Text.RegularExpressions.Regex steckt = new System.Text.RegularExpressions.Regex(@"(?<=^synth\|[^|]*\|.*;aufnahme=)[^;\r]+|(?<=^trommeln\|[^|]*\|.*?(?<=\|)%7E|^trommeln\|[^|]*\|.*?(?<=\|)~)[^;|\r]+");
+    public static IEnumerable<string> Aufnahmen(string z) { return steckt.Matches(z).Cast<System.Text.RegularExpressions.Match>().Select(m => Uri.UnescapeDataString(m.Value)).ToList(); }
+    public static string Umbenannt(string z, Dictionary<string, string> um) { string v; return steckt.Replace(z, m => um.TryGetValue(Uri.UnescapeDataString(m.Value), out v) ? Uri.EscapeDataString(v) : m.Value); }
+
     // ---------- Teilen: Der Server kennt nur Namen. Ein selbst gedrehter Klang wird zum ähnlichsten Werksklang ----------
     static readonly int[] zeiten = { Synth.An, Synth.Ab, Synth.Aus, Synth.KAb };
     static double Abstand(Synth a, Synth b) {
@@ -41,10 +46,10 @@ static class SynthWerk {
     public static string Teilbar(string text, List<string> verloren) {
         if (text == null) return null; var z = text.Split('\n'); var neu = new Dictionary<string, string>(); Action<string> weg = w => { if (verloren != null && !verloren.Contains(w)) verloren.Add(w); };
         foreach (var x in z) { var t = x.TrimEnd('\r').Split('|'); if (t[0] != "synth" && t[0] != "trommeln" || t.Length < 3) continue; string n; try { n = t[0] == "synth" ? Naechster(Synth.Lies(t[2])).Name : "Pop-Schlagzeug"; } catch (FormatException) { n = Alle[0].Name; } neu[Marke + t[1]] = n; }
-        if (neu.Count > 0) weg(Spr.T("Deine selbst gebauten Klänge werden zu den Klängen, die ihnen am ähnlichsten sind.")); Func<string, string> um = n => { string e; return !n.StartsWith(Marke, StringComparison.Ordinal) ? n : neu.TryGetValue(n, out e) ? e : Alle[0].Name; };
+        if (neu.Count > 0) weg(Spr.T("Selbst gebaute Klänge, dafür spielt der ähnlichste Werksklang")); Func<string, string> um = n => { string e; return !n.StartsWith(Marke, StringComparison.Ordinal) ? n : neu.TryGetValue(n, out e) ? e : Alle[0].Name; };
         var r = new List<string>(); foreach (var x in z) { var ende = x.EndsWith("\r") ? "\r" : ""; var t = x.TrimEnd('\r').Split('|'); switch (t[0]) {
-                case "synth": case "trommeln": continue; case "regler": weg(Spr.T("Klangregler und Pumpen stehen wieder in der Mitte.")); continue; case "muster": if (t.Length > 5) t[5] = um(t[5]); break; case "spur": for (int i = 7; i < Math.Min(9, t.Length); i++) t[i] = um(t[i]); break;
-                case "fein": { int vor = t.Length; t = t.Where((y, i) => i == 0 || !Statt.Kennt(y.Split('=')[0])).Select(y => y.StartsWith("mit=") ? "mit=" + um(y.Substring(4)) : y).ToArray(); if (t.Length < vor) weg(Spr.T("Was nur in einem Teil anders klingen sollte, klingt überall gleich.")); if (t.Length < 2) continue; break; } }
+                case "synth": case "trommeln": continue; case "regler": weg(Spr.T("Klangregler und Pumpen")); continue; case "muster": if (t.Length > 5) t[5] = um(t[5]); break; case "spur": for (int i = 7; i < Math.Min(9, t.Length); i++) t[i] = um(t[i]); break;
+                case "fein": { int vor = t.Length; t = t.Where((y, i) => i == 0 || !y.StartsWith("hier", StringComparison.Ordinal)).Select(y => y.StartsWith("mit=") ? "mit=" + um(y.Substring(4)) : y).ToArray(); if (t.Length < vor) weg(Spr.T("Klang, der nur in einem Teil gilt")); if (t.Length < 2) continue; break; } }
             r.Add(string.Join("|", t) + ende); } return string.Join("\n", r.ToArray()); }
 }
 }

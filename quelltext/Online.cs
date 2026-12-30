@@ -46,9 +46,10 @@ partial class Fenster {
 #if NETZ
         if (Online.App) k("ph-book-open-text-fill", "Datenschutz und Kontakt", "Regeln, Impressum und an wen du schreiben kannst", F.C("#B79CFF"), () => Online.Rechtliches());
 #endif
+        var na = new CheckBox { Content = Spr.T("Notennamen auf den Tasten"), IsChecked = tasten.Namen, FontSize = 15, Margin = new Thickness(6, eng ? 4 : 8, 0, 0) }; na.Click += (o, e) => SetzeNamen(na.IsChecked == true); s.Children.Add(na);
         Decke(s, 620); }
     // Den Song aus dem Studio aufs Board
-    void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, studio.Text(), studio.Name); }
+    void SongZeigen() { if (studio == null || studio.Bausteine.Count == 0) { Hinweis("ph-music-notes-fill", "Leg erst einen Baustein auf eine Spur.", cGelb); return; } studio.Halt(); StudioStand(); Online.Zeigen(this, Wellenklang.FuersNetz(studio.Text()), studio.Name); }
     // Ein Song vom Board: als Kopie ins Studio. Der eigene kommt vorher unter „Deine Songs“
     internal void SongVomBoard(string titel, string text) {
         DeckeZu(); if (tab != "Studio") Wechsle("Studio"); try { studio.Halt(); if (!SongSicher()) return; studio.Merke(); studio.Lies(text, true); studioDatei = null; studio.Name = EigeneKlaenge.Sauber(titel); studio.Anfang = 0; studio.SetzeBereich(-1, -1); unberuehrt = studio.Text(); if (kasten == "spur") kasten = "fertig"; strahl.SpurWahl = -1; strahl.Gewaehlt = null; BlockZeigen(null); StudioLinksZeigen(); StudioNeu(); strahl.Passe(); FehlendesMelden(); }

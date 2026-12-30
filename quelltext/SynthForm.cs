@@ -58,23 +58,6 @@ class Klangdreh {
     public static Klangdreh Neu(Klangdreh alt, Action<Klangdreh> tu) { var g = alt == null ? new Klangdreh() : (Klangdreh)alt.MemberwiseClone(); tu(g); g.Hell = G(g.Hell, -1, 1); g.Anfang = G(g.Anfang, -1, 1); g.Ende = G(g.Ende, -1, 1); g.Wackeln = G(g.Wackeln, -1, 1); g.X = G(g.X, 0, 1); g.Y = G(g.Y, 0, 1); return g.Leer ? null : g; }
 }
 
-// Was nur an diesem Baustein gilt und den Wert der Spur ersetzt. null = wie die Spur
-class Statt {
-    public double? Hell, Anfang, Ende, Wackeln, X, Y, Hall, Echo, Schweben, Pumpen, Laut;
-    static readonly string[] namen = { "nurhell", "nuranfang", "nurende", "nurwackeln", "nurx", "nury", "nurhall", "nurecho", "nurschweben", "nurpumpen", "nurlaut" };
-    double? Hol(int i) { switch (i) { case 0: return Hell; case 1: return Anfang; case 2: return Ende; case 3: return Wackeln; case 4: return X; case 5: return Y; case 6: return Hall; case 7: return Echo; case 8: return Schweben; case 9: return Pumpen; default: return Laut; } }
-    void Setz(int i, double? v) { switch (i) { case 0: Hell = v; break; case 1: Anfang = v; break; case 2: Ende = v; break; case 3: Wackeln = v; break; case 4: X = v; break; case 5: Y = v; break; case 6: Hall = v; break; case 7: Echo = v; break; case 8: Schweben = v; break; case 9: Pumpen = v; break; default: Laut = v; break; } }
-    public bool Leer { get { for (int i = 0; i < namen.Length; i++) if (Hol(i) != null) return false; return true; } }
-    public static Statt Neu(Statt alt, Action<Statt> tu) { var s = alt == null ? new Statt() : (Statt)alt.MemberwiseClone(); tu(s); return s.Leer ? null : s; }
-    public IEnumerable<string> Texte() { for (int i = 0; i < namen.Length; i++) { var v = Hol(i); if (v != null) yield return namen[i] + "=" + v.Value.ToString("0.###", CultureInfo.InvariantCulture); } }
-    public static bool Kennt(string n) { return Array.IndexOf(namen, n) >= 0; }
-    public static Statt Lies(Statt da, string n, double v) { int i = Array.IndexOf(namen, n); return Neu(da, s => s.Setz(i, Math.Max(i < 4 ? -1 : 0, Math.Min(i == 10 ? 2 : 1, v)))); }
-    // Die Spur, wie sie für diesen Baustein gilt
-    public static StudioSpur Auf(StudioSpur s, Fein f) {
-        var t = f == null ? null : f.Statt; if (t == null) return s; var x = s.Kopie(); if (t.Laut != null) x.Laut = t.Laut.Value; if (t.Hall != null) x.Hall = t.Hall.Value; if (t.Echo != null) x.Echo = t.Echo.Value; if (t.Schweben != null) x.Schweben = t.Schweben.Value; if (t.Pumpen != null) x.Pumpen = t.Pumpen.Value; if (t.Hell != null) x.Hell = t.Hell.Value;
-        if (t.Anfang != null || t.Ende != null || t.Wackeln != null || t.X != null || t.Y != null) x.Dreh = Klangdreh.Neu(x.Dreh, g => { g.Anfang = t.Anfang ?? g.Anfang; g.Ende = t.Ende ?? g.Ende; g.Wackeln = t.Wackeln ?? g.Wackeln; g.X = t.X ?? g.X; g.Y = t.Y ?? g.Y; }); return x; }
-}
-
 partial class StudioSpur {
     public Klangdreh Dreh; public double Pumpen; // Pumpen 0 bis 1: atmet mit der großen Trommel
     // „Taucher“ und „Hell“ sind ein Regler. Die dunkle Hälfte steht wie eh und je in Dumpf, nur die helle ist neu. So klingen alte Songs wie immer, und dunkel darf auch geteilt werden

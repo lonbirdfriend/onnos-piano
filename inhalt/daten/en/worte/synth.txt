@@ -33,6 +33,6 @@ Zupfer	Pluck
 Glocke	Bell
 Effekt	Effect
 # Teilen (SynthWerk.cs)
-Deine selbst gebauten Klänge werden zu den Klängen, die ihnen am ähnlichsten sind.	Your home-made sounds turn into the sounds most like them.
-Klangregler und Pumpen stehen wieder in der Mitte.	The sound controls and pumping go back to the middle.
-Was nur in einem Teil anders klingen sollte, klingt überall gleich.	Whatever was meant to sound different in just one part sounds the same everywhere.
+Selbst gebaute Klänge, dafür spielt der ähnlichste Werksklang	Home-made sounds, the most similar built-in one plays instead
+Klangregler und Pumpen	Sound controls and pumping
+Das kommt nicht mit: {0}	This stays behind: {0}

@@ -24,15 +24,27 @@ partial class Studio {
     void Ausmustern(Dictionary<string, Baustein> brauche, Action<string> los) { ausgedient.RemoveAll(x => brauche.ContainsKey(x) || !kanal.ContainsKey(x)); foreach (var x in kanal.Keys) if (!brauche.ContainsKey(x) && x.Contains("synth-") && !ausgedient.Contains(x)) ausgedient.Add(x); while (ausgedient.Count > Ausgediente) { var x = ausgedient[0]; ausgedient.RemoveAt(0); int c = kanal[x]; los(x); if (kanal.ContainsValue(c)) continue; int v = ++vergabe[c]; Hinten(() => { if (vergabe[c] != v) return; k.Raeume(c); k.Raeume(c + EchoAb); }); } }
 }
 
+partial class Studio {
+    internal partial class LiveSpiel {
+        // In Live hat jede Spur ihren eigenen Ablauf und steht woanders in der Zeitleiste. Gesucht wird in allen Kacheln, gezählt ab demselben Schlag T
+        double Stelle(int i) { int r, o; Ort(jetzt.K[i].Takte, jetzt.Takte, takt, out r, out o); return (jetzt.K[i].Von + o) * Takt + T - takt * Takt; }
+        double SeitTritt(Ablauf l, double p) {
+            int ich = Array.IndexOf(a, l); if (jetzt == null || ich < 0 || jetzt.K[ich] == null) return 99; double weiter = p - Stelle(ich), best = double.NaN;
+            for (int i = 0; i < a.Length; i++) { if (jetzt.K[i] == null || jetzt.K[i].Leer || a[i].Fertig) continue; double q = Stelle(i) + weiter; var s = a[i].SeitTritt(q); if (s == null) continue; if (s > 90) s = a[i].SeitTritt(q + jetzt.K[i].Takte * Takt); /* noch vor dem ersten: der letzte aus der Runde davor */ if (double.IsNaN(best) || s < best) best = s.Value; }
+            return double.IsNaN(best) ? T + weiter - Math.Floor(T + weiter + 1e-9) : best; } }
+}
+
 partial class Ablauf {
     // Dieser Kanal lädt noch, solange spielt jener. -1 = keiner
     public readonly int[] Um = Enumerable.Repeat(-1, Studio.EchoAb + Studio.ErsterKanal).ToArray(); /* trocken 32 bis 123, Echo ab 128 */ int Bereiter(int kan) { int b = kan >= Studio.EchoAb + Studio.ErsterKanal ? Studio.EchoAb : 0, i = kan - b; if (i < 0 || i >= Um.Length || Um[i] < 0 || !Bereit(Um[i] + b)) return -1; return Um[i] + b; }
     // ---------- Pumpen: Mit jeder großen Trommel macht die Spur Platz und atmet wieder auf. Ohne Trommel im Song atmet sie auf jedem Schlag ----------
     // Wer live spielt, kann selbst sagen, wie viele Schläge die letzte große Trommel her ist
     public Func<double, double> SeitTrommel; double[] tritte; SEr[] trittVon; const double Atem = .8;
-    double Seit(double p) {
-        var f = SeitTrommel; if (f != null) return f(p); if (trittVon != alle) { trittVon = alle; var beat = new HashSet<int>(Teile.Where(t => t.B != null && t.B.M.Beat).Select(t => t.K)); tritte = alle.Where(n => (n.Ton == 35 || n.Ton == 36) && beat.Contains(n.K)).Select(n => n.T).Distinct().ToArray(); }
-        if (tritte.Length == 0) return p - Math.Floor(p + 1e-9); int i = Array.BinarySearch(tritte, p + 1e-9); if (i < 0) i = ~i - 1; return i < 0 ? 99 : p - tritte[i]; }
-    double Atme(StudioSpur s, Fein f, double p) { double staerke = f != null && f.Statt != null ? f.Statt.Pumpen ?? s.Pumpen : s.Pumpen; if (staerke < .004) return 1; double x = Math.Max(0, 1 - Seit(p) / Atem); return 1 - .9 * staerke * x * x; }
+    double Seit(double p) { var f = SeitTrommel; return f != null ? f(p) : SeitTritt(p) ?? p - Math.Floor(p + 1e-9); }
+    // Schläge seit der letzten großen Trommel in den eigenen Tönen, null = hier gibt es keine
+    public double? SeitTritt(double p) {
+        if (trittVon != alle) { trittVon = alle; var beat = new HashSet<int>(Teile.Where(t => t.B != null && t.B.M.Beat).Select(t => t.K)); tritte = alle.Where(n => (n.Ton == 35 || n.Ton == 36) && beat.Contains(n.K)).Select(n => n.T).Distinct().ToArray(); }
+        if (tritte.Length == 0) return null; int i = Array.BinarySearch(tritte, p + 1e-9); if (i < 0) i = ~i - 1; return i < 0 ? 99 : p - tritte[i]; }
+    double Atme(StudioSpur s, Fein f, double p) { double staerke = f != null && f.HatHier ? f.HierWert("pumpen") : double.NaN; if (double.IsNaN(staerke)) staerke = s.Pumpen; if (staerke < .004) return 1; double x = Math.Max(0, 1 - Seit(p) / Atem); return 1 - .9 * staerke * x * x; }
 }
 }

@@ -55,10 +55,10 @@ partial class Studio {
     // ---------- Dazuspielen: Der Baustein läuft im Kreis, der Rest vom Song spielt mit, und jede Runde kommt dazu, was gespielt wird ----------
     Baustein dazu; double dazuAb, dazuVon, dazuLang; bool dazuGemerkt; readonly Dictionary<int, LNote> dazuOffen = new Dictionary<int, LNote>(); readonly List<LNote> dazuFertig = new List<LNote>(); public bool ImTakt = true; public int DazuToene { get; private set; } // Ab: Stand von Ablauf.Mono beim Anschlag
     public Baustein Dazu { get { return dazu; } } public bool DazuPasst { get { return dazu == null || Bausteine.Contains(dazu) && dazu.Start == dazuVon && dazu.Lang == dazuLang; } } // verschoben, gekürzt oder gelöscht: dann ist Schluss
-    double Seitdem { get { return Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } } // seit dem letzten Schritt des Taktgebers
+    double Seitdem { get { return Math.Min(.5, Zeit - letzteZeit) * bpm / 60; } } // seit dem letzten Schritt des Taktgebers
     public int DazuRunde { get { lock (schloss) return dazu == null || !spielt ? 0 : 1 + Math.Max(0, (int)((lauf.Mono - dazuAb) / dazuLang)); } }
     public void DazuAn(Baustein b) {
-        if (!Aenderbar(b) || !Bausteine.Contains(b)) return; Los(); if (aufnahme != null || dazu != null) Halt(); if (frageArt != 0) FrageAus(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
+        if (!Aenderbar(b) || !Bausteine.Contains(b)) return; Los(); if (aufnahme != null || dazu != null || live != null && live.Laeuft) { Halt(); if (live != null) live.Raus(); } if (frageArt != 0) FrageAus(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
         lock (schloss) { dazu = b; dazuVon = b.Start; dazuLang = b.Lang; dazuOffen.Clear(); dazuFertig.Clear(); gehalten.Clear(); dazuGemerkt = false; DazuToene = 0; Grenzen(); bool drin = spielt && lauf.Pos >= b.Start && lauf.Pos < b.Ende; Anfang = b.Start; if (!drin) { if (spielt) { lauf.Still(); lauf.Stelle(b.Start); } else will = true; } dazuAb = lauf.Mono - (drin ? lauf.Pos - b.Start : 0); } Version++; }
     void DazuHoert(int typ, int a, int b) { // im Schloss
         if (dazu == null || !spielt) return; if (typ == 8) { if (pedal) gehalten.Add(a); else DazuLos(a); } if (typ != 9) return;

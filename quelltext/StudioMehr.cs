@@ -13,14 +13,14 @@ partial class Studio {
     public void Einstellen(int kan, StudioSpur s, Instrument i) { Effekte(k, kan, s, i); }
     // ---------- Solo ----------
     public static bool Schweigt(List<StudioSpur> l, int n) { if (n < 0 || n >= l.Count) return false; if (l[n].Stumm) return true; if (l[n].Solo) return false; for (int i = 0; i < l.Count; i++) if (l[i].Solo) return true; return false; }
-    public void SetzeSolo(int nr, bool ja) { lock (schloss) { Spuren[nr].Solo = ja; if (ja) Spuren[nr].Stumm = false; var l = new HashSet<int>(kanal.Where(x => { int s = int.Parse(x.Key.Substring(0, x.Key.IndexOf('|'))); return Schweigt(Spuren, s); }).Select(x => x.Value)); lauf.Still(x => l.Contains(x) || l.Contains(x - EchoAb)); } Version++; Geaendert = true; }
+    public void SetzeSolo(int nr, bool ja) { lock (schloss) { Spuren[nr].Solo = ja; if (ja) Spuren[nr].Stumm = false; var l = new HashSet<int>(kanal.Where(x => { int s = int.Parse(x.Key.Substring(0, x.Key.IndexOf('|'))); return Schweigt(Spuren, s); }).Select(x => x.Value)); Stille(x => l.Contains(x) || l.Contains(x - EchoAb)); } Version++; Geaendert = true; }
     // ---------- Lichter: Jeder Ton lässt seine Spur aufleuchten, danach klingt das Licht ab ----------
     readonly float[] licht = new float[MaxSpuren]; readonly double[] lichtZeit = new double[MaxSpuren]; void Leuchte(int spur, int v) { if (spur < 0 || spur >= MaxSpuren) return; licht[spur] = Math.Max((float)Licht(spur), v / 127f); lichtZeit[spur] = uhr.Elapsed.TotalSeconds; }
     public double Licht(int spur) { if (spur < 0 || spur >= MaxSpuren || !spielt) return 0; return licht[spur] * Math.Exp(-(uhr.Elapsed.TotalSeconds - lichtZeit[spur]) * 5); }
     // ---------- Viele Spuren auf einmal: alle ein wenig leiser, damit es nicht zerrt ----------
     public static double Enge = 1; double Platzmacher() { if (Bausteine.Count < 7) return 1; int n = 0; foreach (var b in Bausteine) { int z = 0; foreach (var c in Bausteine) if (c.Start <= b.Start && c.Ende > b.Start) z++; n = Math.Max(n, z); } return n <= 6 ? 1 : Math.Sqrt(6.0 / n); }
     static Instrument Angeglichen(string id, Instrument i) { var m = StudioPakete.NachId(id); return m != null && m.Mit.Name == i.Name && m.Mit.Datei == i.Datei ? m.Mit : i; }
-    public bool HatLoops { get { return Bausteine.Any(b => b.M.Art == "loop"); } }
+    public bool HatLoops { get { return Bausteine.Any(b => b.M.Art == "loop" || Wellenklang.Leicht(b)); } }
     public List<string> Fehlend { get { return Bausteine.Where(b => b.M.Mit.Fehlt).Select(b => b.M.Mit.Name).Distinct().ToList(); } }
 }
 
@@ -47,16 +47,18 @@ static class LoopKlaenge {
     static Instrument Baue(Fassung f) {
         lock (bau) { lock (alle) { var da = alle.Find(f.Passt); if (da != null) { da.Zuletzt = ++zaehler; return da.Mit; } } try { f.Mit = Baue(f.Roh, Faktor(f.Roh, f.Lang, f.Bpm)); } catch (Exception) { f.Mit = f.Roh; }
             lock (alle) { f.Zuletzt = ++zaehler; alle.Add(f); foreach (var x in alle.Where(f.Derselbe).OrderByDescending(x => x.Zuletzt).Skip(Behalten).Where(x => !x.SoSchnell(f)).ToList()) { alle.Remove(x); if (x.Mit != x.Roh) try { File.Delete(x.Mit.Datei); } catch (IOException) { } catch (UnauthorizedAccessException) { } } } Stand++; return f.Mit; } }
-    public static Task[] Laufende { get { lock (alle) return arbeit == null ? new Task[0] : new[] { arbeit }; } }
+    public static Task[] Laufende { get { var w = Wellenklang.Arbeit; lock (alle) return new[] { w, arbeit }.Where(x => x != null).ToArray(); } }
     static Instrument Baue(Instrument roh, double faktor) { var s = Strecke(Klangdatei.Lies(roh.Quelle), faktor); return new Instrument { Gruppe = roh.Gruppe, Name = roh.Name, Symbol = roh.Symbol, Kennung = roh.Kennung, Pegel = roh.Pegel, Quelle = roh.Quelle, Sek = s.Sekunden, Bild = roh.Bild, Datei = s.Sf2() }; }
+    // Hängt an, was dem Ende am ähnlichsten ist. Ohne das fehlt dem letzten Fenster die Hälfte, und ein langsamer Loop wird am Ende leiser
+    static float[] Weiter(float[] x, int z) { int n = x.Length, w = 2048, weit = 2205; if (n < z + w + weit) return x; int l = z; double best = double.MinValue; for (int v = z; v < z + weit; v++) { double c = 0, e = 1e-9; for (int i = n - w; i < n; i += 3) { c += x[i] * x[i - v]; e += x[i - v] * x[i - v]; } c /= Math.Sqrt(e); if (c > best) { best = c; l = v; } } var y = new float[n + z]; x.CopyTo(y, 0); for (int i = 0; i < 400; i++) { float t = (i + 1) / 401f; y[n - 400 + i] = x[n - 400 + i] * (1 - t) + x[n - 400 + i - l] * t; } /* weich hinüber, ein Knick zählte als Anschlag */ for (int i = 0; i < z; i++) y[n + i] = x[n + i - l]; return y; }
     // Mitte und Seite getrennt, damit das Bild links und rechts beim Strecken stehen bleibt
-    public static Klangdatei Strecke(Klangdatei k, double faktor) { Func<float[], float[]> r = x => Klangkunst.TempoOhneTon(new Wav { D = x, Rate = k.Rate }, faktor).D; if (k.R == null) return new Klangdatei { Rate = k.Rate, L = r(k.L) }; int n = k.L.Length; float[] m = new float[n], s = new float[n]; for (int i = 0; i < n; i++) { m[i] = (k.L[i] + k.R[i]) / 2; s[i] = (k.L[i] - k.R[i]) / 2; } m = r(m); s = r(s); n = Math.Min(m.Length, s.Length); var e = new Klangdatei { Rate = k.Rate, L = new float[n], R = new float[n] }; for (int i = 0; i < n; i++) { e.L[i] = m[i] + s[i]; e.R[i] = m[i] - s[i]; } return e; }
+    public static Klangdatei Strecke(Klangdatei k, double faktor) { Func<float[], float[]> r = x => { int l = Math.Max(1, (int)Math.Round(x.Length / faktor)); var y = Weiter(x, 4096); y = Klangkunst.TempoOhneTon(new Wav { D = y, Rate = k.Rate }, faktor).D; Array.Resize(ref y, l); return y; }; if (k.R == null) return new Klangdatei { Rate = k.Rate, L = r(k.L) }; int n = k.L.Length; float[] m = new float[n], s = new float[n]; for (int i = 0; i < n; i++) { m[i] = (k.L[i] + k.R[i]) / 2; s[i] = (k.L[i] - k.R[i]) / 2; } m = r(m); s = r(s); n = Math.Min(m.Length, s.Length); var e = new Klangdatei { Rate = k.Rate, L = new float[n], R = new float[n] }; for (int i = 0; i < n; i++) { e.L[i] = m[i] + s[i]; e.R[i] = m[i] - s[i]; } return e; }
 }
 
 // Wellenbild eines Klangs für die Kacheln, nebenher gelesen
 static class Klangbild {
     static readonly float[] leer = new float[0]; static readonly HashSet<Instrument> dran = new HashSet<Instrument>(); public static volatile int Stand;
-    public static float[] Hole(Instrument i) { if (i.Bild != null) return i.Bild; if (i.Quelle == null) return leer; lock (dran) if (!dran.Add(i)) return leer; Task.Factory.StartNew(() => { try { i.Bild = Klangdatei.Lies(i.Quelle).Bild(64); } catch (Exception) { i.Bild = new[] { .1f, .1f }; } Stand++; }); return leer; }
+    public static float[] Hole(Instrument i) { if (i.Bild != null) return i.Bild; if (i.Quelle == null) return leer; lock (dran) if (!dran.Add(i)) return leer; Task.Factory.StartNew(() => { try { i.Bild = Wellenklang.Klein(i.Quelle); } catch (Exception) { i.Bild = new[] { .1f, .1f }; } Stand++; }); return leer; }
 }
 
 // Hebt den Song auf gute Lautstärke und fängt einzelne Spitzen weich ab, statt den ganzen Song ihretwegen leise zu machen

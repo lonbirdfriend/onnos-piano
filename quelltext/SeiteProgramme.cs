@@ -28,11 +28,12 @@ partial class Fenster {
         var r = new StringBuilder(); Action<string, bool> ok = (n, b) => { var z = (!b ? "FEHLER  " : n.StartsWith("übersprungen") ? "--      " : "ok      ") + n; r.AppendLine(z); if (Mitlesen != null) Mitlesen(z); }; aktuell = instrumente[0]; Warte(400); var nur = Environment.GetEnvironmentVariable("KLAVIER_NUR") ?? "";
         // Prüfgruppen: Mit KLAVIER_NUR=<name> läuft nur eine davon, mit „haupt1“ und „haupt2“ je eine Hälfte des Ablaufs darunter, ohne Angabe alles
         var gruppen = new Dictionary<string, Action> {
-            { "singen", () => { ProbeSingen(ok, foto); ProbeAnsicht(ok, foto); } }, { "rechts", () => ProbeRechtsklick(ok, foto) }, { "fein", () => ProbeFein(ok, foto) }, { "effekt", () => ProbeEffekt(ok, foto) }, { "tour", () => ProbeTour(ok, foto) },
+            { "singen", () => { ProbeSingen(ok, foto); ProbeAnsicht(ok, foto); } }, { "rechts", () => ProbeRechtsklick(ok, foto) }, { "fein", () => ProbeFein(ok, foto) }, { "effekt", () => ProbeEffekt(ok, foto) }, { "teile", () => ProbeTeile(ok, foto) }, { "tour", () => ProbeTour(ok, foto) },
             { "studio", () => { ProbeStudio(ok, foto); ProbeStudioSchutz(ok); ProbeStudioNoten(ok, foto); } }, { "noten", () => ProbeStudioNoten(ok, foto) }, { "tonart", () => ProbeTonart(ok, foto) }, { "stimme", () => ProbeWerkstatt(ok, foto) }, { "leben", () => ProbeLeben(ok, foto) },
             { "suche", () => { ProbeLiedSuche(ok, foto); Wechsle("Instrumente"); Ding.Datum = new DateTime(2027, 3, 26); foreach (var x in Ding.Alle) for (int i = 0; i < x.Paletten.Count; i++) Stand.Setze("hab:" + x.Id + ":" + i, 1); ZeigeTeestube(); DeckeSofort(); ProbeStubeSuche(ok, foto, s => { for (double z = 0; z < s; z += .02) stube.Takt(.02); }); } },
             { "verstecke", () => ProbeVerstecke(ok, foto, sek => { for (double z = 0; z < sek; z += .02) { onno.Takt(.02); if (stube != null) stube.Takt(.02); } }) },
             { "klein", () => ProbeKlein(ok, foto) }, // KleinProbe.cs
+            { "rahmen", () => ProbeRahmen(ok, foto) }, { "rahmenbilder", () => ProbeRahmenBilder(ok, foto) }, // RahmenProbe.cs
             { "frei", () => ProbeFrei(ok, foto) }, // FreiProbe.cs
             { "profile", () => ProbeProfile(ok, foto) }, // ProfilProbe.cs
             { "kind", () => ProbeKind(ok, foto) }, // KindProbe.cs
@@ -47,6 +48,7 @@ partial class Fenster {
             { "anfang", () => ProbeAnfang(ok, foto) }, // AnfangProbe.cs
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
+            { "aufnahme", () => ProbeAufnahme(ok, foto) }, { "welle", () => ProbeWelle(ok, foto) }, { "behalten", () => ProbeBehalten(ok, foto) }, // AufnahmeProbe.cs, WelleProbe.cs, BehaltenProbe.cs
             { "mikro", () => ProbeMikro(ok, foto) }, // LauscherProbe.cs
             { "synthalt", () => ProbeSynthAlt(ok) }, { "synth", () => ProbeSynth(ok) }, { "synthmass", () => ProbeSynthMass(ok) }, // SynthProbe.cs
             { "tasten", () => ProbeTasten(ok, foto) } }; // TastenProbe.cs
