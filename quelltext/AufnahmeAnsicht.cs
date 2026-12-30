@@ -121,6 +121,8 @@ class TrommelFelder : FrameworkElement {
 class BehaltenKnopf : Border {
     readonly Spielspeicher s; int version = -1; double seit; readonly Button b; public Action Klick; bool da;
     public BehaltenKnopf(Spielspeicher s) { this.s = s; b = AufnahmeTeile.Knopf("st-herz", "Das behalten!", () => { if (Klick != null) Klick(); }); b.Background = F.Sonne; b.Foreground = F.Dunkel; b.ToolTip = Ui.Text("Was du gerade gespielt hast, kommt in den Song", 13, F.Dunkel); Child = b; Visibility = Visibility.Collapsed; }
+    // Nur das Herz, wenn für das Wort wirklich kein Platz ist
+    public void Eng(bool e) { if (eng == e) return; eng = e; Ui.Beschrifte(b, "st-herz", e ? null : "Das behalten!"); b.Width = e ? 44 : double.NaN; b.Padding = e ? new Thickness(0) : new Thickness(15, 8, 17, 8); } bool eng;
     public bool Da { get { return da; } } public void Druecke() { if (da && Klick != null) Klick(); }
     public void Takt(double jetzt) { if (s.Version == version && jetzt - seit < .5) return; version = s.Version; seit = jetzt; bool n = s.Da; if (n == da) return; da = n; Visibility = n ? Visibility.Visible : Visibility.Collapsed; if (n) { b.Opacity = 0; Ui.Blende(b, 1, 180); } }
 }

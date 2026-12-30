@@ -39,7 +39,7 @@ Trommel mit den Fingern	Drum with your fingers
 Was gut war, behältst du	Keep the good bits
 Würfeln	Roll the dice
 Vier Takte zum Verändern	Four bars to play with
-Spiel los. Mit dem roten Knopf nimmst du auf.	Off you go. The red button records.
+Spiel los. War es gut, tipp auf „Das behalten!“	Off you go. If it was good, tap “Keep that!”
 Danke, ich weiß selbst weiter	Thanks, I know what I’m doing
 Und jetzt?	What now?
 Hör links rein. Das Plus legt einen dazu.	Have a listen on the left. The plus adds one.
@@ -97,9 +97,9 @@ Moin im Studio! Hier kannst du live spielen, an Klängen drehen und aus deiner S
 Live spielen	Play live
 Klang drehen	Shape a sound
 Stimme aufnehmen	Record my voice
-Tipp auf eine Kachel, dann geht es los.	Tap a tile and off you go.
 Klänge für deine Spuren	Sounds for your tracks
 „{0}“ liegt auf den Tasten. Spiel los!	“{0}” is on the keys. Play away!
 Die Spur klingt jetzt nach „{0}“.	The track now sounds like “{0}”.
 Auf die Spur legen	Put it on the track
 Die Aufnahme schneiden, dehnen und zurechtrücken	Cut, stretch and nudge the recording
+Es läuft. Tipp auf andere Kacheln und hör, was passiert.	It’s playing. Tap other tiles and hear what happens.
