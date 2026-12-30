@@ -45,11 +45,13 @@ partial class Fenster {
             { "spiel", () => ProbeSpiel(ok, foto) }, // SpielProbe.cs
             { "erwachsen", () => ProbeErwachsen(ok, foto) }, // ErwachsenProbe.cs
             { "teilen", () => ProbeWeitergeben(ok, foto) }, // TeilenProbe.cs
+            { "fehlt", () => ProbeFehlt(ok, foto) }, // FehltProbe.cs, läuft in „teilen“ mit. Allein ist es in einer halben Minute durch
             { "texte", () => ProbeTexte(ok, foto) }, // TextProbe.cs
             { "anfang", () => ProbeAnfang(ok, foto) }, // AnfangProbe.cs
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
             { "online", () => ProbeOnline(ok, foto) }, // OnlineProbe.cs
             { "aufnahme", () => ProbeAufnahme(ok, foto) }, { "welle", () => ProbeWelle(ok, foto) }, { "behalten", () => ProbeBehalten(ok, foto) }, { "moment", () => ProbeMoment(ok, foto) }, { "hand", () => ProbeHand(ok, foto) }, // AufnahmeProbe.cs, WelleProbe.cs, BehaltenProbe.cs
+            { "oeffnen", () => ProbeOeffnen(ok, foto) }, // OeffnenProbe.cs
             { "mikro", () => ProbeMikro(ok, foto) }, // LauscherProbe.cs
             { "synthalt", () => ProbeSynthAlt(ok) }, { "synth", () => ProbeSynth(ok) }, { "synthmass", () => ProbeSynthMass(ok) }, // SynthProbe.cs
             { "tasten", () => ProbeTasten(ok, foto) } }; // TastenProbe.cs
