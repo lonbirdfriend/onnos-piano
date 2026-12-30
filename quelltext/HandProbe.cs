@@ -38,9 +38,9 @@ partial class Fenster {
         var o = Path.Combine(Path.GetTempPath(), "klavier-hand-" + Process.GetCurrentProcess().Id); var alt = EigeneKlaenge.Ordner; EigeneKlaenge.Ordner = o; Directory.CreateDirectory(o); klang.Laut(0); Func<Func<bool>, int, bool> bis = (f, ms) => { var u = Stopwatch.StartNew(); while (!f() && u.ElapsedMilliseconds < ms) Warte(10); return f(); }; Wechsle("Studio"); bis(() => studio.Bereit, 20000); var song = studio.Text(); int kopfh = Stand.Hole("mikro:kopfhoerer"), verz = Stand.Hole("aufnahme:verzug"); Stand.Setze("aufnahme:verzug", 0);
         KunstMikro m = null; AufnahmeBand.Ersatz = b => m.Los(b); string art = ""; Action<string> bild = n => { Warte(160); foto("aufnahme-" + n + art); };
         // WPF fragt nach, welches Fenster unter dem Punkt liegt. Zwei Prüfungen zugleich stünden sonst an derselben Stelle neben dem Bildschirm
-        double altOben = Top; Top = -9000 - Process.GetCurrentProcess().Id % 8 * 1500; Warte(200);
+        double altOben = Top; int platz = Process.GetCurrentProcess().Id / 4 % 8; Top = -9000 - platz * 1500; /* die Nummern gehen in Vierern */ Warte(200);
         try {
-            Zeitstrahl.TestMaus = true; Point da = new Point(-1, -1); MouseEventHandler merkt = (s, e) => da = e.GetPosition(this); PreviewMouseMove += merkt; Hand("", new Point(321, 234)); Warte(20); PreviewMouseMove -= merkt; ok("Die Probehand steht, wo sie soll: " + da.X.ToString("0") + ", " + da.Y.ToString("0"), Math.Abs(da.X - 321) < 1.5 && Math.Abs(da.Y - 234) < 1.5);
+            Zeitstrahl.TestMaus = true; Point da = new Point(-1, -1); MouseEventHandler merkt = (s, e) => da = e.GetPosition(this); PreviewMouseMove += merkt; for (int i = 0; i < 6; i++) { Hand("", new Point(321, 234)); Warte(20); if (Math.Abs(da.X - 321) < 1.5) break; Top = -9000 - (platz + i + 1) % 8 * 1500; Warte(300); } /* da liegt schon ein fremdes Fenster */ PreviewMouseMove -= merkt; ok("Die Probehand steht, wo sie soll: " + da.X.ToString("0") + ", " + da.Y.ToString("0"), Math.Abs(da.X - 321) < 1.5 && Math.Abs(da.Y - 234) < 1.5);
             for (int finger = 0; finger < 2; finger++) {
                 art = finger == 1 ? "-finger" : ""; Daumen.Hat = fingerStand = finger == 1; FingerNeu(); UpdateLayout(); string wer = finger == 1 ? "Fingergrößen, " : "";
                 // ---------- Tür „Mach was mit deiner Stimme“ ----------
