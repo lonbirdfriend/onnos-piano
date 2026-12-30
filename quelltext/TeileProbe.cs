@@ -6,6 +6,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
+using System.Threading;
 
 namespace Klavier {
 struct Anschlag { public double Schlag; public int Spur, Ton; public override string ToString() { return Schlag.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + ":" + Spur + ":" + Ton; } }
