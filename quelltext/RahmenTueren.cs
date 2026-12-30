@@ -25,6 +25,8 @@ partial class Fenster {
     // Kam gerade ein Klang aus der eigenen Stimme dazu, ist das Nächste, an ihm zu drehen. Einmal, bis das Klangfeld offen war
     string stimmeNeu; int StimmSpur { get { return stimmeNeu == null ? -1 : Enumerable.Range(0, studio.Spuren.Count).Where(i => { var x = SpurInstrument(i); return x != null && x.Synth != null && x.Synth.Aufnahme == stimmeNeu; }).DefaultIfEmpty(-1).Last(); } }
     void KlangDrehen(int n) { if (n < 0 || n >= studio.Spuren.Count) return; if (feldArt != "klang" || feldSpur != n) FeldZeigen("klang", n); SpurAufTasten(n); Hinweis("ph-equalizer-fill", "Zieh den Punkt in eine Ecke und hör, was passiert.", cGruen); }
+    // Beim allerersten Mal ist schon eine Spur zum Drehen gewählt, dann steht der Knopf „Klang“ gleich da
+    void KlangZeigen() { int n = KlangSpurGut; if (n < 0) return; strahl.SpurWahl = n; strahl.InvalidateVisual(); SpurAufTasten(n); }
     void TuerBeat() { TrommelnZeigen(); }
     void TuerSpielen() { tastenWahl = true; StudioTasten(); FussPassen(); Hinweis("ph-piano-keys-fill", "Spiel los. War es gut, tipp auf „Das behalten!“", cGruen); }
     // Vier Takte mit Schlagzeug, Bass und Akkorden aus dem gewählten Paket. Kein ganzer Song, damit noch etwas zu tun bleibt
