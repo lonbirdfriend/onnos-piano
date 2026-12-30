@@ -45,6 +45,7 @@ partial class Fenster {
             { "spiel", () => ProbeSpiel(ok, foto) }, // SpielProbe.cs
             { "erwachsen", () => ProbeErwachsen(ok, foto) }, // ErwachsenProbe.cs
             { "teilen", () => ProbeWeitergeben(ok, foto) }, // TeilenProbe.cs
+            { "fehlt", () => ProbeFehlt(ok, foto) }, // FehltProbe.cs, läuft in „teilen“ mit. Allein ist es in einer halben Minute durch
             { "texte", () => ProbeTexte(ok, foto) }, // TextProbe.cs
             { "anfang", () => ProbeAnfang(ok, foto) }, // AnfangProbe.cs
             { "start", () => ProbeStart(ok, foto) }, // StartProbe.cs
