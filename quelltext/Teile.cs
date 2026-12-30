@@ -30,6 +30,8 @@ partial class Studio {
     public int Schluss { get { return songteile[schlussNr - 1].Bis; } } // Takt, an dem der Song aufhört
     public double SongEnde { get { return teileEigen ? Schluss * Takt : Ende; } } // in Schlägen: So weit spielen Abspielen und Musikdatei
     public bool TeileEigen { get { return teileEigen; } } // false: noch nie eingeteilt, dann ist der ganze Song ein Teil und wächst mit
+    // Der letzte Teil vom Song, wenn er so heißt. Songs behalten ihre Namen, auch wenn das Programm eine andere Sprache spricht
+    static readonly Regex endeName = new Regex(@"^\s*(Schluss|Ende|Outro|Ending|End)( \d+)?\s*$", RegexOptions.IgnoreCase); public bool IstEnde(SongTeil t) { return schlussNr > 1 && songteile.IndexOf(t) == schlussNr - 1 && endeName.IsMatch(t.Name); }
     public bool IstIdee(SongTeil t) { return songteile.IndexOf(t) >= schlussNr; } public bool HatIdeen { get { return songteile.Count > schlussNr; } }
     public SongTeil TeilBei(double schlag) { foreach (var t in songteile) if (schlag < t.Ende - 1e-6) return t; return songteile[songteile.Count - 1]; }
     public string TeilGrund { get; private set; } // warum das Letzte nicht ging, zum Anzeigen; null = ging

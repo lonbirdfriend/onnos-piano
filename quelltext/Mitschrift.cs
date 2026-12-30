@@ -17,9 +17,9 @@ partial class Fenster {
 
     // spaeter: Gleich räumt noch jemand die Hinweise weg, darum erst danach reden
     void MitschriftEnde(bool spaeter = false) {
-        var v = studio.Live; if (!v.Schreibt) return; bool voll = v.Voll; var m = mitschrift ?? new Mitschrift { Name = MitschriftName() }; mitschrift = null; m.Text = v.SchreibFertig(); LiveStand(); Action sag;
+        var v = studio.Live; if (!v.Schreibt) return; bool voll = v.Voll; var m = mitschrift ?? new Mitschrift { Name = MitschriftName() }; mitschrift = null; m.Text = v.SchreibFertig(); LiveStand(); Action sag; var fehlt = v.TastenFehlen ? " " + Spr.T("Ein Teil von deinem Tastenspiel fehlt darin, es war keine Spur mehr frei.") : "";
         if (m.Text == null) { if (spaeter) return; sag = () => Hinweis("st-stift", "Da war nichts zu hören. Es wurde nichts geschrieben.", cGelb); }
-        else if (MitschriftAblegen(m)) sag = () => MitschriftDa(m, voll ? Spr.F("Mehr als {0} Takte passen nicht in einen Song. Dein Set liegt jetzt unter „Deine Songs“.", Studio.MaxTakte) : Spr.T("Dein Set ist jetzt ein Song. Er liegt unter „Deine Songs“."));
+        else if (MitschriftAblegen(m)) sag = () => MitschriftDa(m, (voll ? Spr.F("Mehr als {0} Takte passen nicht in einen Song. Dein Set liegt jetzt unter „Deine Songs“.", Studio.MaxTakte) : Spr.T("Dein Set ist jetzt ein Song. Er liegt unter „Deine Songs“.")) + fehlt);
         else { mitOffen.Add(m); mitWieder = Jetzt + 20; sag = MitschriftKlemmt; }
         if (spaeter) Dispatcher.BeginInvoke(sag); else sag(); }
     void MitschriftDa(Mitschrift m, string satz) { Hinweis("ph-check-bold", satz, cGruen, "Aufmachen", () => MitschriftAuf(m)); }

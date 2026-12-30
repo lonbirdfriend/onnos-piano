@@ -110,6 +110,7 @@ Blenden	Fades
 Rein	In
 Raus	Out
 Dein Set ist jetzt ein Song. Er liegt unter „Deine Songs“.	Your set is now a song. It’s under “Your songs”.
+Ein Teil von deinem Tastenspiel fehlt darin, es war keine Spur mehr frei.	Some of what you played on the keys is missing, because no track was free.
 Mehr als {0} Takte passen nicht in einen Song. Dein Set liegt jetzt unter „Deine Songs“.	No more than {0} bars fit into one song. Your set is now under “Your songs”.
 Dein Set lässt sich nicht sichern. Alles voll? Ich merk es mir solange.	Your set can’t be saved. All full? I’ll remember it for now.
 Jetzt hat es geklappt. Dein Set liegt unter „Deine Songs“.	That worked. Your set is under “Your songs”.
