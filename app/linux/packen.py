@@ -26,7 +26,8 @@ def seite(von, web, fassung):
         shutil.copytree(os.path.join(von, o), os.path.join(web, o), ignore=lambda d, l, o=o, nur=nur: [f for f in l if os.path.isfile(os.path.join(d, f)) and (nur and not f.endswith(nur) or o == 'spielen' and f in ('dienst.js', 'hoeren.js', 'spielen.webmanifest'))])
     os.makedirs(os.path.join(web, 'bild'))
     for f in ('onno-steht.svg', 'favicon.svg'): shutil.copyfile(os.path.join(von, 'bild', f), os.path.join(web, 'bild', f))
-    f = os.path.join(web, 'spielen', 'index.html'); t, n = re.subn(r'<link rel="icon".*?rel="manifest"[^>]*>', '<link rel="icon" href="../bild/favicon.svg" type="image/svg+xml">', lies(f))
+    # Besucherzählung und Angaben für Suchmaschinen (netz/bau.py setzt sie zwischen zwei Marken) gehören nur auf die Webseite
+    f = os.path.join(web, 'spielen', 'index.html'); t = re.sub(r'<title>[^<]*', '<title>Onnos Klavier', re.sub(r'<!-- netz -->.*?<!-- /netz -->\n?', '', lies(f), flags=re.S)); t, n = re.subn(r'<link rel="icon".*?rel="manifest"[^>]*>', '<link rel="icon" href="../bild/favicon.svg" type="image/svg+xml">', t)
     if n != 1: raise SystemExit('spielen/index.html: die Zeile mit den Symbolen sieht anders aus. app/linux/packen.py anpassen')
     schreib(f, t)
     f = os.path.join(web, 'spielen', 'saetze.js'); schreib(f, re.sub(r'windows: "[^"\n]*"', "windows: ''", lies(f))) # das Windows-Programm hilft hier niemandem
@@ -71,6 +72,7 @@ def pruefe(web):
         if not any(f.startswith(n) for f in laufzeit): schlecht.append('spielen/_framework/%s* fehlt' % n)
     for n in ('spielen/index.html', 'spielen/onno.js', 'spielen/inhalt.gz', 'spielen/konto-seite.html', 'klang/motor.js', 'datenschutz.html', 'lizenzen.html', 'en/privacy.html', 'en/licences.html', 'schrift/outfit-regular.woff2'):
         if not os.path.exists(os.path.join(web, *n.split('/'))): schlecht.append(n + ' fehlt')
+    if re.search(r'zaehlung|canonical|_vercel', lies(os.path.join(web, 'spielen', 'index.html'))): schlecht.append('spielen/index.html: Zählung oder Angaben für Suchmaschinen')
     if schlecht: raise SystemExit('So geht das nicht hinaus:\n' + '\n'.join(schlecht[:20]))
 
 AUSFUEHRBAR = ('onnos-klavier', 'onnos-klavier.py', 'einrichten.sh', 'entfernen.sh')
