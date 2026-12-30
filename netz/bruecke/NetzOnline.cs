@@ -12,8 +12,9 @@ static class Online {
     public static void Bluetooth() { Leinwand.B.Sag("bluetooth", ""); } public static void Rechtliches() { Leinwand.B.Sag("rechtliches", ""); }
     static void S(string was) { Leinwand.B.Sag("tafel", was); }
     public static void Board(Fenster f) { S("board"); } public static void Konto(Fenster f) { S("konto"); } public static void Melden(Fenster f) { S("melden\u0001" + f.WoGerade); }
-    public static void Zeigen(Fenster f, string text, string titel) { Leinwand.B.Gib("zeigen", titel ?? "", Encoding.UTF8.GetBytes(text)); }
-    public static void Teilen(Fenster f, string text, string titel, bool unberuehrt) { Leinwand.B.Gib("teilen", titel + (unberuehrt ? "\u0001" : ""), Encoding.UTF8.GetBytes(text)); }
+    public static void Zeigen(Fenster f, string text, string titel) { Leinwand.B.Gib("zeigen", titel ?? "", Encoding.UTF8.GetBytes(Hinaus(f, text))); }
+    public static void Teilen(Fenster f, string text, string titel, bool unberuehrt) { Leinwand.B.Gib("teilen", titel + (unberuehrt ? "\u0001" : ""), Encoding.UTF8.GetBytes(Hinaus(f, text))); }
+    static string Hinaus(Fenster f, string text) { var weg = new System.Collections.Generic.List<string>(); var t = SynthWerk.Teilbar(text, weg); if (weg.Count > 0) f.Sage(string.Join(" ", weg.ToArray())); return t; } // was der Server noch nicht kennt
     public static void Vollbild(bool ja) { Leinwand.B.Sag("vollbild", ja ? "1" : "0"); }
     public static string Andere = "", AndereBild = "ph-desktop-bold", AndereName = "Für Windows laden", AndereSatz = "Zum Installieren, läuft auch ohne Internet";
     // online \0 Konto da \0 Melden da \0 angemeldet \0 Adresse vom Windows-Programm \0 Anmelden geht

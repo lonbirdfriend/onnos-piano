@@ -51,11 +51,11 @@ class Synth {
 }
 
 // Wie weit die vier Regler und der Punkt im Klangfeld verschoben sind. Regler -1 bis 1, 0 = so wie der Klang gebaut ist; X und Y 0 bis 1 von links oben, die Mitte ist neutral
-class Dreh {
+class Klangdreh {
     public double Hell, Anfang, Ende, Wackeln, X = .5, Y = .5; static double G(double x, double a, double b) { return double.IsNaN(x) ? (a + b) / 2 : Math.Max(a, Math.Min(b, x)); }
     public bool Leer { get { return Math.Abs(Hell) < .004 && Math.Abs(Anfang) < .004 && Math.Abs(Ende) < .004 && Math.Abs(Wackeln) < .004 && Math.Abs(X - .5) < .004 && Math.Abs(Y - .5) < .004; } }
     // null = nichts verstellt
-    public static Dreh Neu(Dreh alt, Action<Dreh> tu) { var g = alt == null ? new Dreh() : (Dreh)alt.MemberwiseClone(); tu(g); g.Hell = G(g.Hell, -1, 1); g.Anfang = G(g.Anfang, -1, 1); g.Ende = G(g.Ende, -1, 1); g.Wackeln = G(g.Wackeln, -1, 1); g.X = G(g.X, 0, 1); g.Y = G(g.Y, 0, 1); return g.Leer ? null : g; }
+    public static Klangdreh Neu(Klangdreh alt, Action<Klangdreh> tu) { var g = alt == null ? new Klangdreh() : (Klangdreh)alt.MemberwiseClone(); tu(g); g.Hell = G(g.Hell, -1, 1); g.Anfang = G(g.Anfang, -1, 1); g.Ende = G(g.Ende, -1, 1); g.Wackeln = G(g.Wackeln, -1, 1); g.X = G(g.X, 0, 1); g.Y = G(g.Y, 0, 1); return g.Leer ? null : g; }
 }
 
 // Was nur an diesem Baustein gilt und den Wert der Spur ersetzt. null = wie die Spur
@@ -72,16 +72,16 @@ class Statt {
     // Die Spur, wie sie für diesen Baustein gilt
     public static StudioSpur Auf(StudioSpur s, Fein f) {
         var t = f == null ? null : f.Statt; if (t == null) return s; var x = s.Kopie(); if (t.Laut != null) x.Laut = t.Laut.Value; if (t.Hall != null) x.Hall = t.Hall.Value; if (t.Echo != null) x.Echo = t.Echo.Value; if (t.Schweben != null) x.Schweben = t.Schweben.Value; if (t.Pumpen != null) x.Pumpen = t.Pumpen.Value; if (t.Hell != null) x.Hell = t.Hell.Value;
-        if (t.Anfang != null || t.Ende != null || t.Wackeln != null || t.X != null || t.Y != null) x.Dreh = Dreh.Neu(x.Dreh, g => { g.Anfang = t.Anfang ?? g.Anfang; g.Ende = t.Ende ?? g.Ende; g.Wackeln = t.Wackeln ?? g.Wackeln; g.X = t.X ?? g.X; g.Y = t.Y ?? g.Y; }); return x; }
+        if (t.Anfang != null || t.Ende != null || t.Wackeln != null || t.X != null || t.Y != null) x.Dreh = Klangdreh.Neu(x.Dreh, g => { g.Anfang = t.Anfang ?? g.Anfang; g.Ende = t.Ende ?? g.Ende; g.Wackeln = t.Wackeln ?? g.Wackeln; g.X = t.X ?? g.X; g.Y = t.Y ?? g.Y; }); return x; }
 }
 
 partial class StudioSpur {
-    public Dreh Dreh; public double Pumpen; // Pumpen 0 bis 1: atmet mit der großen Trommel
+    public Klangdreh Dreh; public double Pumpen; // Pumpen 0 bis 1: atmet mit der großen Trommel
     // „Taucher“ und „Hell“ sind ein Regler. Die dunkle Hälfte steht wie eh und je in Dumpf, nur die helle ist neu. So klingen alte Songs wie immer, und dunkel darf auch geteilt werden
-    public double Hell { get { return Dumpf > .004 || Dreh == null ? -Dumpf : Dreh.Hell; } set { Dumpf = Math.Max(0, Math.Min(1, -value)); Dreh = Dreh.Neu(Dreh, g => g.Hell = Math.Max(0, value)); } }
+    public double Hell { get { return Dumpf > .004 || Dreh == null ? -Dumpf : Dreh.Hell; } set { Dumpf = Math.Max(0, Math.Min(1, -value)); Dreh = Klangdreh.Neu(Dreh, g => g.Hell = Math.Max(0, value)); } }
     static string Z(double d) { return d.ToString("0.###", CultureInfo.InvariantCulture); }
     // Eine eigene Zeile im Song, nur wenn etwas verstellt ist
     public string ReglerText(int nr) { var g = Dreh; if (g == null && Pumpen < .004) return null; var l = new List<string> { "regler", nr.ToString(CultureInfo.InvariantCulture) }; Action<string, double, double> z = (n, w, sonst) => { if (Math.Abs(w - sonst) > .0004) l.Add(n + "=" + Z(w)); }; if (g != null) { z("hell", g.Hell, 0); z("anfang", g.Anfang, 0); z("ende", g.Ende, 0); z("wackeln", g.Wackeln, 0); z("x", g.X, .5); z("y", g.Y, .5); } z("pumpen", Pumpen, 0); return l.Count < 3 ? null : string.Join("|", l.ToArray()); }
-    public void ReglerLies(string[] t) { foreach (var x in t.Skip(2)) { int p = x.IndexOf('='); if (p < 1) throw new FormatException(); double v; if (!double.TryParse(x.Substring(p + 1), NumberStyles.Float, CultureInfo.InvariantCulture, out v) || double.IsNaN(v) || double.IsInfinity(v)) throw new FormatException(); var n = x.Substring(0, p); if (n == "pumpen") Pumpen = Math.Max(0, Math.Min(1, v)); else Dreh = Dreh.Neu(Dreh, g => { switch (n) { case "hell": g.Hell = Math.Max(0, v); break; case "anfang": g.Anfang = v; break; case "ende": g.Ende = v; break; case "wackeln": g.Wackeln = v; break; case "x": g.X = v; break; case "y": g.Y = v; break; } }); } }
+    public void ReglerLies(string[] t) { foreach (var x in t.Skip(2)) { int p = x.IndexOf('='); if (p < 1) throw new FormatException(); double v; if (!double.TryParse(x.Substring(p + 1), NumberStyles.Float, CultureInfo.InvariantCulture, out v) || double.IsNaN(v) || double.IsInfinity(v)) throw new FormatException(); var n = x.Substring(0, p); if (n == "pumpen") Pumpen = Math.Max(0, Math.Min(1, v)); else Dreh = Klangdreh.Neu(Dreh, g => { switch (n) { case "hell": g.Hell = Math.Max(0, v); break; case "anfang": g.Anfang = v; break; case "ende": g.Ende = v; break; case "wackeln": g.Wackeln = v; break; case "x": g.X = v; break; case "y": g.Y = v; break; } }); } }
 }
 }
