@@ -9,7 +9,7 @@ using System.Windows.Media;
 
 namespace Klavier {
 partial class TeileLeiste : FrameworkElement {
-    public static double Hoch { get { return Daumen.Hat ? 44 : 34; } } public static readonly Color[] Farben = new[] { "#6C9BF5", "#F2898B", "#7DD181", "#FF9F68", "#B79CF2", "#5CC8D7", "#FF8FD0", "#B8C4CF" }.Select(F.C).ToArray(); public static Color Farbe(SongTeil t) { return Farben[((t.Farbe % 8) + 8) % 8]; }
+    public static double Hoch { get { return Daumen.Hat ? 44 : 34; } } public static readonly Color[] Farben = new[] { "#6C9BF5", "#7DD181", "#FF9F68", "#B79CF2", "#5CC8D7", "#FF8FD0", "#F2898B", "#B8C4CF" }.Select(F.C).ToArray(); public static Color Farbe(SongTeil t) { return Farben[((t.Farbe % 8) + 8) % 8]; }
     // „Teil 3“ heißt auf Englisch „Part 3“, Selbstgetauftes bleibt
     public static string Titel(SongTeil t) { int n; return t.Name.StartsWith("Teil ") && int.TryParse(t.Name.Substring(5), out n) ? Spr.Roh(Spr.F("Teil {0}", n)) : Anzeige.Name(t.Name, true); }
     readonly Studio s; readonly Zeitstrahl z; public Func<IList<SongTeil>> Teile; public Func<int> Schluss; public Func<int> Laeuft; public int Wahl = -1;

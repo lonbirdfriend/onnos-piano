@@ -85,3 +85,4 @@ Womit fängst du an?	Where do you want to start?
 Oder zieh einen Baustein von links herüber.	Or drag a block over from the left.
 gleich	next
 Eine Idee. Im Song spielt sie nicht mit, in Live schon.	An idea. It keeps quiet in the song, but plays in Live.
+Hier hört der Song auf	The song ends here

@@ -25,7 +25,7 @@ partial class LiveBild : FrameworkElement {
     double K { get { return z.Kopf; } } int Spuren { get { return Math.Max(1, s.Spuren.Count); } } public double Zeile { get { return Math.Max(Klein, Math.Min(96, (ActualHeight - Kopfzeile - 2) / Spuren)); } }
     const double Naht = 26, Plus = 4; public double Kopfzeile { get { return Vorn < Teile().Count ? 66 : 50; } } // über den Ideen steht „Ideen“
     int Vorn { get { int n = Schluss(); return Teile().Count(t => t.Von < n); } }
-    public double Breit { get { int n = Math.Max(1, Teile().Count); double platz = ActualWidth - K - Plus - (Vorn < n ? Naht : 0); return Math.Max(112, Math.Min(270, platz / n)); } }
+    public double Breit { get { int n = Math.Max(1, Teile().Count); double platz = ActualWidth - K - Plus - (Vorn < n ? Naht : 0); return Math.Max(112, Math.Min(330, platz / n)); } }
     double Weit { get { return Math.Max(0, Teile().Count * Breit + (Vorn < Teile().Count ? Naht : 0) + Plus - (ActualWidth - K)); } } double Tief { get { return Math.Max(0, Spuren * Zeile - (ActualHeight - Kopfzeile)); } }
     double SX(int i) { return K + i * Breit + (i >= Vorn ? Naht : 0) - abX; } double SY(int i) { return Kopfzeile + i * Zeile - abY; }
     public Rect Ort(int spur, int teil) { return new Rect(SX(teil) + 2, SY(spur) + 2, Breit - 4, Zeile - 4); } public Rect KopfOrt(int teil) { return new Rect(SX(teil) + 2, Kopfzeile - 48, Breit - 4, 44); }
