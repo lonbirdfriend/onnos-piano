@@ -11,7 +11,9 @@ namespace Klavier {
 partial class TeileLeiste : FrameworkElement {
     public static double Hoch { get { return Daumen.Hat ? 44 : 34; } } public static readonly Color[] Farben = new[] { "#6C9BF5", "#7DD181", "#FF9F68", "#B79CF2", "#5CC8D7", "#FF8FD0", "#F2898B", "#B8C4CF" }.Select(F.C).ToArray(); public static Color Farbe(SongTeil t) { return Farben[((t.Farbe % 8) + 8) % 8]; }
     // „Teil 3“ heißt auf Englisch „Part 3“, Selbstgetauftes bleibt
-    public static string Titel(SongTeil t) { int n; return t.Name.StartsWith("Teil ") && int.TryParse(t.Name.Substring(5), out n) ? Spr.Roh(Spr.F("Teil {0}", n)) : Anzeige.Name(t.Name, true); }
+    public static string Titel(SongTeil t) { int n; return t.Name.StartsWith("Teil ") && int.TryParse(t.Name.Substring(5), out n) ? Spr.Roh(Spr.F("Teil {0}", n)) : Fertig(t.Name) ?? Anzeige.Name(t.Name, true); }
+    // „Strophe 2“ heißt auf Englisch „Verse 2“, auch wenn der Song auf Deutsch gebaut ist
+    static readonly System.Text.RegularExpressions.Regex fertig = new System.Text.RegularExpressions.Regex(@"^(Intro|Strophe|Refrain|Zwischenteil|Pause|Schluss)( \d+)?$"); static string Fertig(string n) { var m = Spr.En ? fertig.Match(n) : null; return m == null || !m.Success ? null : Spr.Roh(Spr.T(m.Groups[1].Value) + m.Groups[2].Value); }
     // Passt der Name nicht, wird aus „Refrain 2“ ein „R2“. Ein halber Name sieht kaputt aus, der ganze steht im Hinweis
     static string Kurz(string titel, double platz) { if (StudioBild.Breite(titel, 10.6) <= platz) return titel; var n = Spr.T(titel).Trim(); if (n == "") return titel; var z = new string(n.Reverse().TakeWhile(char.IsDigit).Reverse().ToArray()); var k = Spr.Roh(n.Substring(0, 1).ToUpper() + (z.Length < n.Length ? z : "")); return StudioBild.Breite(k, 10.6) <= platz ? k : Spr.Roh(""); }
     readonly Studio s; readonly Zeitstrahl z; public Func<IList<SongTeil>> Teile; public Func<int> Schluss; public Func<int> Laeuft; public int Wahl = -1;

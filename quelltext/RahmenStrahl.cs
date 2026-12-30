@@ -20,6 +20,7 @@ partial class Zeitstrahl {
     public Func<Color?> TeilFarbe; Brush Bereichsfarbe { get { var c = TeilFarbe == null ? null : TeilFarbe(); return c == null ? F.Sonne : F.Pinsel(c.Value); } }
     // Rechts, wie weit die Spuren gerollt sind
     void RollStrich(DrawingContext d, double oben, double unten) { double h = unten - oben, ganz = Zeile * Reihen; d.DrawRoundedRectangle(F.Zart(F.Text2, .55), null, new Rect(ActualWidth - 6, oben + h * AbY / ganz + 1, 4, Math.Max(16, h * h / ganz - 2)), 2, 2); }
+    public bool AufSpurbild(double x, double z) { return x < Bildmass(z) + 9; }
     double Bildmass(double z) { return Math.Min(Schmal ? 32 : 38, z - 8); }
     // Die gewählte Spur trägt einen Knopf „Klang“. Antippen öffnet das Klangfeld, zur Seite ziehen stellt die Lautstärke, denn die Leiste liegt gleich darunter
     const int KlangZug = 16; public Action<int> KlangKlick; public Func<int> KlangOffen;

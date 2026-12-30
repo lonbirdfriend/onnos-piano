@@ -30,6 +30,7 @@ partial class LiveBild : FrameworkElement {
     double SX(int i) { return K + i * Breit + (i >= Vorn ? Naht : 0) - abX; } double SY(int i) { return Kopfzeile + i * Zeile - abY; }
     public Rect Ort(int spur, int teil) { return new Rect(SX(teil) + 2, SY(spur) + 2, Breit - 4, Zeile - 4); } public Rect KopfOrt(int teil) { return new Rect(SX(teil) + 2, Kopfzeile - 48, Breit - 4, 44); }
     int TeilBei(double x) { if (x < K) return -1; int n = Teile().Count; for (int i = 0; i < n; i++) if (x >= SX(i) && x < SX(i) + Breit) return i; return -1; } int SpurBei(double y) { if (y < Kopfzeile) return -1; int n = (int)Math.Floor((y - Kopfzeile + abY) / Zeile); return n >= s.Spuren.Count ? -2 : n; }
+    public int KlangBei(Point p) { if (p.X < 0 || p.Y < 0 || p.X > ActualWidth || p.Y > ActualHeight) return -1; int n = SpurBei(p.Y); return n == -2 ? s.Spuren.Count : n; }
     public void Halte() { abX = Math.Max(0, Math.Min(Weit, abX)); abY = Math.Max(0, Math.Min(Tief, abY)); }
     public bool HatWas(int spur, SongTeil t) { return s.Bausteine.Any(b => b.Spur == spur && b.Start < t.Ende - 1e-6 && b.Ende > t.Start + 1e-6); }
 
@@ -67,7 +68,7 @@ partial class LiveBild : FrameworkElement {
 
     // ---------- Finger und Maus, jeder für sich. 0 ist die Maus ----------
     public bool Haelt { get { return griffe.Count > 0; } }
-    public void Runter(int id, Point p) { if (zeigt) { zeigt = false; sig = ""; } var g = new Griff { Ab = p, Jetzt = p, Seit = Uhr, Spur = SpurBei(p.Y), Teil = TeilBei(p.X), AbX = abX, AbY = abY }; griffe[id] = g; if (p.X < K && g.Spur >= 0) { g.Teil = -1; if (p.X > K - 40) Stumm(g.Spur); else if (z.KlangTrifft(g.Spur, p, SY(g.Spur), Zeile)) z.KlangKlick(g.Spur); else Kopf(g.Spur); g.Weg = true; } }
+    public void Runter(int id, Point p) { if (zeigt) { zeigt = false; sig = ""; } var g = new Griff { Ab = p, Jetzt = p, Seit = Uhr, Spur = SpurBei(p.Y), Teil = TeilBei(p.X), AbX = abX, AbY = abY }; griffe[id] = g; if (p.X < K && g.Spur >= 0) { g.Teil = -1; if (p.X > K - 40) Stumm(g.Spur); else if (z.KlangTrifft(g.Spur, p, SY(g.Spur), Zeile)) z.KlangKlick(g.Spur); else { z.AufBild = z.AufSpurbild(p.X, Zeile); Kopf(g.Spur); } g.Weg = true; } }
     public void Rueber(int id, Point p) { Griff g; if (id == 0 && !griffe.ContainsKey(0)) { maus = p; int t = TeilBei(p.X), sp = SpurBei(p.Y); Cursor = p.X < K && sp >= 0 || t >= 0 && sp >= -1 ? Cursors.Hand : Cursors.Arrow; return; } if (!griffe.TryGetValue(id, out g)) return; g.Jetzt = p; if (g.Lang) return; if (!g.Weg && (p - g.Ab).Length > 12 && (Weit > 0 || Tief > 0)) g.Weg = true; if (g.Weg && (Weit > 0 || Tief > 0) && g.Ab.X >= K) { abX = g.AbX - (p.X - g.Ab.X); abY = g.AbY - (p.Y - g.Ab.Y); Halte(); } }
     public void Hoch(int id, Point p) { Griff g; if (!griffe.TryGetValue(id, out g)) return; griffe.Remove(id); /* erst danach loslassen: OnLostMouseCapture kommt sofort und räumt den Griff weg */ if (id == 0) ReleaseMouseCapture(); if (g.Weg || g.Lang) return; Tu(g.Spur, g.Teil); }
     void Tu(int spur, int teil) { int n = Teile().Count; if (teil < 0 || teil >= n) return; if (spur == -1) Spalte(teil); else if (spur >= 0) Tippt(spur, teil); }
