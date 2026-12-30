@@ -1,0 +1,111 @@
+# Studio: Aufnehmen, Das behalten, Dehnen und der Reiter Welle
+Ich habe die Klicks nicht gehört. Kopfhörer ab, Lautsprecher lauter, und noch einmal.	I didn’t hear the clicks. Headphones off, speakers up, and once more.
+Vom Mikrofon kam nur Stille. Vielleicht ist es stumm geschaltet?	The microphone sent nothing but silence. Is it muted, perhaps?
+Da war fast nichts zu hören. Geh näher ans Mikrofon und versuch es noch einmal.	There was hardly anything to hear. Move closer to the microphone and try again.
+Auf den Spuren ist kein Platz mehr. Deine Aufnahme liegt als „{0}“ bei deinen Klängen.	There is no room left on the tracks. Your recording is with your sounds as “{0}”.
+Spur {0}, ab Takt {1}	Track {0}, from bar {1}
+Spur {0}, ab Takt {1}, {2}	Track {0}, from bar {1}, {2}
+Der Song läuft mit	The song plays along
+Ich habe Kopfhörer auf	I’m wearing headphones
+Ohne Kopfhörer nimmt das Mikrofon den Song mit auf.	Without headphones the microphone records the song as well.
+Gemessen. Das Mikrofon hört {0} Millisekunden später, das ziehe ich ab.	Measured. The microphone hears {0} milliseconds late, and I take that off.
+Kommen Aufnahmen immer zu spät? Kopfhörer ab, dann höre ich mir selbst beim Klicken zu.	Do your recordings always come in late? Headphones off, and I’ll listen to myself clicking.
+Mikrofon geht auf	Opening the microphone
+Fragt der Browser oder Windows nach dem Mikrofon, sag Ja.	If the browser or Windows asks about the microphone, say yes.
+Aufnahme läuft	Recording
+Zwölf Klicks, und ich höre zu. Bitte nicht mitsingen.	Twelve clicks, and I listen. Please don’t sing along.
+Nach der Vier bist du dran.	After four, it’s your turn.
+Tipp auf den Knopf, wenn du fertig bist. Ich runde auf ganze Takte.	Tap the button when you’re done. I round to whole bars.
+Ich höre von allein auf.	I stop by myself.
+Einen Moment	One moment
+Ich schneide zu	Trimming it
+Das Mikrofon ist schon wieder zu.	The microphone is already off again.
+Ich höre nichts	I can’t hear anything
+Nicht gehört	Didn’t hear it
+Hat nicht geklappt	That didn’t work
+Steckt das Mikrofon? Darf ich es benutzen? Benutzt es gerade ein anderes Programm?	Is the microphone plugged in? Am I allowed to use it? Is another program using it right now?
+Lieber auf den Tasten	Play the keys instead
+Gemessen	Measured
+Das Mikrofon hört {0} Millisekunden später. Ab jetzt ziehe ich das ab.	The microphone hears {0} milliseconds late. From now on I take that off.
+Ziemlich leise. Nächstes Mal näher ran.	Rather quiet. Get closer next time.
+früher	earlier
+später	later
+Sitzt im Takt? Sonst schieb.	Is it in time? If not, slide it.
+{0} Millisekunden früher	{0} milliseconds earlier
+{0} Millisekunden später	{0} milliseconds later
+Ich höre zu	I’m listening
+Noch {0} Sekunden	{0} seconds left
+Das bist du!	That’s you!
+Was soll dein Klang sein? Tipp dich durch, er spielt weiter.	What should your sound be? Tap your way through, it keeps playing.
+Anderes Geräusch	Another noise
+Deine Tasten spielen jetzt auch damit.	Your keys play it now too.
+Nichts gehört	Heard nothing
+Moin sagen, pfeifen, auf den Tisch hauen. Drei Sekunden, dann höre ich von allein auf.	Say hello, whistle, thump the table. Three seconds, then I stop by myself.
+Daraus mache ich was.	I can work with that.
+Ein Geräusch genügt. Den Rest mache ich.	One noise will do. I’ll handle the rest.
+Hab ich	Got it
+Was du gerade gespielt hast, kommt in den Song	Puts what you just played into the song
+Klopf einfach los. Gefällt es dir, behältst du es, und ich rücke es in den Takt.	Just start drumming. If you like it, keep it, and I’ll nudge it into time.
+{0} gestimmt	{0} tuned
+Ich habe nichts gehört. Mach ruhig Krach.	I didn’t hear a thing. Go on, be loud.
+Das hat nicht geklappt. Versuch es noch einmal.	That didn’t work. Try again.
+Der Song ist randvoll. Mach erst eine Spur frei oder fang einen neuen an.	The song is full to the brim. Clear a track first or start a new one.
+Schlichter Beat	Plain beat
+{0} tief	{0} low
+{0} als Trommel	{0} as a drum
+{0} hoch	{0} high
+Behalten. Es liegt da, wo du es gespielt hast.	Kept. It sits right where you played it.
+Behalten: ein Beat, Tempo {0}.	Kept: a beat, tempo {0}.
+Behalten: Tempo {0}, {1}.	Kept: tempo {0}, {1}.
+Behalten, genau so, wie du es gespielt hast.	Kept, exactly as you played it.
+Behalten. Es liegt in „{0}“.	Kept. It’s in “{0}”.
+Im Takt: Jeder Ton rückt auf das nächste Sechzehntel. Wie gespielt: Er bleibt, wo du ihn gespielt hast	In time: every note moves to the nearest sixteenth. As played: it stays where you played it
+Im Kasten. {0} Ton, wie gespielt.	In the can. {0} note, as played.
+Im Kasten. {0} Töne, wie gespielt.	In the can. {0} notes, as played.
+1 Schlag	1 beat
+{0} Schläge	{0} beats
+Dehnen geht bis zu einer Minute. Teil die Aufnahme, dann geht es Stück für Stück.	Stretching works up to one minute. Split the recording and do it piece by piece.
+Hier ist nichts zum Dehnen.	There’s nothing to stretch here.
+Höher und tiefer geht bis zu einer Minute. Teil die Aufnahme, dann geht es Stück für Stück.	Higher and lower works up to one minute. Split the recording and do it piece by piece.
+Dehnen: länger oder kürzer, die Tonhöhe bleibt	Stretch: longer or shorter, the pitch stays
+rückwärts	backwards
+Fängt leise an	Starts quietly
+Wird am Ende leiser	Gets quieter at the end
+Kürzer, die Tonhöhe bleibt	Shorter, the pitch stays
+Länger, die Tonhöhe bleibt	Longer, the pitch stays
+Tiefer, die Länge bleibt	Lower, the length stays
+Höher, die Länge bleibt	Higher, the length stays
+Früher, später	Earlier, later
+Tipp eine Aufnahme an, dann siehst du hier ihre Welle.	Tap a recording and you’ll see its wave here.
+{0} ms früher	{0} ms earlier
+{0} ms später	{0} ms later
+Mehr geht hier nicht.	That’s as far as it goes.
+Kürzer klingt es nur noch nach Hamster.	Any shorter and it just sounds like a hamster.
+{0} Sekunden, {1}	{0} seconds, {1}
+Normal	Normal
+Takt {0}, fertig?	Bar {0}, done?
+Offen	Open
+Wie gespielt	As played
+Das behalten!	Keep that!
+Klick dazu	Add a click
+Verzug messen	Measure the delay
+Pssst	Shhh
+Eins, zwei, drei, vier	One, two, three, four
+Das war sehr leise	That was very quiet
+Im Kasten	In the can
+Gut so	Good
+Oha	Oh my
+Jetzt!	Now!
+Tipp drauf	Tap it
+Dann eben trommeln	Let’s drum instead
+Lieber ohne Mikrofon	Without a microphone, please
+Mein Vorschlag	My suggestion
+So lassen	Leave it
+Andere Melodie	Another tune
+Dehnen	Stretch
+Richtung	Direction
+Blenden	Fades
+4 Takte	4 bars
+8 Takte	8 bars
+Rein	In
+Raus	Out

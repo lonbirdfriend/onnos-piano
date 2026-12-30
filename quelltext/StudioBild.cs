@@ -93,7 +93,7 @@ partial class Zeitstrahl : FrameworkElement {
     public double LeisteOben { get { return Math.Min(ActualHeight - Unten + 4, Lineal + Akkordzeile + Spurhoehe + 5); } }
     void UebersichtBei(double x) { Ab = (x - Kopf) / (ActualWidth - Kopf) * Reicht - Breite / Schlag / 2; Halte(); }
     public void Waehle(Baustein b) { Auswahl.Clear(); Gewaehlt = b; if (b != null) SpurWahl = b.Spur; InvalidateVisual(); if (Waehlt != null) Waehlt(b); }
-    protected override void OnMouseMove(MouseEventArgs e) { if (Zeigerort.Echt) Rueber(Zeigerort.Von(e, this)); } // im Selbsttest stört sonst die echte Maus
+    protected override void OnMouseMove(MouseEventArgs e) { if (Zeigerort.Echt || TestMaus) Rueber(Zeigerort.Von(e, this)); } public static bool TestMaus; // im Selbsttest stört sonst die echte Maus
     public void Rueber(Point p) {
         Zeiger = p; if (RueberMehr(p)) return; if (zug == 0) { var b = Bei(p); int ku = p.X >= Kopf ? -1 : p.Y < Lineal + Akkordzeile ? -2 : SpurBei(p.Y), au = p.X >= Kopf && p.Y >= Lineal && p.Y < Lineal + Akkordzeile ? (int)Math.Floor(B(p.X) / 4) : -1; Cursor = b != null ? AmRand(b, p.X) ? Cursors.SizeWE : Cursors.SizeAll : ku != -1 || au >= 0 || p.Y < Lineal ? Cursors.Hand : Cursors.Arrow; if (b != unter || ku != kopfUnter || au != akkordUnter) { unter = b; kopfUnter = ku; akkordUnter = au; InvalidateVisual(); } return; }
         if (zug == 1 && (p - ab).Length > 4) { zug = 2; Vorher(); if (Waehlt != null) Waehlt(null); InvalidateVisual(); }

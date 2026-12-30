@@ -20,7 +20,7 @@ partial class Klaviatur : FrameworkElement {
         for (int m = Math.Max(0, Ton.Von); m <= Math.Min(127, Ton.Bis); m++) if (!Ton.Schwarz(m) && F.Taste(m, ActualWidth, ActualHeight).Contains(new Point(p.X, 1))) return m; return -1; }
     void Setze(int id, Point p) { int m = Bei(p), alt; if (zeiger.TryGetValue(id, out alt)) { if (alt == m) return; Aus(alt); zeiger.Remove(id); } if (m >= 0) { zeiger[id] = m; An(m, 60 + (int)(50 * Math.Max(0, Math.Min(1, p.Y / ActualHeight)))); } }
     void Loese(int id) { int m; if (zeiger.TryGetValue(id, out m)) { zeiger.Remove(id); Aus(m); } }
-    protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { if (e.StylusDevice != null) return; CaptureMouse(); Setze(-1, e.GetPosition(this)); }
+    protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e) { if (e.StylusDevice != null) return; var p = e.GetPosition(this); /* vor dem Fangen, danach fragt WPF den Zeiger neu ab */ CaptureMouse(); Setze(-1, p); }
     protected override void OnMouseMove(MouseEventArgs e) { if (IsMouseCaptured && zeiger.ContainsKey(-1)) Setze(-1, e.GetPosition(this)); }
     protected override void OnMouseLeftButtonUp(MouseButtonEventArgs e) { Loese(-1); ReleaseMouseCapture(); }
     protected override void OnLostMouseCapture(MouseEventArgs e) { Loese(-1); }

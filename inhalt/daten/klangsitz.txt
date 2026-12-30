@@ -1,0 +1,56 @@
+# Was in den Klangdateien der gewöhnlichen Instrumente steht (Timecent und Cent): Name|Einschwingen|Ausklingen|Filter, ohne Angabe 13500. Damit die Klangregler wissen, wovon sie ausgehen (SynthRegler.cs)
+Flügel|-12000|-387
+Klavier|-12000|-884
+Altes Klavier|-12000|-182
+Western-Saloon|-12000|-52|7931
+80er E-Piano|-12000|-1586
+Cembalo|-12000|0
+Kirchenorgel|-12000|1783
+Jazzorgel|-12000|-617
+Rockorgel|-11959|-617
+Akkordeon|-3986|-2657
+Harfe|-12000|2786
+Kalimba|-12000|316
+Spieluhr|-12000|2169
+Klingende Gläser|-12000|1200
+Handpan|-12000|3600
+Xylophon|-12000|4688
+Glockenspiel|-12000|3216
+Große Glocken|-12000|1200
+Karibische Steel Drums|-12000|2400
+Gitarre|-12000|702
+Lagerfeuer-Gitarre|-11959|-281
+Ukulele|-12000|-1817
+E-Gitarre|-12000|165
+Rockgitarre|-9173|-1586|10223
+Banjo|-12000|-498|11914
+E-Bass|-12000|-1200
+Sitar|-12000|2604
+Geige|-6814|-1586
+Cello|-8857|-884
+Streichorchester|-2772|638
+Gezupfte Geigen|-12000|2400
+Chor|-2470|1018
+Blockflöte|-12000|-1586
+Okarina|-12000|-1586
+Querflöte|-5257|-2400
+Panflöte|-8359|-2084
+Klarinette|-12000|-1586
+Saxophon|-12000|-1200
+Trompete|-7973|-2470|9522
+Blasorchester|-5257|-1122
+Dudelsack|-12000|-1200
+Schlagzeug|-12000|7973
+Trommeln der Welt|-12000|7973
+Elektro-Drums|-12000|7973
+Pauken|-12000|2400
+Videospiel|-12000|-1586
+Weltraum|-12000|1902
+Kobolde|-12000|2400
+Kristallhöhle|-12000|1200
+Traumwelt|-12000|1111
+Himmelschor|-12000|1200
+Maultrommel|-12000|0
+Synth-Bass|-12000|-1200
+Synth-Bläser|-12000|-1200
+Orchester-Knall|-12000|702

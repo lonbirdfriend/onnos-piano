@@ -13,13 +13,13 @@ class SongTeil { public string Name = ""; public int Farbe; public int Von { get
 
 // Was „nur in diesem Teil“ gilt, ersetzt den Wert der Spur. In der Datei sind das Schlüssel mit „hier“ davor, ältere Fassungen überlesen sie
 partial class Fein {
-    public static readonly string[] HierNamen = { "laut", "hall", "echo", "schweben", "dumpf" }; double[] hier; // null = alles wie die Spur, NaN = dieser Wert wie die Spur. Wird nie verändert, nur ersetzt
+    public static readonly string[] HierNamen = { "laut", "hall", "echo", "schweben", "dumpf", "hell", "anfang", "ende", "wackeln", "x", "y", "pumpen" }; const int hierHell = 5; double[] hier; // null = alles wie die Spur, NaN = dieser Wert wie die Spur. Wird nie verändert, nur ersetzt
     public bool HatHier { get { return hier != null; } } public double HierWert(string was) { int i = Array.IndexOf(HierNamen, was); return hier == null || i < 0 ? double.NaN : hier[i]; }
     // Nur aus Fein.Neu heraus. NaN nimmt den Wert zurück
-    public void SetzeHier(string was, double w) { int i = Array.IndexOf(HierNamen, was); if (i < 0) return; var n = hier == null ? new[] { double.NaN, double.NaN, double.NaN, double.NaN, double.NaN } : (double[])hier.Clone(); n[i] = double.IsNaN(w) ? w : Math.Max(0, Math.Min(i == 0 ? 2 : 1, w)); hier = n.All(double.IsNaN) ? null : n; }
+    public void SetzeHier(string was, double w) { int i = Array.IndexOf(HierNamen, was); if (i < 0) return; var n = hier == null ? Enumerable.Repeat(double.NaN, HierNamen.Length).ToArray() : (double[])hier.Clone(); n[i] = double.IsNaN(w) ? w : Math.Max(i >= hierHell && i < hierHell + 4 ? -1 : 0, Math.Min(i == 0 ? 2 : 1, w)); if (i == hierHell) n[4] = double.NaN; else if (i == 4) n[hierHell] = double.NaN; /* „Taucher“ und „Hell“ sind ein Regler */ hier = n.All(double.IsNaN) ? null : n; }
     string HierText(string vor, string name) { var r = new StringBuilder(); if (hier != null) for (int i = 0; i < hier.Length; i++) if (!double.IsNaN(hier[i])) r.Append(vor + (name == "" ? "h" : name) + HierNamen[i] + "=" + Z(hier[i])); return r.ToString(); }
     void HierLies(string was, string w) { double v; if (Array.IndexOf(HierNamen, was) < 0) return; if (!double.TryParse(w, NumberStyles.Float, CultureInfo.InvariantCulture, out v) || double.IsNaN(v) || double.IsInfinity(v)) throw new FormatException(); SetzeHier(was, v); }
-    public StudioSpur Hier(StudioSpur s) { if (hier == null || s == null) return s; var x = s.Kopie(); if (!double.IsNaN(hier[0])) x.Laut = hier[0]; if (!double.IsNaN(hier[1])) x.Hall = hier[1]; if (!double.IsNaN(hier[2])) x.Echo = hier[2]; if (!double.IsNaN(hier[3])) x.Schweben = hier[3]; if (!double.IsNaN(hier[4])) x.Dumpf = hier[4]; return x; }
+    public StudioSpur Hier(StudioSpur s) { if (hier == null || s == null) return s; var x = s.Kopie(); if (!double.IsNaN(hier[0])) x.Laut = hier[0]; if (!double.IsNaN(hier[1])) x.Hall = hier[1]; if (!double.IsNaN(hier[2])) x.Echo = hier[2]; if (!double.IsNaN(hier[3])) x.Schweben = hier[3]; if (!double.IsNaN(hier[4])) x.Dumpf = hier[4]; if (!double.IsNaN(hier[hierHell])) x.Hell = hier[hierHell]; var h = hier; Func<int, double, double> o = (i, w) => double.IsNaN(h[i]) ? w : h[i]; for (int i = hierHell + 1; i < hierHell + 6; i++) if (!double.IsNaN(h[i])) { x.Dreh = Klangdreh.Neu(x.Dreh, g => { g.Anfang = o(6, g.Anfang); g.Ende = o(7, g.Ende); g.Wackeln = o(8, g.Wackeln); g.X = o(9, g.X); g.Y = o(10, g.Y); }); break; } x.Pumpen = o(11, x.Pumpen); return x; }
 }
 
 partial class Studio {
@@ -118,7 +118,7 @@ partial class Studio {
     // Schneidet die Bausteine einer Spur an den Grenzen und gibt sie her, für Klang und Noten, die nur hier gelten sollen. Merke() macht der Aufrufer, einmal je Handgriff, und danach Neu()
     public List<Baustein> NurHier(int spur, SongTeil t) { SchneideSpur(spur, t.Start); SchneideSpur(spur, t.Ende); return ImTeil(spur, t); }
     public List<Baustein> ImTeil(int spur, SongTeil t) { return Bausteine.Where(b => b.Spur == spur && b.Start < t.Ende - 1e-6 && b.Ende > t.Start + 1e-6).OrderBy(b => b.Start).ToList(); }
-    // was: laut (bis 2), hall, echo, schweben, dumpf (bis 1). NaN nimmt es zurück, dann gilt wieder die Spur
+    // was: laut (bis 2), hall, echo, schweben, dumpf, pumpen, x, y (0 bis 1), hell, anfang, ende, wackeln (-1 bis 1). NaN nimmt es zurück, dann gilt wieder die Spur
     public void KlangHier(int spur, SongTeil t, string was, double wert) { foreach (var b in NurHier(spur, t)) b.Fein = Fein.Neu(b.Fein, f => f.SetzeHier(was, wert)); Neu(); }
     public double KlangHier(int spur, SongTeil t, string was) { var l = ImTeil(spur, t).Select(b => b.Fein == null ? double.NaN : b.Fein.HierWert(was)).ToList(); return l.Count == 0 || l.Any(x => x != l[0]) ? double.NaN : l[0]; } // NaN = wie die Spur
     public bool KlangNurHier(int spur, SongTeil t) { return ImTeil(spur, t).Any(b => b.Fein != null && b.Fein.HatHier); }

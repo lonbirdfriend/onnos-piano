@@ -1,0 +1,38 @@
+# Klangfeld: die vier Ecken je Klangart (SynthRegler.cs)
+Rund	Round
+Knurrig	Growly
+Trocken	Dry
+Blubbernd	Bubbly
+Nebel	Fog
+Sonne	Sunshine
+Ganz nah	Up close
+Wellen	Waves
+Sanft	Gentle
+Frech	Cheeky
+Getupft	Dotted
+Verträumt	Dreamy
+Holzig	Woody
+Glitzernd	Sparkly
+Kurz	Short
+Weit weg	Far away
+Samt	Velvet
+Eis	Ice
+Teelöffel	Teaspoon
+Kirchturm	Church tower
+Hinterm Deich	Behind the dyke
+Direkt am Ohr	Right in your ear
+Zappelig	Fidgety
+Endlos	Endless
+Hell und klar	Bright and clear
+Kuschelig	Cosy
+# Klangarten
+Bass	Bass
+Fläche	Pad
+Lead	Lead
+Zupfer	Pluck
+Glocke	Bell
+Effekt	Effect
+# Teilen (SynthWerk.cs)
+Selbst gebaute Klänge, dafür spielt der ähnlichste Werksklang	Home-made sounds, the most similar built-in one plays instead
+Klangregler und Pumpen	Sound controls and pumping
+Das kommt nicht mit: {0}	This stays behind: {0}
