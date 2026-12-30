@@ -104,7 +104,7 @@ class Griff : IDisposable {
 
 // Fehlt oder klemmt eine Klangdatei, sagt es das Programm und macht mit dem Rest weiter
 partial class Fenster {
-    string[] stumme = new string[0]; List<Instrument> KlaengeDa(List<Instrument> alle) { var da = alle.Where(i => File.Exists(i.Datei)).ToList(); stumme = alle.Except(da).Select(i => i.Name).ToArray(); if (da.Count == 0) throw new Exception(Spr.F("Im Ordner „klaenge“ fehlen die Klänge. Installiere {0} einfach noch einmal, deine Songs und dein Spielstand bleiben.", Person.Programm)); return da; }
+    string[] stumme = new string[0]; List<Instrument> KlaengeDa(List<Instrument> alle) { var da = alle.Where(i => File.Exists(i.Datei)).ToList(); stumme = alle.Except(da).Select(i => i.Name).ToArray(); if (da.Count == 0) throw new Exception(Spr.F("Im Ordner „klaenge“ fehlen die Klänge. Installiere {0} einfach noch einmal, deine Songs und dein Spielstand bleiben.", Person.Programm)); da.AddRange(SynthWerk.Alle); return da; }
     void KlangMelden(string t) { if (titel != null) OnnoGleich(1, () => KlangMelden(t)); else Hinweis("ph-x-bold", t, F.C("#FF5D6C")); }
     void KlangHorchen() { klang.Meldung = t => Dispatcher.BeginInvoke(new Action(() => KlangMelden(t))); if (stumme.Length > 0) KlangMelden(Spr.F("Es fehlen Klänge ({0}). Installiere {1} einfach noch einmal, deine Songs und dein Spielstand bleiben.", string.Join(", ", stumme.Take(3).Select(n => Spr.T(n)).ToArray()) + (stumme.Length > 3 ? " …" : ""), Person.Programm)); }
 }
