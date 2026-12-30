@@ -29,7 +29,6 @@ In dieser Kachel ist kein Platz mehr.	This tile is full.
 „{0}“ liegt bei den Ideen.	“{0}” is with the ideas.
 Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.	I’m writing it down. Tap again when the song is finished.
 Da war nichts zu hören. Es wurde nichts geschrieben.	There was nothing to hear, so nothing got written.
-Dein Set ist jetzt ein Song.	Your set is now a song.
 Fertig, alles aus deinem Material. Ändere, was du willst.	Done, all from your own material. Change whatever you like.
 Nimmt nur, was du schon hast, und verteilt es: ruhig anfangen, voller werden, einmal Luft holen, Schluss.	Uses only what you already have and spreads it out: start quietly, fill up, take one breath, finish.
 Sie kommen als Ideen hinter deinen Song. Tempo und Tonart passen sich an.	They land behind your song as ideas. Tempo and key adapt.
