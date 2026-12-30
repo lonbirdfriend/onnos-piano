@@ -76,10 +76,13 @@ class KlangFeld : Griffstueck {
         // Je näher an einer Ecke, desto heller leuchtet sie
         double[] nah = { (1 - X) * (1 - Y), X * (1 - Y), (1 - X) * Y, X * Y }; double r = 2 * Math.Max(Math.Abs(X - .5), Math.Abs(Y - .5)); for (int i = 0; i < 4; i++) { double st = nah[i] * r; if (st > .02) d.DrawEllipse(F.Zart(F.Pinsel(c), .34 * st), null, new Point(i % 2 == 0 ? 0 : w, i < 2 ? 0 : h), w * .42, h * .6); }
         var p = OrtVon(X, Y); var fein = new Pen(F.B("#26FFFFFF"), 1); d.DrawLine(fein, new Point(p.X, 0), new Point(p.X, h)); d.DrawLine(fein, new Point(0, p.Y), new Point(w, p.Y)); Welle(d, w, h, c);
-        for (int i = 0; i < 4; i++) { bool re = i % 2 == 1; double gr = 13.5, br = StudioBild.Breite(Ecken[i], gr), platz = w / 2 - 16; F.Schreibe(d, Spr.Roh(Ecken[i]), re ? Math.Max(w / 2 + 4, w - 11 - br) : 11, i < 2 ? 14 : h - 14, br > platz ? gr * platz / br : gr, F.Zart(F.Text, .62 + .38 * Math.Min(1, 2 * nah[i] * r)), false); }
+        for (int i = 0; i < 4; i++) { bool re = i % 2 == 1; double gr = 13.5, br = StudioBild.Breite(Ecken[i], gr), platz = w / 2 - 16; double wx = re ? Math.Max(w / 2 + 4, w - 11 - br) : 11; F.Schreibe(d, Spr.Roh(Ecken[i]), wx, WortHoch(p, i < 2, wx, wx + Math.Min(br, platz), h), br > platz ? gr * platz / br : gr, F.Zart(F.Text, .62 + .38 * Math.Min(1, 2 * nah[i] * r)), false); }
         if (Unten != null) { double b = Math.Min(w - 30, StudioBild.Breite(Unten, 12) + 20); d.DrawRoundedRectangle(F.Sonne, null, new Rect((w - b) / 2, 5, b, 19), 9, 9); StudioBild.Passend(d, Unten, (w - b) / 2 + 10, 14.5, 12, b - 18, F.Dunkel); }
         double g = Daumen.Hat ? 14 : 11; d.DrawEllipse(F.Zart(F.Pinsel(c), .35), null, p, g + (Haelt ? 11 : 5), g + (Haelt ? 11 : 5)); d.DrawEllipse(Haelt ? F.Text : F.Pinsel(F.Misch(c, Colors.White, .55)), new Pen(F.Dunkel, 2), p, g, g); d.Pop(); }
 
+    // Steht der Punkt auf einem Wort, macht es Platz: nach innen, gerade so weit, dass man es lesen kann
+    double Weg { get { return (Daumen.Hat ? 14 : 11) + 17; } }
+    public double WortHoch(Point p, bool oben, double von, double bis, double h) { double y = oben ? 14 : h - 14, dx = Math.Max(0, Math.Max(von - p.X, p.X - bis)), nah = Math.Max(0, Math.Min(1, (Weg - dx) / 12)), dy = oben ? p.Y - y : y - p.Y; if (dy >= Weg - 4) return y; nah *= Math.Min(1, (Weg - 4 - dy) / 6); double um = (dy + Weg) * nah; return oben ? y + um : y - um; }
     // Hinter allem ein ruhiges Bild je Klangart
     void Bild(DrawingContext d, double w, double h, Color c) {
         var s = new Pen(F.Zart(F.Pinsel(c), .2), 1.6); var f = F.Zart(F.Pinsel(c), .1);

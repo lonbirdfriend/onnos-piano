@@ -108,12 +108,16 @@ partial class Fenster {
         return new Tour { Name = "programm", Schritte = l, Anfang = () => { if (tab != "Instrumente") Wechsle("Instrumente"); }, Ende = durch => { if (durch) Stand.Merke("tour:programm", 1); } }; }
 
     // ---------- Nur auf Frage ----------
-    // Beim ersten Besuch im Studio. „Später“ fragt beim nächsten Programmstart noch einmal, „Nicht mehr fragen“ und ein gesehener Rundgang beenden das für immer
-    bool tourGefragt; bool TourOffen { get { return !tourGefragt && Stand.Hole("tour:nie") == 0 && Stand.Hole("tour:song") == 0; } }
+    // Beim ersten Öffnen sagt Onno einmal, was das Studio kann, mit drei Sprüngen dahin. Danach fragt er nie wieder; die Rundgänge stehen hinter dem Fragezeichen
+    bool tourGefragt, studioErst; bool TourOffen { get { return !tourGefragt && Stand.Hole("studio:neu") == 0; } }
     void TourFragen() { if (Program.Test || tour != null || !TourOffen) return; OnnoGleich(.7, () => { if (tab != "Studio" || tour != null || decke.Visibility == Visibility.Visible || studio.Spielt || studio.NimmtAuf || !TourOffen) return; HinweisWeg(); TourStart(TourFrage()); }); }
     Tour TourFrage() {
-        tourGefragt = true; var l = new List<TourSchritt>(); l.Add(new TourSchritt { Text = "Moin im Studio! Hier baust du eigene Songs. Zeig ich dir das kurz? Dauert keine drei Minuten.", Haltung = "wink", Seite = "Studio", Hell = true, Knopf = "Ja, zeig mal", Nie = "Nicht mehr fragen", Danach = () => TourStart(TourSong()) });
-        l.Add(new TourSchritt { Text = "Alles klar, ich frag nicht mehr. Wenn du mich doch brauchst: Hier oben ist das Fragezeichen.", Ziele = new[] { "frage" }, Seite = "Studio", Hell = true, Knopf = "Alles klar" }); return new Tour { Name = "frage", Frage = true, Schritte = l }; }
+        tourGefragt = true; Stand.Setze("studio:neu", 1); Func<string, string, Action, Sprung> s = (z, t, tu) => new Sprung { Zeichen = z, Text = t, Tu = tu };
+        return new Tour { Name = "frage", Frage = true, Schritte = new List<TourSchritt> { new TourSchritt { Text = studioErst ? "Moin im Studio! Hier kannst du live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?" : "Moin! Dein Studio kann jetzt mehr: live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?", Haltung = "wink", Seite = "Studio", Hell = true,
+            Wahl = new[] { s("ph-squares-four-fill", "Live spielen", SprungLive), s("ph-equalizer-fill", "Klang drehen", () => KlangDrehen(KlangSpurGut)), s("st-mikro", "Stimme aufnehmen", TuerStimme) } } } }; }
+    void SprungLive() { if (!LiveAn) Umschalten(true); if (LiveAn && !studio.Spielt) Hinweis("ph-play-fill", "Tipp auf eine Kachel, dann geht es los.", cGruen); }
+    // Woran sich gut drehen lässt: die gewählte Spur, sonst eine mit eigenem Klang, sonst die erste, die Töne spielt
+    int KlangSpurGut { get { Func<int, bool> geht = i => { bool beat; return i >= 0 && i < studio.Spuren.Count && !SpurFest(i, out beat) && !KlangTrommel(i) && SpurInstrument(i) != null; }; if (geht(strahl.SpurWahl)) return strahl.SpurWahl; var l = Enumerable.Range(0, studio.Spuren.Count).Where(geht).ToList(); return l.Where(i => SpurInstrument(i).Synth != null).Concat(l).DefaultIfEmpty(0).First(); } }
     Button tourKnopf; Button TourKnopf() { tourKnopf = Ui.Knopf("ph-question-bold", null, TourAuswahl); tourKnopf.Width = tourKnopf.Height = 38; tourKnopf.Background = F.Flaeche; tourKnopf.Margin = new Thickness(14, 0, -8, 0); tourKnopf.ToolTip = Ui.Text("Onno zeigt dir, wie alles geht", 13, F.Dunkel); return tourKnopf; }
     void TourAuswahl() {
         if (tour != null) TourAus(false); bool eng = ActualHeight < 640; var s = Ui.Spalte(Ui.Rand(Ui.Fett("Was soll ich dir zeigen?", 26), 0, 0, 44, 4), Ui.Rand(Ui.Text("Du klickst selbst, Onno sagt wo. Aufhören geht jederzeit.", 16, F.Text2), 0, 0, 0, eng ? 8 : 14));

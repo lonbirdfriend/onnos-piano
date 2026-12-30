@@ -93,3 +93,9 @@ Als Musikdatei§teilen	As a music file
 Trotzdem teilen	Share anyway
 Dreh an deinem Klang	Shape your sound
 Zieh den Punkt in eine Ecke und hör, was passiert.	Drag the dot into a corner and hear what happens.
+Moin! Dein Studio kann jetzt mehr: live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?	Hello! Your Studio can do more now: play live, shape sounds and turn your voice into music. What would you like first?
+Moin im Studio! Hier kannst du live spielen, an Klängen drehen und aus deiner Stimme Musik machen. Was magst du zuerst?	Welcome to the Studio! Here you can play live, shape sounds and turn your voice into music. What would you like first?
+Live spielen	Play live
+Klang drehen	Shape a sound
+Stimme aufnehmen	Record my voice
+Tipp auf eine Kachel, dann geht es los.	Tap a tile and off you go.
