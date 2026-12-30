@@ -28,6 +28,7 @@ partial class Fenster {
         var r = Ui.Reihe(songLive, studioSpiel, studioAnfang, studioKreis, soBehalten, mitschreiben, roterKnopf, tempoKnopf, PasstKnopf(), behaltenPlatz = new Border { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(8, 0, 0, 0) });
         // Wo nur ein Zeichen steht, sagt ein langer Druck (oder die rechte Maustaste), was es tut
         foreach (var b0 in new[] { studioAnfang, studioKreis, soBehalten, mitschreiben, tempoKnopf, passtKnopf }) { var b = b0; b.MouseRightButtonUp += (s, e) => { if (b == passtKnopf && LiveAn && passtAn) { e.Handled = true; PasstWahlZeigen(); return; } var t = b.ToolTip as TextBlock; if (t == null) return; e.Handled = true; BlaseZeigen(b, Ui.Text(Spr.Roh(t.Text), 14)); }; }
+        behaltenPlatz.SizeChanged += (s, e) => { if (hinweisLuecke && hinweis.Opacity > 0) Dispatcher.BeginInvoke(new Action(HinweisOrt)); };
         r.Visibility = Visibility.Collapsed; return r; }
     // Rechts in der Fußleiste: die Tasten herbeiholen
     UIElement TastenKnopf() { tastenKnopf = Ui.Knopf("ph-piano-keys-fill", null, () => { tastenWahl = tasten.Visibility != Visibility.Visible; StudioTasten(); FussPassen(); }); tastenKnopf.Margin = new Thickness(0, 0, 10, 0); tastenKnopf.Visibility = Visibility.Collapsed; return tastenKnopf; }
