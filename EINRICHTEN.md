@@ -6,7 +6,7 @@ Name, Anschrift, Kontakt und Adressen stehen an einer Stelle: `inhalt/daten/kauf
 
 1. `inhalt/daten/kauf.txt` ausfüllen. Alles darin ist danach öffentlich. `quellen` ist die Seite mit den Quelltexten von FluidSynth, libsndfile, mpg123 und LAME. Die LGPL verlangt, dass man sie dort bekommt, wo es auch das Programm gibt. Den Release `quellen-1` mit den Archiven legt der Ablauf „Quelltexte“ (`.github/workflows/quellen.yml`) auf Knopfdruck an.
 2. `werkzeug\schluessel-anlegen.ps1` ausführen. Der öffentliche Teil landet in `inhalt/daten/update.txt` und kommt ins Projekt. Der geheime Teil landet im Ordner `.geheim` in deinem Benutzerordner und kommt nie ins Projekt. Dieses Programm braucht ein eigenes Schlüsselpaar.
-3. Bei GitHub unter Settings, Environments eine Umgebung `release` anlegen. Dort als Secret `UPDATE_SCHLUESSEL` den Inhalt der geheimen Datei eintragen, dich als „Required reviewer“ setzen und unter „Deployment branches and tags“ nur Tags `v*` zulassen. So startet keine Veröffentlichung ohne dein Ja.
+3. Bei GitHub unter Settings, Environments eine Umgebung `release` anlegen. Dort als Secret `UPDATE_SCHLUESSEL` den Inhalt der geheimen Datei eintragen, unter „Deployment branches and tags“ nur Tags `v*` zulassen und dich auf Wunsch als „Required reviewer“ setzen. Dann startet keine Veröffentlichung ohne dein Ja.
 4. Unter Settings, Code security „Private vulnerability reporting“ einschalten, darauf verweist SECURITY.md.
 5. Unter Settings, Rules die Tags `v*` für alle anderen sperren.
 6. Neue Fassung: `git tag v1.2`, dann `git push origin v1.2`. Der Ablauf „Veröffentlichen“ baut, prüft, unterschreibt und legt den Release mit `Onnos-Klavier-Setup.exe` an.

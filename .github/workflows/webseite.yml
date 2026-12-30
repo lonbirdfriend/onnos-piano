@@ -40,6 +40,8 @@ jobs:
           node-version: 22
       - name: Bauen wie bei Vercel
         run: bash netz/vercel.sh && du -sh fertig fertig/spielen/_framework
+      - name: Passt der Bau noch in die Apps und das Linux-Paket? # sonst fällt es erst beim Veröffentlichen auf. Ohne CI, weil hier die Kontoangaben fehlen dürfen
+        run: CI= python3 app/bau.py --von fertig --nach probe/app && CI= python3 app/linux/packen.py --von fertig --nach probe/linux --nur-ordner
       - name: Im echten Browser starten
         run: |
           node netz/probe/vorschau.mjs fertig 8795 & sleep 2
