@@ -103,3 +103,5 @@ Die Spur klingt jetzt nach „{0}“.	The track now sounds like “{0}”.
 Auf die Spur legen	Put it on the track
 Die Aufnahme schneiden, dehnen und zurechtrücken	Cut, stretch and nudge the recording
 Es läuft. Tipp auf andere Kacheln und hör, was passiert.	It’s playing. Tap other tiles and hear what happens.
+Song	Song
+Instrument	Instrument
