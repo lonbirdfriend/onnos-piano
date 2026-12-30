@@ -7,11 +7,11 @@ using System.Linq;
 namespace Klavier {
 // Laenge in Takten, wenn das Material es hergibt. Die letzte Zeile bekommt noch einen Takt mit einem gemeinsamen Schlusston
 class Songform {
-    public string Id, Name, Satz; internal string[] Plan; public int Takte { get { return Plan.Sum(x => int.Parse(x.Split(':')[1])) + 1; } }
+    public string Id; string name, satz; public string Name { get { return Spr.T(name); } } public string Satz { get { return Spr.T(satz); } } internal string[] Plan; public int Takte { get { return Plan.Sum(x => int.Parse(x.Split(':')[1])) + 1; } }
     public static readonly Songform[] Alle = {
-        new Songform { Id = "kurz", Name = "Kurz", Satz = "Eine gute Minute, zum Vorzeigen", Plan = new[] { "intro:4", "strophe:8", "refrain:8", "luft:4", "refrain:8", "schluss:4" } },
-        new Songform { Id = "ganz", Name = "Ganzer Song", Satz = "Zwei Strophen, drei Refrains, einmal Luft holen", Plan = new[] { "intro:4", "strophe:8", "refrain:8", "strophe2:8", "refrain:8", "luft:8", "refrain:16", "schluss:4" } },
-        new Songform { Id = "tanz", Name = "Zum Tanzen", Satz = "Baut sich langsam auf, macht Pause und kommt groß zurück", Plan = new[] { "aufbau:16", "refrain:16", "luft:8", "strophe2:8", "refrain:16", "abbau:8" } } };
+        new Songform { Id = "kurz", name = "Kurz", satz = "Eine gute Minute, zum Vorzeigen", Plan = new[] { "intro:4", "strophe:8", "refrain:8", "luft:4", "refrain:8", "schluss:4" } },
+        new Songform { Id = "ganz", name = "Ganzer Song", satz = "Zwei Strophen, drei Refrains, einmal Luft holen", Plan = new[] { "intro:4", "strophe:8", "refrain:8", "strophe2:8", "refrain:8", "luft:8", "refrain:16", "schluss:4" } },
+        new Songform { Id = "tanz", name = "Zum Tanzen", satz = "Baut sich langsam auf, macht Pause und kommt groß zurück", Plan = new[] { "aufbau:16", "refrain:16", "strophe2:8", "luft:8", "refrain:16", "abbau:8" } } };
 }
 class Vorschlag { public string Id, Name; } // ohnebass, nurakkorde, ohnebeat, pause
 class Geholt { public readonly List<SongTeil> Teile = new List<SongTeil>(); public readonly List<string> Hinweise = new List<string>(); }

@@ -73,9 +73,9 @@ partial class Ablauf {
     void Versetze(int c, int n) { versatz[c] = n; foreach (int x in new[] { c, c + Studio.EchoAb }) { k.Formen(x, 0, n % 32768); k.Formen(x, 4, n / 32768); } }
     int Grund(SEr n) { int r = 0; foreach (var t in Teile) { if (t.Von > n.T + 1e-6) break; if (t.K == n.K) r = t.Proben; } return r; } // Versatz einer geteilten Aufnahme
     void Vorn(SEr n) { mitten[n.K] = n.Schnitt; k.Formen(n.K, 34, n.Schnitt ? 3200 : 0); Versetze(n.K, Grund(n)); }
-    void Folge(double p) {
+    Teil[] kanaeleVon; int[] meine; void Folge(double p) {
         var l = Teile; if (l.Length == 0) return; Array.Clear(zuletzt, 0, Bis_); foreach (var t in l) { if (t.Von >= p - 1e-9) break; zuletzt[t.K] = t; }
-        for (int c = Studio.ErsterKanal; c < Bis_; c++) { var t = zuletzt[c]; if (t == null || Spuren == null || t.Spur >= Spuren.Count) continue; if (t.Geteilt && gesetzt[c] != t.Fein) { gesetzt[c] = t.Fein; Studio.Stelle(k, c, Spuren[t.Spur], t); Unklar(c); }
+        if (l != kanaeleVon) { kanaeleVon = l; meine = l.Select(t => t.K).Distinct().ToArray(); } foreach (int c in meine) { var t = zuletzt[c]; if (t == null || Spuren == null || t.Spur >= Spuren.Count) continue; if (t.Geteilt && gesetzt[c] != t.Fein) { gesetzt[c] = t.Fein; Studio.Stelle(k, c, Spuren[t.Spur], t); Unklar(c); }
             if (t.Proben != versatz[c] && !mitten[c]) Versetze(c, t.Proben);
             double x = Spuren[t.Spur].Wert(p); if (t.Fein != null) { if (t.Fein.Ein > .01) x *= Math.Max(0, Math.Min(1, (p - t.BVon) / t.Fein.Ein)); if (t.Fein.Aus > .01) x *= Math.Max(0, Math.Min(1, (t.BBis - p) / t.Fein.Aus)); } double trocken = 1; Effekte(c, Spuren[t.Spur], t, p, ref x, ref trocken); int v = Pegel(x * trocken), ve = Pegel(x); if (v != pegel[c]) { pegel[c] = v; k.Regler(c, 11, v); } if (ve != pegelEcho[c]) { pegelEcho[c] = ve; k.Regler(c + Studio.EchoAb, 11, ve); } } }
     static int Pegel(double x) { return (int)Math.Round(127 * Math.Sqrt(Math.Max(0, Math.Min(1, x)))); }

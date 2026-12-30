@@ -1,0 +1,45 @@
+# Teile, Live und Songdatei mit Klängen (Teile.cs, TeileBau.cs, Live.cs, SongKlaenge.cs)
+Teil {0}	Part {0}
+Strophe	Verse
+Intro	Intro
+Zwischenteil	Bridge
+Zwischenteil {0}	Bridge {0}
+Schluss	Ending
+Idee	Idea
+Dafür fehlen {0} Takte. Ein Song hat höchstens {1}, Ideen zählen mit. Lösch einen Teil, den du nicht brauchst.	That needs {0} more bars. A song has {1} at most, ideas included. Delete a part you don’t need.
+Noch Platz für {0} Takte. Ideen zählen mit.	Room for {0} more bars. Ideas count too.
+Mindestens ein Teil muss im Song bleiben.	At least one part has to stay in the song.
+Kurz	Short
+Eine gute Minute, zum Vorzeigen	A good minute, for showing off
+Ganzer Song	Full song
+Zwei Strophen, drei Refrains, einmal Luft holen	Two verses, three choruses, one breather
+Zum Tanzen	For dancing
+Baut sich langsam auf, macht Pause und kommt groß zurück	Builds up slowly, takes a break and comes back big
+Hier ist noch nichts, woraus ein Song werden könnte.	There’s nothing here yet that could become a song.
+Mit deinen Teilen würde der Song {0} Takte lang, höchstens {1} gehen. Nimm eine kürzere Form.	With your parts the song would be {0} bars long, {1} is the most. Pick a shorter form.
+„{0}“ passte nicht mehr dahinter. Ein Schritt zurück holt es wieder.	“{0}” didn’t fit after it any more. Undo brings it back.
+Ohne Bass	Without bass
+Nur Akkorde	Chords only
+Ohne Beat	Without beat
+Pause vor dem Schluss	Pause before the end
+„{0}“ passte nicht mehr hinein, dafür fehlen {1} Takte.	“{0}” didn’t fit, it needs {1} more bars.
+In dem Song ist nichts zum Holen.	There’s nothing to fetch in that song.
+Aufnahmen und Loops behalten ihre Tonhöhe. Klingt eine schief, stell sie höher oder tiefer.	Recordings and loops keep their pitch. If one sounds off, move it up or down.
+Mehr als {0} Spuren gehen nicht, „{1}“ blieb weg.	{0} tracks is the most, “{1}” was left out.
+Alle {0} Spuren sind voll. Mach erst eine frei.	All {0} tracks are full. Clear one first.
+Womit fängst du an?	What will you start with?
+Anhören und als Musikdatei	Listen, and save as audio
+Mach einen Song draus	Turn it into a song
+Beat dazu	Add a beat
+Bass dazu	Add bass
+Akkorde dazu	Add chords
+Melodie oder Stimme dazu	Add a melody or a voice
+Neuer Teil daraus	New part from this
+Gerade klingt nichts, was man behalten könnte.	Nothing is playing right now that you could keep.
+Live gespielt	Played live
+{0} (live)	{0} (live)
+Es wird schon aufgenommen.	Already recording.
+Ideen hinter dem Schlussstrich	Ideas after the finish line
+Deine Aufnahme „{0}“	Your recording “{0}”
+Klang, der nur in einem Teil gilt	Sound that only applies to one part
+Die Namen der Teile	The names of the parts

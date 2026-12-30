@@ -360,3 +360,5 @@ Das ging nicht. Versuch es im Programm noch einmal.	Konto.cs, ebenso
 A-Za-z0-9ÄÖÜäöüß	Melden.cs, Muster
 ([A-Za-z]:[\\/]{1,2}(?:Users|Benutzer|Dokumente und Einstellungen)[\\/]{1,2})[^\\/\n"<>|:]{1,60}	Melden.cs, Muster
 ._%+-]{1,64} (?:at|ät) [	Melden.cs, Muster
+(?<=\||\|mit=)~([^|\r\n]+)	SongKlaenge.cs, Suchmuster
+|mit=	SongKlaenge.cs, Schlüssel in der Datei

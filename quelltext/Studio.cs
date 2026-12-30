@@ -31,7 +31,7 @@ partial class Ablauf {
     public Ablauf(Klang k) { this.k = k; } public double Mono { get { return m; } } public bool Klingt { get { return aus.Count > 0 || echo.Count > 0; } }
     public void Stelle(double p) { Pos = p; Fertig = false; idx = Such(p); Nachholen(); }
     int Such(double p) { int a = 0, b = F.Length; while (a < b) { int c = (a + b) / 2; if (F[c].T < p - 1e-7) a = c + 1; else b = c; } return a; }
-    public void Neu(SEr[] f) { F = f; idx = Such(Pos); if (still) Nachholen(); }
+    public void Neu(SEr[] f) { double g = Schwelle; F = f; idx = Ab(g); schwelle = double.NaN; if (still) Nachholen(); }
     void An(int kanal, int ton, int v, double bis, SEr n = default(SEr), double ab = 0) { if (!Bereit(kanal)) return; for (int i = aus.Count - 1; i >= 0; i--) if (aus[i].K == kanal && aus[i].Ton == ton) { k.Aus(kanal, ton); aus.RemoveAt(i); } k.An(kanal, ton, Math.Max(1, Math.Min(127, v))); aus.Add(new Aus { T = bis, K = kanal, Ton = ton, Spur = n.Spur, Lang = n.Zug > 0, Ab = ab, Grund = n.Zug > 0 ? Grund(n) : 0 }); }
     public void Vor(double d) {
         while (d > 1e-12) {
@@ -77,7 +77,7 @@ partial class Studio : IDisposable {
     readonly Klang k; readonly object schloss = new object(); readonly Stopwatch uhr = Stopwatch.StartNew(); Thread faden; volatile bool ende; readonly Ablauf lauf, probe; bool spielt, will; double letzteZeit, vorlauf; public Action<string> Fehler;
     readonly Dictionary<string, int> kanal = new Dictionary<string, int>(); readonly bool[] bereit = new bool[EchoAb * 3]; int laedt; Task kette; Instrument probeMit; double probeBpm;
     public Studio(Klang k) { this.k = k; lauf = new Ablauf(k) { Bereit = x => bereit[x], Schlag = Leuchte, Rate = x => rate[x], Dauer = x => dauer[x], Tempo = () => bpm }; probe = new Ablauf(k) { Bereit = x => bereit[x], Rate = x => rate[x], Dauer = x => dauer[x], Tempo = () => bpm }; for (int i = 0; i < 6; i++) Spuren.Add(new StudioSpur()); lauf.Spuren = Spuren.ToList(); SetzeStimmung(0); Fein.Filter(k); }
-    internal bool OhneUhr; /* der Selbsttest gibt den Takt selbst vor */ public void Los() { if (faden != null || OhneUhr) return; faden = new Thread(Lauf) { IsBackground = true, Priority = ThreadPriority.Highest }; faden.Start(); }
+    internal bool OhneUhr; internal double ProbeZeit = -1; /* der Selbsttest gibt den Takt selbst vor */ double Zeit { get { return ProbeZeit >= 0 ? ProbeZeit : uhr.Elapsed.TotalSeconds; } } public void Los() { if (faden != null || OhneUhr) return; faden = new Thread(Lauf) { IsBackground = true, Priority = ThreadPriority.Highest }; faden.Start(); }
     public bool Spielt { get { return spielt || will; } } public bool Wartet { get { return will; } } public bool Bereit { get { return laedt == 0; } } public double Pos { get { lock (schloss) return spielt ? vorlauf > 0 ? lauf.Pos - vorlauf + Math.Min(0, Seitdem) : Gehoert(lauf.Pos) : Anfang; } } public double Vorlauf { get { lock (schloss) return spielt ? VorlaufGehoert : vorlauf; } }
 
     // Womit ein Baustein wirklich klingt
@@ -102,7 +102,7 @@ partial class Studio : IDisposable {
     }
     // Ein Loop ist ein einziger langer Ton. Finge er im falschen Tempo an, bliebe er bis zu seinem Ende daneben, deshalb wartet das Abspielen, aber höchstens drei Sekunden
     volatile bool loopsDa = true; double loopsBpm, loopsBis; void LoopsHolen() { loopsBpm = bpm; loopsDa = LoopKlaenge.Bestelle(Bausteine.Select(b => b.M).Where(m => m.Art == "loop"), bpm); }
-    void LoopsAbwarten() { if (loopsBpm != bpm && HatLoops) Neu(); loopsBis = uhr.Elapsed.TotalSeconds + 3; }
+    void LoopsAbwarten() { if (loopsBpm != bpm && HatLoops) Neu(); loopsBis = Zeit + 3; }
     // Die Liste der Spuren gehört der Oberfläche. Der Klangfaden bekommt zusammen mit den neuen Tönen seine eigene, die sich nie mehr ändert
     void Bereite() { int ka; var f = Toene((b, i) => kanal.TryGetValue(Schluessel(b, i), out ka) ? ka : -1); /* ein Loop kann gerade erst fertig geworden sein, dann ruft er gleich noch einmal */ var teile = Abschnitte(kanal); var sp = Spuren.ToList(); var mit = probeFolgt ? MitToene() : null; var lv = live == null ? null : live.Bereite(teile); lock (schloss) { if (beimNeu != null) beimNeu(); beimNeu = null; if (lv != null) lv(); lauf.Neu(f); lauf.Spuren = sp; lauf.Teile = teile; Grenzen(); if (mit != null && probeFolgt) probe.Neu(mit); } }
     static string Schluessel(int spur, Instrument i) { return spur + "|" + i.Name + "|" + i.Datei + "|" + i.Pegel; }
@@ -144,7 +144,7 @@ partial class Studio : IDisposable {
     double startZeit;
 #if NETZ // Der Browser rechnet ein Stück voraus. Zu sehen und zu treffen ist, was gerade klingt
     double VorlaufGehoert { get { double s = Math.Min(0, Seitdem); return vorlauf > 0 ? vorlauf - s : aufnahme != null ? Math.Max(0, aufStart - lauf.Pos - s) : 0; } }
-    double Gehoert(double p) { double s = Seitdem; if (s >= 0) return p; if (uhr.Elapsed.TotalSeconds <= startZeit) return Anfang; p += s; return p >= lauf.Von ? p : lauf.Kreis ? Math.Max(lauf.Von, p + lauf.Bis - lauf.Von) : lauf.Von; }
+    double Gehoert(double p) { double s = Seitdem; if (s >= 0) return p; if (Zeit <= startZeit) return Anfang; p += s; return p >= lauf.Von ? p : lauf.Kreis ? Math.Max(lauf.Von, p + lauf.Bis - lauf.Von) : lauf.Von; }
 #else
     double VorlaufGehoert { get { return vorlauf; } } static double Gehoert(double p) { return p; }
 #endif
@@ -155,15 +155,15 @@ partial class Studio : IDisposable {
     public void Spiele() { if (live != null && live.Laeuft) { live.Spiele(); return; } Los(); ProbeAus(); LoopsAbwarten(); lock (schloss) { vorlauf = 0; Grenzen(); if (Anfang >= lauf.Bis - 1e-6 || Anfang < lauf.Von) Anfang = lauf.Von; will = true; } }
     public void Halt() { DazuSchluss(); lock (schloss) { will = spielt = false; vorlauf = 0; aufnahme = null; offen.Clear(); Stille(); if (live != null) live.Halt(); if (probeFolgt) MitAus(); } Version++; }
     void Schritt() { // im Schloss
-        double z = uhr.Elapsed.TotalSeconds, d = Math.Min(.5, z - letzteZeit) * bpm / 60; letzteZeit = z; // nach dem Ruhezustand nicht alles nachholen
+        double z = Zeit, d = Math.Min(.5, z - letzteZeit) * bpm / 60; letzteZeit = z; // nach dem Ruhezustand nicht alles nachholen
         bool start = false; if (will && laedt == 0 && (loopsDa || z > loopsBis)) { will = false; spielt = start = true; startZeit = z; lauf.Stelle(Anfang); d = 1e-9; if (vorlauf > 0) Klick(true); }
         if (!probeFolgt && probeWill && laedt == 0 && (!spielt || vorlauf > 0 || Math.Floor(lauf.Pos) != Math.Floor(lauf.Pos + d) || lauf.Pos % 1 < .03)) { probeWill = false; probeAn = true; probe.Stelle(probe.Von); }
         if (!probeFolgt && probeAn) { probe.Vor(d); if (probe.Fertig && !probe.Klingt) probeAn = false; }
         if (!spielt) { if (probeFolgt && !will) MitAus(); if (lauf.Klingt) lauf.Vor(0); return; }
-        if (live != null && live.Laeuft) { if (start) live.Beginne(); if (frageArt != 0) FrageSchritt(d); if (probeFolgt) MitSchritt(d); d = live.Schritt(d); if (start) letzteZeit = uhr.Elapsed.TotalSeconds; if (live.Laeuft) return; } // d: was nach dem Umschalten auf den Song noch übrig ist
+        if (live != null && live.Laeuft) { if (start) live.Beginne(); if (frageArt != 0) FrageSchritt(d); if (probeFolgt) MitSchritt(d); d = live.Schritt(d); if (start) letzteZeit = Zeit; if (live.Laeuft) return; } // d: was nach dem Umschalten auf den Song noch übrig ist
         if (vorlauf > 0) { double alt = vorlauf; vorlauf -= d; if (vorlauf > 0) { if (Math.Ceiling(vorlauf) != Math.Ceiling(alt)) Klick(false); return; } d = -vorlauf; vorlauf = 0; if (Metronom) Klick(true); }
         else if ((aufnahme != null || dazu != null) && Metronom && !lauf.Fertig && Math.Floor(lauf.Pos + d) != Math.Floor(lauf.Pos) && (dazu != null || lauf.Pos + d < lauf.Bis - .01)) Klick((int)Math.Floor(lauf.Pos + d >= lauf.Bis ? lauf.Von : lauf.Pos + d) % 4 == 0);
-        if (frageArt != 0) FrageSchritt(d); if (probeFolgt) MitSchritt(d); lauf.Vor(d); if (start) letzteZeit = uhr.Elapsed.TotalSeconds; /* viele Töne auf einmal dauern, der Takt zählt ab dem ersten Klang */ if (lauf.Fertig) { if (aufnahme != null) { AufnahmeEnde(); return; } if (!lauf.Klingt) { spielt = false; Anfang = lauf.Von; Version++; } }
+        if (frageArt != 0) FrageSchritt(d); if (probeFolgt) MitSchritt(d); lauf.Vor(d); if (start) letzteZeit = Zeit; /* viele Töne auf einmal dauern, der Takt zählt ab dem ersten Klang */ if (lauf.Fertig) { if (aufnahme != null) { AufnahmeEnde(); return; } if (!lauf.Klingt) { spielt = false; Anfang = lauf.Von; Version++; } }
     }
     void Klick(bool eins) { k.An(Klickkanal, eins ? 76 : 77, eins ? 110 : 84); }
 #if NETZ
@@ -188,7 +188,7 @@ partial class Studio : IDisposable {
     public void NimmAuf(Instrument i, double start, int takte) {
         Los(); Halt(); if (live != null) live.Raus(); ProbeAus(); LoopsAbwarten(); if (!bereit[Klickkanal]) Hinten(() => { k.WaehleAuf(Klickkanal, StudioKasten.Sets[0], .7); bereit[Klickkanal] = true; });
         lock (schloss) { aufStart = Math.Max(0, Math.Min(MaxLang - takte * Takt, start)); aufnahme = new Muster { Id = Muster.NeueId(), Name = i.Name, Mit = i, Lang = takte * Takt }; offen.Clear(); gehalten.Clear(); Anfang = aufStart; vorlauf = Takt; Grenzen(); will = true; } Version++; }
-    double AufPos { get { return live != null && live.Laeuft ? live.AufPos : will ? -9 : vorlauf > 0 ? -vorlauf + Math.Min(0, Seitdem) : lauf.Pos - aufStart + Math.Min(.5, uhr.Elapsed.TotalSeconds - letzteZeit) * bpm / 60; } }
+    double AufPos { get { return live != null && live.Laeuft ? live.AufPos : will ? -9 : vorlauf > 0 ? -vorlauf + Math.Min(0, Seitdem) : lauf.Pos - aufStart + Math.Min(.5, Zeit - letzteZeit) * bpm / 60; } }
     // Vom Keyboard gemeldet, siehe Klang.Mitschnitt
     public void Hoert(int typ, int a, int b) {
         lock (schloss) { FrageHoert(typ, a, b); if (typ == 11 && a == 64) { pedal = b >= 64; if (!pedal && aufnahme != null) { foreach (var t in gehalten) Los(t); gehalten.Clear(); } else if (!pedal) DazuPedal(); return; } if (aufnahme == null) { DazuHoert(typ, a, b); return; } double p = AufPos;
