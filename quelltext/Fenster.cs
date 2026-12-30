@@ -110,7 +110,7 @@ partial class Fenster : Window {
     // ---------- Hinweise und Fenster im Fenster ----------
     // Kurzer Hinweis über der Klaviatur, verschwindet von allein
     void HinweisWeg() { hinweis.BeginAnimation(OpacityProperty, null); hinweis.IsHitTestVisible = false; }
-    void Hinweis(string symbol, string text, Color? farbe = null, string knopf = null, Action tu = null) {
+    double hinweisSeit = -9; void Hinweis(string symbol, string text, Color? farbe = null, string knopf = null, Action tu = null) { hinweisSeit = Jetzt;
 #if NETZ
         if (symbol == "ph-trash-bold" && knopf == null && Papierkorb.Neu) { knopf = "Zurückholen"; tu = ZurueckHolen; } Papierkorb.Neu = false;
 #endif
@@ -128,7 +128,7 @@ partial class Fenster : Window {
         var g = new Grid(); var r = Ui.Rollen(new Border { Child = e, Padding = new Thickness(36, 32, 36, 32) }, F.cFlaeche, 26); g.Children.Add(r); g.Children.Add(x1);
         decke.Children.Add(new Border { Child = g, Background = F.Flaeche, CornerRadius = new CornerRadius(26), MaxWidth = breite, Margin = new Thickness(24), VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center }); decke.Opacity = 0; decke.Visibility = Visibility.Visible; Ui.Blende(decke, 1, 140);
     }
-    void DeckeZu() { DeckeWach(); Weglegen(); GeraetZu(); if (auswertung != null) { auswertung = null; decke.Visibility = Visibility.Collapsed; decke.Children.Clear(); stimmFolge.Clear(); ruheSeit = onnoLetzt = Jetzt; if (!Program.Test) OnnoGleich(1.2, () => { if (!laeuft && decke.Visibility != Visibility.Visible && OnnoArt == 0) NeuerHut(); }); return; } if (automat != null) { RundeSichern(); Spielzeit.Ablegen(); automat = null; klang.Regler(0, 11, 127); ZeigeTeestube(stubeTab); return; } RaumLaden(); decke.Visibility = Visibility.Collapsed; decke.Children.Clear(); lampen.Clear(); if (stube != null) { stube.Still(); stube = null; stimmFolge.Clear(); ruheSeit = onnoLetzt = Jetzt; } if (tab == "Studio" && hinweis.Opacity > 0) HinweisOrt(); }
+    void DeckeZu() { DeckeWach(); Weglegen(); GeraetZu(); if (auswertung != null) { auswertung = null; decke.Visibility = Visibility.Collapsed; decke.Children.Clear(); stimmFolge.Clear(); ruheSeit = onnoLetzt = Jetzt; if (!Program.Test) OnnoGleich(1.2, () => { if (!laeuft && decke.Visibility != Visibility.Visible && OnnoArt == 0) NeuerHut(); }); return; } if (automat != null) { RundeSichern(); Spielzeit.Ablegen(); automat = null; klang.Regler(0, 11, 127); ZeigeTeestube(stubeTab); return; } RaumLaden(); decke.Visibility = Visibility.Collapsed; decke.Children.Clear(); lampen.Clear(); if (stube != null) { stube.Still(); stube = null; stimmFolge.Clear(); ruheSeit = onnoLetzt = Jetzt; } if (tab == "Studio" && (hinweis.Opacity > 0 || Jetzt - hinweisSeit < .3 /* blendet gerade erst ein */)) HinweisOrt(); }
     void DesktopSymbol() {
         try {
             var typ = Type.GetTypeFromProgID("WScript.Shell"); var sh = Activator.CreateInstance(typ); var exe = System.Reflection.Assembly.GetExecutingAssembly().Location; Func<object, string, System.Reflection.BindingFlags, object[], object> ruf = (o, n, f, p) => o.GetType().InvokeMember(n, f, null, o, p);
