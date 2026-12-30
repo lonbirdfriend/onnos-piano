@@ -31,7 +31,7 @@ static class Anzeige {
         if (namen == null || paketStand != StudioPakete.alle) {
             paketStand = StudioPakete.alle; namen = new HashSet<string>(StudioKasten.Sets.Select(i => i.Name).Concat(Looper.Beats.Select(b => b.Key))) { "Mein Beat", "Meine Melodie", "Meine Antwort", "Moin, Studio" };
             if (StudioPakete.alle != null) namen.UnionWith(StudioPakete.alle.SelectMany(p => p.Muster).Select(m => m.Name));
-            try { namen.UnionWith(Instrument.Lade("daten/instrumente.txt").Select(i => i.Name)); foreach (var b in Fenster.BeispielDateien()) { namen.Add(b.Value); namen.UnionWith(File.ReadLines(b.Key, Encoding.UTF8).Where(x => x.StartsWith("spurname|", StringComparison.Ordinal) || x.StartsWith("muster|", StringComparison.Ordinal)).Select(x => x.Substring(x.LastIndexOf('|') + 1))); } } catch (IOException) { } catch (UnauthorizedAccessException) { } }
+            try { namen.UnionWith(Instrument.Lade("daten/instrumente.txt").Concat(SynthWerk.Alle).Select(i => i.Name)); foreach (var b in Fenster.BeispielDateien()) { namen.Add(b.Value); namen.UnionWith(File.ReadLines(b.Key, Encoding.UTF8).Where(x => x.StartsWith("spurname|", StringComparison.Ordinal) || x.StartsWith("muster|", StringComparison.Ordinal)).Select(x => x.Substring(x.LastIndexOf('|') + 1))); } } catch (IOException) { } catch (UnauthorizedAccessException) { } }
         return namen.Contains(n); }
     // Ui.Text und F.Schreibe schlagen jeden Text noch einmal nach. Heißt ein fertiger Name zufällig wie ein deutsches Wort (Hall, Möwe), würde er dort verwandelt.
     // Ein unsichtbares Zeichen dahinter verhindert das. Für Eingabefelder und Dateinamen nimmt Klar es wieder weg

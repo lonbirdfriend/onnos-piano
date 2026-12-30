@@ -10,7 +10,7 @@ using System.Linq;
 namespace Klavier {
 partial class Ablauf {
     // Für eine Spur in Live. Was zuletzt an einen Kanal ging, wissen alle gemeinsam, denn ein Kanal gehört immer nur einem zur Zeit
-    public Ablauf(Ablauf q) { k = q.k; pegel = q.pegel; versatz = q.versatz; gesetzt = q.gesetzt; mitten = q.mitten; bunt = q.bunt; pegelEcho = q.pegelEcho; war = q.war; fremd = q.fremd; Bereit = q.Bereit; Schlag = q.Schlag; Rate = q.Rate; Dauer = q.Dauer; Tempo = q.Tempo; Fertig = true; Bis = 1e9; }
+    public Ablauf(Ablauf q) { k = q.k; pegel = q.pegel; versatz = q.versatz; gesetzt = q.gesetzt; mitten = q.mitten; bunt = q.bunt; pegelEcho = q.pegelEcho; war = q.war; fremd = q.fremd; Bereit = q.Bereit; Schlag = q.Schlag; Rate = q.Rate; Dauer = q.Dauer; Tempo = q.Tempo; Um = q.Um; Fertig = true; Bis = 1e9; }
     // Neue Töne mitten im Lauf: Ab hier ist noch nichts angeschlagen. Endete der letzte Schritt genau auf einem Ton, käme der sonst ein zweites Mal
     double schwelle = double.NaN; public double Schwelle { get { return !double.IsNaN(schwelle) ? schwelle : idx > 0 && idx <= F.Length && F[idx - 1].T > Pos - 1e-6 ? F[idx - 1].T + 1e-8 : Pos - 1e-6; } } int Ab(double g) { return Such(g + 1e-7); }
     public void Rueck(double um) { schwelle = Schwelle + um; Pos += um; } // Die Musik ist auf der Zeitleiste umgezogen, was klingt, klingt weiter. Danach kommt Neu
@@ -30,13 +30,13 @@ partial class Studio {
     // Was sonst der eine Ablauf macht, machen hier alle
     void Stille(Func<int, bool> welche = null) { lauf.Still(welche); if (live != null) live.Stille(welche); } void Vergessen(int kan) { lauf.Vergiss(kan); }
 
-    internal class LiveSpiel {
+    internal partial class LiveSpiel {
         // ---------- Bild: wer führt und was jede Spur spielt, mit fertig aufgeschriebenen Tönen. Ändert sich nie mehr, nur die Verweise auf Teile ziehen beim Umbauen mit ----------
         class Plan { public SongTeil F; public SongTeil[] W = new SongTeil[MaxSpuren]; public int Zahl; public Plan Kopie() { return new Plan { F = F, W = (SongTeil[])W.Clone(), Zahl = Zahl }; } public bool Gleich(Plan p) { return F == p.F && W.SequenceEqual(p.W); } } // W: null = still
         class Kachel { public int Von, Takte; public SEr[][] F; public bool Leer, Zieht; public double[] Tritte; public Stoff S; public string Bild; }
         class Bild { public Plan P; public int Von, Takte; public int[] H; public Kachel[] K = new Kachel[MaxSpuren]; public HashSet<int>[] Kan = new HashSet<int>[MaxSpuren]; public HashSet<int> Beat; public bool Neustart; }
         readonly Studio s; readonly Ablauf[] a = new Ablauf[MaxSpuren]; Bild jetzt, bald; bool an, endet, frisch; double T, bestellt; int takt, zaehler, ziel; SongTeil her; bool neuZuordnen; readonly Dictionary<string, Kachel> fertig = new Dictionary<string, Kachel>(); static readonly SEr[] leer = new SEr[0];
-        public LiveSpiel(Studio s) { this.s = s; for (int i = 0; i < a.Length; i++) a[i] = new Ablauf(s.lauf); }
+        public LiveSpiel(Studio s) { this.s = s; for (int i = 0; i < a.Length; i++) a[i] = new Ablauf(s.lauf); foreach (var x in a) { var l = x; l.SeitTrommel = p => SeitTrittBei(l, p); } }
 
         // Wo eine Kachel steht: Passen die Längen zusammen, läuft die längere durch, sonst fängt jede mit der Runde des führenden Teils neu an
         static void Ort(int lk, int lf, int takt, out int runde, out int o) { bool passt = lk % lf == 0 || lf % lk == 0; int t = takt % (passt ? Math.Max(lk, lf) : lf); runde = t / lk; o = t % lk; }

@@ -78,7 +78,7 @@ partial class Ablauf {
         var l = Teile; if (l.Length == 0) return; Array.Clear(zuletzt, 0, Bis_); foreach (var t in l) { if (t.Von >= p - 1e-9) break; zuletzt[t.K] = t; }
         if (l != kanaeleVon) { kanaeleVon = l; meine = l.Select(t => t.K).Distinct().ToArray(); } foreach (int c in meine) { var t = zuletzt[c]; if (t == null || Spuren == null || t.Spur >= Spuren.Count) continue; if (t.Geteilt && gesetzt[c] != t.Fein) { gesetzt[c] = t.Fein; Studio.Stelle(k, c, Spuren[t.Spur], t); Unklar(c); }
             if (t.Proben != versatz[c] && !mitten[c]) Versetze(c, t.Proben);
-            double x = Spuren[t.Spur].Wert(p); if (t.Fein != null) { if (t.Fein.Ein > .01) x *= Math.Max(0, Math.Min(1, (p - t.BVon) / t.Fein.Ein)); if (t.Fein.Aus > .01) x *= Math.Max(0, Math.Min(1, (t.BBis - p) / t.Fein.Aus)); } double trocken = 1; Effekte(c, Spuren[t.Spur], t, p, ref x, ref trocken); int v = Pegel(x * trocken), ve = Pegel(x); if (v != pegel[c]) { pegel[c] = v; k.Regler(c, 11, v); } if (ve != pegelEcho[c]) { pegelEcho[c] = ve; k.Regler(c + Studio.EchoAb, 11, ve); } } }
+            double x = Spuren[t.Spur].Wert(p); if (t.Fein != null) { if (t.Fein.Ein > .01) x *= Math.Max(0, Math.Min(1, (p - t.BVon) / t.Fein.Ein)); if (t.Fein.Aus > .01) x *= Math.Max(0, Math.Min(1, (t.BBis - p) / t.Fein.Aus)); } double trocken = 1; Effekte(c, Spuren[t.Spur], t, p, ref x, ref trocken); trocken *= Atme(Spuren[t.Spur], t.Fein, p); int v = Pegel(x * trocken), ve = Pegel(x); if (v != pegel[c]) { pegel[c] = v; k.Regler(c, 11, v); } if (ve != pegelEcho[c]) { pegelEcho[c] = ve; k.Regler(c + Studio.EchoAb, 11, ve); } } }
     static int Pegel(double x) { return (int)Math.Round(127 * Math.Sqrt(Math.Max(0, Math.Min(1, x)))); }
 }
 
@@ -92,13 +92,13 @@ partial class Studio {
         var brauche = new Dictionary<string, Baustein>(); foreach (var b in Bausteine) { var i = Klingt(b); if (i.Datei != null) { var s = Schluessel(b, i); if (!brauche.ContainsKey(s)) brauche[s] = b; } }
         // Nur an einem Regler gedreht: Der Baustein behält seinen Kanal, dann ist die Änderung sofort zu hören
         foreach (var x in brauche) { var b = x.Value; int c; if (b.Kanal != null && b.Kanal != x.Key && !kanal.ContainsKey(x.Key) && !brauche.ContainsKey(b.Kanal) && Grund(b.Kanal) == Grund(x.Key) && kanal.TryGetValue(b.Kanal, out c) && kanal.Values.Count(y => y == c) == 1) { kanal.Remove(b.Kanal); kanal[x.Key] = c; } }
-        foreach (var x in brauche) x.Value.Kanal = x.Key; Action<string> los = x => { int alt = kanal[x]; kanal.Remove(x); if (kanal.ContainsValue(alt)) return; lock (schloss) Stille(y => y == alt || y == alt + EchoAb); bereit[alt] = bereit[alt + EchoAb] = false; };
+        var vorher = Vorgaenger(brauche); foreach (var x in brauche) x.Value.Kanal = x.Key; Action<string> los = x => { int alt = kanal[x]; kanal.Remove(x); if (kanal.ContainsValue(alt)) return; lock (schloss) Stille(y => y == alt || y == alt + EchoAb); bereit[alt] = bereit[alt + EchoAb] = false; }; Ausmustern(brauche, los);
         bool eng = kanal.Values.Distinct().Count() < kanal.Count; if (eng || brauche.Keys.Any(x => !kanal.ContainsKey(x)) && kanal.Count + brauche.Keys.Count(x => !kanal.ContainsKey(x)) > Kanaele * 2 / 3) foreach (var x in kanal.Keys.Where(x => !brauche.ContainsKey(x)).ToList()) los(x);
         if (eng) { int platz = Kanaele - kanal.Values.Distinct().Count(); foreach (var x in kanal.Where(x => x.Key.Contains("|#") && kanal.Any(y => y.Value == x.Value && y.Key != x.Key)).Select(x => x.Key).Take(platz).ToList()) kanal.Remove(x); }
         foreach (var x in brauche.Where(x => !kanal.ContainsKey(x.Key)).OrderBy(x => x.Key.Contains("|#") ? 1 : 0).ToList()) {
             var i = Klingt(x.Value); int frei = Frei(kanal); if (frei < 0) { var g = Grund(x.Key); var gleich = kanal.Keys.FirstOrDefault(y => Grund(y) == g); if (gleich != null) { kanal[x.Key] = kanal[gleich]; continue; } // teilen
                 foreach (var y in kanal.Keys.Where(y => y.Contains("|#")).ToList()) { var gy = Grund(y); int c = kanal[y]; var andere = kanal.Keys.FirstOrDefault(z => z != y && Grund(z) == gy && kanal[z] != c); if (andere == null) continue; int neu = kanal[andere]; los(y); kanal[y] = neu; frei = Frei(kanal); if (frei >= 0) break; } } // ein Instrument geht vor, Feinheiten rücken zusammen
-            if (frei < 0) { kanal[x.Key] = ErsterKanal; continue; } kanal[x.Key] = frei; Lade(frei, i, x.Value); } }
+            if (frei < 0) { kanal[x.Key] = ErsterKanal; continue; } kanal[x.Key] = frei; Lade(frei, i, x.Value); } Umleiten(vorher); }
     static int Frei(Dictionary<string, int> k) { for (int i = ErsterKanal; i < ErsterKanal + Kanaele; i++) if (!k.ContainsValue(i)) return i; return -1; }
     // Dieselbe Aufteilung für die Musikdatei, dort immer frisch
     static Dictionary<string, int> VerteileFest(Studio s) { var r = new Dictionary<string, int>(); foreach (var x in s.Bausteine.Where(b => s.Klingt(b).Datei != null).Select(b => Schluessel(b, s.Klingt(b))).Distinct().OrderBy(x => x.Contains("|#") ? 1 : 0)) { int f = Frei(r); if (f < 0) { var g = Grund(x); var gleich = r.Keys.FirstOrDefault(y => Grund(y) == g); f = gleich == null ? ErsterKanal + Kanaele - 1 : r[gleich]; } r[x] = f; } return r; }
@@ -145,7 +145,7 @@ partial class Studio {
     void SpurenText(StringBuilder r) { for (int i = 0; i < Spuren.Count; i++) { var s = Spuren[i]; if (!string.IsNullOrEmpty(s.Name)) r.AppendLine("spurname|" + i + "|" + Rein(s.Name)); if (s.Kurve != null && s.Kurve.Length > 0) r.AppendLine("kurve|" + i + "|" + string.Join("|", s.Kurve.Select(p => Z(p[0]) + ":" + Z(p[1])).ToArray())); } }
     static void FeinText(StringBuilder r, Baustein b) { if (b.Fein != null) r.AppendLine(b.Fein.Text(Wie)); }
     void FeinLies(string[] t, List<StudioSpur> sp, List<Baustein> bl) {
-        if (t[0] == "fein") { if (bl.Count == 0) throw new FormatException(); bl[bl.Count - 1].Fein = Fein.Lies(t, Such); return; } if (t[0] != "kurve" && t[0] != "spurname") return; var s = sp[(int)Z(t[1], 0, sp.Count - 1)]; if (t[0] == "spurname") { s.Name = t[2] == "" ? null : t[2]; return; }
+        if (t[0] == "fein") { if (bl.Count == 0) throw new FormatException(); bl[bl.Count - 1].Fein = Fein.Lies(t, Finde); return; } if (t[0] == "regler") { sp[(int)Z(t[1], 0, sp.Count - 1)].ReglerLies(t); return; } if (t[0] != "kurve" && t[0] != "spurname") return; var s = sp[(int)Z(t[1], 0, sp.Count - 1)]; if (t[0] == "spurname") { s.Name = t[2] == "" ? null : t[2]; return; }
         s.Kurve = t.Skip(2).Select(x => x.Split(':')).Select(x => new[] { Z(x[0], 0, MaxLang), Z(x[1], 0, 1) }).OrderBy(x => x[0]).Take(400).ToArray(); if (s.Kurve.Length == 0) s.Kurve = null; }
 }
 

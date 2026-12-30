@@ -83,7 +83,7 @@ static class StudioPakete {
 
 #if PROBE
     // ---------- Werkzeug: --songwav song wav rechnet einen Song ohne Fenster und schreibt daneben, was fehlt ----------
-    public static int SongWav(string song, string wav) { using (var k = new Klang(false)) { var ins = Instrument.Lade("daten/instrumente.txt"); Alle(ins); var s = new Studio(k) { Such = n => n.StartsWith(Marke) ? Hole(n) : StudioKasten.Sets.Concat(ins).FirstOrDefault(i => i.Name == n) ?? ins[0] }; s.Lies(File.ReadAllText(song, Encoding.UTF8)); File.WriteAllBytes(wav, s.AlsWav()); File.WriteAllText(wav + ".txt", s.Bausteine.Count + " Bausteine, " + s.Spuren.Count + " Spuren, " + s.Ende / 4 + " Takte, ohne Klang: " + string.Join(", ", s.Fehlend.ToArray())); return 0; } }
+    public static int SongWav(string song, string wav) { using (var k = new Klang(false)) { var ins = Instrument.Lade("daten/instrumente.txt"); ins.AddRange(SynthWerk.Alle); Alle(ins); var s = new Studio(k) { Such = n => n.StartsWith(Marke) ? Hole(n) : StudioKasten.Sets.Concat(ins).FirstOrDefault(i => i.Name == n) ?? ins[0] }; s.Lies(File.ReadAllText(song, Encoding.UTF8)); File.WriteAllBytes(wav, s.AlsWav()); File.WriteAllText(wav + ".txt", s.Bausteine.Count + " Bausteine, " + s.Spuren.Count + " Spuren, " + s.Ende / 4 + " Takte, ohne Klang: " + string.Join(", ", s.Fehlend.ToArray())); return 0; } }
 
     // ---------- Werkzeug: --pakete ordner bericht [klang | pegel] ----------
     public static int Pruefen(string ordner, string bericht, string mehr) {

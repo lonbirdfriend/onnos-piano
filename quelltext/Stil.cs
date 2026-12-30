@@ -42,7 +42,7 @@ static class F {
     public static readonly Brush Nacht = B("#0B1420"), Flaeche = B("#142130"), Hoch = B("#1E3042"), Linie = B("#24384C"), Text = B("#F3F6F8"), Text2 = B("#9DB0C1"), Dunkel = B("#0B1420"),
         Akzent = B("#FF7A59"), Sonne = B("#FFC857"), Rechts = B("#5CC8D7"), Links = B("#FFB454"), Falsch = B("#FF5D6C"), Gut = B("#6FD08C"), Grau = B("#5D7183");
     public static Brush Hand(char h) { return h == 'r' ? Rechts : Links; }
-    static readonly Dictionary<string, Color> gruppen = new Dictionary<string, Color> { { "Klaviere", C("#FF7A59") }, { "Orgeln und Akkordeon", C("#FFB454") }, { "Zum Träumen", C("#5CC8D7") }, { "Gitarren und Bass", C("#F2708A") }, { "Geigen und Chor", C("#B79CF2") }, { "Zum Pusten", C("#7DD181") }, { "Trommeln", C("#FFD166") }, { "Verrückt und elektronisch", C("#6C9BF5") }, { "Meine Klänge", C("#FF8FD0") } };
+    static readonly Dictionary<string, Color> gruppen = new Dictionary<string, Color> { { "Klaviere", C("#FF7A59") }, { "Orgeln und Akkordeon", C("#FFB454") }, { "Zum Träumen", C("#5CC8D7") }, { "Gitarren und Bass", C("#F2708A") }, { "Geigen und Chor", C("#B79CF2") }, { "Zum Pusten", C("#7DD181") }, { "Trommeln", C("#FFD166") }, { "Verrückt und elektronisch", C("#6C9BF5") }, { "Meine Klänge", C("#FF8FD0") }, { "Synthesizer", C("#A7C957") }, { "Selbst gebaut", C("#FF8FD0") } };
     public static Color Gruppe(string g) { Color c; return gruppen.TryGetValue(g, out c) ? c : C("#FF7A59"); }
     public static SolidColorBrush Pinsel(Color c) { SolidColorBrush b; if (pinsel.TryGetValue(c, out b)) return b; if (pinsel.Count > 5000) pinsel.Clear(); b = new SolidColorBrush(c); b.Freeze(); return pinsel[c] = b; }
 

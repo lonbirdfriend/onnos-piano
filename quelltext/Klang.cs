@@ -18,7 +18,7 @@ static class Fs {
     [DllImport(D, CallingConvention = C)] public static extern IntPtr new_fluid_audio_driver(IntPtr s, IntPtr y);
     [DllImport(D, CallingConvention = C)] public static extern void delete_fluid_audio_driver(IntPtr d);
     [DllImport(D, CallingConvention = C)] public static extern void delete_fluid_synth(IntPtr y);
-    [DllImport(D, CallingConvention = C)] static extern int fluid_synth_sfload(IntPtr y, byte[] f, int reset); public static int fluid_synth_sfload(IntPtr y, string f, int reset) { return fluid_synth_sfload(y, Encoding.UTF8.GetBytes(f + "\0"), reset); } // erwartet UTF-8, auch bei Umlauten im Pfad
+    [DllImport(D, CallingConvention = C)] static extern int fluid_synth_sfload(IntPtr y, byte[] f, int reset); [DllImport(D, CallingConvention = C)] public static extern int fluid_synth_sfunload(IntPtr y, int id, int reset); public static int fluid_synth_sfload(IntPtr y, string f, int reset) { return fluid_synth_sfload(y, Encoding.UTF8.GetBytes(f + "\0"), reset); } // erwartet UTF-8, auch bei Umlauten im Pfad
     [DllImport(D, CallingConvention = C)] public static extern int fluid_synth_program_select(IntPtr y, int ch, int sf, int bank, int prog);
     [DllImport(D, CallingConvention = C)] public static extern int fluid_synth_noteon(IntPtr y, int ch, int key, int vel);
     [DllImport(D, CallingConvention = C)] public static extern int fluid_synth_noteoff(IntPtr y, int ch, int key);
@@ -36,7 +36,7 @@ static class Fs {
 #endif
 
 class Instrument {
-    public string Gruppe, Name, Symbol, Kennung, Quelle; public double Sek; public float[] Bild; public Func<string> Lader; string datei; readonly object ladeSchloss = new object(); // Klänge aus Dateien werden erst gebaut, wenn sie jemand braucht
+    public Synth Synth; /* selbst gebauter Klang, siehe SynthForm.cs */ public string Gruppe, Name, Symbol, Kennung, Quelle; public double Sek; public float[] Bild; public Func<string> Lader; string datei; readonly object ladeSchloss = new object(); // Klänge aus Dateien werden erst gebaut, wenn sie jemand braucht
     public string Datei { get { if (Lader != null) lock (ladeSchloss) { var l = Lader; if (l != null) { try { datei = l(); } catch (Exception) { datei = null; } Lader = null; } } return datei; } set { datei = value; } } public bool Fehlt { get { return Lader == null && datei == null; } }
     public int Bank, Programm, Lage; public float Pegel = 1; public int[] Klingend = new int[0]; // Tasten, für die es Klangaufnahmen gibt; leer = alle
     // Ordnet jeder Taste einen Ton zu, der wirklich klingt: erst dieselbe Note in einer anderen Oktave, sonst der Reihe nach
@@ -140,10 +140,11 @@ partial class Klang : IDisposable {
         if (r == 0) { var w = Wo(f, bank, prog); Mehr(w, 1); Mehr(System.Threading.Interlocked.Exchange(ref belegt[kanal], w), -1); } if (kaputt) throw new Exception(Kaputt(f)); return r; }
     public static string Kaputt(string f) { return Spr.F("Die Klangdatei „{0}“ fehlt oder ist beschädigt. Installiere {1} einfach noch einmal, deine Songs und dein Spielstand bleiben.", System.IO.Path.GetFileName(f), Person.Programm); }
     int Bank(string datei) {
+        bool eigen = SynthBau.Ist(datei); if (eigen) SynthBau.Sorge(datei);
         lock (schloss) {
-            int id; if (geladen.TryGetValue(datei, out id)) return id;
+            int id; if (geladen.TryGetValue(datei, out id)) { if (eigen) SynthRaus(datei); return id; }
             id = Fs.fluid_synth_sfload(synth, datei, 0); if (id < 0) throw new Exception(Kaputt(datei));
-            geladen[datei] = id; return id;
+            geladen[datei] = id; if (eigen) SynthRaus(datei); return id;
         }
     }
 #if NETZ
@@ -155,10 +156,10 @@ partial class Klang : IDisposable {
     public void WaehleAuf(int kanal, Instrument i, double laut) {
         Bank(i.Datei); Fs.fluid_synth_all_notes_off(synth, kanal); Fs.fluid_synth_cc(synth, kanal, 64, 0);
         if (Stelle(kanal, i.Datei, i.Bank, i.Programm) != 0) throw new Exception(Spr.F("Instrument fehlt in {0}", i.Datei));
-        Lautstaerke(kanal, i, laut);
+        Lautstaerke(kanal, i, laut); if (i.Synth != null || stand[kanal] != null) Dreh(kanal, i, null);
     }
     public void Lautstaerke(int kanal, Instrument i, double laut) { Fs.fluid_synth_cc(synth, kanal, 7, (int)Math.Min(127, 100 * Math.Sqrt(i.Pegel * laut))); } // Regler 7 wirkt quadratisch
-    public void Band(int kanal, int programm) { if (kanal != 9) { try { Stelle(kanal, Standard, 0, programm); } catch (Exception e) { Melde(e.Message); } Fs.fluid_synth_cc(synth, kanal, 7, 88); } }
+    public void Band(int kanal, int programm) { if (kanal != 9) { Dreh(kanal, null, null); try { Stelle(kanal, Standard, 0, programm); } catch (Exception e) { Melde(e.Message); } Fs.fluid_synth_cc(synth, kanal, 7, 88); } }
     public int Ton(int m) { var k = karte; return k == null || m < 0 || m > 127 ? m : k[m]; }
     // Eine Taste des Keyboards: sucht den passenden Ton und meldet sie dem Looper. Liefert den Ton, der klingt.
     public int TasteAn(int m, int v) { int t, p = Greife(m, out t); An(0, t, v); var a = Mitschnitt; if (a != null) a(9, p, v); return t; } // p: siehe StudioTonart.cs, sonst gleich m
@@ -167,9 +168,9 @@ partial class Klang : IDisposable {
     public void MeinRad(int v) { Biege(0, v); var a = Mitschnitt; if (a != null) a(14, v & 127, v >> 7); }
     public Action<int, int> Horcher; /* nur für den Selbsttest */ public readonly int[] Eigen = new int[128]; public volatile int EigenSchlag; // wann welcher Ton zuletzt aus dem Lautsprecher kam, für LauscherSeite.cs
     // Ohne Lautsprecher bleibt es still: Der Motor rechnet dann nicht, die Töne stauten sich und knallten später alle zugleich los
-    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; if (k == 9) EigenSchlag = letzterTon; else if (t >= 0 && t < 128) Eigen[t] = letzterTon; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (t >= 0 && t < 128) Fs.fluid_synth_noteon(synth, k, t, v); }
+    public void An(int k, int t, int v) { letzterTon = Environment.TickCount; if (k == 9) EigenSchlag = letzterTon; else if (t >= 0 && t < 128) Eigen[t] = letzterTon; var h = Horcher; if (h != null) h(k, t); if (ausgabe && !HatAusgang) return; if (t >= 0 && t < 128) { var s = stand[k]; if (s != null && s.W != null && s.W[Klavier.Synth.Einzeln] > .5) Einzeln(k, t, s); Fs.fluid_synth_noteon(synth, k, t, v); } }
     public void Aus(int k, int t) { if (t >= 0 && t < 128) Fs.fluid_synth_noteoff(synth, k, t); }
-    public void Formen(int k, int g, float v) { Fs.fluid_synth_set_gen(synth, k, g, v); } // Klangformung je Kanal: 8 Filter, 34 Einschwingen, 38 Ausklingen
+    // Formen: siehe SynthRegler.cs
     public void Regler(int k, int c, int v) { Fs.fluid_synth_cc(synth, k, c, v); }
     public void Biege(int k, int v) { Fs.fluid_synth_pitch_bend(synth, k, v); }
     public void Laut(double g) { Fs.fluid_synth_set_gain(synth, (float)g); }
