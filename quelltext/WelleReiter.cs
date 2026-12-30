@@ -44,6 +44,7 @@ class WelleReiter : Border {
         ruck.Geschoben = () => RuckSagt(ruck.Wert); ruck.Losgelassen = () => { if (b == null || Math.Abs(ruck.Wert / -1000 - (b.Fein == null ? 0 : b.Fein.Ruck)) < 1e-6) return; Merke("ruck"); schritt = null; Wellenklang.Ruecke(b, ruck.Wert / -1000); Fertig(); }; Zeige(null); }
     // Anhören, Name und Länge. Wer einen eigenen Kopf hat, nimmt das dahin, sonst steht es über der Welle
     public FrameworkElement Kopf { get { if (kasten.Children.Contains(kopf)) { kasten.Children.Remove(kopf); bild.Margin = new Thickness(0, 0, 0, 9); hoer.Width = hoer.Height = Daumen.Hat ? 44 : 34; kopf.Margin = new Thickness(6, 0, 0, 0); } return kopf; } }
+    public bool OhneName { set { var v = value ? Visibility.Collapsed : Visibility.Visible; if (name.Visibility != v) name.Visibility = v; } } // wenn der Name schon daneben steht
     void RuckSagt(double w) { ruckT.Text = w == 0 ? "" : Spr.F(w < 0 ? "{0} ms früher" : "{0} ms später", Math.Abs(w)); }
     // Zehnmal auf Plus ist ein Schritt fürs Rückgängig, nicht zehn
     void Merke(string was) { if (schritt == was) return; schritt = was; if (Vorher != null) Vorher(); }
