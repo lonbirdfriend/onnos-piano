@@ -15,7 +15,7 @@ partial class Studio {
     void SyntheLies(string[][] z) { var d = new Dictionary<string, Instrument>(); foreach (var t in z) if (t[0] == "synth" || t[0] == "trommeln") { var i = SynthWerk.AusZeile(t); d[i.Kennung] = i; } mitgebracht = d; }
 
     // ---------- Wechseln ohne Lücke: Solange der neue Klang noch gebaut wird, spielt der vorige weiter ----------
-    readonly List<string> ausgedient = new List<string>(); readonly int[] vergabe = new int[EchoAb]; const int Ausgediente = 3;
+    readonly List<string> ausgedient = new List<string>(); readonly int[] vergabe = new int[EchoAb + ErsterKanal]; const int Ausgediente = 3;
     Dictionary<string, int> Vorgaenger(Dictionary<string, Baustein> brauche) { var r = new Dictionary<string, int>(); foreach (var b in Bausteine) { if (b.Kanal == null) continue; var i = Klingt(b); if (i.Synth == null || i.Datei == null) continue; var s = Schluessel(b, i); int c; if (b.Kanal != s && !r.ContainsKey(s) && !kanal.ContainsKey(s) && kanal.TryGetValue(b.Kanal, out c)) r[s] = c; } return r; }
     // Für den Selbsttest: die Wiedergabe selbst, nur ohne Uhr. Gleiche Schritte wie die Musikdatei, gleiche Lautstärke
     internal float[][] Wiedergabe(double sek) { while (!Bereit) System.Threading.Thread.Sleep(5); k.Laut(.5); int n = (int)(sek * 48000) / 80 * 80; float[] l = new float[n], r = new float[n]; lock (schloss) { Grenzen(); lauf.Stelle(0); for (int i = 0; i < n; i += 80) { lauf.Vor(80 / 48000.0 * bpm / 60); Fs.fluid_synth_write_float(k.Synth, 80, l, i, 1, r, i, 1); } lauf.Still(); } return new[] { l, r }; }
@@ -26,7 +26,7 @@ partial class Studio {
 
 partial class Ablauf {
     // Dieser Kanal lädt noch, solange spielt jener. -1 = keiner
-    public readonly int[] Um = Enumerable.Repeat(-1, Studio.EchoAb).ToArray(); int Bereiter(int kan) { int b = kan >= Studio.EchoAb ? Studio.EchoAb : 0, i = kan - b; if (i < 0 || i >= Um.Length || Um[i] < 0 || !Bereit(Um[i] + b)) return -1; return Um[i] + b; }
+    public readonly int[] Um = Enumerable.Repeat(-1, Studio.EchoAb + Studio.ErsterKanal).ToArray(); /* trocken 32 bis 123, Echo ab 128 */ int Bereiter(int kan) { int b = kan >= Studio.EchoAb + Studio.ErsterKanal ? Studio.EchoAb : 0, i = kan - b; if (i < 0 || i >= Um.Length || Um[i] < 0 || !Bereit(Um[i] + b)) return -1; return Um[i] + b; }
     // ---------- Pumpen: Mit jeder großen Trommel macht die Spur Platz und atmet wieder auf. Ohne Trommel im Song atmet sie auf jedem Schlag ----------
     // Wer live spielt, kann selbst sagen, wie viele Schläge die letzte große Trommel her ist
     public Func<double, double> SeitTrommel; double[] tritte; SEr[] trittVon; const double Atem = .8;
