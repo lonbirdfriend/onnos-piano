@@ -144,7 +144,7 @@ static class Klangkunst {
         return Neu(w, aus); }
     public static Wav TonOhneTempo(Wav w, double halbtoene) { halbtoene = Grenze(halbtoene, -24, 24); if (Math.Abs(halbtoene) < .001 || w.D.Length < 64) return Neu(w, (float[])w.D.Clone()); double r = Math.Pow(2, halbtoene / 12); return Neu(w, Umrechnen(TempoOhneTon(w, 1 / r).D, r, w.D.Length)); }
     // Liest schneller oder langsamer aus, ohne dass hohe Töne umklappen
-    static float[] Umrechnen(float[] x, double schritt, int lang) {
+    internal static float[] Umrechnen(float[] x, double schritt, int lang) {
         const int ph = 256; double eng = Math.Min(1, 1 / schritt) * .97; int halb = (int)Math.Ceiling(10 / eng); var tab = new float[(ph + 1) * 2 * halb]; for (int p = 0; p <= ph; p++) for (int i = 0; i < 2 * halb; i++) { double u = i - halb + 1 - p / (double)ph, a = Math.PI * u * eng; tab[p * 2 * halb + i] = (float)((Math.Abs(a) < 1e-9 ? 1 : Math.Sin(a) / a) * eng * (Math.Abs(u) >= halb ? 0 : .5 + .5 * Math.Cos(Math.PI * u / halb))); }
         var aus = new float[lang]; for (int i = 0; i < lang; i++) { double p = i * schritt; int g = (int)p, t = (int)Math.Round((p - g) * ph) * 2 * halb; float s = 0; for (int j = 0; j < 2 * halb; j++) { int q = g - halb + 1 + j; if (q >= 0 && q < x.Length) s += x[q] * tab[t + j]; } aus[i] = s; } return aus; }
 
