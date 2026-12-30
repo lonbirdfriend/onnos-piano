@@ -61,7 +61,7 @@ partial class Fenster {
         if (sp != strahl.SpurWahl) strahl.SpurWahl = live.Wahl = sp; if (tab != "Studio") return true; StudioNeu(); StudioLinksZeigen(); Hinweis("ph-check-bold", Spr.N(m.Noten.Count, "Im Kasten. {0} Ton, sauber im Takt.", "Im Kasten. {0} Töne, sauber im Takt."), cGruen); return true; }
 
     // ---------- So behalten, Mitschreiben ----------
-    void SoBehalten() { var n = studio.Live.SoBehalten(); if (TeilTat(n != null)) Hinweis("ph-check-bold", Spr.F("„{0}“ liegt bei den Ideen.", TeileLeiste.Titel(n)), cGruen); }
+    void SoBehalten() { var n = studio.Live.SoBehalten(); if (TeilTat(n != null)) Hinweis("ph-check-bold", Spr.F("„{0}“ liegt bei den Ideen.", TeileLeiste.Titel(n)), cGruen, "Zeigen", () => { if (LiveAn) live.Zeige(Math.Max(0, Enumerable.Range(0, studio.Spuren.Count).FirstOrDefault(i => live.HatWas(i, n))), studio.SongTeile.IndexOf(n)); }); }
     void Mitschreiben() {
         var v = studio.Live; if (!v.Schreibt) { mitschrift = null; v.SchreibMit(); LiveStand(); Hinweis("st-stift", "Ich schreib mit. Tipp noch einmal, wenn der Song fertig ist.", cGruen); return; } MitschriftEnde(); } // Mitschrift.cs
 
