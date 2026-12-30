@@ -19,7 +19,7 @@ It all began as a Christmas present for a little cousin. We liked it so much tha
 
 ## Play
 
-- **In the browser:** on the project website, no installation. Chrome and Edge can talk to a MIDI keyboard, other browsers depend on their Web MIDI support.
+- **In the browser:** [play at onnos-piano.com](https://www.onnos-piano.com/en/), no installation. Chrome and Edge can talk to a MIDI keyboard, other browsers depend on their Web MIDI support.
 - **On Windows 10 or 11:** download `Onnos-Klavier-Setup.exe` from the [latest release](../../releases/latest) and run it. It needs no administrator rights. The installer is not code-signed, so Windows may warn you: “More info”, then “Run anyway”.
 - **On a Mac:** open `Onnos-Klavier-Mac.dmg` from the [latest release](../../releases/latest) and drag Onno into your applications folder. macOS 13.3 or newer. Details in [app/mac/LIES.md](app/mac/LIES.md) (in German).
 - **On Linux:** unpack `Onnos-Klavier-Linux.tar.gz` and run `./einrichten.sh` (no root needed), or install `onnos-klavier_all.deb`, both from the [latest release](../../releases/latest). It uses a browser you already have, preferably Chromium or Chrome, and works offline. Details in [app/linux/LIES.md](app/linux/LIES.md) (in German).
@@ -93,7 +93,8 @@ If you like the program, you can [buy us a coffee](https://buymeacoffee.com/fede
 
 Onnos Klavier ist ein Klavierprogramm für den Browser, Windows, Mac und Linux. Es ist kostenlos, ohne Werbung, ohne Käufe und quelloffen. Keyboard per USB anstecken und losspielen: rund 350 Lieder, über 120 Lektionen, 55 Instrumente, Looper, Studio und Onno, eine ostfriesische Möwe mit Meinung. Angefangen hat alles als Weihnachtsgeschenk für eine kleine Cousine.
 
-- **Installieren:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
+- **Im Browser:** [auf onnos-piano.com spielen](https://www.onnos-piano.com), ohne Installation.
+- **Windows:** `Onnos-Klavier-Setup.exe` aus der [neuesten Fassung](../../releases/latest) laden und starten. Administratorrechte braucht es nicht. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 - **Mac:** `Onnos-Klavier-Mac.dmg` öffnen und Onno in den Programme-Ordner ziehen. Ab macOS 13.3. Mehr in [app/mac/LIES.md](app/mac/LIES.md).
 - **Linux:** `Onnos-Klavier-Linux.tar.gz` auspacken und `./einrichten.sh` starten, oder `onnos-klavier_all.deb` installieren. Gebraucht wird ein Browser, am besten Chromium oder Chrome. Mehr in [app/linux/LIES.md](app/linux/LIES.md).
 - **Selbst bauen:** `werkzeug\bauen.ps1 -Fassung 0.1`, danach `werkzeug\packen.ps1 -Fassung 0.1`. Der Compiler steckt schon in Windows.

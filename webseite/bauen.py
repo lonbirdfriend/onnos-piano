@@ -36,7 +36,7 @@ def baue(vorlage, name, umgebung):
 SEITEN = {'': '', 'fragen.html': 'questions.html', 'keyboard.html': 'keyboard.html', 'impressum.html': 'legal.html', 'datenschutz.html': 'privacy.html', 'lizenzen.html': 'licences.html', 'regeln.html': 'rules.html', 'kosten.html': 'costs.html', 'laden.html': 'download.html', 'lieder.html': 'songs.html'}
 QUELLEN = {'start': ('klang', 'start'), 'buehne': ('vogel', 'zeichner', 'planet', 'buehne')}  # werden in dieser Reihenfolge zu skript/start.js und skript/buehne.js
 PFAD = {'start': "window.ONNO=JSON.parse((document.getElementById('onno-daten')||{}).textContent||'{}');\n", 'buehne': "self.ONNO=self.ONNO||{};ONNO.pfad=(function(){var m={};return function(s){return m[s]||(m[s]=new Path2D(s.replace(/^\\s*[Ff]\\s*[01]/,'')));};})();\n"}
-LIEDER = ('8', '1', '6', '2', '9', '12', '10', '11', '3', '4', '5', '7')  # Reihenfolge der Ordner in inhalt/lieder auf der Seite, leicht nach schwer
+LIEDER = ('8', '1', '6', '2', '9', '12', '10', '11', '3', '4', '5', '7')  # Reihenfolge der Ordner in inhalt/Lieder auf der Seite, leicht nach schwer
 def liederliste(s, stufen):
     """Alle Lieder des Programms, nach Ordnern: Titel und Schwierigkeit in der Sprache der Seite"""
     d = os.path.join(HIER, '..', 'inhalt'); wort = {}
@@ -48,10 +48,10 @@ def liederliste(s, stufen):
     def sag(x):
         if s == 'en' and x not in wort: raise SystemExit('en/worte/lieder.txt: „%s“ fehlt' % x)
         return wort.get(x, x)
-    stufe = {z.split('|')[0]: z.split('|')[2] for z in zeilen('lieder.txt') if z.count('|') == 2}; aus = []; ordner = {o.split(' ', 1)[0]: o for o in os.listdir(os.path.join(d, 'lieder'))}
+    stufe = {z.split('|')[0]: z.split('|')[2] for z in zeilen('lieder.txt') if z.count('|') == 2}; aus = []; ordner = {o.split(' ', 1)[0]: o for o in os.listdir(os.path.join(d, 'Lieder'))}
     if set(ordner) != set(LIEDER): raise SystemExit('bauen.py: LIEDER passt nicht zu den Ordnern in inhalt/lieder')
     for k in LIEDER:
-        l = [(sag(re.sub(r'^\d\d ', '', f[:-4])).replace(' - ', ': ', 1), stufen[stufe[f]]) for f in sorted(os.listdir(os.path.join(d, 'lieder', ordner[k]))) if f.endswith('.mid')]
+        l = [(sag(re.sub(r'^\d\d ', '', f[:-4])).replace(' - ', ': ', 1), stufen[stufe[f]]) for f in sorted(os.listdir(os.path.join(d, 'Lieder', ordner[k]))) if f.endswith('.mid')]
         aus.append((ordner[k].split(' ', 1)[1], sag(ordner[k].split(' ', 1)[1]), l if k == '8' else sorted(l, key=lambda x: x[0].lower())))
     return aus
 def main():
