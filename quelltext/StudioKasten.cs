@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 
 namespace Klavier {
-static class StudioKasten {
+static partial class StudioKasten {
     public const string Trommeln = "Trommeln"; static Instrument Set(string n, string symbol, int prog, double pegel) { return new Instrument { Gruppe = Trommeln, Name = n, Symbol = symbol, Datei = Klang.Standard, Bank = 128, Programm = prog, Pegel = (float)pegel }; }
     // Ganze Schlagzeuge mit der üblichen Belegung (36 große Trommel, 38 kleine, 42 Hi-Hat)
     public static readonly Instrument[] Sets = { Set("Pop-Schlagzeug", "drum-kit", 0, 1.25), Set("Rock-Schlagzeug", "drum-kit", 16, 1.1), Set("Hip-Hop-Maschine", "vintage-robot", 25, 1.2), Set("Disco-Maschine", "vintage-robot", 26, 1.1), Set("Roboter-Schlagzeug", "vintage-robot", 24, 1.2), Set("Besen-Schlagzeug", "drum-kit", 40, 1.4), Set("Orchester-Schlagzeug", "drum", 48, 1.3) };

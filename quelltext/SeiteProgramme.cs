@@ -34,6 +34,7 @@ partial class Fenster {
             { "verstecke", () => ProbeVerstecke(ok, foto, sek => { for (double z = 0; z < sek; z += .02) { onno.Takt(.02); if (stube != null) stube.Takt(.02); } }) },
             { "klein", () => ProbeKlein(ok, foto) }, // KleinProbe.cs
             { "rahmen", () => ProbeRahmen(ok, foto) }, { "rahmenbilder", () => ProbeRahmenBilder(ok, foto) }, // RahmenProbe.cs
+            { "eroeffnung", () => ProbeEroeffnung(ok, foto) }, { "eroeffnungmass", () => ProbeEroeffnungMass(ok) }, // EroeffnungProbe.cs
             { "klang", () => ProbeKlangSeite(ok, foto) }, { "klangwurf", () => ProbeKlangWurf(ok) }, { "klangbilder", () => ProbeKlangBilder(ok, foto) }, // KlangSeiteProbe.cs
             { "frei", () => ProbeFrei(ok, foto) }, // FreiProbe.cs
             { "profile", () => ProbeProfile(ok, foto) }, // ProfilProbe.cs
