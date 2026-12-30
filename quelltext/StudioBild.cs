@@ -52,7 +52,7 @@ partial class Zeitstrahl : FrameworkElement {
 
     protected override HitTestResult HitTestCore(PointHitTestParameters p) { return new PointHitTestResult(this, p.HitPoint); }
     protected override void OnRender(DrawingContext d) {
-        double w = ActualWidth, h = ActualHeight, k = Kopf, z = Zeile, top = Lineal + Akkordzeile, unten = top + Spurhoehe; if (w < k + 20 || h < 40) return; d.DrawRectangle(Brushes.Transparent, null, new Rect(0, 0, w, h)); double ende = s.Ende;
+        double w = ActualWidth, h = ActualHeight, k = Kopf, z = Zeile, top = Lineal + Akkordzeile, unten = top + Spurhoehe; if (w < k + 20 || h < 40 || Visibility == Visibility.Hidden) return; /* in Live, siehe LiveSicht */ d.DrawRectangle(Brushes.Transparent, null, new Rect(0, 0, w, h)); double ende = s.Ende;
         // Spuren
         bool zuviel = Ueber > 0; if (zuviel) d.PushClip(F.Kasten(new Rect(0, top, w, unten - top))); for (int i = 0; i < s.Spuren.Count; i++) if (Zeigt(i)) d.DrawRoundedRectangle(i == SpurWahl ? F.B("#1A2B3D") : F.B("#111D2A"), null, new Rect(k, Y(i) + 1, w - k, z - 2), 6, 6); if (zuviel) d.Pop();
         d.PushClip(F.Kasten(new Rect(k, 0, w - k, h))); int erster = (int)Math.Floor(Ab / 4), letzter = (int)Math.Min(Reicht / 4, Math.Ceiling(B(w) / 4)); double takt = Schlag * 4; int jede = takt >= 26 ? 1 : takt >= 13 ? 2 : 4;
