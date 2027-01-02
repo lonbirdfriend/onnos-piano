@@ -12,8 +12,9 @@
 <main>
 <section class="szene s0" id="anfang">
 <h1><span>{{b.h[0]}}</span> <span>{{b.h[1]}} <i class="luecke"></i>{{b.h[2]}}</span></h1>
+<p class="satz">{{b.p}}</p>
 {!szene(0, t.teilen_alt)!}
-<div class="unten"><p class="satz">{{b.p}}</p><p class="tat"><a class="knopf" href="{{spielen}}">{{t.spielen}}</a>{% if w.zumladen %}<a class="leise nurgross" href="{{adr('laden.html')}}">{{t.windows}}</a>{% end %}</p></div>
+<div class="unten"><p class="tat"><a class="knopf" href="{{spielen}}">{{t.spielen}}</a>{% if w.zumladen %}<a class="leise nurgross" href="{{adr('laden.html')}}">{{t.windows}}</a>{% end %}</p></div>
 <a class="runter" href="#fuenf" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M4 5l16 14L36 5"/></svg></a>
 </section>
 <section class="szene s1" id="fuenf">
@@ -35,9 +36,9 @@
 <h2>{% for z in t.abflug.h %}<span>{{z}}</span> {% end %}</h2>
 {!szene(4, '')!}
 <div class="unten"><p class="stempel"><a href="{{adr('kosten.html')}}">{{t.abflug.stempel}}</a></p><p class="tat"><a class="knopf" href="{{spielen}}">{{t.spielen}}</a>{% if w.zumladen %}<a class="leise" href="{{adr('laden.html')}}">{{t.windows}}</a>{% end %}</p></div>
-<footer class="fuss">{% nimm fuss.html %}</footer>
 </section>
 </main>
+<footer class="fuss">{% nimm fuss.html %}</footer>
 <script type="application/json" id="onno-daten">{"wurzel":{!json.dumps(wurzel)!},"buehne":{!json.dumps(wurzel + "skript/buehne.js?" + marke["skript/buehne.js"])!},"T":{!json.dumps({'ton_an': t.ton_an, 'ton_aus': t.ton_aus, 'geschafft': t.fuenf.geschafft}, ensure_ascii=False)!}}</script>
 <script src="{{wurzel}}skript/start.js?{{marke['skript/start.js']}}" defer></script>
 </body></html>
